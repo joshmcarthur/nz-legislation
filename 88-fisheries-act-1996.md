@@ -9,17 +9,17 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2021-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 13 August 1996
 
 **Commencement:** see section 1(2)–(3)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 Sections 56 to 57J are administered by the Overseas Investment Office, the rest of this Act is administered by the Ministry for Primary Industries.
 
@@ -41,6 +41,18 @@ An Act—
 
 (3) [Sections 332](#DLM399995) and [333](#DLM400401) shall come into force on 1 March 1997.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 1(2): section 314(1)(e) brought into force for all purposes, on 11 July 2002, by [clause 2](../../../secondary-legislation/pco-drafted/2002/167-fisheries-act-commencement-order-2002.md#DLM130978) of the Fisheries Act Commencement Order 2002 (SR 2002/167).
@@ -58,6 +70,7 @@ An Act—
 - Section 1(2): Parts 1, 2, 3, and 9, sections 187–190, Part 14, sections 276–282, 294–311, 314(1)(h), (i), (o), (p), (s), (ze), (zk), (zm), 316–318, 322, 324, 327, 329, 330, 334, 335, 353, 360, 361, 365–368, 370, Schedules 1, 2, and 3, Parts 1–3 of Schedule 9, Schedule 10, and Parts 1–3 and 7 of Schedule 12 brought into force, on 1 October 1996, by [clause 2](../../../secondary-legislation/pco-drafted/1996/255-fisheries-act-commencement-order-no-2-1996.md#DLM224027) of the Fisheries Act Commencement Order (No 2) 1996 (SR 1996/255).
 - Section 1(2): sections 354 and 355 brought into force, on 23 August 1996, by [clause 2](../../../secondary-legislation/pco-drafted/1996/235-fisheries-act-commencement-order-1996.md#DLM223369) of the Fisheries Act Commencement Order 1996 (SR 1996/235).
 - Section 1(2A): inserted, on 9 September 1999, by [section 1(5)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39253) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 1(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -607,7 +620,19 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - (a) add to [Schedule 4B](#DLM401701) the name of any species or stock that, based on its range and biological characteristics, is highly migratory (including any new species or stock that results from a change in taxonomic classification):
 - (b) omit from that schedule the name of any species or stock if the criteria set out in paragraph (a) cease to apply to that species or stock.
 
+(5) An order under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1977 No 28 [s 2(1)](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442587); 1983 No 14 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1986 No 34 s 2; 1989 No 159 s 48; 1990 No 29 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md); 1990 No 31 [s 129](../1990/31-conservation-law-reform-act-1990.md#DLM209426); 1992 No 90 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md); 1993 No 67 s 2
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -704,6 +729,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1A): inserted, on 19 March 2004, by [section 5](../2004/6-fisheries-amendment-act-2004.md#DLM238668) of the Fisheries Amendment Act 2004 (2004 No 6).
 - Section 2(4): added, on 1 October 2004, by [section 3(9)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310551) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 2(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -891,10 +917,23 @@ that apply to the coastal marine area and are considered by the Minister to be r
 
 - (a) by notice in the *Gazette*, set or vary the catch limit (including the commercial catch limit) for any stock not within the quota management system:
 - (b) implement any sustainability measure or the variation of any sustainability measure, as set or varied under subsection (1),—
-  - (i) by notice in the *Gazette*; or
+  - (i) by notice; or
   - (ii) by recommending the making of regulations under [section 298](#DLM399919).
 
 (5) Without limiting subsection (4)(a), when setting or varying a catch limit (including a commercial catch limit) for any stock not within the quota management system, the Minister shall have regard to the matters referred to in [section 13(2)](#DLM395507) or [section 21(1)](#DLM395551) or both those sections, as the case may require.
+
+(6) A notice under subsection (4)(b)(i) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -904,7 +943,9 @@ that apply to the coastal marine area and are considered by the Minister to be r
 - Section 11(2)(d): added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 11(2A): inserted, on 9 September 1999, by [section 5(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39293) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 11(4)(b): substituted, on 9 September 1999, by [section 5(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39293) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 11(4)(b)(i): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 11(5): amended, on 23 June 1998, by [section 3](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427236) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 11(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -998,7 +1039,19 @@ that apply to the coastal marine area and are considered by the Minister to be r
 
 (10) Subsection (1) does not require the Minister to set an initial total allowable catch for any quota management area and stock unless the Minister also proposes to set or vary a total allowable commercial catch for that area and stock under [section 20](#DLM395549).
 
+(11) An order under subsection (9) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1983 No 14 [ss 28C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [28OB–28OE](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1986 No 34 s 10; 1990 No 29 [s 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md); 1992 No 90 [s 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md); 1992 No 121 [s 24(1)](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281490)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -1012,6 +1065,7 @@ that apply to the coastal marine area and are considered by the Minister to be r
 - Section 13(7): amended, on 23 June 1998, by [section 4(4)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427237) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 13(8): amended, on 23 June 1998, by [section 4(5)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427237) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 13(10): added, on 23 June 1998, by [section 4(6)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427237) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 13(11): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1042,11 +1096,24 @@ that apply to the coastal marine area and are considered by the Minister to be r
   - (iii) the stock is managed on a rotational or enhanced basis; or.
   - (iv) the stock comprises 1 or more highly migratory species.
 
+(9) An order under subsection (8) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 14(8)(b)(ii): amended, on 1 October 2004, by [section 4(1)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310566) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 14(8)(b)(iii): amended, on 1 October 2004, by [section 4(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310566) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 14(8)(b)(iv): added, on 1 October 2004, by [section 4(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310566) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 14(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1079,9 +1146,22 @@ that apply to the coastal marine area and are considered by the Minister to be r
 - (d) the stock is able to be maintained above a level that ensures its long-term viability; and
 - (e) the purpose of the Act would be better achieved by setting a total allowable catch otherwise than in accordance with [section 13](#DLM395507).
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 14A: inserted, on 9 September 1999, by [section 8](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39297) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 14A(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1119,9 +1199,22 @@ that apply to the coastal marine area and are considered by the Minister to be r
 
 (2) If an order under subsection (1) is made in respect of any stock, the total allowable catch for the stock must be set under [section 13](#DLM395507) or [section 14](#DLM395514), as the case may require.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 14C: inserted, on 9 September 1999, by [section 8](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39297) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 14C(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1140,12 +1233,32 @@ that apply to the coastal marine area and are considered by the Minister to be r
 
 (4) The Minister may recommend the making of such regulations under [section 298](#DLM399919) as the Minister considers necessary or expedient for the purpose of implementing any measures referred to in subsection (1) or subsection (2) or subsection (3).
 
-(5) The Minister may, by notice in the *Gazette*, prohibit all or any fishing or fishing methods in an area either—
+(5) The Minister may, by notice, prohibit all or any fishing or fishing methods in an area either—
 
 - (a) under subsection (1)(a), for the purpose of ensuring the maximum allowable fishing-related mortality level set by the relevant population management plan is not exceeded; or
 - (b) under subsection (2), for the purpose of ensuring that any limit on fishing-related mortality is not exceeded.
 
 (6) Every person commits an offence and is liable to the penalty set out in [section 252(5)](#DLM398820) who fails to comply with any notice given under subsection (5).
+
+(7) A notice under subsection (5) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 15(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 15(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM395525"></a>
 
@@ -1157,7 +1270,7 @@ that apply to the coastal marine area and are considered by the Minister to be r
 - (b) a serious decline in the abundance or reproductive potential of 1 or more stocks or species; or
 - (c) a significant adverse change in the aquatic environment,—
 
-the Minister may, by notice in the *Gazette*, impose such emergency measures in respect of any stocks or areas affected, or both, as the Minister considers necessary or expedient in the circumstances.
+the Minister may, by notice, impose such emergency measures in respect of any stocks or areas affected, or both, as the Minister considers necessary or expedient in the circumstances.
 
 (2) Before giving notice under subsection (1), the Minister shall, to the extent reasonably practicable in the circumstances, consult such persons or organisations as the Minister considers are representative of the classes of persons having an interest in the stock or area affected, including Maori, environmental, commercial, and recreational interests.
 
@@ -1165,7 +1278,7 @@ the Minister may, by notice in the *Gazette*, impose such emergency measures in 
 
 (4) This section does not empower the Minister to reduce or cause to be reduced during the fishing year to which it relates any total allowable catch set under [section 13](#DLM395507) or [section 14](#DLM395514).
 
-(5) The Minister shall ensure that all emergency measures imposed under this section are publicly notified.
+(5) *\[Repealed\]*
 
 (6) Every person commits an offence and is liable to the penalty set out in [section 252(5)](#DLM398820) who contravenes any emergency measure imposed under this section.
 
@@ -1178,7 +1291,30 @@ the Minister may, by notice in the *Gazette*, impose such emergency measures in 
 - (e) imposing reporting requirements for any stock, area, or fishing method that are additional to reporting requirements for the time being in force under any other provision of this Act:
 - (f) requiring the disposal of any fish, aquatic life, or seaweed in a specified manner.
 
+(8) A notice under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1983 No 14 [ss 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), [85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1986 No 34 s 13
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • publicly notify it (see definition in [section 2](#DLM394199)) |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 16(5): repealed, on 28 October 2021, by [regulation 22](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508175) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 16(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM395527"></a>
 
@@ -1261,7 +1397,7 @@ the Minister may, by notice in the *Gazette*, impose such emergency measures in 
 
 - (a) the Minister may make a determination under subsection (2), regardless of whether or not the Minister is satisfied of the matters specified in subsection (1); and
 - (b) if the Minister determines not to make the stock or species concerned subject to the quota management system,—
-  - (i) the Minister must notify that fact in the *Gazette*; and
+  - (i) the Minister must notify that fact in accordance with subsection (8); and
   - (ii) the moratorium on the issue of fishing permits for that stock or species under [section 93](#DLM396933) ceases to apply with effect on and from the first day of the fishing year for that stock or species that follows the date of that notification; and
   - (iii) the stock or species concerned must be removed from [Schedule 4C](#DLM401704) from the first day of that fishing year following the date of the notification, and the notice must amend Schedule 4C (including any appropriate consequential amendments) accordingly.
 
@@ -1275,11 +1411,26 @@ the Minister may, by notice in the *Gazette*, impose such emergency measures in 
 - (a) listed in [Schedule 4C](#DLM401704); and
 - (b) listed in any of the appendices to the Convention on International Trade in Endangered Species of Wild Flora and Fauna.
 
+(8) A notice under subsection (5)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 17B: inserted, on 1 October 2004, by [section 5](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310567) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 17B(5)(b)(i): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 17B(5)(b)(ii): substituted, on 27 March 2008, by [section 4](../2008/11-fisheries-amendment-act-2008.md#DLM1209432) of the Fisheries Amendment Act 2008 (2008 No 11).
 - Section 17B(5)(b)(iii): substituted, on 27 March 2008, by [section 4](../2008/11-fisheries-amendment-act-2008.md#DLM1209432) of the Fisheries Amendment Act 2008 (2008 No 11).
+- Section 17B(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1287,11 +1438,26 @@ the Minister may, by notice in the *Gazette*, impose such emergency measures in 
 
 #### 18 Declaration that new stock subject to quota management system
 
-If the Minister determines under [section 17B](#DLM395536) to make a stock subject to the quota management system, the Minister must, by notice in the *Gazette*, declare the stock to be subject to the quota management system on and from the first day of the fishing year stated in the notice.
+(1) If the Minister determines under [section 17B](#DLM395536) to make a stock subject to the quota management system, the Minister must, by notice, declare the stock to be subject to the quota management system on and from the first day of the fishing year stated in the notice.
+
+(2) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 18: substituted, on 1 October 2004, by [section 5](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310567) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 18(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 18(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1322,7 +1488,7 @@ except by Act of Parliament.
 
 (5) Subsection (4) does not prevent—
 
-- (a) the Minister varying, by notice in the *Gazette*, any date set under [section 18](#DLM395538), if the variation is published before that date; or
+- (a) the Minister varying, by notice, any date set under [section 18](#DLM395538), if the variation is published before that date; or
 - (b) any alteration under [section 25](#DLM395567); or
 - (c) any amendment to a notice under [section 18](#DLM395538) that involves a minor or technical correction only.
 
@@ -1332,19 +1498,38 @@ except by Act of Parliament.
 
 (7) Before making a declaration under [section 18](#DLM395538) or amending a declaration under subsection (5A), the Minister must consult the persons or organisations considered by the Minister to be representative of those classes of persons having an interest in the matters referred to in subsection (1).
 
+(8) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) a notice under subsection (5)(a):
+- (b) an amendment under subsection (5)(c):
+- (c) an amendment under subsection (5A).
+
 (8) *\[Repealed\]*
 
 1983 No 14 [s 28B(1), (3), (5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1986 No 34 s 10
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (8)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 19(2A): inserted, on 1 October 2004, by [section 6(1)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310575) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 19(3): amended, on 1 May 2001, by [section 9(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39901) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 19(4): amended, on 1 May 2001, by [section 9(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39901) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 19(5)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 19(5)(b): amended, on 1 May 2001, by [section 9(3)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39901) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 19(5A): inserted, on 1 May 2001, by [section 9(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39901) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 19(5A): amended, on 27 March 2008, by [section 5](../2008/11-fisheries-amendment-act-2008.md#DLM1209433) of the Fisheries Amendment Act 2008 (2008 No 11).
 - Section 19(7): substituted, on 1 May 2001, by [section 9(5)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39901) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 19(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 19(8): repealed, on 1 October 2004, by [section 6(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310575) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
 </details>
@@ -1579,9 +1764,22 @@ where—
 - (a) a memorial is recorded in the appropriate register against all quota for any stock affected by the alteration; and
 - (b) the memorial is to the effect that the stock will be affected by the alteration.
 
+(7) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 25: substituted, on 1 October 2001, by [section 10](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39902) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 25(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1864,17 +2062,31 @@ and has provided the chief executive with eligible returns for the stock for the
 
 #### 33 Qualifying years
 
-For the purposes of this Part, the qualifying year or qualifying years are,—
+(1) For the purposes of this Part, the qualifying year or qualifying years are,—
 
 - (a) in the case of a person eligible under [section 32(1)(a)(ii)](#DLM395907) to receive provisional catch history by virtue of a fishing permit issued under [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/87-fisheries-amendment-act-1994.md) of the Fisheries Amendment Act 1994, either—
   - (i) the first consecutive 12 months following the date of issue of the fishing permit; or
   - (ii) the fishing years commencing respectively on 1 October 1990 and 1 October 1991:
-- (b) in the case of a person eligible to receive provisional catch history under [section 32(1)(a)(iii)](#DLM395907), such fishing year or fishing years as the Minister may from time to time set for the purpose by notice in the *Gazette*:
+- (b) in the case of a person eligible to receive provisional catch history under [section 32(1)(a)(iii)](#DLM395907), such fishing year or fishing years as the Minister may from time to time set for the purpose by notice:
 - (c) in any other case, the fishing years commencing respectively on 1 October 1990 and 1 October 1991.
+
+(2) A notice under subsection (1)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 33(a): substituted, on 13 August 2004, by [section 4](../2004/71-fisheries-amendment-act-no-2-2004.md#DLM306001) of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).
+- Section 33(1)(a): substituted, on 13 August 2004, by [section 4](../2004/71-fisheries-amendment-act-no-2-2004.md#DLM306001) of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).
+- Section 33(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 33(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2930,7 +3142,7 @@ An interest in fishing quota that is forfeited under [section 58](#DLM396325) or
 - (a) 980 Foveaux Strait dredge oysters (or such other number as may be fixed by the Minister under [section 188(5)](#DLM398372) of this Act or [section 3A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983) are to be treated as equivalent to 100 kilogrammes; and
 - (b) the total allowable commercial catch for Foveaux Strait dredge oysters and the quota weight equivalent of quota shares held by any person for Foveaux Strait dredge oysters are to be calculated in kilogrammes accordingly before being aggregated with the relevant weight-related figures in respect of the other dredge oyster stock.
 
-(7) The Governor-General may, by Order in Council made on the recommendation of the Minister, following consultation with such persons or organisations who are representative of those classes of persons the Minister considers have an interest in this section, add the name of any new species to, or delete the name of any existing species from, [Schedule 5](#DLM401721).
+(7) The Governor-General may, by Order in Council made on the recommendation of the Minister, following consultation with such persons or organisations who are representative of those classes of persons the Minister considers have an interest in this section, add the name of any new species to, or delete the name of any existing species from, [Schedule 5](#DLM401721) (*see* subsection (12)).
 
 (8) Subsection (1) does not apply to the Chatham Islands Enterprise Trust, Te Ohu Kai Moana Trustee Limited, or to the Crown.
 
@@ -2970,9 +3182,22 @@ An interest in fishing quota that is forfeited under [section 58](#DLM396325) or
 - (c) no bank registered under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) is to be regarded as being included with any other person merely because the bank has, in the ordinary course of its business as a financier, been granted any interest in quota owned by the person; and
 - (d) no person is to be regarded as included with any other person solely because they are both beneficiaries of the same trust.
 
+(12) An order under subsection (7) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 59(6): repealed (without coming into force), on 1 October 2001, by [section 9(1)](../2001/65-fisheries-amendment-act-2001.md#DLM112184) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 59(7): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 59(6A): inserted, on 1 April 1998, by [section 4](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424417) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 59(8): amended, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 59(8A): inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
@@ -2985,6 +3210,7 @@ An interest in fishing quota that is forfeited under [section 58](#DLM396325) or
 - Section 59(11): added, on 1 October 2001, by [section 9(2)](../2001/65-fisheries-amendment-act-2001.md#DLM112184) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 59(11)(a): amended, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 59(11)(b): amended, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 59(12): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3311,9 +3537,22 @@ where—
 
 (3) Before recommending the making of an Order in Council under subsection (1), the Minister must consult with such persons or organisations as the Minister considers are representative of those classes of persons having an interest in the stocks subject to the order.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 67B: inserted, on 1 October 2000, by [section 24](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39929) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 67B(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3433,7 +3672,25 @@ the Minister may determine how the additional annual catch entitlement is to be 
 
 (7) The Governor-General may from time to time, by Order in Council made on the recommendation of the Minister, add or omit from [Schedule 6](#DLM401761) the name of any stock, or amend any provision in that schedule or add new provisions to that schedule.
 
+(8) An order under subsection (7) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1983 No 14 [s 28ZB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1990 No 29 [s 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 72(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM396515"></a>
 
@@ -3475,7 +3732,7 @@ then the requirements of subsection (1) shall apply as if the minimum amount of 
 
 (6) *\[Repealed\]*
 
-(7) Subject to subsections (8) and (9), the Governor-General may from time to time, by Order in Council, amend [Schedule 8](#DLM401795) by—
+(7) Subject to subsections (8) and (9), the Governor-General may from time to time, by Order in Council (*see* subsection (13)), amend [Schedule 8](#DLM401795) by—
 
 - (a) adding 1 or more stocks to that schedule:
 - (b) omitting 1 or more stocks from that schedule:
@@ -3502,7 +3759,22 @@ then the requirements of subsection (1) shall apply as if the minimum amount of 
 
 (12) If a person contravenes subsection (1) or subsection (2), the person commits an offence and is liable to the penalty set out in [section 252(5)](#DLM398820).
 
+(13) An order under subsection (7)—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
 1983 No 14 [s 28S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1991 No 149 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -3515,6 +3787,7 @@ then the requirements of subsection (1) shall apply as if the minimum amount of 
 - Section 74(5): amended, on 1 October 2001, by [section 9](../2001/33-fisheries-remedial-issues-amendment-act-2001.md#DLM92732) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 74(6): repealed (without coming into force), on 1 October 2001, by [section 25(3)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39933) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 74(7): substituted, on 1 October 2001, by [section 25(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39933) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 74(7): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 74(8): substituted, on 1 October 2001, by [section 25(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39933) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 74(9): substituted, on 1 October 2001, by [section 25(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39933) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 74(9A): inserted, on 1 October 2001, by [section 25(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39933) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -3522,18 +3795,13 @@ then the requirements of subsection (1) shall apply as if the minimum amount of 
 - Section 74(10): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 74(11): repealed (without coming into force), on 1 October 2001, by [section 25(3)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39933) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 74(12): substituted, on 1 October 2001, by [section 25(5)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39933) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 74(13): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
 <a id="DLM6709202"></a>
 
 #### 74A Orders under section 74(7) are confirmable instruments
-
-The explanatory note of an Order in Council made under [section 74(7)](#DLM396517) must indicate that—
-
-- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 2022-07-01
 
@@ -3543,9 +3811,11 @@ This order deemed revoked on close of 30 June 2022 unless confirmed prior to tha
 
 <details><summary>Amendment history</summary>
 
-- Section 74A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 74A: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 ### Deemed values
 
@@ -3778,9 +4048,22 @@ Before setting any interim deemed value rate or annual deemed value rate under [
 
 (6) Before making a recommendation under subsection (1), the Minister must consult with such persons or organisations as the Minister considers are representative of those classes of persons having an interest in the over-fishing thresholds to which the recommendation relates.
 
+(7) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 77: substituted, on 1 August 2001, by [section 28(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39940) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 77(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6100,11 +6383,24 @@ A person on whom a notice under [section 113Z](#DLM397386) is served who does no
 - (a) not to enter the internal waters or a port of New Zealand; or
 - (b) if it has entered the internal waters or a port of New Zealand, to leave those waters or that port.
 
-(3) If the Minister is satisfied on reasonable grounds that it is necessary for the purpose of the conservation and management of fish, aquatic life, or seaweed, the Minister may, by notice in the *Gazette*, direct any class or classes of fishing vessel or fish carrier not to enter the internal waters or a port of New Zealand.
+(3) If the Minister is satisfied on reasonable grounds that it is necessary for the purpose of the conservation and management of fish, aquatic life, or seaweed, the Minister may, by notice, direct any class or classes of fishing vessel or fish carrier not to enter the internal waters or a port of New Zealand.
 
 (4) The master of a vessel to which a notice under subsection (2) or subsection (3) applies, who brings the vessel into the internal waters or a port of New Zealand knowing that the notice applies to the vessel, commits an offence and is liable to the penalty set out in [section 252(5)](#DLM398820).
 
 (5) This section does not prevent a vessel from entering or remaining in the internal waters or a port of New Zealand in the case of *force majeure*, subject to any conditions set by the chief executive.
+
+(6) A notice under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -6112,9 +6408,11 @@ A person on whom a notice under [section 113Z](#DLM397386) is served who does no
 - Section 113ZD(1): amended, on 1 October 2004, by [section 41(1)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310917) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 113ZD(2)(a): amended, on 1 October 2004, by [section 41(1)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310917) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 113ZD(2)(b): substituted, on 1 October 2004, by [section 41(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310917) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 113ZD(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 113ZD(3): amended, on 1 October 2004, by [section 41(3)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310917) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 113ZD(4): amended, on 1 October 2004, by [section 41(3)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310917) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 113ZD(5): substituted, on 1 October 2004, by [section 41(4)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310917) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 113ZD(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7641,14 +7939,51 @@ because of the colour, race, or ethnic or national origins of that person or of 
 (3) The following provisions apply in relation to bylaws made under regulations made under subsection (2)(d):
 
 - (a) every restriction and every prohibition imposed on individuals by such bylaws shall apply generally to all individuals:
-- (b) bylaws shall not come into force until they have been approved by the Minister and have been published in the *Gazette*:
-- (c) the publication in the *Gazette* of bylaws purporting to have been approved under this subsection shall be conclusive evidence that the bylaws have been duly made and approved under this section.
+- (b) the bylaws must be submitted to the Minister for approval:
+- (c) publication of the bylaws in accordance with subsection (5)(a) shall be conclusive evidence that the bylaws have been duly made and approved under this section.
+
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(5) If the regulations empower the making of bylaws (whether under subsection (2)(d) or other legislation),—
+
+- (a) the bylaws are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
+
+(6) The [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) applies to bylaws of the kind described in subsection (2)(d) as if—
+
+- (a) the Minister were the maker of the bylaws; and
+- (b) the bylaws were made by the Minister approving them.
 
 1983 No 14 [s 89(1)(mb), (1C), (3)(b), (3A), (3B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1992 No 121 [s 34](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281810)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (4) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), [114](../2019/58-legislation-act-2019.md#DLM7298429), [115](../2019/58-legislation-act-2019.md#DLM7298431), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655), [32](../2019/58-legislation-act-2019.md#LMS7911), and [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| **Presentation** |  |  |
+| **Disallowance** |  |  |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 186(2)(a): substituted, on 23 June 1998, by [section 16](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427250) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 186(3)(b): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 186(3)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 186(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 186(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 186(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7656,7 +7991,7 @@ because of the colour, race, or ethnic or national origins of that person or of 
 
 #### 186A Temporary closure of fishing area or restriction on fishing methods
 
-(1) The Minister may from time to time, by notice in the *Gazette*,—
+(1) The Minister may from time to time, by notice,—
 
 - (a) temporarily close any area of New Zealand fisheries waters (other than South Island fisheries waters as defined in [section 186B(9)](#DLM397977)) in respect of any species of fish, aquatic life, or seaweed; or
 - (b) temporarily restrict or prohibit the use of any fishing method in respect of any area of New Zealand fisheries waters (other than South Island fisheries waters as defined in [section 186B(9)](#DLM397977)) and any species of fish, aquatic life, or seaweed.
@@ -7668,7 +8003,7 @@ because of the colour, race, or ethnic or national origins of that person or of 
 
 (3) Before imposing a fishing method restriction or prohibition under subsection (1)(b), the Minister must be satisfied that the method is having an adverse effect on the use and management practices of tangata whenua in the exercise of non-commercial fishing rights.
 
-(4) A notice given under subsection (1) must be publicly notified.
+(4) *\[Repealed\]*
 
 (5) A notice given under subsection (1)—
 
@@ -7694,6 +8029,8 @@ because of the colour, race, or ethnic or national origins of that person or of 
   - (ii) the person satisfies the court that the fish, aquatic life, or seaweed was taken otherwise than for the purpose of sale:
 - (b) is liable to the penalty specified in [section 252(5)](#DLM398820) in every other case.
 
+(10) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 2020-06-29
 
 [Fisheries (Marsden Bank and Mair Bank Temporary Closure) Notice 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/97-fisheries-marsden-bank-and-mair-bank-temporary-closure-notice-2018.md)
@@ -7706,12 +8043,28 @@ Under section 186A(5)(a) of the Fisheries Act 1996, this notice is revoked 2 yea
 
 Under section 186A(5)(a) of the Fisheries Act 1996, this notice is revoked 2 years after it comes into force \[19 December 2018\] (unless sooner revoked).
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • publicly notify it (see definition in [section 2](#DLM394199)) |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 186A: inserted, on 23 June 1998, by [section 17](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427251) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 186A(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 186A(1)(a): amended, on 1 October 1998, by [section 310](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430225) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 186A(1)(b): amended, on 1 October 1998, by [section 310](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430225) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 186A(4): repealed, on 28 October 2021, by [regulation 23](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508177) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 - Section 186A(5)(a): replaced, on 17 December 2016, by [section 47](../2016/104-statutes-amendment-act-2016.md#DLM6623808) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 186A(10): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7719,7 +8072,7 @@ Under section 186A(5)(a) of the Fisheries Act 1996, this notice is revoked 2 yea
 
 #### 186B Temporary closure of fisheries
 
-(1) The chief executive may from time to time, by notice in the *Gazette*,—
+(1) The chief executive may from time to time, by notice,—
 
 - (a) temporarily close any area of South Island fisheries waters in respect of any species of fish, aquatic life, or seaweed; or
 - (b) temporarily restrict or prohibit the use of any fishing method in respect of any area of South Island fisheries waters and any species of fish, aquatic life, or seaweed.
@@ -7729,7 +8082,7 @@ Under section 186A(5)(a) of the Fisheries Act 1996, this notice is revoked 2 yea
 - (a) it is likely to assist in replenishing the stock of the species of fish, aquatic life, or seaweed in the area concerned; or
 - (b) it is likely to assist in recognising and making provision for the use and management practices of tāngata whenua in the exercise of non-commercial fishing rights.
 
-(3) A notice given under subsection (1) must be publicly notified.
+(3) *\[Repealed\]*
 
 (4) A notice given under subsection (1)—
 
@@ -7755,10 +8108,28 @@ Under section 186A(5)(a) of the Fisheries Act 1996, this notice is revoked 2 yea
 
 (9) In this section, the term **South Island fisheries waters** has the same meaning as in the [Ngāi Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089).
 
+(10) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • publicly notify it (see definition in [section 2](#DLM394199)) |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 186B: inserted, on 1 October 1998, by [section 311](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430226) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 186B(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 186B(3): repealed, on 28 October 2021, by [regulation 24](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508179) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 - Section 186B(4)(a): replaced, on 17 December 2016, by [section 48](../2016/104-statutes-amendment-act-2016.md#DLM6623809) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 186B(10): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8142,7 +8513,10 @@ A fish farmer may not transfer, lease, or assign his or her registration as a fi
 
 #### 186Q Exemptions
 
-(1) The chief executive may, by notice in the *Gazette*, grant an exemption for the purposes of [section 186P(1)(b)](#DLM398318).
+(1) The chief executive may grant an exemption for the purposes of [section 186P(1)(b)](#DLM398318) as follows:
+
+- (a) for an exemption granted only to 1 or more named persons, by notice in the *Gazette*:
+- (b) for any other exemption, by notice published in accordance with subsection (9).
 
 (2) In deciding whether to grant an exemption, the chief executive must have regard to—
 
@@ -8164,18 +8538,33 @@ A fish farmer may not transfer, lease, or assign his or her registration as a fi
 - (a) applied to the chief executive on the approved form for the exemption; and
 - (b) paid to the chief executive the prescribed fee (if any).
 
-(6) The chief executive may, by notice in the *Gazette*,—
+(6) The chief executive may amend, add, or revoke any term or condition in the exemption, or revoke the exemption, as follows:
 
-- (a) amend, add, or revoke any term or condition in the exemption; or
-- (b) revoke the exemption.
+- (a) for an exemption granted only to 1 or more named persons, by notice in the *Gazette*:
+- (b) for any other exemption, by notice published in accordance with subsection (9).
 
 (7) The chief executive must not do anything under subsection (6) unless the chief executive has provided the holders of the exemption with a reasonable opportunity to make submissions on the matter.
 
 (8) Anything done under subsection (6) takes effect on and from the date specified for that purpose in the notice.
 
+(9) A notice under subsection (1)(b) or (6)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 186Q: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186Q(1): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 186Q(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 186Q(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8418,9 +8807,22 @@ This subpart does not apply to fish farming undertaken in accordance with a prot
 
 (4) Before making a recommendation under subsection (1) to include a species of fish, aquatic life, or seaweed in [Schedule 8A](#DLM402004), the Minister must consult the persons or organisations that the Minister considers are representative of the classes of persons having an interest in the species concerned, including Māori, environmental, commercial, and recreational interests.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 186ZC: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186ZC(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8880,9 +9282,22 @@ In this subpart, unless the context otherwise requires,—
   - (iii) the loss in value of affected quota, but only in relation to that part of the relevant average annual catch that is estimated would be reduced if the proposed aquaculture activities were to proceed; and
 - (b) provide for the calculation of compensation to be based on the size of the affected quota holding and the corresponding loss of quota value, including by reference to any recent transfers of the quota or associated annual catch entitlement.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 186ZR: inserted, on 1 October 2011, by [section 24](../2011/68-fisheries-amendment-act-2011.md#DLM3960768) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZR(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9139,7 +9554,7 @@ taken by the commercial fisher to any person who is not a licensed fish receiver
   - (i) the structures were lawfully placed or erected in the fish farm; and
   - (ii) the spat was of a species specified in the fish farmer's registration for the fish farm.
 
-(2) The chief executive may, by notice in the *Gazette*, grant exemptions from subsection (1)—
+(2) The chief executive may, by notice, grant exemptions from subsection (1)—
 
 - (a) in respect of a specified fish farmer, class of fish farmers, or fish farmers generally:
 - (b) in respect of 1 or more species or states of fish, aquatic life, or seaweed.
@@ -9163,10 +9578,24 @@ taken by the commercial fisher to any person who is not a licensed fish receiver
 - (a) the prosecutor need not assert in the charging document that the exceptions set out in paragraphs (a) to (c) do not apply; and
 - (b) the burden of proving that any of the exceptions set out in paragraphs (a) to (c) applies lies on the defendant.
 
+(7) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 192A: inserted, on 1 January 2005, by [section 10](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324308) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 192A(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 192A(6): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 192A(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11158,11 +11587,25 @@ The cost recovery principles under this Part are as follows:
 - (a) be satisfied that the rules to which the recommendation relates comply with the cost recovery principles in [section 262](#DLM399331); and
 - (b) have regard to the extent to which conservation services or fisheries services are wholly or partly purchased or provided by persons other than the Crown.
 
-(5) Without limiting the Interpretation Act 1999, no order made under this section is invalid because it leaves any matter to the discretion of any person.
+(5) No order made under this section is invalid because it leaves any matter to the discretion of any person.
+
+(6) A rule under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 263: substituted, on 1 February 2001, by [section 63](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40301) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 263(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 263(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11186,10 +11629,23 @@ The cost recovery principles under this Part are as follows:
 - (e) prescribe different dates for the payment of different levies:
 - (f) authorise the chief executive to prescribe or provide for such matters as may be necessary or expedient to administer the collection of a levy imposed under subsection (1).
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 264: substituted, on 1 February 2001, by [section 63](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40301) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 264(2): amended, on 19 March 2004, by [section 8](../2004/6-fisheries-amendment-act-2004.md#DLM238674) of the Fisheries Amendment Act 2004 (2004 No 6).
+- Section 264(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11356,16 +11812,30 @@ Without limiting anything in [section 264](#DLM399335), but subject to [section 
 
 #### 271 Records and returns
 
-(1) The chief executive may, by notice in the *Gazette*,—
+(1) The chief executive may, by notice,—
 
 - (a) require records and returns to be kept and provided by a person who must pay a levy:
 - (b) prescribe conditions relating to the keeping and provision of those records and returns.
 
 (2) A person commits an offence if the person fails to comply with a requirement imposed by the chief executive under subsection (1), and is liable to the penalty set out in [section 252(3)](#DLM398820).
 
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 271: substituted, on 1 February 2001, by [section 63](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40301) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 271(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 271(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11819,10 +12289,23 @@ In this Part, unless the context otherwise requires, **specified functions, duti
 
 (5) An approved service delivery organisation or other person who knowingly falsifies information or data to which an order under subsection (4) relates commits an offence and is liable on conviction to the penalty set out in [section 252(1)](#DLM398820).
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 296B: inserted, on 9 September 1999, by [section 65](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40315) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 296B(3)(ab): inserted, on 1 January 2005, by [section 15](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324315) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 296B(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11923,9 +12406,22 @@ In this Part, unless the context otherwise requires, **specified functions, duti
 - (b) give the approved service delivery organisation a reasonable opportunity to make submissions to the Minister in relation to the proposed recommendation; and
 - (c) consider any submissions made by the approved service delivery organisation.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 296E: inserted, on 9 September 1999, by [section 65](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40315) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296E(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12421,7 +12917,7 @@ Every civil penalty under [section 296W](#DLM399562) must be paid into a Crown B
 
 #### 296ZA Regulations relating to information disclosure
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) requiring approved service delivery organisations to make publicly available prescribed financial statements that follow generally accepted accounting principles, including profit and loss statements, balance sheets, and statements of accounting principles:
 - (b) requiring approved service delivery organisations to publish, in the prescribed manner, information in relation to the performance and exercise of specified functions, duties, and powers, and prescribing the information that the organisations must make available, which information must include—
@@ -12436,9 +12932,38 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (f) exempting or providing for the exemption of any person or class of persons from all or any of the requirements of any regulations made under this section:
 - (g) providing for the revocation of an exemption of any person or class of persons from all or any of the requirements of any regulations made under this section.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(3) If the regulations provide for the exemption of any class of persons under subsection (1)(f), or for the revocation of an exemption of any class of persons under subsection (1)(g),—
+
+- (a) the instrument granting or revoking the exemption is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (2)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (3)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (2) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 296ZA: inserted, on 9 September 1999, by [section 65](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40315) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296ZA(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 296ZA(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12594,9 +13119,22 @@ An auditor must, before disclosing information to the Minister under [section 29
 
 (3) The total amount of civil penalties that may be incurred by an organisation in any financial year, as prescribed by regulations made under this section, may not exceed $500,000.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 296ZI: inserted, on 9 September 1999, by [section 65](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40315) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296ZI(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12696,6 +13234,44 @@ An auditor must, before disclosing information to the Minister under [section 29
 - (a) fishing to which [Part 5](#DLM396589) applies; and
 - (b) New Zealand nationals and New Zealand ships when they are outside New Zealand fisheries waters.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(5) Subsection (6) applies if regulations made under this section authorise any of the following:
+
+- (a) the chief executive to require information referred to in subsection (1)(d):
+- (b) the Minister or chief executive to remit or waive fees or charges referred to in subsection (1)(m)(iv):
+- (c) the Minister or chief executive to issue or impose an authority, approval, requirement, prohibition, restriction, condition, direction, instruction, order, permit, notice, or circular referred to in subsection (2)(a):
+- (d) the Minister or chief executive to grant exemptions referred to in subsection (2)(b).
+
+(6) If this subsection applies,—
+
+- (a) an instrument exercising that authority is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to—
+  - (i) 1 or more named persons; or
+  - (ii) in the case of an exemption referred to in subsection (2)(b), 1 or more identified vessels; and
+- (b) the regulations must contain a statement to that effect.
+
+(7) *\[Repealed\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (4) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 297(1)(b): repealed, on 1 October 2004, by [section 55(1)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310934) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
@@ -12722,6 +13298,10 @@ An auditor must, before disclosing information to the Minister under [section 29
 - Section 297(1)(sa): inserted, on 9 September 1999, by [section 66(6)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40366) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(t): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(3): substituted, on 1 May 2001, by [section 26(4)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41971) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 297(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 297(5): replaced, on 28 October 2021 (immediately after being inserted by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021), by [regulation 25](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508181) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 297(6): replaced, on 28 October 2021 (immediately after being inserted by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021), by [regulation 25](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508181) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 297(7): repealed, on 28 October 2021 (immediately after being inserted by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021), by [regulation 25](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508181) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -12729,7 +13309,7 @@ An auditor must, before disclosing information to the Minister under [section 29
 
 #### 298 Regulations relating to sustainability measures
 
-Without limiting the generality of [section 297](#DLM399599), the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) Without limiting the generality of [section 297](#DLM399599), the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) implementing any sustainability measure or the variation of any sustainability measure set or varied under [section 11](#DLM395397), and such regulations may be made for all or any of the purposes referred to in that section:
 - (b) if there is no applicable approved population management plan for the time being in force under [section 14F](../1953/31-wildlife-act-1953.md#DLM277280) of the Wildlife Act 1953 or [section 3E](../1978/80-marine-mammals-protection-act-1978.md#DLM25310) of the Marine Mammals Protection Act 1978, imposing such measures as may be necessary or expedient to avoid, remedy, or mitigate the effect of fishing-related mortality on any protected species, which measures may include setting a limit on fishing-related mortality:
@@ -12737,6 +13317,40 @@ Without limiting the generality of [section 297](#DLM399599), the Governor-Gener
   - (i) to ensure that the maximum allowable fishing-related mortality level set by the relevant population management plan is not exceeded:
   - (ii) to further avoid, remedy, or mitigate any adverse effects of fishing on the relevant protected species:
 - (d) requiring, or authorising the Minister or the chief executive to require, any person or class of persons specified in [section 189](#DLM398377) to provide the Minister or the chief executive with such information relating to fishing-related mortality as the Minister or the chief executive may require for the purpose of this Act, including regulations requiring the information to be provided in a specified manner.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(3) If the regulations authorise the Minister or chief executive under subsection (1)(d) to require a class of persons to provide information relating to fishing-related mortality,—
+
+- (a) the instrument by which that requirement is imposed is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (2)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (3)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (2) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 298(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 298(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM399920"></a>
 
@@ -12762,7 +13376,25 @@ Without limiting the generality of [section 297](#DLM399599), the Governor-Gener
 
 (3) Regulations made under subsection (1)(e) shall be made on the recommendation of the Minister and, in recommending the making of such regulations, the Minister may take into account the cost of implementing the provisions of this Act with respect to foreign fishing vessels within the exclusive economic zone, including the cost of managing fisheries resources, fisheries research, and the administration and enforcement of this Act and other relevant enactments.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1977 No 28 [s 22](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442716); 1980 No 146 s 2(2)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 299(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM399921"></a>
 
@@ -12773,12 +13405,22 @@ Without limiting the generality of [section 297](#DLM399599), the Governor-Gener
 - (a) amend [Schedule 1A](#DLM401101) by making amendments to the text of the Fish Stocks Agreement set out in that schedule that are required to bring the text up to date:
 - (b) revoke [Schedule 1A](#DLM401101), and substitute a new schedule setting out, in an up-to-date form, the text of the Fish Stocks Agreement.
 
-(2) An order made under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 299A: inserted, on 1 May 2001, by [section 27](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41972) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 299A(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 299A(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12797,11 +13439,29 @@ Without limiting the generality of [section 297](#DLM399599), the Governor-Gener
 
 (2) The Crown, the chief executive, and appointed persons shall not be liable for any loss or damage caused as a result of any person lawfully carrying out functions or duties conferred or imposed by regulations made for any purpose referred to in subsection (1).
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 300(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM399924"></a>
 
 #### 301 Regulations relating to freshwater fish farming
 
-Without limiting the generality of [section 297](#DLM399599), the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) Without limiting the generality of [section 297](#DLM399599), the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) authorising persons, to be registered for the purpose, to construct and maintain ponds as fish farms for breeding and rearing fish (other than trout), aquatic life, or seaweed for sale subject to such conditions as are specified in the regulations:
 - (b) regulating the operation of fish farms subject to such conditions as are specified in the regulations, and prohibiting the operation of any such fish farm, and the sale, disposal, transport, or export of any fish, aquatic life, or seaweed from such a fish farm without a licence:
@@ -12813,7 +13473,25 @@ Without limiting the generality of [section 297](#DLM399599), the Governor-Gener
 - (h) providing for the keeping by the licensee of any fish farm of records of fish, aquatic life, or seaweed acquired, kept, and disposed of, and for the keeping of records relating to those fish, aquatic life, or seaweed by any other licensee or other person:
 - (i) prescribing the measures to be taken to avoid the outbreak, or on an outbreak, of any disease among the fish, aquatic life, or seaweed, and authorising or requiring the taking of any specimen, the testing of any thing, or the sampling of any substance present on any fish farm, and authorising or requiring the removal of any specimen or sample, or the destruction of diseased fish, aquatic life, or seaweed, whether with or without payment of compensation.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1983 No 14 [s 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1991 No 149 [s 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 301(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM399925"></a>
 
@@ -12835,12 +13513,12 @@ Without limiting the generality of [section 297](#DLM399599), the Governor-Gener
 
 (1) The Minister may publish a notice in the *Gazette*—
 
-- (a) that revokes 1 or more notices that were given under this Act by the Minister and were required to be published in the *Gazette*; and
+- (a) that revokes 1 or more notices that were given under this Act by the Minister and were required to be published in the *Gazette* and that are not secondary legislation; and
 - (b) that otherwise has the same effect as the revoked notices had immediately before they were revoked.
 
 (2) The chief executive may publish a notice in the *Gazette*—
 
-- (a) that revokes 1 or more notices that were given under this Act by the chief executive and were required to be published in the *Gazette*; and
+- (a) that revokes 1 or more notices that were given under this Act by the chief executive and were required to be published in the *Gazette* and that are not secondary legislation; and
 - (b) that otherwise has the same effect as the revoked notices had immediately before they were revoked.
 
 (3) Each part of the new notice that has the same effect as a part of a revoked notice that was given under a particular provision of this Act must be treated as having been given under that provision.
@@ -12849,7 +13527,7 @@ Without limiting the generality of [section 297](#DLM399599), the Governor-Gener
 
 (5) A revoked notice continues to have effect, as if it had not been revoked, on any matter in a period to which the revoked notice applied.
 
-(5A) A new notice is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act) only if the revoked notice is a disallowable instrument for the purposes of the Legislation Act 2012 under [section 303](#DLM399927) of this Act.
+(5A) *\[Repealed\]*
 
 (6) In this section, in any particular case,—
 
@@ -12866,31 +13544,69 @@ Without limiting the generality of [section 297](#DLM399599), the Governor-Gener
 <details><summary>Amendment history</summary>
 
 - Section 302A: inserted, on 31 August 2012, by [section 5](../2012/63-fisheries-amendment-act-2012.md#DLM4444108) of the Fisheries Amendment Act 2012 (2012 No 63).
-- Section 302A(5A): inserted, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 302A(1)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 302A(2)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 302A(5A): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
 <a id="DLM399927"></a>
 
-#### 303 Application of Legislation Act 2012 to instruments given by notice in *Gazette*
+#### 303 Certain secondary legislation may be consolidated
 
-An instrument that is required by or under this Act to be given by notice in the *Gazette*—
+(1) The Minister may make a notice under [section 11(4)(b)(i)](#DLM395397), [15(5)](#DLM395524), [16(1)](#DLM395525), [17B(5)(b)](#DLM395536), [18](#DLM395538), [19(5)(a) or (c)](#DLM395540), [19(5A)](#DLM395540), [33(1)(b)](#DLM395921), [113ZD(3)](#DLM397395), [186A](#DLM397974), [312(3)](#DLM399965), [368(6)](#DLM400739), [368A(5) or (8)](#DLM400740), or [369(6)](#DLM400746)—
 
-- (a) is not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), unless this Act expressly provides otherwise; and
-- (b) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act) only if it is made under 1 or more of the following sections of this Act:
-  - (i) [sections 11(4)](#DLM395397), [15(5)](#DLM395524), and [16(1)](#DLM395525) (which relate to sustainability measures under [Part 3](#DLM395396)):
-  - (ii) [sections 17B(5)](#DLM395536), [18](#DLM395538), [19(5)](#DLM395540), and [33(b)](#DLM395921) (which relate to the quota management system under [Part 4](#DLM395527)):
-  - (iii) [section 113ZD(3)](#DLM397395) (which relates to high seas fishing under [Part 6A](#DLM397306)):
-  - (iv) [sections 186A(1)](#DLM397974) and [186B(1)](#DLM397977) (which relate to taiapure-local fisheries and customary fishing under [Part 9](#DLM397957)):
-  - (v) [section 186Q(4)(b)](#DLM398320) (which relates to aquaculture matters under [Part 9A](#DLM397980)):
-  - (vi) [section 192A(2)](#DLM398393) (which relates to restrictions on acquisitions of fish under [Part 10](#DLM398370)):
-  - (vii) [section 271(1)](#DLM399360) (which relates to cost recovery under [Part 14](#DLM399327)):
-  - (viii) [sections 307](#DLM399953), [312(3)](#DLM399965), and [313(1)](#DLM399967) (which relate to miscellaneous matters under [Part 16](#DLM399598)):
-  - (ix) [sections 368(6)](#DLM400739), [368A(5), 368A(8), 368A(11)](#DLM400740), and [369(6)](#DLM400746) (which relate to miscellaneous matters under [Part 17](#DLM399969)).
+- (a) that revokes 1 or more notices that were made under those sections by the Minister; and
+- (b) that otherwise has the same effect as the revoked notices had immediately before they were revoked.
+
+(2) The chief executive may make a notice under [section 186B](#DLM397977), [186Q(1)](#DLM398320), [186Q(6)(b)](#DLM398320), [192A](#DLM398393), [271](#DLM399360), [313](#DLM399967), or [368A(11)](#DLM400740)—
+
+- (a) that revokes 1 or more notices that were made under those sections by the chief executive; and
+- (b) that otherwise has the same effect as the revoked notices had immediately before they were revoked.
+
+(3) Each part of the new notice that has the same effect as a part of a revoked notice that was made under a particular provision of this Act must be treated as having been made under that provision.
+
+(4) Any prerequisites for making the new notice must be treated as having been satisfied, but only to the extent that the prerequisites for making the revoked notices were satisfied when they were made.
+
+(5) A revoked notice continues to have effect, as if it had not been revoked, on any matter in a period to which the revoked notice applied.
+
+(6) A new notice is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(7) In this section, in any particular case,—
+
+**new notice** means—
+
+- (a) the notice made by the Minister under subsection (1) to replace the revoked notices; or
+- (b) the notice made by the chief executive under subsection (2) to replace the revoked notices
+
+**revoked notice** means—
+
+- (a) a notice revoked by the Minister’s new notice under subsection (1)(a); or
+- (b) a notice revoked by the chief executive’s new notice under subsection (2)(a).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)** |  |  |
+| **Publication** | It must be published in the same way as the notices it revokes | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | If it revokes a notice that had international transparency obligations under the CPTPP, it may also have those obligations. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 303: replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 303: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 303(1): amended, on 28 October 2021, by [regulation 26(2)(a)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504262) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 303(1)(a): amended, on 28 October 2021, by [regulation 26(2)(b)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504262) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 303(2): amended, on 28 October 2021, by [regulation 26(2)(a)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504262) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 303(2)(a): amended, on 28 October 2021, by [regulation 26(2)(b)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504262) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 303(3): amended, on 28 October 2021, by [regulation 26(3)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504262) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 303(4): amended, on 28 October 2021, by [regulation 26(4)(a)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504262) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 303(4): amended, on 28 October 2021, by [regulation 26(4)(b)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504262) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 303(7) **new notice** paragraph (a): amended, on 28 October 2021, by [regulation 26(5)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504262) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 303(7) **new notice** paragraph (b): amended, on 28 October 2021, by [regulation 26(5)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504262) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -13044,7 +13760,26 @@ Notwithstanding anything in the [Commodity Levies Act 1990](../1990/127-commodit
 
 #### 307 Ornamental fish
 
-For the purpose of this Act, the chief executive may from time to time, by notice in the *Gazette*, declare any species of fish, aquatic life, or seaweed to be or to no longer be ornamental fish.
+(1) For the purpose of this Act, the chief executive may from time to time, by notice, declare any species of fish, aquatic life, or seaweed to be or to no longer be ornamental fish.
+
+(2) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 307(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 307(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM399954"></a>
 
@@ -13126,16 +13861,30 @@ after consulting with such persons or organisations as the Minister considers ar
 
 (2) No person shall take any scallops, for the purpose of sale, from any part of fishery management area 7 that is outside the southern scallop fishery.
 
-(3) For the purposes of this Part, the Minister may from time to time, by notice in the *Gazette*,—
+(3) For the purposes of this Part, the Minister may from time to time, by notice,—
 
 - (a) specify any southern scallop season before the season commences:
 - (b) vary any southern scallop season while it is current.
 
 (4) Every person commits an offence and is liable to the penalty set out in [section 252(5)](#DLM398820) who contravenes subsection (1) or subsection (2).
 
+(5) A notice under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 312(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 312(4): added, on 1 October 1998, by [section 25](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427260) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 312(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -13143,15 +13892,29 @@ after consulting with such persons or organisations as the Minister considers ar
 
 #### 313 Closure of southern scallop fishery
 
-(1) If the chief executive is satisfied that, for the purpose of enhancing the southern scallop fishery or ensuring that scallop stocks are harvested efficiently, any part or parts of the fishery ought to be closed to commercial fishing, he or she may from time to time, by notice in the *Gazette*, prohibit commercial fishers from taking scallops from such part or parts of the fishery as may be specified in the notice.
+(1) If the chief executive is satisfied that, for the purpose of enhancing the southern scallop fishery or ensuring that scallop stocks are harvested efficiently, any part or parts of the fishery ought to be closed to commercial fishing, he or she may from time to time, by notice, prohibit commercial fishers from taking scallops from such part or parts of the fishery as may be specified in the notice.
 
 (2) Every prohibition under subsection (1) shall have effect for the remainder of the southern scallop season to which it applies.
 
 (3) Every commercial fisher commits an offence and is liable to the penalty set out in [section 252(5)](#DLM398820) who takes any scallop in contravention of a prohibition made under subsection (1).
 
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 313(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 313(3): added, on 1 October 1998, by [section 26](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427261) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 313(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -14131,10 +14894,29 @@ Every consent granted under [section 28W(3)](https://github.com/joshmcarthur/nz-
 
 (5) No person shall take any Nelson-Marlborough dredge oysters for the purpose of sale except during the Nelson-Marlborough dredge oyster season.
 
-(6) The Minister may, by notice in the *Gazette*,—
+(6) The Minister may, by notice,—
 
 - (a) specify any Nelson-Marlborough dredge oyster season before the season commences; and
 - (b) extend or shorten any Nelson-Marlborough dredge oyster season while it is current.
+
+(7) A notice under subsection (6) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 368(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 368(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM400740"></a>
 
@@ -14148,7 +14930,7 @@ Every consent granted under [section 28W(3)](https://github.com/joshmcarthur/nz-
 
 (4) The initial total allowable commercial catch for the fishery is 14 950 000 oysters.
 
-(5) The Minister may, by notice in the *Gazette*,—
+(5) The Minister may, by notice,—
 
 - (a) specify any Foveaux Strait dredge oyster season before the season commences:
 - (b) extend or shorten any Foveaux Strait dredge oyster season while it is current.
@@ -14160,7 +14942,7 @@ Every consent granted under [section 28W(3)](https://github.com/joshmcarthur/nz-
 
 (7) The fishing year ending immediately before 1 October 1998 is deemed to be the period 1 April 1998 to 30 September 1998 (both dates inclusive).
 
-(8) The Minister may, by notice in the *Gazette*, prohibit the taking of Foveaux Strait dredge oysters from any specified area.
+(8) The Minister may, by notice, prohibit the taking of Foveaux Strait dredge oysters from any specified area.
 
 (9) Every person commits an offence and is liable to the penalty set out in [section 252(5)](#DLM398820) who, for the purpose of sale,—
 
@@ -14172,16 +14954,38 @@ Every consent granted under [section 28W(3)](https://github.com/joshmcarthur/nz-
 - (a) the references to kilogrammes in this Act must be read as references to oyster numbers; and
 - (b) the references to greenweight or meatweight in [section 305(a)(iii)](#DLM399938) must be read as references to oyster numbers.
 
-(11) Notwithstanding anything in this Act or in any regulations made under this Act or under the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), where any such regulations or any records, returns, or other documents prescribed by or referred to in such regulations contain a weight-related reference or requirement the chief executive may, by notice in the *Gazette* or by individual written notice to any affected fisher or other person affected, specify that any such reference or requirement is to be treated in any specified situation or for any specified purpose (and requiring the application, if appropriate, of any conversion factor specified under [section 188(5)](#DLM398372) of this Act or [section 3A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983) as a reference to oyster numbers in the case of matters affecting the Foveaux Strait dredge oyster fishery, and the regulations, records, returns, or other documents are to have effect accordingly.
+(11) Notwithstanding anything in this Act or in any regulations made under this Act or under the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), where any such regulations or any records, returns, or other documents prescribed by or referred to in such regulations contain a weight-related reference or requirement the chief executive may, by notice, specify that any such reference or requirement is to be treated in any specified situation or for any specified purpose (and requiring the application, if appropriate, of any conversion factor specified under [section 188(5)](#DLM398372) of this Act or [section 3A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983) as a reference to oyster numbers in the case of matters affecting the Foveaux Strait dredge oyster fishery, and the regulations, records, returns, or other documents are to have effect accordingly.
 
 (12) In this section the term **Foveaux Strait dredge oyster season** means a season fixed by the Minister under subsection (5).
+
+(13) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) a notice under subsection (5) or (8):
+- (b) a notice under subsection (11), unless it applies only to 1 or more named persons.
+
+(14) If a notice under subsection (11) is not secondary legislation, the chief executive must give the notice to the persons to whom it applies.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (13)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 368A: inserted, on 1 April 1998, by [section 10](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424424) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 368A(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 368A(6)(a): amended, on 26 May 2001, by [section 40(1)](../2001/33-fisheries-remedial-issues-amendment-act-2001.md#DLM92772) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 368A(6)(b): amended, on 26 May 2001, by [section 40(2)](../2001/33-fisheries-remedial-issues-amendment-act-2001.md#DLM92772) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 368A(8): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 368A(10): substituted, on 9 September 1999, by [section 82](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40397) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 368A(11): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 368A(13): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 368A(14): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -14199,16 +15003,30 @@ Every consent granted under [section 28W(3)](https://github.com/joshmcarthur/nz-
 
 (5) No person shall take any Northland scallops for the purpose of sale except during the Northland scallop fishery season.
 
-(6) The Minister may, by notice in the *Gazette*,—
+(6) The Minister may, by notice,—
 
 - (a) specify any Northland scallop fishery season before the season commences; and
 - (b) extend or shorten any Northland scallop fishery season while it is current.
 
 (7) Every person commits an offence and is liable to the penalty specified in [section 252(5)](#DLM398820) who contravenes subsection (5) of this section.
 
+(8) A notice under subsection (6) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 369(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 369(7): added, on 23 June 1998, by [section 32](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427268) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 369(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -14399,11 +15217,24 @@ If a commercial fisher has quota allocated to the fisher under [section 369C](#D
 - (a) provide for the proposed new fishing year to start before 1 February 2002; or
 - (b) be made during the period of 4 months immediately preceding the start of the proposed new fishing year.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (3) *\[Expired\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 369L: inserted, on 1 July 2000, by [section 16](../2000/20-fisheries-amendment-act-2000.md#DLM56927) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 369L(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 369L(3): expired, on 1 February 2007, by [section 369M](#DLM400776).
 
 </details>
@@ -19062,23 +19893,29 @@ This Act amends the Fisheries Act 1996 (the **principal Act**).
 
 (2) On the commencement of this section, every vessel to which this section applies that is not a New Zealand ship is deemed to be an unregistered fishing vessel under the principal Act.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Fisheries Act 1996 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Fisheries Act 1996 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulations 22–26](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508175)
 
 Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153): [Part 1](../../../secondary-legislation/pco-drafted/2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503549)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
@@ -19089,8 +19926,6 @@ Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21): Part 2 [s
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 [Fisheries (Schedule 5A—Rock Lobster) Order 2020](../../../secondary-legislation/pco-drafted/2020/37-fisheries-schedule-5arock-lobster-order-2020.md#LMS319953) (LI 2020/37)
-
-Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
 
 Overseas Investment Amendment Act 2018 (2018 No 25): [section 50](../2018/25-overseas-investment-amendment-act-2018.md#LMS47386)
 
@@ -19121,8 +19956,6 @@ Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [Fisheries (Schedules 5A and 6) Order 2012](../../../secondary-legislation/pco-drafted/2012/353-fisheries-schedules-5a-and-6-order-2012.md#DLM4896356) (SR 2012/353)
 
