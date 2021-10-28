@@ -9,17 +9,17 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2021-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 26 June 1975
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -35,9 +35,22 @@ An Act to consolidate and amend the Parliamentary Commissioner (Ombudsman) Act 1
 
 (3) Except as provided in subsection (2), this Act shall come into force upon its passing.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 1(2): Part 3 of Schedule 1, and sections 13, 18, and 22 so far as they relate to that Part brought into force, on 1 April 1976, by the [Ombudsmen Act Commencement Order 1975](../../../secondary-legislation/pco-drafted/1975/260-ombudsmen-act-commencement-order-1975.md#DLM48245) (SR 1975/260).
+- Section 1(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -275,7 +288,7 @@ For the purpose of providing superannuation or retiring allowances for any Ombud
 
 (7) Nothing in this Act shall authorise an Ombudsman to investigate—
 
-- (a) any decision, recommendation, act, or omission in respect of which there is, under the provisions of any Act or regulation, a right of appeal or objection, or a right to apply for a review, available to the complainant, on the merits of the case, to any court, or to any tribunal constituted by or under any enactment, whether or not that right of appeal or objection or application has been exercised in the particular case, and whether or not any time prescribed for the exercise of that right has expired:
+- (a) any decision, recommendation, act, or omission in respect of which there is, under any legislation, a right of appeal or objection, or a right to apply for a review, available to the complainant, on the merits of the case, to any court, or to any tribunal constituted by or under any enactment, whether or not that right of appeal or objection or application has been exercised in the particular case, and whether or not any time prescribed for the exercise of that right has expired:
 
   provided that the Ombudsman may conduct an investigation (not being an investigation relating to any decision, recommendation, act, or omission to which any other paragraph of this subsection applies) notwithstanding that the complainant has or had such right if by reason of special circumstances it would be unreasonable to expect him to resort or have resorted to it:
 
@@ -297,6 +310,7 @@ For the purpose of providing superannuation or retiring allowances for any Ombud
 - Section 13(1): amended, on 7 August 2020, by [section 114(1)](../2020/40-public-service-act-2020.md#LMS359112) of the Public Service Act 2020 (2020 No 40).
 - Section 13(1): amended, on 7 August 2020, by [section 114(2)](../2020/40-public-service-act-2020.md#LMS359112) of the Public Service Act 2020 (2020 No 40).
 - Section 13(2): amended, on 7 August 2020, by [section 114(2)](../2020/40-public-service-act-2020.md#LMS359112) of the Public Service Act 2020 (2020 No 40).
+- Section 13(7)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 13(7)(b): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 13(7)(d): replaced, on 1 April 1989, by [section 39(1)](../1988/2-police-complaints-authority-act-1988.md#DLM126524) of the Independent Police Conduct Authority Act 1988 (1988 No 2).
 - Section 13(7)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -318,9 +332,24 @@ Nothing in [section 13](#DLM431123) shall permit an Ombudsman to investigate any
 
 (2) Any such rules may authorise an Ombudsman from time to time, in the public interest or in the interests of any person or public service agency or organisation, to publish reports relating generally to the exercise of his functions under this Act or under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or under the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md) or to any particular case or cases investigated by him, whether or not the matters to be dealt with in any such report have been the subject of a report to the House of Representatives under this Act.
 
-(3) All rules made under this section must be published under the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) as if they were legislative instruments, but they are not disallowable instruments for the purposes of that Act and do not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) Rules under this section—
+
+- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); but
+- (b) come into force in accordance with the rules, even if they are not yet published.
+
+(4) The Clerk of the House of Representatives must lodge the rules with the Parliamentary Counsel Office for the purpose of publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) (unless the rules are drafted by the Parliamentary Counsel Office).
 
 1962 No 10 s 12
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | It is not required to be presented to the House of Representatives because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| **Disallowance** | It is not disallowable | LA19 [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -332,7 +361,8 @@ Nothing in [section 13](#DLM431123) shall permit an Ombudsman to investigate any
 - Section 15(2): amended, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 - Section 15(2): amended, on 1 January 1987, by [section 27](../1986/114-constitution-act-1986.md#DLM94261) of the Constitution Act 1986 (1986 No 114).
 - Section 15(2): amended, on 1 July 1983, by section 2(2) of the Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
-- Section 15(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 15(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 15(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -480,7 +510,7 @@ provided that if at any time during the course of an investigation it appears to
 
 and for that purpose may administer an oath. Every such examination by the Ombudsman shall be deemed to be a judicial proceeding within the meaning of [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961 (which relates to perjury).
 
-(3) Subject to this section and to [section 20(1)](#DLM431156), a person who is bound by the provisions of an enactment (being an Act or a legislative instrument within the meaning of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) made by Order in Council) to maintain secrecy in relation to, or not to disclose, any matter may be required to supply any information to or answer any question put by an Ombudsman in relation to that matter, or to produce to an Ombudsman any document or paper or thing relating to it, even if compliance with that requirement would otherwise be in breach of the obligation of secrecy or non-disclosure.
+(3) Subject to this section and to [section 20(1)](#DLM431156), a person who is bound by the provisions of an enactment (being an Act or secondary legislation within the meaning of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) made by Order in Council) to maintain secrecy in relation to, or not to disclose, any matter may be required to supply any information to or answer any question put by an Ombudsman in relation to that matter, or to produce to an Ombudsman any document or paper or thing relating to it, even if compliance with that requirement would otherwise be in breach of the obligation of secrecy or non-disclosure.
 
 (4) Compliance with a requirement of an Ombudsman (being a requirement made pursuant to subsection (3)) is not a breach of the relevant obligation of secrecy or non-disclosure or of the enactment by which that obligation is imposed.
 
@@ -515,6 +545,7 @@ for the purpose of determining whether the information, document, paper, or thin
 - Section 19(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 19(2)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 19(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 19(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 19(4): replaced, on 1 April 1987, by [section 24(1)](../1987/8-official-information-amendment-act-1987.md#DLM101352) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 19(5A): inserted, on 17 September 1997, by [section 2](../1997/72-ombudsmen-amendment-act-1997.md#DLM412325) of the Ombudsmen Amendment Act 1997 (1997 No 72).
 - Section 19(5A): amended, on 15 December 2005, by [section 3](../2005/109-ombudsmen-amendment-act-2005.md#DLM362245) of the Ombudsmen Amendment Act 2005 (2005 No 109).
@@ -634,7 +665,7 @@ and for the purposes of any such consultation, an Ombudsman may disclose to the 
 (1) The provisions of this section shall apply in every case where, after making any investigation under this Act, an Ombudsman is of opinion that the decision, recommendation, act, or omission which was the subject matter of the investigation—
 
 - (a) appears to have been contrary to law; or
-- (b) was unreasonable, unjust, oppressive, or improperly discriminatory, or was in accordance with a rule of law or a provision of any Act, regulation, or bylaw or a practice that is or may be unreasonable, unjust, oppressive, or improperly discriminatory; or
+- (b) was unreasonable, unjust, oppressive, or improperly discriminatory, or was in accordance with a rule of law or any legislation or a practice that is or may be unreasonable, unjust, oppressive, or improperly discriminatory; or
 - (c) was based wholly or partly on a mistake of law or fact; or
 - (d) was wrong.
 
@@ -664,6 +695,7 @@ the Ombudsman shall report his opinion, and his reasons therefor, to the appropr
 
 <details><summary>Amendment history</summary>
 
+- Section 22(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 22(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 22(3): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 22(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
@@ -895,12 +927,25 @@ Except as otherwise provided in this Act, all salaries and allowances and other 
 - (a) including therein the name of any local organisation or other organisation or the description of any class of local organisations or other organisations:
 - (b) omitting from the said [Part 2](#DLM431296) or [Part 3](#DLM431685) the name of any local organisation or other organisation or the description of any class of local organisations or other organisations, whether that name or description appeared in that Part as initially enacted or was included therein by any other Act or any Order in Council.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1962 No 10 s 28
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 32(1): replaced, on 7 August 2020, by [section 115](../2020/40-public-service-act-2020.md#LMS359113) of the Public Service Act 2020 (2020 No 40).
 - Section 32(1A): inserted, on 7 August 2020, by [section 115](../2020/40-public-service-act-2020.md#LMS359113) of the Public Service Act 2020 (2020 No 40).
+- Section 32(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2161,27 +2206,31 @@ Wellington Regional Water Board
 
 *Amendment(s) incorporated in the Act(s).*
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Ombudsmen Act 1975 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Ombudsmen Act 1975 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 [Ombudsmen (Health New Zealand and Māori Health Authority) Order 2021](../../../secondary-legislation/pco-drafted/2021/187-ombudsmen-health-new-zealand-and-maori-health-authority-order-2021.md#LMS514780) (LI 2021/187)
 
 [Ombudsmen (Ministry for Ethnic Communities) Order 2021](../../../secondary-legislation/pco-drafted/2021/79-ombudsmen-ministry-for-ethnic-communities-order-2021.md#LMS474731) (LI 2021/79)
 
 [Ombudsmen (Strategic Planning Reform Board) Order 2021](../../../secondary-legislation/pco-drafted/2021/55-ombudsmen-strategic-planning-reform-board-order-2021.md#LMS464603) (LI 2021/55)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [Ombudsmen (Border Executive Board) Order 2020](../../../secondary-legislation/pco-drafted/2020/306-ombudsmen-border-executive-board-order-2020.md#LMS436120) (LI 2020/306)
 
