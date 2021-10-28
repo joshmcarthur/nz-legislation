@@ -9,17 +9,17 @@ assent: "1995-06-23"
 
 # Ministry of Agriculture and Fisheries (Restructuring) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/31/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/31/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 28 October 2021
 
 **Assent:** 23 June 1995
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Primary Industries.
 
@@ -98,10 +98,16 @@ The Ministry of Agriculture and Fisheries constituted under the Ministry of Agri
 - (h) the Ministry of Agriculture and Fisheries Amendment Act 1990:
 - (i), (j) *Amendment(s) incorporated in the Act(s)*.
 
-(2) Without limiting anything in the Acts Interpretation Act 1924, the repeal of any enactment by subsection (1) does not prejudice—
+(2) Without limiting anything in [Part 2](../2019/58-legislation-act-2019.md#DLM7298188) of the Legislation Act 2019, the repeal of any enactment by subsection (1) does not prejudice—
 
 - (a) any amendment made by that enactment to any enactment not referred to in that subsection; or
 - (b) any provision in any enactment referred to in that subsection other than a provision amending any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM366836"></a>
 
@@ -313,17 +319,30 @@ If the chief executive of the Ministry of Agriculture and Forestry or of the Min
 
 #### 20 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) obtaining any information or particulars that may be required for the effective performance of the functions and duties of any responsible Minister or chief executive under this Act:
 - (b) *\[Repealed\]*
 - (c) *\[Expired\]*
 - (d) providing for such matters as may be contemplated by or necessary for giving full effect to this Act and for its administration.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 20(b): repealed, on 1 October 1996 (with effect on 1 July 1995), by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
-- Section 20(c): expired, on 1 July 1996, by [section 20A](#DLM366866).
+- Section 20(1)(b): repealed, on 1 October 1996 (with effect on 1 July 1995), by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+- Section 20(1)(c): expired, on 1 July 1996, by [section 20A](#DLM366866).
+- Section 20(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -361,7 +380,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 (3B) Except as provided for in subsection (3A), the provisions of the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463) do not apply to the quota referred to in subsection (3).
 
-(3C) To avoid doubt, the quota referred to in subsection (3) is not quota that is included in the existing undertaking as defined in [section 189](../2004/78-maori-fisheries-act-2004.md#DLM313078) of the Maori Fisheries Act 2004.
+(3C) To avoid doubt, the quota referred to in subsection (3) is not quota that is included in the existing undertaking as defined in [section 189](../2004/78-maori-fisheries-act-2004.md#DLM2174115) of the Maori Fisheries Act 2004.
 
 (4) [Section 74](../1996/88-fisheries-act-1996.md#DLM396517) of the Fisheries Act 1996 does not prevent Te Ohu Kai Moana Trustee Limited from holding the quota referred to in subsection (3) for the purpose of this section.
 
@@ -416,33 +435,43 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 see section 2
 
+<a id="LMS255691"></a>
+
 #### 1 Title
 
 This Act is the [Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010](../2010/19-ministry-of-agriculture-and-fisheries-restructuring-amendment-act-2010.md#DLM2853302).
+
+<a id="LMS255692"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS255693"></a>
+
 #### 8 Transitional provision
 
 Any amount that is payable under section 18 of the principal Act immediately before the commencement of this Act remains payable as if that section had not been repealed.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
@@ -452,6 +481,6 @@ Maori Fisheries Act 2004 (2004 No 78): [section 214](../2004/78-maori-fisheries-
 
 Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619)
 
-Fisheries Act 1996 (1996 No 88): [sections 314(2)(v)](../1996/88-fisheries-act-1996.md#DLM399975), [316(1)](../1996/88-fisheries-act-1996.md#DLM399975)
+Fisheries Act 1996 (1996 No 88): [sections 314(2)(v)](../1996/88-fisheries-act-1996.md#DLM399971), [316(1)](../1996/88-fisheries-act-1996.md#DLM399975)
 
 Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): [section 20A](#DLM366866)
