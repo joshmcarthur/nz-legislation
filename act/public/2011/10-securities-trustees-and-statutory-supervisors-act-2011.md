@@ -9,9 +9,9 @@ assent: "2011-04-18"
 
 # Financial Markets Supervisors Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/10/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/10/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 28 October 2021
 
 **Former title:** Securities Trustees and Statutory Supervisors Act 2011
 
@@ -19,9 +19,9 @@ assent: "2011-04-18"
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -171,7 +171,7 @@ This Act comes into force on 1 October 2011.
 **supervisor** or **statutory supervisor** means,—
 
 - (a) in relation to a debt security or registered scheme, a supervisor within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013:
-- (b) in relation to a retirement village, a statutory supervisor as defined in section 5 of the Retirement Villages Act 2003
+- (b) in relation to a retirement village, a statutory supervisor as defined in [section 5](../2003/112-retirement-villages-act-2003.md#DLM220373) of the Retirement Villages Act 2003
 
 **temporary licence** has the meaning given in [section 54](#DLM3639902)
 
@@ -225,7 +225,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Part 2 heading: amended, on 1 December 2014, by section 114 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Part 2 heading: amended, on 1 December 2014, by [section 114](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561544) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -457,10 +457,10 @@ A licence must state the following information:
 
 - (a) the applicant is—
   - (i) a body corporate that is incorporated in New Zealand; or
-  - (ii) an overseas company (as defined in the Companies Act 1993) registered under that Act:
+  - (ii) an overseas company (as defined in the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)) registered under that Act:
 - (b) every director and senior manager of the applicant is of good character:
 - (c) in the case of an applicant for a licence that covers supervision of a debt security or a registered scheme, the applicant is, or will be, registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) on and from commencing to perform the functions of a supervisor:
-- (d) in the case of an applicant for a licence that covers supervision of a retirement village, the applicant complies with [section 13(a)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109510) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008.
+- (d) in the case of an applicant for a licence that covers supervision of a retirement village, the applicant complies with [section 13(1)(a)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109510) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008.
 
 (3) Before making a decision under subsection (1), the FMA must assess the following matters:
 
@@ -487,6 +487,7 @@ A licence must state the following information:
 
 - Section 16(1): replaced, on 1 December 2014, by [section 124(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561556) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 16(2)(c): replaced, on 1 December 2014, by [section 124(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561556) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 16(2)(d): editorial change made by the PCO, on 29 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 16(2)(d): amended, on 1 December 2014, by [section 124(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561556) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 16(3)(e)(i): replaced, on 1 December 2014, by [section 124(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561556) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 16(3)(i): replaced, on 1 December 2014, by [section 124(5)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561556) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -843,7 +844,7 @@ A licence must state the following information:
 (1) If the FMA rejects a licensee's action plan or amended action plan, the FMA may do either or both of the following:
 
 - (a) give a written direction to the licensee:
-- (b) vary the licensee's licence in accordance with section 30.
+- (b) vary the licensee's licence in accordance with [section 30](#DLM2651216).
 
 (2) A direction under subsection (1)(a) must specify—
 
@@ -930,7 +931,7 @@ A licence must state the following information:
 
 (2) The FMA may take 1 or more of the following steps:
 
-- (a) vary the licensee's licence in accordance with section 30:
+- (a) vary the licensee's licence in accordance with [section 30](#DLM2651216):
 - (b) give a written notice (a **removal notice**) to the licensee that applies to 1 or more supervised interests:
 - (c) by written notice (a **variation notice**) to the licensee, vary the licensee's licence so that the licence ceases to cover 1 or more supervised interests:
 - (d) by written notice (a **cancellation notice**) to the licensee, cancel the licensee's licence.
@@ -1442,9 +1443,22 @@ A cancellation notice must—
 
 (2) Before making a recommendation under subsection (1), the Minister must consult the FMA.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 53(1)(aa): inserted, on 1 December 2014, by [section 147](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5566308) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 53(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1594,7 +1608,7 @@ A cancellation notice must—
 
 (1) This section amends the [Financial Markets Authority Act 2011](5-financial-markets-authority-act-2011.md#DLM3231004).
 
-(2) [Part 1 of Schedule 1](5-financial-markets-authority-act-2011.md#DLM3232235) is amended by inserting the following item in its appropriate alphabetical order: “Securities Trustees and Statutory Supervisors Act 2011”.
+(2) [Part 1](5-financial-markets-authority-act-2011.md#DLM6330252) of Schedule 1 is amended by inserting the following item in its appropriate alphabetical order: “Securities Trustees and Statutory Supervisors Act 2011”.
 
 2011-10-01
 
@@ -1630,17 +1644,15 @@ A cancellation notice must—
 
 (1) This section amends the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371).
 
-(2) Section 116D is amended by repealing subsection (2) and substituting the following subsection:
+(2) [Section 116D](../2006/40-kiwisaver-act-2006.md#DLM3708804) is amended by repealing subsection (2) and substituting the following subsection:
 
 > (2) The trustee must hold a licence under the Securities Trustees and Statutory Supervisors Act 2011 that covers interests in the scheme.
 
-(3) Section 116E(1) is amended by inserting the following paragraph after paragraph (a):
+(3) [Section 116E(1)](../2006/40-kiwisaver-act-2006.md#DLM3708805) is amended by inserting the following paragraph after paragraph (a):
 
 > - (ab) another person has been appointed to the position who holds a licence under the Securities Trustees and Statutory Supervisors Act 2011 that covers interests in the scheme, and that person has accepted the appointment; or
 
-.
-
-(4) Section 116E is amended by repealing subsection (2) and substituting the following subsection:
+(4) [Section 116E](../2006/40-kiwisaver-act-2006.md#DLM3708805) is amended by repealing subsection (2) and substituting the following subsection:
 
 > (2) Despite anything to the contrary in the trust deed, a manager must not discharge or remove a trustee unless the manager does so—
 >
@@ -1729,19 +1741,15 @@ A cancellation notice must—
 
 > - (a) there is a significant risk that the interests of the security holders will be materially prejudiced; or
 
-.
-
 (2) [Section 49(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) is amended by inserting the following paragraph after paragraph (f):
 
 > - (fa) remove a person as manager and appoint another person as manager (with any powers that the court orders):
-
-.
 
 <a id="DLM2651309"></a>
 
 #### 71 New section 50C inserted
 
-The following section is inserted after section 50B:
+The following section is inserted after [section 50B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
 
 > #### 50C Protection for auditors
 >
@@ -1761,8 +1769,6 @@ The following section is inserted after section 50B:
 > - (f) section 50B(4).
 >
 > 1989 No 157 s 157ZH
-
-.
 
 <a id="DLM2651312"></a>
 
@@ -1824,13 +1830,9 @@ The following section is inserted after section 50B:
 
 > - (m) statutory supervisor (as defined in the Retirement Villages Act 2003) in respect of a retirement village covered by the trustee company's licence under the Securities Trustees and Statutory Supervisors Act 2011:
 
-.
-
 (3) [Section 7(2)](../1967/35-trustee-companies-act-1967.md#DLM381446) is amended by repealing paragraph (p) and substituting the following paragraph:
 
 > - (p) trustee or statutory supervisor (as defined in the Securities Trustees and Statutory Supervisors Act 2011) in respect of a security covered by the trustee company's licence under that Act:
-
-.
 
 2011-10-01
 
@@ -1935,8 +1937,6 @@ The following section is inserted after [section 19](https://github.com/joshmcar
 >
 > 1978 No 103 s 49
 
-.
-
 <a id="DLM2651333"></a>
 
 #### 84 Regulations
@@ -2026,21 +2026,25 @@ This Act is the [Financial Markets (Repeals and Amendments) Act 2013](../2013/70
 
 (2) A decision against which an appeal is lodged remains valid pending the determination of the appeal unless the court orders otherwise.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Financial Markets Supervisors Act 2011 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Financial Markets Supervisors Act 2011 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Non-bank Deposit Takers Act 2013 (2013 No 104): [section 92(2)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128)
 
