@@ -9,19 +9,19 @@ assent: "1977-12-16"
 
 # Contraception, Sterilisation, and Abortion Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/112/en/2020-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/112/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 March 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 16 December 1977
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Health.
 
 Title
 
@@ -193,15 +193,29 @@ This Act binds the Crown.
 
 #### 6 Standards for manufacture of condoms
 
-(1) No person shall manufacture for sale or sell any condom or other contraceptive device that does not comply with a standard for the time being approved for the purposes of this section by the Minister of Health by notice in the *Gazette*.
+(1) No person shall manufacture for sale or sell any condom or other contraceptive device that does not comply with a standard for the time being approved for the purposes of this section by the Minister of Health by notice.
 
 (2) Every person who manufactures for sale or sells any condom or other contraceptive device in contravention of subsection (1) commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 (3) For the purposes of this section the term **condom** includes a prophylactic sheath.
 
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 6(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 6(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 6(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -413,7 +427,7 @@ A qualified health practitioner may not, as a condition of providing abortion se
 - (a) the following services are available throughout New Zealand:
   - (i) the services specified in [section 14(1)](#DLM18175); and
   - (ii) counselling services in relation to, or in connection with, the provision of abortion services; and
-- (b) the following services are provided in accordance with the standards published by the Director-General under [section 19(1)(b)](#DLM18190):
+- (b) the following services are provided in accordance with the standards developed by the Director-General under [section 19(1)(b)](#DLM18190):
   - (i) abortion services:
   - (ii) counselling services in relation to, or in connection with, the provision of abortion services.
 
@@ -424,6 +438,7 @@ A qualified health practitioner may not, as a condition of providing abortion se
 <details><summary>Amendment history</summary>
 
 - Section 16: replaced, on 24 March 2020, by [section 8](../2020/6-abortion-legislation-act-2020.md#LMS237600) of the Abortion Legislation Act 2020 (2020 No 6).
+- Section 16(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -473,13 +488,27 @@ A qualified health practitioner may not, as a condition of providing abortion se
 - (a) collect, collate, analyse, and publish information about the provision of—
   - (i) abortion services in New Zealand; and
   - (ii) counselling services in relation to, or in connection with, the provision of abortion services; and
-- (b) develop and publish standards for the services described in paragraph (a).
+- (b) develop standards for the services described in paragraph (a).
 
 (2) However, the Director-General must not publish, under subsection (1)(a), any information in a form that could reasonably be expected to identify a woman who has been, or is being, provided with abortion services or counselling services.
+
+(3) Standards under subsection (1)(b) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 19: replaced, on 24 March 2020, by [section 8](../2020/6-abortion-legislation-act-2020.md#LMS237600) of the Abortion Legislation Act 2020 (2020 No 6).
+- Section 19(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 19(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -549,14 +578,27 @@ As soon as practicable after receiving a report under [section 17(1)](#DLM18182)
 
 #### 23 General regulation-making power
 
-The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) enabling the Director-General of Health to collect information that may be required to enable the Director-General to discharge the Director-General’s duties specified in [section 17](#DLM18182), [18](#DLM18189), [19](#DLM18190), or [21](#DLM18196):
 - (b) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 23: replaced, on 24 March 2020, by [section 8](../2020/6-abortion-legislation-act-2020.md#LMS237600) of the Abortion Legislation Act 2020 (2020 No 6).
+- Section 23(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -999,21 +1041,25 @@ In this Part,—
   - (a) the surgical abortion was performed; or
   - (b) the medicine was prescribed or administered for the purpose of inducing the abortion.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Contraception, Sterilisation, and Abortion Act 1977 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Contraception, Sterilisation, and Abortion Act 1977 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Abortion Legislation Act 2020 (2020 No 6): [Part 1](../2020/6-abortion-legislation-act-2020.md#LMS237602)
 
