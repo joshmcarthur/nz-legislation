@@ -9,9 +9,9 @@ assent: "1996-06-24"
 
 # New Zealand Institute of Chartered Accountants Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/39/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/39/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 28 October 2021
 
 **Former title:** Institute of Chartered Accountants of New Zealand Act 1996
 
@@ -19,9 +19,9 @@ assent: "1996-06-24"
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -55,10 +55,23 @@ An Act to—
 
 (3) Subsections (3) and (4) of [section 21](#DLM391424) shall come into force on a date to be appointed by the Governor-General by Order in Council.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 1(3): section 21(3) and (4) brought into force, on 5 April 2002, by the [Institute of Chartered Accountants of New Zealand Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/51-institute-of-chartered-accountants-of-new-zealand-act-commencement-order-2002.md#DLM114745) (SR 2002/51).
+- Section 1(3): section 21(3) and (4) brought into force, on 5 April 2002, by [clause 2](../../../secondary-legislation/pco-drafted/2002/51-institute-of-chartered-accountants-of-new-zealand-act-commencement-order-2002.md#DLM114750) of the Institute of Chartered Accountants of New Zealand Act Commencement Order 2002 (SR 2002/51).
 - Section 1(1): amended, on 7 July 2010, by [section 5(2)](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043106) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 1(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -100,7 +113,7 @@ In this Act, unless the context otherwise requires,—
 
 **Society** means the New Zealand Society of Accountants constituted under the New Zealand Society of Accountants Act 1958
 
-**specified association** means the association of accountants that is declared to be the specified association under [section 8A](#DLM391407).
+**specified association** means the association of accountants that is declared to be the specified association under [section 8A](#DLM6318031).
 
 <details><summary>Amendment history</summary>
 
@@ -236,6 +249,7 @@ The functions of the Institute are—
 
 - (a) a Council of the Institute and the powers of the Council; and
 - (b) the admission of members of the Institute and the cessation of membership; and
+- (ba) the entitlement of members to use the designation chartered accountant; and
 - (c) the summoning and holding of general meetings of the Institute, and the method of voting at those meetings; and
 - (d) *\[Repealed\]*
 - (e) an Executive Board of the Institute; and
@@ -254,12 +268,26 @@ The functions of the Institute are—
 
 (4) The Executive Board must, no later than 14 days after the passing of any amendment to the rules or replacing the rules, deliver to the Registrar for registration a copy of the amendment or the new rules.
 
+(5) Rules under this section (except for rules under subsection (1)(c), (e), or (jb)) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 6(1)(ba): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 6(1)(d): repealed, on 25 November 2014, by [section 8(1)](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188620) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 - Section 6(1)(ja): inserted, on 1 July 2015, by [section 8(2)](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188620) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 - Section 6(1)(jb): inserted, on 1 July 2015, by [section 8(2)](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188620) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 - Section 6(4): amended, on 25 November 2014, by [section 8(3)](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188620) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+- Section 6(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -279,6 +307,18 @@ The functions of the Institute are—
 
 (6) The code of ethics prescribed by the Council and that is in force immediately before the commencement of this subsection continues in force and may be amended, revoked, or replaced by the Executive Board under subsection (4).
 
+(7) The code of ethics is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 7(2): amended, on 25 November 2014, by [section 9(1)](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188621) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
@@ -286,6 +326,7 @@ The functions of the Institute are—
 - Section 7(4): amended, on 25 November 2014, by [section 9(1)](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188621) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 - Section 7(5): amended, on 25 November 2014, by [section 9(1)](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188621) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 - Section 7(6): inserted, on 25 November 2014, by [section 9(3)](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188621) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+- Section 7(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -314,18 +355,13 @@ The functions of the Institute are—
 
 #### 8 Application of Part 3 of Legislation Act 2012 to certain rules and code of ethics
 
-The following are disallowable instruments, but not legislative instruments, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md):
-
-- (a) the rules that relate to the matters referred to in [sections 5(d)](#DLM391404), [6(1)(a), (b), and (f) to (jb)](#DLM391405), and [19](#DLM391422):
-- (b) rules that relate to the entitlement of members to use the designation chartered accountant:
-- (c) the code of ethics required by section 7.
-
 <details><summary>Amendment history</summary>
 
-- Section 8: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 8(a): amended, on 1 July 2015, by [section 11](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188624) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+- Section 8: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 ### Provisions concerning specified association
 
@@ -345,9 +381,22 @@ The following are disallowable instruments, but not legislative instruments, for
 
 (3) In this section, **association of accountants** includes any association or other professional body of accountants (whether constituted or established overseas or in New Zealand).
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 8A: inserted, on 25 November 2014, by [section 12](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188625) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+- Section 8A(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -558,7 +607,25 @@ in relation to the holding of any office (including the office of auditor), the 
 
 #### 20 Fees payable to Registrar
 
-The Governor-General may from time to time, by Order in Council, make regulations prescribing fees payable to the Registrar for registration of documents under this Act.
+(1) The Governor-General may from time to time, by Order in Council, make regulations prescribing fees payable to the Registrar for registration of documents under this Act.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 20(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM391424"></a>
 
@@ -855,25 +922,27 @@ The appointment of an agent may be made only with the consent of the agent and, 
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the New Zealand Institute of Chartered Accountants Act 1996 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the New Zealand Institute of Chartered Accountants Act 1996 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [New Zealand Institute of Chartered Accountants Amendment Act 2014](../2014/65-new-zealand-institute-of-chartered-accountants-amendment-act-2014.md#DLM6188602) (2014 No 65)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
