@@ -9,13 +9,13 @@ assent: "1908-08-04"
 
 # Life Insurance Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/105-life-insurance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/105-life-insurance-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/105-life-insurance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/105/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/105-life-insurance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/105-life-insurance-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/105-life-insurance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/105/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 4 August 1908
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -1411,10 +1411,23 @@ It shall be lawful for any company to issue, on the life of a minor of any age, 
 
 (2) Nothing in subsection (1) limits [section 41A](#DLM170301) and interest under that section may be paid in addition to the amounts required to be aggregated for the purposes of subsection (1) of this section and irrespective of the limit imposed by that subsection.
 
+(3) An order under subsection (1)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 67B: inserted, on 1 April 1986, by [section 9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) of the Insurance Law Reform Act 1985 (1985 No 117).
 - Section 67B(1)(a): amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 7](../2016/51-interest-on-money-claims-act-2016.md#DLM6943382)) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 67B(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2094,7 +2107,7 @@ The within policy has become vested in A B, of  \_\_\_\_ , by virtue of \[*here 
 
 #### 1 Short Title
 
-(1) This Act may be cited as the Life Insurance Amendment Act 1920, and shall be read together with and deemed part of the Life Insurance Act 1908 (hereinafter referred to as the principal Act).
+(1) This Act may be cited as the [Life Insurance Amendment Act 1920](../1920/84-life-insurance-amendment-act-1920.md#DLM193405), and shall be read together with and deemed part of the Life Insurance Act 1908 (hereinafter referred to as the principal Act).
 
 (2) This Act shall come into force on 1 April 1921.
 
@@ -2190,7 +2203,15 @@ The Minister shall be entitled and is hereby empowered to require such additiona
 
 #### 13 Governor-General may make regulations
 
-The Governor-General may, by Order in Council, make any regulations which he or she may deem necessary for the purpose of carrying this Part into effect and of enforcing the provisions of this Part.
+(1) The Governor-General may, by Order in Council, make any regulations which he or she may deem necessary for the purpose of carrying this Part into effect and of enforcing the provisions of this Part.
+
+(2) Regulations under this section are secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+<details><summary>Amendment history</summary>
+
+- Section 13(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS3367"></a>
 
@@ -2216,7 +2237,7 @@ Every person who signs or deposits any statement or prepares any balance sheet r
 
 #### 1 Short Title
 
-This Act may be cited as the Life Insurance Amendment Act 1925, and shall be read together with and deemed part of the Life Insurance Act 1908 (hereinafter referred to as the “principal Act”).
+This Act may be cited as the [Life Insurance Amendment Act 1925](../1925/25-life-insurance-amendment-act-1925.md#DLM199994), and shall be read together with and deemed part of the Life Insurance Act 1908 (hereinafter referred to as the “principal Act”).
 
 <a id="LMS3372"></a>
 
@@ -2255,29 +2276,31 @@ if the premiums actually paid on such policy do not exceed the sum of $9,000, or
 
 #### 1 Short Title
 
-This Act may be cited as the Life Insurance Amendment Act 1970, and shall be read together with and deemed part of the Life Insurance Act 1908.
+This Act may be cited as the [Life Insurance Amendment Act 1970](../1970/77-life-insurance-amendment-act-1970.md#DLM395716), and shall be read together with and deemed part of the Life Insurance Act 1908.
 
 <a id="LMS3375"></a>
 
 #### 2 Industrial insurance policies to contain approved provisions
 
-(1) *Amendment(s) incorporated in the [Act(s)](../1970/77-life-insurance-amendment-act-1970.md#DLM395722).*
+(1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Notwithstanding the provisions of subsection (1), every policy of industrial insurance which contains only such provisions and conditions as have been approved under section 9 of the Life Insurance Amendment Act 1920 before the passing of this Act may continue to be used and issued.
 
 (3) Nothing in this section shall affect the validity of any policy of industrial insurance issued before the passing of this Act.
 
-**Reprint notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is a reprint of the Life Insurance Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Life Insurance Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this reprint
+### 2 About this consolidation
 
-This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-### 3 Amendments incorporated in this reprint
+### 3 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
