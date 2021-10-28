@@ -9,17 +9,17 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 18 September 2003
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -62,12 +62,25 @@ This Act is the Gambling Act 2003.
 
 (3) The rest of this Act comes into force on a date to be appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made appointing different dates for different provisions.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(1)(n): repealed, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 2(3): sections 16 and 376(3), and section 4(1), so far as it relates to those sections, brought into force, on 15 January 2004, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) of the Gambling Act Commencement Order 2003 (SR 2003/384).
 - Section 2(3): sections 220–223, 224(1)(o), 224(2), 225–234, and 235(5), and section 4(1), so far as it relates to those sections, brought into force, on 1 March 2004, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) of the Gambling Act Commencement Order 2003 (SR 2003/384).
 - Section 2(3): the rest of the Act, except for section 374 so far as it relates to the items in Schedule 9 relating to the Tax Administration Act 1994, brought into force, on 1 July 2004, by [clause 2(3)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) of the Gambling Act Commencement Order 2003 (SR 2003/384).
+- Section 2(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -871,10 +884,23 @@ No compensation is payable by the Crown to any person for any loss or damage ari
 
 (4) The Governor-General may, by Order in Council, restrict the application of this section, if satisfied that an order is necessary to enable New Zealand to comply with its international obligations relating to trade in services that are or will become binding on New Zealand.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 16(2)(e): amended, on 3 March 2015, by [section 9](../2015/3-gambling-amendment-act-2015.md#DLM1170648) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 16(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 16(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -896,9 +922,22 @@ No compensation is payable by the Crown to any person for any loss or damage ari
 
 (4) In this section, **property or services** includes an entitlement to property or services.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 17: replaced, on 3 March 2015, by [section 10](../2015/3-gambling-amendment-act-2015.md#DLM1170649) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 17(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -991,17 +1030,28 @@ A sales promotion scheme is authorised by this Act.
 
 #### 21 Secretary may categorise gambling
 
-(1) The Secretary may, by notice in the *Gazette*, categorise any game, or category or class of game, or form of gambling, as being included in or excluded from a class of gambling if the Secretary considers that—
+(1) The Secretary may, by notice, categorise any game, or category or class of game, or form of gambling, as being included in or excluded from a class of gambling if the Secretary considers that—
 
 - (a) the categorisation contributes to achieving the purpose of this Act; and
 - (b) the level of risk associated with the game, or category or class of game, or form of gambling justifies the categorisation.
 
-(2) A notice given under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 21(1): replaced, on 3 March 2015, by [section 12](../2015/3-gambling-amendment-act-2015.md#DLM1170654) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 21(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 21(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 21(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2826,7 +2876,7 @@ A class 4 venue licence is not transferable.
 (1) The holder of a class 4 operator’s licence must connect the following gambling equipment to an electronic monitoring system specified by the Secretary in a notice to the holder:
 
 - (a) all gaming machines under the holder’s control; and
-- (b) any other gambling equipment, or classes of gambling equipment, specified by the Secretary by notice in the *Gazette*.
+- (b) any other gambling equipment, or classes of gambling equipment, specified by the Secretary by notice.
 
 (2) The holder of a class 4 operator’s licence—
 
@@ -2842,14 +2892,25 @@ A class 4 venue licence is not transferable.
 
 (5) The holder of a class 4 operator’s licence must not operate gaming machines after the date or dates notified to the holder by the Secretary unless the machines are connected to an electronic monitoring system specified by the Secretary.
 
-(6) A notice under subsection (1)(b) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(6) A notice under subsection (1)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 86(1): replaced, on 3 March 2015, by [section 50(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170681) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 86(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 86(3)(a): replaced, on 3 March 2015, by [section 50(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170681) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 86(4): repealed, on 3 March 2015, by [section 50(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170681) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 86(6): inserted, on 3 March 2015, by [section 50(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170681) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 86(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3690,7 +3751,19 @@ A corporate society that mainly or wholly distributes net proceeds to the commun
 - (c) in respect of specified gambling equipment or classes of gambling equipment; or
 - (d) in respect of specified games or classes of games.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (3) *\[Repealed\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -3707,6 +3780,7 @@ A corporate society that mainly or wholly distributes net proceeds to the commun
 - Section 114(1)(m): inserted, on 21 October 2015, by [section 23(1)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117649) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 114(1)(n): inserted, on 21 October 2015, by [section 23(1)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117649) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 114(1)(o): inserted, on 21 October 2015, by [section 23(1)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117649) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
+- Section 114(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 114(3): repealed, on 21 October 2015, by [section 23(2)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117649) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 
 </details>
@@ -3749,7 +3823,7 @@ A corporate society that mainly or wholly distributes net proceeds to the commun
 
 #### 116 Secretary may limit or exclude operating costs of corporate society
 
-(1) The Secretary may, by notice in the *Gazette*,—
+(1) The Secretary may, by notice,—
 
 - (a) set limits on, or exclude, the operating costs that may be incurred by a corporate society that conducts class 4 gambling:
 - (b) set the rates of depreciation for gambling assets acquired by a corporate society in respect of class 4 gambling.
@@ -3764,7 +3838,7 @@ A corporate society that mainly or wholly distributes net proceeds to the commun
 
 (4) A contract or other arrangement or obligation entered into by a corporate society, whether before or after the enactment of this Act, that does not comply with limits set under subsection (1) is an illegal contract for the purposes of [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017.
 
-(5) A notice given under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (6) In this section, **operating costs**—
 
@@ -3773,10 +3847,22 @@ A corporate society that mainly or wholly distributes net proceeds to the commun
   - (ii) costs associated with repairing and maintaining gambling equipment; but
 - (b) does not include any payment made to a venue operator.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 116: replaced, on 3 October 2016, by [section 25](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117651) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
+- Section 116(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 116(4): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 116(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3936,7 +4022,15 @@ A casino may be operated only by a person who holds a casino operator’s licenc
 
 #### 123 Directions as to operating casinos
 
-Directions given by the Authority under section 70 of the Casino Control Act 1990 become, and must be treated as if they were, minimum operating standards specified under [section 141](#DLM209314).
+(1) Directions given by the Authority under section 70 of the Casino Control Act 1990 become, and must be treated as if they were, minimum operating standards specified under [section 141](#DLM209314).
+
+(2) However, despite [section 141(3)](#DLM209314), directions to which this section applies are not secondary legislation.
+
+<details><summary>Amendment history</summary>
+
+- Section 123(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM208693"></a>
 
@@ -4257,6 +4351,24 @@ Before deciding whether to renew a casino venue licence, the Gambling Commission
 - (e) on the Secretary’s own initiative.
 
 (2) Minimum operating standards must relate to any matter concerning the day-to-day operation of a casino, including (but not limited to) some or all of the matters specified in [Schedule 2](#DLM210740).
+
+(3) Minimum operating standards, and any variation or revocation of those standards, are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published. However, the maker must comply with [section 142](#DLM209315) | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 141(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM209315"></a>
 
@@ -4865,11 +4977,24 @@ If the holder of a certificate of approval is employed in a casino or engaged by
 
 (4) Regulations made under subsection (3) must not override subsection (1) but may impose restrictions that are additional to the restrictions in that subsection.
 
+(5) Regulations under subsection (3) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1990 No 62 s 61
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 172(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 172(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4933,11 +5058,24 @@ Despite the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of
 
 (6) The holder of a casino operator’s licence who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
+(7) An exemption under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named employees.
+
 1990 No 62 s 71
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 176(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 176(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5836,7 +5974,7 @@ A licensed promoter’s trust account must be audited by a qualified auditor (wi
 
 #### 219 Regulations relating to licensed promoters
 
-The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing the content of a licensed promoter’s agreement:
 - (b) providing for the manner and timing of the audit of a licensed promoter’s trust account:
@@ -5846,7 +5984,25 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (f) providing for the supervision of class 3 gambling activities promoted by licensed promoters by the Police and gambling inspectors:
 - (g) providing for any other matters that are contemplated by, or necessary for, giving full effect to this subpart and its due administration.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1977 No 84 s 66
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 219(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM209709"></a>
 
@@ -6316,7 +6472,7 @@ The functions of the Lotteries Commission are—
 
 (2) The rules must be approved by the Minister before being made.
 
-(3) Any rules made under this section take effect on and from the date of their notification in the *Gazette*, or any later date that is specified in the rules.
+(3) *\[Repealed\]*
 
 (4) Rules made under this section may authorise designs or specifications or other matters of detail to be determined by the Lotteries Commission, and may not be challenged on the ground that they leave such matters to the discretion of the Commission.
 
@@ -6327,13 +6483,27 @@ The functions of the Lotteries Commission are—
 - (a) minimising the risk of players or participants in New Zealand lotteries becoming problem gamblers; and
 - (b) minimising the risk of under-age gambling.
 
-(7) Rules made under this section are a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(7) Rules under this section—
+
+- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) take effect on the day after the date of their publication under that Act, or on any later date that is specified in the rules.
 
 1977 No 84 s 90
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 243(7): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 243(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 243(7): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6341,18 +6511,33 @@ The functions of the Lotteries Commission are—
 
 #### 244 Minister may require Lotteries Commission products to comply with regulations and minimum standards
 
-(1) The Minister may, by notice to the Lotteries Commission,—
+(1) The Minister may, by notice,—
 
 - (a) require that any New Zealand lottery or class of New Zealand lotteries must comply with the requirements of any regulations or minimum standards made under [section 313](#DLM210250) or [section 327](#DLM210273); and
-- (b) accordingly, require the Commission to vary or revoke any relevant rule made under [section 243](#DLM209744), or make a new rule under that section, to ensure compliance.
+- (b) accordingly, require the Lotteries Commission to vary or revoke any relevant rule made under [section 243](#DLM209744), or make a new rule under that section, to ensure compliance.
 
-(2) The Minister must cause a copy of the notice to be published in the *Gazette*.
+(2) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(3) A notice given under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) A copy of the notice must be provided to the Lotteries Commission as soon as practicable after publication.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • give it to the Lotteries Commission |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 244(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 244(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 244(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 244(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 244(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6414,7 +6599,25 @@ The Lotteries Commission may, from time to time, determine additional prizes to 
 
 (2) Subsection (1) is subject to any rules made under [section 243](#DLM209744) and any provisions specified by the Minister under [section 244(1)(a)](#DLM209745).
 
+(3) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1977 No 84 s 95
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 248(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM209753"></a>
 
@@ -6921,7 +7124,7 @@ In addition to the powers specifically provided in this Act, the Board has all t
 
 #### 280 Distribution committees
 
-(1) For the purposes of this subpart, the Minister may, by notice in the *Gazette*, establish such number of distribution committees as he or she thinks fit.
+(1) For the purposes of this subpart, the Minister may, by notice, establish such number of distribution committees as he or she thinks fit.
 
 (2) A distribution committee consists of the number of persons that the Minister thinks fit, being not less than 3 nor more than 5 persons.
 
@@ -6933,13 +7136,24 @@ In addition to the powers specifically provided in this Act, the Board has all t
 
 (6) [Part 2](#DLM211287) of Schedule 5 applies in relation to the members and proceedings of distribution committees.
 
-(7) A notice given under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(7) A notice under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1977 No 84 s 116K
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 280(7): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 280(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 280(7): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7290,7 +7504,7 @@ Despite [sections 277](#DLM209796), [278](#DLM209798), [376](#DLM210737), and [3
 
 - (a) an instant game that is a New Zealand lottery:
 - (b) a New Zealand lottery that is highly repetitive or frequently drawn:
-- (c) any other similar game run by the Lotteries Commission and that is declared by the Minister, by notice in the *Gazette*, to be subject to this section.
+- (c) any other similar game run by the Lotteries Commission and that is declared by the Minister, by notice, to be subject to this section.
 
 (2) Every person commits an offence who purchases, or attempts to purchase, a ticket in a game listed in subsection (1) on behalf of a person under 18 years.
 
@@ -7308,16 +7522,27 @@ Despite [sections 277](#DLM209796), [278](#DLM209798), [376](#DLM210737), and [3
 - (a) against subsection (1) is liable on conviction to a fine not exceeding $500:
 - (b) against subsection (2) or subsection (3) is liable on conviction to a fine not exceeding $1,000.
 
-(7) A notice given under subsection (1)(c) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(7) A notice under subsection (1)(c) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1977 No 84 s 116ZE
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 301(1)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 301(5): amended, on 3 March 2015, by [section 95](../2015/3-gambling-amendment-act-2015.md#DLM1170733) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 301(6)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 301(6)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 301(7): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 301(7): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7671,6 +7896,18 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
 - (c) to specified gambling equipment or classes of gambling equipment:
 - (d) to any particular games, or classes of games, or categories, classes, or forms of gambling.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 313(1)(ba): inserted, on 3 March 2015, by [section 104(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170745) of the Gambling Amendment Act 2015 (2015 No 3).
@@ -7682,6 +7919,7 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
 - Section 313(1)(ha): inserted, on 3 March 2015, by [section 104(7)](../2015/3-gambling-amendment-act-2015.md#DLM1170745) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 313(1)(i)(iia): inserted, on 3 March 2015, by [section 104(8)](../2015/3-gambling-amendment-act-2015.md#DLM1170745) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 313(2)(d): replaced, on 3 March 2015, by [section 104(9)](../2015/3-gambling-amendment-act-2015.md#DLM1170745) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 313(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7707,9 +7945,22 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
 - (b) to specified venues or classes of venue:
 - (c) to specified gaming machines or classes of gaming machine.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 314(1)(ga): inserted, on 14 September 2013, by [section 13](../2013/71-gambling-gambling-harm-reduction-amendment-act-2013.md#DLM5282214) of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).
+- Section 314(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7723,7 +7974,25 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
 
 (3) Every person who enters, or remains in, the gambling area of a class 4 venue or casino venue in breach of any regulations made under this section must be treated as having committed an offence against [section 4](../1980/65-trespass-act-1980.md#DLM36944) of the Trespass Act 1980 and is liable accordingly.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1990 No 62 s 68
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 315(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM210253"></a>
 
@@ -7744,10 +8013,23 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
 - (c) prescribe the persons (including the qualifications of those persons) who are authorised to perform specific functions in relation to identifying and excluding problem gamblers:
 - (d) set out the rights, including the rights of appeal against specified decisions, of a person who is subject to the procedure.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 316(1)(a): replaced, on 3 March 2015, by [section 105(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170746) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 316(2): amended, on 3 March 2015, by [section 105(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170746) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 316(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7831,12 +8113,28 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
 - (f) the value of items W1 and W2 in the formula in [section 320](#DLM210258):
 - (g) any other matters necessary or desirable to calculate, administer, collect, and enforce the levy.
 
+(4) Regulations under this section—
+
+- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
 (4) *\[Repealed\]*
 
 (5) *\[Repealed\]*
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 319(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 319(4): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 319(5): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
@@ -7846,17 +8144,13 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
 
 #### 319A Problem gambling levy regulations are confirmable instrument
 
-The explanatory note of regulations made under [section 319(1)](#DLM210257) must indicate that—
-
-- (a) they are a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 319A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 319A: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM210258"></a>
 
@@ -8053,13 +8347,27 @@ The department responsible for the integrated problem gambling strategy must rep
 
 (3) Minimum standards may incorporate, by reference, all or part of a principle, statement, standard, specification, or requirement that is published by, or on behalf of, any body or person in any country.
 
-(4) If a principle, statement, standard, specification, or requirement that is incorporated by reference into a minimum standard is amended, the amendment does not become part of the minimum standard until it is notified, by the Secretary, in the *Gazette*.
+(4) If a principle, statement, standard, specification, or requirement that is incorporated by reference into a minimum standard is amended, the amendment does not become part of the minimum standard until it is notified by the Secretary.
 
-(5) Minimum standards prescribed by the Secretary under this section are a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) minimum standards prescribed under this section:
+- (b) a notice under subsection (4).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must comply with [section 328](#DLM210274) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 327(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 327(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 327(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8071,10 +8379,17 @@ The department responsible for the integrated problem gambling strategy must rep
 
 - (a) stating that a minimum standard has been prescribed, amended, or revoked; and
 - (b) stating the particular gambling equipment or class of gambling equipment to which the standard, amendment, or revocation applies; and
-- (c) stating the date on which the standard, amendment, or revocation takes effect, which must be a date after the date on which the notice published in the *Gazette* takes effect; and
-- (d) indicating how copies of the minimum standard, amendment (including any material incorporated by reference), or revocation may be obtained from the Secretary.
+- (c) stating the date on which the standard, amendment, or revocation takes effect; and
+- (d) indicating how copies of the minimum standard, amendment (including any material incorporated by reference), or revocation may be obtained.
 
 (2) If no minimum standard exists in respect of a particular item of gambling equipment, a person may apply to the Secretary for a minimum standard to be prescribed.
+
+<details><summary>Amendment history</summary>
+
+- Section 328(1)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 328(1)(d): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Transitional provision
 
@@ -8085,6 +8400,24 @@ The department responsible for the integrated problem gambling strategy must rep
 (1) Gambling equipment that was authorised for use and operating immediately before the commencement of this section must be treated as having complied with all the relevant minimum standards prescribed under [section 327](#DLM210273) until the close of a date prescribed for the purpose by the Governor-General by Order in Council.
 
 (2) For the purposes of subsection (1), 1 or more Orders in Council may be made appointing different dates for different purposes.
+
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 329(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM210277"></a>
 
@@ -8676,7 +9009,7 @@ To avoid doubt, this Part does not prevent the Secretary from exercising his or 
 
 #### 360 Regulations relating to infringement offences
 
-The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing infringement offences for the breach of any regulations or game rules made under this Act:
 - (b) setting the infringement fee for infringement offences specified by or prescribed under this Act, which,—
@@ -8684,11 +9017,24 @@ The Governor-General may, by Order in Council, make regulations for all or any o
   - (ii) in the case of an individual, may not exceed $2,500:
 - (c) prescribing the forms that must be used for issuing an infringement notice.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 360(b): amended, on 15 December 2005, by [section 10](../2005/104-gambling-amendment-act-no-2-2005.md#DLM361759) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
-- Section 360(b)(i): amended, on 3 March 2015, by [section 117(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170758) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 360(b)(ii): amended, on 3 March 2015, by [section 117(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170758) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 360(1)(b): amended, on 15 December 2005, by [section 10](../2005/104-gambling-amendment-act-no-2-2005.md#DLM361759) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 360(1)(b)(i): amended, on 3 March 2015, by [section 117(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170758) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 360(1)(b)(ii): amended, on 3 March 2015, by [section 117(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170758) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 360(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8833,13 +9179,9 @@ The Secretary may issue standard forms for the purposes of this Act and must mak
 - (a) for playing or participating in particular games or classes of games, or categories, classes, or forms of gambling; and
 - (b) for the systems, processes, information, and documentation associated with particular games or classes of games, or categories, classes, or forms of gambling.
 
-(2) The Secretary must publish a notice in the *Gazette* containing the following information, as soon as reasonably practicable after making, amending, or revoking game rules under subsection (1):
+(2) *\[Repealed\]*
 
-- (a) a statement that game rules have been made, amended, or revoked:
-- (b) the date on which the game rule, amendment, or revocation takes effect:
-- (c) a statement that a copy of the game rules, amendment, or revocation may be obtained from the Secretary, and how it may be obtained.
-
-(3) A rule, amendment, or revocation made under subsection (1) does not take effect before the notice in the *Gazette* about that rule, amendment, or revocation, required by subsection (2), takes effect.
+(3) *\[Repealed\]*
 
 (4) The Secretary may require the holder of a class 4 operator’s licence or a casino operator’s licence to display game rules prominently at a place used for gambling or on or near to gambling equipment.
 
@@ -8847,12 +9189,27 @@ The Secretary may issue standard forms for the purposes of this Act and must mak
 
 (6) An application under subsection (5) must include a full description of the gambling activity.
 
-(7) A rule, amendment, or revocation made under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(7) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) game rules:
+- (b) any amendment to, or revocation of, game rules.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must notify it in the *Gazette* with the date on which it takes effect and a statement that a copy of it may be obtained from the Secretary, and how it may be obtained | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 367(1): replaced, on 3 March 2015, by [section 120](../2015/3-gambling-amendment-act-2015.md#DLM1170760) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 367(7): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 367(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 367(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 367(7): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8860,17 +9217,30 @@ The Secretary may issue standard forms for the purposes of this Act and must mak
 
 #### 368 Regulations relating to forms of gambling and gambling equipment
 
-The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) declaring any act, behaviour, or transaction, or type of act, behaviour, or transaction not to be gambling for the purposes of this Act:
 - (b) declaring any machine, device, or thing, or type of machine, device, or thing to be or not to be gambling equipment for the purposes of this Act:
 - (c) declaring any device, or type of device, to be or not to be a gaming machine for the purposes of this Act:
 - (d) declaring a form of gambling to be or not to be a New Zealand lottery.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 368(a): amended, on 3 March 2015, by [section 121(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170761) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 368(b): amended, on 3 March 2015, by [section 121(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170761) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 368(1)(a): amended, on 3 March 2015, by [section 121(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170761) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 368(1)(b): amended, on 3 March 2015, by [section 121(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170761) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 368(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8878,16 +9248,29 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 #### 369 Regulations relating to forms
 
-The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing forms for the purposes of this Act and prescribing the information to be provided by applicants:
 - (b) prescribing procedures for the service and publication of documents:
 - (c) prescribing the form of a certificate of approval:
 - (d) prescribing the form of a warrant of appointment of a gambling inspector under [section 331](#DLM210279).
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 369(d): amended, on 1 October 2012, by [section 254(12)](../2012/24-search-and-surveillance-act-2012.md#DLM2136991) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 369(1)(d): amended, on 1 October 2012, by [section 254(12)](../2012/24-search-and-surveillance-act-2012.md#DLM2136991) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 369(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8919,20 +9302,51 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (e) the circumstances in which penalty for default in payment is payable or the payment of the whole or a part of those fees or charges may be remitted or waived:
 - (f) the manner in which the fees or charges are to be paid.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 370(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM6401032"></a>
 
 #### 370A Regulations relating to offences
 
-The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing offences in respect of the contravention of any regulation or game rule made under this Act:
 - (b) prescribing the penalty for each offence under paragraph (a), which,—
   - (i) in the case of a licence holder, must not exceed $10,000:
   - (ii) in the case of an individual, must not exceed $5,000.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 370A: inserted, on 3 March 2015, by [section 122](../2015/3-gambling-amendment-act-2015.md#DLM1170762) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 370A(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8967,6 +9381,18 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (c) to particular gambling equipment or classes of gambling equipment:
 - (d) to particular games or classes of games, or categories, classes, or forms of gambling.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 371(1)(d): amended, on 3 March 2015, by [section 123(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170764) of the Gambling Amendment Act 2015 (2015 No 3).
@@ -8976,6 +9402,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - Section 371(1)(dd): inserted, on 21 October 2015, by [section 30](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117658) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 371(1)(de): inserted, on 21 October 2015, by [section 30](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117658) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 371(2)(d): amended, on 3 March 2015, by [section 123(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170764) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 371(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10460,21 +10887,25 @@ A notice under section 116(1)(b) of the principal Act, as enacted by section 71 
 
 The net proceeds of a corporate society in any financial year that commenced before the commencement of this Act must be determined as if section 5(10) had not been enacted.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Gambling Act 2003 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Gambling Act 2003 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
@@ -10513,8 +10944,6 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [se
 Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977)
 
 Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 254](../2012/24-search-and-surveillance-act-2012.md#DLM2136991)
 
