@@ -9,17 +9,17 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2021-07-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 July 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 31 July 2020
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Education.
 
@@ -45,6 +45,24 @@ This Act is the Education and Training Act 2020.
 (3) [Sections 71 to 75](#LMS258123) and [127(1)(d)](#LMS274508) and [Schedule 20](#LMS176159) come into force on 1 January 2021.
 
 (4) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS171315"></a>
 
@@ -145,11 +163,17 @@ The purpose of this Act is to establish and regulate an education system that—
 
 (8) A minor change under subsection (7) is limited to a technical, short, or uncontroversial amendment that does not change or extend the policy of the statement.
 
-(9) A statement issued under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(9) *\[Repealed\]*
 
 (10) Except as provided in subsection (3)(a), the objectives set out in subsection (4) do not limit or affect the way in which any person is required to exercise a power or perform a function under [Part 2](#LMS171362) or [3](#LMS171878).
 
 1989 No 80 s 1A
+
+<details><summary>Amendment history</summary>
+
+- Section 5(9): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS274511"></a>
 
@@ -166,7 +190,13 @@ The purpose of this Act is to establish and regulate an education system that—
 
 (4) The statement must be issued to each agency specified in the statement and published in the *Gazette*.
 
-(5) A statement issued under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 6(5): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS202208"></a>
 
@@ -353,14 +383,14 @@ The purpose of this Act is to establish and regulate an education system that—
 
 - (a) a New Zealand citizen; or
 - (b) the holder of a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300); or
-- (c) a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not international students
+- (c) a person of a class or description of persons required by the Minister, by notice, to be treated as if they are not international students (*see* subsection (11))
 
 **domestic tertiary student** means an individual—
 
 - (a) who is—
   - (i) a New Zealand citizen; or
   - (ii) the holder of a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) who satisfies the criteria (if any) prescribed by regulations made under subsection (2); or
-  - (iii) a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not international students; and
+  - (iii) a person of a class or description of persons required by the Minister, by notice, to be treated as if they are not international students (*see* subsection (11)); and
 - (b) who is a tertiary student enrolled at an institution or a registered establishment
 
 **DRS** means the student contract dispute resolution scheme established under [section 536](#LMS267818)
@@ -835,7 +865,7 @@ The purpose of this Act is to establish and regulate an education system that—
 - (b) a workforce development council:
 - (c) an individual or body that—
   - (i) provides tertiary education-related services; and
-  - (ii) is identified as a tertiary education organisation by the Minister by notice in the *Gazette*
+  - (ii) is identified as a tertiary education organisation by the Minister by notice (*see* subsections (11) and (12))
 
 **tertiary education provider** means any of the following:
 
@@ -897,11 +927,7 @@ The purpose of this Act is to establish and regulate an education system that—
 
 (2) The Governor-General may, by Order in Council, make regulations prescribing criteria that the holder of a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) must satisfy in order to fulfil the requirements of paragraph (a)(ii) of the definition of domestic tertiary student in subsection (1).
 
-(3) The explanatory note of regulations made under subsection (2) must indicate that—
-
-- (a) they are a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)of the Legislation Act 2012.
+(3) Regulations under subsection (2) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
 
 (4) Despite the definition of immediate caregiver in subsection (1), a student does not have an immediate caregiver if the student—
 
@@ -1002,17 +1028,46 @@ The purpose of this Act is to establish and regulate an education system that—
 - (b) omitting the name of a State school from it; or
 - (c) substituting for the name of a State school any different name.
 
+(11) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) a notice under paragraph (c) of the definition of domestic student in subsection (1):
+- (b) a notice under paragraph (a)(iii) of the definition of domestic tertiary student in subsection (1):
+- (c) a notice under paragraph (c)(ii) of the definition of tertiary education organisation in subsection (1), unless it applies only to 1 or more named individuals or bodies:
+- (d) regulations under subsection (2):
+- (e) an order under subsection (10).
+
+(12) If a notice under paragraph (c)(ii) of the definition of tertiary education organisation in subsection (1) is not secondary legislation, the Minister must give the notice to—
+
+- (a) the TEC; and
+- (b) the individuals or bodies named in the notice.
+
 1964 No 135 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md); 1989 No 80 [ss 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [11B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [91A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [139AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [159B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [164A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [216](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [232](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [234C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [238D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [239](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [246](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [302](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [320](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [323](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [342](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [348](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [378](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [414](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [476B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [492](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cls 1, 19; 1992 No 55 [ss 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 10(1) **council** paragraph (a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 10(1) **council** paragraph (b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 10(1) **domestic student** paragraph (c): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 10(1) **domestic tertiary student** paragraph (a)(iii): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 10(1) **institution** paragraph (a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 10(1) **New Zealand Institute of Skills and Technology or NZIST**: repealed, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 10(1) **NZIST subsidiary**: repealed, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 10(1) **Te Pūkenga—New Zealand Institute of Skills and Technology**: inserted, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 10(1) **Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary**: inserted, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 10(1) **tertiary education organisation** paragraph (c)(ii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 10(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 10(11): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 10(12): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1162,13 +1217,17 @@ A service provider who operates a playgroup may, but need not, apply for a certi
 
 <a id="LMS171329"></a>
 
-#### 21 Application of Legislation Act 2012 to certain material incorporated by reference
+#### 21 Application of Legislation Act 2019 to certain material incorporated by reference
 
-(1) This section applies if [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 is relied on to incorporate material by reference in criteria prescribed under [section 636(2)(b)](#LMS171321) or [637(2)(b)](#LMS171328) of this Act.
+(1) This section applies if [section 64](../2019/58-legislation-act-2019.md#DLM7298339) of the Legislation Act 2019 is relied on to incorporate material by reference in criteria prescribed under [section 636(2)(b)](#LMS171321) or [637(2)(b)](#LMS171328) of this Act.
 
-(2) If this section applies, [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 (other than [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)) applies.
+(2) Despite [section 65](../2019/58-legislation-act-2019.md#DLM7298340) of the Legislation Act 2019, clause 1 of [Schedule 2](../2019/58-legislation-act-2019.md#DLM7298598) of that Act (which is about consultation) does not apply in relation to the incorporation of that material.
 
-1989 No 80 [s 319AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+<details><summary>Amendment history</summary>
+
+- Section 21: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS257115"></a>
 
@@ -1199,19 +1258,38 @@ The service provider of a licensed early childhood service must keep, and make a
 
 (2) The Minister may prescribe or change a curriculum framework only if the Minister has consulted with organisations that the Minister considers represent those likely to be substantially affected by the framework or change.
 
-(3) As soon as practicable after prescribing or changing a curriculum framework, the Minister must give notice in the *Gazette*—
+(3) *\[Repealed\]*
 
-- (a) stating that the framework has been prescribed or changed; and
-- (b) setting out the framework or change, or stating where a copy of the framework or change can be obtained.
-
-(4) The notice may specify—
+(4) The curriculum framework may specify—
 
 - (a) different commencement dates for different provisions of the curriculum framework or for different purposes; and
 - (b) a transitional period during which service providers may elect to comply with another specified curriculum requirement.
 
 (5) A service provider must implement any applicable curriculum framework in accordance with any regulations made under [section 636](#LMS171321) or [637](#LMS171328).
 
+(6) A curriculum framework under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 314](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette*; or |  |
+|  | • notify it in the *Gazette* with a statement of where it can be obtained |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 23(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 23(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 23(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS257112"></a>
 
@@ -1430,10 +1508,16 @@ The purpose of this Part is to establish a schooling system that supports all le
 
 - (a) a student under the age of 5 years may be or continue to be enrolled at a primary school or below year 9 at a composite school; and
 - (b) a student under the age of 21 years who turned 14 years in any year may, in any later year, be or continue to be enrolled at a primary school or below year 9 at a composite school; and
-- (c) a student under the age of 21 years may be or continue to be enrolled at a secondary school or above year 8 at a composite school if, in the Secretary’s opinion, the student has made insufficient progress in terms of any curriculum statement for year 8 published under [section 90](#LMS171470); and
+- (c) a student under the age of 21 years may be or continue to be enrolled at a secondary school or above year 8 at a composite school if, in the Secretary’s opinion, the student has made insufficient progress in terms of any curriculum statement for year 8 made under [section 90](#LMS171470); and
 - (d) a student under the age of 21 years may be or continue to be enrolled at a secondary school or above year 8 at a composite school, on or after 1 January after the student's 19th birthday, under an agreement or direction under subsection (1).
 
 1989 No 80 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 37(6)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS176208"></a>
 
@@ -1476,7 +1560,7 @@ The purpose of this Part is to establish a schooling system that supports all le
 
 (2) However, the Secretary may not exempt any student who—
 
-- (a) has made insufficient progress in terms of any curriculum statement for year 8 published under [section 90](#LMS171470); or
+- (a) has made insufficient progress in terms of any curriculum statement for year 8 made under [section 90](#LMS171470); or
 - (b) has not enrolled for a year level above year 8.
 
 (3) The Secretary must tell the chief executive of Oranga Tamariki the name and address and any other available contact details of every student exempted under subsection (1).
@@ -1484,6 +1568,12 @@ The purpose of this Part is to establish a schooling system that supports all le
 (4) If satisfied that it is in the best interests of any student to do so, the Secretary may revoke the student’s certificate granted under subsection (1).
 
 1989 No 80 [s 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 39(2)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS176211"></a>
 
@@ -1771,7 +1861,7 @@ The principal of a State school may,—
 
 (2) If authorisation is given, the student must be treated as attending the school while undertaking the course, gaining the experience, or making the visit.
 
-(3) A principal, a teacher, or an occupier of a workplace may not allow a student to go into, or remain in, a workplace to gain work experience except in accordance with any conditions prescribed by the Minister by notice in the *Gazette*.
+(3) A principal, a teacher, or an occupier of a workplace may not allow a student to go into, or remain in, a workplace to gain work experience except in accordance with any conditions prescribed by the Minister by notice.
 
 (4) A student who is in any workplace to gain work experience is to be treated as being employed by the workplace, and every enactment and collective agreement (to the extent that it relates to the health, safety, and welfare of workers) applies to the student and the occupier of the workplace accordingly.
 
@@ -1782,7 +1872,26 @@ The principal of a State school may,—
 - (c) entitle a student to enter or remain in a workplace; or
 - (d) require any person to pay a levy, fee, or charge of any kind.
 
+(6) A notice under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 53(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 53(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS171464"></a>
 
@@ -1895,9 +2004,15 @@ The following persons may not be enrolled at or continue to be enrolled at a pri
 
 - (a) a child under the age of 5 years:
 - (b) a child who turned 14 years in a previous year:
-- (c) a child who, in the Secretary’s opinion, has made sufficient progress, in terms of any curriculum statement for year 8 published under [section 90](#LMS171470).
+- (c) a child who, in the Secretary’s opinion, has made sufficient progress, in terms of any curriculum statement for year 8 made under [section 90](#LMS171470).
 
 1989 No 80 [s 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 62(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS204303"></a>
 
@@ -1952,11 +2067,30 @@ The following persons may not be enrolled at or continue to be enrolled at a pri
 
 #### 66 Publication of mid-term start dates
 
-(1) The Minister must, before 1 July in any year, publish in the *Gazette* the mid-term start dates for the following year.
+(1) The Minister must, before 1 July in any year, publish in a notice the mid-term start dates for the following year.
 
 (2) A mid-term start date must be the Monday that is closest to the date that is halfway between the first and last dates of a term.
 
+(3) A notice under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 5D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 66(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 66(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Restrictions on enrolment at secondary school
 
@@ -1964,17 +2098,23 @@ The following persons may not be enrolled at or continue to be enrolled at a pri
 
 #### 67 Restrictions on secondary school enrolment
 
-(1) A person who, in the Secretary’s opinion, has made insufficient progress in terms of any curriculum statement for year 8 published under section 90 may not be enrolled at or continue to be enrolled at a secondary school or above year 8 at a composite school.
+(1) A person who, in the Secretary’s opinion, has made insufficient progress in terms of any curriculum statement for year 8 made under [section 90](#LMS171470) may not be enrolled at or continue to be enrolled at a secondary school or above year 8 at a composite school.
 
 (2) Subsection (1) does not apply to a person who turned 13 years before 1 April in the previous year.
 
 1989 No 80 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 67(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="LMS171417"></a>
 
 #### 68 Restrictions on enrolment at distance school
 
-(1) The Minister may, by notice in the *Gazette*, fix criteria for enrolment in early childhood, primary, and secondary education at a distance school.
+(1) The Minister may, by notice, fix criteria for enrolment in early childhood, primary, and secondary education at a distance school.
 
 (2) A notice under subsection (1) may fix different criteria for—
 
@@ -2002,7 +2142,26 @@ The following persons may not be enrolled at or continue to be enrolled at a pri
 
 (9) For the purposes of subsection (4), the distance school must offer education at the level, and in the subjects, required by the person or a parent of the person.
 
+(10) A notice under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 68(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 68(10): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS171418"></a>
 
@@ -2380,7 +2539,7 @@ The purpose of [sections 79 to 89](#LMS176232) relating to the standing-down, su
 
 #### 89 Secretary may make rules
 
-(1) The Secretary may, by notice in the *Gazette*, make rules (which must be consistent with this Act) regulating the practice and procedure to be followed by boards, principals, students, parents of students, and other persons under [sections 80 to 88](#LMS177663), including (without limitation) rules—
+(1) The Secretary may make rules (which must be consistent with this Act) regulating the practice and procedure to be followed by boards, principals, students, parents of students, and other persons under [sections 80 to 88](#LMS177663), including (without limitation) rules—
 
 - (a) setting out procedural requirements to be followed when a proposed stand-down, suspension, exclusion, or expulsion is to be considered or decided:
 - (b) specifying who should be consulted about the circumstances of a stand-down, suspension, exclusion, or expulsion:
@@ -2396,13 +2555,25 @@ The purpose of [sections 79 to 89](#LMS176232) relating to the standing-down, su
 - (b) give interested persons reasonable time (as specified in the notice) to make submissions on the proposed rules; and
 - (c) consult the persons and groups that the Secretary thinks fit.
 
-(3) Rules made under this section are a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1989 No 80 [s 18AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 89(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 89(1)(f): amended, on 1 December 2020, by [section 667(3)(a)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
+- Section 89(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2416,7 +2587,7 @@ The purpose of [sections 79 to 89](#LMS176232) relating to the standing-down, su
 
 #### 90 Curriculum statements and national performance measures
 
-(1) The Minister may, by notice in the *Gazette*, publish (in their entirety, or by way of a general description and an indication of where the full text can be obtained) the following:
+(1) The Minister may make the following:
 
 - (a) **foundation curriculum policy statements**, which are statements of policy concerning teaching, learning, and assessment that are made for the purposes of underpinning and giving direction to—
   - (i) the way in which curriculum and assessment responsibilities are to be managed in schools:
@@ -2432,7 +2603,32 @@ The purpose of [sections 79 to 89](#LMS176232) relating to the standing-down, su
 - (a) specify different commencement dates for different provisions or different purposes, which dates may differ according to the classification or designation of a school, the group or year level of students attending a school, or any combination of those classifications, designations, groups, and levels:
 - (b) specify a transitional period during which a board may elect to comply with an existing curriculum statement or the new curriculum statement, and specify a date on which a board must begin complying with the new curriculum statement.
 
+(3) The following instruments under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) foundation curriculum policy statements:
+- (b) national curriculum statements:
+- (c) national performance measures.
+
 1989 No 80 [s 60A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); 2017 No 20 [s 41(2), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette*; or |  |
+|  | • notify it in the *Gazette* giving a general description of it and indicating where the full text can be obtained |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 90(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 90(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS171475"></a>
 
@@ -2615,9 +2811,25 @@ The following persons must not use force, by way of correction or punishment, to
   - (iv) parents:
   - (v) the disability community.
 
-(4) Rules made under this section are a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1989 No 80 [s 139AD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 100(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS376537"></a>
 
@@ -2863,9 +3075,25 @@ The board of a State school and the managers of a private school must obtain Pol
 - (e) setting out requirements for the storage of items and computers and other electronic devices under [section 106(6)](#LMS176259); and
 - (f) providing for the return of items and computers and other electronic devices under [section 106(7)(a)](#LMS176259).
 
-(2) Rules made under this section are a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1989 No 80 [s 139AAH](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 113(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS177700"></a>
 
@@ -3610,9 +3838,12 @@ Except as provided in section 159, a board may not acquire an interest in land, 
 
 #### 161 Occupancy of property and buildings
 
-(1) The Secretary may, by notice in the *Gazette*, specify terms and conditions applying generally to land and buildings occupied by boards, and may, by written notice to a particular board, specify terms and conditions applying to land and buildings occupied by that board.
+(1) The Secretary may—
 
-(2) A notice under subsection (1)—
+- (a) specify terms and conditions applying generally to land and buildings occupied by boards:
+- (b) by written notice to a particular board, specify terms and conditions applying to land and buildings occupied by the board.
+
+(2) Terms and conditions under subsection (1)—
 
 - (a) may apply to any land and buildings occupied by a board (regardless of who owns the property); but
 - (b) to the extent that it applies to the board of a State integrated school, is subject to Schedule 6 and to the integration agreement for the time being in force between the Minister and the proprietor of the school.
@@ -3627,7 +3858,7 @@ Except as provided in section 159, a board may not acquire an interest in land, 
 - (b) schools or institutions of particular classes or descriptions; or
 - (c) all schools and institutions.
 
-(6) A notice published in the *Gazette* under subsection (1) may contain the terms and conditions in their entirety or provide a general description of those terms and conditions and indicate where the full text can be obtained.
+(6) Terms and conditions under subsection (1)(a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (7) Terms and conditions specified under subsection (1) apply to boards or a board as if—
 
@@ -3636,6 +3867,26 @@ Except as provided in section 159, a board may not acquire an interest in land, 
 - (c) the Crown had empowered the Secretary to exercise the Crown’s powers concerning the lease.
 
 1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 35
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette*; or |  |
+|  | • notify it in the *Gazette* giving a general description of it and indicating where the full text can be obtained |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 161(1): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 161(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 161(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS325635"></a>
 
@@ -3653,14 +3904,33 @@ Except as provided in section 159, a board may not acquire an interest in land, 
 
 (3) The Secretary must determine the terms and conditions of any lease or licence granted by a board by doing either or both of the following:
 
-- (a) publishing a notice in the *Gazette* that specifies the general terms and conditions that apply to all, or specified classes of, leases or licences:
+- (a) specifying the general terms and conditions that apply to all, or specified classes of, leases or licences:
 - (b) giving written notice to the board.
 
-(4) [Section 161(6)](#LMS325634) applies to a *Gazette* notice under subsection (3)(a).
+(4) Terms and conditions specified under subsection (3)(a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (5) In relation to a State integrated school, this section applies subject to [Schedule 6](#LMS176174) and to any integration agreement in force between the Minister and the proprietor of the school.
 
 1989 No 80 [Schedule 6](#LMS176174) cl 36
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette*; or |  |
+|  | • notify it in the *Gazette* giving a general description of it and indicating where the full text can be obtained |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 162(3)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 162(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS325636"></a>
 
@@ -3668,25 +3938,46 @@ Except as provided in section 159, a board may not acquire an interest in land, 
 
 (1) A board may not enter into an agreement unless the agreement—
 
-- (a) is of a type permitted by *Gazette* notice under subsection (4); and
-- (b) is consistent with this section and any conditions specified by *Gazette* notice under subsection (4).
+- (a) is of a type permitted by notice under subsection (4); and
+- (b) is consistent with this section and any conditions specified by notice under subsection (4).
 
 (2) It is a condition of every agreement that the board has the right to enter, at any time, the land, buildings, or facilities that are the subject of the agreement.
 
 (3) No person has the right under an agreement to use or occupy any land, buildings, or facilities in such a way as to unduly interfere with the use, by the board for school purposes, of that land or those buildings or facilities, or any other land, buildings, or facilities of the school.
 
-(4) The Secretary may, by notice in the *Gazette*,—
+(4) The Secretary may, by notice,—
 
 - (a) identify the kinds of agreements (for example, agreements for the use of playing fields) that boards may enter into; and
 - (b) specify conditions to which agreements, or specified types of agreements, are subject.
 
-(5) [Section 161(6)](#LMS325634) applies to a *Gazette* notice under subsection (4)(b).
+(5) A notice under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (6) In relation to a State integrated school, this section applies subject to [Schedule 6](#LMS176174) and to any integration agreement in force between the Minister and the proprietor of the school.
 
 (7) In this section, **agreement** means an agreement, other than a lease or a licence to occupy under [section 162](#LMS325635), between a board and any other person for the use of land, buildings, or facilities occupied by the board.
 
 1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 37
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette*; or |  |
+|  | • notify it in the *Gazette* giving a general description of it and indicating where the full text can be obtained |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 163(1)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 163(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 163(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 163(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Programmes and monitoring
 
@@ -3696,10 +3987,16 @@ Except as provided in section 159, a board may not acquire an interest in land, 
 
 The board of a school must ensure that the school’s principal and staff develop and implement teaching and learning programmes that—
 
-- (a) give effect to any foundation curriculum policy statements and national curriculum statements published under [section 90](#LMS171470); and
+- (a) give effect to any foundation curriculum policy statements and national curriculum statements made under [section 90](#LMS171470); and
 - (b) give the school’s students access to a nationally and internationally recognised qualifications system.
 
 2017 No 20 [s 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 164(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS262184"></a>
 
@@ -3709,7 +4006,7 @@ The board of a school must ensure that the school’s principal and staff develo
 
 (2) Monitoring and evaluating must include, but is not limited to, monitoring and evaluating the performance of the students in relation to—
 
-- (a) any foundation curriculum policy statements and national curriculum statements published under [section 90](#LMS171470); and
+- (a) any foundation curriculum policy statements and national curriculum statements made under [section 90](#LMS171470); and
 - (b) any qualifications system referred to in [section 164(b)](#LMS262183) that is offered at the school.
 
 (3) The board must ensure that information about a student’s performance is given to a parent of the student in a timely manner and in a form that is readily understandable.
@@ -3718,13 +4015,19 @@ The board of a school must ensure that the school’s principal and staff develo
 
 2017 No 20 [s 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 165(2)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 ### Code of conduct
 
 <a id="LMS267651"></a>
 
 #### 166 Code of conduct for board members
 
-(1) The Minister may, by notice in the *Gazette*, issue a code of conduct for the members of State school boards that—
+(1) The Minister may issue a code of conduct for the members of State school boards that—
 
 - (a) sets out the minimum standards of conduct that each member is required to meet; and
 - (b) is consistent with any code issued under [section 598](#LMS267846).
@@ -3734,14 +4037,32 @@ The board of a school must ensure that the school’s principal and staff develo
 - (a) must consult the national bodies representing the interests of boards; and
 - (b) may consult any other persons or bodies that the Minister thinks fit.
 
-(3) The notice under subsection (1) must—
+(3) A code of conduct under this section—
 
-- (a) specify the date on which the code of conduct for the members of State school boards comes into force (which must be at least 28 days after the date on which the notice is published); and
-- (b) either—
-  - (i) set out the code in full; or
-  - (ii) give enough information to identify the code and state where copies of the code may be obtained.
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) comes into force on a date specified in it, being not less than 28 days after it is published under that Act.
 
-(4) A code of conduct for the members of State school boards is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) *\[Repealed\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette*; or |  |
+|  | • notify it in the *Gazette* giving enough information to identify it and state where copies of it may be obtained |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 166(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 166(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 166(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS267703"></a>
 
@@ -4989,7 +5310,7 @@ A member of a dispute resolution panel and any mediator appointed by the panel i
 
 (2) When a student moves from one registered school to another registered school, the principal of the first school must take reasonable steps to send the student’s enrolment record to the principal of the second school.
 
-(3) The Secretary may, by notice in the *Gazette*, make rules setting out administrative and procedural requirements relating to enrolment records, including (without limitation) rules—
+(3) The Secretary may make rules setting out administrative and procedural requirements relating to enrolment records, including (without limitation) rules—
 
 - (a) setting out the duties of principals concerning enrolment records and the information contained in enrolment records:
 - (b) requiring principals to inform students and parents about enrolment records and the use and distribution of enrolment records, and specifying the particulars about which students and parents are to be informed:
@@ -4998,7 +5319,26 @@ A member of a dispute resolution panel and any mediator appointed by the panel i
 
 (4) A principal of a registered school must comply with rules made under subsection (3).
 
+(5) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 77A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 237(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 237(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS172569"></a>
 
@@ -5565,6 +5905,8 @@ The object of the provisions of this Act relating to institutions is to give the
     - (A) a university is characterised by a wide diversity of teaching and research, especially at a higher level, that maintains, advances, disseminates, and assists the application of knowledge, develops intellectual independence, and promotes community learning:
     - (B) a wānanga is characterised by teaching and research that maintains, advances, and disseminates knowledge and develops intellectual independence, and assists the application of knowledge regarding ahuatanga Māori (Māori tradition) according to tikanga Māori (Māori custom).
 
+(2A) An order under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (3) In the case of a wānanga, the Minister may, on the recommendation of its council, change the name of the wānanga by notice published in the *Gazette*.
 
 (4) In the case of a university, its name may be changed if the procedure set out in subsections (5) to (7) is followed.
@@ -5576,6 +5918,22 @@ The object of the provisions of this Act relating to institutions is to give the
 (7) If the House of Representatives, by resolution, accepts the proposed name change, the Minister must change the name of the university by notice published in the *Gazette*.
 
 1989 No 80 [s 162](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 268(2A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS202214"></a>
 
@@ -5612,14 +5970,28 @@ An Order in Council establishing an institution must make provision for determin
 - (b) publish, in the *Gazette*, the notices that the Minister thinks fit inviting members of the public to make written submissions in relation to the matter; and
 - (c) consider any submissions made within a reasonable period in response to the notices.
 
-(6) If an order is made under this section, the Minister must present to the House of Representatives a copy of the order and a statement of the reasons for the making of the order.
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(6A) When the order is presented to the House of Representatives (as required by the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104)) it must be accompanied by a statement of the reasons for the making of the order.
 
 (7) To avoid doubt, nothing in this section applies to Te Pūkenga—New Zealand Institute of Skills and Technology.
 
 1989 No 80 [s 164](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives and comply with subsection (6A) | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 270(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 270(6A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 270(7): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 
 </details>
@@ -6648,7 +7020,19 @@ The Vice-Chancellors Committee has—
 
 (3) To avoid doubt, Te Pūkenga—New Zealand Institute of Skills and Technology does not cease to be an institution merely because its name is changed under subsection (2).
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 222A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -6657,6 +7041,7 @@ The Vice-Chancellors Committee has—
 - Section 314(2)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 314(2)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 314(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 314(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7453,7 +7838,19 @@ If Te Pūkenga—New Zealand Institute of Skills and Technology’s council requ
 
 (3) The Governor-General may, by Order in Council made on the recommendation of the Minister, specify provisions of this Act that do not apply to an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary formed under subsection (1) that does not provide education or training, or both.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 222ZA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -7461,6 +7858,7 @@ If Te Pūkenga—New Zealand Institute of Skills and Technology’s council requ
 - Section 340(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 340(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 340(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 340(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7486,11 +7884,31 @@ If Te Pūkenga—New Zealand Institute of Skills and Technology’s council requ
 
 #### 342 Minister may recognise categories of private training establishments
 
-(1) The Minister may, by notice in the *Gazette*, recognise categories and subcategories of registered private training establishments.
+(1) The Minister may, by notice, recognise categories and subcategories of registered private training establishments.
 
-(2) The Minister must, by notice in the *Gazette*, specify the criteria for including a registered private training establishment in a particular category or subcategory.
+(2) The Minister must, by notice, specify the criteria for including a registered private training establishment in a particular category or subcategory.
+
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1989 No 80 [s 232AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 342(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 342(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 342(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS202422"></a>
 
@@ -7815,7 +8233,25 @@ A private training establishment must—
 - (a) the fees paid must continue to be held in trust by the independent trustee and the private training establishment must be paid from the trust in the manner prescribed in the rules made under [section 452](#LMS172300); or
 - (b) the private training establishment may, if NZQA approves, make alternative arrangements in relation to the fees paid.
 
+(6) An instrument containing a specification by NZQA under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 235](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 357(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS202449"></a>
 
@@ -7958,7 +8394,25 @@ Training agreements and apprenticeship training agreements are part of the emplo
   - (ii) the desirability of avoiding duplication of resources in the coverage of workforce development councils in relation to the specified industries; and
   - (iii) the capability required by the proposed workforce development council to perform and exercise its functions, duties, and powers efficiently and effectively.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 479](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 363(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS267768"></a>
 
@@ -7974,7 +8428,25 @@ Training agreements and apprenticeship training agreements are part of the emplo
   - (ii) the workforce development council has persistently failed to perform its functions or duties; or
   - (iii) there has been a persistent pattern of complaints to the Commission or the Minister from the 1 or more specified industries covered by the workforce development council regarding the council’s performance or exercise of its functions, duties, or powers.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 480](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 364(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS267769"></a>
 
@@ -8216,7 +8688,7 @@ Each workforce development council established under [section 363](#LMS253764) i
 
 #### 378 Minister may issue apprenticeship training code
 
-(1) The Minister may, by notice in the *Gazette*, issue an apprenticeship training code that—
+(1) The Minister may issue an apprenticeship training code that—
 
 - (a) is consistent with this subpart; and
 - (b) sets out the responsibilities of apprentices, their employers, and persons carrying out apprenticeship training activities under this subpart.
@@ -8225,26 +8697,48 @@ Each workforce development council established under [section 363](#LMS253764) i
 
 (3) Before issuing an apprenticeship training code, the Minister may consult any persons or organisations that the Minister thinks fit.
 
-(4) The notice under subsection (1) must—
-
-- (a) specify the date on which the apprenticeship training code comes into force (which must be at least 28 days after the date on which the notice is published); and
-- (b) either—
-  - (i) set out the code in full; or
-  - (ii) give enough information to identify the code and state where copies of the code may be obtained.
+(4) *\[Repealed\]*
 
 (5) Before issuing an apprenticeship training code under subsection (1), the Minister must consult relevant workforce development councils that cover the 1 or more specified industries to which the code relates.
 
-(6) An apprenticeship training code is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(6) An apprenticeship training code—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) comes into force on a date specified in it, being not less than 28 days after it is published under that Act.
 
 1989 No 80 [ss 495](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [498](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); 1992 No 55 [ss 13F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), [13I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette*; or |  |
+|  | • notify it in the *Gazette* giving enough information to identify it and state where copies of it may be obtained |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 378(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 378(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 378(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS267779"></a>
 
 #### 379 Availability of apprenticeship training code
 
-An apprenticeship training code issued by the Minister must be published on an Internet site maintained by or on behalf of TEC.
+<details><summary>Amendment history</summary>
 
-1989 No 80 [s 496](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); 1992 No 55 [s 13G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+- Section 379: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS267780"></a>
 
@@ -8282,27 +8776,42 @@ The purpose of [sections 382 to 385](#LMS253774) and [Schedules 16](#LMS280935) 
 - (b) 1 workforce development council by all qualifying members of a specific industry that is within the range of industries covered by that council; or
 - (c) more than 1 workforce development council, jointly, by all qualifying members of an industry that is covered by those councils.
 
-(4) A levy order is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) A levy order under this section—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
 
 1989 No 80 [s 501](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); 1992 No 55 [s 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 382(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="LMS332405"></a>
 
-#### 383 Orders are confirmable instruments
+#### 383 Minister must indicate whether orders to continue in force
 
-(1) The explanatory note of a levy order made under [section 382](#LMS253774) must indicate that—
+(1) The Minister on whose recommendation a levy order is made must indicate the Minister’s intentions with regard to the levy order continuing in force by publishing a notice in the *Gazette* at least 6 months before the deadline that applies under [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019 (the **6-month date**).
 
-- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2) However, this section does not apply if the levy order has already been revoked, disallowed under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298430) of Part 5 of the Legislation Act 2019, or confirmed by an Act before the 6-month date.
 
-(2) The Minister on whose recommendation a levy order was made must, by notice published in the *Gazette* at least 6 months before the time at which the order may be revoked under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012, indicate the Minister’s intentions with regard to its continuing in force unless the levy order is sooner—
+<details><summary>Amendment history</summary>
 
-- (a) revoked; or
-- (b) disallowed under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; or
-- (c) confirmed by an Act of Parliament.
+- Section 383: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
-1989 No 80 [s 506](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); 1992 No 55 [s 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+</details>
 
 <a id="LMS267781"></a>
 
@@ -8779,7 +9288,7 @@ The chief executive of TEC—
 - (k) to ensure the availability within industry of high-quality vocational education and training; and
 - (l) to promote the availability of vocational education and training to people of a kind or description specified in TEC’s statement of intent as people to whom that training has not traditionally been available (whether within a particular industry or industries, or generally); and
 - (m) to develop and recommend to the Minister an apprenticeship training code for the purposes of [section 378](#LMS267778); and
-- (n) to make the apprenticeship training code available as required by [section 379](#LMS267779); and
+- (n) *\[Repealed\]*
 - (o) to monitor the performance of persons carrying out apprenticeship training activities (whether or not under a plan) to ensure that they comply with the apprenticeship training code; and
 - (p) to exercise the powers and perform the functions of TEC under [sections 381 to 385](#LMS253773) (which relate to work-based training levies); and
 - (q) to undertake any other function conferred on it by this Act or any other enactment.
@@ -8787,6 +9296,12 @@ The chief executive of TEC—
 (2) In addition, TEC may provide information and other tertiary-related services to the Crown, provided that those functions are consistent with TEC’s statement of intent and are consistent with, and do not displace, any of its functions under subsection (1).
 
 1989 No 80 [s 159F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 409(1)(n): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS338978"></a>
 
@@ -8955,7 +9470,25 @@ Despite section 6 of the Commerce Act 1986, nothing in that Act applies to TEC e
   - (ii) employers for supporting their employees’ work-based training; and
 - (e) provide for funding that targets particular groups of students.
 
+(4) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 159L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 419(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS353053"></a>
 
@@ -9030,14 +9563,34 @@ TEC must—
 - (b) TEC must notify any affected organisation of the attachment of the new conditions to the organisation’s funding approval; and
 - (c) the new conditions take effect on the date on which the affected organisation is so notified.
 
-(7) If the Minister varies a determination, the variation takes effect on a date specified by the Minister, which must be no earlier than whichever is the later of the following:
+(7) A variation of a determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(8) The variation comes into force on the date specified in it, being no earlier than whichever is the later of the following:
 
 - (a) the day that is 3 months after the date on which the Minister varies the determination:
 - (b) the beginning of the calendar year after the calendar year during which the Minister varies the determination.
 
-(8) However, if the Minister varies a determination in response to, or to support recovery from, an epidemic or an emergency declared or notified under an enactment, the variation takes effect on a date specified by the Minister.
+(9) However, if the variation is in response to, or to support recovery from, an epidemic or an emergency declared or notified under an enactment, the variation comes into force on the date specified in it, even if it is not yet published.
 
 1989 No 80 [s 159OA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 423(7): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 423(8): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 423(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS339279"></a>
 
@@ -9390,10 +9943,29 @@ NZQA has the power to carry out any research activities that it considers releva
 
 (5) This section—
 
-- (a) does not apply to any secondary school qualification or class of secondary school qualification that NZQA exempts, by notice in the *Gazette*, from the application of this section:
+- (a) does not apply to any secondary school qualification or class of secondary school qualification that NZQA exempts, by notice, from the application of this section:
 - (b) is subject to [section 453](#LMS172303).
 
+(6) A notice under subsection (5)(a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 250](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 441(5)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 441(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS172285"></a>
 
@@ -9470,9 +10042,28 @@ NZQA has the power to carry out any research activities that it considers releva
 
 (3) If the training scheme incorporates assessment standards listed in the Directory of Assessment Standards, NZQA may not grant training scheme approval until the institution has obtained consent to assess against those standards.
 
-(4) This section does not apply to any secondary school qualification or class of secondary school qualification that NZQA exempts, by notice in the *Gazette*, from the application of this section.
+(4) This section does not apply to any secondary school qualification or class of secondary school qualification that NZQA exempts, by notice, from the application of this section.
+
+(5) A notice under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1989 No 80 [s 251](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 445(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 445(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS172291"></a>
 
@@ -9626,14 +10217,30 @@ NZQA has the power to carry out any research activities that it considers releva
 
 (5) Any proposed rules under this section must be approved by the board of NZQA and the Minister before being made, but, if the rules relate to any matter described in subsection (1)(m), the approval of the Minister is not required.
 
-(6) Any rules made under this section must be—
+(6) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) published on an Internet site maintained by or on behalf of NZQA; and
-- (b) made available in printed form for purchase at a reasonable price on request by members of the public.
-
-(7) Rules made under this section are a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(7) *\[Repealed\]*
 
 1989 No 80 [s 253](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it on an Internet site maintained by, or on behalf of, NZQA |  |
+|  | • make it available in printed form for purchase at a reasonable price on request by members of the public |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 452(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 452(7): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Functions and powers of NZQA in relation to universities
 
@@ -9747,12 +10354,27 @@ NZQA has the power to carry out any research activities that it considers releva
 
 (2) A fee may not be charged under subsection (1)(b) to a person who is a student at a relevant school unless the Minister has consented to the charging of the fee.
 
-(3) All fees that are to be charged under subsection (1) must be—
-
-- (a) published on an Internet site maintained by or on behalf of NZQA; and
-- (b) made available in printed form for purchase at a reasonable price on request by members of the public.
+(3) Fees set under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1989 No 80 [s 254](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it on an Internet site maintained by, or on behalf of, NZQA |  |
+|  | • make it available in printed form for purchase at a reasonable price on request by members of the public |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 457(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Enforcement powers of NZQA
 
@@ -10215,9 +10837,15 @@ The purpose of the Teaching Council is to ensure safe and high-quality leadershi
 
 (6) A statement of Government policy may be amended, revoked, or replaced in the same way as it is given.
 
-(7) A statement of Government policy issued under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(7) *\[Repealed\]*
 
 1989 No 80 [s 382A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 482(7): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS172218"></a>
 
@@ -10250,28 +10878,36 @@ The Teaching Council may establish advisory committees for specific aspects of i
   - (ii) to consult the Public Service Commissioner; and
 - (b) must have regard to any relevant minimum standards of integrity and conduct or code of conduct that the Public Service Commissioner sets or issues under [section 17](40-public-service-act-2020.md#LMS356879) of the Public Service Act 2020.
 
-(3) The code of conduct must be signed by the chairperson of the Teaching Council, and—
+(3) The chairperson of the Teaching Council must sign the code of conduct.
 
-- (a) notice of it must be given in the *Gazette*; and
-- (b) the notice must say where copies of the code may be obtained free of charge; and
-- (c) the notice must give the date on which the code comes into force, which must be a date on or after the date of the *Gazette* notice; and
-- (d) the Teaching Council must take all reasonable steps to ensure that those bound by the code are aware of its existence and are able to obtain copies of it, including (without limitation) publishing the code on an Internet site maintained by or on behalf of the Teaching Council.
+(4) The code of conduct, or an amendment to the code of conduct, is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(4) The Teaching Council may amend the code of conduct, and every amendment—
-
-- (a) must be notified in the *Gazette*; and
-- (b) forms part of the code on the date specified in the notice as the date on which it is to come into force.
-
-(5) The code of conduct, and every amendment to it, is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](#LMS176210) of that Act.
+(5) The Teaching Council must take all reasonable steps to ensure that those bound by the code of conduct are aware of its existence and where it is available.
 
 (6) The code of conduct prepared under this section is binding on all teachers who hold a practising certificate and on all authorised persons.
 
 1989 No 80 [s 387](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* and state where copies of it may be obtained free of charge |  |
+|  | • make copies of it available free of charge |  |
+|  | • comply with subsection (5) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 485(2)(a)(ii): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 485(2)(b): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 485(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 485(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 485(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10296,16 +10932,28 @@ The Teaching Council may establish advisory committees for specific aspects of i
 
 (3) When preparing rules (and any amendments to them), the Teaching Council must take all reasonable steps to consult those affected by the rules.
 
-(4) When rules are made under this section,—
+(4) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) notice of them must be given in the *Gazette*; and
-- (b) the notice must say where copies of the rules may be obtained free of charge; and
-- (c) the notice must give the date on which the rules come into force, which must be a date on or after the date of the *Gazette* notice; and
-- (d) the Teaching Council must take all reasonable steps to ensure that those affected by the rules are aware of their existence and are able to obtain copies of them.
-
-(5) Rules made under this section are a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5) The Teaching Council must take all reasonable steps to ensure that those bound by the rules are aware of their existence and where they are available.
 
 1989 No 80 [s 388](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 486(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 486(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS172222"></a>
 
@@ -10930,13 +11578,32 @@ The purpose of this subpart is to ensure that international students trust New Z
 
 #### 520 Certain international students may enrol at State schools as of right
 
-(1) The Minister may, by notice in the *Gazette*, declare international students of a specified kind or description to be entitled to enrol at State schools.
+(1) The Minister may, by notice, declare international students of a specified kind or description to be entitled to enrol at State schools.
 
 (2) A notice may be unconditional or subject to any conditions specified in it.
 
 (3) An international student of a kind or description for the time being specified in a notice under subsection (1) has the same rights to enrolment and tuition at State schools as a domestic student, subject to [section 521](#LMS289511) and any conditions specified in the notice.
 
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 520(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 520(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS289511"></a>
 
@@ -10982,15 +11649,34 @@ The purpose of this subpart is to ensure that international students trust New Z
 
 #### 522 Exemption from paying fees
 
-The Minister may, by notice in the *Gazette*, exempt international students of a particular kind or description from paying all or a specified proportion or amount of the amount required by [section 521](#LMS289511) to be paid.
+(1) The Minister may, by notice, exempt international students of a particular kind or description from paying all or a specified proportion or amount of the amount required by [section 521](#LMS289511) to be paid.
+
+(2) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1989 No 80 [s 4C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 522(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 522(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS289513"></a>
 
 #### 523 Board must reimburse the Crown for expenditure relating to international students
 
-(1) The Minister must, by notice in the *Gazette*, set fees to be paid by boards in respect of international students enrolled at State schools.
+(1) The Minister must, by notice, set fees to be paid by boards in respect of international students enrolled at State schools.
 
 (2) Fees may be set for 1 or more of the following:
 
@@ -11002,9 +11688,35 @@ The Minister may, by notice in the *Gazette*, exempt international students of a
 
 (4) The Minister may pay to the proprietors of a State integrated school whose board has paid a fee under this section a portion of that fee, as determined in accordance with a formula prescribed under subsection (5), for the purpose of reimbursing the proprietors for that part of the levy associated with the use of capital assets owned by the proprietors.
 
-(5) The Minister may, by notice in the *Gazette*, prescribe a formula for the payment of money under subsection (4), and may prescribe different formulas to apply to different schools or classes of school.
+(5) The Minister may, by notice, prescribe a formula for the payment of money under subsection (4), and may prescribe different formulas to apply to different schools or classes of school.
+
+(6) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) a notice under subsection (1):
+- (b) a notice under subsection (5), unless it applies only to 1 or more named schools.
+
+(7) If a notice under subsection (5) is not secondary legislation, the Minister must give the notice to the proprietor or proprietors of the school or schools named in the notice.
 
 1989 No 80 [s 4D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 523(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 523(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 523(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 523(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS289514"></a>
 
@@ -11126,19 +11838,39 @@ out of the general revenue of the council (not being funds provided under [secti
 
 #### 528 Exemptions
 
-(1) NZQA may, by notice in the *Gazette*,—
+(1) NZQA may—
 
 - (a) exempt programmes for the purposes of [section 527(1)(b)(ii)](#LMS289516); or
 - (b) exempt training schemes for the purposes of [section 527(2)(b)(ii)](#LMS289516).
 
-(2) A notice under subsection (1)—
+(2) An exemption under subsection (1)—
 
 - (a) may exempt only programmes or training schemes that are, or are likely to be, of less than 3 months' duration; and
 - (b) may identify programmes or training schemes, or classes of programmes or training schemes, that are exempt; and
 - (c) may identify programmes or training schemes by reference to a provider, or a class of providers, that offers them; and
 - (d) may be in respect of programmes or training schemes that have been completed, are in progress, or have not yet started.
 
+(3) An exemption under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 232B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 528(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 528(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 528(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS289519"></a>
 
@@ -11158,15 +11890,33 @@ out of the general revenue of the council (not being funds provided under [secti
 - (a) the fees paid must continue to be held in trust with the independent trustee and the private training establishment must be paid from the trust in the manner prescribed in the rules made under [section 452](#LMS172300); or
 - (b) the private training establishment may, if NZQA approves, make alternative arrangements in relation to the fees paid.
 
+(3A) An instrument containing a specification by NZQA under subsection (1)(c) or (d) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (4) In this section, **refund period** means the period that begins when the student’s fees are paid to the private training establishment (or paid directly to the independent trustee) and ends on the date specified in the notice made under [section 530](#LMS289520).
 
 1989 No 80 [s 235A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 529(3A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="LMS289520"></a>
 
-#### 530 Refund requirements set by *Gazette* notice
+#### 530 Refund requirements set by Minister
 
-(1) For the purposes of refunds under [section 529](#LMS289519), the Minister must specify, by notice in the *Gazette*,—
+(1) For the purposes of refunds under [section 529](#LMS289519), the Minister must specify, by notice,—
 
 - (a) either—
   - (i) the end of the period within which an international student may withdraw from a programme or training scheme of 3 months' duration or more and be entitled to a refund under that section; or
@@ -11181,9 +11931,27 @@ out of the general revenue of the council (not being funds provided under [secti
 - (b) sector and industry representative organisations:
 - (c) any other relevant bodies.
 
-(3) A notice under this section is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1989 No 80 [s 235B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 530 heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 530(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 530(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS289521"></a>
 
@@ -11275,13 +12043,33 @@ A provider must enrol a person as an international student if the person is not 
 
 (7) A code—
 
-- (a) may make different provisions in relation to students under the age of 18 years and in relation to students aged 18 years or over:
-- (b) must be published on an Internet site maintained by or on behalf of the Ministry:
-- (c) is a disallowable instrument, but is not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- (a) may make different provisions in relation to students under the age of 18 years and in relation to students aged 18 years or over.
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 
 (8) A code must be made and administered in accordance with regulations made under section 648.
 
+(9) A code under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 238G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it on an Internet site maintained by, or on behalf of, the Ministry | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 534(7)(b): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 534(7)(c): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 534(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS325608"></a>
 
@@ -11373,7 +12161,25 @@ In resolving any dispute, the DRS operator—
 
 (3) The rules may prescribe fees, or a means by which fees can be calculated or ascertained.
 
+(4) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 238P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 539(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Export education levy
 
@@ -11616,31 +12422,81 @@ The Minister may, on any terms and conditions the Minister thinks fit, lend to t
 (5) A discretionary grant made under subsection (1)—
 
 - (a) must be made subject to the condition that a board that receives it does not seek or receive any solicited voluntary payment from parents; and
-- (b) may also be made subject to other conditions (except a condition that it be used for the purposes set out in the grant) determined by the Minister and published in the *Gazette* (in full, or by way of a general description and an indication of where the full text can be obtained).
+- (b) may also be made subject to other conditions (except a condition that it be used for the purposes set out in the grant) determined by the Minister.
 
 (6) A discretionary grant may be paid to a board only if the board has decided by resolution to receive the grant.
 
 (7) A board that receives a discretionary grant must take all reasonable steps to ensure that all conditions of the grant are complied with.
 
+(8) An instrument imposing conditions under subsection (5)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named boards.
+
+(9) If an instrument under subsection (5)(b) is not secondary legislation, the Minister must give a copy of the instrument to the boards named in the instrument.
+
 1989 No 80 [s 79A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette*; or |  |
+|  | • notify it in the *Gazette* giving a general description and indicating where the full text can be obtained |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 551(5)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 551(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 551(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS259698"></a>
 
 #### 552 Minister may prescribe exemptions to mandatory condition
 
-(1) The Minister may, by notice in the *Gazette*, prescribe exemptions to the condition in [section 551(5)(a)](#LMS259697).
+(1) The Minister may, by notice, prescribe exemptions to the condition in [section 551(5)(a)](#LMS259697).
 
 (2) Exemptions prescribed by a notice under this section enable any board, or class or classes of boards, specified in the notice to which a discretionary grant is made, or is to be made, to seek or receive any solicited voluntary payment from parents for any student activity or student activities specified in the notice.
 
+(3) An exemption under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named boards.
+
+(4) If an exemption is not secondary legislation, the Minister must give a copy of the exemption to the boards named in the notice.
+
 1989 No 80 [s 79B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 552(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 552(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 552(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS259699"></a>
 
 #### 553 Application of Legislation Act 2012
 
-A notice under section 551(5)(b) or 552, or both, and applying to any class or classes of boards is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+<details><summary>Amendment history</summary>
 
-1989 No 80 [s 79C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+- Section 553: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS259700"></a>
 
@@ -11798,9 +12654,28 @@ When determining the amount of a grant payable to a board under [section 550](#L
 
 #### 562 Rent for teachers’ residences
 
-A teacher who is provided with a teacher’s residence in respect of the teacher’s teaching position must pay rent in accordance with a scheme prescribed by the Minister and notified in the *Gazette*.
+(1) A teacher who is provided with a teacher’s residence in respect of the teacher’s teaching position must pay rent in accordance with a scheme prescribed by the Minister.
+
+(2) A rental scheme under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1989 No 80 [s 88A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must notify it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 562(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 562(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS172541"></a>
 
@@ -11833,7 +12708,15 @@ A teacher who is provided with a teacher’s residence in respect of the teacher
 
 (8) If any requirement has been made under [section 168](../1991/69-resource-management-act-1991.md#DLM236221) of the Resource Management Act 1991 in respect of any work that has been transferred to an institution under this Act, the procedures specified in the Resource Management Act 1991 may be completed as if a Minister of the Crown continued to be financially responsible for the work and as if the work were a public work.
 
+(9) *See* [section 572(3)](#LMS172550) for the status of an order made for the purposes of subsection (7).
+
 1989 No 80 [s 206](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 563(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS172542"></a>
 
@@ -11854,7 +12737,15 @@ A teacher who is provided with a teacher’s residence in respect of the teacher
 - (b) [sections 10](../1991/70-crown-minerals-act-1991.md#DLM246310) and [11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991:
 - (c) [section 354](../1991/69-resource-management-act-1991.md#DLM239318) of the Resource Management Act 1991.
 
+(5) *See* [section 572(3)](#LMS172550) for the status of an order made for the purposes of subsection (1).
+
 1989 No 80 [s 207](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 564(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS172543"></a>
 
@@ -11974,7 +12865,25 @@ The submission in respect of any land or interest in land of a claim under [sect
 
 (2) Every order made under this section may be made on the terms and conditions that the Governor-General thinks fit, and has effect according to its terms.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 215](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 572(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS172551"></a>
 
@@ -12093,7 +13002,7 @@ must give to the council of the disestablished institution any assistance that t
 
 #### 577 School risk management scheme fee
 
-(1) In respect of each year during which a school risk management scheme has effect, the Minister must, by notice in the *Gazette*, set the amount of the annual fee payable by a participating board or the rate at which the amount is to be assessed.
+(1) In respect of each year during which a school risk management scheme has effect, the Minister must, by notice, set the amount of the annual fee payable by a participating board or the rate at which the amount is to be assessed.
 
 (2) The purpose of the annual fee is to recover the administration, insurance, and claims costs of the scheme.
 
@@ -12106,7 +13015,26 @@ must give to the council of the disestablished institution any assistance that t
 
 (5) If the school risk management scheme is discontinued, the money held in the separate account after the scheme has been wound up must be paid into a Crown Bank Account in accordance with any directions of the Secretary to the Treasury.
 
+(6) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 78E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 577(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 577(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS258095"></a>
 
@@ -12161,7 +13089,25 @@ A board may not pay all or any part of the salary of a regular teacher in respec
 - (a) immediately; or
 - (b) after employment for an initial specified period of consecutive school days on which the school at which the teacher is employed is open for instruction.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 91G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 581(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS172525"></a>
 
@@ -12178,7 +13124,41 @@ A board may not pay all or any part of the salary of a regular teacher in respec
   - (i) the circumstances in which the Secretary may exempt a school or type of school from a limitation:
   - (ii) any conditions that apply to the exemption.
 
+(3) An order under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(4) If an order authorises the Secretary under subsection (2)(d) to grant exemptions in respect of a type of school,—
+
+- (a) instruments granting those exemptions are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the order must contain a statement to that effect.
+
 1989 No 80 [s 91H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (3)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (3) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 582(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 582(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS172527"></a>
 
@@ -13244,9 +14224,7 @@ The right of parents who have children in early childhood centres to enter the p
   - (vi) communication and consultation with parents:
   - (vii) the operation or administration of licensed early childhood services:
 - (b) authorise the Minister, after consultation with those organisations that appear to the Minister to be representative of persons likely to be substantially affected by the regulations, to prescribe criteria to be used by the Secretary to assess compliance with the minimum standards imposed by the regulations:
-- (c) require the Secretary to publish a notice in the *Gazette*—
-  - (i) stating that criteria referred to in paragraph (b) have been prescribed; and
-  - (ii) setting out the criteria in full, or stating where or how a copy of the criteria may be obtained by members of the public:
+- (c) *\[Repealed\]*
 - (d) limit or regulate the number of children who may attend licensed early childhood education and care centres or any premises used to provide a licensed home-based education and care service or a licensed hospital-based education and care service:
 - (e) provide for the grant or refusal to grant, duration, expiry, renewal, suspension, transfer, reclassification, and cancellation of licences of 1 or more specified kinds for service providers for each kind of early childhood service, and prescribe the conditions under which licences may be granted, renewed, suspended, or transferred and the fees payable in respect of the grant, renewal, suspension, or transfer of the licences, or do any of those things:
 - (f) prescribe conditions governing licensed early childhood services and the duties of their service providers:
@@ -13267,10 +14245,46 @@ The right of parents who have children in early childhood centres to enter the p
 - (a) may differ in any way, including (without limitation) providing for—
   - (i) early childhood services of different types or descriptions; and
   - (ii) different kinds of licences; and
-  - (iii) different minimum standards:
-- (b) are a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+  - (iii) different minimum standards.
+- (b) *\[Repealed\]*
+
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(6) If the regulations authorise the Minister under subsection (2)(b) to prescribe criteria,—
+
+- (a) an instrument that prescribes the criteria is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
 
 1989 No 80 [s 317](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); 2001 No 88 [s 69(2)(a), (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (5) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 636(2)(c): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 636(4)(b): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 636(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 636(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS171328"></a>
 
@@ -13289,9 +14303,7 @@ The right of parents who have children in early childhood centres to enter the p
   - (vi) communication and consultation with parents:
   - (vii) the operation and administration of playgroups:
 - (b) authorise the Minister, after consultation with those organisations that appear to the Minister to be representative of persons likely to be substantially affected by the regulations, to prescribe criteria to be used by the Secretary to assess compliance with the minimum standards imposed by the regulations:
-- (c) require the Secretary to publish a notice in the *Gazette*—
-  - (i) stating that criteria referred to in paragraph (b) have been prescribed; and
-  - (ii) setting out the criteria in full, or stating where or how a copy of the criteria may be obtained by members of the public:
+- (c) *\[Repealed\]*
 - (d) limit or regulate the number of children who may attend certified playgroups:
 - (e) provide for the grant, duration, expiry, renewal, suspension, transfer, reclassification, and cancellation of certificates of 1 or more specified kinds for playgroups, and prescribe the conditions under which certificates may be granted, renewed, or transferred and the fees payable in respect of the grant, renewal, or transfer of the certificates:
 - (f) prescribe conditions governing certified playgroups and the duties of their service providers:
@@ -13305,10 +14317,46 @@ The right of parents who have children in early childhood centres to enter the p
 
 - (a) may differ in any way, including (without limitation) providing for—
   - (i) different kinds of certificates; and
-  - (ii) different minimum standards:
-- (b) are a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+  - (ii) different minimum standards.
+- (b) *\[Repealed\]*
+
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(5) If the regulations authorise the Minister under subsection (2)(b) to prescribe criteria,—
+
+- (a) an instrument that prescribes the criteria is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
 
 1989 No 80 [s 319](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (4) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 637(2)(c): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 637(3)(b): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 637(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 637(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS171547"></a>
 
@@ -13327,7 +14375,25 @@ The right of parents who have children in early childhood centres to enter the p
 
 (3) Regulations made under this section prescribing a course of study may not restrict the method by or manner in which any subject forming part of the course is to be taught, except to the extent necessary to ensure that the teaching of the subject is consistent with the general aims of the course.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 638(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS172994"></a>
 
@@ -13359,7 +14425,25 @@ The right of parents who have children in early childhood centres to enter the p
   - (iii) [sections 134 to 136](#LMS262217):
   - (iv) [sections 138 to 145](#LMS262279).
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 118A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 639(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS171632"></a>
 
@@ -13380,7 +14464,25 @@ The right of parents who have children in early childhood centres to enter the p
 
 (3) A person who has been nominated for election to a board is not eligible to be appointed returning officer for the election.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 640(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS279148"></a>
 
@@ -13397,13 +14499,31 @@ The right of parents who have children in early childhood centres to enter the p
 
 (3) Before making a recommendation under subsection (1), the Minister must consult signatory providers.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 238Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 641(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS172511"></a>
 
 #### 642 Regulations relating to school risk management schemes
 
-The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) providing for the establishment of a school risk management scheme:
 - (b) defining accidental loss or damage and other terms for the purposes of the regulations:
@@ -13413,7 +14533,25 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (f) providing for the manner in which the parties may withdraw from the scheme:
 - (g) providing for the manner in which the scheme may be varied, replaced, or terminated.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 78F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 642(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS177707"></a>
 
@@ -13442,13 +14580,31 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 (2) Regulations made under subsection (1) may relate to all hostels, individual hostels, hostels of specified classes, or parts of hostels.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 144C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 643(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS272371"></a>
 
 #### 644 Regulations relating to dispute resolution panels
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
 - (a) establishing 1 or more dispute resolution panels for the purpose of [subpart 9](#LMS171838) of Part 3 and prescribing the process and procedures (if any) of the panels:
 - (b) prescribing criteria for the appointment and removal of dispute resolution panel members:
@@ -13458,6 +14614,24 @@ The Governor-General may, by Order in Council made on the recommendation of the 
   - (ii) prescribing criteria for removal:
   - (iii) specifying the term of office:
 - (e) providing for the Chief Referee or a dispute resolution panel to receive, obtain, or use any specified information that is reasonably required for the purpose of performing or exercising their functions, duties, and powers under [subpart 9](#LMS171838) of Part 3.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 644(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS202230"></a>
 
@@ -13504,6 +14678,11 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - (b) defining parent, spouse, and partner, and any related terms, for the purposes of the regulations:
 - (c) stating when and to what extent income referred to in paragraph (a) is to be taken into account.
 
+(9A) Regulations under this section—
+
+- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) commence in accordance with subsections (5) to (8), even if they are not yet published.
+
 (10) In this section,—
 
 **CPI** means the New Zealand Consumers Price Index (All Groups) published by Statistics New Zealand
@@ -13511,6 +14690,22 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 **standard tax** means the amount of tax calculated on a weekly basis that would be withholdable in accordance with tax code M stated in [Schedule 5](../1994/166-tax-administration-act-1994.md#LMS195590), Part A, clause 4, row 1 of the table of the Tax Administration Act 1994.
 
 1989 No 80 [ss 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [307](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 645(9A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS202236"></a>
 
@@ -13528,7 +14723,25 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 (3) The Ministry of Justice must provide for all the Student Allowance Appeal Authorities all administrative and secretarial services necessary to enable them to perform their functions.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 306](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 646(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS272383"></a>
 
@@ -13542,13 +14755,31 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 (2) Before making a recommendation under subsection (1), the Minister must consult the persons and organisations that the Minister thinks fit.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 159E(6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 647(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS348617"></a>
 
 #### 648 Regulations relating to pastoral care
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations in relation to the following matters:
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations in relation to the following matters:
 
 - (a) codes of practice for pastoral care of students, including (without limitation)—
   - (i) setting out the purpose and scope of a code:
@@ -13559,6 +14790,24 @@ The Governor-General may, by Order in Council made on the recommendation of the 
   - (ii) providing rules for the schemes:
   - (iii) prescribing fees for the schemes:
   - (iv) setting caps on the amounts that those found liable must pay to claimants.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 648(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS324590"></a>
 
@@ -13571,7 +14820,25 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 (2) Before making a recommendation under subsection (1), the Minister must consult the Privacy Commissioner.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 347](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 649(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS177911"></a>
 
@@ -13584,7 +14851,25 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 (2) If there is a conflict between regulations made under this section and regulations made under another provision of this Act or any enactment repealed by this Act, the regulations made under this section prevail.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 476](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 650(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS302077"></a>
 
@@ -13606,9 +14891,27 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 #### 652 General regulations
 
-The Governor-General may, by Order in Council, make regulations providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+(1) The Governor-General may, by Order in Council, make regulations providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1989 No 80 [s 301](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 652(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Directions
 
@@ -13645,7 +14948,30 @@ The Governor-General may, by Order in Council, make regulations providing for an
 
 (3) [Schedule 25](#LMS339282) provides for directions in relation to COVID-19.
 
+(4) A direction, or a renewal, an amendment, or a revocation of a direction, under this section—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) comes into force when it is made or at a later date specified in it, even if it is not yet published.
+
 1989 No 80 [s 476C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • publish it on an Internet site maintained by, or on behalf of, the Ministry |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 654(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS357077"></a>
 
@@ -13663,9 +14989,13 @@ The Governor-General may, by Order in Council, make regulations providing for an
 
 #### 656 Publication of directions
 
-As soon as practicable after a direction is given, the Secretary must publish the direction in the *Gazette* and on an Internet site maintained by or on behalf of the Ministry.
+<details><summary>Amendment history</summary>
 
-1989 No 80 [s 476E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+- Section 656: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS357079"></a>
 
@@ -14104,6 +15434,8 @@ In this schedule, unless the context otherwise requires,—
 
 (5) Any regulations made under this clause before 1 January 2023 are revoked on 1 January 2023.
 
+(6) Regulations under this clause are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 73; 2018 No 4 [Schedule 1](../2018/4-customs-and-excise-act-2018.md#DLM7039958) cl 37; 2018 No 32 [cl 68](../2018/32-social-security-act-2018.md#DLM6784374)
 
 2023-01-01
@@ -14111,6 +15443,22 @@ In this schedule, unless the context otherwise requires,—
 [Student Allowances Amendment Regulations 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md)
 
 refer to Schedule 1 clause 6(5) for revocation date (Doreen 25/2/2021)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS277923"></a>
 
@@ -14130,6 +15478,30 @@ refer to Schedule 1 clause 6(5) for revocation date (Doreen 25/2/2021)
 (2) Despite any other provision of this Act, a provision in any of [sections 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [158](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [clauses 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of Schedule 6 of the 1989 Act, as the provision read immediately before the commencement of this clause, continues to apply until the date on which regulations under [section 638](#LMS171547) are made that deal with the matter addressed in the provision.
 
 (3) Despite any other provision of this Act, a provision in any of [sections 238H(1) to (4) and (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [238I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [238J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and [238K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the 1989 Act, as the provision read immediately before the commencement of this clause, continues to apply until the date on which regulations under [section 648](#LMS348617) are made that deal with the matter addressed in the provision.
+
+(4) The following instruments are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) a curriculum statement under [section 60A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the 1989 Act:
+- (b) national performance measures under [section 60A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the 1989 Act:
+- (c) a notice under [section 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the 1989 Act.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subclause (4)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette*; or |  |
+|  | • notify it in the *Gazette* giving a general description and indicating where the full text can be obtained |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS338941"></a>
 
@@ -14212,8 +15584,28 @@ An enrolment scheme that complies with [section 71](#LMS258123) (regardless of w
 
 (8) Any rules made under subclause (6)—
 
-- (a) must comply with the process set out in [section 452(4) to (7)](#LMS172300); and
-- (b) expire with the close of 31 December 2022.
+- (a) must comply with the process set out in [section 452(4) and (5)](#LMS172300); and
+- (b) expire with the close of 31 December 2022; and
+- (c) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it on an Internet site maintained by, or on behalf of, NZQA |  |
+|  | • make it available in printed form for purchase at a reasonable price on request by members of the public |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12(8)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 12(8)(c): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS259714"></a>
 
@@ -14406,7 +15798,19 @@ In this subpart, unless the context otherwise requires,—
 - (a) consistent with Te Pūkenga—New Zealand Institute of Skills and Technology’s responsibilities under the charter set out in [Schedule 13](#LMS253892); and
 - (b) in the interests of the tertiary education system and the nation as a whole.
 
+(5) An order under subclause (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 30
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -14415,6 +15819,7 @@ In this subpart, unless the context otherwise requires,—
 - Schedule 1 clause 21(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Schedule 1 clause 21(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Schedule 1 clause 21(4)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 21(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -14875,20 +16280,27 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 
 **assets** has the same meaning as in [section 10(6)](#LMS171311)
 
-**former ITO** means an industry training organisation listed in [clause 44(a)](#LMS275856) that was recognised under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the 1992 Act and whose recognition was in force immediately before that date
+**former ITO** means an industry training organisation listed in [clause 44(1)(a)](#LMS275856) that was recognised under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the 1992 Act and whose recognition was in force immediately before that date
 
 **transition period** means the period beginning on 1 April 2020 and ending with the close of 31 December 2022
 
 **transitional ITO** means—
 
 - (a) a former ITO:
-- (b) a body corporate that is recognised by the Minister under [clause 44(b)](#LMS275856)
+- (b) a body corporate that is recognised by the Minister under [clause 44(1)(b)](#LMS275856)
 
 **workforce development council** means a workforce development council established under [section 363](#LMS253764).
 
 (2) In clauses 44 to 58, unless the context otherwise requires, **provider**, **specified industries**, **trainee**, and **work-based training** have the same meanings as in [section 10(1)](#LMS171311).
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 52
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 42 **former ITO**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 42 **transitional ITO** paragraph (b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS275855"></a>
 
@@ -14902,7 +16314,7 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 
 #### 44 Recognition of transitional ITOs
 
-The following are recognised as transitional ITOs for the purposes of [clauses 45 to 58](#LMS275857):
+(1) The following are recognised as transitional ITOs for the purposes of [clauses 45 to 58](#LMS275857):
 
 - (a) each of the following former ITOs:
   - (i) Boating Industries Association of New Zealand Incorporated:
@@ -14916,20 +16328,39 @@ The following are recognised as transitional ITOs for the purposes of [clauses 4
   - (ix) Service Skills Institute Incorporated:
   - (x) Skills Active Aotearoa Limited:
   - (xi) The Skills Organisation Incorporated:
-- (b) any body corporate recognised by the Minister, by notice in the *Gazette*, as a transitional ITO for the purposes of [clauses 45 to 58](#LMS275857).
+- (b) any body corporate recognised by the Minister, by notice, as a transitional ITO for the purposes of [clauses 45 to 58](#LMS275857).
+
+(2) A notice under subclause (1)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 54
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 44(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 44(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS275857"></a>
 
 #### 45 Effect of recognition
 
-(1) A transitional ITO recognised under [clause 44(a)](#LMS275856)—
+(1) A transitional ITO recognised under [clause 44(1)(a)](#LMS275856)—
 
 - (a) is recognised for the 1 or more specified industries for which it was recognised under Part 2 of the 1992 Act immediately before 1 April 2020; and
 - (b) must carry out the 1 or more activities described in subclause (3) in relation to the specified industries for which it was previously recognised under the 1992 Act.
 
-(2) A transitional ITO recognised under [clause 44(b)](#LMS275856)—
+(2) A transitional ITO recognised under [clause 44(1)(b)](#LMS275856)—
 
 - (a) is recognised for the 1 or more industries specified in the notice given by the Minister when recognising the transitional ITO; and
 - (b) must carry out the 1 or more activities described in subclause (3) and specified in the notice.
@@ -14941,6 +16372,13 @@ The following are recognised as transitional ITOs for the purposes of [clauses 4
 - (c) the apprenticeship training activities described in [section 376(2)](#LMS253770).
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 55
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 45(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 45(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS275858"></a>
 
@@ -14961,12 +16399,31 @@ The following are recognised as transitional ITOs for the purposes of [clauses 4
 
 #### 47 Minister may change specified industries or activities of transitional ITO
 
-The Minister may, by notice in the *Gazette*, change—
+(1) The Minister may, by notice, change—
 
 - (a) the specified industries covered by a transitional ITO; or
 - (b) the activities that must be carried out by the transitional ITO in relation to those industries.
 
+(2) A notice under subclause (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 57
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 47(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 47(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS275860"></a>
 
@@ -14994,7 +16451,50 @@ The Minister may, by notice in the *Gazette*, change—
 
 (3) Despite subclause (1), [section 11E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the 1992 Act (as applied by subclause (2)(g)) applies to a transitional ITO only while the transitional ITO continues to exercise any standard-setting powers for the specified industries covered by the transitional ITO.
 
+(4) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) an apprenticeship training code under [section 13F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the 1992 Act:
+- (b) a levy order under [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the 1992 Act.
+
+(5) Despite the amendment of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 and [Schedule 4](../2019/58-legislation-act-2019.md#DLM7298608) of the Legislation Act 2019 by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020,—
+
+- (a) [subpart 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 continues to apply to a levy order under [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the 1992 Act that is made before the main commencement date (*see also* [clause 34](../2019/58-legislation-act-2019.md#DLM7298595) of Schedule 1 of the Legislation Act 2019):
+- (b) [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019 applies to a levy order under [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the 1992 Act if it is made on or after the main commencement date.
+
+(6) For the purposes of subclause (5), **main commencement date** has the meaning given in [clause 2](../2019/58-legislation-act-2019.md#DLM7298528) of Schedule 1 of the Legislation Act 2019.
+
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 58
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subclause (4)(a)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette*, or notify it in the *Gazette* giving enough information to identify it and stating where copies of it may be obtained |  |
+|  | • make it available at every office of the TEC |  |
+|  | • publish it on the TEC's Internet site |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subclause (4)(b)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 48(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 48(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 48(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS275861"></a>
 
@@ -15077,7 +16577,7 @@ Despite [section 420(1)](#LMS353053), the Minister may direct that funding be pr
 
 #### 55 Cancellation of recognition of transitional ITO
 
-(1) The Minister may, by notice in the *Gazette*, cancel the recognition of a transitional ITO—
+(1) The Minister may, by notice, cancel the recognition of a transitional ITO—
 
 - (a) if it asks the Minister to cancel its recognition; or
 - (b) if the circumstances described in subclause (2) apply; or
@@ -15106,7 +16606,26 @@ Despite [section 420(1)](#LMS353053), the Minister may direct that funding be pr
 
 (5) No notice is required to be given to a transitional ITO for a withdrawal under subclause (4).
 
+(6) A notice under subclause (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 65
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 55(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 55(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS275867"></a>
 
@@ -15615,7 +17134,7 @@ The Teaching Council must deregister a person if—
 
 - (a) a practising certificate issued to a teacher who already holds a current practising certificate expires—
   - (i) on the third anniversary of the day on which the certificate already held expires; or
-  - (ii) at any earlier time that the Teaching Council specifies, by notice in the *Gazette*, in respect of any or all kinds of practising certificate:
+  - (ii) at any earlier time that the Teaching Council specifies, by notice, in respect of any or all kinds of practising certificate (*see* subclause (8A):
 - (b) a practising certificate issued to a teacher who does not already hold a current practising certificate expires—
   - (i) on the third anniversary of the day it is issued; or
   - (ii) at any earlier time that the Teaching Council decides in accordance with the standards and criteria maintained under [section 479(1)(j)](#LMS172214).
@@ -15643,12 +17162,31 @@ The Teaching Council must deregister a person if—
 
 (8) A renewed practising certificate to which subclause (7) applies must be treated as being suspended under [section 498](#LMS172237), and its suspension expires when the suspension of the previous practising certificate held by its holder would have expired.
 
+(8A) A notice under subclause (4)(a)(ii) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (9) In this clause, **satisfactory recent teaching experience**, in relation to any person at any time, means either of the following, satisfactorily completed by the person during the 5 years before that time:
 
 - (a) an uninterrupted period of employment of 2 years (or some shorter period or periods approved by the Teaching Council for the person) in a teaching position or teaching positions; or
 - (b) a period of employment of 2 years (or some shorter period or periods approved by the Teaching Council for the person) in a position (or positions) that (or each of which) in the Teaching Council's opinion was equivalent to a teaching position in an educational institution in New Zealand approved by the Teaching Council for the purposes of this schedule.
 
 1989 No 80 [s 361](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 10(4)(a)(ii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 3 clause 10(8A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS171861"></a>
 
@@ -16536,7 +18074,7 @@ By enrolling a student at a State integrated school, a parent is taken to have a
 
 (1) The proprietor of a State integrated school may, if the integration agreement for the school provides, enter into an agreement with the parents or other persons accepting responsibility for the education of a child that provides that the parents or other persons must pay attendance dues as a condition of the child’s enrolment at the school.
 
-(2) The dues must be established for the State integrated school or group of State integrated schools at the rates, and subject to any conditions, approved by the Minister by notice in the *Gazette*.
+(2) The dues must be established for the State integrated school or group of State integrated schools at the rates, and subject to any conditions, approved by the Minister by notice.
 
 (3) Revenue received by the proprietor from attendance dues must be used solely for the following:
 
@@ -16546,7 +18084,29 @@ By enrolling a student at a State integrated school, a parent is taken to have a
 
 (4) No revenue received by the proprietor from attendance dues may be used to provide or improve the State integrated school buildings and associated facilities to a standard higher than that approved by the Secretary as appropriate for a comparable State school.
 
+(5) A notice approved by the Minister under subclause (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named State integrated schools.
+
+(6) If a notice is not secondary legislation, the Minister must publish it in the *Gazette*.
+
 1989 No 80 [s 447](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 30(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 6 clause 30(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 6 clause 30(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS177883"></a>
 
@@ -19012,11 +20572,17 @@ A levy order may require qualifying members of the levy group to provide informa
 (1) A levy order expires 5 years after the day on which it was made unless it is sooner—
 
 - (a) revoked; or
-- (b) disallowed under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+- (b) disallowed under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298430) of Part 5 of the Legislation Act 2019.
 
 (2) A levy order is revoked if the workforce development council responsible for administering the levy is disestablished under [section 364](#LMS267768).
 
 1989 No 80 [s 507](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); 1992 No 55 [s 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 16 clause 4(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS289528"></a>
 
@@ -19419,7 +20985,7 @@ A proposed plan must—
 
 #### 6 Content of, and processes for submitting, proposed plans prescribed by TEC
 
-(1) TEC must prescribe and give public notice of—
+(1) TEC must prescribe—
 
 - (a) the content of organisations’ proposed plans (being the particular matters that proposed plans must address or include in order to meet the requirements in [clause 4](#LMS172374)); and
 - (b) the kinds of background or supplementary information that TEC requires an organisation to provide in relation to a proposed plan; and
@@ -19430,14 +20996,29 @@ A proposed plan must—
 - (a) standard content, as well as different content applying to different organisations, groups of organisations, or types of organisation; and
 - (b) different information, timetables, and processes for different organisations, groups of organisations, or types of organisation.
 
-(3) Notices given may be—
+(3) Instruments by which matters are prescribed under subclause (1) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) given at different times; and
-- (b) amended by TEC.
-
-(4) TEC must give public notice of a significant amendment made under subclause (3)(b).
+(4) *\[Repealed\]*
 
 1989 No 80 [s 159R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must give public notice of it | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 18 clause 6(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 18 clause 6(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 18 clause 6(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS172377"></a>
 
@@ -19471,7 +21052,25 @@ TEC may, by notice in writing, exempt an organisation from complying with any of
 
 (4) If TEC exempts an organisation under subclause (1), TEC may fund that organisation under [section 428](#LMS172409) as if it were an organisation for which a funding mechanism provides for funding other than via plans.
 
+(5) A notice under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named organisations.
+
 1989 No 80 [s 159U](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 18 clause 9(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS172381"></a>
 
@@ -19548,7 +21147,25 @@ TEC may permit more than 1 organisation to prepare and submit a combined propose
 
 (6) [Section 305](#LMS202350) sets out the accountability requirements for institutions.
 
+(7) An exemption under subclause (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named organisations.
+
 1989 No 80 [s 159YD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 18 clause 13(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Expiry of funding approval
 
@@ -19673,8 +21290,8 @@ The effect of the expiry of funding approval is that—
 (3) TEC must—
 
 - (a) set the criteria for significant amendment to a plan; and
-- (b) set the criteria for replacement of a plan; and
-- (c) publish those criteria in the *Gazette*.
+- (b) set the criteria for replacement of a plan.
+- (c) *\[Repealed\]*
 
 (4) An organisation that proposes to make a significant amendment to, or to replace, a plan must consult—
 
@@ -19697,7 +21314,39 @@ The effect of the expiry of funding approval is that—
 
 (9) Nothing in this clause prohibits an organisation from making an amendment to a plan that is not a significant amendment.
 
+(10) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) an instrument setting criteria under subclause (3):
+- (b) an instrument under subclause (6)(a) prescribing requirements for the content of a significant amendment or replacement.
+
 1989 No 80 [s 159YK](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subclause (10)(a)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subclause (10)(b)** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 18 clause 20(3)(c): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 18 clause 20(10): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS172403"></a>
 
@@ -19749,7 +21398,7 @@ A significant amendment made to a plan under [clause 22](#LMS172404)—
 
 #### 24 Summary of plans
 
-(1) TEC must prescribe and give public notice of the matters that an organisation that has a plan must include in a plan summary.
+(1) TEC must prescribe the matters that an organisation that has a plan must include in a plan summary.
 
 (2) An organisation that has a plan must ensure that—
 
@@ -19757,7 +21406,28 @@ A significant amendment made to a plan under [clause 22](#LMS172404)—
 - (b) copies of that plan summary may be obtained either at no cost or no more than a reasonable cost; and
 - (c) the plan summary contains the matters prescribed.
 
+(3) Instruments by which matters are prescribed under this clause are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 159YO](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • give public notice of it |  |
+|  | • comply with subclause (2) |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 18 clause 24(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 18 clause 24(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Funding other than via plans
 
@@ -19796,7 +21466,25 @@ A significant amendment made to a plan under [clause 22](#LMS172404)—
 
 (6) [Section 305](#LMS202350) sets out the accountability requirements for institutions.
 
+(7) An exemption under subclause (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named organisations.
+
 1989 No 80 [s 159ZE](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 18 clause 25(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS172412"></a>
 
@@ -20195,16 +21883,51 @@ A member of the Teaching Council is not personally liable for any act done or om
 (2) Instructions issued under subclause (1)—
 
 - (a) must be complied with by schools; and
-- (b) may apply to all or specified schools or classes of school; and
-- (c) must be notified in the *Gazette*, either in full, or by a notice outlining the content of the instructions and stating where a copy can be obtained, along with the date on which the instructions take effect; and
-- (d) may be amended or revoked, in which case notice of the amendment or revocation must be given in the *Gazette*, as described in paragraph (c).
+- (b) may apply to all or specified schools or classes of school.
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
 
 (3) The Secretary may issue guidelines to State schools about either or both of the following matters:
 
 - (a) the basis on which the Secretary's powers in relation to enrolment schemes may be exercised (including, in particular, the power in [clause 14(2)(a)](#LMS177658) relating to the determination of whether an applicant lives within a home zone or outside it):
 - (b) the manner in which schools must conduct reviews under [clause 13](#LMS177657) (which relates to the review of a student's enrolment).
 
+(4) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) instructions under subclause (1):
+- (b) guidelines under subclause (3).
+
 1989 No 80 [s 11G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subclause (1)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it, and the date on which it takes effect, in the *Gazette*; or |  |
+|  | • notify it in the *Gazette* outlining its content and stating where a copy of it can be obtained and the date on which it takes effect |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subclause (3)** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 20 clause 3(2)(c): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 20 clause 3(2)(d): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 20 clause 3(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS177648"></a>
 
@@ -20445,9 +22168,28 @@ The Secretary must, at least once every 3 years after the date on which an enrol
 - (e) in the case of a designated character school, the application of [section 71](#LMS258123) and [clauses 2 to 15](#LMS177646) must not result in inconsistency with its school charter or section 204; and
 - (f) in the case of a State integrated school, the application of [section 71](#LMS258123) and [clauses 2 to 15](#LMS177646) must not result in inconsistency with the school’s integration agreement or [Schedule 6](#LMS176174).
 
-(2) Clauses 1 to 15 do not apply to any State school of a type specified by the Secretary by notice in the *Gazette*.
+(2) Clauses 1 to 15 do not apply to any State school of a type specified by the Secretary by notice.
+
+(3) A notice under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1989 No 80 [s 11PB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 20 clause 16(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 20 clause 16(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS177662"></a>
 
@@ -20474,7 +22216,7 @@ The Secretary must, at least once every 3 years after the date on which an enrol
 
 #### 1 Length of school year
 
-(1) The Minister may, before 1 July in any year, specify the number of half-days on which schools must be open during the next year.
+(1) The Minister may, by notice before 1 July in any year, specify the number of half-days on which schools must be open during the next year.
 
 (2) For the purposes of subclause (1), different numbers may be fixed for schools of different classes or descriptions.
 
@@ -20484,13 +22226,32 @@ The Secretary must, at least once every 3 years after the date on which an enrol
 
 (5) If the Minister fails to specify the number of half-days on which schools must be open in any year, the number specified for the previous year applies for that year.
 
+(6) A notice under subclause (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 65A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21 clause 1(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 21 clause 1(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS177710"></a>
 
 #### 2 Terms
 
-(1) The Minister may, before 1 July in any year, specify (by reference to specific dates, specified days, the number of half-days determined under [clause 1](#LMS176266), or any 2 or more of those means)—
+(1) The Minister may, by notice before 1 July in any year, specify (by reference to specific dates, specified days, the number of half-days determined under [clause 1](#LMS176266), or any 2 or more of those means)—
 
 - (a) the terms that schools must observe during the next year; or
 - (b) a means for ascertaining or determining those terms.
@@ -20517,7 +22278,26 @@ The Secretary must, at least once every 3 years after the date on which an enrol
 
 (8) If the Minister fails to specify terms, or a means of ascertaining or determining them, in any year, the terms specified for the previous year apply for that year.
 
+(9) A notice under subclause (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1989 No 80 [s 65B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21 clause 2(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 21 clause 2(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS177711"></a>
 
@@ -20531,15 +22311,36 @@ The Secretary must, at least once every 3 years after the date on which an enrol
 - (d) if 1 January falls on a Saturday or a Sunday, the following Monday and Tuesday; and
 - (e) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday.
 
-(2) However, the Minister may specify the circumstances in which boards may open the schools they administer or any of them on Saturdays or Sundays, and if the Minister does so, the schools may open.
+(2) However, the Minister may, by notice, specify the circumstances in which boards may open the schools they administer or any of them on Saturdays or Sundays, and if the Minister does so, the schools may open.
 
-(3) The Minister may, before 1 July in any year, specify days during the next year (in addition to those specified in subclause (1)) on which boards may close the schools they administer or any of them, and, if the Minister does so, schools may be closed accordingly.
+(3) The Minister may, by notice, before 1 July in any year, specify days during the next year (in addition to those specified in subclause (1)) on which boards may close the schools they administer or any of them, and, if the Minister does so, schools may be closed accordingly.
 
 (4) If the Minister fails to specify days on which schools may be closed for any year, the days on which the schools may be closed are the days specified for the previous year.
 
-(5) The Minister may specify the circumstances in which boards may close the schools they administer or any of them, and, if the Minister does so, subject to [clause 1](#LMS176266), the schools may be closed accordingly.
+(5) The Minister may, by notice, specify the circumstances in which boards may close the schools they administer or any of them, and, if the Minister does so, subject to [clause 1](#LMS176266), the schools may be closed accordingly.
+
+(6) A notice under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1989 No 80 [s 65C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21 clause 3(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 21 clause 3(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 21 clause 3(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 21 clause 3(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS177712"></a>
 
@@ -21126,7 +22927,7 @@ Nothing in this Act requires or permits a board or a special institution to hold
 
 (1) A person is not capable of being a board member or a member of a committee of a board if the total of all payments made or to be made by or on behalf of the board in respect of all contracts made by it in which that person is concerned or interested exceeds in any financial year—
 
-- (a) the amount determined for the purpose by the Secretary, in consultation with the Auditor-General, by notice in the *Gazette*; or
+- (a) the amount determined for the purpose by the Secretary, in consultation with the Auditor-General, *see* subclause (4A); or
 - (b) in the absence of an amount determined under paragraph (a), $25,000.
 
 (2) For the purposes of subclause (1), a board member or a member of a committee of a board is to be treated as being concerned or interested in a contract made by a board with a company if—
@@ -21140,6 +22941,8 @@ Nothing in this Act requires or permits a board or a special institution to hold
 
 - (a) a person is not disqualified under this clause if the Secretary approves the contract at the request of the board, whether or not the contract is already entered into; and
 - (b) the Secretary may, by notice in the *Gazette*, issue guidelines setting out the basis on which applications for approval under paragraph (a) are to be considered.
+
+(4A) A determination under subclause (1)(a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (5) In this clause,—
 
@@ -21157,6 +22960,23 @@ Nothing in this Act requires or permits a board or a special institution to hold
 - (b) includes any subsidiary transaction relating to the contract or subcontract.
 
 1989 No 80 [s 103A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 23 clause 10(1)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 23 clause 10(4A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS177824"></a>
 
@@ -21332,16 +23152,42 @@ The Secretary may cause to be assigned a national student number to—
   - (iv) statistical purposes:
   - (v) research purposes:
   - (vi) ensuring that student educational records are accurately maintained:
-  - (vii) establishing and maintaining student identities to support online learning; and
-- (d) must give notice of each authorisation, requirement, condition, and restriction in the *Gazette*.
+  - (vii) establishing and maintaining student identities to support online learning.
+- (d) *\[Repealed\]*
 
-(2) The notice must specify when an authorisation, requirement, condition, or restriction takes effect, which must be a date on or after the date the notice is gazetted.
+(2) *\[Repealed\]*
 
 (3) An authorisation, requirement, restriction, or condition may be made generally (by reference to a class of specified user) or specifically (by reference to a named specified user).
 
 (4) A specified user must use national student numbers in accordance with the restrictions and conditions that apply.
 
+(5) An authorisation, requirement, condition, or restriction under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named specified users.
+
+(6) If an authorisation, requirement, condition, or restriction is not secondary legislation,—
+
+- (a) it must be made by notice in the *Gazette*; and
+- (b) it must take effect on the date specified in the notice, which date must be on or after the date on which the notice is gazetted.
+
 1989 No 80 [s 344](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 24 clause 4(1)(d): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 24 clause 4(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 24 clause 4(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 24 clause 4(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS267887"></a>
 
@@ -21398,13 +23244,36 @@ In this schedule, unless the context otherwise requires,—
 
 #### 3 Power for Secretary to direct education entities in relation to COVID-19 measures
 
-The Secretary may, for the purpose of this schedule, direct the governing body of an education entity (or the governing bodies of a class of education entities) to comply with any specified requirements—
+(1) The Secretary may, for the purpose of this schedule, direct the governing body of an education entity (or the governing bodies of a class of education entities) to comply with any specified requirements—
 
 - (a) to close or open the education entity or any part of it (including in relation to all students or any specified category, class, or year group of students):
 - (b) for the operation, control, or management of the education entity:
 - (c) to provide education or instruction through the education entity in any specified ways (for example, through distance or online learning).
 
+(2) A direction under this clause—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) comes into force when it is made or at a later date specified in it, even if it is not yet published.
+
 1989 No 80 [s 476C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • publish it on an Internet site maintained by, or on behalf of, the Ministry |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 25 clause 3(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS339290"></a>
 
@@ -21418,9 +23287,9 @@ The Secretary may, for the purpose of this schedule, direct the governing body o
 
 <a id="LMS339291"></a>
 
-#### 5 Publication and review of directions
+#### 5 Expiry of directions
 
-(1) As soon as practicable after a direction is given, the Secretary must ensure that it is published in the *Gazette* and on an Internet site maintained by or on behalf of the Ministry.
+(1) *\[Repealed\]*
 
 (2) A direction expires on the earlier of—
 
@@ -21428,6 +23297,13 @@ The Secretary may, for the purpose of this schedule, direct the governing body o
 - (b) the end of the period for which the epidemic notice for COVID-19 is in force.
 
 1989 No 80 [s 476E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 25 clause 5 heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 25 clause 5(1): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS339292"></a>
 
@@ -24042,23 +25918,27 @@ In [regulation 2](../../../secondary-legislation/pco-drafted/1980/102-united-wor
 
 **[Wanganui Regional Community Polytechnic Disestablishment and Incorporation into Universal College of Learning Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/406-wanganui-regional-community-polytechnic-disestablishment-and-incorporation-into.md) (SR 2001/406)**
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Education and Training Act 2020 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Education and Training Act 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 [Education and Training (Grants—Budget Measures) Amendment Act 2021](../2021/28-education-and-training-grantsbudget-measures-amendment-act-2021.md#LMS496591) (2021 No 28)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Education (Name Change for NZIST) Order 2020 (LI 2020/260): [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md)
 
