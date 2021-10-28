@@ -10,9 +10,9 @@ gazetted: "2005-04-14"
 
 # Land Transport Management (Road Tolling Scheme for Northern Gateway) Order 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/92/en/2015-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/92/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2015
+**Version as at:** 28 October 2021
 
 **Former title:** Land Transport Management (Road Tolling Scheme for ALPURT B2) Order 2005
 
@@ -24,9 +24,9 @@ At Wellington this 11th day of April 2005
 
 Present:<br>The Right Hon Helen Clark presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Ministry of Transport.
 
@@ -199,7 +199,9 @@ In this order, unless the context otherwise requires,—
 - (a) for a motor vehicle with a gross vehicle mass of more than 3 500 kilograms, $3.60 including goods and services tax; and
 - (b) for any other motor vehicle, $1.80 including goods and services tax.
 
-(3) At least 28 days before a toll takes effect, the Agency must publish the details of the toll on an Internet site maintained by or on behalf of the Agency.
+(3) An instrument made under this clause setting tolls is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(3A) The instrument takes effect on the date specified in it, which must be at least 28 days after it is published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 (4) In this clause,—
 
@@ -210,9 +212,21 @@ In this order, unless the context otherwise requires,—
 - (a) the CPI for the June 2004 quarter; and
 - (b) the most recent CPI.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it on a website maintained by, or on behalf of, the Agency | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Clause 9: replaced, on 1 August 2015, by [clause 8](../2015/161-land-transport-management-road-tolling-scheme-for-northern-gateway-amendment.md#DLM6509939) of the Land Transport Management (Road Tolling Scheme for Northern Gateway) Amendment Order 2015 (LI 2015/161).
+- Clause 9(3): replaced, on 28 October 2021, by [regulation 128](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509254) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Clause 9(3A): inserted, on 28 October 2021, by [regulation 128](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509254) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -231,14 +245,34 @@ In this order, unless the context otherwise requires,—
   - (iii) in a specified direction; or
   - (iv) in any combination of the circumstances referred to in subparagraphs (i) to (iii).
 
-(3) The Agency must publish the details of an exemption, and its purpose, on an Internet site maintained by or on behalf of the Agency—
+(3) An exemption granted under this clause is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) at least 28 days before the exemption takes effect; or
-- (b) if it is impracticable for the Agency to comply with paragraph (a), as soon as practicable after granting the exemption.
+(4) The purpose of an exemption must be published with it.
+
+(5) An exemption takes effect on the date specified in it, which must be at least 28 days after it is published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
+
+(6) However, if it is impracticable to publish the exemption at least 28 days before the specified date, the exemption—
+
+- (a) must be published as soon as practicable after it is made; and
+- (b) takes effect on the date specified in it even if it is not yet published.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it on a website maintained by, or on behalf of, the Agency | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Clause 10: replaced, on 1 August 2015, by [clause 8](../2015/161-land-transport-management-road-tolling-scheme-for-northern-gateway-amendment.md#DLM6509939) of the Land Transport Management (Road Tolling Scheme for Northern Gateway) Amendment Order 2015 (LI 2015/161).
+- Clause 10(3): replaced, on 28 October 2021, by [regulation 129](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473443) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Clause 10(4): inserted, on 28 October 2021, by [regulation 129](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473443) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Clause 10(5): inserted, on 28 October 2021, by [regulation 129](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473443) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Clause 10(6): inserted, on 28 October 2021, by [regulation 129](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473443) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -422,25 +456,29 @@ As soon as practicable after providing information to the Minister under [clause
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 14 April 2005.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Land Transport Management (Road Tolling Scheme for Northern Gateway) Order 2005 that incorporates all the amendments to that order as at the date of the last amendment to it.
+This is a consolidation of the Land Transport Management (Road Tolling Scheme for Northern Gateway) Order 2005 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 128](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509254), [129](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473443)
 
 [Land Transport Management (Road Tolling Scheme for Northern Gateway) Amendment Order 2015](../2015/161-land-transport-management-road-tolling-scheme-for-northern-gateway-amendment.md#DLM6509921) (LI 2015/161)
 
