@@ -10,7 +10,9 @@ gazetted: "2017-07-13"
 
 # Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/158/en/2017-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/158/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 Patsy Reddy, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 10th day of July 2017
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These regulations are made under [section 186](../../../act/public/1996/88-fisheries-act-1996.md#DLM397972) of the Fisheries Act 1996 and [section 58(2) and (3)](../../../act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2922965) of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010 on the advice and with the consent of the Executive Council.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+These regulations are made under [section 186](../../../act/public/1996/88-fisheries-act-1996.md#DLM397972) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) and [section 58(2) and (3)](../../../act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2922965) of the [Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010](../../../act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921817) on the advice and with the consent of the Executive Council.
 
 **Regulations**
 
@@ -108,7 +116,7 @@ These regulations are the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa R
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**2010 Act** means the [Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010](../../../act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921817)
+**2010 Act** means the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010
 
 **chief executive** has the meaning given in [section 2(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
@@ -508,7 +516,7 @@ These regulations are the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa R
 - (a) make a decision under subclause (5) as soon as is reasonably practicable, but no later than 40 working days after receiving the documents sent under subclause (4); and
 - (b) in making the decision, have no regard to whether time periods specified in these regulations were complied with.
 
-(7) Unless the Minister is satisfied that the final version of the proposed bylaws would have an undue adverse effect on fishing, the Minister must publish that version in the *Gazette* as soon as practicable.
+(7) Unless the Minister is satisfied that the final version of the proposed bylaws would have an undue adverse effect on fishing, the Minister must make that version of the bylaws as soon as practicable.
 
 (8) If the Minister is satisfied that the final version of the proposed bylaws would have an undue adverse effect on fishing, the Minister must, no more than once,—
 
@@ -525,6 +533,25 @@ These regulations are the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa R
 **proposed bylaw area** means the part of the Upper Waikato fisheries area where the proposed bylaws, if made, will apply
 
 **undue adverse effect on fishing** means an undue adverse effect on customary fishing, commercial fishing, or recreational fishing.
+
+(10) Bylaws made under this regulation are secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(7): amended, on 28 October 2021, by [regulations 44(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509174) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 17(10): inserted, on 28 October 2021, by [regulations 44(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509174) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
 
 ### Bylaws for Wharepūhunga and Korakonui sub-catchment
 
@@ -555,8 +582,14 @@ These regulations are the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa R
 
 Bylaws made under these regulations come into force and take effect—
 
-- (a) 28 days after the Minister has notified them in the *Gazette*; or
+- (a) 28 days after they are published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104); or
 - (b) at a later date, if specified in the bylaws.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20(a): amended, on 28 October 2021, by [regulation 45](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473703) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
 
 ### Enforcement
 
@@ -652,62 +685,26 @@ A person commits an offence against these regulations if the person—
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM7292795"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations come into force on the 28th day after the date on which they are notified in the *Gazette*.
-
-These regulations, which are made under [section 186](../../../act/public/1996/88-fisheries-act-1996.md#DLM397972) of the Fisheries Act 1996 and [section 58(2) and (3)](../../../act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2922965) of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010, provide for Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi to undertake customary gathering in the Upper Waikato fisheries area and, in the case of Raukawa, also in the sub-catchment, through the issuing of customary authorisations in respect of fisheries resources managed under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191).
-
-*[Regulations 1](#DLM7292704) and [2](#DLM7292705)* set out, respectively, the Title of the regulations and the date when they come into force. *Regulation 2* also specifies that only when the stated pre-condition is met do the [Fisheries (Kaimoana Customary Fishing) Regulations 1998](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) cease to apply to the management of customary gathering in the Upper Waikato fisheries area and the sub-catchment.
-
-*[Regulation 3](#DLM7292706)* sets out the background to the making of these regulations, namely the agreements relating to the Waikato River and the Wharepūhunga and Korakonui sub-catchment entered into by the Crown, on the one hand, and each of Raukawa, Te Arawa River Iwi, and Ngāti Tūwharetoa, on the other hand. This regulation also sets out the purposes of those agreements and of these regulations.
-
-*[Regulation 4](#DLM7292708)* provides for the relationship between these regulations and other enactments.
-
-### Terms used in regulations
-
-*[Regulation 5](#DLM7292710)* sets out definitions of terms used in the regulations, including a definition of the areas to which the regulations apply, the Upper Waikato fisheries area, the part of the Waipā River that is within the sub-catchment, and the sub-catchment.
-
-*[Regulation 6(1)](#DLM7292755)* defines the activities that are customary gathering activities for specified purposes, subject to an activity being consistent with the terms of the 2010 Act, any applicable environmental plan, and [section 186](../../../act/public/1996/88-fisheries-act-1996.md#DLM397972) of the Fisheries Act 1996 (which stipulates that an activity must be neither commercial in any way nor for pecuniary gain or trade). The activities described in *paragraphs (a) to (c)* may only be carried out in the relevant areas; those described in *paragraphs (d) and (f)*, to the extent that they involve keeping fisheries resources taken from the relevant areas, are able to be carried on outside those areas (*see [regulations 4(5)](#DLM7292708) and [8(4)](#DLM7292758)*). *Regulation 6(2)* sets out the purposes for which customary gathering may be authorised and *regulation 6(3)* defines the matters in respect of which authorisations may be limited.
-
-*[Regulation 7](#DLM7292757)* empowers the Trusts each to appoint a person to be a customary authoriser, set the terms of appointment and the powers of that person, amend the terms and powers under appointment, or cancel an appointment.
-
-*[Regulation 8](#DLM7292758)* makes provision for places to be designated, by agreement of the chief executive and a Trust, as places where fisheries resources may be kept by a Trust under agreed conditions, as a customary gathering activity.
-
-### Customary authorisations
-
-*[Regulation 9](#DLM7292761)* provides for applications to be made for customary authorisations; *[regulations 10](#DLM7292762) and [11](#DLM7292763)* provide for the issuing and the use of customary authorisations.
-
-*[Regulation 12](#DLM7292764)* sets out the relationship between customary authorisations and bylaws in the case of an inconsistency.
-
-### Recording and reporting
-
-*[Regulation 13](#DLM7292766)* sets out the requirement for record keeping by the Trusts and all customary authorisers.
-
-*[Regulation 14](#DLM7292767)* sets out the record-keeping requirements and *[regulation 15](#DLM7292768)* specifies the reporting obligations for the Trusts, customary authorisers, and the holders of authorisations.
-
-### Bylaws
-
-*[Regulation 16](#DLM7292770)* provides a bylaw-making power for a Trust in relation to the Upper Waikato fisheries area. *[Regulation 17](#DLM7292775)* sets out the procedure for the Trust and the Minister that applies to the making of bylaws. Any bylaws prepared by the Trusts must be submitted to the Minister responsible for administration of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), who must consider them in the light of certain criteria and determine whether the proposed bylaws would have an undue adverse effect on fishing. If the Minister is satisfied that there would be no undue effect, the Minister must publish the proposed bylaws, but if the Minister decides that the proposed bylaws would have an undue adverse effect on fishing, the Trust promoting the bylaws must be given the opportunity to amend them. *[Regulation 18](#DLM7292781)* empowers the Raukawa Settlement Trust and the Maniapoto Maori Trust Board to co-operate to make joint bylaws for the sub-catchment, in compliance with the process set out in the [Raukawa Claims Settlement Act 2014](../../../act/public/2014/7-raukawa-claims-settlement-act-2014.md#DLM5323400). *[Regulation 19](#DLM7292783)* provides for a Trust to propose minor and technical amendments to a bylaw, or to revoke a bylaw, after discussion with the other Trusts and for such changes to be published on the Trust's Internet site when agreed, with a copy to the Minister. *[Regulation 20](#DLM7292784)* clarifies how and when bylaws made under these regulations take effect.
-
-### Enforcement
-
-*[Regulations 21](#DLM7292786), [22](#DLM7292787), and [23](#DLM7292788)* set out, respectively, the offences that apply under the regulations, certain defences that may be raised in any proceedings for an offence against these regulations (including the defence under [section 241](../../../act/public/1996/88-fisheries-act-1996.md#DLM398695) of the Fisheries Act 1996), and the applicable penalties.
-
-### Administrative matters
-
-*[Regulations 24](#DLM7292790) and [25](#DLM7292791)* provide a power for both the chief executive and the Trusts to prescribe forms, set out the status of those forms, and provide for the Trusts' duties, functions, and powers for the purposes of these regulations.
-
-### Consequential amendment
-
-*[Regulation 26](#DLM7292793)* sets out a consequential amendment to the [Fisheries (Kaimoana Customary Fishing) Regulations 1998](../1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md#DLM267986). This amendment is consequential on the provision of *[regulation 4(4)](#DLM7292708)*.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 13 July 2017.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Regulations 2017 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 44](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509174), [45](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473703)
