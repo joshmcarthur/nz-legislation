@@ -9,17 +9,17 @@ assent: "1989-03-22"
 
 # Corporations (Investigation and Management) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 22 March 1989
 
 **Commencement:** 22 March 1989
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -723,7 +723,19 @@ If the Registrar or the FMA gives a notice to a corporation under [section 30](#
 
 (5) Subsections (1)(a) and (2) are subject to [section 139J(4)](157-reserve-bank-of-new-zealand-act-1989.md#DLM5828740) of the Reserve Bank of New Zealand Act 1989.
 
+(8) An Order in Council under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1964 No 134 s 38R(2), (3); 1986 No 131 s 10
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -731,6 +743,7 @@ If the Registrar or the FMA gives a notice to a corporation under [section 30](#
 - Section 38(3): added, on 26 April 1999, by [section 2](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22794) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Section 38(4): added, on 26 April 1999, by [section 2](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22794) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Section 38(5): inserted, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+- Section 38(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1108,10 +1121,23 @@ notwithstanding the existence, or the terms and conditions, of any security over
 
 (4) Nothing in this section limits or affects any other enactment which provides for the winding up or liquidation or dissolution of any body corporate or any class of body corporate.
 
+(5) An Order in Council under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 52: substituted, on 1 July 1994, by [section 3](../1993/113-corporations-investigation-and-management-amendment-act-1993.md#DLM327441) of the Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113).
 - Section 52(1)(a): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 52(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1245,7 +1271,7 @@ A statutory manager of an insurer to whom [Part 10](../2001/49-injury-prevention
 <details><summary>Amendment history</summary>
 
 - Section 59A: substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
-- Section 59A heading: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010  (2010 No 1).
+- Section 59A heading: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 59A: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
@@ -1332,7 +1358,19 @@ subject to statutory management, shall cease to be subject to statutory manageme
 - (b) the appointment of any person appointed as a statutory manager of every such subsidiary shall terminate on the date and at the time referred to in paragraph (a):
 - (c) the appointment of any person appointed as a member of an advisory committee under [section 60](#DLM145301) in relation to the statutory management of that subsidiary shall terminate on the date and at the time referred to in paragraph (a).
 
+(6) An Order in Council under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1964 No 134 s 38AJ; 1986 No 131 s 10
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -1349,6 +1387,7 @@ subject to statutory management, shall cease to be subject to statutory manageme
 - Section 62(5)(a): amended, on 26 April 1999, by [section 7(e)](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22799) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Section 62(5)(b): amended, on 26 April 1999, by [section 7(f)](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22799) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Section 62(5)(c): amended, on 26 April 1999, by [section 7(f)](../1999/20-corporations-investigation-and-management-amendment-act-1999.md#DLM22799) of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 62(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1528,10 +1567,33 @@ Every person who commits an offence against this Act for which no penalty is pro
 - (b) to any class of corporations or statutory managers; or
 - (c) generally to all corporations and statutory managers to which this Act applies.
 
+(4) An Order in Council under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section, unless it relates exclusively to an individual** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section that relates exclusively to an individual** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 71A: inserted, on 1 July 1994, by section 5 of the Corporations (Investigation and Management) Amendment Act 1994 (1994 No 26).
 - Section 71A(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 71A(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1599,6 +1661,24 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
   - (i) [section 38(1)](#DLM144942) (which enables an associated person of a corporation to be declared to be subject to statutory management):
   - (ii) [section 38(2)](#DLM144942) (which provides that every subsidiary of a corporation declared to be subject to statutory management shall also be subject to statutory management).
 
+(3) An Order in Council under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 75(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM3376124"></a>
 
 #### 76 Act subject to application of Cape Town Convention and Aircraft Protocol
@@ -1642,27 +1722,31 @@ The amendments made by [subpart 3](../2019/46-financial-markets-derivatives-marg
 - (a) a qualifying derivative entered into before the commencement of this clause if, on that commencement, any obligations remain under or in relation to the derivative (whether the obligations are contingent or otherwise); and
 - (b) a qualifying derivative entered into on or after the commencement of this clause.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Corporations (Investigation and Management) Act 1989 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Corporations (Investigation and Management) Act 1989 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): Part 1 [subpart 3](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158570)
 
 Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
-Electronic Interactions Reform Act 2017 (2017 No 50): [Part 3 subpart 4](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962201)
+Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 4](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962201)
 
 Land Transfer Act 2017 (2017 (No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
