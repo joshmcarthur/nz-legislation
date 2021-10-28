@@ -9,17 +9,17 @@ assent: "2017-08-14"
 
 # Rangitāne Tū Mai Rā (Wairarapa Tamaki nui-ā-Rua) Claims Settlement Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/38-rangitane-tu-mai-ra-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/38-rangitane-tu-mai-ra-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/38-rangitane-tu-mai-ra-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/38/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/38-rangitane-tu-mai-ra-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/38-rangitane-tu-mai-ra-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/38-rangitane-tu-mai-ra-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/38/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 14 August 2017
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -910,7 +910,7 @@ In this subpart,—
 **statutory plan**—
 
 - (a) means a district plan, regional coastal plan, regional plan, regional policy statement, or proposed policy statement as defined in [section 43AA](../1991/69-resource-management-act-1991.md#DLM2412743) of the Resource Management Act 1991; and
-- (b) includes a proposed plan, as defined in [section 43AAC](../1991/69-resource-management-act-1991.md#DLM2412743) of that Act.
+- (b) includes a proposed plan, as defined in [section 43AAC](../1991/69-resource-management-act-1991.md#DLM2412769) of that Act.
 
 ### Statutory acknowledgement
 
@@ -1258,7 +1258,7 @@ The protection principles are intended to prevent the values stated in the state
 
 #### 51 Regulations
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister of Conservation, make regulations for 1 or more of the following purposes:
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Conservation, make regulations for 1 or more of the following purposes:
 
 - (a) to provide for the implementation of objectives included in a strategy or plan under [section 50(1)](#DLM6929920):
 - (b) to regulate or prohibit activities or conduct by members of the public in relation to an overlay area:
@@ -1267,11 +1267,29 @@ The Governor-General may, by Order in Council made on the recommendation of the 
   - (i) a fine not exceeding $5,000; and
   - (ii) if the offence is a continuing one, an additional amount not exceeding $500 for every day on which the offence continues.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 51(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM6929922"></a>
 
 #### 52 Bylaws
 
-The Minister of Conservation may make bylaws for 1 or more of the following purposes:
+(1) The Minister of Conservation may make bylaws for 1 or more of the following purposes:
 
 - (a) to provide for the implementation of objectives included in a strategy or plan under [section 50(1)](#DLM6929920):
 - (b) to regulate or prohibit activities or conduct by members of the public in relation to an overlay area:
@@ -1279,6 +1297,24 @@ The Minister of Conservation may make bylaws for 1 or more of the following purp
 - (d) to prescribe the following fines for an offence referred to in paragraph (c):
   - (i) a fine not exceeding $5,000; and
   - (ii) if the offence is a continuing one, an additional amount not exceeding $500 for every day on which the offence continues.
+
+(2) Bylaws under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 52(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM6929923"></a>
 
@@ -1311,6 +1347,14 @@ The Minister of Conservation may make bylaws for 1 or more of the following purp
 
 - (a) subsection (2)(c) applies; or
 - (b) there is a change in the statutory management regime that applies to all or part of the overlay area.
+
+(4) The Minister of Conservation must ensure that an order under this section is published in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Section 54(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM6929925"></a>
 
@@ -2571,7 +2615,7 @@ This subpart does not limit the ability of the Crown, or a Crown body, to sell o
 | --- | --- | --- |
 | Te Taumata property | *Hawke’s Bay Land District—Tararua District*<br>3.0470 hectares, more or less, being Section 1 SO 504953. Part computer freehold register 276792. | Subject to an unregistered residential tenancy agreement. |
 | Hāmua property | *Wellington Land District—Tararua District*<br>3.8986 hectares, more or less, being Section 1 SO 505971. All *Gazette* 2009, p 3896, and all *Gazette* notice 425076.1. | Subject to the easement in gross for a right to access and maintain a monument in favour of Tararua District Council referred to in [section 63(4)](#DLM6929948). |
-| Kumeti Road property | *Hawke’s Bay Land District—Tararua District*<br>0.1453 hectares, more or less, being Section 1 SO 505701. Part *Gazette* 1976, p 69. | Together with the easement for a right of way referred to in [section 64(3)](#DLM6929948).<br>Subject to an unregistered low impact research and collection permit with national permit number TW-32116-FAU to S Trewick and M Bulgarella.<br>Subject to an unregistered low impact research and collection permit with national permit number WE-32716-FAU to Auckland Museum. |
+| Kumeti Road property | *Hawke’s Bay Land District—Tararua District*<br>0.1453 hectares, more or less, being Section 1 SO 505701. Part *Gazette* 1976, p 69. | Together with the easement for a right of way referred to in [section 64(3)](#DLM6929949).<br>Subject to an unregistered low impact research and collection permit with national permit number TW-32116-FAU to S Trewick and M Bulgarella.<br>Subject to an unregistered low impact research and collection permit with national permit number WE-32716-FAU to Auckland Museum. |
 | Rongokaha property | *Wellington Land District—Masterton District*<br>12.8362 hectares, more or less, being Section 1 SO 512435. Part *Gazette* 1889, p 880, and part *Gazette* notice B056035.1. | Subject to the easement in gross for a right to install, access, and operate an environmental monitoring station in favour of Wellington Regional Council referred to in [section 65(4)](#DLM6929950).<br>Subject to an unregistered low impact research and collection permit with national permit number WE-32716-FAU to Auckland Museum. |
 | Wi Waka property | *Wellington Land District—Tararua District*<br>0.9138 hectares, more or less, being Sections 2 and 4 SO 506789.<br>0.1453 hectares, more or less, being Section 5 SO 506789. All computer freehold register WN52/118. |  |
 
@@ -2643,21 +2687,25 @@ Despite clause 1, a notice given in accordance with clause 1(a) may be given by 
 - (a) after 5 pm on a working day; or
 - (b) on a day that is not a working day.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Rangitāne Tū Mai Rā (Wairarapa Tamaki nui-ā-Rua) Claims Settlement Act 2017 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Rangitāne Tū Mai Rā (Wairarapa Tamaki nui-ā-Rua) Claims Settlement Act 2017 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
