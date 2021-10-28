@@ -9,17 +9,17 @@ assent: "2006-11-07"
 
 # Sports Anti-Doping Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/58-sports-anti-doping-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/58/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/58-sports-anti-doping-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/58/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 7 November 2006
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by Sport New Zealand.
 
@@ -239,6 +239,32 @@ The functions of Drug Free Sport NZ are to—
 
 (5) Rules made under this section may authorise specified procedures or matters of detail to be determined by Drug Free Sport NZ, and may not be challenged on the ground that they leave such matters to the discretion of Drug Free Sport NZ.
 
+(6) Rules under this section—
+
+- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) come into force on the later of—
+  - (i) the date that is 28 days after they are published under that Act; and
+  - (ii) the date specified in the rules.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase, and a description of any material that is incorporated into it by reference |  |
+|  | • make it available for inspection free of charge at the head office of Drug Free Sport NZ |  |
+|  | • make it available for purchase at a reasonable price |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 16(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM390147"></a>
 
 #### 17 Incorporation of material by reference in rules
@@ -281,37 +307,43 @@ Material incorporated by reference in the rules that expires or is revoked or ce
 
 <a id="DLM390151"></a>
 
-#### 21 Method of making rules
+#### 21 Application of Legislation Act 2019 to material incorporated by reference
 
-(1) Rules may be made under [section 16](#DLM390146) by the chief executive of Drug Free Sport NZ publishing a notice in the *Gazette* that states the following:
+[Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to material that is incorporated by reference in the rules (or any amendment to, or replacement of, that material) merely because it is incorporated.
 
-- (a) that Drug Free Sport NZ has made rules under [section 16](#DLM390146); and
-- (b) if there is material incorporated by reference in the rules, a description of that material; and
-- (c) that the rules and the material are available for inspection during working hours, free of charge, and the location of the place or places at which they can be inspected; and
-- (d) that copies of the rules and the material can be purchased, and the location of the place or places at which they can be purchased; and
-- (e) if copies of the rules and the material are made available under [section 22(1)(c)](#DLM390153), that the rules and the material are available in other ways, and details of where or how they can be accessed or obtained.
+<details><summary>Amendment history</summary>
 
-(2) The notice in the *Gazette* need not contain the rules or the material.
+- Section 21: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
-(3) A rule comes into force 28 days after the date on which it is notified in the *Gazette* or on any later date stated in the notice.
+</details>
 
-(4) In this section and [section 22](#DLM390153), **material** means—
+<a id="DLM390153"></a>
+
+#### 22 Public access to material incorporated by reference
+
+(1) The chief executive of Drug Free Sport NZ—
+
+- (a) must make the material available for inspection during working hours, free of charge, at the head office of Drug Free Sport NZ and at any other places that the chief executive determines are appropriate; and
+- (b) must make copies of the material available for purchase at a reasonable price; and
+- (c) may make copies of the material available in any other way that the chief executive considers appropriate in the circumstances (for example, on an Internet website).
+
+(2) A failure to comply with this section does not invalidate the rules or the incorporation by reference of material in the rules.
+
+(3) In this section, **material** means—
 
 - (a) material incorporated by reference in the rules:
 - (b) any amendment to, or replacement of, that material that is incorporated in the rules or the material referred to in paragraph (a) with the amendments or replacement material incorporated:
 - (c) if the material referred to in paragraph (a) or (b) is not in an official New Zealand language, as well as the material itself, an accurate translation of the material in an official New Zealand language.
 
-<a id="DLM390153"></a>
+<details><summary>Amendment history</summary>
 
-#### 22 Public access to rules and material incorporated by reference
+- Section 22 heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 22(1)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 22(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 22(1)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 22(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
-(1) The chief executive of Drug Free Sport NZ—
-
-- (a) must make the rules and the material available for inspection during working hours, free of charge, at the head office of Drug Free Sport NZ and at any other places that the chief executive determines are appropriate; and
-- (b) must make copies of the rules and the material available for purchase at a reasonable price; and
-- (c) may make copies of the rules and the material available in any other way that the chief executive considers appropriate in the circumstances (for example, on an Internet website).
-
-(2) A failure to comply with this section does not invalidate the rules or the incorporation by reference of material in the rules.
+</details>
 
 <a id="DLM390154"></a>
 
@@ -325,17 +357,13 @@ Material incorporated by reference in the rules that expires or is revoked or ce
 
 #### 24 Application of Legislation Act 2012 to rules
 
-(1) The rules are a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
-(2) However, [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated by reference in the rules.
-
-(3) To avoid doubt, nothing in [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 applies to material incorporated by reference in the rules.
-
 <details><summary>Amendment history</summary>
 
-- Section 24: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 24: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM390156"></a>
 
@@ -829,21 +857,25 @@ The Acts specified in [Schedule 2](#DLM390406) are amended in the manner indicat
 
 [Schedule 4](../1977/110-higher-salaries-commission-act-1977.md#DLM16452): insert “The members of the Sports Tribunal of New Zealand” after “The Retirement Commissioner”.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Sports Anti-Doping Act 2006 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Sports Anti-Doping Act 2006 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
