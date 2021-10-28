@@ -9,17 +9,17 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2021-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 20 December 1994
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Inland Revenue Department.
 
@@ -1590,6 +1590,18 @@ the relevant provision is to be read as if it referred with respect to both obje
 
 </details>
 
+<a id="LMS560847"></a>
+
+#### 4AB Status of examples
+
+Examples are included in this Act only as an interpretational aid. If there is conflict between an example and a provision of this Act, the provision prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 4AB: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM350130"></a>
 
 #### 4B Application of Act in relation to Australian wine producer rebate
@@ -1722,21 +1734,39 @@ The person appointed as chief executive of the department under the [Public Serv
 
 (2) Subsection (1) does not authorise the giving of directions concerning the tax affairs of individual persons or the interpretation of tax law.
 
-**Order published**
+**Secondary legislation**
 
-(3) Every order made under subsection (1) must, as soon as practicable after it is made,—
+(3) An order under subsection (1)—
 
-- (a) be published in a publication chosen by the Commissioner; and
-- (b) be laid before the House of Representatives together with any accompanying statement of the reasons for the order and any advice of the Commissioner in relation to it.
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); but
+- (b) becomes binding on the Commissioner in accordance with subsection (4) (even if it is not yet published).
+
+**Order laid before House of Representatives**
+
+(3B) If an order is made under subsection (1), the Minister of Revenue must ensure that any accompanying statement of the reasons for the order, and any advice of the Commissioner in relation to it, is laid before the House of Representatives as soon as practicable after it is made.
 
 **Binding after 7 days**
 
 (4) An order made under subsection (1) becomes binding on the Commissioner on the 7th day after the date on which it is made.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives and comply with subsection (3B) | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 6B: replaced, on 26 June 2019, by [section 85](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS204580) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 6B(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 6B(3) heading: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6B(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6B(3B) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6B(3B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1834,13 +1864,32 @@ The person appointed as chief executive of the department under the [Public Serv
 - (g) a consultative process has been undertaken as described in [section 6F](#LMS222064), unless the Minister has dispensed with the consultative process under section 6F(3); and
 - (h) making the modification will not, in substance, have the effect of extending the period for which a modification previously made under this section, or an exemption previously granted under [section 6E](#LMS222063), applies.
 
+**Secondary legislation**
+
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 **Publication of modifications**
 
-(6) The Minister’s reasons for recommending a modification, and an explanation of the way in which the modification complies with this section, must be published together with the modification.
+(7) The Minister of Revenue’s reasons for recommending a modification, and an explanation of the way in which the modification complies with this section, must be published together with an order under this section.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| Subsection (7) must also be complied with |  |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 6D: inserted, on 26 June 2019, by [section 85](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS204580) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 6D(6) heading: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6D(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6D(7) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6D(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1896,17 +1945,32 @@ The person appointed as chief executive of the department under the [Public Serv
 - (a) unless the person chooses not to apply it; or
 - (b) only if the person chooses to apply it.
 
+**Secondary legislation**
+
+(6) An exemption under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 **Publication of exemptions**
 
-(6) The Commissioner’s reasons for granting an exemption, and an explanation of the way in which the exemption complies with this section, must be published together with the exemption.
+(7) The Commissioner’s reasons for granting an exemption, and an explanation of the way in which the exemption complies with this section, must be published together with the exemption.
 
-**Status of exemptions**
+**Example**
 
-(7) An exemption is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| Subsection (7) must also be complied with |  |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 6E: inserted, on 26 June 2019, by [section 85](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS204580) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 6E(6) heading: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6E(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6E(7) heading: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6E(7): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1985,10 +2049,26 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 
 (5) For the purpose of this section and [section 6I](#LMS345516), Inland Revenue Acts includes the [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422).
 
+**Secondary legislation**
+
+(6) An order under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 6H: inserted (with effect on 17 March 2020), on 30 April 2020, by [section 18](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340944) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 6H(1): amended (with effect on 17 March 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Section 6H(6) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6H(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2025,9 +2105,19 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 
 (4) Despite subsection (3), a person to whom a variation is available may choose whether or not to apply the variation by taking a tax position, *for example*, in a return of income, or by informing the Commissioner of their election. If the person chooses not to apply a variation, the law applies as if the variation did not apply in relation to the person.
 
-**Publication**
+**Secondary legislation**
 
-(5) The Commissioner must publish a variation made under this section in a manner chosen by the Commissioner.
+(5) A variation under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in a manner chosen by the maker | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -2036,6 +2126,8 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 - Section 6I(1)(a): amended (with effect on 17 March 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section 6I(1B) heading: inserted (with effect on 17 March 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section 6I(1B): inserted (with effect on 17 March 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Section 6I(5) heading: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6I(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2088,7 +2180,7 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 - (b) makes a loan application to the Commissioner; and
 - (c) enters into a loan contract with the Commissioner.
 
-(2) For the purposes of subsection (1)(b), the Commissioner must publish the eligibility requirements for a loan under the scheme on an internet site administered by the Commissioner.
+(2) *\[Repealed\]*
 
 (3) The person in whose name the loan application is made—
 
@@ -2114,13 +2206,27 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 
 **wage subsidy scheme** means a subsidy scheme that is established as part of the Government’s COVID-19 response measures and which the Ministry administers on behalf of the Government.
 
+(7) Eligibility requirements under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it on an internet site administered by the maker | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 7AA: inserted, on 30 April 2020, by [section 19](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340950) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 7AA(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 7AA(4B): inserted (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section 7AA(4C): inserted (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section 7AA(6) **small business cashflow scheme**: replaced (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section 7AA(6) **wage subsidy scheme**: inserted (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 7AA(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2191,11 +2297,22 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
   - (ii) if no period is set out, 6 months after the order comes into force:
 - (b) may be renewed or replaced by an Order in Council made on the recommendation of the Minister of Revenue before the date on which the order would otherwise expire.
 
-(3) An Order in Council made under subsection (1) or (2)(b) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) An Order in Council made under subsection (1) or (2)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 7AAC: inserted, on 18 February 2021, by [section 5](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452946) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
+- Section 7AAC(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2318,7 +2435,7 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 
 (1) Subject to meeting the criteria and requirements set out in the guidelines referred to in subsection (2) and the provisions of [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017, a person may give information to the Commissioner under an electronic signature.
 
-(2) The Commissioner must publish guidelines that set out the criteria and technical requirements for—
+(2) The Commissioner must make guidelines that set out the criteria and technical requirements for—
 
 - (a) the use of a valid electronic signature on documents provided to the Commissioner:
 - (b) the nature of, and circumstances in which, the Commissioner accepts information under an electronic signature.
@@ -2328,11 +2445,25 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 - (a) the document is treated as signed by the person; and
 - (b) the person is treated as complying with both the guidelines referred to in subsection (2) and [section 228](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844476) of the Contract and Commercial Law Act 2017.
 
+(4) Guidelines under subsection (2) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 13B: inserted, on 2 June 2016, by [section 78](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516116) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 13B(1): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 13B(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 13B(3)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 13B(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3370,6 +3501,10 @@ The purposes of this subpart are—
 - (d) specifying a person or class of persons who may be given an exemption from some or all of a requirement under paragraph (a), (b), or (c):
 - (e) prescribing how provisions of this Act or another Inland Revenue Act must be applied or modified for the purpose set out in [section 17B](#LMS181063).
 
+**Secondary legislation**
+
+(2B) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 **Requirements**
 
 (3) The Minister may recommend the making of regulations under this section only if satisfied that—
@@ -3399,9 +3534,21 @@ The purposes of this subpart are—
 
 (5) The review must occur after the expiry of 5 years from the commencement of this section but before the expiry of 6 years from the commencement of this section.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 17L: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 17L(2B) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 17L(2B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3671,6 +3818,10 @@ The purposes of this subpart are—
   - (i) whether further disclosure of the information is permitted:
   - (ii) whether review requirements are to be stipulated, including instances of breaches of confidentiality.
 
+**Secondary legislation**
+
+(2B) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 **Requirements for making of regulations**
 
 (3) The Minister may recommend the making of regulations under this section only if satisfied that—
@@ -3687,9 +3838,21 @@ The purposes of this subpart are—
 
 (4) An Order in Council made under the authority of this Act under [section 81BA](#DLM3997000) as repealed by the [Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55109), to the extent to which it continues to be in force, is treated as a regulation made under this section.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 18F: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 18F(2B) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 18F(2B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4190,9 +4353,22 @@ An information holder who is required to disclose information in relation to a p
 
 (2) Before recommending the making or amending of an Order in Council under this section, the Minister of Revenue must, whether before or after the date on which the [Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198101) receives the Royal assent, consult with professional accounting bodies that the Minister decides it is reasonable to consult for the purposes of this section.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 21C: inserted, on 27 February 2014, by [section 134(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198431) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 21C(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4279,10 +4455,12 @@ and shall retain all such records for a period of at least 7 years after the end
 - (a) the affairs of the taxpayer are or have been under audit or investigation by the Commissioner; or
 - (b) the Commissioner intends to conduct such an audit or investigation before the expiry of the retention period as so extended, or is actively considering any such audit or investigation.
 
-(6) The Commissioner may, by notice published in the *Gazette*, dispense any class of taxpayers from the need to retain the records, or any class of records, specified in subsection (2) or (2B), for more than 12 months following the end of the income year or tax year to which they relate where—
+(6) The Commissioner may, by notice, dispense any class of taxpayers from the need to retain the records, or any class of records, specified in subsection (2) or (2B), for more than 12 months following the end of the income year or tax year to which they relate where—
 
 - (a) the taxpayers are not provisional taxpayers; and
 - (b) the records relate to payments from which tax has been withheld or deducted at source.
+
+(6B) A notice under subsection (6) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (7) In this section, **records** includes—
 
@@ -4316,6 +4494,16 @@ and shall retain all such records for a period of at least 7 years after the end
 - (d) give public notice of an action under subsection (8)(b) or this subsection, in a publication chosen by the Commissioner.
 
 1976 No 65 s 428; 1994 No 76 s 73
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -4394,10 +4582,12 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22(4)(c): inserted, on 1 April 2008 (for a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, applying for income years starting on and after 1 April 2008), by [section 28(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185183) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section 22(5): amended (with effect on 1 April 2005), on 1 October 2006, by [section 211(7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 22(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 22(6): amended (with effect on 1 April 2005), on 1 October 2006, by [section 211(8)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(6): amended (with effect on 1 April 2005), on 1 October 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 211(8)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(6)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 22(6B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 22(7)(c): replaced, on 1 April 2017, by [section 302(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832863) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 22(7)(d): inserted, on 1 October 2006, by [section 211(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(7)(d): amended, on 21 February 2017, by [section 10(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912450) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
@@ -4876,13 +5066,26 @@ and shall retain all such records for a period of at least 7 years after the end
 - (b) adding an amount of tax to, or omitting an amount of tax from, part B, clause 1:
 - (c) adding a type of income to, or omitting a type of income from, part B, clause 2.
 
+(3B) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 **Consultation**
 
 (4) Before the Minister makes a recommendation under subsection (3), a consultative process must be undertaken that includes the distribution of the proposed amendments to [schedule 8](#LMS198013) to persons or representatives of persons that it is considered reasonable to consult for the purposes of this section.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 22J: inserted, on 1 April 2019, by [section 16(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55339) (and see [section 16(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55339) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 22J(3B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5191,9 +5394,7 @@ and shall retain all such records for a period of at least 7 years after the end
 
 (4) In making an exemption under this section, the Commissioner may set a time limit on the exemption, stating a start date and an end date, as applicable, for the exemption and the reason for setting the limit.
 
-**Legislative treatment**
-
-(5) An exemption under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -5202,7 +5403,8 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 23G(2) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 23G(3) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 23G(4) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 23G(5) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 23G(5) heading: repealed, on 28 October 2021, pursuant to [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 23G(5): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5417,12 +5619,28 @@ An employer who stops employing employees, intending that the cessation is perma
 
 (3) Before making a recommendation under subsection (2), the Minister must undertake consultation on the proposed regulation that is appropriate and reasonable for the purposes of this section.
 
+**Secondary legislation**
+
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 23N: inserted, on 1 April 2019, by [section 275](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175666) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 23N(1) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 23N(2) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 23N(3) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 23N(4) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 23N(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5467,11 +5685,27 @@ For the purposes of [sections 23H(5)](#LMS191842) and [23O](#LMS191849), **payro
 
 #### 23Q Employment income information: variation of requirements
 
-The Commissioner may vary the requirements set out in this subpart and [schedule 4](#LMS195583) for an employer or a class of employers, and the requirements apply as varied.
+**Commissioner’s power to vary**
+
+(1) The Commissioner may vary the requirements set out in this subpart and [schedule 4](#LMS195583) for an employer or a class of employers, and the requirements apply as varied.
+
+**Secondary legislation**
+
+(2) A variation under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 23Q: inserted, on 1 April 2019, by [section 275](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175666) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 23Q: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5777,11 +6011,27 @@ A payee, other than a non-resident entertainer, may apply to the Commissioner, u
 
 #### 24IB Variation of requirements
 
-The Commissioner may vary the requirements of [section 24B](#DLM1252632) and [schedule 5](#LMS195590), part A, clause 4, for a person or class of persons at any time.
+**Commissioner’s power to vary**
+
+(1) The Commissioner may vary the requirements of [section 24B](#DLM1252632) and schedule 5, part A, [clause 4](#LMS195594), for a person or class of persons at any time.
+
+**Secondary legislation**
+
+(2) A variation under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 24IB: replaced, on 1 April 2019, by [section 279](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175693) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 24IB: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6288,9 +6538,7 @@ An adjustment may be made under [section RA 11](../2007/97-income-tax-act-2007.m
 
 (4) In making an exemption under this section, the Commissioner may set a time limit on the exemption, stating a start date and an end date, as applicable, for the exemption and the reason for setting a time limit.
 
-**Legislative treatment**
-
-(5) An exemption under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -6299,7 +6547,8 @@ An adjustment may be made under [section RA 11](../2007/97-income-tax-act-2007.m
 - Section 25P(2) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 25P(3) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 25P(4) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 25P(5) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 25P(5) heading: repealed, on 28 October 2021, pursuant to [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 25P(5): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6324,11 +6573,27 @@ For the delivery of investment income information, the Commissioner—
 
 #### 25R Investment income information: variation of requirements
 
-The Commissioner may vary the requirements set out in [subpart 3E](#LMS195342) and [schedule 6](#LMS336832) for a person or a class of persons, and the requirements apply as varied.
+**Commissioner’s power to vary**
+
+(1) The Commissioner may vary the requirements set out in [subpart 3E](#LMS195342) and [schedule 6](#LMS336832) for a person or a class of persons, and the requirements apply as varied.
+
+**Secondary legislation**
+
+(2) A variation under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 25R: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 25R: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6566,11 +6831,26 @@ A person who gives a notice that the retirement scheme prescribed rate for the p
 - (e) the equivalent of their tax file number in the country or territory where they reside for tax purposes, or a declaration if they are unable to provide this number:
 - (f) their tax file number in New Zealand, if applicable.
 
-(2) The Commissioner may add to or change the list of information requirements set out in subsection (1) from time to time.
+(2) The Commissioner may, by notice, add to or change the list of information requirements set out in subsection (1) from time to time.
+
+(3) A notice under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 28D: inserted, on 29 August 2011, by [section 157](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819753) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 28D(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 28D(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7566,12 +7846,36 @@ The Commissioner may prescribe 1 or more electronic formats in which details tha
 
 (6) In making an exemption under this section, the Commissioner may set a time limit on the exemption, stating a start date and an end date, as applicable, for the exemption and the reason for setting the limit.
 
-(7) An exemption under subsection (3) is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(7) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) an order under subsection (2):
+- (b) an exemption under subsection (3), unless it applies only to 1 or more named persons.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (2)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (3)** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 36BD: inserted, on 29 March 2018, by [section 306](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175754) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 36BD(5): amended, on 1 April 2020, by [section 35](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55358) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 36BD(7): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9076,7 +9380,17 @@ that person shall disclose to the Commissioner in the prescribed form and within
 
 (5) The Commissioner may vary the requirements set out in subsection (2) for a trustee or class of trustees.
 
-(6) A variation under subsection (5) is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+(6) A variation under subsection (5) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -9106,11 +9420,22 @@ that person shall disclose to the Commissioner in the prescribed form and within
 
 (3) If the trustee of a trust is a non-resident, a settlor of the trust who is a New Zealand resident is responsible for ensuring the performance of the obligations imposed on the trustee by this section.
 
-(4) A notice under subsection (2) is secondary legislation under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
+(4) A notice under subsection (2) is secondary legislation under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 59BAB: inserted, on 7 December 2020, by [section 35(1)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430795) (and see [section 35(2)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430795) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Section 59BAB(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9249,9 +9574,22 @@ that person shall disclose to the Commissioner in the prescribed form and within
 - (a) is a natural person; and
 - (b) is not in the business of providing trustee services.
 
+(6) Regulations under subsection (1) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 59E: inserted, on 21 February 2017, by [section 11](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912451) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 59E(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12058,20 +12396,38 @@ provided that the acceptance by the Commissioner of a method under the provisos 
 - (a) make a determination that varies, cancels, restricts or extends in scope an earlier determination made under this section:
 - (b) issue a notice that cancels a determination made under this section.
 
-(6B) A person who acquires or issues a financial arrangement before the date of notification or publication of a determination, or notice, that is authorised by subsection (6) is not required to apply the determination to the financial arrangement, or treat the notice as affecting the financial arrangement, until the date that is 4 years after that date of notification or publication.
+(6B) A person who acquires or issues a financial arrangement before a determination or notice under subsection (6) comes into force is not required to apply the determination to the financial arrangement, or treat the notice as affecting the financial arrangement, until the date that is 4 years after the determination or notice comes into force.
 
-(7) All determinations made by the Commissioner under subsection (1) and notices issued by the Commissioner under subsection (6)(b) shall be published within 30 days of the making of the determination or notice, in a publication chosen by the Commissioner and in such form as may be specified by regulations made under this Act.
+(7) If the Commissioner makes a determination or notice under subsection (1) or (6) that is not secondary legislation,—
 
-(8) For the purposes of this section a determination or notice shall be deemed to be made when it is signed by the Commissioner.
+- (a) it comes into force when it is signed by the Commissioner; and
+- (b) the Commissioner must give notice of it to the person to whom it applies as soon as is convenient.
+
+(8) *\[Repealed\]*
 
 (9) If a person has applied a determination under subsection (1), an assessment made in respect of the person must be in accordance with the determination.
 
 (10) Subsection (9) does not apply if—
 
-- (a) since the date of the determination, the legislation on which the determination was based has been repealed or amended to the detriment of the person relying on the determination; or
+- (a) since the determination came into force, the legislation on which the determination was based has been repealed or amended to the detriment of the person relying on the determination; or
 - (b) there was a material misrepresentation or omission in the application for the determination, whether intentional or not.
 
+(11) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless they relate only to 1 or more named persons:
+
+- (a) a determination under subsection (1) or (6)(a):
+- (b) a notice under subsection (6)(b).
+
 1976 No 65 s 64E
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it within 30 days after it is made in a publication chosen by the maker and in such form as may be specified by regulations made under this Act | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -12098,12 +12454,13 @@ provided that the acceptance by the Commissioner of a method under the provisos 
 - Section 90(5): repealed, on 1 October 1996, by [section 12](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392964) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 90(6): replaced, on 21 December 2004, by [section 104(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326285) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90(6B): inserted, on 21 December 2004, by [section 104(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326285) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 90(7): amended, on 7 September 2010, by [section 139(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546392) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 90(7): amended, on 7 September 2010, by [section 139(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546392) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 90(7): amended, on 21 December 2004, by [section 104(2)(a)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326285) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 90(8): amended, on 21 December 2004, by [section 104(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326285) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90(6B): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 90(7): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 90(8): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 90(9): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 205(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116792) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 90(10): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 205(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116792) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 90(10)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 90(11): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12174,6 +12531,21 @@ provided that the acceptance by the Commissioner of a method under the provisos 
 - (b) issue a notice that cancels a determination made under this section:
 - (c) correct a typographical or minor error without cancelling the determination and making a new determination, provided that the correction does not change the meaning of the determination.
 
+(7) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless they relate only to 1 or more named persons:
+
+- (a) a determination under subsection (1) or (6)(a):
+- (b) a notice under subsection (6)(b).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it not more than 30 days after the date on which it is made in a publication chosen by the maker and in such form as may be specified by regulations made under this Act | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 90AC: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 74(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28950) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
@@ -12208,6 +12580,7 @@ provided that the acceptance by the Commissioner of a method under the provisos 
 - Section 90AC(6): replaced, on 21 December 2004, by [section 105](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326286) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90AC(6)(b): amended, on 2 June 2016, by [section 135(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516184) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 90AC(6)(c): inserted, on 2 June 2016, by [section 135(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516184) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 90AC(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12215,27 +12588,29 @@ provided that the acceptance by the Commissioner of a method under the provisos 
 
 #### 90AD Notification of determinations and notices
 
-(1) The Commissioner must publish a determination or notice made under [section 90AC](#DLM353362) not later than 30 days after the date the determination or notice is made, in a publication chosen by the Commissioner. The determination or notice must be published in a form that is specified by regulations made under this Act.
+(1) If the Commissioner makes a determination or notice under [section 90AC](#DLM353362) that is not secondary legislation,—
 
-(2) A determination or notice is made under [section 90AC](#DLM353362) when it is signed by the Commissioner.
+- (a) it comes into force when it is signed by the Commissioner; and
+- (b) the Commissioner must give notice of it to the person to whom it applies as soon as is convenient.
+
+(2) *\[Repealed\]*
 
 (3) If a person has applied a determination under [section 90AC](#DLM353362), an assessment made in respect of the person must be in accordance with the determination.
 
 (4) Subsection (3) does not apply if—
 
-- (a) since the date of the determination, the legislation on which the determination was based has been repealed or amended to the detriment of the person relying on the determination; or
+- (a) since the determination came into force, the legislation on which the determination was based has been repealed or amended to the detriment of the person relying on the determination; or
 - (b) there was a material misrepresentation or omission in the application for the determination, whether intentional or not.
 
 <details><summary>Amendment history</summary>
 
 - Section 90AD: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 74(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28950) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 90AD heading: amended, on 21 December 2004, by [section 106(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326287) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 90AD(1): amended, on 7 September 2010, by [section 140(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546393) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 90AD(1): amended, on 7 September 2010, by [section 140(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546393) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 90AD(1): amended, on 21 December 2004, by [section 106(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326287) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 90AD(2): amended, on 21 December 2004, by [section 106(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326287) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90AD(1): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 90AD(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 90AD(3): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 206(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116793) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 90AD(4): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 206(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116793) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 90AD(4)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12243,12 +12618,12 @@ provided that the acceptance by the Commissioner of a method under the provisos 
 
 #### 90AE Four-year period in which determination not required to be applied
 
-A person who enters into a financial arrangement before the date of notification or publication of a determination, or notice, that is authorised by [section 90AC(6)(a) or (b)](#DLM353362) is not required to apply the determination to the financial arrangement, or treat the notice as affecting the financial arrangement, until the date that is 4 years after that date of notification or publication.
+A person who enters into a financial arrangement before a determination or notice under [section 90AC(6)](#DLM353362) comes into force is not required to apply the determination to the financial arrangement, or treat the notice as affecting the financial arrangement, until the date that is 4 years after the determination or notice comes into force.
 
 <details><summary>Amendment history</summary>
 
 - Section 90AE: replaced, on 21 December 2004, by [section 107](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326288) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 90AE: amended, on 2 June 2016, by [section 136](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516185) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 90AE: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12585,18 +12960,17 @@ that question shall be determined, for the purposes of ascertaining the income o
 
 #### 91AAE Publication and revocation of determinations relating to livestock
 
-(1) A determination issued under any of [sections EC 15](../2007/97-income-tax-act-2007.md#DLM1514376), [EC 23](../2007/97-income-tax-act-2007.md#DLM1514400), and [EC 24](../2007/97-income-tax-act-2007.md#DLM1514402) of the Income Tax Act 2007 must be published no later than 30 days after it has been signed by the Commissioner, in a publication chosen by the Commissioner.
+(1) *\[Repealed\]*
 
-(2) If the Commissioner revokes a determination made under [section EC 15](../2007/97-income-tax-act-2007.md#DLM1514376), [EC 23](../2007/97-income-tax-act-2007.md#DLM1514400), or [EC 24](../2007/97-income-tax-act-2007.md#DLM1514402) of the Income Tax Act 2007, and substitutes a new determination, that new determination does not apply for an income year that ends on or before the day 30 days before the day on which the new determination is published.
+(2) If the Commissioner revokes a determination made under [section EC 15](../2007/97-income-tax-act-2007.md#DLM1514376), [EC 23](../2007/97-income-tax-act-2007.md#DLM1514400), or [EC 24](../2007/97-income-tax-act-2007.md#DLM1514402) of the Income Tax Act 2007, and substitutes a new determination, that new determination does not apply for an income year that ends on or before the day 30 days before the day on which the new determination comes into force.
 
 1994 No 164 ss EL 3A(2), (3), EL 4(7), (8), EL 8(2), (3)
 
 <details><summary>Amendment history</summary>
 
 - Section 91AAE: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 91AAE(1): amended, on 7 September 2010, by [section 144(1)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546397) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91AAE(1): amended, on 7 September 2010, by [section 144(1)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546397) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91AAE(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 91AAE(1): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 91AAE(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 91AAE(2): amended, on 7 September 2010, by [section 144(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546397) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91AAE(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
@@ -12647,9 +13021,27 @@ This subsection is overridden by subsection (4).
 
 (5) A determination made under this section may apply to an item of depreciable property to which [section EE 27](../2007/97-income-tax-act-2007.md#DLM1514588), [EE 28](../2007/97-income-tax-act-2007.md#DLM1514593), or [EE 30](../2007/97-income-tax-act-2007.md#DLM1514600) of the Income Tax Act 2007 applies if the item is acquired or used by a person before the commencement of this section.
 
-(6) The Commissioner may revoke a determination setting an economic rate. The revocation takes effect on the day after the date of publication of the *Gazette* in which notification under [section 91AAK](#DLM353662) is made.
+(6) The Commissioner may revoke a determination setting an economic rate.
+
+(7) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) a determination under this section:
+- (b) a revocation of a determination under this section.
 
 1994 No 164 s EG 4(2), (6), (7)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • make copies of it available |  |
+|  | • within 30 days of making it, publish (in a publication chosen by the maker) notice that it has been made and where it is available |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -12660,6 +13052,8 @@ This subsection is overridden by subsection (4).
 - Section 91AAF(5): inserted, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 238(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370413) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 91AAF(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAF(6): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 646(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401649) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAF(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 91AAF(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12817,20 +13211,13 @@ This subsection is overridden by subsection (4).
 
 #### 91AAK Notice of setting of economic rate
 
-Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM353642), the Commissioner must publish a notice in a publication chosen by the Commissioner that—
-
-- (a) gives notice that the determination has been issued; and
-- (b) states where copies of it can be obtained.
-
-1994 No 164 s EG 14(2)(b)
-
 <details><summary>Amendment history</summary>
 
-- Section 91AAK: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 91AAK: amended, on 7 September 2010, by [section 146](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955219) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91AAK: amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 649(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401652) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAK: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM353664"></a>
 
@@ -13124,15 +13511,24 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 (5) A person affected by a determination made under this section may dispute or challenge the determination under [Parts 4A](#DLM353135) and [8A](#DLM355922).
 
-(6) Within 30 days of issuing or changing a determination under this section, the Commissioner must publish a notice in a publication chosen by the Commissioner that—
+(6) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) gives notice that the determination has been issued or changed, as applicable; and
-- (b) states where copies of the determination can be obtained.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • make copies of it available |  |
+|  | • within 30 days of making it, publish (in a publication chosen by the maker) notice that it has been made and where it is available |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 91AAR: inserted, on 6 October 2009, by [section 653](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401658) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 91AAR(6): amended, on 7 September 2010, by [section 151](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955221) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91AAR(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -13215,14 +13611,25 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 (3) A determination may provide for the change, extension, limitation, suspension, or cancellation of an earlier determination.
 
-(4) Within 30 days of issuing, changing, extending, limiting, suspending, or cancelling a determination under this section, the Commissioner must publish in a publication chosen by the Commissioner—
+(4) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) the determination:
-- (b) details of a changed, extended, limited, suspended, or cancelled determination.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must, within 30 days of making it, publish (in a publication chosen by the maker): | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • the secondary legislation |  |
+|  | • details of any changed, extended, limited, suspended, or cancelled secondary legislation |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 91AAU: inserted, on 21 February 2017, by [section 14](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912457) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 91AAU(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -13234,11 +13641,23 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 (2) The determination must set out the period for which it is to apply, which must not begin before the latest reporting period that finishes before the determination is made and must end no more than 3 months after the date of the determination.
 
-(3) Within 30 days of issuing a determination under this section, the Commissioner must publish the determination in a publication chosen by the Commissioner.
+(3) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in a publication chosen by the maker within 30 days of making it | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 91AAV: inserted, on 21 February 2017, by [section 14](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912457) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 91AAV(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -13255,14 +13674,25 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 (3) A determination may provide for the change, extension, limitation, suspension, or cancellation of an earlier determination.
 
-(4) Within 30 days of issuing, changing, extending, limiting, suspending, or cancelling a determination under this section, the Commissioner must publish in a publication chosen by the Commissioner—
+(4) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) the determination:
-- (b) details of a changed, extended, limited, suspended, or cancelled determination.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must, within 30 days of making it, publish (in a publication chosen by the maker): | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • the secondary legislation |  |
+|  | • details of any changed, extended, limited, suspended, or cancelled secondary legislation |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 91AAW: inserted, on 21 February 2017, by [section 14](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912457) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 91AAW(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -13290,11 +13720,22 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 (4) A determination (a **later determination**) may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination. The Commissioner must give at least 120 days notice of the implementation date of that later determination, in a publication chosen by the Commissioner.
 
-(5) All determinations under this section must be published within 30 days of the making of the determination, in a publication chosen by the Commissioner. The implementation date must not be retrospective.
+(5) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in a publication chosen by the maker within 30 days of making it | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 91AAX: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 52(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912534) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 91AAX(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -13310,11 +13751,22 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 (4) A determination (a **later determination**) may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination. The Commissioner must give at least 120 days notice of the implementation date of that later determination, in a publication chosen by the Commissioner.
 
-(5) All determinations under this section must be published within 30 days of the making of the determination, in a publication chosen by the Commissioner.
+(5) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in a publication chosen by the maker within 30 days of making it | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 91AAY: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 52(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912534) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 91AAY(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -13334,11 +13786,22 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 (4) A determination (a **later determination**) may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination. The Commissioner must give at least 120 days notice of the implementation date of that later determination, in a publication chosen by the Commissioner.
 
-(5) All determinations under this section must be published within 30 days of the making of the determination, in a publication chosen by the Commissioner. The implementation date must not be retrospective.
+(5) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in a publication chosen by the maker within 30 days of making it | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 91AAZ: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 52(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912534) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 91AAZ(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -13759,7 +14222,19 @@ Anything that does not contain these statements is not a notice of withdrawal of
 
 (5) The Commissioner may not, before 1 April 1996 or such other date as may be specified by the Governor-General by Order in Council for the purposes of this subsection, make a private ruling on an arrangement if that arrangement was entered into before the date on which the Commissioner received the application for the ruling.
 
+(6) An order under subsection (5) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (6) *\[Repealed\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -13792,6 +14267,7 @@ Anything that does not contain these statements is not a notice of withdrawal of
 - Section 91E(4A): amended (with effect on 1 July 2018), on 18 March 2019, by [section 57(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55381) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91E(4A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91E(4B): inserted, on 18 March 2019, by [section 57(5)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55381) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91E(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 91E(6): repealed, on 21 June 2005, by [section 141](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356075) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 
 </details>
@@ -14109,9 +14585,22 @@ Anything that does not contain these statements is not a private ruling.
 
 (8) The amounts specified in subsection (3)(a) and (b) may be varied from time to time by the Governor-General by Order in Council.
 
+(9) An order under subsection (8) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 91EL: inserted, on 1 October 2019, by [section 63](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55397) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91EL(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -14832,12 +15321,25 @@ The fact that there has been an application for a private ruling or a product ru
 - (c) prescribe a scale of fees or a rate based on the time involved in carrying out the work or services:
 - (d) allow the Commissioner to waive, in whole or in part, any fees that are payable.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 91I: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 91I(1): amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 98(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28991) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91I(2)(c): amended, on 20 May 1999 (applying on and after 1 April 1995), by [section 98(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28991) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91I(2)(d): inserted, on 20 May 1999 (applying on and after 1 April 1995), by [section 98(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28991) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91I(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -16482,14 +16984,27 @@ Except where a tax law provides otherwise, interest payable by a taxpayer to the
 
 #### 120H Setting and varying interest rates
 
-The Governor-General may from time to time, by Order in Council,—
+(1) The Governor-General may from time to time, by Order in Council,—
 
 - (a) specify the criteria and other requirements by and against which interest rates will be set or reset and notified for the purposes of this Part:
 - (b) set the Commissioner's paying rate and taxpayer's paying rate.
 
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 120H: inserted, on 26 July 1996, by [section 36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 120H(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -20043,6 +20558,18 @@ that is shown as tax paid or payable, or as net losses of the taxpayer, or as a 
 
 (9) The amounts or the percentage specified in subsection (2) may be varied from time to time by the Governor-General by Order in Council.
 
+(10) An order under subsection (9) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 141B: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -20070,6 +20597,7 @@ that is shown as tax paid or payable, or as net losses of the taxpayer, or as a 
 - Section 141B(8)(a)(ii): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 475(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 141B(8)(b): amended, on 1 April 2011, by [section 158(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425833) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 141B(8)(b): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 475(4) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 141B(10): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -20825,11 +21353,24 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 
 (6) For a tax type in relation to which an order is made under subsection (5), this section applies to a new assessment for the tax type or an increased assessment for the tax type and [section 142A](#DLM356659) does not apply for that tax type.
 
+(7) An order under subsection (5) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 142AB: inserted, on 1 April 2018, by [section 359](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175803) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 142AB: so far as it relates to income tax (within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007), brought into force, on 18 July 2019, by [clause 2](../../../secondary-legislation/pco-drafted/2019/21-taxation-new-due-date-for-new-and-increased-assessments-commencement-order-2019.md#LMS154962) of the Taxation (New Due Date for New and Increased Assessments) Commencement Order 2019 (LI 2019/21).
 - Section 142AB: so far as it relates to goods and services tax, brought into force, on 18 June 2018, by [clause 2](../../../secondary-legislation/pco-drafted/2018/73-taxation-new-due-date-for-new-and-increased-assessments-commencement-order-2018.md#LMS40506) of the Taxation (New Due Date for New and Increased Assessments) Commencement Order 2018 (LI 2018/73).
+- Section 142AB(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -22565,9 +23106,22 @@ In this Part—
 - (a) even if a provision in the agreement is inconsistent with a provision in this Act or in any other enactment; and
 - (b) subject to this Part.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 173C: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 112(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29311) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 173C(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -23661,10 +24215,23 @@ An amount that is interest under [section 120D](#DLM355139), or a late payment p
   - (ii) if no such period is given, 6 months from the promulgation of the order:
 - (c) may be renewed or replaced from time to time by an Order in Council made before or after the date on which the order would otherwise expire.
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 183ABA: replaced, on 6 October 2009, by [section 698](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266402) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 183ABA(1)(a): amended, on 24 February 2016, by [section 269](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392000) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 183ABA(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -23704,7 +24271,17 @@ An amount that is interest under [section 120D](#DLM355139), or a late payment p
 
 (6) The Minister of Revenue may recommend the making of an Order in Council under subsection (4) or (5) to extend the time limit only if satisfied that the ability of taxpayers to pay tax on time is likely to continue, beyond the expiry of the existing time limit, to be significantly adversely affected by COVID-19.
 
-(7) An Order in Council made under subsection (4) or (5) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(7) An Order in Council under subsection (4) or (5) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -23712,6 +24289,7 @@ An amount that is interest under [section 120D](#DLM355139), or a late payment p
 - Section 183ABAB heading: replaced, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section 183ABAB(1)(c): amended (with effect on 15 April 2020), on 30 April 2020, by [section 22(1)(a)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340954) (and see [section 22(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340954) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 183ABAB(1)(d): inserted (with effect on 15 April 2020), on 30 April 2020, by [section 22(1)(b)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340954) (and see [section 22(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340954) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 183ABAB(7): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -23963,6 +24541,18 @@ The Commissioner shall remit interest if—
 
 (2) An amount specified in subsection (1) may be varied from time to time by the Governor-General by Order in Council.
 
+(3) An order under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 183F: inserted, on 26 July 1996, by [section 62](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM393215) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -23970,6 +24560,7 @@ The Commissioner shall remit interest if—
 - Section 183F(1)(a): amended (with effect on 6 October 2009), on 29 March 2018, by [section 366(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12388) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 183F(1)(b): amended (with effect on 6 October 2009), on 29 March 2018, by [section 366(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12388) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 183F(1)(c): amended, on 1 April 2019, by [section 367](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175811) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 183F(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -24038,11 +24629,12 @@ A taxpayer seeking the remission of an amount or of a liability to pay an amount
 
 #### 184 Refund of tax paid on income subsequently exempted by Order in Council
 
-If a double tax agreement exempts from tax any income derived before the date of the Order in Council that gives effect to the double tax agreement, and the Commissioner is satisfied tax has been paid in relation to that income, and application is made by or on behalf of the taxpayer at any time within 4 years after the date of the Order in Council, then notwithstanding anything in [sections LA 6 to LA 8](../2007/97-income-tax-act-2007.md#DLM1517903), [RM 2](../2007/97-income-tax-act-2007.md#DLM1520416), [RM 4](../2007/97-income-tax-act-2007.md#DLM1520420), [RM 5](../2007/97-income-tax-act-2007.md#DLM1520422), [RM 8](../2007/97-income-tax-act-2007.md#DLM1520428), and [RM 10](../2007/97-income-tax-act-2007.md#DLM1520433) of the Income Tax Act 2007 the Commissioner may refund the tax paid.
+If a double tax agreement exempts from tax any income derived before the date on which the Order in Council that gives effect to the double tax agreement comes into force, and the Commissioner is satisfied tax has been paid in relation to that income, and application is made by or on behalf of the taxpayer at any time within 4 years after the date on which the Order in Council came into force, then notwithstanding anything in [sections LA 6 to LA 8](../2007/97-income-tax-act-2007.md#DLM1517903), [RM 2](../2007/97-income-tax-act-2007.md#DLM1520416), [RM 4](../2007/97-income-tax-act-2007.md#DLM1520420), [RM 5](../2007/97-income-tax-act-2007.md#DLM1520422), [RM 8](../2007/97-income-tax-act-2007.md#DLM1520428), and [RM 10](../2007/97-income-tax-act-2007.md#DLM1520433) of the Income Tax Act 2007 the Commissioner may refund the tax paid.
 
 <details><summary>Amendment history</summary>
 
 - Section 184: replaced, on 23 September 1997, by [section 107](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412948) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 184: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 184: amended, on 2 June 2016, by [section 179](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516232) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 184: amended (with effect on 1 April 2013), on 17 July 2013, by [section 118](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166112) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 184: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -24120,11 +24712,24 @@ If a double tax agreement exempts from tax any income derived before the date of
 
 #### 184B Tax type that may be direct credited to bank account
 
-The Governor-General may, by Order in Council, specify the date from which a type of tax may be refunded by direct credit under [section 184A](#DLM358789) to a bank account nominated by the taxpayer.
+(1) The Governor-General may, by Order in Council, specify the date from which a type of tax may be refunded by direct credit under [section 184A](#DLM358789) to a bank account nominated by the taxpayer.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 184B: inserted, 8 September 1999 (applying on and after 8 September 1999), by [section 76(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39095) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 184B(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -25069,7 +25674,25 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 
 (2) Regulations made under this section may prescribe fines for offences against the regulations not exceeding $500 in any case.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1974 No 133 s 48(1), (3)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 224(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM359308"></a>
 
@@ -25086,7 +25709,19 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 
 (2) Regulations made under subsection (1)(c) and (d) may make different provision, and provide for different appeal authorities, in respect of different classes of co-operative marketing companies.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1976 No 65 s 197H(7)(d), (e), (8)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -25103,6 +25738,7 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 - Section 225(1)(e): amended, on 21 December 2004, by [section 141(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326436) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 225(1)(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 225(1)(f): amended, on 21 December 2004, by [section 141(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326436) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 225(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -25130,11 +25766,24 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 
 (4) The regulations made may apply different rules in relation to different classes of companies.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 2004 No 35 [s OC 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 225AA: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 225AA(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -25156,7 +25805,17 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
   - (iii) the amount of the WFF tax credit to which the person may be entitled, as determined by the chief executive of that department:
   - (iv) any amount used or calculated by the chief executive of that department in determining the amount of the WFF tax credit to which a person may be entitled.
 
-(3) An Order in Council made under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -25175,7 +25834,7 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 - Section 225A(2)(b)(iii): amended, on 1 April 2008, by [section 267(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172259) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 225A(2)(b)(iv): amended (with effect on 1 April 2008), on 6 October 2009, by [section 702(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401695) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 225A(2)(b)(iv): amended, on 1 April 2008, by [section 267(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172259) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 225A(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 225A(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -25204,7 +25863,17 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
   - (i) were being significantly adversely affected as a consequence of the event at the end of the period that is to be recommended is specified; or
   - (ii) are likely to continue to be significantly adversely affected as a consequence of the event at least until the end of the period that is to be recommended is specified.
 
-(7) An Order in Council made under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+(7) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -25238,9 +25907,22 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 - (a) consult the Minister for Racing on the proposed amendment; and
 - (b) be satisfied that consultation has been undertaken on the proposed amendment that is appropriate and reasonable for the purposes of this section.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 225AB: inserted (with effect on 1 January 2019), on 18 March 2019, by [section 104](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145073) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 225AB(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -25255,13 +25937,29 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 - (c) omitting a country or territory outside New Zealand:
 - (d) omitting types of income for a country or territory outside New Zealand.
 
+(2) An order under subsection (1)—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
 (2) *\[Repealed\]*
 
 2004 No 35 [s LC 1A(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 225B: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 225B(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 225B(2): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
@@ -25270,30 +25968,39 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 
 #### 225BA Order under section 225B is confirmable instrument
 
-The explanatory note of an Order in Council made under [section 225B(1)(a) or (b)](#DLM1265215) must indicate that—
-
-- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 225BA: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 225BA: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3640817"></a>
 
 #### 225C Order in Council amending Schedule 38 of Income Tax Act 2007
 
-The Governor-General may, from time to time, by Order in Council, amend [Schedule 38](../2007/97-income-tax-act-2007.md#DLM3683727) of the Income Tax Act 2007 by—
+(1) The Governor-General may, from time to time, by Order in Council, amend [Schedule 38](../2007/97-income-tax-act-2007.md#DLM3683727) of the Income Tax Act 2007 by—
 
 - (a) adding a statute, if the statute provides for an exemption from income tax, for salary or wages, that is to be ignored in determining the family scheme income of a person for an income year:
 - (b) removing a statute.
 
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 225C: inserted, on 1 April 2011, by [section 162](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425834) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 225C(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -25307,11 +26014,27 @@ The Governor-General may, from time to time, by Order in Council, amend [Schedul
 
 (3) Regulations made under this section are treated as coming into force on a day specified for that purpose in the Order in Council, but that day must not be earlier than 14 April 2014.
 
+(4) Regulations under this section—
+
+- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); but
+- (b) commence in accordance with subsection (3), even if they are not yet published.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 225D: inserted (with effect on 14 April 2014), on 30 June 2014, by [section 183](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736283) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 225D(1): replaced (with effect on 14 April 2014), on 24 February 2016, by [section 271(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6643908) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 225D(2): repealed (with effect on 14 April 2014), on 24 February 2016, by [section 271(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6643908) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 225D(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -25323,7 +26046,19 @@ The Governor-General may, from time to time, by Order in Council, amend [Schedul
 
 (2) Anything done at or, as the case may be, within the time prescribed by any such Order in Council shall be as valid as if it had been done at or within the time fixed by or under this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) or the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1976 No 65 s 434
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -25331,6 +26066,7 @@ The Governor-General may, from time to time, by Order in Council, amend [Schedul
 - Section 226(1): amended, on 21 December 2004, by [section 142](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326437) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 226(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 226(2): amended, on 21 December 2004, by [section 142](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326437) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 226(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -25407,10 +26143,23 @@ The Governor-General may, from time to time, by Order in Council, amend [Schedul
 
 (4) Despite subsection (3), the Governor-General may from time to time, by Order in Council, change the fee, with effect from a date specified in the Order in Council.
 
+(5) An order under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 226C: inserted, on 29 August 2011, by [section 190](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389036) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 226C(3): amended, on 2 November 2012, by [section 205](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986010) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 226(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -25424,16 +26173,27 @@ The Governor-General may, from time to time, by Order in Council, amend [Schedul
 
 (3) A regulation may provide for the change, extension, limitation, suspension, or cancellation of an earlier regulation.
 
-(4) Within 30 days of the making of a regulation under this section, the Commissioner must publish in a publication chosen by the Commissioner—
-
-- (a) the new or changed regulation:
-- (b) details of the extension, limitation, suspension, or cancellation of the regulation.
+(4) *\[Repealed\]*
 
 (5) The effect of a regulation providing that a territory outside New Zealand is a reportable jurisdiction may be suspended by a determination made by the Commissioner under [section 91AAV](#DLM7127210).
+
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 226D: inserted, on 21 February 2017, by [section 29](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912483) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 226D(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 226D(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -25451,14 +26211,22 @@ The Governor-General may, from time to time, by Order in Council, amend [Schedul
 
 (3) A regulation may provide for the change, extension, limitation, suspension, or cancellation of an earlier regulation.
 
-(4) Within 30 days of the making of a regulation under this section, the Commissioner must publish in a publication chosen by the Commissioner—
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) the new or changed regulation:
-- (b) details of the extension, limitation, suspension, or cancellation of the regulation.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 226E: inserted, on 21 February 2017, by [section 29](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912483) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 226E(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -25540,6 +26308,8 @@ The Governor-General may, from time to time, by Order in Council, amend [Schedul
   - (i) includes the distribution of draft regulations and an explanation of the way in which the regulations would meet the requirements of paragraph (a) to persons or organisations that represent taxpayers that it is reasonable to consult with for the purposes of this section; and
   - (ii) provides a period of consultation of at least 4 weeks.
 
+(5B) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (6) This section and any unexpired regulations made under this section expire and are repealed on 31 December 2021.
 
 2021-12-31
@@ -25548,10 +26318,21 @@ The Governor-General may, from time to time, by Order in Council, amend [Schedul
 
 This section and any unexpired regulations made under this section expire and are repealed on 31 December 2021.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 227B: inserted, on 21 February 2017, by [section 129](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034434) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 227B(3)(b)(ii): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 227B(5B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -26843,7 +27624,7 @@ This schedule contains the following parts:
   - (i) on the recommendation of the Minister of Revenue; and
   - (ii) before the date on which the order would otherwise expire.
 
-(5) An Order in Council made under subclause (3) or (4) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5) An Order in Council under subclause (3) or (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (6) In this clause, **government agency** means—
 
@@ -26853,9 +27634,20 @@ This schedule contains the following parts:
 - (d) Kāinga Ora–Homes and Communities:
 - (e) Callaghan Innovation.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 23B: inserted (with effect on 17 March 2020), on 25 March 2020, by [section 34](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327228) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Schedule 7 clause 23B(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 7 clause 23B(6)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 7 clause 23B(6)(e): inserted (with effect on 1 July 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 
@@ -27015,6 +27807,8 @@ This schedule contains the following parts:
   - (i) the taxpayer has an amount of reportable unpaid tax that is greater than the amount prescribed, from time to time, by the Governor-General by Order in Council:
   - (ii) the taxpayer has an amount of reportable unpaid tax that has been unpaid for a year, and, in the Commissioner’s judgement, the proportion of the unpaid amount to the taxpayer’s assessable income for that year is 30% or more.
 
+(3B) An order under subclause (3)(d)(i) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (4) Subclauses (5), (6), and (7) also apply when—
 
 - (a) a taxpayer has an amount of reportable unpaid tax; and
@@ -27062,9 +27856,20 @@ This schedule contains the following parts:
   - (iv) that is not subject to an instalment arrangement requested by the taxpayer and entered into by the Commissioner; and
 - (b) includes, for a taxpayer, unpaid interest under [Part 7](#DLM354985) and unpaid civil penalties, to the extent to which they relate to an amount of reportable unpaid tax described in paragraph (a).
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 33: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 7 clause 33(3B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -28695,27 +29500,31 @@ This Part amends the Tax Administration Act 1994.
 
 (6) Subsection (3) applies for the 2008–09 and later income years.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Tax Administration Act 1994 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Tax Administration Act 1994 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 Tax Administration (COVID-19 Response Variations) Order 2021 (LI 2021/234): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/234-tax-administration-covid-19-response-variations-order-2021.md)
 
 Overseas Investment Amendment Act 2021 (2021 No 17): [section 40](../2021/17-overseas-investment-amendment-act-2021.md#LMS343215)
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [sections 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696), [144–180](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352703)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1): [Part 1](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452950)
 
@@ -28806,8 +29615,6 @@ Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 201
 State Sector Amendment Act 2013 (2013 No 49): [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md)
 
 Student Loan Scheme Amendment Act 2013 (2013 No 10): [section 52](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683029)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [Part 3](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985962)
 
