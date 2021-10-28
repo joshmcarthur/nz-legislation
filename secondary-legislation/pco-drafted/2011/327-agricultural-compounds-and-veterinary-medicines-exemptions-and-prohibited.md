@@ -10,9 +10,9 @@ gazetted: "2011-09-22"
 
 # Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/327/en/2020-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/327/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2020
+**Version as at:** 28 October 2021
 
 Jerry Mateparae, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 19th day of September 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -227,9 +227,28 @@ A person who uses an exempt agricultural compound must ensure that the use of th
 - (d) the name or description under which the product will be sold in New Zealand; and
 - (e) a description or illustration of any packaging and labelling requirements for the product; and
 - (f) a nominated person or persons to monitor compliance with the requirements of the documented system; and
-- (g) any other matter relevant to the manufacture of the product that is specified by the Director-General.
+- (g) any other matter relevant to the manufacture of the product that is specified by the Director-General by notice.
 
 (2) If a product is imported into New Zealand that, when ready for sale, will be an exempt compound product and any process of manufacture of the product occurs in New Zealand, that manufacturing must be in accordance with a documented system that contains the matters described in subclause (1)(c) to (g).
+
+(3) A notice made under subclause (1)(g) is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../../../act/public/2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1)(g): amended, on 28 October 2021, by [regulation 8(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509144) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 9(3): inserted, on 28 October 2021, by [regulation 8(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509144) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
 
 <a id="DLM3982226"></a>
 
@@ -243,17 +262,31 @@ A person who uses an exempt agricultural compound must ensure that the use of th
 - (c) a description of the compounding process that is sufficient to ensure that the preparation, when used as recommended, complies with the conditions of exemption applicable to the preparation under these regulations; and
 - (d) a description or illustration of packaging and labelling requirements (if any) for the preparation; and
 - (e) a nominated person or persons to monitor compliance with the requirements of the documented system (which must be, or include, the compounding veterinarian); and
-- (f) any other matter relevant to the preparation that is specified by the Director-General.
+- (f) any other matter relevant to the preparation that is specified by the Director-General by notice.
 
 (2) The compounding veterinarian must ensure that the documented system—
 
 - (a) complies with the conditions of exemption applicable to a compounded veterinary preparation under these regulations; and
 - (b) is sufficient to provide a compounded veterinary preparation that is fit for its intended purpose.
 
+(3) A notice made under subclause (1)(f) is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../../../act/public/2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Regulation 10(1)(aaa): inserted, on 23 July 2020, by [regulation 5(1)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355889) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+- Regulation 10(1)(f): amended, on 28 October 2021, by [regulation 9(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473401) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 10(2): inserted, on 23 July 2020, by [regulation 5(2)](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355889) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020 (LI 2020/130).
+- Regulation 10(3): inserted, on 28 October 2021, by [regulation 9(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473401) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -464,25 +497,29 @@ Toxaphene
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 22 September 2011.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Regulations 2011 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Regulations 2011 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 8](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509144), [9](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473401)
 
 [Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations (No 2) 2020](../2020/290-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS426334) (LI 2020/290)
 
