@@ -9,17 +9,17 @@ assent: "1998-10-01"
 
 # Ngāi Tahu Claims Settlement Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/97/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/97/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 1 October 1998
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
@@ -50,9 +50,9 @@ An Act—
 
 (D) Nā te tukunga iho o ngā mahi tautohe me ngā tono a Ngāi Tahu (ko ētahi o aua tono i tīmatatia mai i roto i ngā tau 1840), kātahi ka tirotirohia e ngā kaiwhakahaere a te Karauna. Ko ētahi o aua kaiwhakahaere i whakahāwea noa iho ki ngā take i tirohia e rātou, ēngari ko ētahi i āta wherawhera i ngā take ka kitea e rātou te tika o ngā whakamau a Ngāi Tahu. E whakaae ana te Karauna tērā, kāore ia i aro atu ki aua whakamau, otirā, kāore ia i whakatau i te “Kerēme” o Ngāi Tahu. Ko te ture i whakaritea i te tau 1944 ko te Ngāitahu Claim Settlement Act kāore rawa i kōrerotia i waenganui i ngā iwi i mua o te whakaturenga, ēngari kāore i purua ngā tono a te iwi ki te Karauna:
 
-#### Tono i raro i te Ture o [Te Tiriti o Waitangi 1975](#DLM430698)
+#### Tono i raro i te Ture o Te Tiriti o Waitangi 1975
 
-(E) I roto i ngā whakaturenga o te ture āpiti 1985 o [Te Tiriti o Waitangi](#DLM430698), ka whakawāteatia mai e te Karauna he huanui e āhei ai te Māori ki te mau atu i ā rātou take uaua ko mua i Te Rōpū Whakamana i Te Tiriti mō ngā whakamau puri mahara i pūtake mai i te rā o te hainatanga o Te Tiriti o Waitangi, 1840:
+(E) I roto i ngā whakaturenga o te ture āpiti 1985 o Te Tiriti o Waitangi, ka whakawāteatia mai e te Karauna he huanui e āhei ai te Māori ki te mau atu i ā rātou take uaua ko mua i Te Rōpū Whakamana i Te Tiriti mō ngā whakamau puri mahara i pūtake mai i te rā o te hainatanga o Te Tiriti o Waitangi, 1840:
 
 (F) I te 26 o ngā rā o Whā, 1986 ka whakatakototia e Henare Rakiihia Tau rāua ko Te Poari Māori o Ngāi Tahu—te reo o te iwi o Ngāi Tahu—tā rātou take ki mua i Te Rōpū Whakamana i Te Tiriti. Ko Tipene O'Regan te tumuaki o te Poari. Nō muri iho ka āta whakamāramatia ngā āhuatanga o taua take ki roto i ngā āpiti:
 
@@ -76,7 +76,7 @@ Ka kitea e Te Rōpū Whakamana i Te Tiriti tērā, i raro i ngā āhuatanga i wh
 
 *Ngā Pākihi Whakatekateka o Waitaha*
 
-I kitea e Te Rōpū Whakamana i [Te Tiriti o Waitangi](#DLM430698), tērā te Karauna i tāna hokonga i ngā whenua o Ngāi Tahu, arā, i Ngā Pākihi Whakatekateka o Waitaha, kāore i ōrite ngā whiriwhiringa kāore i tutuki ngā hinonga mō te rāhui kia rāwaka he wāhi mahinga kai mā Ngāi Tahu mō nāianei, ā, mō ngā rā hoki kei te heke iho. Kāore i wehea ake e te Karauna ngā whenua, i tonoa e Ngāi Tahu i te takiwā mai i te awa o Waimakariri atu ki te awa o Kāwari. I kitea e Te Rōpū Whakamana i Te Tiriti o Waitangi tērā, i runga i ēnei takakino, i tino hē te Karauna ki mua i a Ngāi Tahu:
+I kitea e Te Rōpū Whakamana i Te Tiriti o Waitangi, tērā te Karauna i tāna hokonga i ngā whenua o Ngāi Tahu, arā, i Ngā Pākihi Whakatekateka o Waitaha, kāore i ōrite ngā whiriwhiringa kāore i tutuki ngā hinonga mō te rāhui kia rāwaka he wāhi mahinga kai mā Ngāi Tahu mō nāianei, ā, mō ngā rā hoki kei te heke iho. Kāore i wehea ake e te Karauna ngā whenua, i tonoa e Ngāi Tahu i te takiwā mai i te awa o Waimakariri atu ki te awa o Kāwari. I kitea e Te Rōpū Whakamana i Te Tiriti o Waitangi tērā, i runga i ēnei takakino, i tino hē te Karauna ki mua i a Ngāi Tahu:
 
 *Horomaka*
 
@@ -84,33 +84,33 @@ I kitea e Te Rōpū Whakamana i Te Tiriti tērā, i tukua e te Karauna 30,000 ek
 
 *Murihiku*
 
-I kitea e Te Rōpū Whakamana i [Te Tiriti o Waitangi](#DLM430698) tērā, i te hokonga mai a te Karauna i Murihiku kāore i wehea ake ngā whenua i tonoa e Ngāi Tahu kia rāhuitia, kāore i tohua he aronga atu ki ngā wāhi mahinga kai, kāore i wehea kia rāwaka he whenua hei whai oranga mō Ngāi Tahu mō nāianei, ā, atu hoki mō ngā uri whakatupu. I kitea anō e Te Rōpū Whakamana i Te Tiriti o Waitangi tērā, i roto i aua mahi hē, i roto hoki i ngā hēanga o muri mai, arā, i te korenga o ngā ture Middle Island Half-Caste Crown Grants Act 1877 me South Island Landless Natives Act 1906 i whakaarahia hei whakatika i aua hē, i tino hara te Karauna ki a Ngāi Tahu:
+I kitea e Te Rōpū Whakamana i Te Tiriti o Waitangi tērā, i te hokonga mai a te Karauna i Murihiku kāore i wehea ake ngā whenua i tonoa e Ngāi Tahu kia rāhuitia, kāore i tohua he aronga atu ki ngā wāhi mahinga kai, kāore i wehea kia rāwaka he whenua hei whai oranga mō Ngāi Tahu mō nāianei, ā, atu hoki mō ngā uri whakatupu. I kitea anō e Te Rōpū Whakamana i Te Tiriti o Waitangi tērā, i roto i aua mahi hē, i roto hoki i ngā hēanga o muri mai, arā, i te korenga o ngā ture Middle Island Half-Caste Crown Grants Act 1877 me South Island Landless Natives Act 1906 i whakaarahia hei whakatika i aua hē, i tino hara te Karauna ki a Ngāi Tahu:
 
 *North Canterbury me Kaikōura*
 
-I kitea e Te Rōpū Whakamana i [Te Tiriti o Waitangi](#DLM430698) tērā, i tino whakararurarutia e te Karauna ngā pānga me te rangatiratanga o Ngāi Tahu ki ōna whenua i North Canterbury me Kaikōura i te hē o ngā mahi hoko whenua mai a te Karauna pērā i te hokonga mai o ngā whenua o Wairau 1847, ā, i te hokonga atu hoki o ngā whenua o Ngāi Tahu kāore rā anō kia whakaaetia kia hokona. I kitea e Te Rōpū Whakamana i Te Tiriti o Waitangi tērā, kāore i ōrite ngā mahi a te Karauna i te wā o te whakaritenga o ngā hoko o ngā whenua o Ngāi Tahu o muri mai, kāore i rāwaka ngā whenua i rāhuitia i North Canterbury me Kaikōura hei whai oranga mō Ngāi Tahu mō nāianei, ā, atu hoki mō ngā uri whakatupu:
+I kitea e Te Rōpū Whakamana i Te Tiriti o Waitangi tērā, i tino whakararurarutia e te Karauna ngā pānga me te rangatiratanga o Ngāi Tahu ki ōna whenua i North Canterbury me Kaikōura i te hē o ngā mahi hoko whenua mai a te Karauna pērā i te hokonga mai o ngā whenua o Wairau 1847, ā, i te hokonga atu hoki o ngā whenua o Ngāi Tahu kāore rā anō kia whakaaetia kia hokona. I kitea e Te Rōpū Whakamana i Te Tiriti o Waitangi tērā, kāore i ōrite ngā mahi a te Karauna i te wā o te whakaritenga o ngā hoko o ngā whenua o Ngāi Tahu o muri mai, kāore i rāwaka ngā whenua i rāhuitia i North Canterbury me Kaikōura hei whai oranga mō Ngāi Tahu mō nāianei, ā, atu hoki mō ngā uri whakatupu:
 
 *Arahura*
 
-I kitea e Te Rōpū Whakamana i [Te Tiriti o Waitangi](#DLM430698) tērā, kāore i ōrite ngā whakaritenga mō ngā whenua i Arahura, kāore i wehea ake ngā whenua i taunahatia e Ngāi Tahu mō rātou, kāore i wehea ake he ara hei huarahi atu ki ā rātou wāhi mahinga kai. I kitea tērā kāore i whakamarumarutia e te Karauna te tika o Ngāi Tahu ki te pupuri motuhake i tōna mana ki te katoa o ā rātou papa pounamu. I kitea e Te Rōpū Whakamana i Te Tiriti o Waitangi te huakore o ngā mahi a te Karauna tērā kāore i aro ake ki ngā hiahia o Ngāi Tahu i te wā o te whakatakotoranga o ngā tikanga mō ngā rīhi mutunga-kore ki runga i ngā whenua rāhui o Ngāi Tahu:
+I kitea e Te Rōpū Whakamana i Te Tiriti o Waitangi tērā, kāore i ōrite ngā whakaritenga mō ngā whenua i Arahura, kāore i wehea ake ngā whenua i taunahatia e Ngāi Tahu mō rātou, kāore i wehea ake he ara hei huarahi atu ki ā rātou wāhi mahinga kai. I kitea tērā kāore i whakamarumarutia e te Karauna te tika o Ngāi Tahu ki te pupuri motuhake i tōna mana ki te katoa o ā rātou papa pounamu. I kitea e Te Rōpū Whakamana i Te Tiriti o Waitangi te huakore o ngā mahi a te Karauna tērā kāore i aro ake ki ngā hiahia o Ngāi Tahu i te wā o te whakatakotoranga o ngā tikanga mō ngā rīhi mutunga-kore ki runga i ngā whenua rāhui o Ngāi Tahu:
 
 *Rakiura*
 
-I kitea e Te Rōpū Whakamana i [Te Tiriti o Waitangi](#DLM430698) tērā, i whakawhitiria a Ngāi Tahu i te takaroa o te Karauna ki te whakatakoto i ngā āhuatanga mō te hoko o Rakiura, ka huakore noa o āna mahi kāore i āta pono te tiaki i ngā pānga o ngā Māori:
+I kitea e Te Rōpū Whakamana i Te Tiriti o Waitangi tērā, i whakawhitiria a Ngāi Tahu i te takaroa o te Karauna ki te whakatakoto i ngā āhuatanga mō te hoko o Rakiura, ka huakore noa o āna mahi kāore i āta pono te tiaki i ngā pānga o ngā Māori:
 
 *Mahinga kai*
 
-I kitea e Te Rōpū Whakamana i [Te Tiriti o Waitangi](#DLM430698) tērā, i te hokonga mai a te Karauna i ngā whenua o Ngāi Tahu kāore i hua he āhuatanga e whai huarahi atu ai te iwi ki ā rātou māra kai me ngā moana mahinga tuna arā, a Te Waihora me Wairewa:
+I kitea e Te Rōpū Whakamana i Te Tiriti o Waitangi tērā, i te hokonga mai a te Karauna i ngā whenua o Ngāi Tahu kāore i hua he āhuatanga e whai huarahi atu ai te iwi ki ā rātou māra kai me ngā moana mahinga tuna arā, a Te Waihora me Wairewa:
 
 *Ngā kura me ngā hōhipera*
 
-I kitea e Te Rōpū Whakamana i [Te Tiriti o Waitangi](#DLM430698) tērā he tinihanga noa iho ngā kī taurangi a te Karauna i mea ai ia ka whakaratoa e ia ngā tūmanako a Ngāi Tahu, arā, ka mahia e te Karauna he kura, he hōhipera mā Ngāi Tahu, ka kitea tērā, he poapoa kē nā te Karauna kia hokona atu ai e Ngāi Tahu te Kemp Block me Murihiku, tērā, nā te pūturituri o te Karauna ki te whakarato i aua painga i whakawhitiria a Ngāi Tahu:
+I kitea e Te Rōpū Whakamana i Te Tiriti o Waitangi tērā he tinihanga noa iho ngā kī taurangi a te Karauna i mea ai ia ka whakaratoa e ia ngā tūmanako a Ngāi Tahu, arā, ka mahia e te Karauna he kura, he hōhipera mā Ngāi Tahu, ka kitea tērā, he poapoa kē nā te Karauna kia hokona atu ai e Ngāi Tahu te Kemp Block me Murihiku, tērā, nā te pūturituri o te Karauna ki te whakarato i aua painga i whakawhitiria a Ngāi Tahu:
 
 #### Ngā Whakaritenga i waenga i a Ngāi Tahu rāua ko te Karauna
 
 (N) I te tau 1990 ka whakaritea e te Karauna rāua ko Ngāi Tahu he whakaaetanga mō te wā o āianei he maru mō ngā whenua tūwhene a te Karauna mō ngā whakataunga o ngā kerēme ā muri i a Ngāi Tahu:
 
-(O) E whakaae ana te Karauna ki te wero a Te Rōpū Whakamana i [Te Tiriti o Waitangi](#DLM430698) i puta i roto i tā rātou rīpoata, nā, te tukunga iho o taua whakaaetanga, Rima 1991, ka whāia e rāua ko Ngāi Tahu he āhuatanga e taea ai te whakatau i ngā amuamu a Ngāi Tahu:
+(O) E whakaae ana te Karauna ki te wero a Te Rōpū Whakamana i Te Tiriti o Waitangi i puta i roto i tā rātou rīpoata, nā, te tukunga iho o taua whakaaetanga, Rima 1991, ka whāia e rāua ko Ngāi Tahu he āhuatanga e taea ai te whakatau i ngā amuamu a Ngāi Tahu:
 
 (P) I te wā mai i 1991 atu ki 1994, ka whāia e te Karauna rāua ko Ngāi Tahu tētahi huarahi e taea ai te whakarite i ngā whakataunga:
 
@@ -230,9 +230,22 @@ The Tribunal found that the expectation of being provided with schools and hospi
 
 (4) Once the Prime Minister receives written advice from Te Rūnanga o Ngāi Tahu that this Act is acceptable to Te Rūnanga o Ngāi Tahu, within 20 business days of receiving that advice, the Prime Minister must recommend to the Governor-General in Executive Council that an Order in Council be made to bring this Act into force, and the Order in Council must be made.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 1(2): Ngāi Tahu Claims Settlement Act 1998 brought into force, on 1 October 1998, by [clause 2](../../../secondary-legislation/pco-drafted/1998/295-ngai-tahu-claims-settlement-act-commencement-order-1998.md#DLM261589) of the Ngāi Tahu Claims Settlement Act Commencement Order 1998 (SR 1998/295).
+- Section 1(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -370,7 +383,7 @@ In this Act, unless the context otherwise requires,—
 
 **committee**, for the purposes of [Part 13](#DLM430245), has the meaning given to it in [section 328](#DLM430264)
 
-**concession** means a concession granted pursuant to either the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the [National Parks Act 1989](../1980/66-national-parks-act-1980.md#DLM36962) or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) or the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813)
+**concession** means a concession granted pursuant to either the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) or the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813)
 
 **consent authority** has the meaning given to it in [section 205](#DLM430021)
 
@@ -532,7 +545,7 @@ In this Act, unless the context otherwise requires,—
 
 **New Zealand Fish and Game Council** has the same meaning as in [section 2](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987
 
-**New Zealand fisheries waters** has the same meaning as in section 2 of the Fisheries Act 1996
+**New Zealand fisheries waters** has the same meaning as in [section 2](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
 **Ngā Whenua Rāhui kawenata** has the same meaning as in [section 2](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977
 
@@ -799,6 +812,14 @@ In this Part,—
 
 (3) An Order in Council made pursuant to subsection (2) takes effect notwithstanding anything in the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), [section 11](../1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991, or any other enactment.
 
+(4) The Prime Minister must ensure that an order under this section is published in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM429660"></a>
 
 #### 16 Gift of Aoraki/Mount Cook by Te Rūnanga o Ngāi Tahu
@@ -914,7 +935,7 @@ The purpose of this Part is to provide for the legislative matters contemplated 
 
 (1) In this section, **Hagley Nurses Home** means the property described by that name in [Schedule 4](#DLM430811).
 
-(2) Notwithstanding [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md) of the Christchurch Hospital Amendment Act 1928, the Crown may purchase or otherwise acquire, and may transfer to any Ngāi Tahu recipient, the Hagley Nurses Home for the purposes of the deed of settlement and, on such transfer,—
+(2) Notwithstanding [section 3](../../local/1928/18-christchurch-hospital-amendment-act-1928.md#DLM46523) of the Christchurch Hospital Amendment Act 1928, the Crown may purchase or otherwise acquire, and may transfer to any Ngāi Tahu recipient, the Hagley Nurses Home for the purposes of the deed of settlement and, on such transfer,—
 
 - (a) that section of that Act is repealed; and
 - (b) the trust created by that section is cancelled; and
@@ -2873,7 +2894,7 @@ In [sections 168 to 182](#DLM429973), unless the context otherwise requires,—
 
 (5) If the fee simple estate in the Selwyn Delta river protection reserve is vested in Te Rūnanga o Ngāi Tahu by subsection (2),—
 
-- (a) it is to be treated as being included in the definition of bed of Te Waihora in section 167; and
+- (a) it is to be treated as being included in the definition of bed of Te Waihora in [section 167](#DLM429966); and
 - (b) all of the terms of vesting of the fee simple estate in the bed of Te Waihora set out in [sections 167 to 182](#DLM429966) apply to the vesting of the fee simple estate in the Selwyn Delta river protection reserve in Te Rūnanga o Ngāi Tahu.
 
 <a id="DLM429978"></a>
@@ -3013,6 +3034,24 @@ Nothing in a joint management plan derogates from,—
 
 (4) For the avoidance of doubt, Te Rūnanga o Ngāi Tahu is an occupier of the bed of Te Waihora for the purposes of the [Trespass Act 1980](../1980/65-trespass-act-1980.md#DLM36926).
 
+(5) Bylaws under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 182(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 ### Vesting of bed of Muriwai (Coopers Lagoon)
 
 <a id="DLM429991"></a>
@@ -3094,6 +3133,24 @@ All lawful rights of public access to, and of recreational use and enjoyment aff
 (5) For the avoidance of doubt, Te Rūnanga o Ngāi Tahu is an occupier of the bed of Muriwai (Coopers Lagoon) for the purposes of the [Trespass Act 1980](../1980/65-trespass-act-1980.md#DLM36926).
 
 (6) If Te Rūnanga o Ngāi Tahu and the Crown agree pursuant to [section 177(2)(e)](#DLM429984) that the bed of Muriwai (Coopers Lagoon) is to be an area managed pursuant to a joint management plan, [section 182](#DLM429989) will apply to the bed of Muriwai (Coopers Lagoon), and this section will not apply for so long as it is so managed.
+
+(7) Bylaws under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 188(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM429998"></a>
 
@@ -3191,6 +3248,24 @@ All lawful rights of public access to, and of recreational use and enjoyment aff
 - (c) the Minister of Conservation must consider any submissions received on the draft bylaws.
 
 (5) For the avoidance of doubt, Te Rūnanga o Ngāi Tahu is an occupier of the bed of Lake Mahināpua for the purposes of the [Trespass Act 1980](../1980/65-trespass-act-1980.md#DLM36926).
+
+(6) Bylaws under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 196(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM430008"></a>
 
@@ -3339,10 +3414,23 @@ The Crown acknowledges the statements made by Te Rūnanga o Ngāi Tahu of the pa
 
 (2) Nothing in any regulations made pursuant to this section will in any way affect the discretion of a consent authority as to whether or not to notify any application pursuant to [sections 93 to 94C](../1991/69-resource-management-act-1991.md#DLM234301) of the Resource Management Act 1991, and whether or not Te Rūnanga o Ngāi Tahu may be adversely affected under those sections.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 207(2): amended, on 1 August 2003, by [section 105(1)(a)](../2003/23-resource-management-amendment-act-2003.md#DLM197009) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 207(2): amended, on 1 August 2003, by [section 105(1)(b)](../2003/23-resource-management-amendment-act-2003.md#DLM197009) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 207(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3695,21 +3783,57 @@ The New Zealand Conservation Authority or relevant conservation board must consu
 
 #### 245 Regulations
 
-The Governor-General may, on the recommendation of the Minister of Conservation, from time to time, by Order in Council, make regulations for the following purposes:
+(1) The Governor-General may, on the recommendation of the Minister of Conservation, from time to time, by Order in Council, make regulations for the following purposes:
 
 - (a) providing for the implementation of objectives included in conservation management strategies, conservation management plans, and national park management plans pursuant to [section 244(5)](#DLM430100):
 - (b) regulating or prohibiting activities or conduct by members of the public in a Tōpuni:
 - (c) creating offences in respect of the contravention of any regulations made pursuant to paragraph (b), and providing for the imposition of fines not exceeding $5,000 for those offences.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 245(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM430102"></a>
 
 #### 246 Bylaws
 
-The Minister of Conservation may, upon the recommendation of Te Rūnanga o Ngāi Tahu, make bylaws for the following purposes:
+(1) The Minister of Conservation may, upon the recommendation of Te Rūnanga o Ngāi Tahu, make bylaws for the following purposes:
 
 - (a) providing for the implementation of objectives included in conservation management strategies, conservation management plans, and national park management plans pursuant to [section 244(5)](#DLM430100):
 - (b) regulating or prohibiting activities or conduct by members of the public in a Tōpuni:
 - (c) creating offences in respect of the contravention of any bylaws made pursuant to paragraph (b), and providing for the imposition of fines not exceeding $1,000 for those offences.
+
+(2) Bylaws under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 246(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM430103"></a>
 
@@ -3724,6 +3848,14 @@ Notwithstanding the declaration of a Tōpuni by [section 238](#DLM430094) or the
 (1) The Governor-General may, on the recommendation of the Minister of Conservation, by Order in Council declare that an area previously declared as Tōpuni is no longer a Tōpuni.
 
 (2) The Minister of Conservation must not make a recommendation for the purposes of subsection (1) unless Te Rūnanga o Ngāi Tahu and the Minister of Conservation have agreed in writing that Tōpuni status is no longer appropriate for the area concerned.
+
+(3) The Minister of Conservation must ensure that an order under this section is published in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Section 248(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM430105"></a>
 
@@ -4305,13 +4437,13 @@ In [sections 298 to 311](#DLM430211),—
 
 **freshwater fish** has the same meaning as in [section 2](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987
 
-**individual transferable quota** has the same meaning as in section 2 of the Fisheries Act 1996
+**individual transferable quota** has the same meaning as in [section 2](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
 **non-commercially harvested species** means the species listed in [section 306(1)](#DLM430220)
 
-**QMA** means a quota management area as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 and section 2 of the Fisheries Act 1996
+**QMA** means a quota management area as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 and [section 2](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
-**QMS** means a quota management system as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 and section 2 of the Fisheries Act 1996
+**QMS** means a quota management system as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 and [section 2](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
 **quota** means the amount of the Shellfish Species TACC for which Te Rūnanga o Ngāi Tahu has a right of first refusal pursuant to [section 307](#DLM430222)
 
@@ -4803,7 +4935,7 @@ Except as expressly provided in this Part, the date on which the matters provide
 - (b) the business day following the date upon which the Crown acquires title to the delayed vesting property concerned, being not later than 6 months after the settlement date:
 - (c) if the Crown does not have title and is unable to acquire title to the delayed vesting property concerned in accordance with paragraph (b), the business day following the completion of the procedure set out in [section 21](#DLM429667).
 
-(3) The Minister in Charge of [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) Negotiations must, as soon as practicable after each of the delayed vesting properties is vested in the ancillary claims trustees, advise by notice in the *Gazette* when that delayed vesting property was vested.
+(3) The Minister in Charge of Treaty of Waitangi Negotiations must, as soon as practicable after each of the delayed vesting properties is vested in the ancillary claims trustees, advise by notice in the *Gazette* when that delayed vesting property was vested.
 
 ### Ngāi Tahu Ancillary Claims Trust
 
@@ -12220,6 +12352,7 @@ Pursuant to [section 268](#DLM430136) of the Ngāi Tahu Claims Settlement Act 19
 | \_\_\_\_ |  |
 | Address |  |
 |  |  |
+|  |  |
 | THE SEAL of TE RŪNANGA O NGĀI TAHU | ) |
 | was affixed to this document in the presence of: | ) |
 | \_\_\_\_ |  |
@@ -12311,6 +12444,7 @@ Pursuant to [section 268](#DLM430136) of the Ngāi Tahu Claims Settlement Act 19
 | 69 | Waita River and Māori Lakes | Waita River and Māori Lakes | 1 hectare, approximately, being Part Reserve 328. Subject to survey, as shown on Allocation Plan MS 250 (SO 12482). |  |
 | 70 | Waiatoto Lagoon | South Bank | 1 hectare, approximately, being Part Reserve 662. Subject to survey, as shown on Allocation Plan MN 252 (SO 12484). |  |
 | 71 | Waiatoto Lagoon | North Bank | 1 hectare, approximately, being Crown Land. Subject to survey, as shown on Allocation Plan MN 498 (SO 12491). |  |
+|  |  |  |  |  |
 | *Nelson* |  |  |  |  |
 | 72 | Pororari River | Pororari River | 1 hectare, approximately, being Part Seabed. Subject to survey, as shown on Allocation Plan MN 185 (SO 15491). | No domestic animals. |
 
@@ -13902,21 +14036,25 @@ The vesting of the Taiaroa Head Site (No 1) and the Taiaroa Head Site (No 2) and
 | Whakapoai land | All that land situated in Nelson Land District, Buller District, comprising 647.4974 hectares, more or less, being Sections 1 to 7, 9 to 17, 19 to 28, and 31 to 33, Block I, and Sections 1 to 4, 8 and 10 to 13, Block V, Whakapoai Survey District (SO 6543). All *Gazette* 1974, page 610. As shown on Allocation Plan AS 214 (SO 15493). |
 | Whakapohai site | All that land situated in Westland Land District, Westland District, comprising 7200 square metres, approximately, being Part Rural Section 6161, adjoining Sections 1 and 2, SO 11845. Subject to survey, as shown on Allocation Plan AS 493 (SO 12502). |
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Ngāi Tahu Claims Settlement Act 1998 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Ngāi Tahu Claims Settlement Act 1998 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
