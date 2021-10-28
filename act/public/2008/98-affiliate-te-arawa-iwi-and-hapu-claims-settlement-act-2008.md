@@ -9,17 +9,17 @@ assent: "2008-09-29"
 
 # Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/98/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/98/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 29 September 2008
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
@@ -57,10 +57,23 @@ This Act is the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008.
 
 (2) The rest of this Act comes into force on a date to be appointed by the Governor-General by Order in Council.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(1): sections 107 and 108 brought into force, on 18 November 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/364-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-commencement-order-2010.md#DLM3291811) of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act Commencement Order 2010 (SR 2010/364).
 - Section 2(2): Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (except sections 107 and 108) brought into force, on 4 June 2009, by [clause 2](../../../secondary-legislation/pco-drafted/2009/115-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-commencement-order-2009.md#DLM2011405) of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act Commencement Order 2009 (SR 2009/115).
+- Section 2(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1246,7 +1259,7 @@ If the trustees advise the New Zealand Conservation Authority in writing that th
 
 #### 61 Regulations
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister of Conservation, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Conservation, make regulations for all or any of the following purposes:
 
 - (a) to provide for the implementation of objectives included in a conservation document under [section 60(1)](#DLM1375808):
 - (b) to regulate or prohibit activities or conduct by members of the public in relation to a whenua rahui:
@@ -1254,17 +1267,53 @@ The Governor-General may, by Order in Council made on the recommendation of the 
   - (i) not exceeding $5,000 for those offences; and
   - (ii) for a continuing offence, an additional amount not exceeding $50 for every day during which the offence continues.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 61(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM1375810"></a>
 
 #### 62 Bylaws
 
-The Minister of Conservation may make bylaws for all or any of the following purposes:
+(1) The Minister of Conservation may make bylaws for all or any of the following purposes:
 
 - (a) to provide for the implementation of objectives included in a conservation document under [section 60(1)](#DLM1375808):
 - (b) to regulate or prohibit activities or conduct by members of the public in relation to a whenua rahui:
 - (c) to create offences in respect of the contravention of any bylaws made under paragraph (b), and provide for the imposition of fines—
   - (i) not exceeding $1,000 for those offences; and
   - (ii) for a continuing offence, an additional amount not exceeding $50 for every day during which the offence continues.
+
+(2) Bylaws under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker is not required to publish it. However, the Director-General must comply with [section 58(3)](#DLM1375806) | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 62(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1375811"></a>
 
@@ -1296,6 +1345,14 @@ The purpose of, or classification of an area as, a national park, conservation a
 - (c) any other responsible officer.
 
 (5) Subsection (4) does not apply to Matawhaura (part of the Lake Rotoiti Scenic Reserve) upon the vesting of that site under [section 119(3)](#DLM1375911).
+
+(6) The Minister of Conservation must ensure that an order under this section is published in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Section 64(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1375813"></a>
 
@@ -1431,6 +1488,14 @@ The purpose or classification of an area under the Reserves Act 1977 is not affe
 - (b) the reservation of all or part of the specially classified reserve as a reserve is revoked.
 
 (3) The Minister of Conservation must consult with the trustees before deciding whether or not to revoke the reservation of all or part of a specially classified reserve.
+
+(4) The Minister of Conservation must ensure that an order under this section is published in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Section 78(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1375834"></a>
 
@@ -3088,21 +3153,25 @@ The historical CNI forests land claims (as defined in [section 4](99-central-nor
 | Airport land | *South Auckland Land District—Rotorua District*<br>95.3180 hectares, more or less, being Part Lot 1 DPS 49938. All computer freehold register SA52C/128. |
 | Otari Pa | *South Auckland Land District—Western Bay of Plenty District* <br>1.0136 hectares, approximately, being Part Sections 1 and 4 Block X Waihi North Survey District. Part *Gazette* 1937 page 1711 and Part *Gazette* 1938 page 1601. Subject to survey. |
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
