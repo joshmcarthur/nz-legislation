@@ -9,19 +9,19 @@ assent: "1995-11-03"
 
 # Waikato Raupatu Claims Settlement Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/58/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/58/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 3 November 1995
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 An Act—
 
@@ -34,7 +34,7 @@ An Act—
 
 Inaa hoki—
 
-- (A) e mau ake nei te [Aapiti Tuatahi](#DLM370625) mo teenei Ture, e whakaupoko ana i roto i te Reo Maaori me te Reo Paakehaa i ngaa Tikanga o Te Tiriti o Waitangi:
+- (A) e mau ake nei [te Aapiti Tuatahi](#DLM370625) mo teenei Ture, e whakaupoko ana i roto i te Reo Maaori me te Reo Paakehaa i ngaa Tikanga o Te Tiriti o Waitangi:
 
 **Te Kiingitanga**
 
@@ -56,16 +56,16 @@ Inaa hoki—
 
 **Te Taraipiunara o Waitangi**
 
-- (K) i te tau 1985 ka tuhia e Te Taraipiunara o Waitangi ki taana Riipoata mo Manukau (Wai 8), i te 17 o ngaa whaarangi, eenei kupu: “E maarama noa atu ana ngaa whakaaturanga, mai i ngaa tuhituhinga a Taa John Gorst o te tau 1864; ki ngaa whakaaturanga o te Riipoata a te Komihana a te Karauna (Sim Commission) o te ono tekau tau i muri mai, tae mai ana ki ngaa rangahau koorero o te rau tau i muri mai o te Raupatu; kotahi tonu a raatou whakakitenga, teeraa kiihai rawa atu ngaa Iwi o Waikato i tuu whakakeke, engari he mea whakaeke poka noa naa ngaa hooia a te Karauna, he mahi i haangai tonu te whakatuukinotanga i te Upoko Tuarua (Article II) o te Tiriti o Waitangi”:
+- (K) i te tau 1985 ka tuhia e Te Taraipiunara o Waitangi ki taana Riipoata mo Manukau (Wai 8), i te 17 o ngaa whaarangi, eenei kupu: “E maarama noa atu ana ngaa whakaaturanga, mai i ngaa tuhituhinga a Taa John Gorst o te tau 1864; ki ngaa whakaaturanga o te Riipoata a te Komihana a te Karauna (Sim Commission) o te ono tekau tau i muri mai, tae mai ana ki ngaa rangahau koorero o te rau tau i muri mai o te Raupatu; kotahi tonu a raatou whakakitenga, teeraa kiihai rawa atu ngaa Iwi o Waikato i tuu whakakeke, engari he mea whakaeke poka noa naa ngaa hooia a te Karauna, he mahi i haangai tonu te whakatuukinotanga i te Upoko Tuarua (Article II) o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)”:
 
 **Te Whakatutuki Mo Ngaa Take Raupatu A Waikato**
 
-- (L) i te 16 o ngaa raa o Poutuu-te-rangi 1987 ka whakatakotoria e Robert Te Kotahi Mahuta, i raro i te [Ture o Te Tiriti o Waitangi 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367), he tono ki te Taraipiunara o Waitangi mo ngaa take raupatu. I reehitatia taua tono Wai 30, he tono i raro i toona ingoa; me te taha ki ngaa mema o te iwi o Waikato; o te Pooari Maaori o Tainui; me Ngaa Marae Toopu:
+- (L) i te 16 o ngaa raa o Poutuu-te-rangi 1987 ka whakatakotoria e Robert Te Kotahi Mahuta, i raro i [te Ture o Te Tiriti o Waitangi 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367), he tono ki te Taraipiunara o Waitangi mo ngaa take raupatu. I reehitatia taua tono Wai 30, he tono i raro i toona ingoa; me te taha ki ngaa mema o te iwi o Waikato; o te Pooari Maaori o Tainui; me Ngaa Marae Toopu:
 
 **Te Kooti Piira**
 
 - (M) kei te tiihaehae tonu te mamae o aua ra o te patunga a te Raupatu i a Waikato i roto i ngaa uri o eenei ra, he aahuatanga i whakaatu i roto i ngaa oati-a-pukapuka i raupapatia e ngaa kaumaatua me ngaa kuia mo ngaa kai whakapae *R T Mahuta and Tainui Maori Trust Board v Attorney-General (1989) 2 NZLR 513:*
-- (N) i tuhia e te Kooti Piira, ina raa, kiihai rawa ngaa whakaaturanga a Te Riipoata a Te Karauna (Sim Commission), i kawe “… i te aaronga tuuturu o te kino o te patunga a Te Raupatu i ngaa Iwi o Waikato, i te paahuatanga o o raatou whai oranga, o o raatou whaainga rawa me aa raatou mahi whanaketanga hei painga mo raatou; araa, ko ngaa moni i utua ia tau e Te Kaawanatanga i muri mai he tino iti rawa aatu “ki te taha o ngaa waariu moni o eenei rangi.” Ko te whakatau a Te Kooti Piira teeraa, “Hei whakarite ki ngaa tikanga o Te Tiriti o Waitangi, e tino maarama ana me aata whiriwhiri he utunga whai kiko, whai hua anoo hoki, kia rite ki ngaa waariu moni o eenei rangi.”
+- (N) i tuhia e te Kooti Piira, ina raa, kiihai rawa ngaa whakaaturanga a Te Riipoata a Te Karauna (Sim Commission), i kawe “… i te aaronga tuuturu o te kino o te patunga a Te Raupatu i ngaa Iwi o Waikato, i te paahuatanga o o raatou whai oranga, o o raatou whaainga rawa me aa raatou mahi whanaketanga hei painga mo raatou; araa, ko ngaa moni i utua ia tau e Te Kaawanatanga i muri mai he tino iti rawa aatu “ki te taha o ngaa waariu moni o eenei rangi.” Ko te whakatau a Te Kooti Piira teeraa, “Hei whakarite ki ngaa tikanga o [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013), e tino maarama ana me aata whiriwhiri he utunga whai kiko, whai hua anoo hoki, kia rite ki ngaa waariu moni o eenei rangi.”
 
 **Ngaa Whakaritenga Ki Te Karauna**
 
@@ -75,26 +75,26 @@ Inaa hoki—
 
 **Te Whakatutukitanga o Ngaa Take**
 
-- (R) e whakaae ana Te Karauna he tino toimaha te mahi tuukino i utaina ki runga ki ngaa Iwi o Waikato, naa te mea naa Te Karauna i takatakahi ngaa Tikanga o [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), kaatahi ka whakawhiua a Waikato ki aana hooia, ka nohongia ngaa whenua, te mutunga iho he raupatu i aua whenua i raro i taa raatou tohu whakaingoa, kaaore rawa nei i tika, “he Iwi whakakeke a Waikato”:
+- (R) e whakaae ana Te Karauna he tino toimaha te mahi tuukino i utaina ki runga ki ngaa Iwi o Waikato, naa te mea naa Te Karauna i takatakahi ngaa Tikanga o [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013), kaatahi ka whakawhiua a Waikato ki aana hooia, ka nohongia ngaa whenua, te mutunga iho he raupatu i aua whenua i raro i taa raatou tohu whakaingoa, kaaore rawa nei i tika, “he Iwi whakakeke a Waikato”:
 
 **Te Whakatutuki Mo Ngaa Take Raupatu A Waikato**
 
 - (S) no muri—
-  - (a) i te aata whiriwhiringa a Te Karauna me Waikato i ngaa Tikanga o te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834); i ngaa kupu whakapuakanga ake a Te Komihana a Te Karauna (Sim Commission); i ngaa whakakitenga me ngaa whakataunga a taua Komihana i raro anoo i aua kupu whakapuakanga; i ngaa utunga i whakawhiwhia ki a Waikato (me eeraa atu o ngaa utunga i whakawhiwhia i raro i ngaa whakakitenga me ngaa whakataunga a taua Komihana); ka tatuu pai te whakaae a Te Karauna me Waikato mo te tino iti o aua utunga; aa,
+  - (a) i te aata whiriwhiringa a Te Karauna me Waikato i ngaa Tikanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013); i ngaa kupu whakapuakanga ake a Te Komihana a Te Karauna (Sim Commission); i ngaa whakakitenga me ngaa whakataunga a taua Komihana i raro anoo i aua kupu whakapuakanga; i ngaa utunga i whakawhiwhia ki a Waikato (me eeraa atu o ngaa utunga i whakawhiwhia i raro i ngaa whakakitenga me ngaa whakataunga a taua Komihana); ka tatuu pai te whakaae a Te Karauna me Waikato mo te tino iti o aua utunga; aa,
   - (b) i maarama pai Te Karauna mo te hoohonu o te tikanga o te take tupuna a Waikato “he whenua mo te whenua”; aa
   - (c) kua tau maarire te whakaae a Te Karauna me Waikato koia teenei te waa hei whakatutuki ma Te Karauna i ngaa whakatikatikatanga katoa mo te taahuhu utunga e whakaotingia ai ngaa take Raupatu a Waikato,—
 
   naareira, no te 21 o ngaa raa o te marama o Hakihea 1994, ka whakauuria teenei rongomau e Te Karauna me Robert Te Kotahi Mahuta mo te taha ki ngaa Iwi o Waikato, ki te Pukapuka Whakaupoko Whakaae hei whakamana i te whakatutukitanga o aua take; anaa, no te 22 o ngaa raa o Haratua 1995, ka hainangia e Te Karauna, e Waikato hoki, Te Pukapuka Whakaae (he kape kei te Pukapuka E3 o te Taapiritanga Mo Ngaa Riipoata a Te Whare Paaremata 1995):
 
-- (T) kei te [Waahanga Tuatahi](#DLM370503) o teenei Ture e whakaatu ana, i roto i te Reo Maaori me te Reo Paakehaa o taua Pukapuka Whakaae, ngaa Kupu Whakapaa i taapaea e Te Karauna ki ngaa Iwi o Waikato:
+- (T) kei [te Waahanga Tuatahi](#DLM370503) o teenei Ture e whakaatu ana, i roto i te Reo Maaori me te Reo Paakehaa o taua Pukapuka Whakaae, ngaa Kupu Whakapaa i taapaea e Te Karauna ki ngaa Iwi o Waikato:
 - (U) ko ngaa whenua i whakawhitingia ki a Waikato i raro i ngaa whakaritenga a Te Pukapuka Whakaae ka whakatoopuria ki raro i teetehi Taahuhu Kaitiaki ma Waikato hei whakatuu; aa ko teetehi waahanga o aua whenua ka reehitatia ki raro i te ingoa o Pootatau Te Wherowhero, i raro anoo i ngaa whakaritenga a teenei Ture, hei ingoa whakaari i te tukunga mana motuhake a ngaa tuupuna rangatira ki raro i a Pootatau Te Wherowhero; i te whakauunga anoo hoki o aua tuku i whakakaupapangia i roto i Te Kawenata e raatou i noho puumau ki raro i Te Kiingitanga:
 - (V) ma taua Pukapuka Whakataahuhu i ngaa Kaitiaki ma Waikato nei hei whakarite, hei whakatau kia kaua rawa aua whenua ka reehitatia ki raro i te ingoa o Pootatau Te Wherowhero e riro i te hoko, e mooketetia ki teetehi atu, e taea raanei te tuku, te whakawhiti raanei ki teetehi tangata, ki teetehi roopu; araa, kaaore rawa e taea te whakawehe atu i raro i te ingoa o Pootatau Te Wherowhero ma te whakaae puumau anake o ngaa “Kaitiaki o Te Ingoa o Pootatau Te Wherowhero” kua whakaingoatia i roto i taua Pukapuka mo Ngaa Kaitiaki:
 - (W) naa te iti noaiho o ngaa whenua kua mahue mai ki Te Karauna o aua whenua i raupatutia, kaaore i taea te tohatoha kia tauriterite te tuku o aua whenua ki ngaa hapuu toru tekau ma toru o te Raupatu, nooreira ko te taahuhu utunga kua whakakaupapatia e te Pukapuka Whakaae kua whakataungia hei painga mo te katoa o ngaa Iwi o Waikato i raro i te mana o Te Kiingitanga:
 - (X) na Te Pukapuka Whakaae—
   - (a) i whakataairi te whakaaetanga a Te Karauna, teeraa ko te whakatutukitanga i whakamanahia e taua Pukapuka kiihai i whakaiti, i takatakahi raanei;—
-    - – i te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me oona Tikanga;
-    - – i te aahua mo ngaa mahi whakahaere a Te Karauna me Waikato i raro i ngaa Tikanga o te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834);
-    - – i ngaa kaupapa whai mana i raro i te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), taapiri atu ki ngaa mana rangatiratanga:
+    - – i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me oona Tikanga;
+    - – i te aahua mo ngaa mahi whakahaere a Te Karauna me Waikato i raro i ngaa Tikanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013);
+    - – i ngaa kaupapa whai mana i raro i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013), taapiri atu ki ngaa mana rangatiratanga:
   - (b) i whakataairi te ohu whakaae a Waikato mo te tika, mo te whakaotinga me te rongomau o taua taumata Whakaae.
 
 Whereas—
@@ -121,13 +121,13 @@ Whereas—
 
 **Waitangi Tribunal**
 
-- (K) in 1985 the Waitangi Tribunal wrote in the Manukau Report (Wai 8) at page 17: “It can simply be said that from the contemporary record of Sir John Gorst in 1864, from the Report of the Royal Commission sixty years after that, and from historical research almost a century removed from the event, all sources agree that the Tainui people of the Waikato never rebelled but were attacked by British troops in direct violation of Article II of the Treaty of Waitangi”:
+- (K) in 1985 the Waitangi Tribunal wrote in the Manukau Report (Wai 8) at page 17: “It can simply be said that from the contemporary record of Sir John Gorst in 1864, from the Report of the Royal Commission sixty years after that, and from historical research almost a century removed from the event, all sources agree that the Tainui people of the Waikato never rebelled but were attacked by British troops in direct violation of Article II of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009)”:
 - (L) on 16 March 1987 Robert Te Kotahi Mahuta, on behalf of himself and on behalf of the members of Waikato-Tainui, the Tainui Maori Trust Board, and Ngaa Marae Toopu, submitted a claim to the Waitangi Tribunal under the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) in relation to the Raupatu, that claim being registered with the Waitangi Tribunal as Wai 30:
 
 **Court of Appeal**
 
 - (M) the injustice of the Raupatu is as keenly felt by Waikato today as in the past, as has been testified by Waikato kaumaatua and kuia in the affidavits filed by the plaintiffs in *R T Mahuta and Tainui Maori Trust Board v Attorney-General* \[1989\] 2 NZLR 513:
-- (N) the Court of Appeal noted in that case that the Sim Commission's report had failed to convey “…an expressed sense of the crippling impact of Raupatu on the welfare, economy and potential development of Tainui”, and that the subsequent annual monetary payments made by the Government were trivial “in present day money values”, and concluded that “Some form of more real and constructive compensation is obviously called for if the Treaty is to be honoured”:
+- (N) the Court of Appeal noted in that case that the Sim Commission's report had failed to convey “…an expressed sense of the crippling impact of Raupatu on the welfare, economy and potential development of Tainui”, and that the subsequent annual monetary payments made by the Government were trivial “in present day money values”, and concluded that “Some form of more real and constructive compensation is obviously called for if the [Treaty](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) is to be honoured”:
 
 **Negotiations with the Crown**
 
@@ -161,12 +161,25 @@ Whereas—
 
 (2) Subject to [sections 15(4)](#DLM370566), [25(3)](#DLM370581), [26(5)](#DLM370583), [32(2)](#DLM370612), and [37(2)](#DLM370621), this Act shall come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made bringing different provisions of this Act into force on different dates.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 1(2): Waikato Raupatu Claims Settlement Act 1995 (except sections 15, 25, 26(2), (3), 28, 29, 32(1), 37, 38, and Schedule 4) brought into force, on 15 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/247-waikato-raupatu-claims-settlement-act-commencement-order-1995.md#DLM207182) of the Waikato Raupatu Claims Settlement Act Commencement Order 1995 (SR 1995/247).
 - Section 1(2): section 32(1) brought into force, on 1 November 1996, by [clause 2](../../../secondary-legislation/pco-drafted/1996/309-waikato-raupatu-claims-settlement-act-commencement-order-1996.md#DLM224464) of the Waikato Raupatu Claims Settlement Act Commencement Order 1996 (SR 1996/309).
 - Section 1(2): section 26(2) brought into force, on 28 August 1997, by [clause 2](../../../secondary-legislation/pco-drafted/1997/169-waikato-raupatu-claims-settlement-act-commencement-order-1997.md#DLM238088) of the Waikato Raupatu Claims Settlement Act Commencement Order 1997 (SR 1997/169).
 - Section 1(2): sections 28, 29, and Schedule 4 brought into force, on 30 April 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1999/110-waikato-raupatu-claims-settlement-act-commencement-order-1999.md#DLM284258) of the Waikato Raupatu Claims Settlement Act Commencement Order 1999 (SR 1999/110).
+- Section 1(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -198,13 +211,13 @@ This Part records the apology given by the Crown to Waikato in the deed of settl
 
 The text of the apology in Maori is as follows:
 
-(“1) E whakaae ana Te Karauna ko oona reo ko oona mana i hara ki nga tikanga o Te Tiriti o Waitangi i taa raatou whakawhiunga i te Kiingitanga me Waikato ki ngaa hooia i Mangataawhiri i te marama o Hongongoi 1863 i raro i ta raatou tohu whakaingoa. ‘he iwi whakakeke a Waikato’.
+(“1) E whakaae ana Te Karauna ko oona reo ko oona mana i hara ki nga tikanga o [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) i taa raatou whakawhiunga i te Kiingitanga me Waikato ki ngaa hooia i Mangataawhiri i te marama o Hongongoi 1863 i raro i ta raatou tohu whakaingoa. ‘he iwi whakakeke a Waikato’.
 
 (“2) E whakaatu ana Te Karauna i toona pouri tino hoohonu, aa, kaaore he mutunga o taana tuku whakapaa mo ngaa taangata i mate i ngaa parekura whakaeke o aana hooia, aa, mo te taaorotanga hoki o ngaa whenua tae atu ki te whakararurarutanga o te nohoanga o ngaa Iwi.
 
 (“3) E whakaae ana Te Karauna teeraa ko ngaa raupatutanga o ngaa whenua me ngaa rawa i whakamanahia e te Ture Mo Te Whakanoho i Te Hunga Maarie, ara, te Iwi Paakeha 1863, a Te Paaremata o Niu Tireni he mahi tino hee, e peehi kino nei i a Waikato mai raano. E noho pani tonu nei raatou i roto i te rawakoretanga me to hauwareatanga o ngaa mahi toko i te ora, o ngaa mahi whanaketanga mo ngaa Iwi o Waikato.
 
-(“4) E maarama pai ana Te Karauna teeraa ko teenei pouritanga tino toimaha, kaaore nei anoo kia whakatikaina i raro i te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) kei te whakataairi i eenei puutake e rua a Waikato: ‘i riro whenua atu, me hoki whenua mai’ te tuatahi; ‘ko te moni hei utu mo te hara’ te tuarua. Hei whakatutuki, e whakaae ana Te Karauna ki te whakahoki ki te iwi ngaa whenua e taea ai i roto i teenei whakaaetanga kei raro i toona mana i Waikato.
+(“4) E maarama pai ana Te Karauna teeraa ko teenei pouritanga tino toimaha, kaaore nei anoo kia whakatikaina i raro i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) kei te whakataairi i eenei puutake e rua a Waikato: ‘i riro whenua atu, me hoki whenua mai’ te tuatahi; ‘ko te moni hei utu mo te hara’ te tuarua. Hei whakatutuki, e whakaae ana Te Karauna ki te whakahoki ki te iwi ngaa whenua e taea ai i roto i teenei whakaaetanga kei raro i toona mana i Waikato.
 
 (“5) E whakaae ana Te Karauna teeraa anoo ngaa whenua raupatu o Waikato te tino taakoha nui ki te rangatiratanga me te whanaketanga o Niu Tireni ahakoa kei te noho rawakore tonu te Iwi o Waikato i oona whenua me ngaa hua o aua whenua.
 
@@ -216,7 +229,7 @@ The text of the apology in Maori is as follows:
 
 The text of the apology in English is as follows:
 
-(“1) The Crown acknowledges that its representatives and advisers acted unjustly and in breach of the Treaty of Waitangi in its dealings with the Kiingitanga and Waikato in sending its forces across the Mangataawhiri in July 1863 and in unfairly labelling Waikato as rebels.
+(“1) The Crown acknowledges that its representatives and advisers acted unjustly and in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) in its dealings with the Kiingitanga and Waikato in sending its forces across the Mangataawhiri in July 1863 and in unfairly labelling Waikato as rebels.
 
 (“2) The Crown expresses its profound regret and apologises unreservedly for the loss of lives because of the hostilities arising from its invasion, and at the devastation of property and social life which resulted.
 
@@ -485,7 +498,7 @@ Where a settlement property becomes residual Crown land by virtue of Waikato ele
 
 (2) As soon as reasonably practicable after the date on which a certificate of title is issued for any residual Crown land, being a date after the date on which this section comes into force, the Director-General shall issue to the District Land Registrar a certificate that identifies the certificate of title concerned.
 
-(3) As soon as reasonably practicable after receiving a certificate from the Director-General under either subsection (1) or subsection (2), the District Land Registrar shall, without fee, note on the certificate or certificates of title to the land to which the certificate from the Director-General relates, the words “Subject to section 11 of the Waikato Raupatu Claims Settlement Act 1995 (which provides for residual Crown land to be offered for purchase to a land holding trust for Waikato in certain circumstances)”.
+(3) As soon as reasonably practicable after receiving a certificate from the Director-General under either subsection (1) or subsection (2), the District Land Registrar shall, without fee, note on the certificate or certificates of title to the land to which the certificate from the Director-General relates, the words “Subject to [section 11](#DLM370561) of the Waikato Raupatu Claims Settlement Act 1995 (which provides for residual Crown land to be offered for purchase to a land holding trust for Waikato in certain circumstances)”.
 
 (4) Where any residual Crown land for which a certificate of title has been issued is to be transferred (without breaching [section 11](#DLM370561)) to any person other than a Crown body,—
 
@@ -529,9 +542,12 @@ shall apply in relation to any land within the Waikato claim area.
 
 (7) No Order in Council shall be made under subsection (6) in respect of any land unless the Minister is of the opinion that a final determination or a final recommendation has been made in respect of any relevant claims (including claims made by the Hauraki Maori Trust Board) in respect of the land to which the Order in Council relates.
 
+(8) The Minister must ensure that an order under this section is published in the *Gazette*.
+
 <details><summary>Amendment history</summary>
 
 - Section 14(1)(e): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 14(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -546,6 +562,24 @@ shall apply in relation to any land within the Waikato claim area.
 (3) No Order in Council shall be made under this section after 14 November 1995.
 
 (4) This section shall come into force on the day on which this Act receives the Royal assent.
+
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 15(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM370567"></a>
 
@@ -1094,7 +1128,7 @@ For the purposes of [section 16](#DLM370567) of this Act, [form A](../1981/35-pu
 
 In this schedule and in [section 28](#DLM370599), unless the context otherwise requires,—
 
-**Inland Revenue Acts** has the same meaning as in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
+**Inland Revenue Acts** has the same meaning as in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
 **instrument** includes—
 
@@ -1182,7 +1216,7 @@ shall, in the absence of evidence to the contrary, be sufficient evidence that t
 
 (4) In subclause (3), **security** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978.
 
-(5) Except as provided in this clause, nothing in this Act derogates from the provisions of the Land Transfer Act 1952.
+(5) Except as provided in this clause, nothing in this Act derogates from the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
 
 <a id="DLM370802"></a>
 
@@ -1193,21 +1227,25 @@ For the purposes of the Inland Revenue Acts, and any other enactment that impose
 - (a) on and from the appointed day the Trust Board and the successor shall be deemed to be the same person; and
 - (b) all transactions entered into by, and acts of, the Trust Board before the appointed day shall be deemed to have been entered into by, or to be those of, the successor and to have been entered into or performed by the successor at the time when they were entered into or performed by the Trust Board.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Waikato Raupatu Claims Settlement Act 1995 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Waikato Raupatu Claims Settlement Act 1995 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
