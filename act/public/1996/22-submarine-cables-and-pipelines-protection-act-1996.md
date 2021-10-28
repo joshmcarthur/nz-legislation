@@ -9,17 +9,17 @@ assent: "1996-05-16"
 
 # Submarine Cables and Pipelines Protection Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/22/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/22/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 16 May 1996
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Transport.
 
@@ -293,10 +293,10 @@ be removed by the owner of the submarine cable or submarine pipeline, at the own
 
 (5) The Minister shall publish a notice of the making of an Order in Council under subsection (1) in—
 
-- (a) each of the metropolitan daily newspapers published in Auckland, Wellington, Christchurch, and Dunedin, respectively; and
-- (b) the *Gazette*.
+- (a) each of the metropolitan daily newspapers published in Auckland, Wellington, Christchurch, and Dunedin, respectively.
+- (b) *\[Repealed\]*
 
-(6) The Minister may, by notice in the *Gazette*, declare that an Order in Council under this section does not apply in respect of a specified ship or class of ships, and may in like manner vary or revoke any such notice.
+(6) The Minister may, by notice, declare that an Order in Council under this section does not apply in respect of a specified ship or class of ships, and may in like manner vary or revoke any such notice.
 
 (7) A declaration under subsection (6) may be made unconditionally or upon or subject to such conditions that are specified in the notice.
 
@@ -304,11 +304,41 @@ be removed by the owner of the submarine cable or submarine pipeline, at the own
 
 (9) Subsections (2), (3), and (5) apply, with such modifications as may be necessary, to the making of a declaration under subsection (6).
 
+(10) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) an Order in Council under subsection (1):
+- (b) a notice under subsection (6).
+
 1966 No 5 ss 7, 7A(2); 1977 No 96 ss 4, 5
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (1)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette*. Also, the Minister must comply with subsection (5) | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (6)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • comply with subsection (5) |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 12(1)(c): amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 12(5)(b): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 12(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 12(10): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -756,7 +786,7 @@ The Minister may from time to time, by notice in the *Gazette*, approve equipmen
 
 #### 36 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) regulating the navigation or conduct of ships engaged in the laying, repairing, or maintenance of submarine cables or submarine pipelines and prescribing the lights or signals to be displayed by those ships while engaged in those operations:
 - (b) prescribing the duties of owners of submarine cables or submarine pipelines in respect of the marking or definition of those cables and pipelines and prescribing records to be kept in respect of the location of those cables or pipelines:
@@ -766,7 +796,25 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (f) prescribing fines not exceeding $50,000 for offences against the regulations:
 - (g) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for the due administration of this Act.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1966 No 5 s 13
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 36(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM375896"></a>
 
@@ -781,7 +829,40 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (a) make regulations amending, or revoking in whole or in part, any regulations continued in force by subsection (2); or
 - (b) make Orders in Council amending, or revoking in whole or in part, any orders continued in force by subsection (2).
 
-(4) The Minister may from time to time, by notice in the *Gazette*, amend, or revoke in whole or in part, any notice continued in force by subsection (2).
+(4) The Minister may from time to time, by notice, amend, or revoke in whole or in part, any notice continued in force by subsection (2).
+
+(5) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) regulations under subsection (3)(a):
+- (b) an order under subsection (3)(b):
+- (c) a notice under subsection (4) in relation to a notice under subsection (2).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (3)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (4)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 37(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 37(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM375897"></a>
 
@@ -809,23 +890,27 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 *Amendment(s) incorporated in the Act(s).*
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Submarine Cables and Pipelines Protection Act 1996 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Submarine Cables and Pipelines Protection Act 1996 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [section 62](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290411)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
