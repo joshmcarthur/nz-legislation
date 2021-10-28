@@ -9,17 +9,17 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2021-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 13 October 2003
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -339,7 +339,7 @@ In this Act, unless the context otherwise requires,—
 
 **residential premises** means a building, or part of a building, that is a house, flat, townhouse, home unit, or similar dwelling erected, or currently used, primarily and principally as a residence, and includes any land, improvements, or appurtenances belonging to the dwelling or usually enjoyed with it
 
-**Responsible Lending Code** or **Code** means the Code prepared and issued under [section 9G](#DLM6501324) and brought into force under [section 9H](#DLM6501325)
+**Responsible Lending Code** or **Code** means the Code prepared and issued under [section 9G](#DLM6501324)
 
 **revolving credit contract** means a credit contract, whether or not the contract specifies a credit limit, if the contract—
 
@@ -420,6 +420,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **repossession warning notice**: inserted, on 6 June 2015, by [section 6(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 5 **residential premises**: inserted, on 6 June 2015, by [section 6(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 5 **Responsible Lending Code** or **Code**: inserted, on 6 June 2015, by [section 6(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 5 **Responsible Lending Code** or **Code**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 5 **security interest**: amended, on 6 June 2015, by [section 6(6)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 5 **senior manager**: inserted, on 1 May 2020, by [section 6(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184194) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 5 **standard form contract terms**: inserted, on 6 June 2015, by [section 6(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
@@ -827,7 +828,7 @@ This Act binds the Crown.
 
 (2) The Minister may use any process that the Minister considers appropriate to develop the Code, but must—
 
-- (a) publish a draft Code and release it to the public:
+- (a) release a draft Code to the public:
 - (b) consult persons, or representatives of such persons, that the Minister considers will be substantially affected by the Code:
 - (c) consider comments received on the draft Code:
 - (d) prepare a revised Code in response to comments received:
@@ -835,29 +836,35 @@ This Act binds the Crown.
 - (f) consider comments received from those Ministers:
 - (g) issue the Code.
 
+(3) The Code may specify different commencement dates for different provisions, but no date may be before the 28th day after the date on which the Code is published in accordance with subsection (4).
+
+(4) The Code is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* |  |
+|  | • ensure that it is available at all reasonable times on an Internet site maintained by, or on behalf of, the Ministry |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 9G: inserted, on 6 June 2015, by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 9G(2)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 9G(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 9G(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
 <a id="DLM6501325"></a>
 
 #### 9H Responsible Lending Code comes into force by notice in *Gazette*
-
-(1) After the Minister has issued the Code, as provided for in [section 9G(2)](#DLM6501324), the Minister must give notice in the *Gazette* of the date or dates on which the provisions of the Code come into force.
-
-(2) The notice may state different dates for different provisions, but no date may be before the 28th day after the date on which the notice is published in the *Gazette*.
-
-(2A) *\[Repealed\]*
-
-(2B) *\[Repealed\]*
-
-(3) Each provision in the Code comes into force on the date stated in the notice that applies to the provision.
-
-(4) The Code and the notice are each disallowable instruments, but not legislative instruments, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
-(5) The Ministry must ensure that the Code is available at all reasonable times on an Internet site maintained by or on behalf of the Ministry.
 
 2020-08-15
 
@@ -867,11 +874,11 @@ Section 9H(2A) and (2B) repealed on 15 August 2020.
 
 <details><summary>Amendment history</summary>
 
-- Section 9H: inserted, on 6 June 2015, by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 9H(2A): repealed, on 15 August 2020, by [section 9H(2B)](#DLM6501325).
-- Section 9H(2B): repealed, on 15 August 2020, by [section 9H(2B)](#DLM6501325).
+- Section 9H: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6501326"></a>
 
@@ -879,13 +886,14 @@ Section 9H(2A) and (2B) repealed on 15 August 2020.
 
 (1) The Minister may, at any time, amend or replace the Responsible Lending Code.
 
-(2) [Sections 9G](#DLM6501324) and [9H](#DLM6501325) apply, with any necessary modifications, to any amendment to, or replacement of, the Code.
+(2) [Section 9G](#DLM6501324) applies, with any necessary modifications, to any amendment to, or replacement of, the Code.
 
 (3) However, in the case of a minor amendment that does not materially affect the Code, the Minister need not comply with [section 9G(2)(a) to (f)](#DLM6501324).
 
 <details><summary>Amendment history</summary>
 
 - Section 9I: inserted, on 6 June 2015, by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 9I(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2067,9 +2075,22 @@ In this Act, unless the context otherwise requires,—
 - (c) is satisfied that the increase is not inconsistent with the purpose of this subpart; and
 - (d) has consulted the Reserve Bank of New Zealand and the Commission.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 45D: inserted, on 1 June 2020, by [section 25](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS250721) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 45D(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2251,9 +2272,22 @@ In addition, C is liable in other ways, for example, to a pecuniary penalty, sta
 
 (7) If no regulations have been made, the prescribed amount is $30.
 
+(8) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 45J: inserted, on 1 May 2020, by [section 25](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS250721) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 45J(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5164,15 +5198,28 @@ The Commission must pay all infringement fees received into a Crown Bank Account
 
 #### 105F Regulations relating to infringement offences
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for the following purposes:
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for the following purposes:
 
 - (a) prescribing the form of infringement notices and reminder notices:
 - (b) prescribing any matters that must be included in those notices:
 - (c) prescribing the amount of the infringement fee.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 105F: inserted, on 6 June 2015, by [section 70](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109180) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 105F(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6325,9 +6372,22 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
 
 (4) If a declaration is made under subsection (1)(b) or (c), this Act applies with any modifications specified in the regulations and with all other necessary modifications.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 137A: inserted, on 20 December 2019, by [section 52](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS251587) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 137A(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6351,18 +6411,29 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
   - (i) the Commission; and
   - (ii) the persons or representatives of the persons who the Minister considers will be substantially affected by the declaration.
 
-(3) A declaration under this section—
-
-- (a) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; and
-- (b) must, as soon as practicable after it is made, be—
-  - (i) published on an Internet site maintained by or on behalf of the Ministry; and
-  - (ii) notified in the *Gazette*.
+(3) *\[Repealed\]*
 
 (4) The Minister’s reasons for making a declaration under this section (including why the declaration is appropriate) must be published together with the declaration.
+
+(5) A declaration under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* |  |
+|  | • publish it on an Internet site maintained by, or on behalf of, the Ministry |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 137B: inserted, on 20 December 2019, by [section 52](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS251587) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 137B(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 137B(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6502,6 +6573,18 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
 - (c) classes of guarantors:
 - (d) classes of agreements or contracts.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 138(1)(ab): inserted, on 7 June 2014, by [section 77(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
@@ -6538,6 +6621,7 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
 - Section 138(1C): inserted, on 7 June 2014, by [section 77(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 138(1D): inserted, on 7 June 2014, by [section 77(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109199) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 138(4): inserted, on 20 December 2019, by [section 53(11)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184313) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 138(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7541,21 +7625,25 @@ The following information is the key information concerning a credit contract as
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)*.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Credit Contracts and Consumer Finance Act 2003 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Credit Contracts and Consumer Finance Act 2003 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): [section 35](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340987)
 
