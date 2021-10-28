@@ -9,17 +9,17 @@ assent: "2001-12-19"
 
 # Telecommunications Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 19 December 2001
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -149,6 +149,8 @@ In this Act, unless the context otherwise requires,—
 - (b) a Commission retail service quality code
 
 **Commission retail service quality code** or **Commission RSQ code** means a retail service quality code made by the Commission under [Part 7](#LMS134668)
+
+**Commission’s Internet site** means an Internet site maintained by or on behalf of the Commission
 
 **computer record** has the meaning set out in [section 116(2)](#DLM127415)
 
@@ -427,6 +429,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **Commission 111 contact code**: inserted, on 13 November 2018, by [section 4(1)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111362) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 **Commission code**: inserted, on 13 November 2018, by [section 4(1)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111362) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 **Commission retail service quality code** or **Commission RSQ code**: inserted, on 13 November 2018, by [section 4(1)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111362) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 5 **Commission’s Internet site**: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 5 **constitution of Telecom**: repealed, on 1 July 2011, by [section 4(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387322) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 **copper fixed line access services**: inserted, on 13 November 2018, by [section 4(1)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111362) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 **CPI**: inserted, on 1 July 2011, by [section 4(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387322) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
@@ -495,7 +498,7 @@ In this Act, unless the context otherwise requires,—
 (1) If, under this Act, the Commission is required to give public notice of a matter, the Commission must—
 
 - (a) notify the matter in the *Gazette*; and
-- (b) at all reasonable times, ensure that the full text of the matter is available on an Internet site maintained by or on behalf of the Commission.
+- (b) at all reasonable times, ensure that the full text of the matter is available on the Commission’s Internet site.
 
 (2) A notification of a matter for the purpose of subsection (1)(a) must include—
 
@@ -509,6 +512,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 6: replaced, on 13 November 2018, by [section 5](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111364) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 6(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -683,11 +687,24 @@ For the purpose of carrying out its functions under [section 9A(1)(e) and (f)](#
 - (f) exempting any service provider or class of service providers from paying levies under this section:
 - (g) providing for waivers or refunds of the whole or any part of any levy paid by any service provider or class of service providers under this section.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 11(1): amended, on 13 November 2018, by [section 18](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111399) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 11(2): amended, on 13 November 2018, by [section 18](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111399) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 11(3)(d): amended, on 13 November 2018, by [section 18](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111399) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 11(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -723,6 +740,18 @@ For the purpose of carrying out its functions under [section 9A(1)(e) and (f)](#
 - (a) the performance of the Commission’s functions and duties under [Parts 2AA](#LMS130969), [6](#LMS132058), and [7](#LMS134668); or
 - (b) the exercise of the Commission’s powers under [Parts 2AA](#LMS130969), [6](#LMS132058), and [7](#LMS134668).
 
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 12 heading: replaced, on 13 November 2018, by [section 19(1)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111400) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
@@ -733,6 +762,7 @@ For the purpose of carrying out its functions under [section 9A(1)(e) and (f)](#
 - Section 12(3B): inserted, on 13 November 2018, by [section 19(3)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111400) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 12(4)(d): amended, on 13 November 2018, by [section 19(4)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111400) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 12(5): inserted, on 13 November 2018, by [section 19(5)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111400) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 12(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1041,11 +1071,35 @@ If the Commission considers that persons, other than the parties to the determin
 
 #### 27 Preparation of determination
 
-After investigating the matter, the Commission must—
+(1) After investigating the matter, the Commission must—
 
 - (a) prepare a determination; and
-- (b) give a copy of the determination to the parties to the determination; and
-- (c) give public notice of the determination.
+- (b) give a copy of the determination to the parties to the determination.
+- (c) *\[Repealed\]*
+
+(2) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(3) When a determination is published, the Commission must publish its reasons for making the determination on the Commission’s Internet site.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • give public notice in accordance with [section 6](#DLM125739) |  |
+|  | • comply with subsection (3) |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 27(1)(c): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 27(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 27(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM126000"></a>
 
@@ -1079,7 +1133,7 @@ A determination must, in the opinion of the Commission,—
 (1) A determination must include—
 
 - (a) the terms on which the service must be supplied; and
-- (b) the reasons for the determination; and
+- (b) *\[Repealed\]*
 - (c) the terms and conditions (if any) on which the determination is made; and
 - (d) the actions (if any) that a party to the determination must do or refrain from doing; and
 - (e) the expiry date of the determination.
@@ -1093,6 +1147,7 @@ A determination must, in the opinion of the Commission,—
 
 <details><summary>Amendment history</summary>
 
+- Section 30(1)(b): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 30(2): added, on 22 December 2006, by [section 12](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM401983) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 </details>
@@ -1404,15 +1459,31 @@ If the Commission considers that persons other than the parties to the determina
 (1) As soon as practicable after completing any consultation or conferences under [section 30L](#DLM126036), or if there is no consultation or there are no conferences, after the closing date for submissions under [section 30K(1)(e)](#DLM126034), the Commission must—
 
 - (a) prepare a standard terms determination; and
-- (b) provide a copy of the standard terms determination to all parties to the determination; and
-- (c) give public notice of the standard terms determination.
+- (b) provide a copy of the standard terms determination to all parties to the determination.
+- (c) *\[Repealed\]*
 
-(2) A standard terms determination is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act).
+(2) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(3) When a determination is published, the Commission must publish its reasons for making the determination on the Commission’s Internet site.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • give public notice in accordance with [section 6](#DLM125739) |  |
+|  | • comply with subsection (3) |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 30M: inserted, on 22 December 2006, by [section 13](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM401984) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 30M(2): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 30M(1)(c): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 30M(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 30M(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1445,7 +1516,7 @@ If the Commission considers that persons other than the parties to the determina
 - (b) state the time frames within which the access provider must make the service available to—
   - (i) every person who is already an access seeker when the standard terms determination is made; and
   - (ii) every person who becomes an access seeker after the standard terms determination is made; and
-- (c) specify the reasons for the standard terms determination; and
+- (c) *\[Repealed\]*
 - (d) specify the terms and conditions (if any) on which the standard terms determination is made; and
 - (e) specify the actions (if any) that a party to the standard terms determination must take or refrain from taking.
 
@@ -1461,6 +1532,7 @@ If the Commission considers that persons other than the parties to the determina
 <details><summary>Amendment history</summary>
 
 - Section 30O: inserted, on 22 December 2006, by [section 13](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM401984) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 30O(1)(c): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 30O(3): repealed, on 13 November 2018, by [section 38](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111651) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 
 </details>
@@ -1522,10 +1594,23 @@ A standard terms determination must not include an expiry date for the determina
 - (c) include in the public notice under paragraph (b) the closing date for submissions; and
 - (d) give public notice of the result of the review.
 
+(6) Any replacement standard terms determination, or a variation, addition, or deletion of terms under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must give public notice in accordance with [section 6](#DLM125739) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 30R: inserted, on 22 December 2006, by [section 13](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM401984) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 30R(3)(b): repealed, on 13 November 2018, by [section 38](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111651) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 30R(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1853,11 +1938,35 @@ The Commission may consult with interested parties, hold conferences, or, if it 
 
 #### 39 Determination
 
-As soon as practicable after completing any consultation, conferences, or any public hearing under [section 38](#DLM126095), or if there is no consultation, conferences, or public hearing, after the closing date for submissions under [section 36(1)(d)(i)](#DLM126093), the Commission must,—
+(1) As soon as practicable after completing any consultation, conferences, or any public hearing under [section 38](#DLM126095), or if there is no consultation, conferences, or public hearing, after the closing date for submissions under [section 36(1)(d)(i)](#DLM126093), the Commission must,—
 
 - (a) prepare a determination; and
-- (b) give a copy of the determination to all the parties to the determination; and
-- (c) give public notice of the determination.
+- (b) give a copy of the determination to all the parties to the determination.
+- (c) *\[Repealed\]*
+
+(2) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(3) When a determination is published, the Commission must publish its reasons for making the determination on the Commission’s Internet site.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • give public notice in accordance with [section 6](#DLM125739) |  |
+|  | • comply with subsection (3) |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 39(1)(c): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 39(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 39(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM126098"></a>
 
@@ -1869,12 +1978,18 @@ As soon as practicable after completing any consultation, conferences, or any pu
 - (b) the formula for how the cost of delivering the service must be apportioned between the parties to the determination and every person who becomes an access provider after the determination is made; and
 - (c) the requirement that all the parties to the determination provide the service by means of a system that is consistent with the functions and the standards set out in the determination; and
 - (d) the requirement that any party to the determination make payments to an access provider of amounts calculated in accordance with the formula set out in the determination; and
-- (e) the reasons for the determination; and
+- (e) *\[Repealed\]*
 - (f) the terms and conditions (if any) on which the determination is made; and
 - (g) the actions (if any) that a party to the determination must do or refrain from doing; and
 - (h) the expiry date of the determination.
 
 (2) Subsection (1)(a) applies only to the extent that the matters referred to in that paragraph have not already been provided for in an approved code.
+
+<details><summary>Amendment history</summary>
+
+- Section 40(1)(e): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM126099"></a>
 
@@ -2056,10 +2171,37 @@ If the Commission considers that persons, other than the parties to the determin
 (1) As soon as practicable after completing any consultation or conferences under [section 50](#DLM126423), the Commission must—
 
 - (a) prepare the pricing review determination; and
-- (b) give a copy of the determination to the parties to the determination; and
-- (c) give public notice of the determination.
+- (b) give a copy of the determination to the parties to the determination.
+- (c) *\[Repealed\]*
 
 (2) To avoid doubt, a determination made under [section 27](#DLM125799) continues to have effect and is enforceable to the extent that it has not been altered by a pricing review determination.
+
+(3) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(4) When a price review determination is published, the Commission must publish on the Commission’s Internet site the Commission’s reasons for making—
+
+- (a) the price review determination; and
+- (b) any determination referred to in [section 52(b)](#DLM126426).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • give public notice in accordance with [section 6](#DLM125739) |  |
+|  | • comply with subsection (4) |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 51(1)(c): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 51(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 51(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM126426"></a>
 
@@ -2071,7 +2213,7 @@ A pricing review determination must include—
   - (i) the applicable final pricing principle (as affected, if at all, by [clause 2](#DLM127763) or [clause 3](#DLM127765) of Schedule 1); and
   - (ii) any regulations that relate to the applicable final pricing principle or, if there are no regulations, any requirements of the Commission; and
 - (b) if the Commission has considered any matters that relate to the price payable for the designated access service under [section 48(b)](#DLM126419) and has made a determination in respect of those matters, that determination; and
-- (c) the reasons for the pricing review determination and the determination referred to in paragraph (b) (if any); and
+- (c) *\[Repealed\]*
 - (d) the terms and conditions (if any) on which the pricing review determination and the determination referred to in paragraph (b) (if any) is made; and
 - (e) the actions (if any) that a party to the determination must do or refrain from doing; and
 - (f) the expiry date of the determination.
@@ -2079,6 +2221,7 @@ A pricing review determination must include—
 <details><summary>Amendment history</summary>
 
 - Section 52(a)(ii): substituted, on 22 December 2006, by [section 23](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402639) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 52(c): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2162,11 +2305,22 @@ For a determination made under this Part, the Commission—
 - (b) *\[Repealed\]*
 - (c) no appeal is pending in respect of the determination.
 
-(2) The Commission must give public notice of an amendment to a determination made under subsection (1).
+(2) An amendment under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must give public notice in accordance with [section 6](#DLM125739) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 58(1)(b): repealed, on 22 December 2006, by [section 26](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402642) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 58(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2186,11 +2340,22 @@ For a determination made under this Part, the Commission—
 
 (4) To avoid doubt, a determination continues to have effect and is enforceable pending its reconsideration under this section.
 
-(5) The Commission must give public notice of a revoked or amended determination or a revoked and substituted determination.
+(5) A revocation or amendment under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must give public notice in accordance with [section 6](#DLM125739) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 59(1)(b): repealed, on 22 December 2006, by [section 27](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402643) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 59(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2287,7 +2452,7 @@ Every determination expires on the earlier of—
 
 #### 66 Alterations to Part 2 or Part 3 of Schedule 1
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister, amend [Part 2](#DLM127773), or [Part 3](#DLM128200), of Schedule 1 by—
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, amend [Part 2](#DLM127773), or [Part 3](#DLM128200), of Schedule 1 by—
 
 - (a) adding a telecommunications service to the Part and setting out in relation to that service—
   - (i) a description of the service; and
@@ -2313,10 +2478,23 @@ The Governor-General may, by Order in Council made on the recommendation of the 
   - (viii) any requirement referred to in [section 45](#DLM126411) for the applicable final pricing principle:
   - (ix) any additional matters that must be considered regarding the application of [section 18](#DLM125775).
 
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 66(a)(v)(A): amended, on 13 November 2018, by [section 7(1)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111366) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
-- Section 66(c)(vii): amended, on 13 November 2018, by [section 7(2)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111366) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 66(1)(a)(v)(A): amended, on 13 November 2018, by [section 7(1)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111366) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 66(1)(c)(vii): amended, on 13 November 2018, by [section 7(2)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111366) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 66(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2324,7 +2502,25 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 #### 67 Alterations to clauses 1 to 6 of Schedule 1
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister, amend any of [clauses 1 to 6](#DLM127747) of Schedule 1.
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, amend any of [clauses 1 to 6](#DLM127747) of Schedule 1.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 67(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM126455"></a>
 
@@ -2377,6 +2573,24 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - (g) providing for any other matters contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
 
 (2) The Minister must not make a recommendation under subsection (1) unless the Commission has recommended the making of the regulations.
+
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 69(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS130969"></a>
 
@@ -2967,27 +3181,39 @@ Spark and Chorus must each collect and retain information relating to the operat
 
 #### 69N Minister may grant exemption from application of subpart
 
-(1) The Minister may, by notice in the *Gazette*, exempt a sharing arrangement or class of sharing arrangements from the application of this subpart, if the Minister is satisfied that—
+(1) The Minister may, by notice, exempt a sharing arrangement or class of sharing arrangements from the application of this subpart, if the Minister is satisfied that—
 
 - (a) any potential harm to competition in telecommunications markets would be likely to be trivial or inconsequential; and
 - (b) commercial information or customer confidential information would not be disclosed.
 
 (2) The Minister must consult the Commission before granting an exemption under this section.
 
-(3) The exemption takes effect from the date specified in the exemption (which may not be earlier than the date of the *Gazette* notice).
+(3) *\[Repealed\]*
 
 (4) The Minister may grant the exemption on any terms and conditions that the Minister thinks fit.
 
 (5) The Minister may, in like manner, vary or revoke such an exemption.
 
-(6) An exemption under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(6) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (7) Spark and Chorus must ensure that all exemptions granted under this section are available at all reasonable times, free of charge, on the Internet sites maintained by or on behalf of Spark and Chorus.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 69N: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 51](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629159) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 69N(6): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 69N(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 69N(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 69N(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 69N(7): amended, on 13 November 2018, by [section 37(1)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111650) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 
 </details>
@@ -3139,11 +3365,11 @@ Spark and Chorus must each collect and retain information relating to the operat
 
 #### 69SB Other provisions relating to exemptions
 
-(1) An exemption is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(1) An exemption under [section 69SA](#LMS134238) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(2) The Commission must give public notice of the exemption as soon as practicable after the exemption is granted.
+(2) When an exemption is published, the Commission must publish its reasons for granting the exemption, including why it is appropriate, on the Commission’s Internet site.
 
-(3) The Commission’s reasons for granting an exemption (including why it is appropriate) must be published together with the exemption.
+(3) *\[Repealed\]*
 
 (4) The breach of a term or condition of an exemption is,—
 
@@ -3152,9 +3378,24 @@ Spark and Chorus must each collect and retain information relating to the operat
 
 (5) The Commission may vary or revoke an exemption in the same way as it may grant the exemption (with the provisions of [section 69SA](#LMS134238) and this section applying with all necessary modifications).
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (1)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • give public notice in accordance with [section 6](#DLM125739) |  |
+|  | • comply with subsection (3) |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 69SB: inserted, on 13 November 2018, by [section 27](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111573) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 69SB(1): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 69SB(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 69SB(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4040,10 +4281,23 @@ For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#
 - (d) specify the retail price at, or below which, the service must be supplied; and
 - (e) specify the criteria that must be met for the standard of the service to be supplied.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (5) *\[Repealed\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Section 70(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 70(5): repealed, on 22 December 2006, by [section 33](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402914) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 </details>
@@ -4154,9 +4408,22 @@ A variation of—
 - (a) in the case of an instrument that is declared to be a TSO instrument under [section 70](#DLM126860), the service provider to whom that instrument applies agrees to the revocation of the declaration; or
 - (b) in the case of a deemed TSO instrument, the service provider to whom that instrument applies agrees to that instrument ceasing to have effect as a deemed TSO instrument.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 76: substituted, on 1 July 2011, by [section 13](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387364) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 76(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4466,14 +4733,30 @@ The Commission may—
 (1) The Commission must—
 
 - (a) prepare a final liability allocation determination; and
-- (b) give public notice of that final determination; and
+- (b) *\[Repealed\]*
 - (c) give a copy of that final determination to all liable persons.
 
 (2) The Commission must make reasonable efforts to do the things referred to in subsection (1) not later than 20 working days after the closing date for submissions specified in accordance with [section 84(1)(c)](#DLM126895).
 
+(3) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • give public notice in accordance with [section 6](#DLM125739) |  |
+|  | • comply with subsection (1)(c) |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 87: substituted, on 1 July 2011, by [section 15](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387368) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 87(1)(b): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 87(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4573,9 +4856,22 @@ A final liability allocation determination must include—
 
 (2) The Minister must not recommend the making of an order unless the Minister is satisfied that the full amount set out in [Schedule 3B](#DLM3874996) is not required for the purposes in [section 90](#DLM127120).
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 92: substituted, on 1 July 2011, by [section 15](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387368) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 92(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4957,16 +5253,35 @@ The Commission may—
 (1) The Commission must—
 
 - (a) prepare a final TSO cost calculation determination; and
-- (b) give public notice of that final determination; and
+- (b) *\[Repealed\]*
 - (c) give a copy of that final determination to the Minister, all liable persons, and the TSO providers in relation to the TSO instrument.
 
 (2) The Commission must make reasonable efforts to do the things referred to in subsection (1) not later than 40 working days after the closing date for submissions specified in accordance with [section 94F(1)(c)](#DLM3872908).
 
 (3) This section is subject to [sections 94](#DLM127148) and [94C](#DLM3870196).
 
+(4) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(5) When a determination is published, the Commission must publish its reasons for making the determination on the Commission’s Internet site.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • give public notice in accordance with [section 6](#DLM125739) |  |
+|  | • comply with subsection (5) |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 94J: inserted, on 1 July 2011, by [section 15](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387368) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 94J(1)(b): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 94J(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 94J(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4991,8 +5306,8 @@ The Commission may—
   - (ia) in the case of a TSO instrument that does not contain a specified amount and is a deemed TSO instrument, by subtracting the amount of the reduction (if any) referred to in paragraph (c) and the net revenue referred to in paragraph (ab) from the net cost referred to in paragraph (a); and
   - (ii) in the case of a TSO instrument that contains a specified amount, by subtracting the amount of the reduction (if any) referred to in paragraph (c) from the specified amount referred to in paragraph (b); and
 - (e) the amount payable by the Crown to the TSO provider in relation to the TSO instrument for the loss of use of the amount referred to in paragraph (d), calculated at the 90-day bank bill rate (as at the date of the final determination) for the period commencing from the end of the financial year and ending with the date of the final TSO cost calculation determination; and
-- (f) the methodology used by the Commission in preparing the determination; and
-- (g) the reasons for the determination.
+- (f) the methodology used by the Commission in preparing the determination.
+- (g) *\[Repealed\]*
 
 (2) To avoid doubt, if the calculation under subsection (1)(a) or (b) results in a figure that is zero or less, the amount for the purposes of subsection (1)(d) and (e), and that must be included in the determination, is zero.
 
@@ -5002,6 +5317,7 @@ The Commission may—
 - Section 94K(1)(ab): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 57(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629638) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 94K(1)(d)(i): amended, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 57(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629638) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 94K(1)(d)(ia): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 57(3)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629638) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 94K(1)(g): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5264,11 +5580,24 @@ where—
 
 *c* is $10 million.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 101: substituted, on 1 July 2011, by [section 21](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387423) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 101(1)(da): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 59(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629639) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 101(1)(e)(iiia): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 59(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629639) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 101(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5355,23 +5684,36 @@ The Minister must revoke a declaration if the Minister is satisfied that a netwo
 
 <a id="DLM127189"></a>
 
-#### 105 Declaration made or revoked by notice in *Gazette*
+#### 105 Declaration made or revoked by notice
 
-(1) A declaration is made by notice in the *Gazette*, except that Chorus and Spark are declared to be network operators by this Act.
+(1) A declaration is made by notice, except that Chorus and Spark are declared to be network operators by this Act.
 
-(1A) A declaration may be revoked by notice in the *Gazette* (including the declarations relating to Chorus and Spark).
+(1A) A declaration may be revoked by notice (including the declarations relating to Chorus and Spark).
 
-(2) A notice in the *Gazette* under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2) A notice making or revoking a declaration is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1987 No 116 [s 2A(3), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 105 heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 105(1): substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 63(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629645) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 105(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 105(1): amended, on 13 November 2018, by [section 37(1)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111650) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 105(1A): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under [section 36](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629150)), by [section 63(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629645) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 105(1A): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 105(1A): amended, on 13 November 2018, by [section 37(1)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111650) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
-- Section 105(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 105(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5438,12 +5780,30 @@ The Minister must revoke a declaration if the Minister is satisfied that a netwo
 
 #### 109 Regulations
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
 - (a) providing for procedures and requirements relating to the publication of applicable standards under [section 108(2)(b)](#DLM127196):
 - (b) providing for procedures and requirements that relate to recognising a body as a competent conformity assessment body for the purposes of assessing compliance with applicable standards under [section 108(2)(c)](#DLM127196):
 - (c) providing for procedures and requirements that relate to assessing compliance with applicable standards under [section 108(2)(c)](#DLM127196):
 - (d) providing for any other matters contemplated by [section 108](#DLM127196), necessary for its administration, or necessary for giving it full effect.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 109(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM127400"></a>
 
@@ -5497,12 +5857,25 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 (3) The Minister must not make a recommendation under subsection (2)(b) unless the Minister is satisfied that the proposed order to which the recommendation relates is necessary to facilitate New Zealand's compliance with its international obligations.
 
+(4) An order under subsection (2)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 111A: inserted, on 22 December 2006, by [section 53](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402963) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 111A(1)(a): amended, on 1 July 2011, by [section 26(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629142) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 111A(1)(b): amended, on 1 July 2011, by [section 26(1)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629142) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 111A(2)(a): amended, on 13 November 2018, by [section 37(1)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111650) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 111A(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7097,13 +7470,14 @@ If an FTTP service provider or a network operator wants to enter property and ca
 
 (6) The Ministry must ensure that an up-to-date list of all exemptions is available at all reasonable times on an Internet site maintained by or on behalf of the Ministry.
 
-(7) An exemption that is granted, amended, or revoked under this section is not a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(7) *\[Repealed\]*
 
 2010 No 116 [s 96](../2010/116-electricity-industry-act-2010.md#DLM2634497)
 
 <details><summary>Amendment history</summary>
 
 - Section 155ZH: inserted, on 9 June 2017, by [section 13](../2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM6879734) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+- Section 155ZH(7): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7246,9 +7620,22 @@ Mark does not have any right to refer a dispute to the dispute resolution scheme
 
 (6) The Governor-General, in making regulations under this section, has the same powers as those set out in [section 11(3)](#DLM125757).
 
+(7) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 155ZN: inserted, on 9 June 2017, by [section 13](../2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM6879734) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+- Section 155ZN(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7317,9 +7704,22 @@ Mark does not have any right to refer a dispute to the dispute resolution scheme
 
 (5) A failure to comply with this section does not affect the validity of the regulations made.
 
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 155ZO: inserted, on 9 June 2017, by [section 13](../2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM6879734) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+- Section 155ZO(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7782,9 +8182,22 @@ The right of entry under [section 155ZT](#DLM7242758) does not affect any rights
 
 (3) Failure to comply with subsection (2) does not affect the validity of the regulations.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 155ZZH: inserted, on 3 May 2017, by [section 13](../2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM6879734) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+- Section 155ZZH(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7993,9 +8406,26 @@ The purposes of this subpart are to—
 
 (3) Any further requirements determined by the Minister under this section do not apply to an undertaking that has already been approved by the Minister.
 
+(4) A determination under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where copies of it are available for inspection and purchase |  |
+|  | • publish it on the Internet in an electronic form that is publicly accessible (at all reasonable times) |  |
+|  | • make it available for inspection free of charge at the head office of the Ministry (during office hours) |  |
+|  | • make it available for sale at a reasonable price |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 156AE: inserted, on 1 July 2011, by [section 81](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387438) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156AE(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8015,32 +8445,13 @@ Before making a determination under [section 156AE](#DLM3878040), the Minister m
 
 #### 156AG Procedural requirements for determination
 
-(1) The Minister must notify a determination made under [section 156AE](#DLM3878040) in the *Gazette* as soon as practicable after it is made.
-
-(2) The notice in the *Gazette*—
-
-- (a) need not contain the determination:
-- (b) must give a brief description of the nature of the determination:
-- (c) must state where copies of the determination are available for inspection and purchase.
-
-(3) The Minister must make the determination available to the public by making copies of it available—
-
-- (a) for inspection, free of charge,—
-  - (i) at the head office of the Ministry (during office hours); and
-  - (ii) on the Internet in an electronic form that is publicly accessible (at all reasonable times); and
-- (b) for purchase at a reasonable price.
-
-(4) A determination is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
-(5) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 156AG: inserted, on 1 July 2011, by [section 81](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3387438) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 156AG(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 156AG(5): repealed, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 156AG: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 ### Process for submission and consideration of undertakings
 
@@ -9383,7 +9794,7 @@ The amount of any pecuniary penalty imposed under [section 156Q(2)](#DLM127710) 
 
 #### 157 Regulations
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
 - (a) prescribing matters in respect of which fees are payable under this Act and the amounts of those fees:
 - (b) authorising the Commission in its discretion, or on any grounds that may be prescribed, to refund, in whole or in part, any prescribed fee that has been paid under this Act:
@@ -9399,17 +9810,30 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - (ci) prescribing matters for the purposes of the copper withdrawal code:
 - (d) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 157(ca): inserted, on 22 December 2006, by [section 55](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403331) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 157(cb): inserted, on 22 December 2006, by [section 55](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403331) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 157(cc): inserted, on 22 December 2006, by [section 55](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403331) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 157(cd): inserted, on 22 December 2006, by [section 55](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403331) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 157(ce): inserted, on 22 December 2006, by [section 55](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403331) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 157(cf): inserted, on 22 December 2006, by [section 55](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403331) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 157(cg): inserted, on 22 December 2006, by [section 55](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403331) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 157(ch): inserted, on 22 December 2006, by [section 55](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403331) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 157(ci): inserted, on 13 November 2018, by [section 11](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111391) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 157(1)(ca): inserted, on 22 December 2006, by [section 55](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403331) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 157(1)(cb): inserted, on 22 December 2006, by [section 55](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403331) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 157(1)(cc): inserted, on 22 December 2006, by [section 55](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403331) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 157(1)(cd): inserted, on 22 December 2006, by [section 55](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403331) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 157(1)(ce): inserted, on 22 December 2006, by [section 55](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403331) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 157(1)(cf): inserted, on 22 December 2006, by [section 55](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403331) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 157(1)(cg): inserted, on 22 December 2006, by [section 55](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403331) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 157(1)(ch): inserted, on 22 December 2006, by [section 55](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403331) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 157(1)(ci): inserted, on 13 November 2018, by [section 11](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111391) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 157(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9444,19 +9868,43 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 (1) Despite the repeal of [section 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) of the 1987 Act by [section 159](#DLM127741), every declaration made under section 2A of the 1987 Act and in force immediately before the commencement of this Act continues in force and has full effect until the declaration is revoked,—
 
 - (a) in the case of a declaration made by Order in Council, by the Governor-General by Order in Council made on the recommendation of the Minister; or
-- (b) in the case of a declaration made by the Minister, by the Minister by notice in the *Gazette*.
+- (b) in the case of a declaration made by the Minister, by the Minister by notice.
 
 (2) The Minister must make a recommendation under subsection (1)(a) or revoke a declaration under subsection (1)(b) (as the case may be) if the Minister is satisfied that the network operator has ceased to provide—
 
 - (a) facilities for telecommunication (other than facilities used exclusively for broadcasting) between 10 or more other persons that enable at least 10 of those persons to communicate with each other; or
 - (b) facilities for broadcasting to 500 or more other persons that enable programmes to be transmitted along a line or lines to each of those persons.
 
-(3) A notice in the *Gazette* under subsection (1)(b) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) an order under subsection (1)(a):
+- (b) a notice under subsection (1)(b).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (1)(a)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (1)(b)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Section 160(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 160(2)(a): amended, on 13 November 2018, by [section 39(11)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111658) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
-- Section 160(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 160(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9561,7 +10009,7 @@ The purpose of this Part is to promote the long-term benefit of end-users in mar
 - (a) applies to a regulated fibre service provider who is prescribed in regulations made under [section 226](#LMS132050) as being subject to information disclosure regulation; and
 - (b) is specified in a [section 170](#LMS131959) determination
 
-**input methodology** means a description of any methodology, process, rule, or matter that includes any of the matters listed in [section 176](#LMS131967) and that is published by the Commission under [section 180](#LMS131980)
+**input methodology** means a description of any methodology, process, rule, or matter that includes any of the matters listed in [section 176](#LMS131967) and that is published as referred to in [section 180](#LMS131980)
 
 **point-to-multipoint layer 1 service** has the meaning given in [section 156AB](#DLM3877896)
 
@@ -9585,6 +10033,7 @@ The purpose of this Part is to promote the long-term benefit of end-users in mar
 <details><summary>Amendment history</summary>
 
 - Section 164: inserted, on 13 November 2018, by [section 24](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111562) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 164(1) **input methodology**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9706,18 +10155,29 @@ Fibre fixed line access services supplied by a regulated fibre service provider 
 
 (4) A determination made under this section may require a regulated fibre service provider to comply with the requirements set out in any other determination that has been made under this section in respect of fibre fixed line access services.
 
-(5) The Commission must, as soon as practicable after making a determination under this section,—
+(5) A determination under this section and an amendment to a determination are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) give a copy of the determination to each regulated fibre service provider to whom the determination relates; and
-- (b) give public notice of the determination.
-
-(6) A determination under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act).
+(6) The Commission must, as soon as practicable after making a determination under this section, give to each regulated fibre service provider to whom the determination relates notice of the determination and where it is available.
 
 1986 No 5 [s 52P](../1986/5-commerce-act-1986.md#DLM1685455)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • give public notice in accordance with [section 6](#DLM125739) |  |
+|  | • comply with subsection (6) |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 170: inserted, on 13 November 2018, by [section 24](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111562) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 170(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 170(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9758,20 +10218,20 @@ Fibre fixed line access services supplied by a regulated fibre service provider 
 
 (1) A [section 170](#LMS131959) determination may be amended in a material way only after the Commission has consulted with interested parties, but may be amended in a non-material way without prior consultation.
 
-(2) An amendment forms part of the determination it amends.
+(2) As soon as practicable after making an amendment, the Commission must give to each provider to whom the determination relates notice of the amendment and where it is available.
 
-(3) An amendment comes into force on the date specified in the amendment, which must be a date on or after the date on which public notice is given under subsection (4)(b).
+(3) *\[Repealed\]*
 
-(4) The Commission must, as soon as practicable after making an amendment,—
-
-- (a) give a copy of the amendment to each provider to whom the determination relates; and
-- (b) give public notice of the determination, as amended by the amendment.
+(4) *\[Repealed\]*
 
 1986 No 5 [s 52Q](../1986/5-commerce-act-1986.md#DLM1685456)
 
 <details><summary>Amendment history</summary>
 
 - Section 173: inserted, on 13 November 2018, by [section 24](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111562) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 173(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 173(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 173(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9956,22 +10416,41 @@ A relevant input methodology relating to the supply of fibre fixed line access s
 
 <a id="LMS131980"></a>
 
-#### 180 Publication of input methodologies
+#### 180 Status of input methodologies, amendments, and revocations
 
-(1) The Commission must give public notice of every input methodology, and every amendment to an input methodology,—
+(1) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
 
-- (a) within 10 working days after the Commission determines the input methodology or amendment; and
-- (b) if the input methodology or amendment is determined by the High Court on appeal, within 10 working days after the Commission receives a copy of the decision of the High Court.
+- (a) an input methodology:
+- (b) an amendment to an input methodology:
+- (c) the revocation by the Commission of an input methodology.
 
-(2) For the purposes of the public notice given under [section 6](#DLM125739), the full text of the matter must include the reasons for determining the methodology.
+(2) The secondary legislation must be published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104),—
 
-(3) An input methodology or amendment is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act).
+- (a) if it is made by the Commission, within 10 working days after the Commission makes its determination; or
+- (b) if it is made by the High Court on appeal, within 10 working days after the Commission receives a copy of the High Court’s decision.
+
+(3) If an input methodology or amendment is made by the High Court on appeal, the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) applies as if the Commission were the maker of the secondary legislation.
+
+(4) When a methodology or an amendment (but not a revocation) is published, the Commission must publish the reasons for determining the methodology, or for amending it, on the Commission’s Internet site.
 
 1986 No 5 [s 52W](../1986/5-commerce-act-1986.md#DLM1685463)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (1)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • give public notice in accordance with [section 6](#DLM125739) and within the time required by subsection (2) |  |
+|  | • comply with subsection (4) |  |
+|  | A statement of the maker’s reasons for making the secondary legislation must be published with it |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 180: inserted, on 13 November 2018, by [section 24](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111562) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 180: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9992,13 +10471,14 @@ A relevant input methodology relating to the supply of fibre fixed line access s
 - (c) may hold 1 or more conferences; and
 - (d) must have regard to any views received from interested persons within any time frames set.
 
-(4) The Commission must give public notice of the revocation of an input methodology within 10 working days after the input methodology is revoked.
+(4) *See also* [section 180](#LMS131980).
 
 1986 No 5 [s 52X](../1986/5-commerce-act-1986.md#DLM1685464)
 
 <details><summary>Amendment history</summary>
 
 - Section 181: inserted, on 13 November 2018, by [section 24](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111562) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 181(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10008,20 +10488,19 @@ A relevant input methodology relating to the supply of fibre fixed line access s
 
 (1) The Commission must review each input methodology no later than 7 years after its date of publication and, after that, at intervals of no more than 7 years.
 
-(2) The **date of publication** of an input methodology is—
-
-- (a) the date on which public notice of the methodology is given under [section 180(1)(a)](#LMS131980); or
-- (b) if a later public notice is given under [section 180(1)(b)](#LMS131980), the date of that notice.
+(2) The **date of publication** of an input methodology is the date on which it is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
 
 (3) [Section 179](#LMS131979) applies, with any necessary modifications, as if the review were a new input methodology.
 
-(4) [Section 180](#LMS131980) (or, if relevant, [section 181(4)](#LMS131981)) applies if, after a review, an input methodology is replaced, amended, or revoked.
+(4) *See also* [section 180](#LMS131980).
 
 1986 No 5 [s 52Y](../1986/5-commerce-act-1986.md#DLM1685465)
 
 <details><summary>Amendment history</summary>
 
 - Section 182: inserted, on 13 November 2018, by [section 24](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111562) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 182(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 182(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10075,7 +10554,7 @@ A relevant input methodology relating to the supply of fibre fixed line access s
 
 #### 184 Process for appeals
 
-(1) An appeal under [section 183(1)](#LMS131986) must be brought within 20 working days after the date on which public notice of the input methodology is given.
+(1) An appeal under [section 183(1)](#LMS131986) must be brought within 20 working days after the date on which the input methodology is published.
 
 (2) The appeal must be by way of rehearing and must be conducted solely on the basis of the documentary information and views that were before the Commission when it made its determination, and no party may introduce any new material during the appeal.
 
@@ -10090,6 +10569,7 @@ A relevant input methodology relating to the supply of fibre fixed line access s
 <details><summary>Amendment history</summary>
 
 - Section 184: inserted, on 13 November 2018, by [section 24](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111562) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 184(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10146,7 +10626,7 @@ The purpose of information disclosure regulation is to ensure that sufficient in
 (2) If a regulated fibre service provider is subject to information disclosure regulation, the Commission—
 
 - (a) may monitor and analyse all information disclosed in accordance with the information disclosure requirements; and
-- (b) must, as soon as practicable after any information is publicly disclosed, publish (on an Internet site maintained by or on behalf of the Commission) a summary and an analysis of that information for the purpose of promoting greater understanding of the performance of individual regulated fibre service providers, their relative performance, changes in their performance over time, and their ability to extract excessive profits.
+- (b) must, as soon as practicable after any information is publicly disclosed, publish (on the Commission’s Internet site) a summary and an analysis of that information for the purpose of promoting greater understanding of the performance of individual regulated fibre service providers, their relative performance, changes in their performance over time, and their ability to extract excessive profits.
 
 (3) To avoid doubt, the Commission may, as part of a summary and an analysis, include an analysis of how effective the information disclosure requirements imposed on the regulated fibre service providers are in promoting the purpose in [section 162](#LMS131919).
 
@@ -10157,6 +10637,7 @@ The purpose of information disclosure regulation is to ensure that sufficient in
 <details><summary>Amendment history</summary>
 
 - Section 187: inserted, on 13 November 2018, by [section 24](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111562) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 187(2)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -10200,11 +10681,28 @@ The purpose of information disclosure regulation is to ensure that sufficient in
 
 (4) The [section 170](#LMS131959) determination may not require a regulated fibre service provider to publicly disclose any provision of an existing contract that, immediately before the fibre fixed line access services became subject to information disclosure regulation, was not required by or under any other enactment to be publicly disclosed.
 
+(5) If a section 170 determination authorises a person to grant exemptions referred to in subsection (3)(d),—
+
+- (a) an instrument granting or revoking an exemption is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
+
 1986 No 5 [s 53C](../1986/5-commerce-act-1986.md#DLM1685604)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)(a)** |  |  |
+| **Publication** | If the [section 170](#LMS131959) determination under which it is made was made before 28 October 2021, the maker must comply with any requirements to publish, notify, or otherwise make it available that applied under this Act or the section 170 determination immediately before that date. | LA19 [ss 69](../2019/58-legislation-act-2019.md#DLM7298353), [73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122) |
+|  | If the [section 170](#LMS131959) determination under which it is made was made on or after 28 October 2021, the maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) |  |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it is excluded by [section 114(2)](../2019/58-legislation-act-2019.md#DLM7298429) or [clause 32](../2019/58-legislation-act-2019.md#LMS7911) of Schedule 1 of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives, unless it is excluded by [section 115](../2019/58-legislation-act-2019.md#DLM7298431) of the Legislation Act 2019 | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 188: inserted, on 13 November 2018, by [section 24](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111562) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 188(5): inserted, on 28 October 2021, by [regulation 67](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS526040) of the Legislation Act (Amendments to Legislation) Regulations 2021 (SL 2021/247).
 
 </details>
 
@@ -10970,28 +11468,44 @@ In the exercise of its jurisdiction under this Part, except in respect of crimin
 
 (2) The Commission may grant the exemption on any terms and conditions that it thinks fit.
 
-(3) The Commission must give public notice of the exemption.
+(3) *\[Repealed\]*
 
-(4) The exemption takes effect from the date specified in the exemption (which must not be earlier than the date on which public notice is given).
+(4) *\[Repealed\]*
 
 (5) The Commission’s reasons for granting an exemption (including why it is appropriate) must be published together with the exemption.
 
 (6) The Commission must keep a list of all current exemptions made by it under this section and must make the list available—
 
 - (a) for public inspection free of charge during normal office hours of the Commission at the offices of the Commission; and
-- (b) on an Internet site maintained by or on behalf of the Commission.
+- (b) on the Commission’s Internet site.
 
 (7) The Commission may vary or revoke an exemption in the same way as it may grant the exemption, and this section applies with all necessary modifications.
 
 (8) The breach of a term or condition of an exemption is a breach of the obligation to which the exemption relates.
 
-(9) An exemption under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(9) An exemption under this section, and any variation or revocation of it, is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1986 No 5 [s 53ZG](../1986/5-commerce-act-1986.md#DLM1685643)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • give public notice in accordance with [section 6](#DLM125739) |  |
+|  | • comply with subsection (5) |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 222: inserted, on 13 November 2018, by [section 24](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111562) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 222(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 222(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 222(6)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 222(9): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11069,9 +11583,22 @@ In the exercise of its jurisdiction under this Part, except in respect of crimin
 
 (3) The Minister must not recommend that an order be made under this section unless the Commission has, after a review under [section 209](#LMS132024), recommended that the order be made.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 225: inserted, on 13 November 2018, by [section 24](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111562) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 225(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11115,9 +11642,22 @@ In the exercise of its jurisdiction under this Part, except in respect of crimin
 
 (9) In this section, a reference to **a person who provides fibre fixed line access services** includes a person who provides services that would be fibre fixed line access services if the person was already subject to information disclosure regulation or price-quality regulation under this Part.
 
+(10) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 226: inserted, on 13 November 2018, by [section 24](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111562) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 226(10): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11151,9 +11691,22 @@ In the exercise of its jurisdiction under this Part, except in respect of crimin
 
 (6) *See* [clause 14](#LMS131174) of Schedule 1AA for requirements relating to the first regulations made under this section.
 
+(7) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 227: inserted, on 13 November 2018, by [section 24](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111562) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 227(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11190,9 +11743,22 @@ In the exercise of its jurisdiction under this Part, except in respect of crimin
 
 (7) *See* [clause 15](#LMS131175) of Schedule 1AA for requirements relating to the first regulations made under this section.
 
+(8) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 228: inserted, on 13 November 2018, by [section 24](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111562) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 228(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11228,9 +11794,22 @@ In the exercise of its jurisdiction under this Part, except in respect of crimin
 
 (7) *See* [clause 16](#LMS131176) of Schedule 1AA for requirements relating to the first regulations made under this section.
 
+(8) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 229: inserted, on 13 November 2018, by [section 24](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111562) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 229(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11252,9 +11831,22 @@ In the exercise of its jurisdiction under this Part, except in respect of crimin
 
 (4) In this section, **LFC** has the meaning given in [section 156AB](#DLM3877896).
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 230: inserted, on 13 November 2018, by [section 24](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111562) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 230(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11282,11 +11874,12 @@ In the exercise of its jurisdiction under this Part, except in respect of crimin
 - (a) must prescribe points of interconnection based on the points of interconnection that apply as at the close of 31 December 2019 under the UFB initiative; and
 - (b) may prescribe additional points of interconnection.
 
-(6) A notice under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 231: inserted, on 13 November 2018, by [section 24](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111562) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 231(6): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11395,9 +11988,22 @@ The Commission may issue guidelines to the telecommunications industry on any ma
 
 (2) If the Commission intends to make a Commission RSQ code, the Commission must, before making the code, provide a report to the Minister containing the reasons for making the code and the provision of this section that applies.
 
+(3) A Commission RSQ code, and any amendment to or revocation of the code, is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must give public notice in accordance with [section 6](#DLM125739) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 236: inserted, on 13 November 2018, by [section 36](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111648) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 236(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11465,9 +12071,22 @@ The Commission may issue guidelines to the telecommunications industry on any ma
 - (a) is at particular risk of requiring the 111 emergency service (for example, due to a known medical condition); and
 - (b) does not have a means for contacting the 111 emergency service that can be operated for the minimum period in the event of a power failure.
 
+(6) A Commission 111 contact code, and any amendment to or revocation of the code, is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must give public notice in accordance with [section 6](#DLM125739) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 238: inserted, on 13 November 2018, by [section 36](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111648) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 238(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11504,11 +12123,12 @@ The Commission may issue guidelines to the telecommunications industry on any ma
 
 (6) The same procedure that applies to making a code in subsections (1) to (4) must be followed to make an amendment or a revocation, with any necessary modifications.
 
-(7) The Commission must give public notice of every code that is made and every amendment or revocation of those codes.
+(7) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 239: inserted, on 13 November 2018, by [section 36](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111648) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 239(7): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11938,11 +12558,14 @@ In this Part,—
 
 #### 9 Implementation date
 
-(1) The Minister may, at any time before the implementation date, defer the implementation date by up to 2 years if the Commission makes a written request for a deferral.
+(1) The Minister may, by notice at any time before the implementation date, defer the implementation date by up to 2 years if the Commission makes a written request for a deferral.
 
 (2) However, the Minister may defer the implementation date only once.
 
-(3) The Minister must notify a deferral, and specify the new implementation date, in the *Gazette*.
+(3) A notice deferring the implementation date—
+
+- (a) must specify a new implementation date; and
+- (b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (4) Subclause (5) applies if the implementation date is deferred.
 
@@ -11962,6 +12585,23 @@ In this Part,—
 **maximum price** means the maximum price a UFB partner or an LFC is able, under the terms of a specified contract, to charge for providing a service
 
 **specified contract** means a contract or deed (as in force immediately before 1 December 2019 and as amended from time to time) between Crown Infrastructure Partners Limited and a UFB partner or an LFC that was entered into as part of the UFB initiative.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 9(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1AA clause 9(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS131166"></a>
 
@@ -12693,12 +13333,34 @@ An approved code may be—
 
 <a id="DLM128248"></a>
 
-#### 16 Public notice of approved codes
+#### 16 Status of approved codes
 
-The Commission must give public notice of—
+(1) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
 
-- (a) every approved code; and
-- (b) every revocation of an approved code.
+- (a) an approved code:
+- (b) any amendment of an approved code that is approved by the Commission:
+- (c) any revocation of an approved code.
+
+(2) That Act applies as if—
+
+- (a) the Commission were the maker of an approved code or amendment; and
+- (b) the code or amendments were made by the Commission approving it.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subclause (1)** |  |  |
+| **Publication** | The maker must give public notice in accordance with [section 6](#DLM125739) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 16: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM2049201"></a>
 
@@ -12718,11 +13380,25 @@ The Commission must give public notice of—
 
 (2) This clause does not limit [clause 1](#DLM128209).
 
-(3) For the purposes of this clause, the provisions of [Part 1](#DLM2049200) of this schedule, so far as they are applicable and with any necessary modifications, apply to a code prepared by the Commission as if it were a code prepared by the Forum under that Part.
+(3) For the purposes of this clause, the provisions of [Part 1](#DLM2049200) of this schedule (except [clause 16](#DLM128248)), so far as they are applicable and with any necessary modifications, apply to a code prepared by the Commission as if it were a code prepared by the Forum under that Part.
+
+(4) A code under this clause, and any amendment or revocation of it, is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | The maker must give public notice in accordance with [section 6](#DLM125739) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 17: added, on 22 December 2006, by [section 57](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM403333) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Schedule 2 clause 17(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 2 clause 17(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12812,12 +13488,30 @@ The Commission may approve a draft code if the Commission is satisfied that the 
 
 <a id="LMS131521"></a>
 
-#### 5 Public notice of approved code
+#### 5 Status of approved code
 
-The Commission must give public notice of—
+(1) An approved code under this Schedule, or an amendment or revocation of the code, is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) the approved code; and
-- (b) every amendment or revocation of the approved code.
+(2) That Act applies as if—
+
+- (a) the Commission were the maker of the approved code; and
+- (b) the code was made by the Commission approving it.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subclause (1)** |  |  |
+| **Publication** | The maker must give public notice in accordance with [section 6](#DLM125739) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A clause 5: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM128253"></a>
 
@@ -13920,11 +14614,24 @@ The provider of the approved scheme must maintain and publicise a list of curren
 
 (4) However, a failure to consult the persons referred to in subclause (3) does not affect the validity of the regulations.
 
-2010 No 116 s 18
+(5) Regulations under this clause are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+2010 No 116 [s 18](../2010/116-electricity-industry-act-2010.md#DLM2634342)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3C clause 16: inserted, on 3 May 2017, by [section 21](../2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM6879940) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+- Schedule 3C clause 16(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -13939,11 +14646,24 @@ The provider of the approved scheme must maintain and publicise a list of curren
 - (a) is a formally constituted dispute resolution body; and
 - (b) is capable of providing the scheme in accordance with the purpose in [clause 1](#DLM7243005) and the rules of the scheme.
 
-2010 No 116 s 19
+(3) An order under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+2010 No 116 [s 19](../2010/116-electricity-industry-act-2010.md#DLM2634345)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3C clause 17: inserted, on 3 May 2017, by [section 21](../2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM6879940) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
+- Schedule 3C clause 17(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -14529,21 +15249,27 @@ Despite section 71(2), the following provisions of the principal Act do not appl
 
 The separation undertakings given by Telecom in favour of the Crown for the purposes of Part 2A (before its repeal and substitution by this Act) cease to have legal effect from the close of the day before separation day.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Telecommunications Act 2001 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Telecommunications Act 2001 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (SL 2021/247): [regulation 67](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS526040)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-development-act-2020.md#LMS291480)
 
@@ -14564,8 +15290,6 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [Telecommunications (International Co-operation) Amendment Act 2012](../2012/87-telecommunications-international-co-operation-amendment-act-2012.md#DLM4484501) (2012 No 87)
 
