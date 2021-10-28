@@ -9,17 +9,17 @@ assent: "1955-09-30"
 
 # Eden Park Trust Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1955/3-eden-park-trust-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1955/3-eden-park-trust-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1955/3-eden-park-trust-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/private/1955/3/en/2016-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1955/3-eden-park-trust-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1955/3-eden-park-trust-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1955/3-eden-park-trust-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/private/1955/3/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 March 2016
+**Version as at:** 28 October 2021
 
 **Assent:** 30 September 1955
 
 **Commencement:** 30 September 1955
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 An Act to constitute and incorporate the Eden Park Trust Board and to declare the trusts upon which property shall be held by the said Board and to provide for various incidental matters
 
@@ -150,9 +150,22 @@ The Trust Board must hold and manage the trust property upon trust subject to th
 
 (3) A failure to comply with this section does not invalidate the trust deed or any amendment to the trust deed.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../../public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../../public/2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 8: replaced, on 21 September 2009, by [section 8](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919736) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
+- Section 8(4): inserted, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -275,9 +288,29 @@ The Trust Board must hold and manage the trust property upon trust subject to th
 - (c) for preventing persons gaining or attempting to gain admission to any land, building, or enclosure comprised in the trust property without payment of the proper charge payable for admission to such land, building, or enclosure:
 - (d) for the regular and efficient government and management of all buildings and land comprised in the trust property and for providing for the comfort and convenience of players and spectators attending or making use of the said buildings or land.
 
-(2) No by-laws made by the Board shall come into operation until the same have been approved by the Governor-General and have been gazetted.
+(2) The Trust Board may not make by-laws under this section unless the Governor-General has approved the proposed by-laws.
 
-(3) The publication in the *Gazette* of any by-laws purporting to have been made by the Trust Board under this Act and to have been approved by the Governor-General shall, until the contrary is shown, be sufficient evidence that the same have been duly made and approved in accordance with this Act.
+(3) The publication under the [Legislation Act 2019](../../public/2019/58-legislation-act-2019.md#DLM7298104) of any by-laws purporting to have been made by the Trust Board under this Act and to have been approved by the Governor-General shall, until the contrary is shown, be sufficient evidence that the same have been duly made and approved in accordance with this Act.
+
+(4) By-laws under this section are secondary legislation (*see* [Part 3](../../public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../../public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../public/2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable | LA19 [s 115](../../public/2019/58-legislation-act-2019.md#DLM7298431) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 18(2): replaced, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 18(3): amended, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 18(4): inserted, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM102060"></a>
 
@@ -852,15 +885,23 @@ except losses or liabilities arising from their own dishonesty, willful default 
 
 see section 2
 
+<a id="LMS76828"></a>
+
 #### 1 Title
 
 This Act is the [Eden Park Trust Amendment Act 2009](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919700).
+
+<a id="LMS76829"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the 30th day after the date on which it receives the Royal assent.
 
+<a id="LMS76838"></a>
+
 ## Part 2 Consequential matters
+
+<a id="LMS76836"></a>
 
 #### 12 Validity of acts and liability
 
@@ -890,6 +931,8 @@ This Act comes into force on the 30th day after the date on which it receives th
 
 </details>
 
+<a id="LMS76837"></a>
+
 #### 13 Trust terms
 
 (1) None of the amendments made by this Act have the effect of—
@@ -899,21 +942,25 @@ This Act comes into force on the 30th day after the date on which it receives th
 
 (2) Subsection (1) is for the avoidance of doubt.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Eden Park Trust Act 1955 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Eden Park Trust Act 1955 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the [Legislation Act 2019](../../public/2019/58-legislation-act-2019.md#DLM7298104) provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [Eden Park Trust (Trust Deed Amendment) Order 2016](../../../secondary-legislation/pco-drafted/2016/45-eden-park-trust-trust-deed-amendment-order-2016.md#DLM6620604) (LI 2016/45)
 
