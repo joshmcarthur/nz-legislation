@@ -9,17 +9,17 @@ assent: "2008-09-29"
 
 # Walking Access Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/101-walking-access-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/101-walking-access-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/101-walking-access-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/101/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/101-walking-access-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/101-walking-access-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/101-walking-access-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/101/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 29 September 2008
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Primary Industries.
 
@@ -414,33 +414,50 @@ If the Commission considers that all or part of any public land should be made a
 
 #### 24 Declaration of walkway over public land
 
-(1) The Commission may, after complying with [sections 21 to 23](#DLM1244129) in respect of a proposal to declare public land to be a walkway, publish a notice in the *Gazette*—
+(1) The Commission may, after complying with [sections 21 to 23](#DLM1244129) in respect of a proposal to declare public land to be a walkway, publish a notice—
 
 - (a) declaring the land to be a walkway; and
 - (b) assigning a distinctive name to the walkway; and
 - (c) specifying any conditions imposed in relation to the walkway by the Commission or by the administering authority when granting consent to the walkway.
 
-(2) The declaration of a walkway by a notice published under subsection (1) takes effect—
+(2) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) on the date specified in the notice; or
-- (b) if no date is specified, on the date of notification in the *Gazette*.
+(3) *\[Repealed\]*
 
-(3) The Commission must, as soon as practicable after declaring the walkway, publicly notify the declaration—
+**Example**
 
-- (a) in a daily or other newspaper circulating in the area in which the walkway is located; and
-- (b) if the Commission thinks it desirable in the circumstances, by any other method of giving public notice.
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* |  |
+|  | • publicly notify it in a daily or other newspaper circulating in the area in which the walkway is located |  |
+|  | • if the Commission thinks it desirable in the circumstances, publicly notify it by any other method |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 24(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 24(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 24(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1244133"></a>
 
 #### 25 Registration of notice declaring walkway over public land
 
-(1) If public land that is declared to be a walkway is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Commission must lodge with the Registrar-General a copy of the *Gazette* notice referred to in [section 24(1)](#DLM1244132).
+(1) If public land that is declared to be a walkway is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Commission must lodge with the Registrar-General a copy of the notice referred to in [section 24(1)](#DLM1244132).
 
-(2) The Registrar-General must record the particulars of the *Gazette* notice in the register.
+(2) The Registrar-General must record the particulars of the notice in the register.
 
 <details><summary>Amendment history</summary>
 
+- Section 25(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 25(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 25(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -523,29 +540,51 @@ If the Commission considers that all or part of any private land should be made 
 
 (1) This section applies to private land proposed for use as a walkway and in respect of which the Commission has complied with [sections 26 to 30](#DLM1244135) (either by obtaining an easement or lease over, or by purchasing land that includes, the land proposed for use as a walkway).
 
-(2) The Commission must publish a notice in the *Gazette*—
+(2) The Commission must publish a notice—
 
 - (a) declaring the land to be a walkway; and
 - (b) assigning a distinctive name to the walkway; and
 - (c) specifying any conditions imposed under the easement or lease (if any) in relation to the walkway.
 
-(3) The declaration of a walkway by a notice published under subsection (2) takes effect—
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) on the date specified in the notice; or
-- (b) if no date is specified, on the date of notification in the *Gazette*.
+(4) *\[Repealed\]*
 
-(4) The Commission must, as soon as practicable after declaring the walkway, publicly notify the declaration—
+**Example**
 
-- (a) in a daily or other newspaper circulating in the area in which the walkway is located; and
-- (b) if the Commission thinks it desirable in the circumstances, by any other method of giving public notice.
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* |  |
+|  | • publicly notify it in a daily or other newspaper circulating in the area in which the walkway is located |  |
+|  | • if the Commission thinks it desirable in the circumstances, publicly notify it by any other method |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 31(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 31(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 31(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1244140"></a>
 
 #### 32 Registration of notice declaring walkway over private land
 
-(1) The Commission must lodge with the Registrar-General a copy of the *Gazette* notice referred to in [section 31(2)](#DLM1244139).
+(1) The Commission must lodge with the Registrar-General a copy of the notice referred to in [section 31(2)](#DLM1244139).
 
-(2) The Registrar-General must record the particulars of the *Gazette* notice in the register.
+(2) The Registrar-General must record the particulars of the notice in the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 32(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1244143"></a>
 
@@ -691,7 +730,7 @@ The Commission's powers in relation to walkways include the power to—
 
 #### 40 Revocation of notice declaring walkway
 
-(1) The Commission may revoke, in whole or in part, any declaration of a walkway, but only if—
+(1) The Commission may by notice revoke, in whole or in part, any declaration of a walkway, but only if—
 
 - (a) the land on which the walkway is located is no longer suitable or available for use as a walkway; or
 - (b) the Commission and the controlling authority of the walkway agree that it is no longer appropriate to retain the walkway.
@@ -703,29 +742,44 @@ The Commission's powers in relation to walkways include the power to—
 - (c) the need to protect the environment; or
 - (d) the need for public safety.
 
-(3) A revocation under subsection (1)—
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) must be notified in the *Gazette*; and
-- (b) takes effect—
-  - (i) on the date specified in the notice; or
-  - (ii) if no date is specified, on the date of notification in the *Gazette*.
+(4) *\[Repealed\]*
 
-(4) The Commission must, as soon as practicable after revoking a walkway, publicly notify the revocation—
+**Example**
 
-- (a) in a daily or other newspaper circulating in the area in which the walkway was located; and
-- (b) if the Commission thinks it desirable in the circumstances, by any other method of giving public notice.
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* |  |
+|  | • publicly notify it in a daily or other newspaper circulating in the area in which the walkway is located |  |
+|  | • if the Commission thinks it desirable in the circumstances, publicly notify it by any other method |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 40(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 40(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 40(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1244154"></a>
 
 #### 41 Registration of notice revoking walkway
 
-(1) If a walkway is revoked under [section 40](#DLM1244153) in respect of land that is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Commission must lodge with the Registrar-General a copy of the *Gazette* notice referred to in [section 40(3)](#DLM1244153).
+(1) If a walkway is revoked under [section 40](#DLM1244153) in respect of land that is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Commission must lodge with the Registrar-General a copy of the notice referred to in [section 40(3)](#DLM1244153).
 
-(2) The Registrar-General must record the particulars of the *Gazette* notice in the register.
+(2) The Registrar-General must record the particulars of the notice in the register.
 
 <details><summary>Amendment history</summary>
 
+- Section 41(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 41(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 41(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1135,6 +1189,24 @@ A court may sentence a person who commits an offence against [section 54](#DLM12
 - (b) to an area specified in the regulations; or
 - (c) to any walkway specified in the regulations.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 67(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM1244202"></a>
 
 #### 68 Bylaws
@@ -1170,35 +1242,58 @@ A court may sentence a person who commits an offence against [section 54](#DLM12
 
 <a id="DLM1244203"></a>
 
-#### 69 Bylaws to be approved by Commission
+#### 69 Bylaws to be approved by Commission and published
 
-(1) Bylaws made under [section 68](#DLM1244202) do not come into force until they have been—
+(1) A controlling authority that makes bylaws under [section 68](#DLM1244202) must submit them to the Commission for approval.
 
-- (a) approved by the Commission; and
-- (b) published in the *Gazette*.
+(2) The approved bylaws are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(2) Publication under subsection (1)(b) is, in the absence of proof to the contrary, evidence that the bylaws have been properly made and approved under this Part.
+(3) That Act applies as if—
 
-(3) Despite the requirement for approval and publication of a bylaw by the Commission under subsection (1), a controlling authority may, by resolution that is publicly notified, make minor changes to, or correct errors in, a bylaw, but only if the changes or corrections do not affect—
+- (a) the Commission were the maker of the bylaws; and
+- (b) the bylaws were made by the Commission approving them.
+
+(4) Publication of the bylaws in accordance with subsection (2) is, in the absence of proof to the contrary, evidence that the bylaws have been properly made and approved under this Part.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (2)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • publish it in a daily or other newspaper circulating in the area in which the walkway is located |  |
+|  | • if the controlling authority thinks it desirable in the circumstances, by any other method of giving public notice |  |
+|  | • make copies of it available for inspection and purchase at the offices of the controlling authority, and if the controlling authority is not a local authority, at the office of every local authority in whose district or region the walkway is located |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 69: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="DLM1244205"></a>
+
+#### 70 Minor changes and error corrections
+
+(1) Despite the requirements for approval and publication under [section 69](#DLM1244203), a controlling authority may, by resolution that is publicly notified, make minor changes to, or correct errors in, a bylaw, but only if the changes or corrections do not affect—
 
 - (a) an existing right, interest, title, immunity, or duty of any person to whom the bylaw applies; or
 - (b) an existing status or capacity of any person to whom the bylaw applies.
 
-(4) In this section and [section 70](#DLM1244205), **publicly notify** means to give notice—
+(2) In this section, **publicly notify** means to give notice—
 
 - (a) in a daily or other newspaper circulating in the area in which the walkway is located; and
 - (b) if the controlling authority thinks it desirable in the circumstances, by any other method of giving public notice.
 
-<a id="DLM1244205"></a>
+<details><summary>Amendment history</summary>
 
-#### 70 Responsibility of controlling authority to make bylaws available
+- Section 70: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
-The controlling authority responsible for making a bylaw under [section 68](#DLM1244202) must, as soon as practicable after the bylaw is in force under [section 69(1)](#DLM1244203),—
-
-- (a) publicly notify the bylaw; and
-- (b) ensure that copies of the bylaw are held and may be inspected and purchased—
-  - (i) at the office of the controlling authority; and
-  - (ii) if the controlling authority is not a local authority, at the office of every local authority in whose district or region the walkway is located.
+</details>
 
 <a id="DLM1453617"></a>
 
@@ -1433,21 +1528,25 @@ Definition of **walkway** in [section 4(1)](../../local/2001/3-summit-road-cante
 
 > **walkway** has the same meaning as in section 4 of the Walking Access Act 2008
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Walking Access Act 2008 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Walking Access Act 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
