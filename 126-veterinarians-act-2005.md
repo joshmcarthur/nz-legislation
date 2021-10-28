@@ -9,17 +9,17 @@ assent: "2005-12-21"
 
 # Veterinarians Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/126-veterinarians-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/126-veterinarians-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/126-veterinarians-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/126/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/126-veterinarians-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/126-veterinarians-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/126-veterinarians-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/126/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 21 December 2005
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Primary Industries.
 
@@ -143,6 +143,8 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 **health practitioner**: inserted, on 12 December 2012, by [section 4](../2012/116-veterinarians-amendment-act-2012.md#DLM4989103) of the Veterinarians Amendment Act 2012 (2012 No 116).
 - Section 4 **medical practitioner**: replaced, on 12 April 2019, by [section 50](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57905) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 4 **minimum standards for practising**: amended, on 28 October 2021, by [regulation 30](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508183) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 4 **minimum standards for practising**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -209,22 +211,30 @@ This Act binds the Crown.
 
 #### 8 Recognition of institutions and academic qualifications
 
-(1) The Council must publish a notice in the *Gazette* declaring—
+(1) The Council must, by notice under [section 88](#DLM364649), declare—
 
 - (a) the institutions and the degrees or diplomas offered by those institutions that are recognised for the purposes of [section 6(1)(a)](#DLM364233); and
 - (b) the assessment programmes, and post-graduate study or training approved by the Council for the purposes of [section 6(1)(b)](#DLM364233).
 
-(2) Before publishing a notice under subsection (1)(a), the Council must satisfy itself that an institution provides a course of instruction in veterinary science that, in relation to each degree or diploma,—
+(2) Before making a declaration under subsection (1)(a), the Council must satisfy itself that an institution provides a course of instruction in veterinary science that, in relation to each degree or diploma,—
 
 - (a) provides tuition at a level that is acceptable to the Council; and
 - (b) provides assessment or examination at a level that is acceptable to the Council; and
 - (c) leads to a degree or diploma in veterinary science that is acceptable to the Council.
 
-(3) If the Council considers that an institution, or a degree or diploma offered by the institution, included in a declaration under subsection (1)(a) no longer satisfies the criteria in subsection (2), the Council must, by notice in the *Gazette*, amend or revoke the declaration or relevant part of the declaration.
+(3) If the Council considers that an institution, or a degree or diploma offered by the institution, included in a declaration under subsection (1)(a) no longer satisfies the criteria in subsection (2), the Council must, by notice under [section 88](#DLM364649), amend or revoke the declaration or relevant part of the declaration.
 
 (4) Subsection (3) does not affect the registration or continued registration of a person that the Council has accepted for registration on the basis of a degree or diploma from an institution prior to the revocation or amendment of the recognition status of the institution or the degree or diploma.
 
 1994 No 107 s 12
+
+<details><summary>Amendment history</summary>
+
+- Section 8(1): amended, on 28 October 2021, by [regulation 31(1)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508185) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 8(2): amended, on 28 October 2021, by [regulation 31(2)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508185) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 8(3): amended, on 28 October 2021, by [regulation 31(3)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508185) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+
+</details>
 
 ### Disqualification from registration
 
@@ -1599,6 +1609,8 @@ The Council's functions are—
 - Section 75(e)(iv): added, on 27 March 2008, by [section 12(2)](../2008/19-veterinarians-amendment-act-2008.md#DLM1209216) of the Veterinarians Amendment Act 2008 (2008 No 19).
 - Section 75(j)(ii): repealed, on 27 March 2008, by [section 12(3)](../2008/19-veterinarians-amendment-act-2008.md#DLM1209216) of the Veterinarians Amendment Act 2008 (2008 No 19).
 - Section 75(j)(iv): repealed, on 27 March 2008, by [section 12(4)](../2008/19-veterinarians-amendment-act-2008.md#DLM1209216) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 75(2): repealed, on 28 October 2021, by [regulation 32](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508187) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 75(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1752,28 +1764,53 @@ Neither the Council nor any committee, member, committee member, employee, or ag
 
 #### 88 Approved and prescribed matters to be notified and available for inspection
 
-(1) Any matter approved or prescribed by the Council under this Act must—
+(1) If the Council approves or prescribes any matter under this Act, it must do so by giving notice under this section.
 
-- (a) be published in the *Gazette* no later than 30 days after being approved or prescribed; and
-- (b) be made available so that members of the public may inspect the documents relating to the matter free of charge.
+(2) *\[Repealed\]*
 
-(2) However, a person may be charged a reasonable fee if the person is supplied with a copy of any particulars.
-
-(3) A *Gazette* notice may, instead of setting out the details of the matter that has been approved or prescribed, specify where the documents containing those details may be inspected or where a copy of them may be purchased.
+(3) *\[Repealed\]*
 
 (4) The Council may make the documents or 1 or more of the documents relating to an approved or prescribed matter available (for inspection or supply) at any other place the Council determines.
+
+(5) A person may be charged a reasonable fee if the person is supplied with any documents.
+
+(6) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* or notify it in the *Gazette* with a statement of where it is available for inspection or purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 88(1): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 88(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 88(3): repealed, on 28 October 2021, by [regulation 33](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508189) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 88(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 88(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 88(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM364650"></a>
 
 #### 89 Application of Legislation Act 2012 to *Gazette* notices
 
-Every matter approved or prescribed under this Act that is required to be published in the *Gazette* is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 89: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 89: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4999716"></a>
 
@@ -1909,7 +1946,7 @@ References in any enactment to a veterinarian or a veterinary practitioner or a 
 
 #### 97 Council may prescribe fees
 
-(1) The Council may from time to time, by notice in the *Gazette*, prescribe the fees payable for the following matters:
+(1) The Council may from time to time, by notice under [section 88](#DLM364649), prescribe the fees payable for the following matters:
 
 - (a) applying for registration under the Act:
 - (b) maintaining the register:
@@ -1928,7 +1965,20 @@ References in any enactment to a veterinarian or a veterinary practitioner or a 
 - (b) may exempt any class or classes of veterinarian or registered person from liability to pay the fee:
 - (c) may provide for the waiver, part payment, or refund of any fee.
 
-(3) A notice under this section comes into force on a date specified in the notice, being not less than 28 days after the date the notice is published in the *Gazette*.
+(3) A notice under this section comes into force on a date specified in the notice, being not less than 28 days after the date the notice is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
+
+(4) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 97(1): amended, on 28 October 2021, by [regulation 34(1)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504266) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 97(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 97(3): amended, on 28 October 2021, by [regulation 34(2)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504266) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 97(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 97(4): repealed, on 28 October 2021, by [regulation 34(3)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504266) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 97(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM364664"></a>
 
@@ -1953,7 +2003,7 @@ In prescribing fees under [section 97](#DLM364663), the Council must be guided b
 
 #### 100 Further provisions relating to fees
 
-(1) The Council may amend or revoke a notice under [section 97](#DLM364663), by notice in the *Gazette*, as if the amendment or revocation were itself a notice under section 97.
+(1) The Council may amend or revoke a notice under [section 97](#DLM364663), by notice under [section 88](#DLM364649), as if the amendment or revocation were itself a notice under [section 97](#DLM364663).
 
 (2) The Council must ensure that a current version of each notice that the Council has published under [section 97](#DLM364663) is—
 
@@ -1964,19 +2014,48 @@ In prescribing fees under [section 97](#DLM364663), the Council must be guided b
 
 (3) If a fee is payable to the Council under this Act, the Registrar may, until the fee is paid, decline to do any act, or to permit any act to be done, or to receive any document in respect of which that fee is payable.
 
+(4) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 100(1): amended, on 28 October 2021, by [regulation 35(1)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS523778) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 100(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 100(4): repealed, on 28 October 2021, by [regulation 35(2)](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS523778) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 100(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 ### Regulations
 
 <a id="DLM364668"></a>
 
 #### 101 Regulations
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister given after consultation by the Minister with the Council, make regulations for 1 or more of the following purposes:
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister given after consultation by the Minister with the Council, make regulations for 1 or more of the following purposes:
 
 - (a) regulating the procedure of the Council:
 - (b) prescribing the manner of holding elections of members to be elected to the Council:
 - (c) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1994 No 107 s 72
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 101(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Amendment to Privacy Act 1993
 
@@ -2451,21 +2530,27 @@ The Council, for the purpose of providing superannuation or retirement allowance
 
 *Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1998/254-health-needles-and-syringes-regulations-1998.md#DLM258076).*
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Veterinarians Act 2005 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Veterinarians Act 2005 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulations 30 to 35](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508183)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
@@ -2476,8 +2561,6 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [Veterinarians Amendment Act 2012](../2012/116-veterinarians-amendment-act-2012.md#DLM4989116) (2012 No 116)
 
