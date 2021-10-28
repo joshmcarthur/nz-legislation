@@ -9,17 +9,17 @@ assent: "1990-08-08"
 
 # Civil Aviation Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 8 August 1990
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Transport.
 
@@ -339,12 +339,25 @@ An Act—
 - (a) any foreign military aircraft; or
 - (b) the officers and crew of any foreign military aircraft.
 
+(6) An exemption under subsection (2)(c) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 4(1): amended, on 1 June 2004, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 4(1): amended, on 13 August 1996, by section 3 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 4(2): substituted, on 10 August 1992, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 4(2A): inserted, on 10 August 1992, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 4(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1764,7 +1777,7 @@ The Director may, on receiving an application for a medical certificate from a l
 
 #### 27G General directions and emergency directives
 
-(1) The Director may, by notice in the *Gazette*, issue general directions in relation to—
+(1) The Director may issue general directions in relation to—
 
 - (a) conducting examinations of applicants and licence holders, and reporting the results of those examinations to the Director; and
 - (b) providing exceptions for temporary medical conditions to the reporting requirements set out in [section 27C](#DLM216195); and
@@ -1780,16 +1793,41 @@ The Director may, on receiving an application for a medical certificate from a l
 - (a) notified in writing to aviation examiners or medical examiners; and
 - (b) incorporated in a medical manual issued by the Director.
 
-(4) The Director may issue directives in emergency situations without consultation or prior notice in the *Gazette*, but those directives—
+(4) The Director may issue directives in emergency situations without prior consultation.
 
-- (a) must be published in the *Gazette* as soon as practicable after they are issued; and
-- (b) expire on the day that is 90 days after the date on which they were issued.
+(4A) An emergency directive under subsection (4)—
 
-(5) The Director may reissue, under subsection (1), directives issued under subsection (4) before or after they expire.
+- (a) takes effect when it is issued, or at any later time specified in it; and
+- (b) expires on the day that is 90 days after the date on which it is issued.
+
+(5) The Director may reissue, as a general direction under subsection (1), directives issued under subsection (4) before or after they expire.
+
+(6) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) general directions under subsection (1):
+- (b) emergency directives under subsection (4).
+
+(7) An emergency directive under subsection (4) commences in accordance with subsection (4A)(a), even if it is not yet published.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 27G: inserted, on 1 April 2002, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 27G(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 27G(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 27G(4A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 27G(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 27G(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 27G(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2103,21 +2141,39 @@ Any person affected by a decision of the Director under [section 27B](#DLM216192
 
 (2) In the absence of rules providing for the issue of aviation documents to aviation examiners or medical examiners,—
 
-- (a) the Minister must establish the selection criteria for the issue of aviation documents to aviation examiners or medical examiners or classes of aviation examiners or medical examiners that the Director must use to issue those aviation documents, including any reasonable requirements—
+- (a) the Minister must, by notice, establish the selection criteria for the issue of aviation documents to aviation examiners or medical examiners or classes of aviation examiners or medical examiners that the Director must use to issue those aviation documents, including any reasonable requirements—
   - (i) for examinations, training, and experience; and
   - (ii) for ongoing training and development; and
   - (iii) relating to the classification of aviation examiners and medical examiners and any related standards and restrictions on the exercise of their functions and powers; and
 - (b) the Director must designate, by issuing an aviation document under [section 9](#DLM215701), 1 or more medical examiners to conduct examinations under [section 27D](#DLM216199); and
 - (c) the Director may designate, by issuing an aviation document under [section 9](#DLM215701), 1 or more aviation examiners to conduct specified examinations that the Director may require under this Part.
 
-(3) In the absence of rules under [section 30(b)(x)](#DLM216347) or section 30(b)(xi), the Minister must establish the criteria for the grant of delegations, including—
+(3) In the absence of rules under [section 30(b)(x)](#DLM216347) or section 30(b)(xi), the Minister must, by notice, establish the criteria for the grant of delegations, including—
 
 - (a) any requirements for the grant of delegations by the Director under [section 27O(2)](#DLM216326); and
 - (b) any requirements for the purposes of determining suitably qualified medical examiners and establishing the criteria for standard medical assessments under [section 27O(2)](#DLM216326).
 
+(4) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) a notice under subsection (2)(a):
+- (b) a notice under subsection (3).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 27Q: inserted, on 1 April 2002, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 27Q(2)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 27Q(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 27Q(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2163,7 +2219,7 @@ Any medical certificate issued under the rules before the commencement of this P
 
 (3) Any ordinary rule may apply generally throughout New Zealand or within any specified part or parts of New Zealand.
 
-(4) The commencement of any ordinary rule may be wholly suspended until it is applied by the Minister by notice in the *Gazette*.
+(4) The commencement of any ordinary rule may be wholly suspended until it is applied by the Minister by notice (*see* subsection (10)).
 
 (5) An ordinary rule may, on any terms and conditions that are specified in the rule,—
 
@@ -2178,14 +2234,51 @@ Any medical certificate issued under the rules before the commencement of this P
 
 (6) No breach of any ordinary rule shall constitute an offence against this Act unless that offence is prescribed in regulations made under this Act.
 
-(7) An ordinary rule (except for an ordinary rule made by an Order in Council under [section 34A(1)](#DLM3143109))—
-
-- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; but
-- (b) is not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (*see* [section 34(2) and (3)](#DLM216362) of this Act).
+(7) *\[Repealed\]*
 
 (8) So far as the bylaws of any local authority are inconsistent with or repugnant to any ordinary rule made under this Act in force in the same locality, the bylaws shall be construed subject to the rules.
 
 (9) Notwithstanding [clause 5](../2020/40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020, the Minister shall not delegate his or her power to make ordinary rules under this Act.
+
+(10) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) ordinary rules under this section:
+- (b) a notice under subsection (4).
+
+(11) If, under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), an ordinary rule is not required to be published, the Minister must serve a copy of it on the persons (if any) whom the Minister considers appropriate.
+
+(12) An ordinary rule to which subsection (11) applies—
+
+- (a) has effect only in relation to a person on whom it is served under subsection (11); and
+- (b) comes into force in relation to that person immediately after it is served on the person (even though it is not published).
+
+(13) Service under subsection (11) may be effected in any way the Minister considers appropriate.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (1)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+|  | However, that requirement does not apply if for reasons of security it is inappropriate to notify the secondary legislation. In that case, the maker must serve copies of it in accordance with subsections (11) to (13) |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless the exemption in [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 applies | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (4)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -2196,10 +2289,15 @@ Any medical certificate issued under the rules before the commencement of this P
 - Section 28(1)(cc): inserted, on 1 December 2004, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
 - Section 28(1)(cd): inserted, on 1 December 2004, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
 - Section 28(1)(ce): inserted, on 1 December 2004, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 28(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 28(5): substituted, on 1 August 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
 - Section 28(5A): inserted, on 1 August 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
-- Section 28(7): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 28(7): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 28(9): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 28(10): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 28(11): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 28(12): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 28(13): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2207,7 +2305,7 @@ Any medical certificate issued under the rules before the commencement of this P
 
 #### 29 Rules relating to safety and security
 
-Without limiting the power conferred by [section 28](#DLM216335), in the interests of safety or security within the civil aviation system the Minister may make all or any of the following ordinary rules:
+(1) Without limiting the power conferred by [section 28](#DLM216335), in the interests of safety or security within the civil aviation system the Minister may make all or any of the following ordinary rules:
 
 - (a) *\[Repealed\]*
 - (b) rules providing for the use of aerodromes and other aviation related facilities, including but not limited to the following:
@@ -2220,9 +2318,27 @@ Without limiting the power conferred by [section 28](#DLM216335), in the interes
   - (i) the safe carriage of firearms and other dangerous or hazardous goods or substances by air:
   - (ii) the construction, use, or operation of anything likely to be hazardous to aviation safety.
 
+(2) Ordinary rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+|  | However, that requirement does not apply if the Minister considers that for reasons of security it is inappropriate to notify the secondary legislation. In that case, [section 28(11) to (13)](#DLM216335) applies |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 29(a): repealed, on 13 August 1996, by section 11 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 29(1)(a): repealed, on 13 August 1996, by section 11 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 29(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2230,7 +2346,7 @@ Without limiting the power conferred by [section 28](#DLM216335), in the interes
 
 #### 29A Rules relating to airspace
 
-Without limiting the power conferred by [section 28](#DLM216335),—
+(1) Without limiting the power conferred by [section 28](#DLM216335),—
 
 - (a) in the interests of safety or security within the civil aviation system; or
 - (b) in the interests of national security; or
@@ -2238,9 +2354,26 @@ Without limiting the power conferred by [section 28](#DLM216335),—
 
 the Minister may make ordinary rules providing for the classification, designation, special use, prohibition, and the restriction of airspace and things affecting navigable airspace, including airspace used by aircraft used by the New Zealand Defence Force or a visiting force.
 
+(2) Ordinary rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+|  | However, that requirement does not apply if the Minister considers that for reasons of security it is inappropriate to notify the secondary legislation. In that case, [section 28(11) to (13)](#DLM216335) applies |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 29A: inserted, on 13 August 1996, by section 12 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 29A(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2248,11 +2381,28 @@ the Minister may make ordinary rules providing for the classification, designati
 
 #### 29B Rules for noise abatement purposes
 
-Without limiting the power conferred by [section 28](#DLM216335), the Minister may make ordinary rules prescribing flight rules, flight paths, altitude restrictions, and operating procedures for the purposes of noise abatement in the vicinity of aerodromes.
+(1) Without limiting the power conferred by [section 28](#DLM216335), the Minister may make ordinary rules prescribing flight rules, flight paths, altitude restrictions, and operating procedures for the purposes of noise abatement in the vicinity of aerodromes.
+
+(2) Ordinary rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+|  | However, that requirement does not apply if the Minister considers that for reasons of security it is inappropriate to notify the secondary legislation. In that case, [section 28(11) to (13)](#DLM216335) applies |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 29B: inserted, on 13 August 1996, by section 12 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 29B(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2260,7 +2410,7 @@ Without limiting the power conferred by [section 28](#DLM216335), the Minister m
 
 #### 30 Rules relating to general matters
 
-Without limiting the power conferred by [section 28](#DLM216335), the Minister may make ordinary rules for all or any of the following purposes:
+(1) Without limiting the power conferred by [section 28](#DLM216335), the Minister may make ordinary rules for all or any of the following purposes:
 
 - (a) the designation, classification, and certification of all or any of the following:
   - (i) aircraft:
@@ -2299,19 +2449,37 @@ Without limiting the power conferred by [section 28](#DLM216335), the Minister m
 - (d) the definitions, abbreviations, and units of measurement to apply within the civil aviation system:
 - (e) prescribing the design and colours of the New Zealand Civil Air Ensign, and where and by whom it may be flown.
 
+(2) Ordinary rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1964 No 68 s 29(4), (5); 1970 No 52 s 2(1)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+|  | However, that requirement does not apply if the Minister considers that for reasons of security it is inappropriate to notify the secondary legislation. In that case, [section 28(11) to (13)](#DLM216335) applies |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 30(a)(via): inserted, on 1 April 2002, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 30(b)(vi): amended, on 10 August 1992, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 30(b)(viii): amended, on 10 August 1992, by [section 40(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 30(b)(ix): added, on 1 April 2002, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 30(b)(x): added, on 1 April 2002, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 30(b)(xi): added, on 1 April 2002, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 30(b)(xii): added, on 1 April 2002, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 30(ca): inserted, on 30 March 2007, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 30(e): added, on 13 August 1996, by section 13 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 30(1)(a)(via): inserted, on 1 April 2002, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 30(1)(b)(vi): amended, on 10 August 1992, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 30(1)(b)(viii): amended, on 10 August 1992, by [section 40(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 30(1)(b)(ix): added, on 1 April 2002, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 30(1)(b)(x): added, on 1 April 2002, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 30(1)(b)(xi): added, on 1 April 2002, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 30(1)(b)(xii): added, on 1 April 2002, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 30(1)(ca): inserted, on 30 March 2007, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 30(1)(e): added, on 13 August 1996, by section 13 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 30(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2323,16 +2491,44 @@ Without limiting the power conferred by [section 28](#DLM216335), the Minister m
 
 (2) The Director shall not make emergency rules unless it is impracticable in the circumstances of the particular case for the Minister to make ordinary rules to effectively alleviate or minimise the risk concerned.
 
-(3) The Minister may revoke any emergency rule made under subsection (1), and the revocation shall be notified as if it were an emergency rule.
+(3) The Minister may revoke any emergency rule made under subsection (1).
 
-(4) An emergency rule—
+(4) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
 
-- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; but
-- (b) is not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (*see* [section 35(2) to (4) and (5A)](#DLM216368) of this Act).
+- (a) emergency rules under subsection (1):
+- (b) a revocation under subsection (3).
+
+(5) If, under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), an emergency rule or revocation is not required to be published, the Director must serve a copy of it on the persons (if any) whom the Director considers appropriate.
+
+(6) If subsection (5) applies to an emergency rule or revocation,—
+
+- (a) the Director may serve a copy of it on the persons (if any) who the Director considers appropriate; and
+- (b) it comes into force in relation to that person immediately after it is served on the person (even though it is not published).
+
+(7) Service under subsection (5) may be effected in any way the Director considers appropriate.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+|  | However, that requirement does not apply if for reasons of safety or security it is impracticable or inappropriate to notify the secondary legislation. In that case, the maker must serve copies of it accordance with subsections (5) to (7) |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless the exemption in [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 applies | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 31(4): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 31(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 31(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 31(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 31(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 31(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2407,13 +2603,9 @@ Without limiting the power conferred by [section 28](#DLM216335), the Minister m
   - (i) the persons, representative groups within the aviation industry or elsewhere, government departments, and Crown agencies; and
   - (ii) the Environmental Protection Authority, established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011, about the contents of any rules that relate to the transportation of hazardous substances as defined in [section 2(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the Hazardous Substances and New Organisms Act 1996.
 
-(2) If an ordinary rule (except for an ordinary rule made by an Order in Council under [section 34A(1)](#DLM3143109)) is made under this Act, then subject to subsection (3),—
+(2) *\[Repealed\]*
 
-- (a) notice of the making of the rule must be given in the *Gazette*; and
-- (b) the rule must be made available by the Authority for purchase by members of the public at a reasonable price; and
-- (c) the notice must specify a place where the rule is available for inspection free of charge and for purchase.
-
-(3) Where for reasons of security it is inappropriate to notify a rule under subsection (2), the Minister shall notify such persons as he or she considers appropriate or necessary in the circumstances and service of notification may be effected in such other manner as the Minister considers appropriate or necessary in the circumstances, and the rule shall apply only to each person so notified (with effect from service of the rule on the person).
+(3) *\[Repealed\]*
 
 (4) *\[Repealed\]*
 
@@ -2421,8 +2613,8 @@ Without limiting the power conferred by [section 28](#DLM216335), the Minister m
 
 - Section 34(1): substituted, on 1 August 2010, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
 - Section 34(1)(b)(ii): substituted, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
-- Section 34(2): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
-- Section 34(3): amended, on 1 August 2010, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Section 34(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 34(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 34(4): repealed, on 1 August 2010, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
 
 </details>
@@ -2437,21 +2629,47 @@ Without limiting the power conferred by [section 28](#DLM216335), the Minister m
 
 (3) [Sections 32(1)(a)](#DLM216355) and [34(1)](#DLM216362) do not apply to an ordinary rule made by Order in Council under subsection (1).
 
-(4) An ordinary rule or an amendment to an ordinary rule made by Order in Council under subsection (1) must (despite [section 34(2)](#DLM216362)) be notified and made available in accordance with section 34(2) and (3) as part of the rules as if the Minister had made the rule or the amendment to the rule.
+(4) *\[Repealed\]*
 
 (5) The Minister may amend or revoke an ordinary rule or an amendment to an ordinary rule made by Order in Council under subsection (1) as if the Minister had made the ordinary rule or the amendment to the ordinary rule under this Part.
 
-(6) An Order in Council—
+(6) An order under this section—
 
-- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; but
-- (b) is not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (*see* subsection (4) and [section 34(2) and (3)](#DLM216362) of this Act); and
-- (c) is not to be drafted by the PCO under [section 59(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) is not to be drafted by the PCO under [section 67(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) of that Act.
+
+(7) If, under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), the order is not required to be published, the Minister must serve a copy of it on the persons (if any) whom the Minister considers appropriate.
+
+(8) An order to which subsection (7) applies—
+
+- (a) has effect only in relation to a person on whom it is served under subsection (7); and
+- (b) comes into force in relation to that person immediately after it is served on the person (even though it is not published).
+
+(9) Service under subsection (7) may be effected in any way the Minister considers appropriate.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+|  | However, that requirement does not apply if for reasons of security it is inappropriate to notify the secondary legislation. In that case, the maker must serve copies of it in accordance with subsections (7) to (9) |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless the exemption in [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 applies | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 34A: inserted, on 1 August 2010, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
-- Section 34A(4): amended, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
-- Section 34A(6): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 34A(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 34A(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 34A(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 34A(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 34A(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2461,26 +2679,44 @@ Without limiting the power conferred by [section 28](#DLM216335), the Minister m
 
 (1) Before making an emergency rule, the Director shall consult with such persons, representative groups within the aviation industry or elsewhere, government departments, and Crown agencies as the Director in each case considers appropriate.
 
-(2) Subject to subsection (4), every emergency rule shall be notified in the *Gazette* and be made available by the Director for purchase by members of the public at a reasonable price, and the notification shall specify a place where the rule is available for inspection free of charge and for purchase.
+(2) *\[Repealed\]*
 
-(3) Every emergency rule shall come into force immediately upon its being notified in the *Gazette*, or, where notified by service on any person under subsection (4), immediately upon service of notification upon that person and in respect of that person only.
+(3) *\[Repealed\]*
 
-(4) Where for reasons of safety or security it is impracticable or inappropriate to notify an emergency rule under subsection (2), the Director shall notify such persons as he or she considers appropriate or necessary in the circumstances and service of such notification may be effected by facsimile, telephone, or such other manner as the Director considers appropriate or necessary in the circumstances.
+(4) *\[Repealed\]*
 
 (5) An emergency rule may be in force for a period not exceeding 90 days, and may be renewed by the Director once only for a further period not exceeding 30 days.
 
-(5A) The Minister may, at any time while an emergency rule is in force in accordance with subsection (5), by notice in the *Gazette*, renew the rule in accordance with subsection (5B) for a further period not exceeding 180 days from the date of the notification.
+(5A) The Minister may, at any time while an emergency rule is in force in accordance with subsection (5), by notice, renew the rule in accordance with subsection (5B) for a further period not exceeding 180 days from the date of the notification.
 
 (5B) Before renewing an emergency rule under subsection (5A), the Minister shall consult with such persons, representative groups within the aviation industry or elsewhere, government departments, and Crown agencies as the Minister thinks appropriate.
 
 (6) So far as any emergency rule is inconsistent or repugnant to any ordinary rule made under this Act, the emergency rule shall prevail.
 
+(7) A notice under subsection (5A) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 35(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 35(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 35(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 35(5): amended, on 13 August 1996, by section 15(1) of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 35(5): amended, on 20 August 1993, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/90-civil-aviation-amendment-act-1993.md) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 - Section 35(5A): inserted, on 13 August 1996, by section 15(2) of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 35(5A): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 35(5B): inserted, on 13 August 1996, by section 15(2) of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 35(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2520,17 +2756,17 @@ Without limiting the power conferred by [section 28](#DLM216335), the Minister m
 
 (6) All material incorporated by reference under subsection (1) or (2) must be made available at the Civil Aviation Registry for inspection by the public free of charge.
 
-(7) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated by reference in a rule or to an amendment to, or a replacement of, that material.
+(7) [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 does not apply to material incorporated by reference in a rule or to an amendment to, or a replacement of, that material.
 
-(8) Nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
+(8) Nothing in [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
 
 (9) Subsections (1) to (8) do not affect the application of [sections 29 to 32](../2015/91-standards-and-accreditation-act-2015.md#DLM5946960) of the Standards and Accreditation Act 2015.
 
 <details><summary>Amendment history</summary>
 
 - Section 36: substituted, on 1 August 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
-- Section 36(7): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 36(8): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 36(7): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 36(8): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 36(9): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 </details>
@@ -2593,7 +2829,19 @@ and that the risk to safety will not be significantly increased by the granting 
 
 (5) For the purposes of this section, the expressions **airport** and **airport authority** shall have the same meaning as in the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823).
 
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1964 No 68 ss 13, 13A; 1986 No 128 s 8(3)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -2601,6 +2849,7 @@ and that the risk to safety will not be significantly increased by the granting 
 - Section 38(1)(ba): inserted, on 1 April 2002, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 38(4A): inserted, on 10 August 1992, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 38(4B): inserted, on 15 February 2014, by [section 21(1)](../2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186564) of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3).
+- Section 38(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2700,9 +2949,25 @@ and that the risk to safety will not be significantly increased by the granting 
 - (b) he or she is satisfied that the Authority's income from other sources is not or will not be sufficient to enable it to perform its functions under this Act without the imposition of a levy at the rate recommended; and
 - (c) he or she is satisfied that the Authority has consulted with such persons, representative groups within the aviation industry or elsewhere, government departments, and Crown agencies as he or she considers appropriate.
 
+(4) An order under this section—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 42A: inserted, on 10 August 1992, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 42A(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2736,17 +3001,13 @@ and that the risk to safety will not be significantly increased by the granting 
 
 <a id="DLM216397"></a>
 
-#### 42C Levy orders are confirmable instruments
+#### 42C Effect if levy order not confirmed
 
-(1) Every Order in Council made under [section 42A](#DLM216393) shall be laid before the House of Representatives not later than the 16th sitting day of the House of Representatives after the day on which it is made.
+(1) *\[Repealed\]*
 
-(2) The explanatory note of every such Order in Council must indicate that—
+(2) *\[Repealed\]*
 
-- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
-(3) Where an Order in Council made under [section 42A](#DLM216393) is revoked by [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012, the following provisions shall apply:
+(3) If an Order in Council made under [section 42A](#DLM216393) is revoked under [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019, the following provisions shall apply:
 
 - (a) every levy imposed or increased or decreased by the order shall thereupon cease to be payable:
 - (b) the revocation of the order does not affect the liability of any person to pay any amount under the order, so long as the liability was incurred while the order was in force:
@@ -2759,9 +3020,10 @@ and that the risk to safety will not be significantly increased by the granting 
 <details><summary>Amendment history</summary>
 
 - Section 42C: inserted, on 10 August 1992, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 42C heading: amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
-- Section 42C(2): replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
-- Section 42C(3): amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 42C heading: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 42C(1): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 42C(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 42C(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 42C(3)(b): amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 42C(5): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
@@ -4738,7 +5000,7 @@ The Minister shall ensure that aviation security services are provided at all se
 
 #### 77A Powers and duties of Minister to require screening, searching, and seizing
 
-(1) The Minister may, if the Minister considers it necessary to improve or enhance aviation security to enable New Zealand to be part of a concerted international response to a threat to aviation security, or if the Minister considers it is in the public interest or national interest to do so, direct an aviation security service provider, by notice in the *Gazette*,—
+(1) The Minister may, if the Minister considers it necessary to improve or enhance aviation security to enable New Zealand to be part of a concerted international response to a threat to aviation security, or if the Minister considers it is in the public interest or national interest to do so, direct an aviation security service provider, by notice,—
 
 - (a) to screen—
   - (i) any person boarding an aircraft:
@@ -4753,7 +5015,7 @@ The Minister shall ensure that aviation security services are provided at all se
 - (b) if necessary, to undertake reasonable searches of—
   - (i) any person boarding an aircraft:
   - (ii) any thing to be carried on an aircraft:
-  - (iii) any (as specified in the *Gazette* notice)—
+  - (iii) any (as specified in the notice)—
     - (A) aircraft or class of aircraft:
     - (B) aerodrome or class of aerodrome:
     - (C) navigation installation or class of navigation installation:
@@ -4764,46 +5026,72 @@ The Minister shall ensure that aviation security services are provided at all se
     - (A) before the person, item, substance, or vehicle enters a security enhanced area:
     - (B) present in a security enhanced area:
   - (vi) any unattended item, substance, or vehicle in a security enhanced area:
-- (c) to seize any item or substance specified in the *Gazette* notice if the aviation security officer has reasonable grounds to believe that there is no lawful authority or reasonable excuse for the item or substance to be carried on an aircraft.
+- (c) to seize any item or substance specified in the notice if the aviation security officer has reasonable grounds to believe that there is no lawful authority or reasonable excuse for the item or substance to be carried on an aircraft.
 
-(1A) An aviation security service provider directed under subsection (1) must screen and search for any item or substance specified in the *Gazette* notice.
+(1A) An aviation security service provider directed under subsection (1) must screen and search for any item or substance specified in the notice.
 
 (2) Before directing an aviation security provider under subsection (1), the Minister must consult—
 
 - (a) the Director; and
 - (b) as the Minister in each case considers appropriate and practical, other ministers, representative groups in the aviation industry, government departments, and Crown agencies.
 
-(3) A direction made under subsection (1) takes effect on the date specified in the notice, which may be a date before the notice is published in the *Gazette* if the Minister—
+(3) A direction made under subsection (1) takes effect on the date specified in the notice, which may be a date before the notice is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) (*see* subsection (9)) if the Minister—
 
 - (a) considers on reasonable grounds that urgent action is required; and
 - (b) has consulted the Director before that date; and
 - (c) has notified all affected parties (other than persons boarding an aircraft) before that date.
 
-(4) If a direction takes effect on a date before the notice is published in the *Gazette*,—
+(4) If a direction takes effect on a date before the notice is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104),—
 
-- (a) the direction expires 28 days after that date unless the notice is published in the *Gazette* within 28 days of that date; and
-- (b) if the notice is published in the *Gazette* within 28 days of that date, the direction expires 90 days after that date unless, before the expiry of the 90-day period, the Minister, after complying with subsection (3)(b) and (c), extends the period for a further specified period not exceeding 90 days (the aggregate period may not exceed 180 days).
+- (a) the direction expires 28 days after that date unless the notice is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) within 28 days of that date; and
+- (b) if the notice is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) within 28 days of that date, the direction expires 90 days after that date unless, before the expiry of the 90-day period, the Minister, after complying with subsection (3)(b) and (c), extends the period for a further specified period not exceeding 90 days (the aggregate period may not exceed 180 days).
 
-(5) A direction that takes effect on a date on or after the notice is published in the *Gazette* is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5) *\[Repealed\]*
 
-(5A) No direction made under subsection (1) is a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+(5A) *\[Repealed\]*
 
-(6) The Minister may rescind a direction made under subsection (1).
+(6) The Minister may, by notice, rescind a direction made under subsection (1).
 
 (7) Subject to subsection (4), a direction remains in effect until it is rescinded.
 
 (8) Nothing in this section empowers the Minister to exercise the Director's powers under [section 77B](#DLM217483).
+
+(9) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) a notice under subsection (1):
+- (b) a notice under subsection (6).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+|  | However, that requirement does not apply to any information that would prejudice the national security interests of New Zealand if disclosed. That information is not required to be published |  |
+| **Presentation** | The Minister must present it to the House of Representatives, unless the exemption in [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 applies | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 77A: inserted, on 1 June 2002, by [section 18](../2002/15-civil-aviation-amendment-act-2002.md#DLM143165) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 77A heading: amended, on 18 January 2008, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 77A(1): substituted, on 18 January 2008, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77A(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 77A(1)(b)(iii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 77A(1)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 77A(1A): inserted, on 18 January 2008, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77A(1A): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 77A(2): amended, on 18 January 2008, by [section 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 77A(2)(b): amended, on 18 January 2008, by [section 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 77A(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 77A(5A): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 77A(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 77A(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 77A(4)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 77A(4)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 77A(5): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 77A(5A): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 77A(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 77A(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4811,7 +5099,7 @@ The Minister shall ensure that aviation security services are provided at all se
 
 #### 77B Powers and duties of Director to require screening, searching, and seizing
 
-(1) The Director may, if he or she believes on reasonable grounds that a security risk exists, direct an aviation security service provider, by notice in the *Gazette*,—
+(1) The Director may, if he or she believes on reasonable grounds that a security risk exists, direct an aviation security service provider, by notice,—
 
 - (a) to screen—
   - (i) any person boarding an aircraft:
@@ -4826,7 +5114,7 @@ The Minister shall ensure that aviation security services are provided at all se
 - (b) if necessary, to undertake reasonable searches of—
   - (i) any person boarding an aircraft:
   - (ii) any thing to be carried on an aircraft:
-  - (iii) any (as specified in the *Gazette* notice)—
+  - (iii) any (as specified in the notice)—
     - (A) aircraft or class of aircraft:
     - (B) aerodrome or class of aerodrome:
     - (C) navigation installation or class of navigation installation:
@@ -4837,39 +5125,76 @@ The Minister shall ensure that aviation security services are provided at all se
     - (A) before the person, item, substance, or vehicle enters a security enhanced area:
     - (B) present in a security enhanced area:
   - (vi) any unattended item, substance, or vehicle in a security enhanced area:
-- (c) seize any item or substance specified in the *Gazette* notice if the aviation security officer has reasonable grounds to believe that there is no lawful authority or reasonable excuse for the item or substance to be carried on an aircraft.
+- (c) seize any item or substance specified in the notice if the aviation security officer has reasonable grounds to believe that there is no lawful authority or reasonable excuse for the item or substance to be carried on an aircraft.
 
-(1A) An aviation security service provider directed under subsection (1) must screen and search for any item or substance specified in the *Gazette* notice.
+(1A) An aviation security service provider directed under subsection (1) must screen and search for any item or substance specified in the notice.
 
 (2) Before directing an aviation security provider under subsection (1), the Director must, to determine whether or not the direction is necessary to meet the security risk, consult, as the Director in each case considers appropriate and practical, representative groups in the aviation industry, government departments, and Crown agencies.
 
-(3) A direction made under subsection (1) takes effect on the date specified in the notice, which may be a date before the notice is published in the *Gazette*, if the Director—
+(3) A direction made under subsection (1) takes effect on the date specified in the notice, which may be a date before the notice is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) (*see* subsection (8)), if the Director—
 
 - (a) considers on reasonable grounds that urgent action is required; and
 - (b) has notified all affected parties (other than persons boarding an aircraft) before that date.
 
-(4) If a direction takes effect on a date before the notice is published in the *Gazette*,—
+(4) If a direction takes effect on a date before the notice is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104),—
 
-- (a) the direction expires 28 days after that date unless the notice is published in the *Gazette* within 28 days of that date; and
-- (b) if the notice is published in the *Gazette* within 28 days of that date, the direction expires 90 days after that date unless, before the expiry of the 90-day period, the Director, after complying with subsection (3)(b), extends the period for a further specified period not exceeding 90 days (the aggregate period may not exceed 180 days).
+- (a) the direction expires 28 days after that date unless the notice is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) within 28 days of that date; and
+- (b) if the notice is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) within 28 days of that date, the direction expires 90 days after that date unless, before the expiry of the 90-day period, the Director, after complying with subsection (3)(b), extends the period for a further specified period not exceeding 90 days (the aggregate period may not exceed 180 days).
 
-(5) A direction that takes effect on a date on or after the notice is published in the *Gazette* is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5) *\[Repealed\]*
 
-(5A) No direction made under subsection (1) is a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+(5A) *\[Repealed\]*
 
-(6) The Director may rescind a direction made under subsection (1).
+(6) The Director may, by notice, rescind a direction made under subsection (1).
 
 (7) Subject to subsection (4), a direction remains in effect until it is rescinded.
+
+(8) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) a notice under subsection (1):
+- (b) a notice under subsection (6).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section, unless subsection (4) applies** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | However, that requirement does not apply to any information that would prejudice the national security interests of New Zealand if disclosed. That information is not required to be published |  |
+| **Presentation** | The Minister must present it to the House of Representatives, unless the exemption in [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 applies | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section to which subsection (4) applies** |  |  |
+| **Publication** | The maker must publish it in the *Gazette*, subject to subsection (4) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | However, that requirement does not apply to any information that would prejudice the national security interests of New Zealand if disclosed. That information is not required to be published |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 77B: inserted, on 1 June 2002, by [section 18](../2002/15-civil-aviation-amendment-act-2002.md#DLM143165) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 77B heading: amended, on 18 January 2008, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 77B(1): substituted, on 18 January 2008, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77B(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 77B(1)(b)(iii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 77B(1)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 77B(1A): inserted, on 18 January 2008, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77B(1A): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 77B(2): amended, on 18 January 2008, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 77B(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 77B(5A): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 77B(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 77B(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 77B(4)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 77B(4)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 77B(5): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 77B(5A): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 77B(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 77B(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4877,15 +5202,13 @@ The Minister shall ensure that aviation security services are provided at all se
 
 #### 77BA Certain *Gazette* notices may not include security sensitive information
 
-(1) A notice to be published in the *Gazette* under [section 77A(1)](#DLM217480) or [77B(1)](#DLM217483) in relation to security enhanced areas may not include security sensitive information.
-
-(2) For the purposes of this section, **security sensitive information** means information that would prejudice the national security interests of New Zealand if disclosed.
-
 <details><summary>Amendment history</summary>
 
-- Section 77BA: inserted, on 18 January 2008, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77BA: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM217486"></a>
 
@@ -6233,12 +6556,31 @@ Except as may be provided in regulations made under [section 4](../1948/24-tokel
 
 #### 89 Minister may issue commission regimes
 
-The Minister may from time to time, by notice in the *Gazette*,—
+(1) The Minister may from time to time, by notice,—
 
 - (a) issue commission regimes; and
 - (b) amend or revoke any commission regime so issued.
 
+(2) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1964 No 68 s 29B; 1987 No 12 s 2(1)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 89(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 89(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM218012"></a>
 
@@ -6598,7 +6940,19 @@ For the purposes of Article 20 of the Montreal Convention or Article 21 of the a
 
 (4) An Order in Council under this section certifying who are the High Contracting Parties to the amended Convention or the Parties to the Guadalajara Convention or the Parties to the Hague Protocol or the Parties to Additional Protocol No 1 or No 2 or to Protocol No 4 or the High Contracting Parties to the Warsaw Convention or the Parties to the Montreal Convention, must specify the date on and from which any such Party became or ceased to be a Party.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1967 No 151 s 8(1), (3), (4), (5)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -6606,6 +6960,7 @@ For the purposes of Article 20 of the Montreal Convention or Article 21 of the a
 - Section 91K(1)(a)(viii): added, on 4 November 2003, by [section 33(1)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143193) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 91K(1)(b): amended, on 4 November 2003, by [section 33(2)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143193) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 91K(4): amended, on 4 November 2003, by [section 33(3)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143193) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91K(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6633,12 +6988,25 @@ For the purposes of Article 20 of the Montreal Convention or Article 21 of the a
 
 (2) The Montreal Convention or the amended Convention do not apply to the carriage of persons, cargo, and baggage for the military authorities of a State to which this subsection applies in aircraft registered in that State if the whole capacity of the aircraft has been reserved by, or on behalf of, those authorities.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1967 No 151 s 13
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 91M: inserted, on 1 December 1999, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/70-civil-aviation-amendment-act-1999.md) of the Civil Aviation Amendment Act 1999 (1999 No 70).
 - Section 91M(2): amended, on 4 November 2003, by [section 34](../2002/15-civil-aviation-amendment-act-2002.md#DLM143194) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91M(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6785,9 +7153,24 @@ This Part does not apply so as to affect rights or liabilities arising out of an
 - (c) amend [Schedule 6](#DLM219632) by making such amendments to the text of the Montreal Convention set out in that schedule as are required to bring that text up to date:
 - (d) revoke [Schedule 6](#DLM219632), and substitute a new schedule setting out, in an up-to-date form, the text of the Montreal Convention.
 
-(2) An order made under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2) *\[Repealed\]*
 
 (3) The Governor-General may from time to time, by Order in Council, make regulations providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Part and for its due administration.
+
+(4) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) an order under subsection (1):
+- (b) regulations under subsection (3).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -6796,7 +7179,8 @@ This Part does not apply so as to affect rights or liabilities arising out of an
 - Section 91T(1)(b): substituted, on 4 November 2003, by [section 36](../2002/15-civil-aviation-amendment-act-2002.md#DLM143197) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 91T(1)(c): substituted, on 4 November 2003, by [section 36](../2002/15-civil-aviation-amendment-act-2002.md#DLM143197) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 91T(1)(d): substituted, on 4 November 2003, by [section 36](../2002/15-civil-aviation-amendment-act-2002.md#DLM143197) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 91T(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 91T(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 91T(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7309,10 +7693,23 @@ In this Part, the expression **joint venture airport** means an aerodrome or air
 
 (6) Nothing in the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) applies to the sale of alcohol under the authority of this section or of any regulations made under it.
 
+(7) Regulations under subsection (3) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 96: replaced, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 96(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 96(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7328,7 +7725,7 @@ In this Part, the expression **joint venture airport** means an aerodrome or air
 
 **to vape** means to inhale using a vaping device or a heated tobacco product, and **vaping** has a corresponding meaning.
 
-(2) The Minister may from time to time, by notice in the *Gazette*,—
+(2) The Minister may from time to time, by notice,—
 
 - (a) designate any 1 or more international air routes, or class or classes of international air routes, or all international air routes generally, as non-smoking routes; and
 - (b) exempt any specified route or part of a route from any designation imposed by the Minister in accordance with paragraph (a), subject to any conditions that the Minister thinks fit.
@@ -7344,16 +7741,30 @@ In this Part, the expression **joint venture airport** means an aerodrome or air
 
 (6) No person shall smoke or vape while on any aircraft operated by a New Zealand international airline carrying passengers on any route designated as a non-smoking route pursuant to this section.
 
+(7) A notice under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 96A: inserted, on 13 August 1996, by section 31 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 96A heading: amended, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 96A(1) **to smoke**: amended, on 1 June 2004, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 96A(1) **to vape**: inserted, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 96A(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 96A(4)(a): amended, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 96A(4)(b): amended, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 96A(5): amended, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 96A(6): amended, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 96A(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7489,7 +7900,7 @@ the owner shall be entitled to be indemnified by that other person against any c
 
 #### 99A Regulations relating to information disclosure
 
-Without limiting [section 100](#DLM218720), the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) Without limiting [section 100](#DLM218720), the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) requiring every holder of an aviation document relating to an air traffic service to publish in the prescribed manner information in relation to the provision of that service by that holder; and prescribing the information, including prices, terms, and conditions, that the holder shall make available, which information shall include—
   - (i) prices, terms, and conditions:
@@ -7501,11 +7912,24 @@ Without limiting [section 100](#DLM218720), the Governor-General may from time t
 - (d) prescribing the form of statutory declaration and by whom it shall be made for the purpose of [section 99B](#DLM218710):
 - (e) prescribing the time limits within which the information disclosure required by any regulations made under this section shall be made to the public.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 99A: inserted, on 10 August 1992, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 99A(b): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 99A(b): amended, on 1 October 1997, pursuant to [section 6(2)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 99A(1)(b): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 99A(1)(b): amended, on 1 October 1997, pursuant to [section 6(2)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 99A(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7607,7 +8031,19 @@ Without limiting [section 100](#DLM218720), the Governor-General may from time t
 
 (5) So far as the bylaws of any local authority are inconsistent with or repugnant to any regulation made under subsection (1)(ee) in force in the same locality, the bylaws must be construed subject to the regulations made under subsection (1)(ee).
 
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1964 No 68 s 29(2)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -7627,6 +8063,7 @@ Without limiting [section 100](#DLM218720), the Governor-General may from time t
 - Section 100(3): added, on 26 September 2007, by [section 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 100(4): added, on 26 September 2007, by [section 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 100(5): added, on 26 September 2007, by [section 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/89-civil-aviation-amendment-act-2007.md) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 100(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -7777,12 +8214,22 @@ The provisions of the Cape Town Convention and the Aircraft Protocol, subject to
 - (a) New Zealand made the relevant declaration; and
 - (b) the declaration takes or took effect.
 
-(3) An Order in Council made, or a declaration issued, under subsection (1) is a legislative instrument, but not a disallowable instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 107: added, on 1 November 2010, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
-- Section 107(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 107(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -12788,21 +13235,25 @@ This Act amends the Civil Aviation Act 1990.
 
 Despite section 9 of this Act, which substitutes a new incorporation by reference provision, section 36 of the Civil Aviation Act 1990, as in force immediately before the commencement of this section, continues to apply to any material incorporated by reference under that section.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Civil Aviation Act 1990 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Civil Aviation Act 1990 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [section 55](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290399)
 
@@ -12813,8 +13264,6 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 [Civil Aviation (Montreal Convention) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/163-civil-aviation-montreal-convention-order-2020.md) (LI 2020/163)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
-
-Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
@@ -12835,8 +13284,6 @@ Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-a
 Crown Entities Amendment Act 2013 (2013 No 51): [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162)
 
 Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 210](../2012/24-search-and-surveillance-act-2012.md#DLM2136940)
 
