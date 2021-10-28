@@ -9,17 +9,17 @@ assent: "2001-11-30"
 
 # Health and Disability Services (Safety) Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/93/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/93/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 30 November 2001
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Health.
 
@@ -179,6 +179,24 @@ The purpose of this Act is to—
 
 (3) An order cannot be revoked by Order in Council; and cannot be amended by Order in Council except to correct an error or omission.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 7(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM120536"></a>
 
 #### 8 Services to which Act does not apply
@@ -193,10 +211,23 @@ The purpose of this Act is to—
 
 (3) An order under subsection (2) may be amended or revoked by Order in Council; but the amending or revoking order must not come into force any sooner than 12 months after it is made.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 8(1)(a): substituted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 8(1)(b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 8(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -246,18 +277,60 @@ This Act binds the Crown.
 
 #### 13 Minister may approve service standards
 
-The Minister may, by written notice describing by name the standards concerned, approve standards for providing health or disability services of any kind.
+(1) The Minister may approve standards for providing health or disability services of any kind.
+
+(2) Service standards approved under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 13(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM120546"></a>
 
 #### 14 Amendments and revocations
 
-(1) The Minister may, by written notice describing by name both the standards concerned and the amendments concerned, approve amendments of service standards.
+(1) The Minister may approve amendments of service standards.
 
-(2) The Minister may, by written notice describing by name the standards or amendments concerned, revoke—
+(2) The Minister may revoke—
 
-- (a) the approval under [section 13](#DLM120545) of any service standards:
-- (b) the approval under subsection (1) of any amendments of service standards.
+- (a) service standards approved under [section 13](#DLM120545):
+- (b) an amendment approved under subsection (1).
+
+(3) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) an amendment approved under subsection (1):
+- (b) a revocation under subsection (2).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 14(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 14(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM120547"></a>
 
@@ -277,27 +350,25 @@ The Minister may, by written notice describing by name the standards concerned, 
 
 #### 16 Status of notices
 
-(1) A notice under [section 13](#DLM120545) or [14](#DLM120546) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
-(2) The Director-General may sign a written certificate that, on a day stated in the certificate, a document (or a document and 1 or more amendments to it) attached to the certificate constituted service standards for providing health or disability services of a kind or kinds stated in the certificate; and—
-
-- (a) in the absence of proof to the contrary, the certificate is proof of the matters stated in it; and
-- (b) a court or person acting judicially must take judicial notice of the Director-General's signature.
-
 <details><summary>Amendment history</summary>
 
-- Section 16(1): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 16: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM120549"></a>
 
 #### 17 Copies of standards to be available
 
-The Director-General must take all practicable steps to ensure that—
+<details><summary>Amendment history</summary>
 
-- (a) there are available for purchase at a reasonable price during ordinary business hours, at places designated by the Director-General for the purpose, enough copies of all service standards and amendments of service standards for the time being in force; and
-- (b) copies of those standards and amendments, and a list of those places, are available for inspection free of charge during ordinary office hours, at the offices of the Ministry.
+- Section 17: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM120550"></a>
 
@@ -375,19 +446,26 @@ If required by [section 18](#DLM120550) or [section 19](#DLM120551) or [section 
 
 <a id="DLM120554"></a>
 
-#### 22 Commencement of approvals and revocations
+#### 22 Commencement of service standards
 
-(1) The following come into force on a day specified in the notice concerned:
+(1) The following must specify the day on which they come into force:
 
-- (a) an approval of service standards:
-- (b) an approval of amendments to service standards:
-- (c) the revocation of the approval of any service standards or amendments of service standards.
+- (a) a service standard approved under [section 13](#DLM120545):
+- (b) an amendment approved under [section 14](#DLM120546):
+- (c) a revocation under [section 14](#DLM120546).
 
-(2) The day must be no earlier than 6 months after the day the notice is given.
+(2) The specified day must be no earlier than 6 months after the day of the approval or revocation.
 
-(3) Subsection (2) does not apply to the approval of any of the service standards referred to in [section 25(1)](#DLM120557).
+(3) However, subsection (2) does not apply to—
 
-(4) Subsection (2) does not apply to the approval of amendments to service standards that are being made solely to correct an error or omission.
+- (a) approved service standards that are referred to in [section 25(1)](#DLM120557); or
+- (b) approved amendments to service standards that are being made solely to correct an error or omission.
+
+<details><summary>Amendment history</summary>
+
+- Section 22: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM120555"></a>
 
@@ -436,9 +514,16 @@ If required by [section 18](#DLM120550) or [section 19](#DLM120551) or [section 
 
 (2) The Minister must consult no later than 4 years after the most recent of the following days:
 
-- (a) the day the approval of the standards came into force:
-- (b) the day the approval of the most recent amendment of the standards came into force:
+- (a) the day the approved standards came into force:
+- (b) the day the most recent approved amendment of the standards came into force:
 - (c) the day the most recent consultation on the standards under this section was begun.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(2)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 24(2)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM120557"></a>
 
@@ -1003,6 +1088,24 @@ The Director-General may revoke a cessation order or a closing order if satisfie
 - (c) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
 (2) While there are in force service standards for providing health care services of any kind that state minimum levels of staffing in premises in which services of that kind are being provided, regulations under subsection (1)(a) do not apply in respect of services of that kind.
+
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 53(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Offences
 
@@ -1656,29 +1759,31 @@ Conditions (if any) subject to which warrant issued:
 
 ###### Old People's Homes Regulations 1987, Amendment No 1 (SR 1993/159)
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Health and Disability Services (Safety) Act 2001 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Health and Disability Services (Safety) Act 2001 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
