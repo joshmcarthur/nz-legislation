@@ -9,17 +9,17 @@ assent: "1953-11-25"
 
 # Court Martial Appeals Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/100-courts-martial-appeals-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/100-courts-martial-appeals-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/100-courts-martial-appeals-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/100/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/100-courts-martial-appeals-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/100-courts-martial-appeals-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/100-courts-martial-appeals-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/100/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 26 November 1953
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the New Zealand Defence Force.
 
@@ -41,14 +41,27 @@ An Act to establish a Court Martial Appeal Court and to provide for appeals ther
 
 (2) This Act shall come into force on a day to be appointed for the commencement thereof by the Governor-General by Order in Council.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (3) *\[Repealed\]*
 
 Courts-Martial (Appeals) Act 1951 s 25 (UK)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 1(2): Court Martial Appeals Act 1953 brought into force, on 1 March 1955, by the Courts Martial Appeals Act Commencement Order 1955 (SR 1955/41).
 - Section 1(1): amended, on 1 July 2009, by [section 4(3)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001807) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 1(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 1(3): repealed, on 27 May 1988, by section 22 of the Armed Forces Discipline Amendment Act 1988 (1988 No 89).
 
 </details>
@@ -1091,11 +1104,24 @@ Courts-Martial (Appeals) Act 1951 s 19 (UK)
 
 (2) Rules of court made for the purposes of any provision of this Act may make different provision in relation to different classes of cases and may provide for any incidental or supplementary matters for which it appears to be necessary or expedient for the purposes of that provision to provide.
 
+(3) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 Courts-Martial (Appeals) Act 1951 s 22 (UK)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 26(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 26(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1103,7 +1129,7 @@ Courts-Martial (Appeals) Act 1951 s 22 (UK)
 
 #### 26A Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations, not inconsistent with this Act, for all or any of the following purposes:
+(1) The Governor-General may from time to time, by Order in Council, make regulations, not inconsistent with this Act, for all or any of the following purposes:
 
 - (a) providing for the payment of such fees, allowances, and expenses as may be fixed or determined by or in accordance with the regulations to the following persons (other than members of the regular forces):
   - (i) *\[Repealed\]*
@@ -1112,13 +1138,26 @@ The Governor-General may from time to time, by Order in Council, make regulation
   - (iv) a person appointed by the court under [section 11(1)(f)](#DLM283273) to be an assessor:
 - (b) prescribing the fees, allowances, and expenses payable to witnesses, and other expenses referred to in subsection (2) of [section 16](#DLM283282).
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 26A: inserted, on 28 July 1997, by [section 7](../1997/39-courts-martial-appeals-amendment-act-1997.md#DLM409994) of the Courts Martial Appeals Amendment Act 1997 (1997 No 39).
-- Section 26A(a)(i): repealed, on 1 July 2009, by [section 33(1)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001864) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
-- Section 26A(a)(ii): substituted, on 1 July 2009, by [section 33(2)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001864) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
-- Section 26A(a)(iii): added, on 1 July 2009, by [section 33(2)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001864) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
-- Section 26A(a)(iv): added, on 1 July 2009, by [section 33(2)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001864) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 26A(1)(a)(i): repealed, on 1 July 2009, by [section 33(1)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001864) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 26A(1)(a)(ii): substituted, on 1 July 2009, by [section 33(2)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001864) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 26A(1)(a)(iii): added, on 1 July 2009, by [section 33(2)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001864) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 26A(1)(a)(iv): added, on 1 July 2009, by [section 33(2)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001864) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 26A(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1126,9 +1165,15 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 27 Saving for prerogative of mercy
 
-Nothing in this Act shall affect Her Majesty’s Royal prerogative of mercy.
+Nothing in this Act shall affect His Majesty's Royal prerogative of mercy.
 
 Courts-Martial (Appeals) Act 1951 s 27 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 27: editorial change made by the PCO, on 31 October 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="LMS147981"></a>
 
@@ -1162,25 +1207,29 @@ In this Part,—
 
 The amendments made by [sections 34](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398618) and [35](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398619) of the amendment Act do not apply in relation to a proceeding described in [clause 4](../1971/53-armed-forces-discipline-act-1971.md#LMS147810) of Schedule 1AA of the Armed Forces Discipline Act 1971.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Court Martial Appeals Act 1953 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Court Martial Appeals Act 1953 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
-Military Justice Legislation Amendment Act 2018 (2018 No 36) : [Part 3](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398612)
+Military Justice Legislation Amendment Act 2018 (2018 No 36): [Part 3](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398612)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
