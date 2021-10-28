@@ -9,17 +9,17 @@ assent: "1948-10-28"
 
 # Tokelau Act 1948
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/24-tokelau-islands-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/24-tokelau-islands-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/24-tokelau-islands-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/24/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/24-tokelau-islands-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/24-tokelau-islands-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/24-tokelau-islands-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/24/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 28 October 2021
 
 **Assent:** 29 October 1948
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Foreign Affairs and Trade.
 
@@ -290,6 +290,18 @@ is disallowed under [section 3F](#DLM248021), the disallowance of the rule or pr
 - (a) impose, or empower any specified authority or person to impose tolls, rates, dues, fees, fines, taxes, and other charges:
 - (b) provide for the making and issuing of commemorative coins to be a legal tender only in Tokelau.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 4 heading: amended, on 9 December 1976, by [section 3(1)(c)](../1976/122-tokelau-amendment-act-1976.md#DLM439964) of the Tokelau Amendment Act 1976 (1976 No 122).
@@ -297,6 +309,7 @@ is disallowed under [section 3F](#DLM248021), the disallowance of the rule or pr
 - Section 4(2): amended, on 1 August 1996, by [section 4(2)](../1996/31-tokelau-amendment-act-1996.md#DLM386845) of the Tokelau Amendment Act 1996 (1996 No 31).
 - Section 4(2): amended, on 9 December 1976, by [section 3(1)(c)](../1976/122-tokelau-amendment-act-1976.md#DLM439964) of the Tokelau Amendment Act 1976 (1976 No 122).
 - Section 4(3): replaced, on 1 August 1986, by [section 20(1)](../1986/31-tokelau-amendment-act-1986.md#DLM93147) of the Tokelau Amendment Act 1986 (1986 No 31).
+- Section 4(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -501,6 +514,8 @@ The Minister of Foreign Affairs and Trade shall be charged with the administrati
 
 2 October 1963
 
+<a id="LMS168897"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Tokelau Amendment Act 1963](../1963/15-tokelau-islands-amendment-act-1963.md#DLM348202), and shall be read together with and deemed part of the Tokelau Act 1948.
@@ -511,6 +526,8 @@ This Act may be cited as the [Tokelau Amendment Act 1963](../1963/15-tokelau-isl
 - Section 1: amended, on 9 December 1976, by [section 2(2)(a)](../1976/122-tokelau-amendment-act-1976.md#DLM439962) of the Tokelau Amendment Act 1976 (1976 No 122).
 
 </details>
+
+<a id="LMS168898"></a>
 
 #### 2 Vesting of portion of the islet of Fenuafala in the native inhabitants of Fakaofo
 
@@ -534,6 +551,8 @@ Notwithstanding anything in any other enactment, the whole of the said land excl
 
 see section 1
 
+<a id="LMS168899"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Tokelau (Territorial Sea and Exclusive Economic Zone) Act 1977](../1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM20058), and shall be read together with and deemed part of the Tokelau Act 1948.
@@ -550,6 +569,8 @@ see section 1
 - Section 1(2): this Act brought into force, on 1 April 1980, by the [Tokelau (Territorial Sea and Exclusive Economic Zone) Act Commencement Order 1980](../../../secondary-legislation/pco-drafted/1980/64-tokelau-territorial-sea-and-exclusive-economic-zone-act-commencement-order-1980.md#DLM69231) (SR 1980/64).
 
 </details>
+
+<a id="LMS168900"></a>
 
 #### 2 Interpretation
 
@@ -600,11 +621,15 @@ In this Act, unless the context otherwise requires,—
 
 ### The territorial sea of Tokelau
 
+<a id="LMS168902"></a>
+
 #### 3 The territorial sea
 
 The territorial sea of Tokelau comprises those areas of the sea having, as their inner limits, the baseline described in section 5 and, as their outer limits, a line measured seaward from that baseline, every point of which is distant 12 nautical miles from the nearest point of that baseline.
 
 1976 No 140 ss 4, 7
+
+<a id="LMS168903"></a>
 
 #### 4 Internal waters
 
@@ -612,11 +637,15 @@ The internal waters of Tokelau include any areas of the sea that are on the land
 
 1976 No 140 s 3
 
+<a id="LMS168904"></a>
+
 #### 5 Baseline of territorial sea
 
 The baseline from which the breadth of the territorial sea is measured shall be the low-water line along the seaward edge of the reef, except that where there is a break or passage through or over the reef, the baseline shall be a straight line joining the entrance points of that break or passage.
 
 1976 No 140 s 5
+
+<a id="LMS168905"></a>
 
 #### 6 Prohibition of foreign fishing in territorial sea
 
@@ -636,6 +665,8 @@ The baseline from which the breadth of the territorial sea is measured shall be 
 
 ### The exclusive economic zone of Tokelau
 
+<a id="LMS168907"></a>
+
 #### 7 The exclusive economic zone
 
 (1) The exclusive economic zone of Tokelau comprises those areas of the sea, seabed, and subsoil that are beyond and adjacent to the territorial sea, having as their outer limits a line measured seaward from the baseline described in section 5, every point of which line is distant 200 nautical miles from the nearest point of the baseline.
@@ -648,6 +679,8 @@ The baseline from which the breadth of the territorial sea is measured shall be 
 that part of the median line shall be an outer limit of the zone.
 
 (3) For the purposes of implementing any international agreement, or the arbitral award of any international body, or the judgment of any international court, or for any other purpose in accordance with international law, the Governor-General may from time to time, by Order in Council, declare that the exclusive economic zone shall not extend to any specified area of the sea, seabed, or subsoil, that would otherwise be included within the zone by virtue of this section.
+
+<a id="LMS168908"></a>
 
 #### 8 Control of foreign fishing in zone
 
@@ -686,17 +719,23 @@ that part of the median line shall be an outer limit of the zone.
 
 </details>
 
+<a id="LMS168909"></a>
+
 #### 9 Offences in zone deemed to have been committed in Tokelau
 
 Any offence against this Act, or against any regulations made under this Act, that is committed within the exclusive economic zone shall be deemed to have been committed in Tokelau.
 
 ### General provisions
 
+<a id="LMS168911"></a>
+
 #### 10 Foreshore, bed, and subsoil vested in Crown
 
 The foreshore of Tokelau, and the seabed and subsoil of the submarine areas of its internal waters, territorial sea, and exclusive economic zone, shall be deemed to be and always to have been vested in the Crown.
 
 1976 No 140 s 6
+
+<a id="LMS168912"></a>
 
 #### 11 General regulations
 
@@ -719,6 +758,8 @@ Where no other provision is for the time being made by any other enactment for a
 
 </details>
 
+<a id="LMS168913"></a>
+
 #### 12 General provisions as to enforcement
 
 (1) Any constable or authorised officer may at any time (with or without a warrant) stop, board, inspect, and search any foreign fishing craft within the internal waters, territorial sea, or exclusive economic zone of Tokelau, and any equipment on board or used by the craft, and any fish on board the craft.
@@ -737,9 +778,13 @@ to be dealt with in accordance with law.
 
 1976 No 140 s 8(5)
 
+<a id="LMS168914"></a>
+
 #### 13 Onus of proof in respect of offences
 
 In any criminal proceedings under this Act, where a defendant is charged with having committed an offence against any provision in regulations made under this Act under which a licence is required for the doing of any act, the onus shall be on the defendant to prove that, at the time to which the charge relates, the requisite licence was duly held.
+
+<a id="LMS168915"></a>
 
 #### 14 Repeal
 
@@ -753,17 +798,25 @@ The Tokelau (Territorial Sea and Fishing Zone) Act 1976 is hereby repealed.
 
 see section 1(2)
 
+<a id="LMS168916"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Tokelau Amendment Act 1986](../1986/31-tokelau-amendment-act-1986.md#DLM93112), and shall be read together with and deemed part of the Tokelau Act 1948 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on 1 August 1986.
 
+<a id="LMS168927"></a>
+
 ## Part 1 Civil and criminal jurisdiction
+
+<a id="LMS168917"></a>
 
 #### 2 Interpretation
 
 In this Part, unless the context otherwise requires, **Commissioner** means the Commissioner for Atafu or for Fakaofo or for Nukunonu appointed under section 5.
+
+<a id="LMS168918"></a>
 
 #### 3 High Court of New Zealand to be a court of law for Tokelau
 
@@ -779,11 +832,15 @@ In this Part, unless the context otherwise requires, **Commissioner** means the 
 
 </details>
 
+<a id="LMS168919"></a>
+
 #### 4 Appeals to Court of Appeal of New Zealand
 
 (1) An appeal shall lie to the Court of Appeal of New Zealand from any judgment, decree, or order of the High Court of New Zealand exercising the jurisdiction conferred on it by section 3 in the same manner as from any judgment, decree, or order of the High Court exercising its jurisdiction in respect of New Zealand.
 
 (2) The decision of the Court of Appeal on any appeal under this section shall be final.
+
+<a id="LMS168920"></a>
 
 #### 5 Appointment of Commissioners
 
@@ -810,11 +867,15 @@ In this Part, unless the context otherwise requires, **Commissioner** means the 
 
 </details>
 
+<a id="LMS168921"></a>
+
 #### 6 Incapacity or absence of Commissioner
 
 (1) If at any time a Commissioner is incapable by reason of sickness or otherwise of performing the office of Commissioner or is absent from the island for which that person is Commissioner, or where there is a vacancy in the office of Commissioner, any person performing in that island the functions of a Faipule may, without further authority or appointment, exercise any function, duty, or power of the Commissioner during that incapacity, absence, or vacancy.
 
 (2) The fact that any person performing the functions of a Faipule exercises any function, duty, or power of a Commissioner shall be conclusive evidence of that person's authority to do so.
+
+<a id="LMS168922"></a>
 
 #### 7 Jurisdiction of Commissioners
 
@@ -863,11 +924,15 @@ the opportunity to be heard and to tender evidence on any matter raised in that 
 
 </details>
 
+<a id="LMS168923"></a>
+
 #### 8 Extension of jurisdiction of Commissioners by agreement between the parties
 
 If, but for the amount or value of the subject matter claimed or in issue, a Commissioner would have jurisdiction under section 7(1)(a) or (b), and the parties, by memorandum signed by them or by their respective agents, agree that a Commissioner shall have jurisdiction to hear and determine the proceedings, that Commissioner shall, notwithstanding anything in any enactment, have jurisdiction to hear and determine the proceedings.
 
 1947 No 16 s 37
+
+<a id="LMS168924"></a>
 
 #### 9 Abandonment of part of claim to give Commissioner jurisdiction
 
@@ -876,6 +941,8 @@ If, but for the amount or value of the subject matter claimed or in issue, a Com
 (2) Where any action, in which the plaintiff has abandoned part of the plaintiff's claim under this section, is heard by a Commissioner, the plaintiff shall not recover an amount exceeding $1,000 together with costs thereon, and the judgment of the Commissioner in the action shall be in full discharge of all demands in respect of the cause of action, and judgment shall be entered accordingly.
 
 1947 No 16 s 36
+
+<a id="LMS168925"></a>
 
 #### 10 Appeal from Commissioners
 
@@ -888,6 +955,8 @@ If, but for the amount or value of the subject matter claimed or in issue, a Com
 
 (3) No appeal shall lie pursuant to subsection (1) in respect of any judgment of a Commissioner in any proceedings for any offence punishable by imprisonment for not more than 3 months or any offence punishable only by a fine of not more than $150, but any party to any such proceedings may appeal from the judgment of the Commissioner to such body, and in accordance with such procedures, as are prescribed by regulations made under the principal Act.
 
+<a id="LMS168926"></a>
+
 #### 11 Validation of things done under Part 1 of Tokelau Amendment Act 1970
 
 Nothing done before the passing of this Act by any Judge of the High Court of Niue in the purported exercise of the jurisdiction purportedly conferred by Part 1 of the Tokelau Amendment Act 1970, and nothing done by any person pursuant to or in reliance on anything so done, shall be held to be a nullity or otherwise invalid merely because, at the time it was done, that Judge had no jurisdiction under that Part of that Act because it was not then in force in Niue.
@@ -896,61 +965,36 @@ Nothing done before the passing of this Act by any Judge of the High Court of Ni
 
 ### 1 General
 
-This is a reprint of the Tokelau Act 1948. The reprint incorporates all the amendments to the Act as at 20 September 2007, as specified in the list of amendments at the end of these notes.
+This is a consolidation of the Tokelau Act 1948 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+### 3 Editorial and format changes
 
-### 3 How reprints are prepared
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+### 4 Amendments incorporated in this consolidation
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [Tokelau Amendment Act 2007](../2007/84-tokelau-amendment-act-2007.md#DLM968575) (2007 No 84)
 
-Tokelau Amendment Act 2003 (2003 No 99)
+[Tokelau Amendment Act 2003](../2003/99-tokelau-amendment-act-2003.md#DLM218833) (2003 No 99)
 
-Tokelau Amendment Act 1996 (1996 No 31)
+[Tokelau Amendment Act 1996](../1996/31-tokelau-amendment-act-1996.md#DLM386831) (1996 No 31)
 
 Foreign Affairs Amendment Act 1993 (1993 No 48): [section 6(1)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302525)
 
-Tokelau Amendment Act 1986 (1986 No 31)
+[Tokelau Amendment Act 1986](../1986/31-tokelau-amendment-act-1986.md#DLM93112) (1986 No 31)
 
-Tokelau Amendment Act 1976 (1976 No 122)
+[Tokelau Amendment Act 1976](../1976/122-tokelau-amendment-act-1976.md#DLM439956) (1976 No 122)
 
 Tokelau Amendment Act 1971 (1971 No 142)
 
 Tokelau Amendment Act 1970 (1970 No 41)
 
-Tokelau Amendment Act 1969 (1969 No 3)
+[Tokelau Amendment Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/3-tokelau-islands-amendment-act-1969.md) (1969 No 3)
