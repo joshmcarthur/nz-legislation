@@ -9,17 +9,17 @@ assent: "1977-12-23"
 
 # Reserves Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 23 December 1977
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Conservation.
 
@@ -386,16 +386,52 @@ that has been commenced but not completed before the commencement of this Act, s
 - (a) declare that land specified in the order is or is not a nature reserve or a scientific reserve; or
 - (b) declare that a reserve must be held for the purpose of a nature reserve or a scientific reserve, according to the terms of the order.
 
-(3) Where in any notice issued in the *Gazette* under this Act or under any Act repealed by this Act there has been made any error of description (whether with respect to the boundaries or area of the land to which the notice relates or with respect to classification or nomenclature, or otherwise howsoever), the Minister may revoke the notice, and may thereafter issue in its place a fresh notice with amended particulars and descriptions, or may by notice amend the original notice.
+(2C) An order under subsection (2B) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Errors of description**
+
+(2D) Subsection (3) applies to notices that are—
+
+- (a) issued in the *Gazette* under this Act or any Act repealed by this Act; or
+- (b) made under this Act and published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
+
+(3) If there is an error of description in a notice (whether with respect to the boundaries or area of the land to which the notice relates or with respect to classification or nomenclature, or otherwise howsoever), the Minister may revoke the notice, and may thereafter issue in its place a fresh notice with amended particulars and descriptions, or may by notice amend the original notice.
+
+(3A) A notice under subsection (3) that revokes, replaces, or amends secondary legislation is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (4) Every notice of revocation or amendment issued under subsection (3) shall, according to its tenor, take effect as from the date on which the original notice was intended to take effect or as from such other date as may be therein specified in that behalf.
 
 1953 No 69 s 14
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (2B)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (3)** |  |  |
+| **Publication** | The secondary legislation must be published in the same way as the secondary legislation it amends or replaces | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives if the Minister was required to present the notice it amends or replaces | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 6(2A): inserted, on 24 May 2013, by [section 5](../2013/17-reserves-amendment-act-2013.md#DLM5138108) of the Reserves Amendment Act 2013 (2013 No 17).
 - Section 6(2B): inserted, on 24 May 2013, by [section 5](../2013/17-reserves-amendment-act-2013.md#DLM5138108) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 6(2C): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6(2D) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6(2D): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6(3A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -589,6 +625,18 @@ provided also that, notwithstanding anything in subsection (2) of [section 23](.
 
 in order to provide for the application of management policies to protect the values of national or international significance and for the co-ordination of management with other national reserves.
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 13: replaced, on 1 January 1980, by section 3(1) of the Reserves Amendment Act 1979 (1979 No 63).
@@ -596,6 +644,7 @@ in order to provide for the application of management policies to protect the va
 - Section 13(2): amended, on 13 January 1981, by section 2 of the Reserves Amendment Act (No 2) 1980 (1980 No 139).
 - Section 13(4): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 13(5)(a): amended, on 13 January 1981, by section 2 of the Reserves Amendment Act (No 2) 1980 (1980 No 139).
+- Section 13(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -905,9 +954,22 @@ provided that the Minister shall not change the name of a reserve that is contro
 
 (5) When classified under this section, each reserve must be held and administered for the purpose or purposes for which it is classified and for no other purpose.
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 16A: inserted, on 24 May 2013, by [section 7](../2013/17-reserves-amendment-act-2013.md#DLM5138110) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 16A(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1167,7 +1229,19 @@ provided that the Minister may, after considering such evidence as may be submit
 - (a) nature reserve to scientific reserve or scenic reserve:
 - (b) scientific reserve to nature reserve or scenic reserve.
 
+(12) An order under subsection (9) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1953 No 69 s 18(1)–(5); 1965 No 108 s 2(1)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -1183,6 +1257,7 @@ provided that the Minister may, after considering such evidence as may be submit
 - Section 24(9): inserted, on 24 May 2013, by [section 8(2)](../2013/17-reserves-amendment-act-2013.md#DLM5138112) of the Reserves Amendment Act 2013 (2013 No 17).
 - Section 24(10): inserted, on 24 May 2013, by [section 8(2)](../2013/17-reserves-amendment-act-2013.md#DLM5138112) of the Reserves Amendment Act 2013 (2013 No 17).
 - Section 24(11): inserted, on 24 May 2013, by [section 8(2)](../2013/17-reserves-amendment-act-2013.md#DLM5138112) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 24(12): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1731,13 +1806,33 @@ The administering body may, with the prior approval of the Minister, erect, or a
 
 #### 46 Grant of rights to Maori
 
-(1) The Minister may from time to time, by notice in the *Gazette*, grant to Maori the right to take or kill birds within any scenic reserve which immediately before the reservation or taking thereof was Maori land, provided the taking and killing of the birds would not be in contravention of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act.
+(1) The Minister may from time to time, by notice, grant to Maori the right to take or kill birds within any scenic reserve which immediately before the reservation or taking thereof was Maori land, provided the taking and killing of the birds would not be in contravention of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act.
 
-(2) Where any scenic or historic reserve includes any ancestral burial grounds of Maori, the Minister may, by notice in the *Gazette*, grant the right to bury or inter the remains of deceased Maori in a place to be specified therein.
+(2) Where any scenic or historic reserve includes any ancestral burial grounds of Maori, the Minister may, by notice, grant the right to bury or inter the remains of deceased Maori in a place to be specified therein.
 
 (3) Any rights so granted may at any time in like manner be withdrawn or varied by the Minister.
 
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1953 No 69 s 60
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 46(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 46(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 46(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM444695"></a>
 
@@ -1776,12 +1871,25 @@ the Minister may authorise it.
 
 (7) Nothing in subsection (4) prevents the doing of anything necessary for any person's protection or because of some emergency involving any person's property.
 
+(8) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 47: replaced, on 25 November 1994, by section 3 of the Reserves Amendment Act 1994 (1994 No 110).
 - Section 47(1): replaced, on 24 May 2013, by [section 9(1)](../2013/17-reserves-amendment-act-2013.md#DLM5138113) of the Reserves Amendment Act 2013 (2013 No 17).
 - Section 47(2)(a): amended, on 24 May 2013, by [section 9(2)](../2013/17-reserves-amendment-act-2013.md#DLM5138113) of the Reserves Amendment Act 2013 (2013 No 17).
 - Section 47(2)(a)(ii): amended, on 24 May 2013, by [section 9(3)](../2013/17-reserves-amendment-act-2013.md#DLM5138113) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 47(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2169,11 +2277,28 @@ the prior consent of the Minister shall not be required before the administering
 
 (10) The powers conferred on administering bodies by paragraph (a) of subsection (9) shall not be exercised without the consent of the Minister, which shall not be given unless the Minister is satisfied that the residences, buildings, or structures are necessary for the purposes specified in that paragraph, and cannot readily be provided outside and in close proximity to the reserve.
 
+(11) A notice under subsection (2) that is made by the Minister is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(12) A notice under subsection (2) that is made by an administering body is secondary legislation for the purposes of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), but section 161A of the Local Government Act 2002 applies as if the notice were made by a local authority.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (11)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| For requirements for secondary legislation referred to in subsection (12), see section 161A of the Local Government Act 2002 |  |  |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 57: replaced, on 27 December 1983, by section 6(1) of the Reserves Amendment Act 1983 (1983 No 43).
 - Section 57(5): amended, on 1 October 2002, by [section 5(3)](../2001/34-fishing-industry-board-repeal-act-2001.md#DLM92784) of the Fishing Industry Board Repeal Act 2001 (2001 No 34).
 - Section 57(8): amended, on 10 April 1990, by [section 100](../1990/31-conservation-law-reform-act-1990.md#DLM209165) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 57(11): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 57(12): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2419,9 +2544,17 @@ provided that no such contract shall be valid unless—
 
 (2) All bylaws made under subsection (1) shall be notified once by advertisement as to the nature thereof in 1 or more newspapers circulating in the locality in which the reserve is situate, and by being posted on some conspicuous place on the reserve so that they may be easily read.
 
+(2A) Bylaws made under this section are secondary legislation for the purposes of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), but section 161A of the Local Government Act 2002 applies as if they were made by a local authority.
+
 (3) In this section and in [sections 66 to 70](#DLM444780) the expression **recreation reserve set apart for racecourse purposes** includes a reserve which immediately before the commencement of this Act was a reserve set apart for racecourse purposes.
 
 1953 No 69 s 35
+
+<details><summary>Amendment history</summary>
+
+- Section 65(2A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM444780"></a>
 
@@ -3840,15 +3973,42 @@ A person who commits an infringement offence is liable on conviction to—
 
 (2A) For the avoidance of doubt it is hereby declared that the power to make bylaws conferred on administering bodies by this section is in addition to and not in substitution for any power to make bylaws relating to the reserve under any other Act.
 
-(3) The Minister may from time to time, by notice in the *Gazette*, make bylaws with respect to any reserve that is not under the administration and control of an administering body, and those bylaws may provide for all or any of the matters specified in subsection (1) with such variations of or additions as the Minister considers necessary for the proper administration and control of the reserve.
+(3) The Minister may from time to time, by notice, make bylaws with respect to any reserve that is not under the administration and control of an administering body, and those bylaws may provide for all or any of the matters specified in subsection (1) with such variations of or additions as the Minister considers necessary for the proper administration and control of the reserve.
+
+(4) Bylaws under subsection (3) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(5) *See* [section 108(3)](#DLM445032) for the status under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) of bylaws made under subsection (2).
 
 1953 No 69 s 53
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section that is drafted by the PCO under an agreement with the Agency** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 67(d)(iii)](../2019/58-legislation-act-2019.md#DLM7298346), [73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cls 14](../2019/58-legislation-act-2019.md#LMS208655), [23](../2019/58-legislation-act-2019.md#LMS8841) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for all other secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 106(1)(c): replaced, on 10 April 1990, by [section 104](../1990/31-conservation-law-reform-act-1990.md#DLM209170) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 106(1)(f): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 106(2A): inserted, on 27 December 1983, by section 13 of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 106(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 106(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 106(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3871,11 +4031,14 @@ Where under this Act power to make bylaws is conferred on any administering body
 
 (2) Approval of any bylaw by the Minister shall be conclusive evidence that it has been duly made under this Act.
 
+(3) Bylaws approved under this section are secondary legislation for the purposes of the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), but section 161A of the Local Government Act 2002 applies as if they were made by a local authority.
+
 1953 No 69 s 94
 
 <details><summary>Amendment history</summary>
 
 - Section 108(1): amended, on 27 December 1983, by section 14 of the Reserves Amendment Act 1983 (1983 No 43).
+- Section 108(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3895,11 +4058,24 @@ provided also that in the case of a scenic reserve this subsection shall be read
 
 (3) No coal mining right under the Coal Mines Act 1925 may be granted over any reserve for soil conservation or river control or other like purposes except with the prior consent in writing of the Minister for the Environment.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1953 No 69 s 96; 1971 No 25 s 245
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 109(3): amended, on 1 April 1988, pursuant to [section 52(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131677) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 109(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4083,7 +4259,7 @@ expressions defined in the [Land Transport Act 1998](../1998/110-land-transport-
 
 (7) Any instrument that relates to the land in any such record of title and is duly executed by a person having the proper authority may be registered in accordance with the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), and the Registrar-General of Land must note the interest on the record of title.
 
-(8) A copy of any resolution gazetted under [section 14](#DLM444482) or of any notice by the Minister under this Act and published in the *Gazette* may be forwarded to the Registrar-General of Land or the Registrar of Deeds, as the case may require, who shall thereupon, without payment of any fee, record the copy of the resolution or notice and register it against the appropriate title (if any).
+(8) A copy of any resolution gazetted under [section 14](#DLM444482) or of any notice by the Minister under this Act and published in the *Gazette* or under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) may be forwarded to the Registrar-General of Land or the Registrar of Deeds, as the case may require, who shall thereupon, without payment of any fee, record the copy of the resolution or notice and register it against the appropriate title (if any).
 
 (9) Where upon the revocation of the reservation of any reserve or part of any reserve the land comprised therein or, as the case may be, part of that land becomes Crown land, any record of title or other instrument of title in respect of the land shall, on application by the Commissioner to the Registrar-General of Land or the Registrar of Deeds, as the case may require, be cancelled or, as the case may be, cancelled in so far as it relates to that part of the land.
 
@@ -4099,6 +4275,7 @@ expressions defined in the [Land Transport Act 1998](../1998/110-land-transport-
 - Section 116(5): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 116(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 116(7): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 116(8): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 116(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 116(9): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
@@ -4143,12 +4320,15 @@ All actions and proceedings by or on behalf of the Crown in connection with any 
 
 (3) Every notice by the Minister under this Act shall come into force on the day of the date thereof or on such later date as may be specified in the notice.
 
+(4) However, if the notice is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), [section 26](../2019/58-legislation-act-2019.md#DLM7298273) of that Act applies instead of subsection (3).
+
 1953 No 69 s 103
 
 <details><summary>Amendment history</summary>
 
 - Section 119(1): replaced, on 1 January 1980, by section 27 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 119(2): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 119(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4263,10 +4443,23 @@ Where under any provision of this Act the consent or approval of the Minister is
 
 (2) Without limiting the general authority to make regulations conferred by subsection (1), regulations may be made under that subsection providing for the expulsion from reserves of persons acting thereon in contravention of any Act relating to betting or gaming.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 123(1)(b): amended, on 25 October 2013, by [section 17(a)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469516) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 123(1)(b): amended, on 25 October 2013, by [section 17(b)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469516) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 123(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4274,7 +4467,7 @@ Where under any provision of this Act the consent or approval of the Minister is
 
 #### 123A Regulations relating to infringement offences
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
 
 - (a) prescribing infringement offences for the contravention of regulations or bylaws made under this Act:
 - (b) prescribing penalties for infringement offences, which,—
@@ -4282,9 +4475,22 @@ The Governor-General may, by Order in Council made on the recommendation of the 
   - (ii) in the case of maximum fines, must not be more than twice the amount of the infringement fee for the offence:
 - (c) prescribing information to be included in infringement notices and reminder notices.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 123A: inserted, on 21 December 2018, by [section 42](../2018/61-conservation-infringement-system-act-2018.md#DLM7116302) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 123A(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4611,21 +4817,25 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 | Rotokino Wildlife Management Reserve | Category B |  |
 | Paynes Gully Extension Wildlife Management Reserve | Category B |  |
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Reserves Act 1977 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Reserves Act 1977 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
