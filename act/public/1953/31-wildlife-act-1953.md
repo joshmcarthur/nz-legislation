@@ -9,17 +9,17 @@ assent: "1953-10-30"
 
 # Wildlife Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 31 October 1953
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Conservation.
 
@@ -170,7 +170,7 @@ and **licensee** has a corresponding meaning
 
 **New Zealand Game Bird Habitat Trust Board** or **Board** means the New Zealand Game Bird Habitat Trust Board established by [section 44B](#DLM277841)
 
-**notification** means a notice published in the *Gazette*
+**notification** means a notice under this Act that is secondary legislation
 
 **occupier** means,—
 
@@ -206,11 +206,23 @@ and **permit holder** has a corresponding meaning
 
 **wildlife sanctuary** or **sanctuary** means a wildlife sanctuary declared under [section 9](#DLM277212); and includes any reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) classified as a Government purpose reserve for a wildlife sanctuary.
 
-(1A) The Minister, after having regard to any relevant international standards and any relevant standards applying within New Zealand, may from time to time, by notice in the *Gazette*, declare any species of marine wildlife to be a threatened species for the purposes of this Act.
+(1A) The Minister, after having regard to any relevant international standards and any relevant standards applying within New Zealand, may from time to time, by notice, declare any species of marine wildlife to be a threatened species for the purposes of this Act.
+
+(2) A declaration under subsection (1A) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (2) *\[Repealed\]*
 
 1921–22 No 57 s 2
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -250,6 +262,7 @@ and **permit holder** has a corresponding meaning
 - Section 2(1) **New Zealand Fish and Game Council**: inserted, on 17 May 1993, by section 2(2) of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 2(1) **New Zealand fisheries waters**: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) **New Zealand Game Bird Habitat Trust Board** or **Board**: inserted, on 17 May 1993, by section 2(2) of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 2(1) **notification**: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **open season**: replaced, on 13 March 1996, by [section 2(2)](../1996/2-wildlife-amendment-act-1996.md#DLM373345) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) **permit**: inserted, on 1 July 1996, by [section 2(1)](../1996/2-wildlife-amendment-act-1996.md#DLM373345) of the Wildlife Amendment Act 1996 (1996 No 2).
 - Section 2(1) **population management plan**: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
@@ -263,6 +276,8 @@ and **permit holder** has a corresponding meaning
 - Section 2(1) **wildlife refuge**: replaced, on 19 September 1980, by section 2(4) of the Wildlife Amendment Act 1980 (1980 No 17).
 - Section 2(1) **wildlife sanctuary** or **sanctuary**: replaced, on 19 September 1980, by section 2(4) of the Wildlife Amendment Act 1980 (1980 No 17).
 - Section 2(1A): inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+- Section 2(1A): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(2): repealed, on 17 November 1964, by section 2(2)(a) of the Wildlife Amendment Act 1964 (1964 No 63).
 
 </details>
@@ -341,7 +356,7 @@ provided that nothing in this subsection shall authorise the hunting or killing 
 
 #### 6 Certain wildlife may be hunted subject to conditions imposed by the Minister
 
-(1) The Minister may from time to time in his discretion, by notification, declare that any wildlife for the time being specified in [Schedule 3](#DLM278564) may be hunted or killed or had in possession subject to such conditions as he prescribes, and any such wildlife may be hunted or killed or had in possession accordingly.
+(1) The Minister may from time to time in his discretion, by notice, declare that any wildlife for the time being specified in [Schedule 3](#DLM278564) may be hunted or killed or had in possession subject to such conditions as he prescribes, and any such wildlife may be hunted or killed or had in possession accordingly.
 
 (2) Without limiting the general power to prescribe conditions conferred by subsection (1), the Minister may prescribe under that subsection any of the following conditions:
 
@@ -351,11 +366,36 @@ provided that nothing in this subsection shall authorise the hunting or killing 
 - (d) prescribing the times of day or the periods of the year during which any such wildlife may be hunted or killed or had in possession:
 - (e) prescribing the methods by which any such wildlife may be hunted or killed, or prohibiting the use of any specified method.
 
-(3) Every person who hunts, kills, or has in his or her possession any wildlife to which any notification under subsection (1) refers, otherwise than in accordance with any conditions prescribed by the Minister under this section, commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(3)](#DLM278189).
+(3) Every person who hunts, kills, or has in his or her possession any wildlife to which any notice under subsection (1) refers, otherwise than in accordance with any conditions prescribed by the Minister under this section, commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(3)](#DLM278189).
+
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for the [Wildlife (Chatham Islands) Notice 2015](../../../secondary-legislation/pco-drafted/2015/179-wildlife-chatham-islands-notice-2015.md#DLM6511847) and amendments to it** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [ss 67(d)(iii)](../2019/58-legislation-act-2019.md#DLM7298346), [69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353), Sch 1 [cl 23](../2019/58-legislation-act-2019.md#LMS8841) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for all other secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 6(3): replaced, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 6(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 6(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -365,15 +405,29 @@ provided that nothing in this subsection shall authorise the hunting or killing 
 
 (1) The wildlife for the time being specified in [Schedule 4](#DLM278567) is hereby declared to be unprotected throughout New Zealand, except where that schedule otherwise provides:
 
-provided that, where the Minister considers that hunting by other persons is likely to interfere with studies and investigations of or campaigns against the wildlife specified in that schedule carried out by the Department, he may from time to time in his discretion, by notification, declare that any wildlife for the time being specified in that schedule may not be hunted or killed or had in possession in such area and during such period as are specified in the notification.
+provided that, where the Minister considers that hunting by other persons is likely to interfere with studies and investigations of or campaigns against the wildlife specified in that schedule carried out by the Department, he may from time to time in his discretion, by notice, declare that any wildlife for the time being specified in that schedule may not be hunted or killed or had in possession in such area and during such period as are specified in the notification.
 
 (2) Every person who in any area and during any period specified in any notification under subsection (1) hunts, kills, or has in his or her possession any wildlife to which the notification refers, commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(3)](#DLM278189).
 
 (3) The wildlife for the time being specified in [Schedule 5](#DLM278571) is hereby declared to be unprotected throughout New Zealand, except where that schedule otherwise provides.
 
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 7(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 7(2): replaced, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 7(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -388,6 +442,18 @@ provided that, where the Minister considers that hunting by other persons is lik
 - (a) amend [Schedule 6](#DLM278592) by including a reference to any other species of animal, or by omitting the reference to any species of animal for the time being included therein:
 - (b) amend any other schedule of this Act by omitting the reference to any species of animal included in [Schedule 6](#DLM278592) under paragraph (a), or by including the reference to any species of animal excluded from Schedule 6 under that paragraph.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 7A: inserted (with effect on 1 April 1956), on 10 May 1956, by section 2(1) of the Wildlife Amendment Act 1956 (1956 No 5).
@@ -395,6 +461,7 @@ provided that, where the Minister considers that hunting by other persons is lik
 - Section 7A(1): amended, on 17 December 2016, by [section 112(2)(a)](../2016/104-statutes-amendment-act-2016.md#DLM6623923) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 7A(1): amended, on 17 December 2016, by [section 112(2)(b)](../2016/104-statutes-amendment-act-2016.md#DLM6623923) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 7A(1): amended, on 17 December 2016, by [section 112(2)(c)](../2016/104-statutes-amendment-act-2016.md#DLM6623923) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 7A(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -411,9 +478,22 @@ provided that, where the Minister considers that hunting by other persons is lik
 
 (3) Any such Order in Council may be expressed to operate throughout New Zealand or in such part or parts of New Zealand and for such period or periods as may be specified.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 7B: inserted, on 19 September 1980, by section 3(1) of the Wildlife Amendment Act 1980 (1980 No 17).
+- Section 7B(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -430,9 +510,22 @@ provided that, where the Minister considers that hunting by other persons is lik
 
 (3) Any such Order in Council may be expressed to operate throughout New Zealand or New Zealand fisheries waters or such parts thereof, and for such period or periods, as may be specified.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 7BA: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+- Section 7BA(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -466,13 +559,26 @@ provided that, where the Minister considers that hunting by other persons is lik
 
 (3) Every Order in Council made under the authority of subsection (1) shall have effect according to its tenor, and in particular may provide in the case of any wildlife declared to be game under that subsection for vesting in the Department the control of that game in any area that does not form part of an area under the jurisdiction of a Fish and Game Council, for the issue of game licences to hunt or kill any such wildlife, and for payment to a Crown Bank Account of any fees in respect of those game licences.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1921–22 No 57 ss 3(2), (5), 5, 8(3)–(6)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 8(3): amended, on 16 December 2017, by [section 87](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962260) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 8(3): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 8(3): amended, on 10 April 1990, by [section 66](../1990/31-conservation-law-reform-act-1990.md#DLM209107) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 8(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -519,6 +625,33 @@ provided that—
 
 (5) Every person having any estate or interest in any land included without his consent in any wildlife sanctuary which is injuriously affected or damaged or reduced in value by its inclusion in the sanctuary shall be entitled to full compensation for the same from the Minister. All such claims for compensation shall, unless settled by agreement, be determined within the time and in the manner provided by the Public Works Act 1928, as in the case of land injuriously affected by a public work, and, subject to this section, the provisions of that Act relating to compensation shall, as far as they are applicable and with the necessary modifications, apply accordingly.
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(7) If an order authorises under subsection (3) the granting of exemptions,—
+
+- (a) the instrument granting an exemption is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements) unless it applies only to 1 or more named persons, animals, vehicles, or aircraft; and
+- (b) the order must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (7)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (6) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 9(1): amended, on 24 May 2013, by [section 4(1)](../2013/18-wildlife-amendment-act-2013.md#DLM5138207) of the Wildlife Amendment Act 2013 (2013 No 18).
@@ -549,6 +682,8 @@ provided that—
 - Section 9(4): amended, on 25 October 2013, by [section 19](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469517) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 9(4): amended, on 24 May 2013, by [section 4(3)](../2013/18-wildlife-amendment-act-2013.md#DLM5138207) of the Wildlife Amendment Act 2013 (2013 No 18).
 - Section 9(4): amended, on 24 May 2013, by [section 4(6)](../2013/18-wildlife-amendment-act-2013.md#DLM5138207) of the Wildlife Amendment Act 2013 (2013 No 18).
+- Section 9(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 9(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -654,7 +789,38 @@ provided that nothing in any such prohibition or restriction shall derogate from
 
 (5) Every sanctuary constituted at the commencement of this Act by a warrant under section 6 of the Animals Protection and Game Act 1921–22 shall be deemed to be a wildlife refuge for the purposes of this Act.
 
+(6) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) a Proclamation under subsection (1) that includes a prohibition or restriction described in subsection (1A):
+- (b) a Proclamation under subsection (1A).
+
+(7) If a Proclamation authorises under subsection (1B) the granting of exemptions,—
+
+- (a) the instrument granting an exemption is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named boats or persons; and
+- (b) the Proclamation must contain a statement to that effect.
+
 1921–22 No 57 s 6
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 13](../2019/58-legislation-act-2019.md#DLM7298197), [73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (7)(a)** |  |  |  |
+| **Publication** |  | If the Proclamation under which it is made was made before 28 October 2021, the maker must comply with any requirements to publish, notify, or otherwise make it available that applied under this Act or the Proclamation immediately before that date | LA19 [ss 69](../2019/58-legislation-act-2019.md#DLM7298353), [73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122) |
+|  | If the Proclamation under which it is made was made on or after 28 October 2021, the maker must publish it in accordance with the Legislation (Publication) Regulations 2021 |  |  |
+| **Presentation** |  | The Minister must present it to the House of Representatives, unless it is excluded by [section 114(2)](../2019/58-legislation-act-2019.md#DLM7298429) or [clause 32](../2019/58-legislation-act-2019.md#LMS7911) of Schedule 1 of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** |  | It may be disallowed by the House of Representatives, unless it is excluded by [section 115](../2019/58-legislation-act-2019.md#DLM7298431) of the Legislation Act 2019 | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -686,6 +852,8 @@ provided that nothing in any such prohibition or restriction shall derogate from
 - Section 14(3): amended, on 21 October 1959, by section 4(4) of the Wildlife Amendment Act 1959 (1959 No 49).
 - Section 14(3A): inserted, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 14(3A): amended, on 25 October 2013, by [section 20(2)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469518) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 14(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 14(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -718,6 +886,34 @@ provided that—
 
 (4) Every person commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(5)](#DLM278189) who does any act that is prohibited by a Proclamation issued under this section, or fails to comply in any respect with any condition imposed in any such Proclamation.
 
+(5) A Proclamation under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(6) If a Proclamation authorises under subsection (3) the granting of exemptions,—
+
+- (a) the instrument granting an exemption is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+- (b) the Proclamation must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 13](../2019/58-legislation-act-2019.md#DLM7298197), [73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)(a)** |  |  |  |
+| **Publication** |  | If the Proclamation under which it is made was made before 28 October 2021, the maker must comply with any requirements to publish, notify, or otherwise make it available that applied under this Act or the Proclamation immediately before that date | LA19 [ss 69](../2019/58-legislation-act-2019.md#DLM7298353), [73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122) |
+|  | If the Proclamation under which it is made was made on or after 28 October 2021, the maker must publish it in accordance with the Legislation (Publication) Regulations 2021 |  |  |
+| **Presentation** |  | The Minister must present it to the House of Representatives, unless it is excluded by [section 114(2)](../2019/58-legislation-act-2019.md#DLM7298429) or [clause 32](../2019/58-legislation-act-2019.md#LMS7911) of Schedule 1 of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** |  | It may be disallowed by the House of Representatives, unless it is excluded by [section 115](../2019/58-legislation-act-2019.md#DLM7298431) of the Legislation Act 2019 | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 14A: inserted, on 19 September 1980, by section 6(1) of the Wildlife Amendment Act 1980 (1980 No 17).
@@ -731,6 +927,8 @@ provided that—
 - Section 14A(3): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 14A(4): amended, on 25 October 2013, by [section 21](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469519) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 14A(4): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 14A(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 14A(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -944,7 +1142,7 @@ In determining the maximum allowable level of fishing-related mortality for thre
 
 #### 15 Open season for game
 
-(1) Every Fish and Game Council shall, through the New Zealand Fish and Game Council, recommend for approval by the Minister a draft set of conditions it considers should be included in the notification of an open season for game for its region under subsection (4).
+(1) Every Fish and Game Council shall, through the New Zealand Fish and Game Council, recommend for approval by the Minister a draft set of conditions it considers should be included in the notice of an open season for game for its region under subsection (4).
 
 (2) The New Zealand Fish and Game Council shall, if satisfied as to the form of the notice, submit it for the Minister's approval.
 
@@ -953,7 +1151,7 @@ In determining the maximum allowable level of fishing-related mortality for thre
 - (a) approve the Council's draft notice; or
 - (b) require the Council to amend the draft notice in such manner as the Minister may specify.
 
-(4) As soon as practicable after the draft notice is approved by the Minister, the New Zealand Fish and Game Council shall publish that notice in the *Gazette*.
+(4) As soon as practicable after the draft notice is approved by the Minister, the New Zealand Fish and Game Council must arrange for it to be published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
 
 (5) At any time during an open game season declared under subsection (4), the notice published in respect of that season may in like manner—
 
@@ -962,10 +1160,31 @@ In determining the maximum allowable level of fishing-related mortality for thre
 
 (6) Every person who hunts or kills any game during a close season commits an offence against this Act and is liable on conviction to the penalty set out in [section 67E(3)](#DLM278187).
 
+(7) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(8) The [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) applies as if—
+
+- (a) the Minister were the maker of the notice; and
+- (b) the notice were made by the Minister approving it.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (7)** |  |  |
+| **Publication** | The New Zealand Fish and Game Council must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 15: replaced, on 13 March 1996, by [section 4](../1996/2-wildlife-amendment-act-1996.md#DLM373364) of the Wildlife Amendment Act 1996 (1996 No 2).
+- Section 15(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 15(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 15(6): replaced, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 15(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 15(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1024,7 +1243,9 @@ In determining the maximum allowable level of fishing-related mortality for thre
 
 (3) Every person who hunts or kills waterfowl in a designated area within which the waters were artificially formed during an open season for game or within the period of 30 days immediately preceding that open season commits an offence against this Act and is liable on conviction to the penalty set out in [section 67E(3)](#DLM278187).
 
-(4) Every consent of the Minister under subsection (2) shall be given by notice in the *Gazette*, and may be given on the annual application of a Fish and Game Council or, where the control of the area concerned is vested in the Department of Conservation, on the application of the Director-General. Every notice may contain such conditions as the Minister may impose, including the manner in which waterfowl may be hunted or killed, and may be restricted in effect to 1 or more designated areas. Every notice may at any time, by further notice in the *Gazette*, be amended or revoked by the Minister.
+(4) Every consent of the Minister under subsection (2) shall be given by notice, and may be given on the annual application of a Fish and Game Council or, where the control of the area concerned is vested in the Department of Conservation, on the application of the Director-General. Every notice may contain such conditions as the Minister may impose, including the manner in which waterfowl may be hunted or killed, and may be restricted in effect to 1 or more designated areas. Every notice may at any time, by further notice, be amended or revoked by the Minister.
+
+(4A) A notice under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (5) Where any Fish and Game Council has reason to believe that any food has been cast, thrown, placed, or planted, or any waters have been artificially formed, in any designated area within the period of 30 days immediately preceding an open season for game, the Fish and Game Council, with the consent of the occupier of the land on which that designated area is situated, may erect or affix a notice in, or in the near vicinity of, that designated area to the effect that food has been so cast, thrown, placed, or planted, or that the waters have been artificially formed, and there shall be displayed on the notice the date of its erection or affixing. If the occupier does not consent to the erection or affixing of a notice, the Fish and Game Council may serve written notice upon him requiring him to inform all persons entering on his land for the purpose of hunting or killing game that food has been cast, thrown, placed, or planted, or that the waters have been artificially formed, in the designated area on his land.
 
@@ -1038,14 +1259,26 @@ In determining the maximum allowable level of fishing-related mortality for thre
 
 (8) Every occupier of land commits an offence against this Act and is liable to the penalty set out in [section 67E(1)](#DLM278187) who, having been served with a written notice under subsection (5), fails to comply with the terms of that notice.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 17: replaced, on 20 October 1972, by section 2(1) of the Wildlife Amendment Act 1972 (1972 No 116).
 - Section 17(2): replaced, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 17(3): replaced, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 17(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 17(4): amended, on 10 April 1990, by [section 70(a)](../1990/31-conservation-law-reform-act-1990.md#DLM209116) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 17(4): amended, on 10 April 1990, by [section 70(b)](../1990/31-conservation-law-reform-act-1990.md#DLM209116) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 17(4): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 17(4A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 17(5): amended, on 10 April 1990, by [section 70(c)](../1990/31-conservation-law-reform-act-1990.md#DLM209116) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 17(6): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 17(7): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
@@ -1057,7 +1290,7 @@ In determining the maximum allowable level of fishing-related mortality for thre
 
 #### 18 Restrictions on the taking of game
 
-(1) Save as otherwise expressly provided in this Act or except in such circumstances and at such times, areas, and places and subject to such conditions as may from time to time be authorised pursuant to a notification given by the Minister, no person shall—
+(1) Save as otherwise expressly provided in this Act or except in such circumstances and at such times, areas, and places and subject to such conditions as may from time to time be authorised pursuant to a notice given by the Minister, no person shall—
 
 - (a) trap game in any manner whatever or take any game by means of traps or by any means other than by shooting with a shotgun:
 
@@ -1101,10 +1334,23 @@ In determining the maximum allowable level of fishing-related mortality for thre
 
 **vessel** includes any launch, boat, canoe, punt, or other similar craft, whether propelled by mechanical power or not.
 
+(3) A notice under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1921–22 No 57 ss 11(1), 12, 13
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Section 18(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 18(1): amended, on 6 December 1983, by section 4(1) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 18(1)(c)(iii): replaced, on 17 November 1964, by section 5 of the Wildlife Amendment Act 1964 (1964 No 63).
 - Section 18(1)(d): replaced, on 21 November 1973, by section 2(1) of the Wildlife Amendment Act 1973 (1973 No 99).
@@ -1116,6 +1362,7 @@ In determining the maximum allowable level of fishing-related mortality for thre
 - Section 18(1)(g): amended, on 21 October 1959, by section 7(c) of the Wildlife Amendment Act 1959 (1959 No 49).
 - Section 18(1A): inserted, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 18(2) **row boat**: amended, on 21 October 1959, by section 7(d) of the Wildlife Amendment Act 1959 (1959 No 49).
+- Section 18(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1469,9 +1716,25 @@ provided that it shall be lawful for any person, pursuant to the prior written a
 
 (3) Where the control of game in any part of a wildlife district is vested in the Department under this section, the provisions of this Act relating to game shall apply with respect to game in that part of the district as if that part were an area under the jurisdiction of a Fish and Game Council; and for that purpose the Director-General shall in that part have all the powers of a Fish and Game Council under this Act.
 
+(4) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) a Proclamation under subsection (1):
+- (b) a revocation or variation of a Proclamation under subsection (1).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 13](../2019/58-legislation-act-2019.md#DLM7298197), [73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 37: replaced, on 10 April 1990, by [section 75](../1990/31-conservation-law-reform-act-1990.md#DLM209122) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 37(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3713,7 +3976,7 @@ provided also that nothing in any such Act shall derogate from the provisions of
 
 (3) Regulations made under this section may apply generally throughout New Zealand or within any specified district or in any specified part or parts thereof.
 
-(3A) Notwithstanding anything in [section 72(1) or (2)](#DLM278527), the Minister may by notice in the *Gazette*,—
+(3A) Notwithstanding anything in [section 72(1) or (2)](#DLM278527), the Minister may by notice,—
 
 - (a) fix the forms (including electronic forms) and classes of game licences:
 - (b) fix the scope and effect of game licences or of any specified class of game licences:
@@ -3721,13 +3984,43 @@ provided also that nothing in any such Act shall derogate from the provisions of
 - (d) fix the fees payable for any game licence:
 - (e) fix the fees payable in respect of game bird habitat stamps, the basis on which such fees are payable, and the persons or bodies to whom such fees are payable.
 
-(3B) A notice in the *Gazette* made under subsection (3A) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3B) *\[Repealed\]*
+
+(4) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) regulations under this section:
+- (b) a notice under subsection (3A).
+
+(5) If regulations under subsection (2)(u) authorise the Director-General to grant consents,—
+
+- (a) a consent under the regulations is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
 
 (4) *\[Repealed\]*
 
 (5) *\[Repealed\]*
 
 1908 No 87 s 13; 1921–22 No 57 s 43; 1936 No 58 [s 6](../1936/58-statutes-amendment-act-1936.md#DLM221351); 1946 No 40 [s 4](../1946/40-statutes-amendment-act-1946.md#DLM242161)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (4) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -3761,6 +4054,7 @@ provided also that nothing in any such Act shall derogate from the provisions of
 - Section 72(2A)(b)(ii): amended, on 25 October 2013, by [section 34(3)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469531) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 72(2B): inserted, on 6 December 1983, by section 14(2) of the Wildlife Amendment Act 1983 (1983 No 48).
 - Section 72(3A): inserted, on 2 September 1996, by [section 2](../1996/151-wildlife-amendment-act-no-2-1996.md#DLM407228) of the Wildlife Amendment Act (No 2) 1996 (1996 No 151).
+- Section 72(3A): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 72(3A)(a): amended, on 16 December 2017, by [section 95(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962268) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 72(3A)(a): amended, on 16 December 2017, by [section 95(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962268) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 72(3A)(b): amended, on 16 December 2017, by [section 95(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962268) of the Electronic Interactions Reform Act 2017 (2017 No 50).
@@ -3768,7 +4062,9 @@ provided also that nothing in any such Act shall derogate from the provisions of
 - Section 72(3A)(c): amended, on 16 December 2017, by [section 95(4)(a)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962268) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 72(3A)(c): amended, on 16 December 2017, by [section 95(4)(b)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962268) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 72(3A)(d): amended, on 16 December 2017, by [section 95(5)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962268) of the Electronic Interactions Reform Act 2017 (2017 No 50).
-- Section 72(3B): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 72(3B): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 72(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 72(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 72(4): repealed, on 10 April 1990, by [section 86(b)](../1990/31-conservation-law-reform-act-1990.md#DLM209135) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 72(5): repealed, on 19 December 1989, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 (1989 No 143).
 
@@ -4601,21 +4897,25 @@ This Act is the [Biosecurity Law Reform Act 2012](../2012/73-biosecurity-law-ref
 
 (7) The Director-General, as defined in the Biosecurity Act 1993, may exercise any or all of the powers under the Wild Animal Control Act 1977 to amend, suspend, revoke, or renew a permission.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Wildlife Act 1953 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Wildlife Act 1953 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7) [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
@@ -4636,8 +4936,6 @@ Statutes Amendment Act 2016 (2016 No 104): [Part 29](../2016/104-statutes-amendm
 Conservation (Natural Heritage Protection) Act 2013 (2013 No 89): [Part 4](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425531)
 
 [Wildlife Amendment Act 2013](../2013/18-wildlife-amendment-act-2013.md#DLM5138203) (2013 No 18)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [Wildlife (Oceanic Whitetip Shark) Order 2012](../../../secondary-legislation/pco-drafted/2012/356-wildlife-oceanic-whitetip-shark-order-2012.md#DLM4894509) (SR 2012/356)
 
