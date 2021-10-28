@@ -9,17 +9,17 @@ assent: "1994-07-06"
 
 # Finance Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/73-finance-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/73-finance-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/73-finance-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/73/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/73-finance-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/73-finance-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/73-finance-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/73/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 28 October 2021
 
 **Assent:** 6 July 1994
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Treasury.
 
@@ -37,13 +37,26 @@ An Act to make provision with respect to public finances and other matters
 
 (4) A day may be appointed pursuant to subsection (3) bringing [section 6](#DLM332898) or [section 7](#DLM332899) into force only if the Governor-General is satisfied, at the time of the making of the Order in Council, that at least 50% of the shares in GCS Limited are no longer held by Ministers of the Crown on behalf of the Crown.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (5) *\[Repealed\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 1(3): section 5 brought into force, on 18 November 1994, by the [Finance Act Commencement Order 1994](../../../secondary-legislation/pco-drafted/1994/253-finance-act-commencement-order-1994.md#DLM197220) (SR 1994/253).
-- Section 1(3): sections 6 and 7 brought into force, on 29 December 1994, by the [Finance Act Commencement Order (No 2) 1994](../../../secondary-legislation/pco-drafted/1994/266-finance-act-commencement-order-no-2-1994.md#DLM197228) (SR 1994/266).
+- Section 1(3): section 5 brought into force, on 18 November 1994, by [clause 2](../../../secondary-legislation/pco-drafted/1994/253-finance-act-commencement-order-1994.md#DLM197225) of the Finance Act Commencement Order 1994 (SR 1994/253).
+- Section 1(3): sections 6 and 7 brought into force, on 29 December 1994, by [clause 2](../../../secondary-legislation/pco-drafted/1994/266-finance-act-commencement-order-no-2-1994.md#DLM197233) of the Finance Act Commencement Order (No 2) 1994 (SR 1994/266).
 - Section 1(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 1(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 1(5): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
@@ -182,21 +195,25 @@ shall, notwithstanding that the payment was made without the authority of an Ord
 - (b) the validity of any appointment made under [section 8(1)(b)](../1990/68-health-research-council-act-1990.md#DLM213058) of the Health Research Council Act 1990 (as substituted by [section 3](../1991/153-health-research-council-amendment-act-1991.md#DLM259651) of the Health Research Council Amendment Act 1991) in the period beginning on 1 July 1993 and ending with the commencement of this subsection; or
 - (c) the validity of any action taken by the Council or any member of the Council in the period beginning on 1 July 1993 and ending with the commencement of this subsection.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Finance Act 1994 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Finance Act 1994 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
@@ -208,7 +225,7 @@ Health and Disability Services Amendment Act 1998 (1998 No 74): section 5(4)
 
 Accident Rehabilitation and Compensation Insurance Amendment Act (No 2) 1996 (1996 No 106): section 25(2)(d)
 
-Commerce Amendment Act 1994 (1994 No 135): [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/125-geographical-indications-act-1994.md)
+Commerce Amendment Act 1994 (1994 No 135): section 2(2)
 
 [Finance Act Commencement Order (No 2) 1994](../../../secondary-legislation/pco-drafted/1994/266-finance-act-commencement-order-no-2-1994.md#DLM197228) (SR 1994/266)
 
