@@ -9,17 +9,17 @@ assent: "1969-08-22"
 
 # Status of Children Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/18-status-of-children-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/18-status-of-children-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/18-status-of-children-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/18/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/18-status-of-children-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/18-status-of-children-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/18-status-of-children-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/18/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 28 October 2021
 
 **Assent:** 22 August 1969
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -154,7 +154,7 @@ The purpose of [sections 3](#DLM390669) and [4](#DLM390672) is to remove the leg
 - (a) caused a search to be made of the register of instruments, declarations, and orders maintained by the Registrar-General pursuant to [section 9](#DLM391012) and ascertained whether or not the existence of any such claimant to such an interest is revealed in the register; and
 - (b) looked through any papers of the deceased person that have come to his notice in the course of searching for a testamentary disposition made by the deceased person, or otherwise howsoever, and ascertained whether or not the existence of any such claimant to such an interest is revealed in those papers.
 
-(3) Where subsection (1)(a) applies, an applicant for a grant of letters of administration in respect of the estate of any deceased person or any part thereof shall file an affidavit saying that he has made reasonable inquiries for the purposes of the [Status of Children Act 1969](#DLM390653) as to the existence of any such claimant to an interest in the estate or part (with a brief indication of the nature of those inquiries) and (if such is the case) that he does not know of the existence of any such claimant to an interest in the estate or part.
+(3) Where subsection (1)(a) applies, an applicant for a grant of letters of administration in respect of the estate of any deceased person or any part thereof shall file an affidavit saying that he has made reasonable inquiries for the purposes of the Status of Children Act 1969 as to the existence of any such claimant to an interest in the estate or part (with a brief indication of the nature of those inquiries) and (if such is the case) that he does not know of the existence of any such claimant to an interest in the estate or part.
 
 (4) Where, pursuant to this section, an applicant for letters of administration with or without the will annexed in respect of the estate of any deceased person or any part thereof complies with subsection (1), nothing in the [Administration Act 1969](52-administration-act-1969.md#DLM392629) or the Code of Civil Procedure or the practice of the High Court relating to a grant of letters of administration shall be construed as requiring him to do anything further in connection with the application for the purposes of this Act.
 
@@ -341,6 +341,18 @@ the name of the father of the child to whom an entry relates has been entered (w
 
 (6) The Governor-General may from time to time, by Order in Council, declare that subsection (5) applies with respect to orders made by any court or public authority in any specified country outside New Zealand or by any specified court or public authority in any such country. For the purposes of this subsection, the Cook Islands, Niue, and Tokelau shall be deemed to be countries outside New Zealand.
 
+(7) An order under subsection (6) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 8(1): replaced, on 19 March 1990, by section 2 of the Status of Children Amendment Act 1990 (1990 No 15).
@@ -351,6 +363,7 @@ the name of the father of the child to whom an entry relates has been entered (w
 - Section 8(3): amended, on 1 January 1981 (applying for the purposes of any proceeding commenced on or after 1 January 1981, but shall not apply for the purposes of any proceeding commenced before that date or any appeal, review, or other proceeding relating to the determination of any such proceeding), by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the Evidence Amendment Act (No 2) 1980 (1980 No 27).
 - Section 8(3): amended, on 8 December 1971, by section 2 of the Status of Children Amendment Act 1971 (1971 No 132).
 - Section 8(6): amended, on 9 December 1976, pursuant to [section 3(8)](../1976/122-tokelau-amendment-act-1976.md#DLM439964) of the Tokelau Amendment Act 1976 (1976 No 122).
+- Section 8(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -444,6 +457,24 @@ the name of the father of the child to whom an entry relates has been entered (w
 (2) Where the Registrar-General (as defined in subsection (4) of [section 9](#DLM391012)) is empowered to do any act for which a fee is payable, he may refuse to do the act until the fee is paid.
 
 (3) Notwithstanding the provisions of any regulations under this Act, the Registrar-General (as so defined) may dispense with the payment of any fee payable under this Act.
+
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 11(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM391030"></a>
 
@@ -971,21 +1002,25 @@ Despite [sections 20(2)](#DLM391094) and [22(2)](#DLM391201), a person cannot be
 
 *Amendment(s) incorporated in the Act(s).*
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Status of Children Act 1969 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Status of Children Act 1969 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
