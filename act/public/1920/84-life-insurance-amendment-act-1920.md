@@ -2,24 +2,22 @@
 title: "Life Insurance Amendment Act 1920"
 work: "act/public/1920/84"
 number: "1920 No 84"
-assent: "1920-11-11"
+assent: "1920-11-10"
 ---
 
 <a id="DLM193405"></a>
 
 # Life Insurance Amendment Act 1920
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/84-life-insurance-amendment-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/84-life-insurance-amendment-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/84-life-insurance-amendment-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/84/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/84-life-insurance-amendment-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/84-life-insurance-amendment-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/84-life-insurance-amendment-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/84/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 28 October 2021
 
 **Assent:** 11 November 1920
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
-
-This Act is administered in the Ministry of Justice.
+This Act is administered by the Ministry of Justice.
 
 An Act to amend the [Life Insurance Act 1908](../1908/105-life-insurance-act-1908.md#DLM169542), and make other alterations in the law with reference to life insurance
 
@@ -51,11 +49,11 @@ Provided that in any such case the company may require probate of any such will 
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 2 was amended by section [4(1)](../2005/14-life-insurance-amendment-act-2005.md#DLM336303) Life Insurance Amendment Act 2005 (2005 No 14) by substituting the words “, wife, civil union partner, de facto partner” for the words “or wife” with application to persons who die as from 26 April 2005.
-- Subsections (1) and (2) were amended, as from 16 September 1966, by section 2(a) and (b) Life Insurance Amendment Act 1966 (1966 No 23) by substituting the words “five hundred pounds” for the words “two hundred pounds”. This amount was further increased, as from 10 July 1967, to “$1,000” by section [7](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27) (see regulation 2 Decimal Currency Act Commencement Order 1967 (SR 1967/67), and, as from 12 December 1983, to “$6,000” by section 2 Life Insurance Amendment Act (No 2) 1983 (1983 No 80), and, as from 19 March 1990, to “$9,000” by section 2(a) Life Insurance Amendment Act 1990 (1990 No 8).
-- Subsection (1) was amended by section [4(2)](../2005/14-life-insurance-amendment-act-2005.md#DLM336303) Life Insurance Amendment Act 2005 (2005 No 14) by substituting the words “policyholder has assigned a policy on his or her own life to his or her wife or husband, civil union partner, or de facto partner and that wife or husband, civil union partner, or de facto partner” for the words “policyholder, being a man, has assigned a policy on his own life to his wife, or, being a woman, has assigned a policy on her own life to her husband, and such wife or husband” with application to persons who die as from 26 April 2005.
-- Subsection (1) was amended by section [4(3)](../2005/14-life-insurance-amendment-act-2005.md#DLM336303) Life Insurance Amendment Act 2005 (2005 No 14) by inserting the words “civil union partner, or de facto partner,” after the words “husband or wife,” with application to persons who die as from 26 April 2005.
-- Subsection (2) was amended by section [4(4)](../2005/14-life-insurance-amendment-act-2005.md#DLM336303) Life Insurance Amendment Act 2005 (2005 No 14) by substituting the words “policyholder has assigned a policy on his or her life to his or her wife or husband, civil union partner, or de facto partner, and that wife or husband, civil union partner, or de facto partner” for the words “policyholder, being a man, has assigned a policy on his own life to his wife, or, being a woman, has assigned a policy on her own life to her husband, and such wife or husband” with application to persons who die as from 26 April 2005.
+- The heading to section 2 was amended by [section 4(1)](../2005/14-life-insurance-amendment-act-2005.md#DLM336303) Life Insurance Amendment Act 2005 (2005 No 14) by substituting the words “, wife, civil union partner, de facto partner” for the words “or wife” with application to persons who die as from 26 April 2005.
+- Subsections (1) and (2) were amended, as from 16 September 1966, by section 2(a) and (b) Life Insurance Amendment Act 1966 (1966 No 23) by substituting the words “five hundred pounds” for the words “two hundred pounds”. This amount was further increased, as from 10 July 1967, to “$1,000” by [section 7](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27) (see regulation 2 Decimal Currency Act Commencement Order 1967 (SR 1967/67), and, as from 12 December 1983, to “$6,000” by section 2 Life Insurance Amendment Act (No 2) 1983 (1983 No 80), and, as from 19 March 1990, to “$9,000” by section 2(a) Life Insurance Amendment Act 1990 (1990 No 8).
+- Subsection (1) was amended by [section 4(2)](../2005/14-life-insurance-amendment-act-2005.md#DLM336303) Life Insurance Amendment Act 2005 (2005 No 14) by substituting the words “policyholder has assigned a policy on his or her own life to his or her wife or husband, civil union partner, or de facto partner and that wife or husband, civil union partner, or de facto partner” for the words “policyholder, being a man, has assigned a policy on his own life to his wife, or, being a woman, has assigned a policy on her own life to her husband, and such wife or husband” with application to persons who die as from 26 April 2005.
+- Subsection (1) was amended by [section 4(3)](../2005/14-life-insurance-amendment-act-2005.md#DLM336303) Life Insurance Amendment Act 2005 (2005 No 14) by inserting the words “civil union partner, or de facto partner,” after the words “husband or wife,” with application to persons who die as from 26 April 2005.
+- Subsection (2) was amended by [section 4(4)](../2005/14-life-insurance-amendment-act-2005.md#DLM336303) Life Insurance Amendment Act 2005 (2005 No 14) by substituting the words “policyholder has assigned a policy on his or her life to his or her wife or husband, civil union partner, or de facto partner, and that wife or husband, civil union partner, or de facto partner” for the words “policyholder, being a man, has assigned a policy on his own life to his wife, or, being a woman, has assigned a policy on her own life to her husband, and such wife or husband” with application to persons who die as from 26 April 2005.
 
 </details>
 
@@ -89,7 +87,7 @@ Provided that in any such case the company may require probate of any such will 
 
 <details><summary>Amendment history</summary>
 
-- Section 5 was repealed, as from 3 November 1964, by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md) Administration Amendment Act 1964 (1964 No 24).
+- Section 5 was repealed, as from 3 November 1964, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md) Administration Amendment Act 1964 (1964 No 24).
 
 </details>
 
@@ -97,7 +95,7 @@ Provided that in any such case the company may require probate of any such will 
 
 <a id="DLM193424"></a>
 
-#### 6 Schedule [15](../1908/105-life-insurance-act-1908.md#DLM170751) to principal Act amended
+#### 6 Schedule 15 to principal Act amended
 
 This section amended Schedule [15](../1908/105-life-insurance-act-1908.md#DLM170751) to the principal Act.
 
@@ -147,7 +145,7 @@ Every policy of industrial insurance shall contain only such provisions and cond
 
 <details><summary>Amendment history</summary>
 
-- This section was amended, as from 27 November 1970, by section [2(1)](../1970/77-life-insurance-amendment-act-1970.md#DLM395722) Life Insurance Amendment Act 1970 (1970 No 77) by substituting the word “Minister” for the words “Governor-General in Council”.
+- This section was amended, as from 27 November 1970, by [section 2(1)](../1970/77-life-insurance-amendment-act-1970.md#DLM395722) Life Insurance Amendment Act 1970 (1970 No 77) by substituting the word “Minister” for the words “Governor-General in Council”.
 
 </details>
 
@@ -182,7 +180,25 @@ The Minister shall be entitled and is hereby empowered to require such additiona
 
 #### 13 Governor-General may make regulations
 
-The Governor-General may, by Order in Council, make any regulations which he may deem necessary for the purpose of carrying this Part of this Act into effect and of enforcing the provisions of this Part of this Act.
+(1) The Governor-General may, by Order in Council, make any regulations which he may deem necessary for the purpose of carrying this Part of this Act into effect and of enforcing the provisions of this Part of this Act.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 13(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM193444"></a>
 
@@ -212,19 +228,19 @@ Every person who signs or deposits any statement or prepares any balance sheet r
 
 *\[Repealed\]*
 
-**Notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is an eprint of the Life Insurance Amendment Act 1920. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a consolidation of the Life Insurance Amendment Act 1920 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+### 2 About this consolidation
 
-### 2 About this eprint
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+### 3 Amendments incorporated in this consolidation
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
