@@ -9,19 +9,19 @@ assent: "1992-10-01"
 
 # Ship Registration Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/89-ship-registration-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/89-ship-registration-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/89-ship-registration-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/89/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/89-ship-registration-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/89-ship-registration-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/89-ship-registration-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/89/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 1 October 1992
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Transport.
+This Act is administered by the Ministry for Cities, Environment, Regions, and Transport.
 
 An Act to provide for the registration of ships in New Zealand and related matters
 
@@ -93,7 +93,7 @@ An Act to provide for the registration of ships in New Zealand and related matte
 
 **New Zealand Flag** means the New Zealand Flag as depicted in [Schedule 1](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52255) of the Flags, Emblems, and Names Protection Act 1981
 
-**New Zealand Government ship** means a ship that belongs to Her Majesty or is held by any person on behalf of or for the benefit of Her Majesty; but does not include a ship that is set aside for or used by the Armed Forces of New Zealand
+**New Zealand Government ship** means a ship that belongs to the Sovereign or is held by any person on behalf of or for the benefit of the Sovereign; but does not include a ship that is set aside for or used by the Armed Forces of New Zealand
 
 **New Zealand national** means—
 
@@ -134,7 +134,7 @@ An Act to provide for the registration of ships in New Zealand and related matte
 
 **proper officer**, in relation to a port in a foreign country, means the person who—
 
-- (a) is a person recognised by Her Majesty as a consular officer of that country; or
+- (a) is a person recognised by the Sovereign as a consular officer of that country; or
 - (b) is by the law of that country authorised or required to do or perform the act or duty to which reference is made in the provisions of this Act in which the expression occurs; or
 - (c) is by the law of that country authorised or required to do or perform, in relation to any ship registered in or belonging to that country, any act or duty of the same nature as the act or duty to which reference is made in the provisions of this Act in which the expression occurs; or
 - (d) is appointed or recognised under [section 85](#DLM276667) as a proper officer for the purposes of this Act
@@ -175,7 +175,9 @@ provided that, in the case of a ship not having a stern post or rudder stock, th
 - Section 2(1) **Director**: amended, on 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) **gross tonnage** paragraph (a): amended, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
 - Section 2(1) **net tonnage** paragraph (a): amended, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) **New Zealand Government ship**: editorial change made by the PCO, on 8 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) **prescribed form**: amended, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) **proper officer** paragraph (a): editorial change made by the PCO, on 8 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 2(1) **proper officer of Customs**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) **ship**: substituted, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
 - Section 2(1) **Superintendent of Mercantile Marine**: repealed, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
@@ -571,7 +573,7 @@ Shipping Registration Act 1981 s 68 (Aust)
 - (b) is a name accepted by the Registrar in respect of any other ship in the course of registration in that Part of the Register; or
 - (c) is likely to be confused with a name described in paragraph (a) or paragraph (b); or
 - (d) is likely to be offensive to members of the public; or
-- (e) is the name of any member of the Royal family, or claims or implies patronage of or any connection with Her Majesty or any other member of the Royal family; or
+- (e) is the name of any member of the Royal family, or claims or implies patronage of or any connection with the Sovereign or any other member of the Royal family; or
 - (f) is the name “New Zealand” without a prefix or suffix (unless the name is proposed to be used by the Crown); or
 - (g) falsely suggests connection with—
   - (i) the Crown; or
@@ -609,6 +611,7 @@ Shipping Registration Act 1981 s 68 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 16(1)(e): editorial change made by the PCO, on 8 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 16(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 16(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -694,13 +697,26 @@ Shipping Registration Act 1981 s 68 (Aust)
 
 (12) Every ship marked in accordance with the provisions of Part 12 of the Shipping and Seamen Act 1952 and deemed by [section 90](#DLM276677) to be registered in Part A of the Register shall comply with the requirements of this section within 12 months after the commencement of this Act.
 
+(13) An exemption under subsection (7) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named ships.
+
 1952 No 49 s 389; Shipping Registration Act 1981 s 26 (Aust)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 19(6): repealed, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
 - Section 19(7): amended, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
 - Section 19(10): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 19(13): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1560,7 +1576,7 @@ Shipping Registration Act 1981 s 29 (Aust)
 
 <details><summary>Amendment history</summary>
 
-- Section 61(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 61(1): amended, on 8 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -1578,7 +1594,7 @@ Shipping Registration Act 1981 s 29 (Aust)
 
 <details><summary>Amendment history</summary>
 
-- Section 62(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 62(1): amended, on 8 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -2057,7 +2073,7 @@ For the purposes of this Act, the Director may from time to time, by notice in t
 
 #### 87 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing, or providing for the fixing of, fees payable in respect of any matter under this Act:
 - (b) specifying the persons by whom any such fees are payable:
@@ -2067,7 +2083,25 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (f) providing for the refund or waiver of any fee, in whole or in part, in any specified case or class of cases:
 - (g) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1952 No 49 ss 501, 504; 1987 No 184 s 24; Shipping Registration Act 1981 s 83 (Aust)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 87(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM276674"></a>
 
@@ -2283,23 +2317,27 @@ Notwithstanding the repeal of sections 383 and 383A of the Shipping and Seamen A
 
 *Amendment(s) incorporated in the [Act(s)](../1940/18-statutes-amendment-act-1940.md#DLM229681).*
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Ship Registration Act 1992 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Ship Registration Act 1992 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [section 60](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290407)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
