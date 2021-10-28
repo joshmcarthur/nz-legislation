@@ -9,17 +9,17 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 19 August 2000
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -5957,13 +5957,9 @@ If a strike or lockout occurs, the employer of the employees participating in th
 
 #### 100A Codes of employment practice
 
-(1) The Minister may, by notice in the *Gazette*, approve 1 or more codes of employment practice.
+(1) The Minister may, by notice, approve 1 or more codes of employment practice.
 
-(2) The notice in the *Gazette* may, instead of setting out the code of employment practice being approved,—
-
-- (a) provide sufficient information to identify the code; and
-- (b) specify the date on which the code comes into force; and
-- (c) state where copies of the code may be obtained.
+(2) *\[Repealed\]*
 
 (3) Before the Minister approves a code of employment practice, the Minister must consult, or be satisfied that there has been consultation, with such persons and organisations as the Minister thinks appropriate, including relevant employer and employee interests.
 
@@ -5973,13 +5969,27 @@ If a strike or lockout occurs, the employer of the employees participating in th
 - (b) in relation to particular types of situations; or
 - (c) in relation to particular parts or areas of the employment environment.
 
-(5) A code of employment practice approved under this section is not a legislative instrument but is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5) A code of employment practice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette*; or |  |
+|  | • notify its approval in the *Gazette*, providing sufficient information to identify it, specifying the date on which it comes into force, and stating where copies of it may be obtained |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 100A: inserted, on 1 December 2004, by [section 36](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316424) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 100A(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 100A(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 100A(4): amended, on 6 November 2020, by [section 27(1)](../2020/45-equal-pay-amendment-act-2020.md#LMS86560) of the Equal Pay Amendment Act 2020 (2020 No 45).
-- Section 100A(5): inserted, on 6 November 2020, by [section 27(2)](../2020/45-equal-pay-amendment-act-2020.md#LMS86560) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 100A(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6060,9 +6070,22 @@ A code of practice may be amended or revoked in the same manner as the code is a
   - (ii) unions who represent not less than three-quarters of union members employed by district health boards; and
 - (b) the Minister has consulted the Minister of Health and such other persons and organisations as he or she considers appropriate.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 100E: inserted, on 1 December 2004, by [section 36](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316424) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 100E(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6104,9 +6127,22 @@ A code of practice may be amended or revoked in the same manner as the code is a
 
 (3) In this section, **service organisation** has the same meaning as in [section 55](../2008/72-policing-act-2008.md#DLM1102258) of the Policing Act 2008.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 100G: inserted, on 1 October 2008, by [section 120](../2008/72-policing-act-2008.md#DLM1102354) of the Policing Act 2008 (2008 No 72).
+- Section 100G(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9686,13 +9722,26 @@ The court is to have a seal, which is to be judicially noticed by all courts and
 
 (5) A Judge must not practise as a lawyer.
 
+(6) An order under subsection (2)(b)(iii) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1991 No 22 s 113(1), (2), (8)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 200(2): replaced, on 1 March 2017, by [section 8(1)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944138) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
 - Section 200(4): replaced, on 1 March 2017, by [section 8(2)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944138) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
 - Section 200(5): inserted, on 1 March 2017, by [section 8(2)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944138) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 200(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -9966,11 +10015,24 @@ proceedings in the court under those sections are to be regulated by the rules a
 
 proceedings in the court under those sections are to be regulated by the rules applicable to civil proceedings in the High Court, as far as they are applicable and with all necessary modifications.
 
+(4) Rules under subsection (1) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1991 No 22 s 130
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 212(3): inserted, on 1 April 2016, by [section 26](../2016/9-employment-relations-amendment-act-2016.md#DLM6774212) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 212(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11019,7 +11081,7 @@ that employer may choose any other person to represent that employer for the pur
 
 #### 237 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing the forms for the purposes of this Act:
 - (b) prescribing the duties of officers of the Authority, of the Registrar of the court, and of any other officers or persons acting in execution of this Act:
@@ -11041,18 +11103,31 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (fc) prescribing infringement fees (not exceeding $1,000) for the purposes of [section 235E(1)(b)](#DLM6803827):
 - (g) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1991 No 22 s 146
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 237(faa): inserted, on 1 March 2017, by [section 13](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944157) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
-- Section 237(fab): inserted, on 1 March 2017, by [section 13](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944157) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
-- Section 237(fac): inserted, on 1 March 2017, by [section 13](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944157) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
-- Section 237(fad): inserted, on 1 March 2017, by [section 13](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944157) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
-- Section 237(fae): inserted, on 1 March 2017, by [section 13](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944157) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
-- Section 237(fa): inserted, on 1 April 2016, by [section 37](../2016/9-employment-relations-amendment-act-2016.md#DLM6774238) of the Employment Relations Amendment Act 2016 (2016 No 9).
-- Section 237(fb): inserted, on 1 April 2016, by [section 37](../2016/9-employment-relations-amendment-act-2016.md#DLM6774238) of the Employment Relations Amendment Act 2016 (2016 No 9).
-- Section 237(fc): inserted, on 1 April 2016, by [section 37](../2016/9-employment-relations-amendment-act-2016.md#DLM6774238) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 237(1)(faa): inserted, on 1 March 2017, by [section 13](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944157) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 237(1)(fab): inserted, on 1 March 2017, by [section 13](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944157) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 237(1)(fac): inserted, on 1 March 2017, by [section 13](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944157) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 237(1)(fad): inserted, on 1 March 2017, by [section 13](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944157) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 237(1)(fae): inserted, on 1 March 2017, by [section 13](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944157) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 237(1)(fa): inserted, on 1 April 2016, by [section 37](../2016/9-employment-relations-amendment-act-2016.md#DLM6774238) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 237(1)(fb): inserted, on 1 April 2016, by [section 37](../2016/9-employment-relations-amendment-act-2016.md#DLM6774238) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 237(1)(fc): inserted, on 1 April 2016, by [section 37](../2016/9-employment-relations-amendment-act-2016.md#DLM6774238) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 237(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11097,11 +11172,24 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 (6) Nothing in subsection (5)(c) requires the making available of information that could properly be withheld in accordance with the provisions of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) if the information were requested under that Act.
 
+(6A) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (7) In this section, **restructuring** has the same meaning as in [section 69B](#DLM59181).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 237A: inserted, on 12 December 2018, by [section 48](../2018/53-employment-relations-amendment-act-2018.md#LMS69188) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 237A(6A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11135,11 +11223,24 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 (4) No fee is payable for an application for the exercise of a power specified in subsection (1).
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1947 No 16 [s 123(1)(ba)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), (bb), (2)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 237B: inserted, on 1 March 2017, by [section 14](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944158) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 237B(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -11154,11 +11255,24 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 (2) No fee is payable for an application for the exercise of a power specified in subsection (1).
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1947 No 16 [s 123(1)(bc)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), (2)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 237C: inserted, on 1 March 2017, by [section 14](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944158) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 237C(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -13927,23 +14041,27 @@ The purpose of this Act is to require unions to hold a secret ballot vote of the
 - (a) as soon as is reasonably practicable after the commencement of section 5 of this Act; but
 - (b) no later than 2 years after the commencement of section 5 of this Act.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Employment Relations Act 2000 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Employment Relations Act 2000 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 [Employment Relations (Extending Part 6A Protections to Security Officers) Order 2021](../../../secondary-legislation/pco-drafted/2021/58-employment-relations-extending-part-6a-protections-to-security-officers-order.md#LMS465046) (LI 2021/58)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50): [section 23](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178725)
 
