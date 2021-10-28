@@ -9,17 +9,17 @@ assent: "1947-11-26"
 
 # Patriotic and Canteen Funds Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/63/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/63/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 27 November 1947
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the New Zealand Defence Force.
 
@@ -322,11 +322,30 @@ Every new Council formed by the union of 2 or more provincial districts shall, w
 
 #### 19 Functions of Council
 
-The functions of the Council shall be to administer the Provincial Fund for the provincial district in accordance with the provisions of this Act to the end that the moneys of the Provincial Fund shall be expended to the best advantage for—
+(1) The functions of the Council shall be to administer the Provincial Fund for the provincial district in accordance with the provisions of this Act to the end that the moneys of the Provincial Fund shall be expended to the best advantage for—
 
 - (a) the relief, assistance and support of discharged servicemen for the time being residing in the provincial district who may be suffering from disablement or sickness (whether attributable to war service or otherwise), or out of employment, or otherwise in need, and of the dependants of any such discharged serviceman:
 - (b) the relief, assistance and support of the dependants for the time being residing in the provincial district of any deceased serviceman or discharged serviceman:
-- (c) such other purposes as the Minister may from time to time prescribe by notice published in the *Gazette*.
+- (c) such other purposes as the Minister may from time to time prescribe by notice.
+
+(2) A notice under subsection (1)(c) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 19(1)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 19(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM246964"></a>
 
@@ -883,19 +902,33 @@ Every Council shall with respect to its provincial district, have—
 
 (3) If any person raises money or receives goods in breach of the provisions of subsection (1), those moneys and the value of those goods may be recovered by the Minister, or by any person authorised in that behalf by the Minister, from the person by whom they were so received as if those moneys and the value of those goods were a debt owing jointly and severally by all the defendants in the proceedings, and any sums so recovered by the Minister shall be paid by him to any Council or Councils in such shares and proportions as the Minister thinks fit.
 
-(4) The Minister may from time to time, by public notice, prohibit the raising or collecting whether by means of public appeal or otherwise howsoever, of any moneys or goods for any specified purpose, not being a patriotic purpose, or the soliciting by any such means of gifts in money or goods for any specified purpose, not being a patriotic purpose, by any specified society, association, or body of persons, whether incorporated or not, if in the opinion of the Minister the public or any section of the public is likely to be misled into believing that it is or will be contributing to an authorised appeal for patriotic purposes.
+(4) The Minister may from time to time, by notice, prohibit the raising or collecting whether by means of public appeal or otherwise howsoever, of any moneys or goods for any specified purpose, not being a patriotic purpose, or the soliciting by any such means of gifts in money or goods for any specified purpose, not being a patriotic purpose, by any specified society, association, or body of persons, whether incorporated or not, if in the opinion of the Minister the public or any section of the public is likely to be misled into believing that it is or will be contributing to an authorised appeal for patriotic purposes.
 
-(5) For the purposes of this section the expression **public notice** means a notice published in the *Gazette* or in any newspaper circulating in the locality in which the matter of the notice arises or to which it relates.
+(5) *\[Repealed\]*
 
-(6) Every notice given under this section shall take effect when it is published, or at such later time as may be specified in that behalf in the notice.
+(6) *\[Repealed\]*
 
-(7) Any notice given under this section may be at any time varied or revoked by a subsequent notice.
+(7) *\[Repealed\]*
 
 (8) While any notice given under this section remains in force it shall not be lawful for any society, association, or other body of persons specified in the notice to raise or collect or solicit gifts of money or goods by any means whatsoever for any purpose so specified, or to continue by any such means to raise or collect or solicit gifts of money or goods for that purpose.
 
 (9) For the purposes of this section the Minister, or any person authorised by him in that behalf, may from time to time require any society, association, or body of persons, whether incorporated or not, to furnish such information and particulars, and to produce such books, accounts, papers, and other documents, relating to its constitution, proceedings, and activities as the Minister or such authorised person thinks fit.
 
 (10) If any society, association, or body of persons fails or refuses to conform to any requirement of the Minister or any authorised person under the last preceding subsection, every officer and every member of the committee or other governing body thereof commits an offence against this Act.
+
+(11) A notice under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette*; or |  |
+|  | • publish it in a newspaper circulating in the locality in which the matter of the notice arises or to which it relates |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -905,6 +938,11 @@ Every Council shall with respect to its provincial district, have—
 - Section 47(1): amended, on 1 October 1987, by [section 5(1)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
 - Section 47(3): amended, on 17 May 2005, by [section 18(2)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348930) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 - Section 47(3): amended, on 1 October 1987, by [section 5(1)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+- Section 47(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 47(5): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 47(6): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 47(7): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 47(11): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -939,7 +977,25 @@ Nothing contained in [sections 46](#DLM247500) and [47](#DLM247503) shall operat
 
 #### 50 Regulations
 
-The Governor-General may by Order in Council make regulations making provision for all matters deemed necessary for the due administration of, and for giving full effect to, the provisions of this Act.
+(1) The Governor-General may by Order in Council make regulations making provision for all matters deemed necessary for the due administration of, and for giving full effect to, the provisions of this Act.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 50(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM247517"></a>
 
@@ -1002,21 +1058,25 @@ The Governor-General may by Order in Council make regulations making provision f
 
 #### Patriotic Purposes Emergency Regulations 1939, Amendment No 7 (SR 1944/104)
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Patriotic and Canteen Funds Act 1947 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Patriotic and Canteen Funds Act 1947 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
