@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Other Removal Activities) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/284/en/2020-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/284/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2020
+**Version as at:** 28 October 2021
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -22,9 +22,9 @@ At Wellington this 28th day of September 2009
 
 Present:<br>His Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for the Environment.
 
@@ -55,8 +55,6 @@ These regulations come into force on 1 January 2010.
 **ASHRAE designation** means the designation of a refrigerant mix from Standard 34-2007 *Designation and Safety Classification of Refrigerants*, published in 2007 by the American National Standards Institute/American Society of Heating, Refrigerating and Air-Conditioning Engineers, Inc
 
 **category**, in relation to a motor vehicle, means a category of motor vehicle listed in [table 3](#DLM3512573) of Schedule 1
-
-**chief executive** means the chief executive of the department responsible for the administration of [Part 4](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662481) of the Act
 
 **class**, in relation to synthetic greenhouse gases, means—
 
@@ -118,7 +116,7 @@ These regulations come into force on 1 January 2010.
 - Regulation 3(1) **ASHRAE designation**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(1) **category**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(1) **category**: amended, on 21 September 2017, by [regulation 4](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403954) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
-- Regulation 3(1) **chief executive**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 3(1) **chief executive**: revoked, on 28 October 2021, by [regulation 76](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509231) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 3(1) **class**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253320) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 - Regulation 3(1) **class** paragraph (a): amended, on 21 September 2017, by [regulation 4](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403954) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
 - Regulation 3(1) **class** paragraph (b)(i): amended, on 21 September 2017, by [regulation 4](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403954) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
@@ -164,15 +162,30 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 #### 3A Chief executive may issue guidelines or standards
 
-(1) The chief executive may, by notice in the *Gazette*, issue guidelines or standards in relation to the information required to be collected by these regulations.
+(1) The chief executive may issue guidelines or standards in relation to the information required to be collected by these regulations.
 
-(2) The chief executive may, by notice in the *Gazette*, amend or revoke a guideline or standard.
+(2) The chief executive may amend or revoke a guideline or standard.
 
 (3) A participant who complies with a guideline or standard that is issued under this regulation, and is in force, is to be treated as complying with the requirements of these regulations to which the guideline or standard relates.
 
+(4) Guidelines or standards issued under this regulation are secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Regulation 3A: inserted, on 1 January 2011, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 3A: inserted, on 1 January 2011, by [regulation 5](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253357) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Regulation 3A(1): amended, on 28 October 2021, by [regulation 77(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS503514) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 3A(2): amended, on 28 October 2021, by [regulation 77(1)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS503514) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Regulation 3A(4): inserted, on 28 October 2021, by [regulation 77(2)](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS503514) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 
 </details>
 
@@ -426,7 +439,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 1 January 2011, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Heading: added, on 1 January 2011, by [regulation 7](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253360) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 
 </details>
 
@@ -481,7 +494,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 1 January 2011, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
+- Heading: added, on 1 January 2011, by [regulation 7](../2010/336-climate-change-other-removal-activities-amendment-regulations-2010.md#DLM3253360) of the Climate Change (Other Removal Activities) Amendment Regulations 2010 (SR 2010/336).
 
 </details>
 
@@ -1044,25 +1057,29 @@ The following apply on and from 1 January 2017:
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 1 October 2009.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Climate Change (Other Removal Activities) Regulations 2009 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Climate Change (Other Removal Activities) Regulations 2009 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 76](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509231), [77](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS503514)
 
 [Climate Change (Other Removal Activities) Amendment Regulations 2019](../2019/236-climate-change-other-removal-activities-amendment-regulations-2019.md#LMS256044) (LI 2019/236)
 
