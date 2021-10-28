@@ -9,17 +9,17 @@ assent: "1981-07-23"
 
 # Petroleum Demand Restraint Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/12/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/12/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 28 October 2021
 
 **Assent:** 23 July 1981
 
 **Commencement:** 23 July 1981
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -127,7 +127,41 @@ This Act shall bind the Crown.
 - (b) may relate to particular petroleum products or engine fuel or particular classes of petroleum products or engine fuel; or
 - (c) may make different provision in respect of different classes of persons.
 
-(5) All regulations made under this section shall be laid before the House of Representatives not later than the 16th sitting day of the House of Representatives after the day on which they are made.
+(5) Regulations under this section—
+
+- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
+(6) If the regulations authorise the giving, making, revoking, or varying of an instrument referred to in subsection (7),—
+
+- (a) the instrument is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
+
+(7) Subsection (6) applies to the following instruments:
+
+- (a) an Order in Council under subsection (2)(d):
+- (b) a direction, revocation, or variation by the Minister referred to in [section 7](#DLM44036):
+- (c) a direction (other than a direction referred to in paragraph (b)), notice, exemption, consent, or order referred to in subsection (3), unless it applies only to 1 or more named persons.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (7)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (5) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -138,7 +172,9 @@ This Act shall bind the Crown.
 - Section 4(2)(ka): repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 4(4)(a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 4(4)(b): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 4(5): substituted, on 1 January 1987, by [section 27](../1986/114-constitution-act-1986.md#DLM94261) of the Constitution Act 1986 (1986 No 114).
+- Section 4(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 4(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 4(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -158,11 +194,25 @@ This Act shall bind the Crown.
 
 (2) No Order in Council shall be made under any provision to which subsection (1)(b) applies unless the Governor-General in Council is satisfied, in respect of the regulations to which the order relates, as to the matters specified in subparagraph (i) or subparagraph (ii) of subsection (1)(a), and so recites in the Order in Council.
 
-(3) [Section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 has effect subject to subsections (1) and (2).
+(3) [Section 40](../2019/58-legislation-act-2019.md#DLM7298293) of the Legislation Act 2019 has effect subject to subsections (1) and (2).
+
+(4) An order under subsection (1)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Section 5(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 5(3): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 5(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -219,7 +269,7 @@ The explanatory note of regulations made under [section 4(1)](#DLM44028) must in
 - (a) with persons who appear to him to be representative of those suppliers of petroleum products or engine fuel who are likely, in his opinion, to be affected by the directions or with representatives of those persons; and
 - (b) with persons who appear to him to be representative of those users of petroleum products or engine fuel who are likely, in his opinion, to be affected by the directions or with representatives of those persons.
 
-(4) Where the Minister gives, under any petroleum demand restraint regulations, a direction to which this section applies, he shall, as soon as practicable after the giving of that direction, publish in the *Gazette* and lay before the House of Representatives a copy of the direction.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -229,7 +279,7 @@ The explanatory note of regulations made under [section 4(1)](#DLM44028) must in
 - Section 7(2)(b): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 7(3)(a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 7(3)(b): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 7(4): amended, on 1 January 1987, by [section 27](../1986/114-constitution-act-1986.md#DLM94261) of the Constitution Act 1986 (1986 No 114).
+- Section 7(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -249,7 +299,7 @@ The explanatory note of regulations made under [section 4(1)](#DLM44028) must in
 - (a) provide that a person acting in compliance with any such regulations, or with any direction or other instrument made thereunder, shall not be liable or held to account for contravening or failing to satisfy, whether in whole or in part, the requirements of any other enactment or of any contractual obligation relating to, or involving, the acquisition, distribution, supply, or use of petroleum products or engine fuel:
 - (b) make any incidental, supplementary, or transitional provision which is necessary or expedient for carrying out the purposes of this Act.
 
-(3) Nothing in [section 7](#DLM44036)  shall limit the power in [section 4](#DLM44028)  to make regulations as to any matter mentioned in the said section 7 applicable to all, or any class of, persons to whom, or in respect of whom, directions could be given under, or by virtue of, the said section 7.
+(3) Nothing in [section 7](#DLM44036) shall limit the power in [section 4](#DLM44028) to make regulations as to any matter mentioned in the said section 7 applicable to all, or any class of, persons to whom, or in respect of whom, directions could be given under, or by virtue of, the said section 7.
 
 <details><summary>Amendment history</summary>
 
@@ -271,23 +321,64 @@ The explanatory note of regulations made under [section 4(1)](#DLM44028) must in
 
 (3) The operation of any petroleum demand restraint regulations may, if so provided in the regulations, be wholly suspended until they are applied by the Governor-General by Order in Council pursuant to subsection (1).
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 9(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM44043"></a>
 
 #### 10 Suspension of petroleum demand restraint regulations
 
-(1) Where the Minister is satisfied that as a result of exceptional circumstances substantial problems have arisen or will arise in any part of New Zealand from the need to observe all or any of the provisions of any petroleum demand restraint regulations, he may, by public notice, suspend the operation of all or any of those provisions in that part of New Zealand for such period, not exceeding 14 days, as he thinks fit.
+(1) Where the Minister is satisfied that as a result of exceptional circumstances substantial problems have arisen or will arise in any part of New Zealand from the need to observe all or any of the provisions of any petroleum demand restraint regulations, he may, by notice, suspend the operation of all or any of those provisions in that part of New Zealand for such period, not exceeding 14 days, as he thinks fit.
 
-(2) The Minister may, by public notice, vary or revoke any notice issued under subsection (1).
+(2) The Minister may, by notice, vary or revoke any notice issued under subsection (1).
 
 (3) No notice under subsection (1) or subsection (2) shall be in force for more than 14 days, without prejudice to the issue of another notice under subsection (1) at or before the end of that period.
 
-(4) Where the first publication of a notice given under subsection (1) or subsection (2) is in a newspaper or in a radio or television broadcast, the Minister shall cause that notice to be gazetted within 7 days after the date of its first publication.
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(5) In this section **public notice** means a notice published—
+(5) The Minister may also publish a summary of the matters contained in the notice—
 
-- (a) in the *Gazette*; or
+- (a) *\[Repealed\]*
 - (b) in a newspaper circulating in the part of New Zealand to which the notice relates; or
 - (c) in a radio or television broadcast made by the Broadcasting Corporation of New Zealand or other holder of a warrant under the Broadcasting Act 1976.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • publish it in a newspaper circulating in the part of New Zealand to which the notice relates |  |
+|  | • publish it in a radio or television broadcast made by the Broadcasting Corporation of New Zealand or other holder of a warrant under the Broadcasting Act 1976 |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 10(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 10(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 10(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 10(5)(a): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM44045"></a>
 
@@ -305,12 +396,16 @@ The explanatory note of regulations made under [section 4(1)](#DLM44028) must in
 
 #### 12 Publication or notification is sufficient notice
 
-The publication in the *Gazette* or in accordance with the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of any petroleum demand restraint regulations, or of any Order in Council, order, notice, warrant, licence, or other act of authority under this Act or under any petroleum demand restraint regulations must be treated for all purposes as notice of the act of authority to all persons concerned, and in any prosecution under this Act the liability of the defendant must be determined accordingly.
+(1) The publication in the *Gazette* of any order, notice, warrant, licence, or other act of authority other than the making of any secondary legislation under this Act or under any petroleum demand restraint regulations must be treated for all purposes as notice of the act of authority to all persons concerned, and in any prosecution under this Act the liability of the defendant must be determined accordingly.
+
+(2) In relation to secondary legislation, *see* [sections 80](../2019/58-legislation-act-2019.md#LMS38631) and [81](../2019/58-legislation-act-2019.md#DLM7298367) of the Legislation Act 2019.
 
 <details><summary>Amendment history</summary>
 
 - Section 12: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 12: amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Section 12(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 12(1): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Section 12(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -347,14 +442,14 @@ The publication in the *Gazette* or in accordance with the [Legislation Act 2012
 
 (5) The delegation by the Minister or by any other person of any powers conferred on him by or under this Act or by or under any petroleum demand restraint regulations shall not prevent the personal exercise of those powers by the Minister or by that other person.
 
-(6) Subject to [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999, the Minister shall not delegate the powers conferred on him by [section 7](#DLM44036) or [section 10](#DLM44043) of this Act.
+(6) Subject to [section 47](../2019/58-legislation-act-2019.md#DLM7298306) of the Legislation Act 2019, the Minister shall not delegate the powers conferred on him by [section 7](#DLM44036) or [section 10](#DLM44043) of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 14(1): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 14(2): amended, on 13 January 1984, by section 14 of the Local Government Amendment Act 1983 (1983 No 132).
+- Section 14(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 14(6): amended, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
-- Section 14(6): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 
 </details>
 
@@ -517,7 +612,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 (10) In this section,—
 
-**motor vehicle** has the meaning given to it in section 2(1) of the Land Transport Act 1998
+**motor vehicle** has the meaning given to it in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **use**, in relation to a motor vehicle, includes driving, drawing, or propelling by means of another vehicle, and permitting to be on a road.
 
@@ -605,21 +700,25 @@ Nothing in this Act shall derogate from the provisions of—
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Petroleum Demand Restraint Act 1981 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Petroleum Demand Restraint Act 1981 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
@@ -656,8 +755,6 @@ Public Safety Conservation Act Repeal Act 1987 (1987 No 181): [section 2(c)](htt
 Economic Stabilisation Act Repeal Act 1987 (1987 No 126): [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/126-economic-stabilisation-act-repeal-act-1987.md)
 
 Official Information Amendment Act 1987 (1987 No 8): [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353)
-
-Constitution Act 1986 (1986 No 114): [section 27](../1986/114-constitution-act-1986.md#DLM94261)
 
 Local Government Amendment Act 1983 (1983 No 132): section 14
 
