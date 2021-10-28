@@ -9,17 +9,17 @@ assent: "1964-11-02"
 
 # Continental Shelf Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/28-continental-shelf-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/28-continental-shelf-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/28-continental-shelf-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/28/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/28-continental-shelf-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/28-continental-shelf-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/28-continental-shelf-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/28/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 3 November 1964
 
 **Commencement:** 3 November 1964
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Foreign Affairs and Trade.
 
@@ -57,6 +57,18 @@ This Act may be cited as the Continental Shelf Act 1964.
 
 (2) For the purposes of implementing any international agreement, or for any other purpose in accordance with international law, the Governor-General may from time to time, by Order in Council, delineate the actual boundaries of the continental shelf.
 
+(3) An order under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(1) subsection number: inserted, on 1 October 1977 (applying to the parts of New Zealand specified in [Part B](../../../secondary-legislation/pco-drafted/1977/245-territorial-sea-and-exclusive-economic-zone-act-commencement-order-1977.md#DLM58461) of the Schedule of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act Commencement Order 1977), by [section 33(1)](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442752) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
@@ -66,6 +78,7 @@ This Act may be cited as the Continental Shelf Act 1964.
 - Section 2(1) **mineral**: inserted, on 1 October 1977 (applying to the parts of New Zealand specified in [Part B](../../../secondary-legislation/pco-drafted/1977/245-territorial-sea-and-exclusive-economic-zone-act-commencement-order-1977.md#DLM58461) of the Schedule of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act Commencement Order 1977), by [section 33(1)](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442752) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
 - Section 2(1) **seaward-side boundaries**: added, on 15 December 2005, by [section 3(2)](../2005/96-continental-shelf-amendment-act-2005.md#DLM361165) of the Continental Shelf Amendment Act 2005 (2005 No 96).
 - Section 2(2): added, on 1 October 1977 (applying to the parts of New Zealand specified in [Part B](../../../secondary-legislation/pco-drafted/1977/245-territorial-sea-and-exclusive-economic-zone-act-commencement-order-1977.md#DLM58461) of the Schedule of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act Commencement Order 1977), by [section 33(1)](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442752) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
+- Section 2(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -88,6 +101,18 @@ All rights that are exercisable by New Zealand with respect to the continental s
 
 (2) The Governor-General may from time to time, by Order in Council, modify or exclude any of the provisions of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) to such extent as may be necessary for the purpose of giving full effect to the provisions of this section.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 4(1): amended, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
@@ -96,6 +121,7 @@ All rights that are exercisable by New Zealand with respect to the continental s
 - Section 4(1)(c): amended, on 1 September 1972, by section 6(1) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
 - Section 4(1)(d): repealed, on 1 October 1975, by section 9 of the Petroleum Amendment Act 1975 (1975 No 43).
 - Section 4(2): amended, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
+- Section 4(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -199,11 +225,24 @@ From the commencement of this section, the [Crown Minerals Act 1991](../1991/70-
 - (a) modify or exclude any of the provisions of the enactments referred to in subsection (1) to such extent as may be necessary for the purposes of giving full effect to the provisions of that subsection:
 - (b) declare that the provisions of subsection (1) shall apply with respect to any other sedentary species of shellfish or to sedentary sponges.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 6(1): amended, on 1 January 1966, by section 11 of the Territorial Sea and Fishing Zone Act 1965 (1965 No 11).
 - Section 6(1)(a): amended, on 1 January 1966, by section 11 of the Territorial Sea and Fishing Zone Act 1965 (1965 No 11).
 - Section 6(1)(c): repealed, on 1 January 1966, by section 11 of the Territorial Sea and Fishing Zone Act 1965 (1965 No 11).
+- Section 6(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -232,9 +271,28 @@ provided that a person so charged may be arrested or a warrant for his arrest ma
 
 (5) In this section the term **device** includes any ship or floating platform or aircraft that is used in connection with any installation or device.
 
+(6) An order under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(7) However, subsection (6) does not apply to the following instruments made under subsection (2) in reliance on [section 9](#DLM351685):
+
+- (a) an Ordinance of the Legislative Assembly of the Cook Islands:
+- (b) an Ordinance of the Niue Assembly.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 7(1)(e): amended, on 1 January 1967, pursuant to section 311(1) of the Customs Act 1966 (1966 No 19).
+- Section 7(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 7(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -259,6 +317,23 @@ provided that a person so charged may be arrested or a warrant for his arrest ma
 
 (2) In this section the term **continental shelf** includes the seabed and subsoil of the submarine areas within the territorial limits of New Zealand.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(4) However, subsection (3) does not apply to regulations made under this section by the following instruments in reliance on [section 9](#DLM351685):
+
+- (a) an Ordinance of the Legislative Assembly of the Cook Islands:
+- (b) an Ordinance of the Niue Assembly.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 8(1)(a): repealed, on 28 June 2013, by [section 171](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956359) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
@@ -267,6 +342,8 @@ provided that a person so charged may be arrested or a warrant for his arrest ma
 - Section 8(1)(g): repealed, on 28 June 2013, by [section 171](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956359) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 8(1)(i): repealed, on 28 June 2013, by [section 171](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956359) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 8(1)(j): repealed, on 28 June 2013, by [section 171](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956359) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 8(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 8(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -292,21 +369,25 @@ provided that a person so charged may be arrested or a warrant for his arrest ma
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Continental Shelf Act 1964 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Continental Shelf Act 1964 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part 3](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85588)
 
