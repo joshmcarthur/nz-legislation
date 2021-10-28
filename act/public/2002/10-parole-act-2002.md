@@ -9,17 +9,17 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 5 May 2002
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice and the Department of Corrections.
 
@@ -37,9 +37,22 @@ This Act is the Parole Act 2002.
 
 (2) [Section 99](#DLM139382) comes into force on the day after the date on which this Act receives the Royal assent.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(1): this Act (except section 99) brought into force, on 30 June 2002, by [clause 2](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131767) of the Parole Act Commencement Order 2002 (SR 2002/177).
+- Section 2(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2743,7 +2756,7 @@ If no interim recall order is made following a recall application, the Board mus
 
 #### 74 Regulations
 
-The Governor-General may, from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may, from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing forms for the purpose of this Part and [Part 1A](#DLM139601):
 - (b) prescribing the manner in which the key dates and non-parole periods of sentences of imprisonment are to be determined:
@@ -2752,10 +2765,23 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 - (e) prescribing offences in respect of the contravention of, or non-compliance with, any regulations made under this section and the amounts of the fines that may be imposed in respect of those offences, which fines must not exceed $500:
 - (f) generally providing for any other matters that are contemplated by, or necessary for giving full effect to, this Part and [Part 1A](#DLM139601), and their due administration.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 74(a): amended, on 7 July 2004, by [section 10(a)](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304077) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 74(f): amended, on 7 July 2004, by [section 10(b)](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304077) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 74(1)(a): amended, on 7 July 2004, by [section 10(a)](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304077) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 74(1)(f): amended, on 7 July 2004, by [section 10(b)](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304077) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 74(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2771,7 +2797,7 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 
 #### 74A Rules about drug and alcohol testing and monitoring
 
-The chief executive may, by notice in the *Gazette*, make rules for all or any of the following purposes:
+(1) The chief executive may make rules for all or any of the following purposes:
 
 - (a) prescribing, for the purposes of [section 16B(2)(a) and (c)](#DLM7254351), 1 or more types of testing procedure that an offender to whom section 16B applies may be required to undergo:
 - (b) specifying how often each of the prescribed testing procedures may be carried out:
@@ -2785,9 +2811,27 @@ The chief executive may, by notice in the *Gazette*, make rules for all or any o
   - (ii) psychoactive substances:
   - (iii) alcohol.
 
+(2) Rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • make it available on an Internet site that is maintained by or on behalf of the Department of Corrections and that is, so far as practicable, publicly available free of charge |  |
+|  | • make it available for public inspection free of charge |  |
+|  | • make it available for purchase at a reasonable price |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 74A: inserted, on 15 May 2017, by [section 10](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017151) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 74A(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 74A(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2821,19 +2865,13 @@ The chief executive may, by notice in the *Gazette*, make rules for all or any o
 
 #### 74C Availability of rules about drug and alcohol testing and monitoring, and status under Legislation Act 2012
 
-(1) The chief executive must ensure that any rules made under [section 74A](#DLM7255732) are, while in force, made available—
-
-- (a) on an Internet site that is maintained by or on behalf of the Department of Corrections and that is, so far as practicable, publicly available free of charge; and
-- (b) for public inspection free of charge; and
-- (c) for purchase at a reasonable price.
-
-(2) Rules made under [section 74A](#DLM7255732) are disallowable instruments, but not legislative instruments, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 74C: inserted, on 15 May 2017, by [section 10](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017151) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 74C: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM139318"></a>
 
@@ -4409,14 +4447,17 @@ An offender who is subject to an extended supervision order or interim supervisi
 
 #### 107U Rules about court practice and procedure
 
-The Governor-General may from time to time, by Order in Council, make rules regulating the practice and procedure of courts in proceedings under [section 107I](#DLM139630), [107M](#DLM139644), or [107RA](#DLM6366651).
+(1) The Governor-General may from time to time, by Order in Council, make rules regulating the practice and procedure of courts in proceedings under [section 107I](#DLM139630), [107M](#DLM139644), or [107RA](#DLM6366651).
+
+(2) *See* [section 148](../2016/48-senior-courts-act-2016.md#DLM5759504) of the Senior Courts Act 2016 and [section 228](../2016/49-district-court-act-2016.md#DLM6942629) of the District Court Act 2016, which provide that court rules are secondary legislation.
 
 1991 No 120 [s 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 107U: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 107U: amended, on 12 December 2014, by [section 26](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010244) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107U(1): amended, on 12 December 2014, by [section 26](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010244) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107U(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5184,21 +5225,25 @@ Sections 44, 47, and 49 of the principal Act, as in force immediately before the
 
 (2) In relation to an extended supervision order made before the commencement of this section and to the person in respect of whom it is made, each reference to standard extended supervision conditions in sections 107J and 107K must be read as a reference to standard release conditions.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Parole Act 2002 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Parole Act 2002 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
