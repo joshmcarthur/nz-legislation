@@ -9,11 +9,25 @@ assent: "2015-12-10"
 
 # Legislation (Confirmable Instruments) Amendment Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/120/en/2015-12-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/120/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 10 December 2015
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Justice and the Parliamentary Counsel Office.
+
+<details><summary>Amendment history</summary>
+
+- Legislation (Confirmable Instruments) Amendment Act 2015: repealed, on 28 October 2021, pursuant to [section 10](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265622) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -842,7 +856,7 @@ After [section 78](../2004/16-maritime-security-act-2004.md#DLM241880), insert:
 
 #### National Animal Identification and Tracing Act 2012 (2012 No 2)
 
-Replace [section 64](../2004/16-maritime-security-act-2004.md#DLM241880) with:
+Replace [section 64](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430558) with:
 
 > #### 64 Levy regulations are confirmable instruments
 >
@@ -1098,10 +1112,22 @@ Replace [section 96](../2003/114-wine-act-2003.md#DLM223248) with:
 > - (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 > - (c) the stated time is the applicable deadline under section 47C(1)(a) or (b) of that Act.
 
-**Legislative history**
+**Notes**
 
-2015-12-09 Divided from Subordinate Legislation Confirmation Bill (Bill 28–2) by Clerk of the House, third reading
+### 1 General
 
-2015-12-10 Royal assent
+This is a consolidation of the Legislation (Confirmable Instruments) Amendment Act 2015 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-This Act is administered by the Ministry of Justice and the Parliamentary Counsel Office.
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 10](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265622)
