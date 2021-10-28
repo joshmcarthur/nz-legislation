@@ -9,17 +9,17 @@ assent: "1969-10-23"
 
 # Taratahi Agricultural Training Centre (Wairarapa) Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/138/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/138/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 24 October 1969
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Primary Industries.
 
@@ -120,13 +120,25 @@ In this Act, unless the context otherwise requires,—
 
 (2A) The Governor-General may from time to time, by Order in Council, amend any of paragraphs (a) to (d) of subsection (2) to provide for a change of name of any organisation referred to in those paragraphs or for another organisation to be a nominating organisation if the Governor-General considers that the other organisation is a clear successor to the first-mentioned organisation.
 
-(2B) An Order in Council made under subsection (2A) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2B) *\[Repealed\]*
 
 (3) The members of the trust board other than the chief executive of the new Ministry shall be appointed by the Minister, they shall be appointed for a term of 4 years, and shall be eligible for reappointment:
 
 provided that the members of the committee of trustees referred to in the Preamble holding office at the commencement of this Act shall be members of the trust board as if they had been appointed under this section, and, subject to [section 4](#DLM394095), shall hold office for the remainder of the term for which they were appointed to be members of that committee.
 
+(4) An order under subsection (2A) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (4) *\[Repealed\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -138,8 +150,9 @@ provided that the members of the committee of trustees referred to in the Preamb
 - Section 3(2)(g): amended, on 1 March 1998, pursuant to [section 5(1)(a)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 3(2)(h): substituted, on 2 September 1996, by [section 2(1)(c)](../1996/148-taratahi-agricultural-training-centre-wairarapa-amendment-act-1996.md#DLM407217) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996 (1996 No 148).
 - Section 3(2A): inserted, on 2 September 1996, by [section 2(2)](../1996/148-taratahi-agricultural-training-centre-wairarapa-amendment-act-1996.md#DLM407217) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1996 (1996 No 148).
-- Section 3(2B): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 3(2B): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 3(3): amended, on 1 March 1998, pursuant to [section 5(1)(a)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Section 3(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 3(4): repealed, on 12 December 2000, by [section 3(2)](../2000/83-taratahi-agricultural-training-centre-wairarapa-amendment-act-2000.md#DLM78383) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 2000 (2000 No 83).
 
 </details>
@@ -415,27 +428,29 @@ The trust board must provide to the Minister a report of its operations during e
 - (a) All that area of land in the Wellington Land District containing 409 acres, 1 rood, and 15 perches, more or less, situated in Block VIII, Tiffin Survey District, being Sections 55 to 58 inclusive on the plan of the Taratahi Plain Block, and being the whole of the land comprised and described in certificate of title, Volume 188, folio 285, Wellington Land Registry.
 - (b) All that area of land in the Wellington Land District containing 329 acres, 2 roods, and 25 perches, more or less, situated in the Tiffin and Otahoua Survey Districts, being Sections 51 and 59 on the plan of the Taratahi Plain Block, and also a piece of land situated between the said sections and the bed of the Waingawa River and formed by accretion, and being the whole of the land comprised and described in certificate of title, Volume 188, folio 286, Wellington Land Registry.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Taratahi Agricultural Training Centre (Wairarapa) Act 1969 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Taratahi Agricultural Training Centre (Wairarapa) Act 1969 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 2010](../2010/89-taratahi-agricultural-training-centre-wairarapa-amendment-act-2010.md#DLM3044700) (2010 No 89)
 
