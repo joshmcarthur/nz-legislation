@@ -9,17 +9,17 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 1 December 1982
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -245,13 +245,26 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 (5) The Governor-General may from time to time, by Order in Council, extend or restrict the range of accounting records and documents that are open to inspection by the public.
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1909 No 12 s 7
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 5(2A): inserted, on 1 April 2019, by [section 6(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223331) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 5(2B): inserted, on 1 April 2019, by [section 6(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223331) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 5(3)(b): replaced, on 1 April 2019, by [section 6(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223331) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 5(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -369,7 +382,7 @@ The Registrar may from time to time prepare, cause to be circulated, or publish,
 - (a) societies (in this Act called friendly societies) established to provide by voluntary subscriptions of the members, with or without the aid of donations, for any of the purposes specified in [Schedule 1](#DLM61311):
 - (b) societies (in this Act called benevolent societies) established for any benevolent or charitable purpose:
 - (c) societies (in this Act called working men's clubs) established for the purposes of social intercourse, mutual helpfulness, and recreation:
-- (d) societies (in this Act called specially authorised societies) established for any purpose which the Minister may, by notice in the *Gazette*, authorise as a purpose to which the provisions of this Act, or such of them as are specified in the notice, ought to be extended.
+- (d) societies (in this Act called specially authorised societies) established for any purpose which the Minister may, by notice, authorise as a purpose to which the provisions of this Act, or such of them as are specified in the notice, ought to be extended.
 
 (2) No society or branch shall first be registered under this Part unless it consists of at least 7 adults.
 
@@ -382,11 +395,26 @@ The Registrar may from time to time prepare, cause to be circulated, or publish,
 - (a) the rules shall bind the society or registered branch and its members, and all persons claiming through them respectively, to the same extent as if each member had subscribed his name and (where appropriate) affixed his seal, and there were in such rules a covenant on the part of himself, his executors and administrators, to conform to such rules subject to the provisions of this Act:
 - (b) all money payable by a member to the society or to a registered branch shall be deemed to be a debt due from such member to the society or registered branch, and shall be recoverable as such.
 
+(5) A notice under subsection (1)(d) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1909 No 12 ss 11, 18(2); 1915 No 64 s 6; 1975 No 21 s 2
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Section 11(1)(d): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 11(3A): inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 11(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -661,9 +689,27 @@ Credit Unions Act 1976 s 20 (SA)
 
 #### 27 Society or branch to supply copy of rules
 
-Every registered society or branch shall deliver to any person on request, on payment of a sum not exceeding $5 or such other sum as may be prescribed from time to time by the Governor-General by Order in Council, a copy of the rules of the society or branch.
+(1) Every registered society or branch shall deliver to any person on request, on payment of a sum not exceeding $5 or such other sum as may be prescribed from time to time by the Governor-General by Order in Council, a copy of the rules of the society or branch.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1909 No 12 s 33; 1975 No 21 s 3
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 27(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Trustees and officers
 
@@ -887,9 +933,28 @@ Friendly Societies Act 1974 s 61 (UK)
 - (b) the date on which the member joined the society or branch:
 - (c) the date on which any person ceased to be a member.
 
-(2) The register of members shall also show such other particulars as may from time to time be prescribed by the Registrar.
+(2) The register of members shall also show such other particulars as may from time to time be prescribed, by notice, by the Registrar.
 
 (3) The register shall be kept at the registered office of the society or branch, and shall be open to inspection during ordinary office hours by any member of the society or branch.
+
+(4) A notice under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 40(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 40(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM59864"></a>
 
@@ -917,13 +982,26 @@ Friendly Societies Act 1974 s 61 (UK)
 
 (4) This section does not apply to a licensed insurer.
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1909 No 12 s 51; 1972 No 61 s 2(1); 1975 No 21 s 4
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 42(1): amended, on 30 October 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/353-friendly-societies-and-credit-unions-maximum-gross-sum-order-2008.md#DLM1611406) of the Friendly Societies and Credit Unions (Maximum Gross Sum) Order 2008 (SR 2008/353).
 - Section 42(1): amended, on 5 August 2004, by [clause 3](../../../secondary-legislation/pco-drafted/2004/210-friendly-societies-and-credit-unions-maximum-annuity-order-2004.md#DLM272598) of the Friendly Societies and Credit Unions (Maximum Annuity) Order 2004 (SR 2004/210).
 - Section 42(4): added, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 42(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -949,12 +1027,25 @@ Friendly Societies Act 1974 s 61 (UK)
 
 (9) The Governor-General may, from time to time by Order in Council, amend the amount specified in subsection (2) as being the maximum amount that may be nominated under this section.
 
+(10) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1909 No 12 s 57; 1975 No 21 s 6; Friendly Societies Act 1974 s 66 (UK)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 43(3): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 43(5): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 43(10): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2367,7 +2458,19 @@ Credit Union Act 1969 s 28 (NSW)
 
 provided that the prohibition effected by this subsection shall not apply to any person using the words “savings society” or “loan society” or any cognate term or derivative of those words in reference to itself as at the commencement of this Act.
 
+(4) An order under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 Credit Union Act 1969 s 28(3) (NSW)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -2378,6 +2481,7 @@ Credit Union Act 1969 s 28(3) (NSW)
 - Section 99(2): amended, on 1 April 2019, by [section 15(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223341) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 99(3): amended, on 1 April 2019, by [section 15(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223341) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 99(3) proviso: amended, on 1 April 2019, by [section 15(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223341) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 99(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3341,9 +3445,28 @@ Where it appears to the Registrar to be necessary or desirable that the financia
 - (b) the date on which the member joined the credit union or changed category as a member:
 - (c) the date on which any person ceased to be a member.
 
-(3) The register of members shall also show such other particulars as may from time to time be prescribed by the Registrar.
+(3) The register of members shall also show such other particulars as may from time to time be prescribed, by notice, by the Registrar.
 
 (4) The register shall be kept at the registered office of the credit union, and shall be open to inspection during ordinary office hours by any member of the credit union.
+
+(5) A notice under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 130(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 130(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM60859"></a>
 
@@ -3388,13 +3511,26 @@ Every credit union must keep available for inspection (without charge), by a mem
 
 (5) Every credit union which, at any time, fails to maintain in force a policy of insurance complying with the requirements of this section, and every member of the committee of management of such a credit union, commits an offence and shall be liable on conviction to a fine not exceeding $1,000.
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 Credit Unions Act 1979 s 15 (UK)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 133(1): replaced, on 1 April 2019, by [section 32(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223369) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 133(4): repealed, on 1 April 2019, by [section 32(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223369) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 133(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 133(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4341,7 +4477,7 @@ the person for whom the appeal is provided or the person aggrieved shall have a 
 
 #### 152 Regulations
 
-The Governor-General may, from time to time by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may, from time to time by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing fees payable in relation to any matter under this Act:
 - (b) prescribing the proper allowances to be made by a credit union for contingent liability for loss in respect of any loan made by that credit union:
@@ -4349,9 +4485,22 @@ The Governor-General may, from time to time by Order in Council, make regulation
 - (ca) prescribing matters as referred to in [section 135B](#LMS185592), [140(4)](#DLM60880), [140A(1)(a) or (2)](#LMS187032), [140I(1)](#LMS187100), [140J(1) or (2)](#LMS187107), or [140K(2)(a)](#LMS187118):
 - (d) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 152(ca): inserted, on 1 April 2019, by [section 47](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223519) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 152(1)(ca): inserted, on 1 April 2019, by [section 47](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223519) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 152(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4582,10 +4731,23 @@ All fines imposed on a member by a registered society or branch pursuant to its 
 
 (2) The Governor-General may, by Order in Council, specify a date as the specified date for the purposes of this Part.
 
+(3) An order under subclause (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 1: inserted, on 1 April 2019, by [section 52](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223524) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Schedule 1AA clause 1(2): 1 January 2020 is the **specified date**, on 1 April 2019, by [clause 3](../../../secondary-legislation/pco-drafted/2018/169-friendly-societies-and-credit-unions-specified-date-order-2018.md#LMS76620) of the Friendly Societies and Credit Unions (Specified Date) Order 2018 (LI 2018/169).
+- Schedule 1AA clause 1(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4850,46 +5012,27 @@ Neither the incorporation of the existing credit union nor anything in or effect
 [s 11](#DLM59829)
 
 - (1) For the relief or maintenance of the members of the society, their spouses, civil union partners, or de facto partners (in this schedule referred to as a member's **spouse or partner**) (including any former spouse or partner), children (including step-children), fathers, mothers, brothers, sisters, nephews, nieces, or wards being orphans, during sickness or other infirmity (whether bodily or mental) or at any age after 50 or when their spouse or partner has died, or for the relief or maintenance of the orphan children (including step-children) of members during minority or at any later time while they are receiving full-time education.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 1: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-
-</details>
-
 - (2) For insuring money to be paid—
   - (a) on the birth of a member's child; or
   - (b) on the death of a member; or
   - (c) for the funeral expenses of a member, the spouse or partner (including any former spouse or partner), or child of a member, or of the surviving spouse or partner of a member; or
   - (d) with respect to persons of the Jewish persuasion, during the period of confined mourning; or
   - (e) in respect of loan balances or shares in a credit union, where the common bond of members of the credit union is membership of the society.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 2(c): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-
-</details>
-
 - (3) For the relief or maintenance of members when travelling in search of employment, or when in distressed circumstances.
 - (4) For medical or surgical attendance, relief, or requisites for members, their spouses or partners (including any former spouse or partner), children (including step-children), fathers, mothers, brothers, sisters, nephews, nieces, or wards being orphans.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 4: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-
-</details>
-
 - (5) For the endowment of members or nominees of members at any age or on marriage or entry into civil union.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 1 clause 5: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-
-</details>
-
 - (6) For insuring money to be paid to a member of the society on the duration for a specified period of the member's life, either with or without provision for the payment of money in the event of his or her death before the expiry of that period.
 - (7) For the insurance against fire of the tools or implements of the trade or calling of the members.
 - (8) For guaranteeing the performance of their duties by officers and employees of the society or of any of its branches.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 item 1: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 1 item 2(c): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 1 item 4: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 1 item 5: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+
+</details>
 
 <a id="DLM61326"></a>
 
@@ -4913,11 +5056,22 @@ Neither the incorporation of the existing credit union nor anything in or effect
 - (11) The voluntary dissolution of the society by the consent of at least 75% of the number of its members.
 - (12) The right of members of the society to apply to the Registrar for an investigation of the affairs of the society or for winding it up.
 - (13) In the case of friendly societies, the keeping of a separate account of the expenses of management and of all contributions and other money which may be applied to those expenses.
-- (14) Such other matters as may be specified by the Registrar.
+- (14) Such other matters as may be specified by the Registrar by notice. Any such notice is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under item 14** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 item 6: amended, on 1 April 2014, by [section 84](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740459) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Schedule 2 item 14: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4943,12 +5097,23 @@ Neither the incorporation of the existing credit union nor anything in or effect
 - (11) The voluntary dissolution of the branch by the consent of the central body and of at least 75% of the number of its members.
 - (12) The right of members of the branch to apply to the Registrar for an investigation of the affairs of the branch or for winding it up.
 - (13) In the case of a branch of a friendly society, the keeping of a separate account of the expenses of management and of all contributions and other money which may be applied to those expenses.
-- (14) Such other matters as may be specified by the Registrar.
+- (14) Such other matters as may be specified by the Registrar by notice. Any such notice is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under item 14** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 item 6: amended, on 1 April 2014, by [section 85](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740460) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Schedule 3 item 9: replaced, on 15 April 2004, by [section 6](../2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md#DLM244512) of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
+- Schedule 3 item 14: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4964,57 +5129,43 @@ Neither the incorporation of the existing credit union nor anything in or effect
 - (4) The qualifications for, and the terms of, admission to membership of the credit union, including any special provision for the insurance of members in relation to their shares.
 - (5) The manner of holding meetings (and of giving notice, when required, of the business to be transacted at any meeting), provision for the calling of an annual general meeting, and the manner of making, altering, or rescinding rules.
 - (6) The appointment and removal of a committee of management (by whatever name known) and of other officers.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 4 clause 6: replaced, on 1 April 2019, by [section 53(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223525) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
-
-</details>
-
 - (7) The denomination of share capital and a determination of the minimum and maximum amount of the interest in the shares of the credit union which may be held by any member.
 - (8) Provision for the manner of withdrawal of shares and for payment of the balance due thereon on withdrawal from the credit union.
 - (9) The mode and circumstances, expressed either generally or specifically, in which loans to members are to be made and repaid, including any special provision for the insurance of members in relation to loans made to them.
 - (9A) Whether or not the credit union is to make loans of the kind referred to in [section 110(1)(b)](#DLM60811) and, if it is, the mode and circumstances, expressed either generally or specifically, in which the loans are to be made and repaid, including any special provision for the insurance of any person to whom a loan is made.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 4 clause 9A: inserted, on 1 April 2019, by [section 53(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223525) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
-
-</details>
-
 - (10) The investment of funds, the keeping of the accounts, and the audit of the accounts at least once a year.
 - (11) Annual returns to the Registrar relating to the affairs and numbers of members of the credit union.
 - (12) The inspection of the books and accounts of the credit union by every person having an interest in the funds of the credit union.
 - (13) The manner in which disputes of a kind referred to in [section 78(2)](#DLM60240) must be settled.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 4 clause 13: substituted, on 15 April 2004, by [section 7](../2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md#DLM244514) of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
-
-</details>
-
 - (14) Provision for the withdrawal of members from the credit union and for the claims of the representatives of deceased members or the trustees of the property of bankrupt members, and for the payment of nominees.
 - (15) Provision for terminating the membership of members in order to comply with the limit provided for on the number of non-qualifying members of a credit union and for the repayment of the shares held by, and of any loans made to, a member whose membership is terminated for such a purpose.
 - (16) The right of members of the credit union to apply to the Registrar for an investigation of the affairs of the credit union.
 - (16A) Provision about when, and by whom, a request may be made under [section 140(2)(b)](#DLM60880).
-
-<details><summary>Amendment history</summary>
-
-- Schedule 4 clause 16A: inserted, on 1 April 2019, by [section 53(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223525) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
-
-</details>
-
 - (17) Provision requiring, on the credit union’s winding-up under [section 137A](#LMS185778) or [138](#DLM60874) or on or before its removal from the register under [section 140](#DLM60880), any assets remaining after the payment of debts, repayment of share capital, and discharge of other liabilities—
   - (a) to be transferred to another credit union, or an association of credit unions; or
   - (b) if not so transferred, to be applied for charitable purposes.
+- (18) Such other matters as may be specified by the Registrar by notice. Any such notice is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under item 18** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 17: replaced, on 1 April 2019, by [section 53(4)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223525) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Schedule 4 item 6: replaced, on 1 April 2019, by [section 53(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223525) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Schedule 4 item 9A: inserted, on 1 April 2019, by [section 53(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223525) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Schedule 4 item 13: substituted, on 15 April 2004, by [section 7](../2004/28-friendly-societies-and-credit-unions-amendment-act-2004.md#DLM244514) of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
+- Schedule 4 item 16A: inserted, on 1 April 2019, by [section 53(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223525) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Schedule 4 item 17: replaced, on 1 April 2019, by [section 53(4)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223525) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Schedule 4 item 18: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
-
-- (18) Such other matters as may be specified by the Registrar.
 
 <a id="DLM61377"></a>
 
@@ -5251,21 +5402,25 @@ Sections 64 to 85 amend the Friendly Societies and Credit Unions Act 1982 (the p
 
 (3) This section is subject to sections 55 and 56 of the Financial Reporting Act 2013 (which require issuers, on a transitional basis, to continue complying with the Financial Reporting Act 1993 and provide transitional rules for FMC reporting entities).
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Friendly Societies and Credit Unions Act 1982 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Friendly Societies and Credit Unions Act 1982 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
