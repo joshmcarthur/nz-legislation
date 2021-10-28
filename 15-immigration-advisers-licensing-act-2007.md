@@ -9,17 +9,17 @@ assent: "2007-05-04"
 
 # Immigration Advisers Licensing Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 4 May 2007
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -77,11 +77,11 @@ In this Act, unless the context otherwise requires,—
 - (b) computing or data entry:
 - (c) recording information on any form, application, request, or claim on behalf and under the direction of another person
 
-**code of conduct** means a code of conduct approved by the Minister under [section 37](#DLM407342) and published or notified in accordance with [section 38(1)(a)](#DLM407343)
+**code of conduct** means a code of conduct made under [section 37](#DLM407342)
 
 **company** has the meaning given to it by [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993; and includes companies or bodies corporate registered or formed outside New Zealand
 
-**competency standards** means the competency standards approved by the Minister under [section 36](#DLM407341) and published or notified in accordance with [section 38(1)(a)](#DLM407343)
+**competency standards** means the competency standards made under [section 36](#DLM407341)
 
 **Department** means the Department of Labour, or such other department of State that has, with the authority of the Prime Minister, assumed responsibility for the administration of this Act
 
@@ -132,6 +132,8 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 5 **code of conduct**: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5 **competency standards**: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 5 **immigration application or request**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 5 **immigration matter**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 5 **permit**: repealed, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
@@ -269,6 +271,24 @@ The following persons are exempt from the requirement to be licensed:
 
 (7) A removal of the exemption provided for in [section 11(h)](#DLM407312) by regulations made under subsection (1) may be in respect of all or any 1 or more classes of person to whom the exemption relates, and the removal or retention of the exemption may be subject to any terms and conditions specified in the regulations.
 
+(8) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 12(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM407314"></a>
 
 #### 13 Process for Minister to make recommendation
@@ -303,6 +323,24 @@ The following persons are exempt from the requirement to be licensed:
 (3) After considering the report provided by the Registrar, the Minister may recommend to the Governor-General that the exemption in question be removed or amended.
 
 (4) The Governor-General may, by Order in Council made on the recommendation of the Minister under subsection (3), make regulations revoking or amending any exemption granted by regulations made under [section 12(1)(a)](#DLM407313).
+
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 14(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM407316"></a>
 
@@ -596,7 +634,7 @@ If no application for the renewal of a licence is made on or before the date on 
 
 - (a) to establish and maintain a register of licensed immigration advisers:
 - (b) to administer the licensing regime for immigration advisers:
-- (c) to develop and maintain competency standards and a code of conduct for immigration advisers:
+- (c) to develop, make, and maintain competency standards and a code of conduct for immigration advisers:
 - (d) to facilitate the education and professional development of immigration advisers:
 - (e) to facilitate public awareness of matters relating to the provision of immigration advice:
 - (f) to investigate and take enforcement action in relation to offences under this Act:
@@ -606,11 +644,17 @@ If no application for the renewal of a licence is made on or before the date on 
 
 (2) The Registrar is responsible to the chief executive for carrying out the functions of the Authority.
 
+<details><summary>Amendment history</summary>
+
+- Section 35(1)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM407341"></a>
 
 #### 36 Registrar to develop competency standards
 
-(1) The Registrar must develop and maintain competency standards to be met by licensed immigration advisers.
+(1) The Registrar must develop, make, and maintain competency standards to be met by licensed immigration advisers.
 
 (2) The competency standards must set out rules and criteria relating to—
 
@@ -627,18 +671,43 @@ If no application for the renewal of a licence is made on or before the date on 
 - (b) persons or representatives of persons who engage in the provision of immigration advice; and
 - (c) appropriate bodies or persons representing persons seeking or receiving immigration advice.
 
-(5) Competency standards developed under this section do not have any effect for the purposes of this Act until—
+(5) The Registrar must not make competency standards unless the Minister—
 
-- (a) they have been submitted to the Minister; and
-- (b) the Minister, after being satisfied that appropriate consultation has been carried out under subsection (4), has approved and signed the competency standards.
+- (a) is satisfied that appropriate consultation has been carried out under subsection (4); and
+- (b) has approved the proposed competency standards.
 
-(6) The Registrar may at any time amend, revoke, or replace any approved competency standards in the manner provided for in this section and [section 38](#DLM407343), except that he or she need not carry out consultation on matters involving minor corrections or updating, or otherwise of a minor, technical nature.
+(5A) Competency standards are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(6) The Registrar may at any time amend, revoke, or replace any  competency standards in the manner provided for in this section, except that he or she need not carry out consultation on matters involving minor corrections or updating, or otherwise of a minor, technical nature.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • either publish it in the *Gazette* or notify it in the *Gazette* with a statement of where a copy may be inspected or obtained |  |
+|  | • if practicable, bring it to the attention of the persons likely to be affected by it by notice or publication in any newspaper or trade journal, or by any other practicable means (including electronic means) |  |
+|  | • comply with [section 38(2)](#DLM407343) |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 36(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 36(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 36(5A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 36(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM407342"></a>
 
 #### 37 Registrar to develop code of conduct
 
-(1) The Registrar must develop and maintain a code of conduct to be observed by licensed immigration advisers.
+(1) The Registrar must develop, make, and maintain a code of conduct to be observed by licensed immigration advisers.
 
 (2) The code of conduct must address standards of professional and ethical conduct for licensed immigration advisers, including rules as to matters such as—
 
@@ -655,37 +724,67 @@ If no application for the renewal of a licence is made on or before the date on 
 - (b) persons or representatives of persons who engage in the provision of immigration advice; and
 - (c) appropriate bodies or persons representing persons seeking or receiving immigration advice.
 
-(4) A code of conduct developed under this section does not have any effect for the purposes of this Act until—
+(4) The Registrar must not make a code of conduct unless the Minister—
 
-- (a) it has been submitted to the Minister; and
-- (b) the Minister, after being satisfied that appropriate consultation has been carried out under subsection (3), has approved and signed the code of conduct.
+- (a) is satisfied that appropriate consultation has been carried out under subsection (3); and
+- (b) has approved the proposed code.
 
-(5) The Registrar may at any time amend, revoke, or replace any approved code of conduct in the manner provided for in this section and [section 38](#DLM407343), except that it need not carry out consultation on matters involving minor corrections or updating, or otherwise of a minor, technical nature.
+(4A) A code of conduct is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(5) The Registrar may at any time amend, revoke, or replace any code of conduct in the manner provided for in this section, except that it need not carry out consultation on matters involving minor corrections or updating, or otherwise of a minor, technical nature.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • either publish it in the *Gazette* or notify it in the *Gazette* with a statement of where a copy may be inspected or obtained |  |
+|  | • if practicable, bring it to the attention of the persons likely to be affected by it by notice or publication in any newspaper or trade journal, or by any other practicable means (including electronic means) |  |
+|  | • comply with [section 38(2)](#DLM407343) |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 37(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 37(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 37(4A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 37(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM407343"></a>
 
 #### 38 Publication of code of conduct and competency standards
 
-(1) Once a code of conduct or any competency standards have been approved, the Registrar must, as soon as practicable,—
+(1) *\[Repealed\]*
 
-- (a) either publish the code or standards in the *Gazette*, or notify their approval in the *Gazette*; and
-- (b) where the Registrar considers it practicable, cause them to be brought to the attention of the persons likely to be affected by them by notice or publication in any newspaper or trade journal, or by any other practicable means (including electronic means).
+(2) The Registrar must make copies of the code of conduct and the competency standards available for inspection free of charge (whether electronically or otherwise), and for purchase at a reasonable cost, at the head office of the Authority and at such other places (including overseas places) as the Registrar determines.
 
-(2) The Registrar must also make copies of the code of conduct and the competency standards available for inspection free of charge (whether electronically or otherwise), and for purchase at a reasonable cost, at the head office of the Authority and at such other places (including overseas places) as the Registrar determines.
+(3) *\[Repealed\]*
 
-(3) If the code of conduct or competency standards are notified only, and not published in the *Gazette*, the *Gazette* notice must specify where a copy may be inspected or obtained.
+<details><summary>Amendment history</summary>
+
+- Section 38(1): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 38(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 38(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM407344"></a>
 
 #### 39 Application of Legislation Act 2012 to code and standards
 
-The code of conduct and competency standards, and any amendment, revocation, or replacement of the code or standards, are disallowable instruments, but not legislative instruments, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 39: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 39: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 ### Immigration Advisers Complaints and Disciplinary Tribunal
 
@@ -1617,6 +1716,24 @@ The Registrar may, under [clauses 2](../2020/40-public-service-act-2020.md#LMS35
 
 (3) The regulations may provide for the waiver of, or exemption from, fees, in whole or in part.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 89(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM407604"></a>
 
 #### 90 Immigration adviser's levy
@@ -1629,6 +1746,24 @@ The Registrar may, under [clauses 2](../2020/40-public-service-act-2020.md#LMS35
 
 - (a) specify when and how any levy is to be paid:
 - (b) provide for the waiver of, or exemption from, levies, in whole or in part.
+
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 90(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM407605"></a>
 
@@ -1750,7 +1885,7 @@ The chief executive of the department of State that has, with the authority of t
 
 #### 94 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing the matters to be included in the register of licensed immigration advisers:
 - (b) prescribing information or material that must be included in licence applications:
@@ -1761,6 +1896,24 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (g) prescribing levies, or a method or methods for determining levies, payable by licensed immigration advisers (or payable as a prerequisite for the granting or renewal of a licence):
 - (h) prescribing matters in respect of the proceedings of the Tribunal:
 - (i) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 94(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Amendments to other Acts
 
@@ -2055,21 +2208,25 @@ The following information must be published on an Internet site maintained by or
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Immigration Advisers Licensing Act 2007 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Immigration Advisers Licensing Act 2007 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
@@ -2082,8 +2239,6 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Search and Surveillance Act 2012 (2012 No 24): [sections 261–264](../2012/24-search-and-surveillance-act-2012.md#DLM2137004)
 
