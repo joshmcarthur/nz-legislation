@@ -9,17 +9,17 @@ assent: "1981-10-14"
 
 # Flags, Emblems, and Names Protection Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 15 October 1981
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Culture and Heritage and Ministry of Justice.
 
@@ -343,7 +343,7 @@ Flags Act 1953 s 7 (Aust)
 
 (1) Every person commits an offence against this Act who displays or exhibits or otherwise uses the name or emblem of the United Nations, or any word or words that incorporate that name or any such abbreviation or variation, without the authority of the Secretary-General of the United Nations.
 
-(2) The Minister may from time to time, after consultation with any other appropriate Minister, by notice in the *Gazette*, prohibit, regulate, or control the use of any emblem or name of—
+(2) The Minister may from time to time, after consultation with any other appropriate Minister, by notice, prohibit, regulate, or control the use of any emblem or name of—
 
 - (a) any specialised agency brought into relationship with the United Nations in pursuance of Article 57 of the Charter of the United Nations; or
 - (b) any other international organisation or authority.
@@ -354,9 +354,23 @@ Flags Act 1953 s 7 (Aust)
 
 (5) The notices specified in [Part B](#DLM52260) of Schedule 2 shall be deemed for the purposes of this section to have been given under subsection (2) and shall continue in force notwithstanding the repeal by the [Summary Offences Act 1981](113-summary-offences-act-1981.md#DLM53347) of the Police Offences Act 1927 and [section 38](../1948/77-statutes-amendment-act-1948.md#DLM255087) of the Statutes Amendment Act 1948.
 
+(6) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 16(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 16(2): amended, on 22 October 2003, by [section 8](../2003/73-flags-emblems-and-names-protection-amendment-act-2003.md#DLM217045) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
+- Section 16(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -369,6 +383,24 @@ Flags Act 1953 s 7 (Aust)
 (2) Every person commits an offence against this Act who uses the word Anzac or any other word that so closely resembles the word Anzac as to be likely to deceive or mislead any person in contravention of any provision of an order made under subsection (1).
 
 (3) The notices specified in [Part C](#DLM52262) of Schedule 2 shall be deemed for the purposes of this section to be orders made under subsection (1).
+
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 17(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM52225"></a>
 
@@ -383,7 +415,7 @@ Flags Act 1953 s 7 (Aust)
 
 (3) Subsections (1) and (2) do not apply to the use of any name, title, style, or designation—
 
-- (a) with the prior consent of the Governor-General in Council; or
+- (a) with the prior consent of the Governor-General by Order in Council; or
 - (b) by—
   - (i) the Royal New Zealand Returned and Services’ Association Incorporated; or
   - (ii) any association whose members include returned servicemen that is a member of or is affiliated to that Association; or
@@ -391,14 +423,28 @@ Flags Act 1953 s 7 (Aust)
   - (iv) any association whose members include returned servicemen, current servicemen, or former servicemen and which has been approved for the purposes of this section by the Royal New Zealand Returned and Services’ Association Incorporated; or
 - (c) by any association that was registered before the passing of the Police Offences Amendment Act 1956 if the association was formed under the name, title, style, or designation or was using the name, title, style, or designation immediately before the passing of that Act.
 
+(4) An order under subsection (3)(a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it relates exclusively to an individual (in which case a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019) | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 18(3)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 18(3)(a): amended, on 15 December 2005, by [section 3(a)](../2005/102-flags-emblems-and-names-protection-amendment-act-2005.md#DLM361732) of the Flags, Emblems, and Names Protection Amendment Act 2005 (2005 No 102).
 - Section 18(3)(b)(i): amended, on 15 December 2005, by [section 3(b)](../2005/102-flags-emblems-and-names-protection-amendment-act-2005.md#DLM361732) of the Flags, Emblems, and Names Protection Amendment Act 2005 (2005 No 102).
 - Section 18(3)(b)(ii): amended, on 15 December 2005, by [section 3(c)](../2005/102-flags-emblems-and-names-protection-amendment-act-2005.md#DLM361732) of the Flags, Emblems, and Names Protection Amendment Act 2005 (2005 No 102).
 - Section 18(3)(b)(iv): amended, on 15 December 2005, by [section 3(d)](../2005/102-flags-emblems-and-names-protection-amendment-act-2005.md#DLM361732) of the Flags, Emblems, and Names Protection Amendment Act 2005 (2005 No 102).
 - Section 18(3)(b)(iv): amended, on 15 December 2005, by [section 3(e)](../2005/102-flags-emblems-and-names-protection-amendment-act-2005.md#DLM361732) of the Flags, Emblems, and Names Protection Amendment Act 2005 (2005 No 102).
 - Section 18(3)(b)(iv): amended, on 15 December 2005, by [section 3(f)](../2005/102-flags-emblems-and-names-protection-amendment-act-2005.md#DLM361732) of the Flags, Emblems, and Names Protection Amendment Act 2005 (2005 No 102).
+- Section 18(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -435,9 +481,22 @@ Flags Act 1953 s 7 (Aust)
   - (iii) any association that has been approved in writing for the purposes of this section by the 28th Maori Battalion (NZ) Association Incorporated as the successor of the 28th Maori Battalion (NZ) Association Incorporated; or
   - (iv) a person or class of persons or an association that has been approved in writing for the purposes of this section by the successor of the 28th Maori Battalion (NZ) Association Incorporated referred to in subparagraph (iii).
 
+(4) An order under subsection (3)(a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it relates exclusively to an individual (in which case a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019) | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 18A: inserted, on 5 December 2013, by [section 4](../2013/117-flags-emblems-and-names-protection-amendment-act-2013.md#DLM5622207) of the Flags, Emblems, and Names Protection Amendment Act 2013 (2013 No 117).
+- Section 18A(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -463,6 +522,24 @@ without the authority of the Girl Guides Association or (as the case may require
 
 - (a) amend either or both of the orders referred to in [Part D](#DLM52264) of Schedule 2, by adding to or deleting from the order any name, designation, uniform, or badge; or
 - (b) revoke either or both of those orders, with or without making another order in substitution therefor.
+
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 19(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM52233"></a>
 
@@ -512,11 +589,24 @@ and, in the context in which it is used or is intended to be used, is not likely
 
 (6) Nothing in this section shall prohibit or affect the use by any person of any name, title, style, designation, or word if, immediately before the commencement of this section, that use was expressly authorised by any consent, permission, approval, or authority given by any person lawfully entitled to give it.
 
+(7) An order under subsection (4) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 20: replaced, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
 - Section 20(3)(r): added, on 7 July 2010, by [section 4](../2010/66-flags-emblems-and-names-protection-amendment-act-2010.md#DLM3042205) of the Flags, Emblems, and Names Protection Amendment Act 2010 (2010 No 66).
 - Section 20(3)(s): added, on 7 July 2010, by [section 4](../2010/66-flags-emblems-and-names-protection-amendment-act-2010.md#DLM3042205) of the Flags, Emblems, and Names Protection Amendment Act 2010 (2010 No 66).
+- Section 20(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -863,21 +953,25 @@ Protection of Name and Badge of Toc H, Incorporated (*Gazette* 1939, p 2011)
 
 *Amendment(s) incorporated in the [Act(s)](../1948/77-statutes-amendment-act-1948.md#DLM255087)*.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Flags, Emblems, and Names Protection Act 1981 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Flags, Emblems, and Names Protection Act 1981 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Racing Industry Act 2020 (2020 No 28): [section 129](../2020/28-racing-industry-act-2020.md#LMS292230)
 
