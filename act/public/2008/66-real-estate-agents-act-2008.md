@@ -9,17 +9,17 @@ assent: "2008-09-16"
 
 # Real Estate Agents Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 16 September 2008
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -288,28 +288,72 @@ This section establishes the Real Estate Agents Authority.
 
 #### 14 Code of professional conduct and client care
 
-(1) The Authority may, by notice in the *Gazette*, make any practice rules to enable it to discharge the duty imposed on it by subsection (2).
+(1) The Authority may make any practice rules to enable it to discharge the duty imposed on it by subsection (2).
 
 (2) The Authority must have rules that include or provide for a code of professional conduct and client care, which will be a reference point for discipline and which will focus on, but need not be limited to, the duties of agents to their clients.
+
+(3) Practice rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 14(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1151988"></a>
 
 #### 15 Continuing education
 
-The Authority may, by notice in the *Gazette*, make practice rules that—
+(1) The Authority may make practice rules that—
 
 - (a) provide for the times or frequencies at which continuing education must be undertaken and the topics to be addressed:
 - (b) require that particular continuing education be undertaken, or (in addition or as an alternative) require that the continuing education comply with specified requirements:
 - (c) exempt, or provide for the exemption of, any agent, branch manager, or salesperson from all or any practice rules made under paragraph (b).
 
+(2) Practice rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 15(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM1151989"></a>
 
 #### 16 Consultation in relation to practice rules
 
-Practice rules are made by the Authority with the approval of the Minister and after consultation with—
+Practice rules may be made by the Authority only after the Minister has approved, and the following people have been consulted on, the proposed rules:
 
 - (a) agents, branch managers, and salespersons that the Authority considers to be representative of the real estate industry; and
 - (b) any other persons or groups that the Minister may direct.
+
+<details><summary>Amendment history</summary>
+
+- Section 16: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1151990"></a>
 
@@ -326,7 +370,7 @@ The Minister must, in deciding whether to approve any practice rules, have regar
 
 #### 18 Power of Minister to amend practice rules
 
-(1) If the Minister considers any practice rules to be deficient in any respect, the Minister may, by notice in the *Gazette* and subject to subsections (2) and (3), make any amendments to those rules that are necessary to remedy the deficiency.
+(1) If the Minister considers any practice rules to be deficient in any respect, the Minister may, by notice and subject to subsections (2) and (3), make any amendments to those rules that are necessary to remedy the deficiency.
 
 (2) Amendments made under subsection (1) to practice rules may relate only to matters in respect of which practice rules may be made.
 
@@ -336,24 +380,39 @@ The Minister must, in deciding whether to approve any practice rules, have regar
 - (b) may consult with agents, branch managers, and salespersons that the Minister considers to be representative of the real estate industry; and
 - (c) may consult with any other persons or groups that the Minister thinks fit.
 
-<a id="DLM1151992"></a>
+(4) A notice that amends rules under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-#### 19 Further provisions relating to practice rules
+**Example**
 
-(1) Every notice under [section 14](#DLM1151987), [15](#DLM1151988), or [18](#DLM1151991) comes into force on a date specified in the notice, being not less than 28 days after the date of publication of the notice in the *Gazette*.
-
-(2) A notice under [section 14](#DLM1151987), [15](#DLM1151988), or [18](#DLM1151991) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
-(3) The Authority must ensure that an up-to-date version of each notice that the Authority has published under either of [section 14](#DLM1151987), [15](#DLM1151988), or [18](#DLM1151991) is—
-
-- (a) available on the Authority’s website; and
-- (b) available at the office of the Authority during business hours, so that members of the public may—
-  - (i) inspect the notice free of charge; or
-  - (ii) obtain a photocopy of the notice for a reasonable fee.
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 19(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 18(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 18(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="DLM1151992"></a>
+
+#### 19 Further provision relating to practice rules and amendments
+
+(1) This section applies to—
+
+- (a) practice rules under [section 14](#DLM1151987) or [15](#DLM1151988); and
+- (b) notices under [section 18](#DLM1151991).
+
+(2) The rules and notices come into force on a date specified in them, which must be not less than 28 days after the date of their publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
+
+<details><summary>Amendment history</summary>
+
+- Section 19: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -363,17 +422,36 @@ The Minister must, in deciding whether to approve any practice rules, have regar
 
 #### 20 Authority may prescribe fees
 
-(1) The Authority may from time to time, by notice in the *Gazette*, prescribe the fees payable for any action that a person wishes the Registrar to perform under this Act.
+(1) The Authority may from time to time, by notice, prescribe the fees payable for any action that a person wishes the Registrar to perform under this Act.
 
 (2) Different fees may be prescribed under this section for different kinds of action and for different classes of person, depending on the kind of licence that they have, or wish to obtain or renew.
 
 (3) Any notice prescribing any fee under this section may exempt any class or classes of person from liability to pay any such fee, and may provide for the waiver or refund of any such fee.
 
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 20(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 20(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM1151995"></a>
 
 #### 21 Operational levy
 
-(1) The Authority may from time to time, by notice in the *Gazette*, impose on every licensee an operational levy of any amount that the Authority thinks fit for the purpose of funding the costs arising from any or all of the following:
+(1) The Authority may from time to time, by notice, impose on every licensee an operational levy of any amount that the Authority thinks fit for the purpose of funding the costs arising from any or all of the following:
 
 - (a) the performance of the functions of the Authority:
 - (b) the performance of the functions of the Registrar:
@@ -384,35 +462,68 @@ The Minister must, in deciding whether to approve any practice rules, have regar
 - (a) prescribe different amounts as the levy payable by different classes of licensee:
 - (b) exempt from liability to pay that levy, in whole or in part, any class or classes of licensee, and may provide for the waiver or refund of the whole or part of that levy.
 
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 21(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM1151996"></a>
 
 #### 22 Disciplinary levy
 
-(1) The Authority may from time to time, by notice in the *Gazette*, impose on every licensee a disciplinary levy of any amount that the Authority thinks fit for the purpose of funding the costs arising from any proceeding of the Tribunal.
+(1) The Authority may from time to time, by notice, impose on every licensee a disciplinary levy of any amount that the Authority thinks fit for the purpose of funding the costs arising from any proceeding of the Tribunal.
 
 (2) Any notice imposing any levy under this section may do either or both of the following:
 
 - (a) prescribe different amounts as the levy, in whole or in part, payable by different classes of licensee:
 - (b) exempt from liability to pay that levy, in whole or in part, any class or classes of licensee, and may provide for the waiver or refund of the whole or part of that levy.
 
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 2003 No 48 [s 131](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204354)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 22(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM1151997"></a>
 
 #### 23 Further provisions relating to fees and levies
 
-(1) Every notice under any of [sections 20](#DLM1151994) to 22 comes into force on a date specified in the notice, being not less than 28 days after the date of publication of the notice in the *Gazette*.
+(1) Every notice under any of [sections 20 to 22](#DLM1151994) comes into force on a date specified in the notice, being not less than 28 days after the date of publication of the notice under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
 
-(2) A notice under any of [sections 20 to 22](#DLM1151994) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2) *\[Repealed\]*
 
-(3) The Authority must ensure that an up-to-date version of each notice that the authority has published under any of [sections 20](#DLM1151994) to 22 is—
+(3) *\[Repealed\]*
 
-- (a) available on the Authority’s website; and
-- (b) available at the office of the Authority during business hours, so that members of the public may—
-  - (i) inspect the notice free of charge; or
-  - (ii) obtain a photocopy of the notice for a reasonable fee.
-
-(4) Every levy imposed by the Authority under [sections 20](#DLM1151994) to 22, is payable, and recoverable as a debt due, to the Authority.
+(4) Every levy imposed by the Authority under [sections 20 to 22](#DLM1151994), is payable, and recoverable as a debt due, to the Authority.
 
 (5) The Authority receives any levies imposed under [section 22](#DLM1151996) as agent for the chief executive of the Ministry of Justice.
 
@@ -422,7 +533,9 @@ The Minister must, in deciding whether to approve any practice rules, have regar
 
 <details><summary>Amendment history</summary>
 
-- Section 23(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 23(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 23(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 23(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2713,10 +2826,23 @@ A person commits an offence who, without reasonable excuse,—
   - (ii) there are sufficient processes in place to ensure competent and ethical conduct on the part of that person or those persons; and
 - (b) has consulted with representatives of organisations that, in the opinion of the Minister, have an interest in the proposed exemption.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 156(1)(g): amended: on 14 November 2018, by [section 253](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374565) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 156(1)(j): repealed, on 7 July 2010, by [section 5](../2010/82-real-estate-agents-amendment-act-2010.md#DLM3044006) of the Real Estate Agents Amendment Act 2010 (2010 No 82).
+- Section 156(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3174,21 +3300,25 @@ Part 2 of Schedule 1: omit the item relating to the Real Estate Agents Act 1976.
 
 Section 5(1)(h): omit “any real estate agent within the meaning of the Real Estate Agents Act 1976” and substitute “any agent within the meaning of the Real Estate Agents Act 2008”.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Real Estate Agents Act 2008 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Real Estate Agents Act 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
@@ -3219,8 +3349,6 @@ Fair Trading Amendment Act 2013 (2013 No 143): [section 41(2)](../2013/143-fair-
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [Real Estate Agents Amendment Act 2012](../2012/112-real-estate-agents-amendment-act-2012.md#DLM4991105) (2012 No 112)
 
