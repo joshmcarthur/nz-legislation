@@ -9,17 +9,17 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2021-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 May 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 16 October 2009
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -45,11 +45,24 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 
 (5) However, [section 162](#DLM2353138) may not be brought into force unless every provision of [Part 2](#DLM2140838) has been brought into force.
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2: subpart 5 of Part 2 brought into force, on 30 June 2011, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2011/221-anti-money-laundering-and-countering-financing-of-terrorism-act-commencement.md#DLM3831005) of the Anti-Money Laundering and Countering Financing of Terrorism Act Commencement Order 2011 (SR 2011/221).
 - Section 2: the rest of this Act (except section 162) not in force immediately after the commencement of subpart 5 of Part 2 brought into force, on 30 June 2013, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2011/221-anti-money-laundering-and-countering-financing-of-terrorism-act-commencement.md#DLM3831005) of the Anti-Money Laundering and Countering Financing of Terrorism Act Commencement Order 2011 (SR 2011/221).
 - Section 2: section 162 brought into force, on 30 June 2013 (immediately after the rest of this Act commenced by clause 2(2) of the order), by [clause 2(3)](../../../secondary-legislation/pco-drafted/2011/221-anti-money-laundering-and-countering-financing-of-terrorism-act-commencement.md#DLM3831005) of the Anti-Money Laundering and Countering Financing of Terrorism Act Commencement Order 2011 (SR 2011/221).
+- Section 2(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -649,12 +662,25 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
     - (I) must audit its AML/CFT compliance obligations under [section 59A](#DLM7407684) if requested by an AML/CFT supervisor:
 - (e) in the case of a casino, the casino carries out activities that may give rise to a risk of money laundering or financing of terrorism.
 
+(5) An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 6: replaced, on 11 August 2017, by [section 6](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161276) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 6(3)(d): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 6(4)(b): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 6(4)(b)(i): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 6(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2147,14 +2173,29 @@ In this Part, unless the context otherwise requires,—
 - (b) approve the proposed code of practice as amended by the AML/CFT supervisor; or
 - (c) approve the proposed code of practice as amended by the Minister after consultation with the AML/CFT supervisor.
 
-(6) The responsible Minister approves a code of practice by notice in the *Gazette*, and the notice—
+(6) A code of practice is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) must either set out the code of practice or state where copies of the code of practice in hard copy or electronic format may be obtained or viewed:
-- (b) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(7) That Act applies as if—
+
+- (a) the Minister were the maker of the code of practice; and
+- (b) the code of practice were made by the Minister approving it.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* with notice that it has been approved; or |  |
+|  | • notify in the *Gazette* that it has been approved with a statement of where copies of it (in hard copy or electronic format) may be viewed or obtained |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 64(6)(b): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 64(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 64(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2170,7 +2211,13 @@ In this Part, unless the context otherwise requires,—
 
 #### 66 Proof of codes of practice
 
-Publication in the *Gazette* of a notice under [section 64(6)](#DLM2140928) is conclusive evidence that the requirements of sections 64(1) to (5) and [65](#DLM2140929) have been complied with in respect of the approval specified in the notice.
+Publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) of a code of practice is conclusive evidence that the requirements of [sections 64(1) to (5)](#DLM2140928) and [65](#DLM2140929) have been complied with.
+
+<details><summary>Amendment history</summary>
+
+- Section 66: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM2140931"></a>
 
@@ -3485,9 +3532,22 @@ An AML/CFT supervisor may only use information obtained under [section 137](#DLM
 - (b) the Privacy Commissioner; and
 - (c) any other person or body that the Minister considers may be affected by the proposed regulations.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 139A: inserted, on 11 August 2017, by [section 51](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340635) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 139A(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3793,7 +3853,7 @@ The functions of the AML/CFT co-ordination committee are to—
 
 #### 153 Regulations
 
-The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing requirements (generic and sector-specific) for standard, simplified, enhanced, and ongoing customer due diligence and any other AML/CFT requirements, including, but not limited to, the following:
   - (i) information to be provided or obtained for the purposes of identification and verification:
@@ -3813,11 +3873,24 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (i) specifying Acts for which disclosure of personal information may be made by an AML/CFT supervisor for the purposes of the detection, investigation, and prosecution of offences under the specified Act:
 - (j) providing for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1996 No 9 [s 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 153(d): replaced, on 11 August 2017, by [section 60](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161343) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 153(1)(d): replaced, on 11 August 2017, by [section 60](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161343) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 153(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3863,6 +3936,8 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 (4) Failure to comply with subsection (3) does not affect the validity of any regulations made under this section.
 
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (5) *\[Repealed\]*
 
 2018-06-30
@@ -3889,6 +3964,16 @@ Any regulation made under section 154 expires on the day that is 5 years after t
 
 Any regulation made under section 154 expires on the day that is 5 years after the date on which regulation come into force.
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 154(1)(ab): inserted, on 11 August 2017, by [section 61(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161344) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
@@ -3899,6 +3984,7 @@ Any regulation made under section 154 expires on the day that is 5 years after t
 - Section 154(1)(k): amended, on 12 December 2012, by [section 8](../2012/98-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2012.md#DLM4989306) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
 - Section 154(2)(a): amended, on 11 August 2017, by [section 61(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161344) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 154(3)(c): repealed, on 11 August 2017, by [section 61(4)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161344) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 154(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 154(5): repealed, on 11 August 2017, by [section 61(4)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161344) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
 </details>
@@ -3921,7 +4007,28 @@ Any regulation made under section 154 expires on the day that is 5 years after t
 
 (4) Any regulations made under subsection (1) expire on the day that is 5 years after the date on which regulations come into force.
 
+(5) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) regulations under subsection (1):
+- (b) an order under subsection (3).
+
 Anti-Money Laundering and Counter-Terrorism Financing Act 2006 s 102 (Aust)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 155(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM2141064"></a>
 
@@ -3992,20 +4099,36 @@ The Minister is not required to comply with [section 154(3)](#DLM2141062) in res
 - (f) whether the exemption would create an unfair advantage for the reporting entity or disadvantage third party reporting entities:
 - (g) the overall impact that the exemption would have on the integrity of, and compliance with, the AML/CFT regulatory regime.
 
-(4) An exemption under this section is a disallowable instrument but not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) An exemption under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(5) A class exemption under this section is a legislative instrument and must be published under [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 and, for this purpose, **class exemption**—
+(5) *\[Repealed\]*
 
-- (a) means an exemption of general application that applies to a class of reporting entities or transactions; but
-- (b) does not include an exemption granted in relation to a particular reporting entity or transaction.
+(6) *\[Repealed\]*
 
-(6) An exemption under this section that is not a class exemption under subsection (5) must, as soon as practicable after being granted, be—
+(7) *\[Repealed\]*
 
-- (a) published on an Internet site maintained by or on behalf of the chief executive; and
-- (b) notified in the *Gazette*; and
-- (c) made available in printed form for purchase on request by members of the public.
+**Example**
 
-(7) A notification in the *Gazette* for the purpose of subsection (6)(b) does not have to incorporate the exemption.
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (1A)(a)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (1A)(b)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* |  |
+|  | • publish it on a website maintained by, or on behalf of, the chief executive |  |
+|  | • make it available in printed form for purchase on request by members of the public |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -4013,12 +4136,10 @@ The Minister is not required to comply with [section 154(3)](#DLM2141062) in res
 - Section 157(1)(a): amended, on 11 August 2017, by [section 63(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340637) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 157(1A): inserted, on 11 August 2017, by [section 63(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340637) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 157(3)(a): repealed, on 11 August 2017, by [section 63(4)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340637) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
-- Section 157(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 157(4): amended, on 11 August 2017, by [section 63(5)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340637) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
-- Section 157(5): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 157(5): amended, on 11 August 2017, by [section 63(6)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340637) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
-- Section 157(6): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 157(7): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 157(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 157(5): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 157(6): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2012 No 119).
+- Section 157(7): repealed, on 28 October 2021, by [regulation 83](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504300) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -4221,13 +4342,31 @@ Any application for an exemption under [section 157](#DLM2141066) that has been 
 
 #### 5 Reporting entity must continue to report suspicious transactions
 
-Despite [section 25](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161289) of the 2017 Act, in the period between the commencement of this clause and 1 July 2018 or an earlier date appointed by the Governor-General by Order in Council,—
+(1) Despite [section 25](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161289) of the 2017 Act, in the period between the commencement of this clause and 1 July 2018 or an earlier date appointed by the Governor-General by Order in Council,—
 
 - (a) a reporting entity must comply with [sections 40](#DLM2140892), [41](#DLM2140893), and [43 to 48](#DLM2140896) (as they read before the commencement of [section 25](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161289) of the 2017 Act) (which relate to suspicious transaction reports); and
 - (b) a reporting entity and any other person may rely on [section 42](#DLM2140894) of the principal Act (as inserted by [section 25](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161289) of the 2017 Act); and
 - (c) a reporting entity must not comply with [sections 39A](#DLM7407616), [41](#DLM2140893), and [43 to 48](#DLM2140896) (as inserted by [section 25](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161289) of the 2017 Act); and
 - (d) for the purposes of giving effect to paragraphs (a) and (c), [section 42](#DLM2140894) (as inserted by [section 25](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161289) of the 2017 Act) and [sections 139](#DLM2141043), [140](#DLM2141044), [142](#DLM2141047), [143](#DLM2141048), [144](#DLM2141049), [145](#DLM2141050), [146](#DLM2141051), [147](#DLM2141052), [148](#DLM2141053), [153](#DLM2141061), and [154](#DLM2141062) (as amended or inserted by [sections 50 to 61](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161329) of the 2017 Act) apply with any necessary modifications; and
 - (e) subject to paragraphs (b) and (d), for the purposes of, and to the extent necessary for, giving effect to paragraphs (a) and (c), this Act (as it read before the enactment of the 2017 Act) continues in force.
+
+(2) An order under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM7409392"></a>
 
@@ -4396,23 +4535,29 @@ Section 47A(1)(a): insert after subparagraph (i):
 
 #### Financial Transactions Reporting (Interpretation) Regulations 1997 (SR 1997/48)
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 83](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504300)
 
 Financial Market Infrastructures Act 2021 (2021 No 13): [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
