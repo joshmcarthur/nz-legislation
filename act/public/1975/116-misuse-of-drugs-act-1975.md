@@ -9,17 +9,17 @@ assent: "1975-10-09"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2020-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 10 October 1975
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Health.
 
@@ -33,9 +33,22 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 
 (2) This Act shall come into force on a date to be appointed for the commencement thereof by the Governor-General by Order in Council.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 1(2): this Act brought into force, on 1 June 1977, by [clause 2](../../../secondary-legislation/pco-drafted/1977/36-misuse-of-drugs-act-commencement-order-1977.md#DLM54837) of the Misuse of Drugs Act Commencement Order 1977 (SR 1977/36).
+- Section 1(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -240,7 +253,25 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 
 (2) The Governor-General may, by Order in Council, exempt any instrument of the Executive Government of New Zealand, either absolutely or to such extent and subject to such conditions as may be specified in the Order in Council, from all or any of the provisions of this Act, and in that event, or to that extent and subject to compliance with any such conditions, this Act, or the provisions of this Act so specified, as the case may require, shall not bind the Crown in right of that instrument.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1965 No 45 s 3
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 3(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM436190"></a>
 
@@ -287,7 +318,7 @@ The classification of a drug under this Act is based on the risk of harm the dru
 
 (2) An Order in Council made under subsection (1) or subsection (1B) may not come into force except in accordance with a commencement order made under [section 4A](#DLM436201).
 
-(3) An Order in Council made under subsection (1) or (1B) is a legislative instrument, but not a disallowable instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(3) *\[Repealed\]*
 
 (4) The Governor-General may, by Order in Council,—
 
@@ -296,6 +327,28 @@ The classification of a drug under this Act is based on the risk of harm the dru
 - (c) add to, or remove from, [Schedule 4](#DLM436770) the name or description of any substance included in that schedule, if the amendment is necessary for the purpose of giving effect to any changes to the Annex to the Vienna Convention.
 
 (5) No Order in Council may be made under paragraph (a) or paragraph (b) of subsection (4) if it has the effect of classifying, changing the classification of, or declassifying any substance, preparation, mixture, or article.
+
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (1) or (1B)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (4)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -306,9 +359,10 @@ The classification of a drug under this Act is based on the risk of harm the dru
 - Section 4(1C): inserted, on 22 June 2005, by [section 4(2)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356231) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4(1D): inserted, on 22 June 2005, by [section 4(2)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356231) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4(2): amended, on 22 June 2005, by [section 4(3)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356231) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 4(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 4(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 4(4)(a): amended, on 22 June 2005, by [section 4(5)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356231) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4(4)(b): amended, on 22 June 2005, by [section 4(5)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356231) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -322,13 +376,25 @@ The classification of a drug under this Act is based on the risk of harm the dru
 
 (3) A resolution of the House of Representatives approving an Order in Council made under [section 4(1) or (1B)](#DLM436192) may be made at any time after—
 
-- (a) the date that is 28 days after the date on which notice that the Order in Council has been made is given in the *Gazette*; or
-- (b) if the *Gazette* notice is given during the period commencing on 24 December in one year and ending on 15 January in the following year, 15 February of that following year.
+- (a) the date that is 28 days after the date on which the order is published; or
+- (b) if the order is published during the period commencing on 24 December in one year and ending on 15 January in the following year, 15 February of that following year.
 
 (4) An Order in Council made under [section 4(1) or (1B)](#DLM436192) lapses if—
 
 - (a) a motion to approve the Order in Council is defeated; or
 - (b) no motion to approve the Order in Council is agreed to within 1 year of its date of making.
+
+(5) An order under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -337,7 +403,10 @@ The classification of a drug under this Act is based on the risk of harm the dru
 - Section 4A(1): amended, on 22 June 2005, by [section 5(2)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356232) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4A(2): amended, on 22 June 2005, by [section 5(2)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356232) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4A(3): amended, on 22 June 2005, by [section 5(2)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356232) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4A(3)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 4A(3)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 4A(4): amended, on 22 June 2005, by [section 5(2)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356232) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4A(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -386,7 +455,7 @@ The classification of a drug under this Act is based on the risk of harm the dru
 
 #### 4C Temporary class drug order
 
-(1) The Minister may, by an order published in the *Gazette*, specify any substance, preparation, mixture, or article as a temporary class drug.
+(1) The Minister may, by an order published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), specify any substance, preparation, mixture, or article as a temporary class drug.
 
 (2) The Minister must not make an order if the substance, preparation, mixture, or article is already a Class A controlled drug, a Class B controlled drug, a Class C controlled drug (except a controlled drug analogue), or a precursor substance.
 
@@ -400,11 +469,28 @@ The classification of a drug under this Act is based on the risk of harm the dru
 - (a) its chemical name, or one of its chemical names:
 - (b) a description of the substance, preparation, mixture, or article, in the form that the Minister considers appropriate for the purposes of the order.
 
-(5) An order must state the date on which the order comes into force, and that date must not be earlier than the day after the date of the publication of the order in the *Gazette*.
+(5) An order must state the date on which the order comes into force, and that date must not be earlier than the day after the date of the publication of the order.
+
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • (while it is in force) make it, and information about its effects, available on the Ministry of Health's website in a form that is publicly accessible |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 4C: inserted, on 13 August 2019, by [section 5](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167566) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
+- Section 4C(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 4C(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 4C(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -456,14 +542,12 @@ The classification of a drug under this Act is based on the risk of harm the dru
 
 (1) While a temporary class drug order is in place, the Minister must seek advice, as the Minister considers appropriate, under [section 5](#DLM436212) or [5AA](#DLM436213) (or both) about the temporary class drug and its appropriate classification (if any, including as a precursor substance) under this Act.
 
-(2) As soon as possible after the publication of a temporary class drug order in the *Gazette*, the Director-General of Health must ensure that, while the order remains in force, both the order and information about its effects are available—
-
-- (a) on the Ministry of Health's Internet site, in an electronic form that is publicly accessible; and
-- (b) in any other way that the Director-General considers appropriate in the circumstances.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 4E: inserted, on 13 August 2019, by [section 5](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167566) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
+- Section 4E(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -491,7 +575,7 @@ The classification of a drug under this Act is based on the risk of harm the dru
   - (ii) classified as a Class B controlled drug; or
   - (iii) classified as a Class C controlled drug; or
   - (iv) added to [Schedule 4](#DLM436770) as a precursor substance; and
-- (c) its revocation by the Minister by order in the *Gazette*.
+- (c) its revocation by the Minister.
 
 (2) A temporary class drug order may be renewed by the Minister—
 
@@ -499,9 +583,38 @@ The classification of a drug under this Act is based on the risk of harm the dru
 - (b) on 1 occasion only; and
 - (c) only for the purpose of allowing sufficient time for the Minister to obtain the advice that is to be sought under [section 4E(1)](#LMS239794).
 
+(3) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) a revocation under subsection (1)(c); and
+- (b) a renewal under subsection (2).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (1)(c)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (2)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • (while it is in force) make it, and information about its effects, available on the Ministry of Health's website in a form that is publicly accessible |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 4F: inserted, on 13 August 2019, by [section 5](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167566) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
+- Section 4F(1)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 4F(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -509,13 +622,13 @@ The classification of a drug under this Act is based on the risk of harm the dru
 
 #### 4G Status of temporary class drug order
 
-A temporary class drug order is a disallowable instrument but not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 4G: inserted, on 13 August 2019, by [section 5](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167566) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
+- Section 4G: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM436212"></a>
 
@@ -577,19 +690,27 @@ A temporary class drug order is a disallowable instrument but not a legislative 
 
 #### 5A Approved laboratories
 
-(1) The Minister may from time to time, by notice in the *Gazette*, approve any laboratory for the purposes of this Act.
+(1) The Minister may from time to time, by notice, approve any laboratory for the purposes of this Act.
 
 (2) Any approval by the Minister of a laboratory as an approved laboratory for the purposes of this Act may be given on such terms and conditions as the Minister thinks fit and as are specified in the notice approving that laboratory.
 
-(3) A notice given by the Minister in the *Gazette* for the purposes of subsection (1) is—
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; and
-- (b) a regulation for the purposes of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md).
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 5A: inserted, on 1 July 1992, by [section 3](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266209) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
-- Section 5A(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 5A(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5A(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1443,11 +1564,11 @@ provided that no order made under this subsection shall apply to the publication
 
 #### 22 Powers of Minister to prohibit importation, etc, of controlled drugs
 
-(1) The Minister may from time to time, by notice in the *Gazette*, prohibit the import, manufacture, production, procuring, possession, supply, administration, or other use of any specified controlled drug, either absolutely or subject to such conditions as he thinks fit, for any specified period not exceeding 1 year:
+(1) The Minister may from time to time, by notice, prohibit the import, manufacture, production, procuring, possession, supply, administration, or other use of any specified controlled drug, either absolutely or subject to such conditions as he thinks fit, for any specified period not exceeding 1 year:
 
 provided that this power shall not be exercised more than once in respect of any controlled drug so specified.
 
-(1A) The Minister may from time to time, by notice in the *Gazette*, prohibit the importation, supply, possession for the purpose of sale or supply, or offering for sale of any class of pipe, other utensil, or identifiable component of a pipe or other utensil, not being a needle or syringe, that may be used for administering any controlled drug or in the preparation of any controlled drug to be administered, either absolutely or subject to such conditions as the Minister thinks fit.
+(1A) The Minister may from time to time, by notice, prohibit the importation, supply, possession for the purpose of sale or supply, or offering for sale of any class of pipe, other utensil, or identifiable component of a pipe or other utensil, not being a needle or syringe, that may be used for administering any controlled drug or in the preparation of any controlled drug to be administered, either absolutely or subject to such conditions as the Minister thinks fit.
 
 (2) Every person commits an offence against this Act who,—
 
@@ -1474,14 +1595,36 @@ contravenes or fails to comply with that notice.
 
 that person is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, or to both.
 
-(6) A notice issued under subsection (1A) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(6) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1960 No 97 s 28
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (1)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (1A)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 22 heading: amended, on 21 August 1997, by [section 2](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410756) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Section 22(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 22(1A): inserted, on 13 January 1988, by section 4(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+- Section 22(1A): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 22(1A): amended, on 9 August 2011, by [section 6(1)(a)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827712) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 22(1A): amended, on 9 August 2011, by [section 6(1)(b)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827712) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 22(2): replaced, on 21 August 1997, by [section 2(1)](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410756) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
@@ -1490,7 +1633,7 @@ that person is liable on conviction to imprisonment for a term not exceeding 3 m
 - Section 22(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 22(5): inserted, on 21 August 1997, by [section 2(1)](../1997/57-misuse-of-drugs-amendment-act-1997.md#DLM410756) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
 - Section 22(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 22(6): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 22(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1823,7 +1966,7 @@ In any proceedings against any person in respect of any offence against this Act
 
 (1) For the purposes of this section, the term **analyst** means—
 
-- (a) any person who is designated by the Minister by notice in the *Gazette* as the analyst in charge of an approved laboratory; or
+- (a) any person who is designated by the Minister by notice as the analyst in charge of an approved laboratory; or
 - (b) any person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to act as an analyst for the purposes of this Act, either generally or in any particular case.
 
 (2) Subject to subsections (3) and (4), in any proceedings for an offence against this Act, a certificate purporting to be signed by an analyst, and certifying that, on a date stated in the certificate, the substance, preparation, mixture, or article to which the certificate relates was received by the signatory personally in any case or (where the substance, preparation, mixture, or article was delivered in a sealed package using a traceable system) by any other person (being a person who works in an approved laboratory and who is authorised, by the analyst in charge of that laboratory, to receive it), from the member of the Police or employee of the Police Department or officer of Customs named in the certificate, and that upon analysis that substance, preparation, mixture, or article was found to be or to contain a particular controlled drug or precursor substance (whether of a specified or an unspecified weight) or a particular prohibited plant, or a particular part of a particular prohibited plant, or a seed or fruit of a particular prohibited plant, specified or described in the certificate, shall until the contrary is proved be sufficient evidence—
@@ -1855,14 +1998,22 @@ In any proceedings against any person in respect of any offence against this Act
 
 **served** means served as if the certificate were a document required to be served in accordance with rules made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
-(6) A notice given by the Minister in the *Gazette* for the purposes of subsection (1) is—
+(6) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; and
-- (b) a regulation for the purposes of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md).
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 31(1): replaced, on 1 July 1992, by [section 5(1)](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266211) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
+- Section 31(1)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 31(2): replaced, on 13 January 1988, by section 6(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Section 31(2): amended, on 7 July 2010, by [section 4(1)](../2010/72-misuse-of-drugs-amendment-act-2010.md#DLM3042905) of the Misuse of Drugs Amendment Act 2010 (2010 No 72).
 - Section 31(2): amended, on 12 May 1998, by [section 8](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425324) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
@@ -1874,7 +2025,7 @@ In any proceedings against any person in respect of any offence against this Act
 - Section 31(5) **member of the Police** paragraph (c): replaced, on 27 March 2008, by [section 4](../2008/13-misuse-of-drugs-amendment-act-2008.md#DLM1209307) of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
 - Section 31(5) **member of the Police** paragraph (d): replaced, on 27 March 2008, by [section 4](../2008/13-misuse-of-drugs-amendment-act-2008.md#DLM1209307) of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
 - Section 31(5) **served**: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 31(6): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 31(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2066,22 +2217,30 @@ is sufficient evidence of that fact.
 
 #### 35DA Drug and substance checking service providers
 
-(1) The Director-General of Health may, by notice in the *Gazette*,—
+(1) The Director-General of Health may, by notice,—
 
 - (a) appoint drug and substance checking service providers to perform the functions specified in [section 35DB](#LMS437505); and
 - (b) specify reasonable terms and conditions that an appointment is subject to.
 
 (2) The Ministry of Health must publish on its Internet site a list of service providers appointed under subsection (1) and the terms and conditions to which a service provider’s appointment is subject.
 
-(3) A notice given by the Director-General in the *Gazette* for the purpose of subsection (1)—
+(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
-- (b) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; and
-- (c) is a regulation for the purposes of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md).
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 35DA: inserted, on 8 December 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 35DA(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 35DA(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2301,7 +2460,34 @@ The result of a test carried out by a service provider in relation to any drug o
 - (a) be expressed to apply to controlled drugs generally, or to particular controlled drugs or classes of controlled drugs specified or described in the regulations, and may make different provision for different controlled drugs or classes of controlled drugs so specified or described:
 - (b) provide for depriving persons of any rights, privileges, or exemptions, conferred on any class of person to which those persons belong, by any such regulations.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(4) If regulations authorise a person to grant exemptions referred to in subsection (1)(r),—
+
+- (a) an exemption is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
+
 1965 No 45 s 23; 1960 No 97 s 53(2)(h), (o); Misuse of Drugs Act 1971 s 10(2)(g), (h), (i) (UK)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (3)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (3) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -2313,6 +2499,8 @@ The result of a test carried out by a service provider in relation to any drug o
 - Section 37(1)(g): amended, on 28 August 1990, by section 18 of the Nurses Amendment Act 1990 (1990 No 107).
 - Section 37(1)(ga): inserted, on 13 January 1988, by section 7 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Section 37(1)(gb): inserted, on 13 January 1988, by section 7 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+- Section 37(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 37(4): inserted, on 28 October 2021, by [regulation 79](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS516171) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -2336,9 +2524,22 @@ The result of a test carried out by a service provider in relation to any drug o
 
 (5) The Minister must, no later than 1 year after the date on which the [Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518702) comes into force, recommend the making of regulations under this section that relate to products that contain any part of any plant of the genus *Cannabis*, cannabis fruit, or cannabis seed.
 
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 37A: inserted, on 18 December 2018, by [section 10](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#LMS124800) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
+- Section 37A(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4646,21 +4847,27 @@ the following provisions shall apply:
 
 section 31 of the principal Act shall apply in all respects as if that substance, preparation, mixture, or article had been delivered to that analyst in a package properly addressed to that analyst.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Misuse of Drugs Act 1975 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Misuse of Drugs Act 1975 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 79](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS516171)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Drug and Substance Checking Legislation Act 2020 (2020 No 63): Part 1 [subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md)
 
@@ -4689,8 +4896,6 @@ Medicines Amendment Act 2013 (2013 No 141): Part 2 [subpart 1](../2013/141-medic
 Psychoactive Substances Act 2013 (2013 No 53): [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149)
 
 [Misuse of Drugs Amendment Act 2013](../2013/31-misuse-of-drugs-amendment-act-2013.md#DLM5189106) (2013 No 31)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 332](../2012/24-search-and-surveillance-act-2012.md#DLM2137133)
 
