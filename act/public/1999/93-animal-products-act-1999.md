@@ -9,17 +9,17 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 8 September 1999
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry for Primary Industries.
 
@@ -48,10 +48,23 @@ An Act to replace the Meat Act 1981 and the Dairy Industry Act 1952, and to refo
 
 (5) The application of any provision brought into force by or under this section may, until 1 July 2006, be subject to the [Animal Products (Ancillary and Transitional Provisions) Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md).
 
+(6) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 1(3): Part 2 brought into force, on 20 November 2000, by [clause 2](../../../secondary-legislation/pco-drafted/2000/206-animal-products-act-commencement-order-2000.md#DLM9542) of the Animal Products Act Commencement Order 2000 (SR 2000/206).
 - Section 1(5): amended, on 26 September 2002, by [section 3](../2002/29-animal-products-amendment-act-2002.md#DLM148005) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 1(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -135,7 +148,7 @@ The object of this Act is to—
 **animal** means any member of the animal kingdom, and includes—
 
 - (a) any mammal, bird, finfish, shellfish, reptile, amphibian, insect, or invertebrate:
-- (b) any other creature or entity that is declared by the Minister by notice in the *Gazette* to be an animal for the purposes of this Act;—
+- (b) any other creature or entity that is declared by the Minister (*see* subsection (4)) to be an animal for the purposes of this Act;—
 
 but does not include a human being
 
@@ -310,7 +323,7 @@ and **homekill product** has a corresponding meaning
   - (ii) a mammal or bird, or animal material derived from a mammal or bird, if in the opinion of the Minister it is appropriate that the primary processing of that mammal or bird or animal material should extend beyond the matters referred to in paragraphs (a) and (b); or
   - (iii) any other animal, or animal material derived from any other animal,—
 
-  processes those animals or that animal material to the extent specified by the Minister by notice in the *Gazette* after consultation in accordance with [section 163](#DLM36118) and after having regard to the following matters:
+  processes those animals or that animal material to the extent specified by the Minister by notice (*see* subsection (4)) after consultation in accordance with [section 163](#DLM36118) and after having regard to the following matters:
 
   - (iv) industry practice in relation to the animal material concerned:
   - (v) the degree of processing and number of processing operations required in relation to the animal material:
@@ -436,15 +449,39 @@ and **recreational catch product** has a corresponding meaning
 
 (3) The categorisation of any person as a primary producer, a primary processor, a secondary processor, an exporter, or a homekill or recreational catch service provider relates to the identification of the person in that capacity only, and does not prevent the person from being identified also, and accordingly treated as being, a person in any of the other categories.
 
-(4) A notice in the *Gazette* made for the purposes of paragraph (d) of the definition of **primary processor** in subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) a declaration under paragraph (b) of the definition of animal in subsection (1):
+- (b) a notice under paragraph (d) of the definition of primary processor in subsection (1).
 
 (5) Unless the context otherwise requires, parts of speech and grammatical forms of terms defined in this section have corresponding meanings in this Act.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)(a)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [s 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)(b)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [s 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 4(1) **accredited person**: repealed, on 2 March 2018, by [section 58(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **accredited risk management programme verifier**: repealed, on 2 March 2018, by [section 58(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **accredited verifier**: repealed, on 26 September 2002, by [section 5(1)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) **animal** paragraph (b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 4(1) **animal product standard**: replaced, on 2 March 2018, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **automated electronic system**: inserted, on 2 March 2018, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **client hunter**: inserted, on 26 September 2002, by [section 5(2)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
@@ -473,6 +510,7 @@ and **recreational catch product** has a corresponding meaning
 - Section 4(1) **primary processor** paragraph (b): substituted, on 26 September 2002, by [section 5(3)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **primary processor** paragraph (ca): inserted, on 1 June 2005, by [section 5(6)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) **primary processor** paragraph (d): substituted, on 26 September 2002, by [section 5(4)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) **primary processor** paragraph (d): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 4(1) **primary processor** paragraph (d): amended, on 2 March 2018, by [section 58(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(1) **public register**: inserted, on 31 August 2012, by [section 4(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) **recognised agency**: replaced, on 31 August 2012, by [section 4(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
@@ -495,7 +533,7 @@ and **recreational catch product** has a corresponding meaning
 - Section 4(1) **verifying agency**: inserted, on 2 March 2018, by [section 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(2)(a): amended, on 2 March 2018, by [section 58(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 4(2)(b): amended, on 2 March 2018, by [section 58(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 4(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 4(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -663,10 +701,26 @@ This Act does not apply to any animal material or animal product if and to the e
 
 (5) An exemption under this section may have retrospective effect.
 
+(6) An order under this section—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) may have effect in accordance with subsection (5) even if not yet published.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 9(3): amended, on 2 March 2018, by [section 63(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 9(4): repealed, on 2 March 2018, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 9(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -812,12 +866,25 @@ hazards and other risk factors in relation to the production and processing of a
 - (a) in the interests of achieving the fitness for intended purpose of the animal product concerned; or
 - (b) for the purpose of facilitating access to overseas markets.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 15(1): amended, on 1 June 2005, by [section 9(a)](../2005/26-animal-products-amendment-act-2005.md#DLM338066) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 15(1): amended, on 1 June 2005, by [section 9(b)](../2005/26-animal-products-amendment-act-2005.md#DLM338066) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 15(1): amended, on 26 September 2002, by [section 11](../2002/29-animal-products-amendment-act-2002.md#DLM148024) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 15(3): replaced, on 2 March 2018, by [section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 15(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1560,9 +1627,38 @@ The object of [sections 32 to 34A](#DLM34376) is to recognise the general equiva
 - (a) granting the exemption is necessary or desirable in the interests of avoiding unnecessary or undesirable duplication of equivalent duties or matters under this Act and the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802); and
 - (b) the extent of the exemption is not broader than is reasonably necessary for that purpose.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(5) If the regulations provide for the granting of exemptions under this section,—
+
+- (a) the instrument granting an exemption is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (4) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 34A: inserted, on 2 March 2018, by [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 34A(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 34A(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1695,9 +1791,22 @@ The object of this Part is to provide for regulated control schemes which are sp
 - (f) whether the scheme option proposed or selected is the most cost-effective way of achieving its prime purpose:
 - (g) any other matters the Minister considers relevant.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 40: replaced, on 2 March 2018, by [section 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 40(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1719,18 +1828,15 @@ The object of this Part is to provide for regulated control schemes which are sp
 
 (3) Any such order must as soon as practicable be—
 
-- (a) either published or notified in the *Gazette*; and
+- (a) *\[Repealed\]*
 - (b) to the extent practicable, brought to the attention of all persons likely to be affected by it.
 
-(4) If the order is notified only, and not published, in the *Gazette*,—
-
-- (a) the Director-General must make copies of the order available for inspection free of charge, and for purchase at a reasonable cost, at the head office of the Ministry and at such other places as the Director-General determines as necessary or appropriate; and
-- (b) the *Gazette* notice must specify where a copy of the order may be inspected or obtained.
+(4) *\[Repealed\]*
 
 (5) A Ministerial order under this section—
 
-- (a) takes effect on such day as may be specified in the order (which may not be earlier than the day it is notified or published in the *Gazette*, except in the case of any person affected who has been supplied with a copy of the order at any earlier time); and
-- (b) unless sooner revoked, expires at the end of 6 months after the date of its publication or notification in the *Gazette*, unless extended by the Minister by notice in the *Gazette* for a further period not exceeding 6 months (at the end of which period it expires).
+- (a) takes effect on such day as may be specified in the order (which may not be earlier than the day it is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), except in the case of any person affected who has been supplied with a copy of the order at any earlier time); and
+- (b) unless sooner revoked, expires at the end of 6 months after the date of its publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), unless extended by the Minister by notice for a further period not exceeding 6 months (at the end of which period it expires).
 
 (6) Before making an order under this section, the Minister must ensure that such consultation as is reasonable and practicable in the circumstances has been undertaken, but [section 163](#DLM36118) does not apply to an order under this section.
 
@@ -1740,15 +1846,45 @@ The object of this Part is to provide for regulated control schemes which are sp
 
 (9) Despite anything in [clause 5](../2020/40-public-service-act-2020.md#LMS356868) of Schedule 6 of the Public Service Act 2020, the Minister may not delegate to any other person the power to make orders under this section, or to extend or revoke such orders.
 
-(10) An order made under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(10) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) an order under this section:
+- (b) a notice under subsection (5)(b).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (10)(a)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette*; or |  |
+|  | • notify it in the *Gazette* and specify where copies may be inspected or obtained |  |
+|  | If it is notified only, and not published, in the *Gazette*, the Director-General must make copies of it available for inspection free of charge, and for purchase at a reasonable cost, at the head office of the Ministry and at such other places as the Director-General determines as necessary or appropriate |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (10)(b)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 41(1)(b)(i): replaced, on 2 March 2018, by [section 92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 41(2): amended, on 2 March 2018, by [section 92(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 41(3)(a): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 41(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 41(5)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 41(5)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 41(8): amended, on 2 March 2018, by [section 92(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 41(9): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 41(10): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 41(10): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1828,7 +1964,19 @@ Standards set under this Part may apply in respect of any class or description o
 - (c) the desirability of maintaining consistency between New Zealand animal product standards and any relevant standards, requirements, or recommended practices that apply or are accepted internationally:
 - (d) such other matters as the Minister considers relevant.
 
+(8) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (8) *\[Repealed\]*
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -1837,6 +1985,7 @@ Standards set under this Part may apply in respect of any class or description o
 - Section 44(4): repealed, on 2 March 2018, by [section 96(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 44(6): repealed, on 2 March 2018, by [section 96(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 44(7): amended, on 2 March 2018, by [section 96(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 44(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 44(8): repealed, on 2 March 2018, by [section 96(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
@@ -1871,18 +2020,15 @@ Standards set under this Part may apply in respect of any class or description o
 
 (3) Any such order must as soon as practicable be—
 
-- (a) either published or notified in the *Gazette*; and
+- (a) *\[Repealed\]*
 - (b) to the extent practicable, brought to the attention of all persons likely to be affected by it.
 
-(4) If the order is notified only, and not published, in the *Gazette*,—
-
-- (a) the Director-General must make copies of the order available for inspection free of charge, and for purchase at a reasonable cost, at the head office of the Ministry and at such other places as the Director-General determines as necessary or appropriate; and
-- (b) the *Gazette* notice must specify where a copy of the order may be inspected or obtained.
+(4) *\[Repealed\]*
 
 (5) A Ministerial order under this section—
 
-- (a) takes effect on such day as may be specified in the order (which may not be earlier than the day it is notified or published in the *Gazette*, except in the case of any person affected who has been supplied with a copy of the order at any earlier time); and
-- (b) unless sooner revoked, expires at the end of 6 months after the date of its publication or notification in the *Gazette*, unless extended by the Minister by notice in the *Gazette* for a further period not exceeding 6 months (at the end of which period it expires).
+- (a) takes effect on such day as may be specified in the order (which may not be earlier than the day it is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), except in the case of any person affected who has been supplied with a copy of the order at any earlier time); and
+- (b) unless sooner revoked, expires at the end of 6 months after the date of its publication under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), unless extended by the Minister by notice for a further period not exceeding 6 months (at the end of which period it expires).
 
 (6) Before making an order under this section, the Minister must ensure that such consultation as is reasonable and practicable in the circumstances has been undertaken, but [section 163](#DLM36118) does not apply to an order under this section.
 
@@ -1892,7 +2038,33 @@ Standards set under this Part may apply in respect of any class or description o
 
 (9) Despite anything in [clause 5](../2020/40-public-service-act-2020.md#LMS356868) of Schedule 6 of the Public Service Act 2020, the Minister may not delegate to any other person the power to make orders under this section, or to extend or revoke such orders.
 
-(10) An order made under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(10) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) an order under this section:
+- (b) a notice under subsection (5)(b).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (10)(a)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette*; or |  |
+|  | • notify it in the *Gazette* and specify where copies may be inspected or obtained |  |
+|  | If it is notified only, and not published, in the *Gazette*, the Director-General must make copies of it available for inspection free of charge, and for purchase at a reasonable cost, at the head office of the Ministry and at such other places as the Director-General determines as necessary or appropriate |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (10)(b)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -1900,10 +2072,14 @@ Standards set under this Part may apply in respect of any class or description o
 - Section 46(1): amended, on 2 March 2018, by [section 98(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 46(1)(b)(i): replaced, on 2 March 2018, by [section 98(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 46(2): amended, on 2 March 2018, by [section 98(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 46(3)(a): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 46(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 46(5)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 46(5)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 46(7): amended, on 2 March 2018, by [section 98(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 46(8): amended, on 2 March 2018, by [section 98(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 46(9): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 46(10): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 46(10): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1977,9 +2153,22 @@ The object of this Part is to facilitate sustainable international trade in anim
 - (b) for the purpose of facilitating access to overseas markets; or
 - (c) to protect the integrity or reputation of New Zealand exports of animal material and products.
 
+(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 49: replaced, on 2 March 2018, by [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 49(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2229,23 +2418,22 @@ If a person acting under the delegated authority of the Director-General refuses
 
 <a id="DLM34837"></a>
 
-#### 60A Director-General to notify or make available export requirements
+#### 60A Publication, etc, of notices specifying export requirements
 
-(1) The Director-General must—
+(1) A notice made under [section 167(1)](#DLM36133) for the purposes of [section 60](#DLM34835) must be published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) (*see* section 167(6)).
 
-- (a) either notify or ensure that there is made available to registered exporters any notices specifying export requirements; and
-- (b) make those notices available for inspection free of charge, or for purchase at reasonable cost, to such exporters, operators of risk management programmes, and other persons as are affected by the requirements.
+(2) However, if, under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), the notice is not required to be published, the Director-General—
 
-(2) Nothing in subsection (1) prevents the Director-General from—
+- (a) must make it available for inspection free of charge, or for purchase at reasonable cost, to any exporters, operators of risk management programmes, and other persons who—
+  - (i) are affected by the requirements; and
+  - (ii) satisfy the Director-General that their specific export or processing activities cannot be properly undertaken under this Act unless they have that access; and
+- (b) is not required to make it available to any other person.
 
-- (a) charging for access to any website, or for information or services provided by any website; or
-- (b) in the case of export requirements that are commercially sensitive, limiting access to those requirements to persons who satisfy the Director-General that their specific export or processing activities cannot be properly undertaken under this Act unless they have that access.
+(3) This section does not prevent the Director-General from charging for access to any Internet site or for information or services provided by any Internet site.
 
 <details><summary>Amendment history</summary>
 
-- Section 60A: inserted, on 1 June 2005, by [section 17](../2005/26-animal-products-amendment-act-2005.md#DLM338075) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 60A(1)(a): amended, on 2 March 2018, by [section 107(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 60A(1)(b): amended, on 2 March 2018, by [section 107(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 60A: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2261,9 +2449,22 @@ If a person acting under the delegated authority of the Director-General refuses
 
 (4) The Minister may not recommend the making of regulations under subsection (3) unless satisfied that it is appropriate to do so having regard to the requirements of the relevant overseas market.
 
+(5) Regulations under subsection (3) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (3)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 60B: replaced, on 2 March 2018, by [section 108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 60B(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2921,9 +3122,22 @@ A regulated person must, as and when required by regulations made under [section
   - (iii) the implementation of those procedures to trace or recall animal material or animal products:
 - (c) specify matters in relation to tracing and recall that must be included in risk management programmes (*see* [section 17](#DLM34328)).
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 77C: inserted, on 2 March 2018, by [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 77C(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2990,9 +3204,22 @@ A person who is subject to verification requirements under this Act must—
 - (e) set reporting requirements for verifiers (*see* [section 112H](#DLM4715490)):
 - (f) set out requirements relating to the exercise, carrying out, and managing of verification functions and activities (*see* [sections 112G](#DLM4715489) and [112H](#DLM4715490)).
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 77F: inserted, on 2 March 2018, by [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 77F(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3054,9 +3281,22 @@ A person who is subject to verification requirements under this Act must—
   - (iii) what information must be given under [section 77G(1)(c)](#LMS18565) and when, how, and to whom it must be given:
 - (b) specify matters in relation to record keeping and reporting that must be included in risk management programmes (*see* [section 17](#DLM34328)).
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (1)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [s 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 77H: inserted, on 2 March 2018, by [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 77H(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3234,10 +3474,22 @@ The Director-General may issue notices under [section 167](#DLM36133).
 
 (7) A notice may be amended or revoked in the same manner as that in which it was issued.
 
-(8) [Section 164(2) to (4)](#DLM36119) applies to the issue of notices under this section as if—
+(8) If a notice under this section affects only 1 person or a small number of persons and the identity of the person or persons is known, the Director-General must—
 
-- (a) they were notices made under [section 167(1)](#DLM36133); and
-- (b) [section 164(3)](#DLM36119) applied in cases where it was not possible, reasonable, or practical to notify a matter in accordance with section 164(2).
+- (a) notify the person or persons of the matter individually in accordance with [section 165](#DLM36120); and
+- (b) either—
+  - (i) supply them with a copy of the notice; or
+  - (ii) notify them where they may inspect a copy free of charge (which may include inspection by electronic means) or obtain a copy on payment of a reasonable charge.
+
+(8A) If it is not possible, reasonable, or practical to give notice in accordance with subsection (8), the Director-General must—
+
+- (a) publish the notice, or notification that it has been issued, in the *Gazette*; and
+- (b) where the Director-General considers it practicable, cause the notice to be brought to the attention of persons likely to be affected by it by notice or publication in any newspaper or trade journal or by any other practicable means (including electronic means).
+
+(8B) If the notice is not published in full in the *Gazette*,—
+
+- (a) the Director-General must make copies available for inspection free of charge, and for purchase at a reasonable cost, at the head office of the Ministry and at any other places that the Director-General determines; and
+- (b) the *Gazette* notice must specify where a copy may be inspected or obtained.
 
 (9) For the purposes of this section,—
 
@@ -3248,7 +3500,9 @@ The Director-General may issue notices under [section 167](#DLM36133).
 
 - Section 81B: inserted, on 26 September 2002, by [section 36](../2002/29-animal-products-amendment-act-2002.md#DLM148066) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 81B(7): amended, on 2 March 2018, by [section 126(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 81B(8)(a): amended, on 2 March 2018, by [section 126(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 81B(8): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 81B(8A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 81B(8B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4902,12 +5156,25 @@ The methods by which costs may be recovered under this Part are as follows:
 
 (5) The Minister may not recommend the making of regulations under this section unless satisfied that, to the extent appropriate in the circumstances, the requirements of [sections 113](#DLM35717) and [115](#DLM35720) have been met.
 
+(6) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (1)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 117(1): replaced, on 2 March 2018, by [section 145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 117(2): amended, on 2 March 2018, by [section 145(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 117(4A): inserted, on 26 September 2002, by [section 41](../2002/29-animal-products-amendment-act-2002.md#DLM148073) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 117(4A): amended, on 2 March 2018, by [section 145(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 117(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4936,10 +5203,26 @@ The methods by which costs may be recovered under this Part are as follows:
 
 (5) Where regulations prescribe a formula for determining a levy, the formula may specify the value of 1 or more of its components as being an amount or amounts notified for those components by the Director-General by notice under [section 167(1)](#DLM36133).
 
+(6) Regulations under this section—
+
+- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (1)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 118(1): replaced, on 2 March 2018, by [section 146(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 118(5): inserted, on 2 March 2018, by [section 146(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 118(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -4980,12 +5263,31 @@ The methods by which costs may be recovered under this Part are as follows:
 
 (2) Any such regulations may authorise the Director-General to grant an exemption, waiver, or refund in any particular case or class of case.
 
-(3) An exemption or a waiver granted under this section expires on the date specified in it, which must not be more than 5 years after the exemption is granted.
+(3) An exemption or a waiver granted under this section expires on the date specified in it, which must not be more than 5 years after—
+
+- (a) the exemption or waiver is granted; or
+- (b) if the instrument granting the exemption or waiver is secondary legislation, the instrument is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
+
+(4) If the regulations authorise the Director-General to grant an exemption, waiver, or refund under subsection (2),—
+
+- (a) the instrument granting an exemption, waiver, or refund is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless the instrument applies only to a particular case; and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the regulations under which it is made | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [s 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 121(1): amended, on 2 March 2018, by [section 147(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 121(3): inserted, on 2 March 2018, by [section 147(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 121(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 121(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5023,12 +5325,6 @@ The obligation of a person to pay any fee, levy, or charge under this Act (inclu
 
 #### 125 Levy regulations are confirmable instruments
 
-The explanatory note of regulations made under [section 118](#DLM35725) must indicate that—
-
-- (a) they are a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 2015-07-01
 
 [Animal Products (Dairy Industry Fees and Charges) Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/206-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2014.md)
@@ -5049,9 +5345,11 @@ These regulations deemed revoked on close of 31 December 2022, unless confirmed 
 
 <details><summary>Amendment history</summary>
 
-- Section 125: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 125: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM35733"></a>
 
@@ -5164,16 +5462,29 @@ All infringement fees paid for infringement offences must be paid to the Ministr
 
 #### 125E Regulations about infringement offences
 
-The Governor-General may, by Order in Council, make regulations to do all or any of the following:
+(1) The Governor-General may, by Order in Council, make regulations to do all or any of the following:
 
 - (a) identify the offences in or under this Act that are infringement offences:
 - (b) identify as an infringement offence an offence against [section 135](#DLM35758) for failing to comply with a specified provision, direction, condition, notice, or requirement:
 - (c) set out notices and forms required for the purposes of [sections 125A to 125D](#LMS19232):
 - (d) set out the amounts, up to $1,000, of infringement fees that are payable for infringement offences, including different fees for a first offence, a second offence, and subsequent offences.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 125E: inserted, on 2 March 2018, by [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 125E(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5588,10 +5899,16 @@ In any proceedings for an offence against this Act relating to the sale of anima
 
 (2) The production of—
 
-- (a) any document presented by an animal product officer purporting to be a notice or an extract from a notice issued by the Director-General in accordance with [section 164](#DLM36119) or [section 167](#DLM36133), or a copy of any such notice or extract; and
+- (a) any document presented by an animal product officer purporting to be a notice or an extract from a notice issued by the Director-General in accordance with [section 167](#DLM36133), or a copy of any such notice or extract; and
 - (b) a copy of the *Gazette* in which the notice was notified—
 
 is in all courts and in all proceedings sufficient evidence, until the contrary is proved, of the existence, notification, and contents of the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 141(2)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM35769"></a>
 
@@ -5848,15 +6165,31 @@ Except where the court making the order appealed from otherwise directs,—
 
 #### 157 Rules of court
 
-In addition to all other powers conferred by the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), the Governor-General may from time to time, by Order in Council, make rules—
+(1) In addition to all other powers conferred by the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), the Governor-General may from time to time, by Order in Council, make rules—
 
 - (a) regulating the practice and procedure of the District Court in proceedings under this Act that relate to compliance orders:
 - (b) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act that relate to compliance orders.
 
+(2) Rules under subsection (1)(b) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(3) As to rules referred to in subsection (1)(a), *see* [section 228](../2016/49-district-court-act-2016.md#DLM6942629) of the District Court Act 2016, which provides that court rules are secondary legislation.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 157: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 157(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 157(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 157(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 157(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 157(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6157,38 +6490,17 @@ In addition to all other powers conferred by the [District Court Act 2016](../20
 
 #### 164 Notification of notices under section 167
 
-(1) This section applies to notices issued by the Director-General under [section 167](#DLM36133) (other than notices in relation to the matters set out in [section 60](#DLM34835)).
-
-(2) Where any notice to which this section applies affects only 1 person or a small number of persons, and the identity of those persons is known, the Director-General must—
-
-- (a) notify the persons of the matter individually in accordance with [section 165](#DLM36120); and
-- (b) either—
-  - (i) supply them with a copy of the notice; or
-  - (ii) notify them where they may inspect a copy free of charge (which may include inspection by electronic means) or obtain a copy on payment of a reasonable charge.
-
-(3) For any other notice, the Director-General must—
-
-- (a) publish the notice, or notification that it has been issued, in the *Gazette*; and
-- (b) where the Director-General considers it practicable, cause the notice to be brought to the attention of persons likely to be affected by it by notice or publication in any newspaper or trade journal, or by any other practicable means (including electronic means).
-
-(4) If the notice is not published in full in the *Gazette*,—
-
-- (a) the Director-General must make copies available for inspection free of charge, and for purchase at a reasonable cost, at the head office of the Ministry and at such other places as the Director-General determines; and
-- (b) the *Gazette* notice must specify where a copy may be inspected or obtained.
-
 <details><summary>Amendment history</summary>
 
-- Section 164 heading: amended, on 2 March 2018, by [section 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 164(1): replaced, on 2 March 2018, by [section 161(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 164(2)(b)(i): amended, on 2 March 2018, by [section 161(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 164(3): replaced, on 2 March 2018, by [section 161(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
-- Section 164(4): amended, on 2 March 2018, by [section 161(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 164: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM36120"></a>
 
-#### 165 Service of individual notices, etc
+#### 165 Service of individual notices, etc, that are not secondary legislation
 
 (1) Where under any of the provisions of this Act any notice or other document or information is to be served on or supplied to the Minister, the Director-General, an animal product officer, or an official assessor, it may be delivered, whether personally, by post, or by electronic means acceptable to the Director-General, to an animal product officer or official assessor at an appropriate office of the Ministry.
 
@@ -6200,6 +6512,12 @@ In addition to all other powers conferred by the [District Court Act 2016](../20
 (3) Where a solicitor represents that the solicitor is authorised to accept any notice or document on behalf of any person, it is sufficient notification to deliver the document to the solicitor if the solicitor signs a memorandum stating that he or she accepts the document on behalf of that person.
 
 (4) Where any notice or other document or information is posted to any person (whether physically or by electronic means), it will be treated as having been received by that person not later than 7 days after the date on which it was posted, unless the person proves that, otherwise than through fault on the person's part, it was not so received.
+
+<details><summary>Amendment history</summary>
+
+- Section 165 heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM36121"></a>
 
@@ -6377,7 +6695,24 @@ In addition to all other powers conferred by the [District Court Act 2016](../20
 - (ob) permitting supplementary notices to be made to supplement specified provisions of the regulations (*see* [section 167(2)(b)](#DLM36133)):
 - (p) providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 (2) *\[Repealed\]*
+
+(3) If the regulations permit the making of supplementary notices under subsection (1)(ob),—
+
+- (a) those supplementary notices are secondary legislation because of [section 167(6)](#DLM36133); and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -6404,7 +6739,9 @@ In addition to all other powers conferred by the [District Court Act 2016](../20
 - Section 166(1)(ka): inserted, on 26 September 2002, by [section 47](../2002/29-animal-products-amendment-act-2002.md#DLM148081) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 166(1)(oa): inserted, on 2 March 2018, by [section 163(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 166(1)(ob): inserted, on 2 March 2018, by [section 163(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 166(2): repealed, on 2 March 2018, by [section 163(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6431,9 +6768,26 @@ In addition to all other powers conferred by the [District Court Act 2016](../20
 
 (3) If a provision of this Act permits regulations to prescribe requirements, the regulations may prescribe requirements, specifications, criteria, procedures, conditions, or other matters of a similar kind.
 
+(4) If regulations under this Act authorise a person to exercise any of the powers described in subsection (1)—
+
+- (a) the instrument by which the power is exercised is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless the instrument applies only to 1 or more named persons; and
+- (b) the regulations must contain a statement to that effect.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)(a)** |  |  |
+| **Publication** | See the relevant publication, presentation, and disallowance table in the regulations under which it is made | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 166A: inserted, on 2 March 2018, by [section 164](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 166A(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 166A(4): amended, on 28 October 2021, by [regulation 15](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS509437) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
 
@@ -6463,32 +6817,86 @@ In addition to all other powers conferred by the [District Court Act 2016](../20
 - (b) make the same provision for all cases or different provisions for different cases or classes of case:
 - (c) impose any conditions, restrictions, or prohibitions.
 
-(6) A notice issued under this section (other than one in relation to the matters set out in [section 60](#DLM34835)) must be notified in accordance with [section 164](#DLM36119).
+(6) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless the notice—
+
+- (a) is issued for the purposes of [section 14](#DLM34318), [24](#DLM34357), [50](#DLM34810), [60B](#DLM34839), [81A](#DLM35209), or [112Y](#DLM4716814); and
+- (b) applies only to a particular named person.
+
+(6A) A notice for the purposes of [section 14](#DLM34318) that is secondary legislation may have effect in accordance with section 14(4) even if it is not yet published.
 
 (7) If a notice issued under this section is inconsistent with the regulations, the regulations prevail to the extent of the inconsistency.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6) that is for the purposes of [section 38(2)(b)](#DLM34391)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish or notify it in the *Gazette*; and |  |
+|  | • if practicable, bring it to the attention of persons likely to be affected by it by notifying or publishing it in a newspaper or trade journal, or by any other means |  |
+|  | If it is notified, the maker must: |  |
+|  | • make it available for inspection and purchase at the head office of the Ministry and at any other places that the chief executive decides; and |  |
+|  | • state in the *Gazette* notice where it is available |  |
+|  | The maker must also comply with [section 167A(2)](#LMS19703) |  |
+|  | However, it if affects only 1 or a small number of persons, whose identity is known, the Director-General must instead notify each person (in accordance with [section 165](#DLM36120)) and either give them a copy of it notify them of where it may be inspected free or purchased for a reasonable charge |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6) that is for the purposes of [section 60](#DLM34835)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it or ensure it is made available to registered exporters |  |
+|  | • make it available for inspection free of charge, or for purchase at reasonable cost, to such exporters, operators of risk management programmes, and other persons as are affected by it |  |
+|  | However, if it is commercially sensitive, the maker may limit access to it to persons who satisfy the maker that their specific export or processing activities cannot be properly undertaken under this Act unless they have access to it |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It is not disallowable because an exemption applies under [Schedule 3](../2019/58-legislation-act-2019.md#DLM7298606) of the Legislation Act 2019 | LA19 [s 115(d)](../2019/58-legislation-act-2019.md#DLM7298431), [Sch 3](../2019/58-legislation-act-2019.md#DLM7298606) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for all other secondary legislation referred to in subsection (6)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish or notify it in the *Gazette*; and |  |
+|  | • if practicable, bring it to the attention of persons likely to be affected by it by notifying or publishing it in a newspaper or trade journal, or by any other means |  |
+|  | If it is notified, the maker must: |  |
+|  | • make it available for inspection and purchase at the head office of the Ministry and at any other places that the chief executive decides; and |  |
+|  | • state in the *Gazette* notice where it is available |  |
+|  | The maker must also comply with [section 167A(2)](#LMS19703) |  |
+|  | However, if it affects only 1 or a small number of persons, whose identity is known, the Director-General must instead notify each person (in accordance with [section 165](#DLM36120)) and either give them a copy of it or notify them of where it may be inspected free or purchased for a reasonable charge |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 167: replaced, on 2 March 2018, by [section 164](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 167(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 167(6A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
 <a id="LMS19703"></a>
 
-#### 167A Application of Legislation Act 2012 to notices
+#### 167A Notification of notices under section 167
 
-(1) The following notices issued under [section 167(1)](#DLM36133) are neither disallowable instruments nor legislative instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and do not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act:
+(1) This section applies to a notice issued under [section 167](#DLM36133), other than a notice for the purposes of [section 60](#DLM34835).
 
-- (a) a notice issued for the purposes of [section 38(2)(b)](#DLM34391) or [60](#DLM34835):
-- (b) a notice that—
-  - (i) is issued for the purposes of [section 14](#DLM34318), [24](#DLM34357), [50](#DLM34810), [81A](#DLM35209), or [112Y](#DLM4716814); and
-  - (ii) applies only to a particular named person.
+(2) If the notice is secondary legislation, in addition to complying with the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104), the Director-General must (if the Director-General considers it practicable) cause it to be brought to the attention of persons likely to be affected by it—
 
-(2) Any other notice issued under [section 167(1)](#DLM36133), and any notice issued under section 167(2), is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+- (a) by a notice or publication in any newspaper or trade journal; or
+- (b) by any other practicable means (including electronic means).
+
+(3) If the notice is not secondary legislation (*see* [section 167(6)](#DLM36133)), the Director-General must give a copy of it to the person named in it.
 
 <details><summary>Amendment history</summary>
 
-- Section 167A: inserted, on 2 March 2018, by [section 164](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 167A: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6548,17 +6956,13 @@ In addition to all other powers conferred by the [District Court Act 2016](../20
 
 <a id="LMS20040"></a>
 
-#### 168B Application of Legislation Act 2012 to incorporating instruments and incorporated material
+#### 168B Application of Legislation Act 2019 to material incorporated by reference
 
-(1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated by reference in an instrument under [section 168](#DLM36143) or to an amendment to that material.
-
-(2) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 applies to an instrument that incorporates material by reference.
-
-(3) However, nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires material that is incorporated by reference in an instrument to be presented to the House of Representatives.
+[Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to material that is incorporated by reference in an instrument made under [section 168](#DLM36143) merely because it is incorporated.
 
 <details><summary>Amendment history</summary>
 
-- Section 168B: inserted, on 2 March 2018, by [section 166](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 168B: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6710,6 +7114,24 @@ In this clause and [clauses 3 to 5](#LMS19820),—
 
 (3) An Order in Council cannot be made under this clause on or after the 4-year date.
 
+(4) An order under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM36149"></a>
 
 ## Schedule
@@ -6752,21 +7174,27 @@ This Act amends the Animal Products Act 1999.
 
 An agency or a person that, immediately before the commencement of this Act, was recognised to carry out specified functions under Part 8 of the principal Act is deemed to have been recognised to carry out those specified functions under Part 8 of the principal Act, as amended by this Act, and anything evidencing the recognition is valid as a notice of recognition under Part 8 of the principal Act, as amended, until it expires or is suspended or revoked.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Animal Products Act 1999 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Animal Products Act 1999 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 15](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS509437)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
@@ -6780,15 +7208,11 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
-Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
-
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
 Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): [sections 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839), [18(2)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965843)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
 
