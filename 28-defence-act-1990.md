@@ -9,17 +9,17 @@ assent: "1990-04-01"
 
 # Defence Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 1 April 1990
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Defence.
 
@@ -94,7 +94,7 @@ but does not include an officer
 
 - (a) every naval establishment, army camp, and air force base:
 - (b) any arsenal and any other place used for the purpose of building, repairing, making, or storing munitions or equipment for or belonging to the Defence Force:
-- (c) any land, or any building or part of a building, declared by Order in Council or Defence Force Order to be a defence area for the purposes of this Act
+- (c) any land, or any building or part of a building, declared by Order in Council (*see* subsection (5)) or Defence Force Order to be a defence area for the purposes of this Act
 
 **Defence Force** means the New Zealand Defence Force constituted by [section 11(1)](#DLM205891)
 
@@ -216,16 +216,30 @@ but does not include an officer
 
 (4) For the purposes of this Act, unless the context otherwise requires, a member of any component of a Service is discharged from the Service when, otherwise than by release, that member leaves that component in accordance with Defence Force Orders.
 
+(5) An Order in Council under paragraph (c) of the definition of defence area in subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1971 No 52 s 2; 1980 No 40 s 2; 1985 No 198 s 2; 1988 No 88 s 2
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **Civil Staff**: amended, on 28 July 1997, by [section 3(2)(a)](../1997/41-defence-amendment-act-1997.md#DLM410302) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 2(1) **defence area**: amended, on 28 July 1997, by [section 2(1)](../1997/41-defence-amendment-act-1997.md#DLM410301) of the Defence Amendment Act 1997 (1997 No 41).
+- Section 2(1) **defence area** paragraph (c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **intellectual property**: inserted, on 28 July 1997, by [section 2(2)](../1997/41-defence-amendment-act-1997.md#DLM410301) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 2(1) **New Zealand force**: inserted, on 1 July 2004, by [section 26](../2004/59-visiting-forces-act-2004.md#DLM302851) of the Visiting Forces Act 2004 (2004 No 59).
 - Section 2(1) **relative rank**: inserted, on 1 July 2004, by [section 26](../2004/59-visiting-forces-act-2004.md#DLM302851) of the Visiting Forces Act 2004 (2004 No 59).
 - Section 2(1) **ship**: amended, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -763,9 +777,9 @@ A member of one Service may, with that member’s written consent, be transferre
 
 #### 27 Defence Force Orders
 
-(1) In performing the functions and duties and exercising the powers of the Chief of Defence Force, the Chief of Defence Force may from time to time, for the purposes of this Act, issue and promulgate Defence Force Orders, not inconsistent with this Act, the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062), or any other enactment.
+(1) In performing the functions and duties and exercising the powers of the Chief of Defence Force, the Chief of Defence Force may from time to time, for the purposes of this Act, issue Defence Force Orders, not inconsistent with this Act, the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062), or any other enactment.
 
-(2) Any officer or person duly authorised by the Chief of Defence Force, either by name or appointment, may issue and promulgate Defence Force Orders.
+(2) Any officer or person duly authorised by the Chief of Defence Force, either by name or appointment, may issue Defence Force Orders.
 
 (3) The production of a document that purports to be a copy of a Defence Force Order and that includes a copy of the signature of the Chief of Defence Force, or of any officer or other person duly authorised by the Chief of Defence Force to sign such copies, shall, in the absence of proof to the contrary, be sufficient evidence of the order in all courts and proceedings and for all other purposes.
 
@@ -774,6 +788,37 @@ A member of one Service may, with that member’s written consent, be transferre
 (5) Any order issued under this section relating to terms and conditions of service of members of the Armed Forces and conferring benefits on any such members may have effect from a date before the date of the issue of the order.
 
 1971 No 32 s 28
+
+<details><summary>Amendment history</summary>
+
+- Section 27(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 27(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="LMS567968"></a>
+
+#### 27A Application of Legislation Act 2019 to Defence Force Orders
+
+(1) A Defence Force Order under [section 27](#DLM206023) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless the order applies only to 1 or more named persons.
+
+(2) A Defence Force Order that is secondary legislation commences in accordance with [section 27(4)](#DLM206023), even if it is not yet published.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in this section** |  |  |
+| **Publication** | It is not required to be published | LA19 [s 73(2)](../2019/58-legislation-act-2019.md#LMS260120) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 27A: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM206024"></a>
 
@@ -2429,9 +2474,17 @@ Except as may be prescribed from time to time, any order, direction, instruction
 
 #### 99 Proclamations, etc
 
-All Proclamations, Orders in Council, and warrants relating to the Defence Force shall be deemed to be sufficiently notified to all persons whom they purport to affect by being published in the *Gazette* or, as the case may require, in Defence Force Orders.
+(1) All Proclamations, Orders in Council, and warrants relating to the Defence Force shall be deemed to be sufficiently notified to all persons whom they purport to affect by being published in the *Gazette* or, as the case may require, in Defence Force Orders.
+
+(2) However, if the instrument is secondary legislation, it is deemed to be sufficiently notified to all persons whom it purports to affect by being published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
 
 1971 No 52 s 86
+
+<details><summary>Amendment history</summary>
+
+- Section 99(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM206935"></a>
 
@@ -2441,7 +2494,15 @@ All Proclamations, Orders in Council, and warrants relating to the Defence Force
 
 (2) An order deviating from the prescribed form, if otherwise valid, shall not be rendered invalid by reason only of any such deviation.
 
+(3) This section does not apply to a Defence Force Order that is stated by this Act or any other legislation to be secondary legislation.
+
 1971 No 52 s 87
+
+<details><summary>Amendment history</summary>
+
+- Section 100(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM206936"></a>
 
@@ -2476,7 +2537,22 @@ All Proclamations, Orders in Council, and warrants relating to the Defence Force
 
 (3) Any such regulations may relate to the Defence Force generally or to any specified part of the Defence Force.
 
+(4) Regulations under this section—
+
+- (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); but
+- (b) commence in accordance with subsection (2), even if they are not yet published.
+
 1971 No 52 s 99
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -2487,6 +2563,7 @@ All Proclamations, Orders in Council, and warrants relating to the Defence Force
 - Section 101(1)(gb): inserted, on 3 June 1998, by [section 7](../1998/39-defence-amendment-act-1998.md#DLM426464) of the Defence Amendment Act 1998 (1998 No 39).
 - Section 101(1)(gc): inserted, on 15 December 2005, by [section 5](../2005/100-defence-amendment-act-no-2-2005.md#DLM361714) of the Defence Amendment Act (No 2) 2005 (2005 No 100).
 - Section 101(1)(gc): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 101(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -2659,21 +2736,25 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 (3) Every authority referred to in section 49 of the principal Act continues to have and may exercise all its powers, functions, and duties under that section for the purpose of giving effect to subsection (2).
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Defence Act 1990 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Defence Act 1990 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
