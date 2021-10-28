@@ -9,17 +9,17 @@ assent: "1981-10-22"
 
 # Anglican Church Trusts Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1981/5-anglican-church-trusts-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1981/5-anglican-church-trusts-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1981/5-anglican-church-trusts-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/private/1981/5/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1981/5-anglican-church-trusts-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1981/5-anglican-church-trusts-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1981/5-anglican-church-trusts-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/private/1981/5/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 23 October 1981
 
 **Commencement:** 23 October 1981
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 An Act to widen the powers of trustees under trusts in connection with the Church of the Province of New Zealand and the Church of the Province of Melanesia and to provide for the administration of such trusts; and to consolidate and amend the Church of England Trusts Act 1913 and its amendments
 
@@ -127,7 +127,25 @@ In this Act, unless the context otherwise requires,—
 
 #### 8 Alterations to list of authorised Trust Boards
 
-The Governor-General may from time to time by Order in Council, on the advice of the Minister of Justice given at the request of the General Synod, amend [Schedule 1](#DLM110638) by adding or omitting the name of any Trust Board, or by altering the name of any Board or Trust for the time being specified in that schedule.
+(1) The Governor-General may from time to time by Order in Council, on the advice of the Minister of Justice given at the request of the General Synod, amend [Schedule 1](#DLM110638) by adding or omitting the name of any Trust Board, or by altering the name of any Board or Trust for the time being specified in that schedule.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../../public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../../public/2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 8(2): inserted, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM110615"></a>
 
@@ -342,13 +360,13 @@ It shall not be incumbent on any purchaser, vendor, mortgagee, lessee, or other 
 
 (1) The enactments specified in [Schedule 4](#DLM110683) are hereby repealed.
 
-(2) Without prejudice to the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md), every reference in any trust instrument or in any other document to the Church of England Trusts Act 1913 shall, unless the context otherwise requires, be read as a reference to this Act.
+(2) Without prejudice to the [Legislation Act 2019](../../public/2019/58-legislation-act-2019.md#DLM7298104), every reference in any trust instrument or in any other document to the Church of England Trusts Act 1913 shall, unless the context otherwise requires, be read as a reference to this Act.
 
 (3) Notwithstanding the repeal by this section of the Church of England Trusts Act 1913, every body of trustees, and every incorporated Board, referred to in section 9 of that Act shall continue to be a leasing authority for the purposes of the [Public Bodies Leases Act 1969](../../public/1969/141-public-bodies-leases-act-1969.md#DLM394841).
 
 <details><summary>Amendment history</summary>
 
-- Section 23(2): amended, on 1 November 1999, pursuant to [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (1999 No 85).
+- Section 23(2): amended, on 28 October 2021, by [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -662,21 +680,25 @@ Power to exercise, for any specified purpose, such 1 or more of the powers set o
 
 *Amendment(s) incorporated in the [Act(s)](../../public/1952/37-whanganui-college-board-of-trustees-empowering-act-1952.md#DLM266508).*
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Anglican Church Trusts Act 1981 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Anglican Church Trusts Act 1981 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../../public/2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Trusts Act 2019 (2019 No 38): [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110)
 
@@ -685,8 +707,6 @@ Unit Titles Act 2010 (2010 No 22): [section 233(1)](../../public/2010/22-unit-ti
 [Anglican Church Trust Boards Order 2006](../../../secondary-legislation/pco-drafted/2006/328-anglican-church-trust-boards-order-2006.md#DLM413876) (SR 2006/328)
 
 [Anglican Church Trust Boards Order 2002](../../../secondary-legislation/pco-drafted/2002/258-anglican-church-trust-boards-order-2002.md#DLM142958) (SR 2002/258)
-
-Interpretation Act 1999 (1999 No 85): [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
 
 [Anglican Church Trust Boards Order 1998](../../../secondary-legislation/pco-drafted/1998/282-anglican-church-trust-boards-order-1998.md#DLM261509) (SR 1998/282)
 
