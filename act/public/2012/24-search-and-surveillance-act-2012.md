@@ -9,17 +9,17 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2021-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 October 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 5 April 2012
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -43,6 +43,8 @@ This Act is the Search and Surveillance Act 2012.
 
 (4) In this section, **provision** includes any item, or any part of an item, in the [Schedule](#DLM4356950).
 
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 OIC SR 2012/229 2012-10-01
 
 [Search and Surveillance Act 2012](#DLM2136500)
@@ -61,11 +63,22 @@ OIC SR 2013/302 2013-09-01
 
 The rest of this Act brought into force. (section 302 and the item in the Schedule that relates to the Tax Administration Act 1994)
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 2(2): Part 2, section 49(3), (4), subparts 2–4 of Part 3, Part 4 (except sections 136, 140, 141, 148, 162, 165–172, 175, 179–181), Part 5 (except sections 201(3)–(9), 247, 248, 251(3), 302, 325(1)–(3), (5), (7)–(13), 334(1), (7), 337(4), 342, 343, 346, 347, 349, 350, 352–356) and the Schedule (except the items relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and the Tax Administration Act 1994) brought into force, on 1 October 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686448) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
 - Section 2(2): section 201(3) to (9) and the item in the Schedule relating to the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 brought into force, on 30 June 2013, by [clause 4](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md#DLM4686449) of the Search and Surveillance Act Commencement Order 2012 (SR 2012/229).
 - Section 2(2): section 302 and the item in the Schedule relating to the Tax Administration Act 1994 brought into force, on 1 September 2013, by [clause 2](../../../secondary-legislation/pco-drafted/2013/302-search-and-surveillance-act-commencement-order-2013.md#DLM5349005) of the Search and Surveillance Act Commencement Order 2013 (SR 2013/302).
+- Section 2(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1084,6 +1097,24 @@ Nothing in this Part affects the common law defence of necessity as it applies t
 
 - (a) the New Zealand Customs Service; or
 - (b) the Department of Internal Affairs.
+
+(5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 50(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM3330215"></a>
 
@@ -6506,6 +6537,24 @@ OIC SR 2012/229 2012-10-01
 - (c) authorise a chief executive or any other specified person or class of person to authorise variations in the language, provisions, or format of any form of warrant or order in the warrant or order:
 - (d) authorise a chief executive or any other specified class of person to include additional information in a prescribed form of warrant or order.
 
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 342(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 ### Transitional provisions
 
 <a id="DLM2137163"></a>
@@ -6690,6 +6739,24 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 - (d) providing for any other matters necessary for facilitating or ensuring an orderly transition from the provisions of any enactments replaced by this Act to the provisions of this Act.
 
 (2) No regulations made under this section may be made, or continue in force, after 1 April 2017.
+
+(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 356(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Review provision
 
@@ -6965,23 +7032,27 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Search and Surveillance Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Search and Surveillance Act 2012 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): Part 2 [subpart 1](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479422)
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081)
 
