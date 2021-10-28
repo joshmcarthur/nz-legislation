@@ -9,17 +9,17 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2021-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 March 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 29 May 2001
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -33,12 +33,25 @@ This Act is the Local Electoral Act 2001.
 
 #### 2 Commencement
 
-This Act comes into force on a date to be appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made appointing different dates for different provisions.
+(1) This Act comes into force on a date to be appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made appointing different dates for different provisions.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Local Electoral Act 2001 (except section 135) brought into force, on 1 July 2001, by [clause 2](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49290) of the Local Electoral Act Commencement Order 2001 (SR 2001/144).
-- Section 2: section 135 brought into force, on 25 December 2002, by [section 42(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181920) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 2(1): Local Electoral Act 2001 (except section 135) brought into force, on 1 July 2001, by [clause 2](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49290) of the Local Electoral Act Commencement Order 2001 (SR 2001/144).
+- Section 2(1): section 135 brought into force, on 25 December 2002, by [section 42(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181920) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 2(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3110,11 +3123,24 @@ Any 10 or more electors who are in favour of or opposed to any one proposal at a
 
 (8) The electoral officer must, as soon as practicable, give public notice of every change of date made by the Order in Council, and may give any other notice that the electoral officer considers desirable.
 
+(9) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 73A: inserted, on 29 June 2013, by [section 24](../2013/40-local-electoral-amendment-act-2013.md#DLM4803546) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 73A(1): amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 73A(7)(a): amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 73A(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3164,11 +3190,24 @@ Any 10 or more electors who are in favour of or opposed to any one proposal at a
 
 (10) In subsections (3)(b) and (4), **the date that would otherwise have applied**, for a further order relating to a matter that has been the subject of an earlier order, means the date that was specified in that earlier order.
 
+(11) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 2001 No 35 [s 73A](#DLM5315315)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 73AB: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 73AB(11): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3182,11 +3221,11 @@ Any 10 or more electors who are in favour of or opposed to any one proposal at a
 
 (3) Subsection (2) does not limit [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999.
 
-2021-12-19
+2022-09-16
 
 [Local Electoral Act 2001](#DLM93300)
 
-Sections 73AB and 73AC are repealed (and any orders made are revoked) when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2021 (https://gazette.govt.nz/notice/id/2021-go3885) comes into force on 19 September 2021, and renews the principal notice until 19 December 2021, under section 7 of Epidemic Preparedness Act 2006.
+Sections 73AB and 73AC are repealed (and any orders made are revoked) this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) That notice was renewed on 16 June 2022 and now expires on 16 September 2022 (Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2022) (https://gazette.govt.nz/notice/id/2022-sl2326), UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -5002,11 +5041,11 @@ If, under [section 117(3)(b)](#DLM94773), a local authority or local board or co
 
 (3) Subsection (2) does not limit [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999.
 
-2021-12-19
+2022-09-16
 
 [Local Electoral Act 2001](#DLM93300)
 
-Sections 120A, 120B and 120C are repealed when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2021 (https://gazette.govt.nz/notice/id/2021-go3885) comes into force on 19 September 2021, and renews the principal notice until 19 December 2021, under section 7 of Epidemic Preparedness Act 2006.
+Sections 120A, 120B and 120C are repealed: this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) That notice was renewed on 16 June 2022 and now expires on 16 September 2022 (Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2022) (https://gazette.govt.nz/notice/id/2022-sl2326), UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -5470,13 +5509,26 @@ In any proceedings for an offence in relation to any voting documents or other o
 
 (3) The Minister may not give the advice referred to in subsection (2) unless he or she has first consulted with those organisations or bodies that the Minister considers to be representative of organisations or persons likely to be substantially affected by the regulations.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1976 No 144 s 123
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Section 139(1)(c): amended, on 9 April 2019, by [section 11](../2019/7-local-electoral-matters-act-2019.md#LMS31183) of the Local Electoral Matters Act 2019 (2019 No 7).
 - Section 139(1)(ha): inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 139(1)(la): inserted, on 25 December 2002, by [section 45](../2002/85-local-electoral-amendment-act-2002.md#DLM181925) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 139(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -6334,131 +6386,25 @@ Place:
 
 #### Soil Conservation Combined District Election Regulations 1944 (SR 1944/17)
 
-**Local Electoral Amendment Act 2002**
-
-2002-12-24
-
-see section 2
-
-<a id="LMS161616"></a>
-
-#### 1 Title
-
-(1) This Act is the [Local Electoral Amendment Act 2002](../2002/85-local-electoral-amendment-act-2002.md#DLM179983).
-
-(2) In this Act, the Local Electoral Act 2001 is called “the principal Act”.
-
-<a id="LMS161617"></a>
-
-#### 2 Commencement
-
-This Act comes into force on the day after the date on which this Act receives the Royal assent.
-
-<a id="LMS161619"></a>
-
-#### 50 Declaration of Single Transferable Voting to be electoral system
-
-(1) Single Transferable Voting is—
-
-- (a) deemed to have been prescribed for use at an election or poll conducted under the principal Act, with effect on and after 14 October 2001; and
-- (b) deemed to be an electoral system (within the meaning of that term as defined in section 5(1) of the principal Act), with effect on and after 14 October 2001.
-
-(2) No action taken by a local authority or any other person on or after 14 October 2001 in reliance or purported reliance on any provision of the principal Act or any regulations made under the principal Act is invalid by reason that Single Transferable Voting was not prescribed for use at an election or poll conducted under the principal Act at the time that the action was taken.
-
-(3) In this section, **Single Transferable Voting** means Single Transferable Voting using either—
-
-- (a) Meek's method of counting votes; or
-- (b) on and after the commencement of this section, the New Zealand method of counting single transferable votes.
-
-<a id="LMS161620"></a>
-
-#### 54 Transitional provision relating to polls on electoral systems
-
-(1) Any valid demand under section 29(1) of the principal Act (as it read before the commencement of this section) in respect of which no poll has been held before the commencement of this section must be treated, on and after the commencement of this section, as if it had been made under section 29(1) of the principal Act (as amended by section 11 of this Act).
-
-(2) Any demand under section 29(1) of the principal Act made after the commencement of this section which refers to the proposal described in section 29(1) of the principal Act (as it read before the commencement of this section) must be treated as a demand referring to the proposal described in section 29(1) of the principal Act (as amended by section 11 of this Act).
-
-(3) Any resolution made under section 31(1) of the principal Act (as it read before the commencement of this section) in respect of which no poll has been held before the commencement of this section must be treated, on and after the commencement of this section, as if it had been made under section 31(1) of the principal Act (as substituted by section 13 of this Act).
-
-(4) On and after the commencement of this section, any poll held under section 33 of the principal Act (as it read before the commencement of this section) takes effect as if it had been held under section 33 of the principal Act (as amended by section 15 of this Act).
-
-<a id="LMS161621"></a>
-
-#### 55 Certain determinations to remain in effect
-
-A determination that, immediately before the commencement of this section, was in effect under section 101K or section 101M of the Local Government Act 1974 continues in effect on and after the commencement of this section until a determination made under Part 1A of the principal Act replacing that determination comes into effect.
-
-**Local Electoral Amendment Act 2013**
-
-2013-06-28
-
-see section 2
-
-<a id="LMS161622"></a>
-
-#### 1 Title
-
-This Act is the [Local Electoral Amendment Act 2013](../2013/40-local-electoral-amendment-act-2013.md#DLM4803501).
-
-<a id="LMS161623"></a>
-
-#### 2 Commencement
-
-This Act comes into force on the day after the date on which it receives the Royal assent.
-
-<a id="LMS161630"></a>
-
-## Part 1 Amendments to principal Act
-
-<a id="LMS161625"></a>
-
-#### 3 Principal Act
-
-This Part amends the Local Electoral Act 2001 (the **principal Act**).
-
-<a id="LMS161626"></a>
-
-#### 44 Transitional provision for representation review processes
-
-(1) This section applies if a resolution under section 19H, 19I, 19J, or 19N of the principal Act, or a determination under section 19R of the principal Act, would affect the 2013 triennial general election of members of a territorial authority, regional council, or community board.
-
-(2) The principal Act applies in relation to the resolution or determination as if section 19V had not been amended by this Part.
-
-<a id="LMS161629"></a>
-
-#### 45 Transitional provision for donations received before commencement of Act
-
-For the purposes of the next triennial general election held after the commencement of this Act,—
-
-- (a) the following provisions of the principal Act do not apply to anonymous donations received before the commencement of this Act:
-  - (i) paragraph (b) of the definition of **anonymous** in section 103A; and
-  - (ii) sections 103C to 103K; and
-  - (iii) section 112A(6)(a) and (c); and
-- (b) the following sections of the principal Act do not apply to donations received by a candidate before the commencement of this Act:
-  - (i) section 103B, to the extent it relates to contributions; and
-  - (ii) section 103D; and
-  - (iii) section 103F(1)(c); and
-  - (iv) section 103G, to the extent it relates to contributors; and
-  - (v) section 103L; and
-  - (vi) section 112A(3)(b), (4)(d), and (5); and
-  - (vii) section 112E; and
-- (c) the definition of **candidate** in section 5(1) of the principal Act does not include any person who has, before the commencement of this Act, declared his or her intention of becoming a candidate.
-
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Local Electoral Act 2001 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Local Electoral Act 2001 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442031) (2021 No 3)
 
