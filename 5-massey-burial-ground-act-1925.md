@@ -9,9 +9,15 @@ assent: "1925-08-29"
 
 # Massey Burial-Ground Act 1925
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1925/5-massey-burial-ground-act-1925.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1925/5-massey-burial-ground-act-1925.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1925/5-massey-burial-ground-act-1925.md) · [Official version](https://www.legislation.govt.nz/act/public/1925/5/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1925/5-massey-burial-ground-act-1925.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1925/5-massey-burial-ground-act-1925.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1925/5-massey-burial-ground-act-1925.md) · [Official version](https://www.legislation.govt.nz/act/public/1925/5/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 29 August 1925
+
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered by the Ministry for Culture and Heritage.
 
 An Act to make Provision for the Dedication of certain Land to be the Burial-ground of the late Right Honourable William Ferguson Massey and of his Widow.
 
@@ -65,8 +71,8 @@ he shall consult with such members of the family or descendants of the said Will
 <details><summary>Amendment history</summary>
 
 - Section 5 was substituted, as from 22 October 1981, by section 2 Massey Burial-ground Amendment Act 1981 (1981 No 74).
-- Subsections (1) and (2) were amended, as from 1 October 2000, by section [12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) Archives, Culture, and Heritage Reform Act 2000 (2000 No 32) by omitting the words “of Internal Affairs”.
-- Subsection (3) was inserted, as from 1 October 2000, by section [12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) Archives, Culture, and Heritage Reform Act 2000x (2000 No 32).
+- Subsections (1) and (2) were amended, as from 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) Archives, Culture, and Heritage Reform Act 2000 (2000 No 32) by omitting the words “of Internal Affairs”.
+- Subsection (3) was inserted, as from 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 
 </details>
 
@@ -79,7 +85,7 @@ The Minister . . . may expend money provided by public subscription, or appropri
 <details><summary>Amendment history</summary>
 
 - Section 6 was substituted, as from 22 October 1981, by section 3 Massey Burial-ground Amendment Act 1981 (1981 No 74).
-- Section 6 was amended, as from 1 October 2000, by section [12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) Archives, Culture, and Heritage Reform Act 2000x (1981 No 74) by omitting the words “of Internal Affairs”.
+- Section 6 was amended, as from 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) Archives, Culture, and Heritage Reform Act 2000 (2000 No 32) by omitting the words “of Internal Affairs”.
 
 </details>
 
@@ -87,10 +93,42 @@ The Minister . . . may expend money provided by public subscription, or appropri
 
 #### 7 Regulations
 
-The Governor-General in Council may from time to time make regulations for the admission or exclusion of the public to or from the said special reserve or any specific part or parts thereof, and generally for enabling effect to be given to the purposes of this Act.
+(1) The Governor-General in Council may from time to time make regulations for the admission or exclusion of the public to or from the said special reserve or any specific part or parts thereof, and generally for enabling effect to be given to the purposes of this Act.
+
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM199993"></a>
 
 ## Schedule
 
 ALL that area in the Wellington Land District, containing by admeasurement 2 acres 1 rood 4 perches, more or less, being part of Military Reserve, Point Halswell: bounded on the north, south, east, and west by the other part of said Military Reserve; as the same is more particularly delineated on plan numbered 2114A, deposited in the office of the Surveyor-General, and thereon bordered red.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Massey Burial-Ground Act 1925 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
