@@ -9,17 +9,17 @@ assent: "2010-08-05"
 
 # Utilities Access Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/98-utilities-access-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/98-utilities-access-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/98-utilities-access-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/98/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/98-utilities-access-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/98-utilities-access-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/98-utilities-access-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/98/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 October 2021
 
 **Assent:** 5 August 2010
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Treasury.
 
@@ -233,45 +233,75 @@ The purpose of the Code is to enable access by utility operators to transport co
 
 (3) The Minister's decision under this section must be given in writing to whoever submitted the draft Code to the Minister for approval.
 
-(4) If the Minister approves a Code, he or she must give notice in the *Gazette* of that fact, and the notice must state—
+(4) A Code is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) the date on which the Code takes effect in accordance with [section 13(1)](#DLM2248959); and
-- (b) the Internet site on which the Code is available and where it is or will be available for purchase, at no more than a reasonable cost, in hard copy.
+(5) That Act applies as if—
+
+- (a) the Minister were the maker of the Code; and
+- (b) the Code were made by the Minister approving it.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (4)** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for purchase and in the Internet |  |
+|  | • make it available for sale at a reasonable price at the head office of the Ministry |  |
+|  | • publish it on an Internet site that is publicly available at all reasonable times |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 12(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 12(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM2248959"></a>
 
-#### 13 When Code takes effect
+#### 13 Effect of commencement or revocation of Code
 
-(1) The Code takes effect on the date specified in the *Gazette* notice referred to in [section 12(4)(a)](#DLM2248958), which must be a date after the date of the *Gazette* notice and on or after the date on which the Code is first published under [section 14(1)(a)](#DLM2248960).
+(1) *\[Repealed\]*
 
-(2) The Code ceases to have effect on the date specified by the Minister in a notice of cancellation made under [section 17](#DLM2248963).
+(2) *\[Repealed\]*
 
-(3) It is not intended that any processes, notices, conditions, or other matters that were previously settled should be affected by the Code taking effect or by any subsequent cancellation or amendment of the Code.
+(3) It is not intended that any processes, notices, conditions, or other matters that were previously settled should be affected by the Code taking effect or by any subsequent revocation or amendment of the Code.
+
+<details><summary>Amendment history</summary>
+
+- Section 13 heading: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 13(1): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 13(2): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 13(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM2248960"></a>
 
 #### 14 Publication of Code
 
-(1) The Minister must ensure that the Code and every amendment to it—
+<details><summary>Amendment history</summary>
 
-- (a) is published on an Internet site that is publicly available at all reasonable times; and
-- (b) is available for purchase in hard copy, at no more than a reasonable cost, from the head office of the Ministry.
+- Section 14: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
-(2) The Minister may, instead of or as well as publishing amendments separately from the Code, publish the Code with amendments incorporated; but in that case the Code published on the Internet site must indicate what changes have been made and when.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2248961"></a>
 
 #### 15 Status of Code
 
-(1) A Code approved under [section 12](#DLM2248958) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
-
-(2) The Code must be presented to the House of Representatives no later than 16 days after the date on which it is made.
-
 <details><summary>Amendment history</summary>
 
-- Section 15(1): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 15: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2248962"></a>
 
@@ -279,7 +309,7 @@ The purpose of the Code is to enable access by utility operators to transport co
 
 (1) The Minister may at any time approve an amendment to the Code.
 
-(2) [Sections 11 to 15](#DLM2248957), with all necessary modifications, apply to an amendment as if it were a draft Code.
+(2) [Sections 11 to 13](#DLM2248957), with all necessary modifications, apply to an amendment as if it were a draft Code.
 
 (3) Proposals for amendments to the Code must include the following:
 
@@ -295,17 +325,41 @@ The purpose of the Code is to enable access by utility operators to transport co
   - (i) include the matters referred to in subsection (3)(c) and (d); or
   - (ii) comply with [section 11(2)(b) to (d)](#DLM2248957).
 
+<details><summary>Amendment history</summary>
+
+- Section 16(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM2248963"></a>
 
-#### 17 Cancellation of Code
+#### 17 Revocation of Code
 
-(1) The Minister may cancel the Code if he or she is satisfied that—
+(1) The Minister may revoke the Code if he or she is satisfied that—
 
 - (a) the Code no longer adequately reflects a balance between the interests of corridor managers and those of utility operators; or
 - (b) the Code is not achieving its purpose; or
 - (c) utility operators and corridor managers have significant concerns with, or differences over, the Code, and resolution of the issues appears unlikely.
 
-(2) If the Minister cancels the Code, he or she must publish a notice of that fact in the *Gazette*, and the notice must state the date on which the cancellation will take effect.
+(2) A revocation under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 17 heading: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 17(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 17(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Regulations in place of Code
 
@@ -319,7 +373,7 @@ The purpose of the Code is to enable access by utility operators to transport co
 
 - (a) either—
   - (i) no Code has taken effect and no Code is likely to take effect; or
-  - (ii) an existing Code is or is likely to be cancelled; and
+  - (ii) an existing Code is or is likely to be revoked; and
 - (b) the regulations set out a code that has the purpose set out in [section 9](#DLM2248954) and includes the matters set out in [section 10(1)](#DLM2248955); and
 - (c) the regulations are likely to improve the efficiency of utility operators' access to transport corridors, without compromising road or rail safety; and
 - (d) the regulations reflect, as far as possible, any agreements reached by utility operators and corridor managers; and
@@ -328,6 +382,25 @@ The purpose of the Code is to enable access by utility operators to transport co
 (3) Regulations made under this section may incorporate by reference any written material that prescribes, defines, or makes other provision for goods, services, processes, or practices that are relevant to the regulations.
 
 (4) If material is incorporated by reference in regulations made under this section, the [Schedule](#DLM2249029) applies to that material, unless the material is a New Zealand Standard (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988), in which case that Act applies.
+
+(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 18(2)(a)(ii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 18(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM2249029"></a>
 
@@ -404,17 +477,13 @@ The purpose of the Code is to enable access by utility operators to transport co
 
 <a id="DLM2249035"></a>
 
-#### 6 Application of Legislation Act 2012 to material incorporated by reference
+#### 6 Application of Legislation Act 2019 to material incorporated by reference
 
-(1) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 does not apply to material incorporated by reference in the regulations.
-
-(2) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 applies to regulations that incorporate material by reference.
-
-(3) However, nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires material that is incorporated by reference in regulations to be presented to the House of Representatives.
+[Subpart 1](../2019/58-legislation-act-2019.md#DLM7298344) of Part 3 and [section 114](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 do not apply to material that is incorporated by reference in regulations merely because it is incorporated.
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 6: replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Schedule clause 6: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -430,21 +499,25 @@ The purpose of the Code is to enable access by utility operators to transport co
 
 *\[Repealed\]*
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Utilities Access Act 2010 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Utilities Access Act 2010 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
 
