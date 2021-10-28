@@ -9,17 +9,17 @@ assent: "2004-04-05"
 
 # Maritime Security Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/16-maritime-security-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/16-maritime-security-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/16-maritime-security-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/16/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/16-maritime-security-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/16-maritime-security-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/16-maritime-security-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/16/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 28 October 2021
 
 **Assent:** 5 April 2004
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Transport.
 
@@ -255,7 +255,25 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 #### 7 Appointment of Designated Authority
 
-The Governor-General may, by Order in Council, appoint a Crown entity as the Designated Authority.
+(1) The Governor-General may, by Order in Council, appoint a Crown entity as the Designated Authority.
+
+(2) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM241699"></a>
 
@@ -989,6 +1007,24 @@ Code, Part A s 16
 
 (2) For the purposes of this section, **Crown entity** includes the Aviation Security Service established under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md).
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 44(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM241841"></a>
 
 #### 45 Designation of port security areas
@@ -1040,7 +1076,7 @@ Code, Part A s 16
 
 #### 47 Powers and duties of Minister to require screening and searching
 
-(1) The Minister may, if necessary to improve or enhance maritime security to enable New Zealand to be part of a concerted international response to a threat to maritime security or if it is in the national interest, direct a maritime security organisation, by notice in the *Gazette*,—
+(1) The Minister may, if necessary to improve or enhance maritime security to enable New Zealand to be part of a concerted international response to a threat to maritime security or if it is in the national interest, direct a maritime security organisation, by notice,—
 
 - (a) to screen—
   - (i) any person boarding a ship; and
@@ -1052,11 +1088,11 @@ Code, Part A s 16
   - (ii) any thing to be carried by a ship; and
   - (iii) any thing in a port security area; and
   - (iv) any person (including that person's personal effects) or vehicle entering, or within, a port security area; and
-  - (v) any (as specified in the *Gazette* notice)—
+  - (v) any (as specified in the notice)—
     - (A) ship or class of ship; or
     - (B) port security area.
 
-(2) The *Gazette* notice must specify—
+(2) The notice must specify—
 
 - (a) which of the screenings under subsection (1)(a) and which of the searches under subsection (1)(b) are part of the Minister's directive; and
 - (b) the permitted extent of those screenings and searches.
@@ -1068,13 +1104,44 @@ Code, Part A s 16
 
 (4) Nothing in this section empowers the Minister to exercise the powers of the chief executive under [section 48](#DLM241844).
 
+(5) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1990 No 98 [s 77A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section, unless [section 49(3)](#DLM241845) applies** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section to which [section 49(3)](#DLM241845) applies** |  |  |
+| **Publication** | The maker must publish it in the *Gazette*, subject to [section 49(3)](#DLM241845) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 47(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 47(1)(b)(v): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 47(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 47(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM241844"></a>
 
 #### 48 Powers and duties of chief executive to require screening and searching
 
-(1) The chief executive may, if he or she believes on reasonable grounds that there is a risk of a security incident occurring, direct a maritime security organisation, by notice in the *Gazette*,—
+(1) The chief executive may, if he or she believes on reasonable grounds that there is a risk of a security incident occurring, direct a maritime security organisation, by notice,—
 
 - (a) to screen—
   - (i) any person boarding a ship; and
@@ -1086,55 +1153,121 @@ Code, Part A s 16
   - (ii) any thing to be carried by a ship; and
   - (iii) any thing in a port security area; and
   - (iv) any person (including that person's personal effects) or vehicle entering, or within, a port security area; and
-  - (v) any (as specified in the *Gazette* notice)—
+  - (v) any (as specified in the notice)—
     - (A) ship or class of ship; or
     - (B) port security area.
 
-(2) The *Gazette* notice must specify—
+(2) The notice must specify—
 
 - (a) which of the screenings under subsection (1)(a) and which of the searches under subsection (1)(b) are part of the chief executive's directive; and
 - (b) the permitted extent of those screenings and searches.
 
 (3) Before directing a maritime security organisation under subsection (1), the chief executive must, to determine whether the direction is necessary to meet the maritime security risk, consult, as the chief executive in each case considers appropriate, representative groups in the maritime industry, government departments, Crown entities, and the New Zealand Defence Force.
 
+(4) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 1990 No 98 [s 77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section, unless [section 49(3)](#DLM241845) applies** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section to which [section 49(3)](#DLM241845) applies** |  |  |
+| **Publication** | The maker must publish it in the *Gazette*, subject to [section 49(3)](#DLM241845) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 48(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 48(1)(b)(v): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 48(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 48(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM241845"></a>
 
 #### 49 Duration of directions
 
-(1) A direction made under [section 47(1)](#DLM241843) takes effect on the date specified in the notice, which may be a date before the notice is published in the *Gazette* if the Minister—
+(1) A direction made under [section 47(1)](#DLM241843) takes effect on the date specified in the notice, which may be a date before the notice is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) if the Minister—
 
 - (a) considers on reasonable grounds that urgent action is required; and
 - (b) has consulted the chief executive before that date; and
 - (c) has notified the master of the affected ship and the operator of the affected port facility before that date.
 
-(2) A direction made under [section 48(1)](#DLM241844) takes effect on the date specified in the notice, which may be a date before the notice is published in the *Gazette* if the chief executive—
+(2) A direction made under [section 48(1)](#DLM241844) takes effect on the date specified in the notice, which may be a date before the notice is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) if the chief executive—
 
 - (a) considers on reasonable grounds that urgent action is required; and
 - (b) has notified the master of the affected ship and the operator of the affected port facility before that date.
 
-(3) If a direction made under [section 47(1)](#DLM241843) or [section 48(1)](#DLM241844) takes effect on a date before the notice is published in the *Gazette*,—
+(3) If a direction made under [section 47(1)](#DLM241843) or [section 48(1)](#DLM241844) takes effect on a date before the notice is published,—
 
-- (a) the direction expires 28 days after that date unless the notice is published in the *Gazette* within 28 days of that date; and
-- (b) if the notice is published in the *Gazette* within 28 days of that date, the direction expires 90 days after that date unless, before the expiry of the 90-day period,—
-  - (i) the Minister, after complying with subsection (1)(b) and (c), extends the period for a further specified period not exceeding 90 days (the aggregate period may not exceed 180 days); or
-  - (ii) the chief executive, after complying with subsection (2)(b), extends the period for a further specified period not exceeding 90 days (the aggregate period may not exceed 180 days).
+- (a) the direction expires 28 days after that date unless the notice is published within 28 days of that date; and
+- (b) if the notice is published within 28 days of that date, the direction expires 90 days after that date unless, before the expiry of the 90-day period,—
+  - (i) the Minister, after complying with subsection (1)(b) and (c), extends the period, by notice, for a further specified period not exceeding 90 days (the aggregate period may not exceed 180 days); or
+  - (ii) the chief executive, after complying with subsection (2)(b), extends the period, by notice, for a further specified period not exceeding 90 days (the aggregate period may not exceed 180 days).
 
-(4) The notice is not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), but if the direction in the notice takes effect on a date on or after the notice is published in the *Gazette*, the notice is a disallowable instrument for the purposes of that Act and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(4) *\[Repealed\]*
 
 (5) A direction may,—
 
-- (a) if made under [section 47(1)](#DLM241843), be rescinded by the Minister; or
-- (b) if made under [section 48(1)](#DLM241844), be rescinded by the chief executive.
+- (a) if made under [section 47(1)](#DLM241843), be rescinded by notice by the Minister; or
+- (b) if made under [section 48(1)](#DLM241844), be rescinded by notice by the chief executive.
 
 (6) Subject to subsection (3), a direction remains in effect until it is rescinded.
 
+(7) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
+
+- (a) a notice under subsection (3)(b)(i) or (ii):
+- (b) a notice under subsection (5).
+
 1990 No 98 [ss 77A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (3)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (5)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives if the notice it revokes was required to be presented | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 49(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 49(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 49(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 49(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 49(3)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 49(3)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 49(3)(b)(i): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 49(3)(b)(ii): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 49(4): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 49(5)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 49(5)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 49(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1183,7 +1316,7 @@ Code, Part A s 16
   - (ii) any thing to be carried by a ship; and
   - (iii) any thing in a port security area; and
   - (iv) any person (including that person's personal effects) or vehicle entering, or within, a port security area; and
-  - (v) any ship or class of ship specified in a *Gazette* notice issued under [section 47](#DLM241843) or [section 48](#DLM241844).
+  - (v) any ship or class of ship specified in a notice issued under [section 47](#DLM241843) or [section 48](#DLM241844).
 
 (2) Despite subsection (1), a maritime security officer may only exercise the powers in subsection (1) if that maritime security officer is employed by a maritime security organisation that is directed by the Minister under [section 47](#DLM241843) or by the chief executive under [section 48](#DLM241844).
 
@@ -1238,6 +1371,7 @@ Code, Part A s 16
 
 <details><summary>Amendment history</summary>
 
+- Section 51(1)(b)(v): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 51(4): amended, on 1 October 2012, by [section 277(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137028) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 51(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 51(6A): inserted, on 1 October 2012, by [section 277(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137028) of the Search and Surveillance Act 2012 (2012 No 24).
@@ -1716,11 +1850,24 @@ Every person who intentionally contravenes [section 61](#DLM241857) by entering 
 
 (3) For the purposes of this section, **Crown entity** includes the Aviation Security Service established under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md).
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 76(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 76(2)(a): amended, on 1 April 2021, by [section 25(1)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290351) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 - Section 76(2)(b): amended, on 1 April 2021, by [section 25(2)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290351) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 76(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1788,12 +1935,12 @@ Every person who intentionally contravenes [section 61](#DLM241857) by entering 
 
 (4) Following a recommendation by the Designated Authority under subsection (3),—
 
-- (a) in an emergency, the Minister may extend the application of this Act to a ship or port facility by notice in the *Gazette*; and
+- (a) in an emergency, the Minister may extend the application of this Act to a ship or port facility by notice; and
 - (b) in any other case, the Governor-General, on the recommendation of the Minister, may extend the application of this Act to a ship or port facility by Order in Council.
 
 (5) For the purposes of subsection (4)(b), the Minister must consult with the affected ship (if any) and the affected port facility (if any).
 
-(6) A *Gazette* notice or Order in Council under subsection (4)—
+(6) A notice or an Order in Council under subsection (4)—
 
 - (a) must—
   - (i) clearly identify the ship or port facility concerned; and
@@ -1803,14 +1950,18 @@ Every person who intentionally contravenes [section 61](#DLM241857) by entering 
   - (i) more than 1 ship or port facility; and
   - (ii) any combination of ships and port facilities.
 
-(7) A *Gazette* notice issued under subsection (4)(a)—
+(6A) The following are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
 
-- (a) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; and
-- (b) expires 90 days after the day on which it is published in the *Gazette*.
+- (a) a notice under subsection (4)(a):
+- (b) an order under subsection (4)(b).
+
+(6B) Secondary legislation referred to in subsection (6A)(b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
+
+(7) A notice under subsection (4)(a) expires 90 days after the day on which it is published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104).
 
 (8) *\[Repealed\]*
 
-(9) A *Gazette* notice issued under subsection (4)(a) may be replaced by an Order in Council made under subsection (4)(b).
+(9) A notice issued under subsection (4)(a) may be replaced by an Order in Council made under subsection (4)(b).
 
 (10) For the purposes of subsections (1) to (6),—
 
@@ -1827,10 +1978,35 @@ Every person who intentionally contravenes [section 61](#DLM241857) by entering 
   - (ii) used on government non-commercial service; or
 - (d) pleasure craft (as defined in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994).
 
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (4)(a)** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under subsection (4)(b)** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 78(7)(a): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 78(4)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 78(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 78(6A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 78(6B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 78(7): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 78(8): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 78(9): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -1838,17 +2014,13 @@ Every person who intentionally contravenes [section 61](#DLM241857) by entering 
 
 #### 78A Orders are confirmable instruments
 
-The explanatory note of an Order in Council made under [section 78(4)(b)](#DLM241880) must indicate that—
-
-- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
-- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 78A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 78A: repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
+
+*\[Repealed\]*
 
 ### Miscellaneous
 
@@ -2004,21 +2176,25 @@ Add, after rule 40B.32, the following rules:
 >
 > The owner of a ship must ensure that the ship is fitted with a ship security alert system in accordance with regulation 6 of Chapter XI-2 of SOLAS (as amended in December 2002).
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Maritime Security Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Maritime Security Act 2004 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9): [Part 2](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290357)
 
@@ -2033,8 +2209,6 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 Maritime Transport Amendment Act 2013 (2013 No 84): [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 277](../2012/24-search-and-surveillance-act-2012.md#DLM2137028)
 
