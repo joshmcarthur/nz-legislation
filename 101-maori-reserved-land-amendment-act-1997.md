@@ -9,15 +9,15 @@ assent: "1997-12-10"
 
 # Maori Reserved Land Amendment Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/101/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/101/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 28 October 2021
 
 **Assent:** 10 December 1997
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
-This Act is administered by Te Puni Kōkiri.
+This Act is administered by the Te Puni Kōkiri.
 
 An Act to amend the [Maori Reserved Land Act 1955](../1955/38-maori-reserved-land-act-1955.md#DLM289716)
 
@@ -388,7 +388,7 @@ The Registrar-General of Land must not register a transfer of any land that is s
 
 <details><summary>Amendment history</summary>
 
-- Sections 17 and 18 were repealed, as from 16 March 1998, by section [5](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423252) Maori Reserved Land Amendment Act 1998 (1998 No 1). *See* section [7](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423254) of that Act for the transitional provisions.
+- Sections 17 and 18 were repealed, as from 16 March 1998, by [section 5](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423252) Maori Reserved Land Amendment Act 1998 (1998 No 1). *See* [section 7](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423254) of that Act for the transitional provisions.
 
 </details>
 
@@ -400,7 +400,7 @@ The Registrar-General of Land must not register a transfer of any land that is s
 
 <details><summary>Amendment history</summary>
 
-- Sections 17 and 18 were repealed, as from 16 March 1998, by section [5](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423252) Maori Reserved Land Amendment Act 1998 (1998 No 1).
+- Sections 17 and 18 were repealed, as from 16 March 1998, by [section 5](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423252) Maori Reserved Land Amendment Act 1998 (1998 No 1).
 
 </details>
 
@@ -416,7 +416,7 @@ The Registrar-General of Land must not register a transfer of any land that is s
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 16 March 1998, by section [6](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423253) Maori Reserved Land Amendment Act 1998 (1998 No 1) by substituting the expression “sections 13 to 16 and in sections 3 and 4 of the Maori Reserved Land Amendment Act 1998” for the expression “sections 13 to 18”.
+- Subsection (1) was amended, as from 16 March 1998, by [section 6](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423253) Maori Reserved Land Amendment Act 1998 (1998 No 1) by substituting the expression “sections 13 to 16 and in sections 3 and 4 of the Maori Reserved Land Amendment Act 1998” for the expression “sections 13 to 18”.
 
 </details>
 
@@ -430,7 +430,7 @@ The Registrar-General of Land must not register a transfer of any land that is s
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 16 March 1998, by section [6](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423253) Maori Reserved Land Amendment Act 1998 (1998 No 1) by inserting the expression “or the Maori Reserved Land Amendment Act 1998”.
+- Subsection (1) was amended, as from 16 March 1998, by [section 6](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423253) Maori Reserved Land Amendment Act 1998 (1998 No 1) by inserting the expression “or the Maori Reserved Land Amendment Act 1998”.
 
 </details>
 
@@ -450,9 +450,9 @@ If the annual rent of the lease is, at the commencement of this Act, no longer d
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was inserted, as from 16 March 1998, by section [6](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423253) Maori Reserved Land Amendment Act 1998 (1998 No 1).
+- Subsection (2) was inserted, as from 16 March 1998, by [section 6](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423253) Maori Reserved Land Amendment Act 1998 (1998 No 1).
 - Section 22(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “section CW 28(1)(g) of the Income Tax Act 2004” for the words “section CB 5(1)(p) of the Income Tax Act 1994 (as added by section 31 of this Act)”.
+- Subsection (2) was amended, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “section CW 28(1)(g) of the Income Tax Act 2004” for the words “section CB 5(1)(p) of the Income Tax Act 1994 (as added by section 31 of this Act)”.
 
 </details>
 
@@ -468,7 +468,7 @@ If the annual rent of the lease is, at the commencement of this Act, no longer d
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 16 March 1998, by section [6](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423253) Maori Reserved Land Amendment Act 1998 (1998 No 1) by substituting the words “section 4 of the Maori Reserved Land Amendment Act 1998” for the expression “section 18”.
+- Subsection (1) was amended, as from 16 March 1998, by [section 6](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423253) Maori Reserved Land Amendment Act 1998 (1998 No 1) by substituting the words “section 4 of the Maori Reserved Land Amendment Act 1998” for the expression “section 18”.
 - Section 23(2): replaced, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
 
 </details>
@@ -481,7 +481,7 @@ Nothing in this Act or the [Maori Reserved Land Amendment Act 1998](../1998/1-ma
 
 <details><summary>Amendment history</summary>
 
-- Section 24 was amended, as from 16 March 1998, by section [6](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423253) Maori Reserved Land Amendment Act 1998 (1998 No 1) by inserting the words “or the Maori Reserved Land Amendment Act 1998”.
+- Section 24 was amended, as from 16 March 1998, by [section 6](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423253) Maori Reserved Land Amendment Act 1998 (1998 No 1) by inserting the words “or the Maori Reserved Land Amendment Act 1998”.
 
 </details>
 
@@ -541,7 +541,7 @@ Nothing in this Act or the [Maori Reserved Land Amendment Act 1998](../1998/1-ma
 
 <details><summary>Amendment history</summary>
 
-- Subsection (9) was substituted, as from 16 March 1998, by section [6](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423253) Maori Reserved Land Amendment Act 1998 (1998 No 1).
+- Subsection (9) was substituted, as from 16 March 1998, by [section 6](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423253) Maori Reserved Land Amendment Act 1998 (1998 No 1).
 
 </details>
 
@@ -589,6 +589,24 @@ Nothing in this Act or the [Maori Reserved Land Amendment Act 1998](../1998/1-ma
 
 (2) An Order in Council may be made under subsection [(1)(c)](#DLM419015) only on the recommendation of the Minister of Maori Affairs, after consultation by that Minister with such persons, including the lessor and lessee of the lease to which the order relates, as that Minister thinks fit.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 29(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM419016"></a>
 
 #### 30 Goods and services tax
@@ -601,7 +619,7 @@ No payment made under this Act is to be treated, for the purposes of the [Goods 
 
 <details><summary>Amendment history</summary>
 
-- Section 31 was repealed, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
+- Section 31 was repealed, as from 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
 
 </details>
 
@@ -617,7 +635,7 @@ For the purposes of any payment made under this Act to a lessor or lessee, being
 
 #### 33 Consequential amendments to principal Act
 
-The principal Act is amended in the manner set out in Schedule [4](#DLM419368).
+The principal Act is amended in the manner set out in [Schedule 4](#DLM419368).
 
 <a id="DLM419021"></a>
 
@@ -653,7 +671,7 @@ Sections [3(2)](#DLM418650), [5 to 10](#DLM418654), [12](#DLM418669)
 
 <details><summary>Amendment history</summary>
 
-- spouse: paragraph (a) of this definition was substituted, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3).
+- spouse: paragraph (a) of this definition was substituted, as from 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -1281,8 +1299,8 @@ Sections [4](#DLM418652), [5](#DLM418654), [11](#DLM418668), [14](#DLM418673), [
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part A was amended, as from 30 June 1998, by clauses [2](../../../secondary-legislation/pco-drafted/1998/169-maori-reserved-land-amendment-act-schedule-3-order-1998.md#DLM251914) to [7](../../../secondary-legislation/pco-drafted/1998/169-maori-reserved-land-amendment-act-schedule-3-order-1998.md#DLM251924) Maori Reserved Land Amendment Act Schedule 3 Order 1998 (SR 1998/169) by inserting the item “Rapana-Robin”, and by amending the items relating to the Maori Trust Office, Potaka Whanau Development Trust, Pukeroa Oruawhata Trust, Wellington Tenths Trust, and the Mawhera Incorporation.
-- Schedule 3 Part B was amended, as from 30 June 1998, by clause [8](../../../secondary-legislation/pco-drafted/1998/169-maori-reserved-land-amendment-act-schedule-3-order-1998.md#DLM251926) Maori Reserved Land Amendment Act Schedule 3 Order 1998 (SR 1998/169) by amending the item relating to the Parininihi Ki Waitotara Incorporation.
+- Schedule 3 Part A was amended, as from 30 June 1998, by clauses [2 to 7](../../../secondary-legislation/pco-drafted/1998/169-maori-reserved-land-amendment-act-schedule-3-order-1998.md#DLM251914) Maori Reserved Land Amendment Act Schedule 3 Order 1998 (SR 1998/169) by inserting the item “Rapana-Robin”, and by amending the items relating to the Maori Trust Office, Potaka Whanau Development Trust, Pukeroa Oruawhata Trust, Wellington Tenths Trust, and the Mawhera Incorporation.
+- Schedule 3 Part B was amended, as from 30 June 1998, by [clause 8](../../../secondary-legislation/pco-drafted/1998/169-maori-reserved-land-amendment-act-schedule-3-order-1998.md#DLM251926) Maori Reserved Land Amendment Act Schedule 3 Order 1998 (SR 1998/169) by amending the item relating to the Parininihi Ki Waitotara Incorporation.
 
 </details>
 
@@ -3600,17 +3618,19 @@ section [33](#DLM419020)
 
 The present Government recognises that Maori for a number of years have not been obtaining fair market rents for their land. This is an issue that has to be addressed by the present Government in the future. It is an issue that will be dealt with by the present Government as part of its consideration of historical grievances
 
-**Eprint notes**
+**Consolidation notes**
 
 ### 1 General
 
-This is an eprint of the Maori Reserved Land Amendment Act 1997 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Maori Reserved Land Amendment Act 1997 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this eprint
+### 2 About this consolidation
 
-This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-### 3 Amendments incorporated in this eprint
+### 3 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
