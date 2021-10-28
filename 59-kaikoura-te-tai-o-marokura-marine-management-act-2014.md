@@ -9,11 +9,19 @@ assent: "2014-08-07"
 
 # Kaikōura (Te Tai o Marokura) Marine Management Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/59/en/2014-08-07B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/59/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2021
 
 **Assent:** 7 August 2014
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Department of Conservation and the Ministry for Primary Industries.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -208,15 +216,32 @@ The marine reserve declared by section [9](#DLM5851227) is to be treated as if i
 
 #### 14 Minister of Conservation may vary sanctuary
 
-(1) The Minister of Conservation may, by a notice in the *Gazette*, vary a sanctuary, but only if the variation has no more than a minor effect or corrects errors or makes minor technical changes.
+(1) The Minister of Conservation may, by notice, vary a sanctuary, but only if the variation has no more than a minor effect or corrects errors or makes minor technical changes.
 
-(2) A *Gazette* notice published in accordance with subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 14(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM5904115"></a>
 
 #### 15 Minister of Conservation may impose restrictions in respect of sanctuary
 
-(1) The Minister of Conservation may, by a notice in the *Gazette*, impose restrictions in respect of a sanctuary.
+(1) The Minister of Conservation may, by notice, impose restrictions in respect of a sanctuary.
 
 (2) A notice imposing a restriction may specify circumstances in which an application for an exemption from the restriction (in whole or in part) may be granted by the Director-General.
 
@@ -228,13 +253,31 @@ The marine reserve declared by section [9](#DLM5851227) is to be treated as if i
 
 (4) Subsection (5) applies where the proposal affects any matter within the responsibilities of any other Minister.
 
-(5) The Minister of Conservation must obtain the consent of the other Minister to the proposal and indicate, in the *Gazette* notice referred to in subsection (1), that the other Minister consents to the proposal.
+(5) The Minister of Conservation must obtain the consent of the other Minister to the proposal and indicate, in the notice referred to in subsection (1), that the other Minister consents to the proposal.
 
 (6) For the purposes of subsections (4) and (5), **other Minister** includes the Commissioner of Crown Lands.
 
 (7) The Minister of Conservation need not comply with subsections (3) to (5) before varying restrictions imposed in respect of a sanctuary where the variation has no more than a minor effect or corrects errors or makes minor technical changes.
 
-(8) A *Gazette* notice published in accordance with subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(8) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 15(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 15(8): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM5955806"></a>
 
@@ -251,7 +294,7 @@ The marine reserve declared by section [9](#DLM5851227) is to be treated as if i
 
 #### 17 Director-General may recover costs of assessing application
 
-(1) This section applies to any person who applies, in accordance with section [15](#DLM5904115)(2), to the Director-General for an exemption from any restriction imposed under section [15](#DLM5904115)(1).
+(1) This section applies to any person who applies, in accordance with [section 15(2)](#DLM5904115), to the Director-General for an exemption from any restriction imposed under [section 15(1)](#DLM5904115).
 
 (2) The Director-General may require the person to pay any costs incurred by the Director-General in assessing the application.
 
@@ -268,7 +311,7 @@ The marine reserve declared by section [9](#DLM5851227) is to be treated as if i
 
 (1) A person commits an offence who—
 
-- (a) fails to comply with a restriction imposed in respect of a sanctuary by a *Gazette* notice under section [15](#DLM5904115)(1); or
+- (a) fails to comply with a restriction imposed in respect of a sanctuary by a notice under [section 15(1)](#DLM5904115); or
 - (b) makes any false or misleading statement in any application to the Director-General for an exemption from a restriction.
 
 (2) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $10,000.
@@ -278,11 +321,17 @@ The marine reserve declared by section [9](#DLM5851227) is to be treated as if i
 - (a) in the case of an individual, imprisonment for a term not exceeding 5 years or a fine not exceeding $300,000, or both:
 - (b) in the case of a body corporate, a fine not exceeding $300,000.
 
+<details><summary>Amendment history</summary>
+
+- Section 18(1)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM5904119"></a>
 
 #### 19 Application of Marine Mammals Protection Act 1978: offences and enforcement
 
-(1) The following provisions of the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110) apply, with any necessary modifications, to a sanctuary as if the sanctuary were a marine mammal sanctuary declared by a notice in the *Gazette* given under [section 22](../1978/80-marine-mammals-protection-act-1978.md#DLM25372) of that Act:
+(1) The following provisions of the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110) apply, with any necessary modifications, to a sanctuary as if the sanctuary were a marine mammal sanctuary declared by a notice given under [section 22](../1978/80-marine-mammals-protection-act-1978.md#DLM25372) of that Act:
 
 - (a) [section 22(5)](../1978/80-marine-mammals-protection-act-1978.md#DLM25372) (powers of constables and rangers):
 - (b) [section 26(3)](../1978/80-marine-mammals-protection-act-1978.md#DLM25379) (defence where offence occurred in circumstances of stress or emergency and necessary for the preservation, protection, or maintenance of human life):
@@ -297,13 +346,13 @@ The marine reserve declared by section [9](#DLM5851227) is to be treated as if i
 
 (3) For the purposes of subsections (1) and (2),—
 
-- (a) a breach of a restriction imposed by a *Gazette* notice under section [15](#DLM5904115)(1) is to be treated as a breach of the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110); and
+- (a) a breach of a restriction imposed by a notice under [section 15(1)](#DLM5904115) is to be treated as a breach of the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110); and
 - (b) an offence against section [18](#DLM5904118) is to be treated as an offence against the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110).
 
 (4) Subsections (5) and (6) apply where any person causes an officer to incur any expense—
 
-- (a) by that person failing to comply with or acting in contravention of any restriction imposed by a *Gazette* notice under section [15](#DLM5904115)(1); or
-- (b) by that person failing to comply with or acting in contravention of any order, direction, requirement, or condition reasonably and properly given or imposed in accordance with this subpart or by a *Gazette* notice under section [15](#DLM5904115)(1).
+- (a) by that person failing to comply with or acting in contravention of any restriction imposed by a notice under [section 15(1)](#DLM5904115); or
+- (b) by that person failing to comply with or acting in contravention of any order, direction, requirement, or condition reasonably and properly given or imposed in accordance with this subpart or by a notice under [section 15(1)](#DLM5904115).
 
 (5) The person must reimburse the Crown for the amount of the expense that—
 
@@ -312,11 +361,26 @@ The marine reserve declared by section [9](#DLM5851227) is to be treated as if i
 
 (6) The amount is recoverable from the person as a debt due to the Crown.
 
+<details><summary>Amendment history</summary>
+
+- Section 19(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 19(3)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 19(4)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 19(4)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM6171709"></a>
 
 #### 20 Application of Marine Mammals Protection Act 1978: administration of sanctuaries and policies, strategies, and plans
 
-[Sections 3A to 3H](../1978/80-marine-mammals-protection-act-1978.md#DLM25194) of the Marine Mammals Protection Act 1978 apply, with any necessary modifications, to a sanctuary as if the sanctuary were a marine mammal sanctuary declared by a notice in the *Gazette* given under [section 22](../1978/80-marine-mammals-protection-act-1978.md#DLM25372) of that Act.
+[Sections 3A to 3H](../1978/80-marine-mammals-protection-act-1978.md#DLM25194) of the Marine Mammals Protection Act 1978 apply, with any necessary modifications, to a sanctuary as if the sanctuary were a marine mammal sanctuary declared by a notice given under [section 22](../1978/80-marine-mammals-protection-act-1978.md#DLM25372) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 20: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM5851235"></a>
 
@@ -541,7 +605,7 @@ The following map is indicative only, and if there is any inconsistency between 
 
 ## Schedule 4 Mātaitai reserves and taiāpure-local fisheries
 
-ss [21](#DLM5851239)(1), [22](#DLM5851237)(1), [23](#DLM5851238)(1), [26](#DLM5851243)(1), [27](#DLM5851244)(1)
+[ss 21(1)](#DLM5851239), [22(1)](#DLM5851237), [23(1)](#DLM5851238), [26(1)](#DLM5851243), [27(1)](#DLM5851244)
 
 ### Mangamaunu Mātaitai
 
@@ -637,8 +701,6 @@ In [regulation 3(2)](../../../secondary-legislation/pco-drafted/2013/482-fisheri
 In [regulation 8](../../../secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM5789929), insert in its appropriate alphabetical order:
 
 > **albacore** means a fish of the species *Thunnus alalunga*
-
-.
 
 <a id="DLM5851284"></a>
 
@@ -801,8 +863,6 @@ In Schedule 17, [clause 1](../../../secondary-legislation/pco-drafted/2013/482-f
 > - (d) proceeding in a straight line in a north-westerly direction to a point on the mean high-water mark approximately 300 m north of the mouth of the Conway River (at 42°36.909′S and 173°28.173′E); then
 > - (e) proceeding in a generally north-easterly direction along the mean high-water mark to the point of commencement
 
-.
-
 <a id="DLM5851336"></a>
 
 #### Schedule 19
@@ -840,7 +900,7 @@ In Schedule 19, [Part 5](../../../secondary-legislation/pco-drafted/2013/482-fis
 
 ## Schedule 6 New Schedule 10A inserted into Fisheries (Amateur Fishing) Regulations 2013
 
-s [29](#DLM5851252)(3)
+[s 29(3)](#DLM5851252)
 
 > ## Schedule 10A South-East FMA: limits in Te Whata Kai o Rakihouia i Te Tai o Marokura—Kaikōura Marine Area
 >
@@ -880,13 +940,11 @@ s [30](#DLM5869200)
 
 <a id="DLM5957402"></a>
 
-#### [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) (2012 No 72)
+#### Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72)
 
 After [section 7(2)(g)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956141), insert:
 
 > - (ga) Kaikōura (Te Tai o Marokura) Marine Management Act 2014:
-
-.
 
 <a id="DLM5957404"></a>
 
@@ -894,24 +952,28 @@ After [section 7(2)(g)](../2012/72-exclusive-economic-zone-and-continental-shelf
 
 <a id="DLM5957405"></a>
 
-#### [Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#DLM5270600) (SR 2013/283)
+#### Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013 (SR 2013/283)
 
 In [regulation 7](../../../secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#DLM5270634), insert as subclause (2):
 
 > (2) Subclause (1) does not apply to seismic surveying within Te Rohe o Te Whānau Puha Whale Sanctuary established under section 11 of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014.
 
-**Legislative history**
+**Notes**
 
-2014-03-17 Introduction (Bill 194–1)
+### 1 General
 
-2014-03-20 First reading and referral to Local Government and Environment Committee
+This is a consolidation of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2014-07-01 Reported from Local Government and Environment Committee
+### 2 Legal status
 
-2014-07-22 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2014-07-30 Committee of the whole House, third reading
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2014-08-07 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Department of Conservation and the Ministry for Primary Industries.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
