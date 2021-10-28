@@ -9,17 +9,17 @@ assent: "2010-08-31"
 
 # Trans-Tasman Proceedings Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/108-trans-tasman-proceedings-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/108-trans-tasman-proceedings-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/108-trans-tasman-proceedings-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/108/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/108-trans-tasman-proceedings-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/108-trans-tasman-proceedings-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/108-trans-tasman-proceedings-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/108/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 28 October 2021
 
 **Assent:** 31 August 2010
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -39,9 +39,22 @@ This Act is the Trans-Tasman Proceedings Act 2010.
 
 (2) The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
 
+(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
-- Section 2(1): Parts 1 and 2 and Schedules 1 and 2 brought into force, on 11 October 2013, by the [Trans-Tasman Proceedings Act Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/342-trans-tasman-proceedings-act-commencement-order-2013.md#DLM5500500) (SR 2013/342).
+- Section 2(1): Parts 1 and 2 and Schedules 1 and 2 brought into force, on 11 October 2013, by [clause 2](../../../secondary-legislation/pco-drafted/2013/342-trans-tasman-proceedings-act-commencement-order-2013.md#DLM5500505) of the Trans-Tasman Proceedings Act Commencement Order 2013 (SR 2013/342).
+- Section 2(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -247,7 +260,7 @@ This Act is the Trans-Tasman Proceedings Act 2010.
 **working day**, of a New Zealand court or tribunal in relation to a proceeding in the court or tribunal, has the same meaning—
 
 - (a) as in the court's or tribunal's procedural rules; or
-- (b) if those rules do not define the term, as in [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999.
+- (b) if those rules do not define the term, as in [section 13](../2019/58-legislation-act-2019.md#DLM7298197) of the Legislation Act 2019.
 
 (2) The Governor-General may, by Order in Council,—
 
@@ -255,11 +268,25 @@ This Act is the Trans-Tasman Proceedings Act 2010.
 - (b) declare an arrangement or matter to be excluded from the operation of [subpart 1](#DLM2576331) or [5](#DLM2576383), or subparts 1 and 5, of Part 2 for the purposes of paragraph (d) of the definition of excluded matter in subsection (1):
 - (c) specify any other Australian law for the purposes of paragraph (d) of the definition of proceeds of crime legislation in subsection (1).
 
+(3) An order under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
 - Section 4(1): amended, on 1 March 2017, by [section 5(1)](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945009) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
 - Section 4(1) **procedural rules**: amended, on 1 March 2017, by [section 5(2)](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945009) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+- Section 4(1) **working day** paragraph (b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 4(2)(a): amended, on 1 March 2017, by [section 5(3)](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945009) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+- Section 4(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -298,11 +325,21 @@ This Act binds the Crown.
 - (a) prescribing applications, forms, notices, and other documents for the purposes of this Act, and requiring their use:
 - (b) providing for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect.
 
-(2) Every Order in Council under any other provision of this Act is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343)of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 8(2): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 8(2): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -372,7 +409,25 @@ Reciprocal Enforcement of Judgments Order 1940, Amendment No 2 \[not on the web,
 
 (4) An order under subsection (3)(a) must not declare a tribunal to be one to which this subpart applies unless, when the order is made, the tribunal is prescribed for the purposes of [section 66(1)(b)(i)](#DLM2576402) (which relates to enforcement in Australia of New Zealand judgments) of the Australian Act.
 
-1908 No 89 Schedule 2 [r 25.8(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+(5) An order under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+1908 No 89 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) r 25.8(4), (5)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 12(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM2576333"></a>
 
@@ -387,7 +442,7 @@ Reciprocal Enforcement of Judgments Order 1940, Amendment No 2 \[not on the web,
 - (a) to give leave to serve the initiating document in Australia; or
 - (b) to be satisfied that there is a connection between the proceeding and New Zealand.
 
-1908 No 89 Schedule 2 [rr 6.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [6.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+1908 No 89 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) rr 6.27, 6.28
 
 <a id="DLM2576334"></a>
 
@@ -408,6 +463,24 @@ Service in Australia under [section 13](#DLM2576333) of an initiating document h
 
 (3) The Governor-General may, by Order in Council, make regulations prescribing information for the defendant for the purposes of, and under, this section.
 
+(4) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 15(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM2576336"></a>
 
 #### 16 Consequences of failing to provide information
@@ -427,7 +500,7 @@ Service in Australia under [section 13](#DLM2576333) of an initiating document h
 - (a) within a reasonable time after the defendant becomes aware of the failure; and
 - (b) before the defendant has taken any fresh step after the defendant becomes aware of the failure.
 
-1908 No 89 Schedule 2 [r 1.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+1908 No 89 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) r 1.5
 
 <a id="DLM2576337"></a>
 
@@ -489,7 +562,7 @@ Service in Australia under [section 13](#DLM2576333) of an initiating document h
 
 (4) A plaintiff's solicitor must not be accepted as surety for a security that the plaintiff is required to give under subsection (1).
 
-1908 No 89 Schedule 2 [rr 5.45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [5.46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+1908 No 89 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) rr 5.45, 5.46
 
 <a id="DLM2576342"></a>
 
@@ -551,7 +624,25 @@ Service and Execution of Process Act 1992 s 20(2) (Aust)
 - (a) requiring or permitting the defendant's application under [section 22](#DLM2576343) for a stay to be served on people other than the plaintiff and the defendant:
 - (b) prescribing a period for the purposes of subsection (4)(c).
 
+(6) Regulations under subsection (5) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
 Service and Execution of Process Act 1992 s 20(6), (7) (Aust)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 23(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM2576345"></a>
 
@@ -606,7 +697,7 @@ Service and Execution of Process Act 1992 s 20(3), (4) (Aust)
 
 An order under [section 24](#DLM2576345) or[25](#DLM2576346) may be made subject to any conditions the New Zealand court considers are appropriate in order to facilitate, without delay or undue expense, the determination of the matters in issue between the parties to the proceeding.
 
-1908 No 89 Schedule 2 [r 15.1(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); Service and Execution of Process Act 1992 s 20(5) (Aust)
+1908 No 89 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) r 15.1(3); Service and Execution of Process Act 1992 s 20(5) (Aust)
 
 <a id="DLM2576349"></a>
 
@@ -671,6 +762,24 @@ Service and Execution of Process Act 1992 s 21 (Aust)
 
 (3) The Governor-General may, by Order in Council, declare a New Zealand court (other than the High Court) to be a court to which subsection (1)(b) applies.
 
+(4) An order under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 31(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM2576357"></a>
 
 #### 32 Giving of interim relief in support of Australian proceeding
@@ -684,7 +793,7 @@ Service and Execution of Process Act 1992 s 21 (Aust)
 
 (2) This subpart does not affect the court's procedural rules, or any other New Zealand laws, under which the court may give interim relief in support of the Australian proceeding.
 
-1908 No 89 Schedule 2 [r 7.81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+1908 No 89 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) r 7.81
 
 <a id="DLM2576358"></a>
 
@@ -762,6 +871,24 @@ Nothing in the Courts (Remote Participation) Act 2010 applies to any remote appe
 
 (3) The Governor-General may, by Order in Council, declare a New Zealand tribunal to be a tribunal to which [sections 38 to 43](#DLM2576364) apply.
 
+(4) An order under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 37(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM2576364"></a>
 
 #### 38 New Zealand courts or tribunals may give parties in Australia leave to appear remotely in civil proceedings
@@ -813,7 +940,7 @@ A person must not appear remotely from Australia by audiovisual link unless the 
 - (a) people who are at the New Zealand place to see and hear the person appearing remotely from the Australian place; and
 - (b) people who are at the Australian place to see and hear people at the New Zealand place.
 
-1908 No 89 Schedule 2 [r 10.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); 2006 No 69 [s 170](../2006/69-evidence-act-2006.md#DLM394265)
+1908 No 89 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) r 10.25; 2006 No 69 [s 170](../2006/69-evidence-act-2006.md#DLM394265)
 
 <a id="DLM2576369"></a>
 
@@ -1044,6 +1171,24 @@ An officer of a New Zealand court or tribunal may, at the request of an Australi
 - (a) a person may appeal against it in an Australian court; or
 - (b) an appeal against it in an Australian court has not been finally determined.
 
+(5) An order under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 54(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM2576388"></a>
 
 #### 55 Orders applying subpart to Australian tribunals and their orders
@@ -1057,6 +1202,24 @@ An officer of a New Zealand court or tribunal may, at the request of an Australi
 
 - (a) made by the Australian tribunal in or in connection with the performance of an adjudicative function; and
 - (b) enforceable (with or without being filed or registered in a court) without an order of a court.
+
+(3) An order under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 55(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM2576389"></a>
 
@@ -1082,6 +1245,24 @@ An officer of a New Zealand court or tribunal may, at the request of an Australi
 
 (5) Subsection (4) does not limit subsection (3).
 
+(6) Regulations under subsection (3) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 56(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM2576390"></a>
 
 #### 57 Registration of registrable Australian judgments
@@ -1099,13 +1280,32 @@ An officer of a New Zealand court or tribunal may, at the request of an Australi
 - (a) if an entitled person has requested in the application for registration that the judgment be registered in a particular currency, in that currency; and
 - (b) in any other case, as if it were for an equivalent amount in New Zealand currency, calculated using the rate of exchange on the working day (the **conversion day**) before the day on which the entitled person made the application for registration.
 
-(2) **Working day**, in subsection (1)(b), has the same meaning as in [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999.
+(2) **Working day**, in subsection (1)(b), has the same meaning as in [section 13](../2019/58-legislation-act-2019.md#DLM7298197) of the Legislation Act 2019.
 
 (3) The rate of exchange on the conversion day is that determined in the prescribed manner.
 
 (4) The Governor-General may, by Order in Council, make regulations prescribing the manner of determining the rate of exchange on the conversion day.
 
 (5) This section is subject to [section 59](#DLM2576394) (money judgments partly satisfied).
+
+(6) Regulations under subsection (4) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 58(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 58(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM2576394"></a>
 
@@ -1167,6 +1367,24 @@ A money judgment that has been partly satisfied at the time at which an entitled
 
 - (a) the form of notice to be given under subsection (1):
 - (b) the manner of giving notice under subsection (1).
+
+(5) Regulations under subsection (4) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 62(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM2576399"></a>
 
@@ -1318,6 +1536,24 @@ This subpart makes judgments given by Australian courts in civil proceedings, an
 
 (2) The Governor-General may, by Order in Council, declare a kind of judgment imposing a civil pecuniary penalty to be excluded from recognition or enforcement under [subpart 5](#DLM2576383).
 
+(3) An order under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 74(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="DLM2576411"></a>
 
 #### 75 Registration applications may be made only to specified courts
@@ -1368,6 +1604,24 @@ This subpart makes certain judgments given by Australian courts in criminal proc
 - (b) prescribe conditions with which a judgment imposing a fine declared under paragraph (a) to be a regulatory regime criminal fine must comply in order to be recognised and enforced under [subpart 5](#DLM2576383).
 
 (3) [Section 5](#DLM2576323) applies to a reference in an order under subsection (2) to a repealed Australian enactment.
+
+(4) An order under subsection (2) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 77(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM2576414"></a>
 
@@ -1652,7 +1906,7 @@ Despite any rule of law, the High Court may, in a New Zealand proceeding, make a
 
 #### 91 Orders made by Federal Court of Australia not subject to review
 
-No application for review under the [Judicial Review Procedure Act 2016](../1961/43-crimes-act-1961.md#DLM328793) and no application for an order of mandamus, prohibition, or certiorari or for a declaration or injunction may be brought in respect of any judgment, order, or determination of the Federal Court made or given at a sitting of that court in New Zealand in an Australian proceeding.
+No application for review under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) and no application for an order of mandamus, prohibition, or certiorari or for a declaration or injunction may be brought in respect of any judgment, order, or determination of the Federal Court made or given at a sitting of that court in New Zealand in an Australian proceeding.
 
 1908 No 89 [s 56N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
 
@@ -2358,28 +2612,30 @@ Heading and items relating to Australia in Schedule: omit.
 
 #### Reciprocal Enforcement of Judgments Order 1955 (SR 1955/108)
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Trans-Tasman Proceedings Act 2010 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Trans-Tasman Proceedings Act 2010 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [Trans-Tasman Proceedings Amendment Act 2016](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945002) (2016 No 70)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Trans-Tasman Proceedings Act Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/342-trans-tasman-proceedings-act-commencement-order-2013.md#DLM5500500) (SR 2013/342)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
