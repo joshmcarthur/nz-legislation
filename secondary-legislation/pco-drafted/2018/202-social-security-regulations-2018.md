@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2021-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 July 2021
+**Version as at:** 28 October 2021
 
 Patsy Reddy, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 15th day of October 2018
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Social Development.
 
@@ -2177,9 +2177,7 @@ For the purposes of [sections 131 to 134](../../../act/public/2018/32-social-sec
 **approved early childhood education programme** means—
 
 - (a) an approved early childhood education programme (as defined in [regulation 20](#LMS96298) for the purposes of regulations made under [section 424](../../../act/public/2018/32-social-security-act-2018.md#DLM6783994) of the Act); or
-- (b) an early childhood education programme approved by MSD having regard to all relevant approval criteria (if any) prescribed for the purposes of this paragraph by the Minister by a written notice—
-  - (i) of the kind referred to in [section 430(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784001) of the Act; and
-  - (ii) published and notified as required by [section 430(3) and (4)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784001) of the Act; or
+- (b) an early childhood education programme approved by MSD having regard to all relevant approval criteria (if any) prescribed for the purposes of this paragraph by the Minister under [section 430](../../../act/public/2018/32-social-security-act-2018.md#DLM6784001) of the Act; or
 - (c) a programme of early childhood education provided by a school that is currently designated under [section 196(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS177833) of the Education and Training Act 2020 as a distance school.
 
 **core check**, for a child and a programme to which [section 134(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783370) of the Act applies, means a check—
@@ -2194,6 +2192,7 @@ For the purposes of [sections 131 to 134](../../../act/public/2018/32-social-sec
 
 <details><summary>Amendment history</summary>
 
+- Regulation 90 **approved early childhood education programme** paragraph (b): replaced, on 28 October 2021, by [regulation 120](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509251) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
 - Regulation 90 **approved early childhood education programme** paragraph (c): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 90 **registered school**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
@@ -4685,9 +4684,28 @@ The following sums are debts due to the Crown:
 - (a) specify for [regulation 209](#LMS96768) considerations that differ, or that contemplate different rates of recovery, or methods of recovery, or both, for determinations in respect of different kinds of debts referred to in [regulation 206](#LMS96762):
 - (b) specify for [regulation 210](#LMS96769) different kinds of circumstances for different kinds of debts referred to in [regulation 206](#LMS96762).
 
-(3) Debt recovery directions given under this regulation must be published, notified, and presented to the House of Representatives, and are a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), in accordance with [section 444(3)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784017) of the Act.
+(3) Debt recovery directions given under this regulation are secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 1964 No 136 [s 86(1BC), (1BD)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* |  |
+|  | • publish it on a website maintained by, or on behalf of, the MSD |  |
+|  | • if it is amended, publish on that website an updated version of it incorporating the amendments |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 211(3): replaced, on 28 October 2021, by [regulation 121](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS504623) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+
+</details>
 
 <a id="LMS96772"></a>
 
@@ -8003,25 +8021,29 @@ This clause applies to—
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 18 October 2018.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Social Security Regulations 2018 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Social Security Regulations 2018 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 120](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509251), [121](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS504623)
 
 Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25): [sections 10–13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS489726), [16](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS489709)
 
