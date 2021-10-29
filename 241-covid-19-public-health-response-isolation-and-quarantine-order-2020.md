@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Isolation and Quarantine) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/241/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/241/en/2021-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 29 October 2021
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -156,11 +156,14 @@ This order applies to the whole of New Zealand.
 
 (1) This Part applies to a person who is required by or under a COVID-19 order or another enactment to be isolated or quarantined in accordance with this order (a **relevant person**).
 
-(2) However, this Part applies to a relevant worker only to the extent provided in [clauses 15DA](#LMS439201) and [15DB](#LMS439257).
+(2) However, this Part applies to—
+
+- (a) a relevant worker only to the extent provided in [clauses 15DA](#LMS439201) and [15DB](#LMS439257):
+- (b) a participant under [Part 1B](#LMS585055) only to the extent provided in [clause 15GI](#LMS585050).
 
 <details><summary>Amendment history</summary>
 
-- Clause 7(2): replaced, at 11.59 pm on 20 December 2020, by [clause 10](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437676) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+- Clause 7(2): replaced, at 11.59 pm on 29 October 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/313-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-3.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 3) 2021 (LI 2021/313).
 
 </details>
 
@@ -687,6 +690,288 @@ A relevant worker is permitted to leave the accommodation notified to the Minist
 - Clause 15G: inserted, at 11.59 pm on 4 October 2020, by [clause 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 15G(a): amended, at 11.59 pm on 24 September 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/264-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-2.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 2) 2021 (LI 2021/264).
 - Clause 15G(ab): inserted, at 11.59 pm on 20 December 2020, by [clause 17](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437699) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS585055"></a>
+
+## Part 1B Self-isolation by participants in programme
+
+<details><summary>Amendment history</summary>
+
+- Part 1B: inserted, at 11.59 pm on 29 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/313-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-3.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 3) 2021 (LI 2021/313).
+
+</details>
+
+<a id="LMS585032"></a>
+
+#### 15GA Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**chief executive** means the chief executive of MBIE
+
+**fellow traveller participant**, in relation to a participant (**participant A**), means another person who has been approved by the chief executive as a participant who must self-isolate at the same place of self-isolation as participant A after arriving in New Zealand with participant A
+
+**participant** means a person who—
+
+- (a) is a New Zealand citizen or permanent resident, or a resident who must be granted entry permission, as those terms are defined by [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009; and
+- (b) is vaccinated; and
+- (c) on application, and at the chief executive’s discretion, has been approved by the chief executive as a participant in the self-isolation programme; and
+- (d) has agreed to the conditions of the self-isolation programme as set by the chief executive
+
+**period of self-isolation**, for a participant, has the meaning given by [clause 15GG](#LMS585047)
+
+**place of self-isolation**, for a participant, means a property or unit that includes a residence or other accommodation and at which they must self-isolate, as approved by the chief executive—
+
+- (a) when the person was approved as a participant; or
+- (b) if the person is moved under [clause 15GH(1)(c)(ii)](#LMS585048)
+
+**requirements of the self-isolation programme** has the meaning given by [clause 15GB(2)](#LMS585034)
+
+**self-isolation programme** means a self-isolation pilot programme operated by the chief executive for the purposes of this Part
+
+**vaccinated**, in relation to a person, means that the person has received 2 doses of the Pfizer/BioNTech COVID-19 vaccine in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15GA: inserted, at 11.59 pm on 29 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/313-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-3.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 3) 2021 (LI 2021/313).
+
+</details>
+
+<a id="LMS585051"></a>
+
+### Subpart 1 Requirements for self-isolation by participants
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, at 11.59 pm on 29 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/313-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-3.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 3) 2021 (LI 2021/313).
+
+</details>
+
+<a id="LMS585034"></a>
+
+#### 15GB Subpart applies to participants
+
+(1) This subpart applies to a participant who is required by the [COVID-19 Public Health Response (Air Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) to be isolated or quarantined in accordance with this order.
+
+(2) The participant must comply with the following (the **requirements of the self-isolation programme**):
+
+- (a) the requirements of this subpart; and
+- (b) any condition of the self-isolation programme to which they agreed (*see* [clause 15GA](#LMS585032), paragraph (d) of the definition of participant).
+
+(3) However, this subpart no longer applies to the participant in the situations described by [clause 15GI(1)](#LMS585050).
+
+(4) To avoid doubt, a breach of a condition described by subclause (2)(b) is a breach of this order.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15GB: inserted, at 11.59 pm on 29 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/313-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-3.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 3) 2021 (LI 2021/313).
+
+</details>
+
+<a id="LMS585041"></a>
+
+#### 15GC Remaining at place of self-isolation and other restrictions
+
+(1) A participant must comply with the requirements of this clause throughout their period of self-isolation.
+
+(2) They must remain at their place of self-isolation, except as permitted by this subpart.
+
+(3) They must maintain physical distancing (to the greatest extent practicable) from all other persons except any fellow traveller participant.
+
+(4) They must not permit anyone to enter their place of self-isolation except—
+
+- (a) any fellow traveller participant; or
+- (b) someone who needs to enter—
+  - (i) for contactless delivery of goods while wearing a face covering; or
+  - (ii) to provide any necessary medical services, including any test for COVID-19; or
+  - (iii) to preserve or protect their own or another person’s life, health, safety, or property in an emergency; or
+- (c) someone who—
+  - (i) is vaccinated, or is not vaccinated but who the chief executive is satisfied must enter to do something that—
+    - (A) is unanticipated, time-critical, and necessary to ensure that the participant can remain in the self-isolation programme or their place of self-isolation; and
+    - (B) cannot be done by a person who is vaccinated; and
+  - (ii) enters in accordance with the chief executive’s authorisation and any directions or conditions relating to the authorisation.
+
+(5) They may go outside at their place of self-isolation, including to exercise, if the outside area is—
+
+- (a) within the boundary of the property or unit that is the place of self-isolation; and
+- (b) used only by those allowed to enter the place of self-isolation throughout the participant’s period of self-isolation.
+
+(6) They—
+
+- (a) must wear a face covering at all times when outside at their place of self-isolation, including when exercising; but
+- (b) may remove the face covering to smoke or to vape (as those terms are defined by [section 2](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM223196) of the Smokefree Environments and Regulated Products Act 1990).
+
+(7) They must wear personal protective equipment, in the manner directed (to the greatest extent practicable),—
+
+- (a) at all times if they leave their place of self-isolation; and
+- (b) at any other times that they are directed to do so.
+
+(8) In this clause,—
+
+**contactless delivery** means delivery while maintaining physical distancing from all other persons
+
+**directed** means directed by—
+
+- (a) a medical officer of health or a health protection officer; or
+- (b) the chief executive, based on the advice of the Director-General
+
+**face covering** means a covering of any type that covers the nose and mouth of a person.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15GC: inserted, at 11.59 pm on 29 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/313-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-3.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 3) 2021 (LI 2021/313).
+
+</details>
+
+<a id="LMS585042"></a>
+
+#### 15GD Medical examination and testing
+
+A participant must report for, and undergo, medical examination and testing for COVID-19 at any time throughout their period of self-isolation, as directed by—
+
+- (a) a medical officer of health or a health protection officer; or
+- (b) the chief executive, based on the advice of the Director-General.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15GD: inserted, at 11.59 pm on 29 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/313-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-3.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 3) 2021 (LI 2021/313).
+
+</details>
+
+<a id="LMS585043"></a>
+
+#### 15GE Monitoring of compliance
+
+To avoid doubt, a participant must comply with any condition of the self-isolation programme to which they agreed that requires monitoring to ensure that they remain at their place of self-isolation.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15GE: inserted, at 11.59 pm on 29 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/313-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-3.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 3) 2021 (LI 2021/313).
+
+</details>
+
+<a id="LMS585044"></a>
+
+#### 15GF Notice must be displayed at place of self-isolation
+
+(1) A participant must ensure that a notice is clearly displayed at every entry point to—
+
+- (a) their residence or other accommodation at their place of self-isolation; and
+- (b) their place of self-isolation, if the boundary of the property or unit extends beyond the residence or other accommodation.
+
+(2) The notice must—
+
+- (a) be provided to the participant by the chief executive; and
+- (b) include statements that—
+  - (i) the location is a place of self-isolation under this order; and
+  - (ii) it is an offence to intentionally enter the place of self-isolation without being permitted to do so by this order.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15GF: inserted, at 11.59 pm on 29 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/313-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-3.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 3) 2021 (LI 2021/313).
+
+</details>
+
+<a id="LMS585047"></a>
+
+#### 15GG Period of self-isolation
+
+(1) A participant’s **period of self-isolation** is the period—
+
+- (a) commencing as soon as practicable after they arrive in New Zealand; and
+- (b) ending at the same time of day as, but on the 14th day after, they arrived in New Zealand if the chief executive is satisfied that the participant meets the low-risk indicators, as determined—
+  - (i) as close as is reasonably practicable to the end of that period; and
+  - (ii) based on the advice of a suitably qualified health practitioner.
+
+(2) However, their **period of self-isolation** ends—
+
+- (a) later after any longer period that—
+  - (i) is needed to satisfy the chief executive, based on the advice of a suitably qualified health practitioner, that the participant meets the low-risk indicators; but
+  - (ii) ends no later than the same time of day as, but on the 28th day after, they arrived in New Zealand; or
+- (b) immediately if [clause 15GI](#LMS585050) applies (and [Part 1](#LMS401726) applies instead of this subpart).
+
+<details><summary>Amendment history</summary>
+
+- Clause 15GG: inserted, at 11.59 pm on 29 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/313-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-3.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 3) 2021 (LI 2021/313).
+
+</details>
+
+<a id="LMS585048"></a>
+
+#### 15GH Leaving place of self-isolation
+
+(1) A participant is permitted to leave their place of self-isolation—
+
+- (a) if they need to leave to preserve or protect their own or another person’s life, health, or safety in an emergency; or
+- (b) to attend any court, tribunal, New Zealand Parole Board hearing, or other judicial institution that they are required to attend by that institution; or
+- (c) if the chief executive is satisfied, based on the advice of a suitably qualified health practitioner, that the person needs to leave—
+  - (i) to access medical services; or
+  - (ii) to move to another place of self-isolation; or
+  - (iii) to move to a place of isolation or quarantine (for example, for temporary or emergency care while the person is sick); or
+  - (iv) for any exceptional reason; or
+- (d) if required by the chief executive, based on the advice of the Director-General, to leave to undergo a test for COVID-19; or
+- (e) if they are required to leave under [Part 4](../../../act/public/1956/65-health-act-1956.md#DLM307455) of the Health Act 1956.
+
+(2) However, a participant leaving their place of self-isolation under this clause must comply with any directions of, or conditions imposed by, the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15GH: inserted, at 11.59 pm on 29 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/313-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-3.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 3) 2021 (LI 2021/313).
+
+</details>
+
+<a id="LMS585050"></a>
+
+#### 15GI Isolation or quarantine may replace self-isolation
+
+(1) This clause applies if a participant—
+
+- (a) breaches any requirement of the self-isolation programme; or
+- (b) is moved to a place of isolation or quarantine under [clause 15GH(1)(c)(iii)](#LMS585048).
+
+(2) The participant becomes subject to [Part 1](#LMS401726) instead of this subpart, and must be isolated or quarantined in accordance with that Part.
+
+(3) To avoid doubt, the person’s **start time** is defined by [clause 10(2)](#LMS401711) (so that their period of self-isolation is counted towards their period of isolation or quarantine under that clause).
+
+<details><summary>Amendment history</summary>
+
+- Clause 15GI: inserted, at 11.59 pm on 29 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/313-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-3.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 3) 2021 (LI 2021/313).
+
+</details>
+
+<a id="LMS585054"></a>
+
+### Subpart 2 Requirements for employers and people entering place of self-isolation
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, at 11.59 pm on 29 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/313-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-3.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 3) 2021 (LI 2021/313).
+
+</details>
+
+<a id="LMS585052"></a>
+
+#### 15GJ Requirement for employers
+
+The employer of a participant must take all reasonable steps to ensure that the participant complies with the requirements of the self-isolation programme.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15GJ: inserted, at 11.59 pm on 29 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/313-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-3.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 3) 2021 (LI 2021/313).
+
+</details>
+
+<a id="LMS585053"></a>
+
+#### 15GK Requirement for people entering place of self-isolation
+
+A person must not enter the place of self-isolation of any participant unless their entry is permitted by [clause 15GC(4)](#LMS585041).
+
+<details><summary>Amendment history</summary>
+
+- Clause 15GK: inserted, at 11.59 pm on 29 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/313-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-3.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 3) 2021 (LI 2021/313).
 
 </details>
 
@@ -1368,6 +1653,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 3) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/313-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-3.md) (LI 2021/313)
 
 [COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 2) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/264-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-2.md) (LI 2021/264)
 
