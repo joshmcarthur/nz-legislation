@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2021-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 30 October 2021
 
 **Assent:** 15 June 1992
 
@@ -90,6 +90,12 @@ An Act to redefine the circumstances in which and the conditions under which per
 
 and **mentally disordered**, in relation to any such person, has a corresponding meaning
 
+**mental health practitioner** means—
+
+- (a) a medical practitioner; or
+- (b) a nurse practitioner; or
+- (c) a registered nurse practising in mental health
+
 **Minister** means the Minister of Health
 
 **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of nursing functions
@@ -122,6 +128,11 @@ and **mentally disordered**, in relation to any such person, has a corresponding
 **psychiatrist** means a medical practitioner whose scope of practice includes psychiatry
 
 **psychologist** means a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology
+
+**registered nurse practising in mental health** means a health practitioner who—
+
+- (a) is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing and whose scope of practice includes the assessment of the presence of mental disorder as defined under this Act; and
+- (b) holds a current practising certificate
 
 **Registrar** means the Registrar of the District Court
 
@@ -175,6 +186,7 @@ and **mentally disordered**, in relation to any such person, has a corresponding
 - Section 2(1) **hospital mental health care**: inserted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) **medical officer**: replaced, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) **medical practitioner**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **mental health practitioner**: inserted, on 30 October 2021, by [section 13](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463561) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 2(1) **nurse**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **nurse**: amended, on 31 January 2018, by [section 4(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984308) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 2(1) **nurse practitioner**: inserted, on 31 January 2018, by [section 4(1)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984308) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
@@ -185,6 +197,7 @@ and **mentally disordered**, in relation to any such person, has a corresponding
 - Section 2(1) **proposed patient**: inserted, on 1 April 2000, by [section 2(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48978) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 2(1) **psychiatrist**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **psychologist**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **registered nurse practising in mental health**: inserted, on 30 October 2021, by [section 13](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463561) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 2(1) **Registrar**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **relative**: inserted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **second period**: inserted, on 1 April 2000, by [section 2(4)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48978) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
@@ -201,24 +214,13 @@ and **mentally disordered**, in relation to any such person, has a corresponding
 
 #### 2AA Meaning of mental health practitioner during COVID-19 response
 
-In this Act, unless the context otherwise requires,—
-
-**mental health practitioner** means—
-
-- (a) a medical practitioner; or
-- (b) a nurse practitioner; or
-- (c) a registered nurse practising in mental health
-
-**registered nurse practising in mental health** means a health practitioner who—
-
-- (a) is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing and whose scope of practice includes the assessment of the presence of mental disorder as defined under this Act; and
-- (b) holds a current practising certificate.
-
 <details><summary>Amendment history</summary>
 
-- Section 2AA: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 2AA: repealed, on 30 October 2021, by [section 34](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463582) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM262779"></a>
 
@@ -227,14 +229,14 @@ In this Act, unless the context otherwise requires,—
 A person—
 
 - (a) starts being a proposed patient when an application is made under [section 8A](#DLM262796); and
-- (b) stops being a proposed patient when a health practitioner records a finding—
+- (b) stops being a proposed patient when a mental health practitioner records a finding—
   - (i) under [section 10(1)(b)(i)](#DLM263006), in which case the person does not become a patient; or
   - (ii) under [section 10(1)(b)(ii)](#DLM263006), in which case the person becomes a patient.
 
 <details><summary>Amendment history</summary>
 
 - Section 2A: inserted, on 1 April 2000, by [section 3](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48989) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 2A(b): amended, on 31 January 2018, by [section 5](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984316) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 2A(b): amended, on 30 October 2021, by [section 14](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463562) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
 
@@ -242,13 +244,13 @@ A person—
 
 #### 2B Modification to section 2A during COVID-19 response
 
-In [section 2A(b)](#DLM262779), “health practitioner” is modified to “mental health practitioner”.
-
 <details><summary>Amendment history</summary>
 
-- Section 2B: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 2B: repealed, on 30 October 2021, by [section 34](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463582) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM262782"></a>
 
@@ -323,14 +325,29 @@ Mental Health Act 1983 s 1(3) (UK)
 
 <a id="LMS348131"></a>
 
-#### 6A Use of audiovisual links permitted during COVID-19 response
+#### 6A Use of audiovisual links
 
 (1) This section applies if—
 
-- (a) a clinician, psychiatrist, or mental health practitioner exercises a power under this Act that requires access to a person; or
+- (a) a clinician, mental health practitioner, or psychiatrist (a **practitioner**) exercises a power under this Act that requires access to a person; or
 - (b) a Judge, any person directed by a Judge, or a member of a Review Tribunal is required to examine a person under this Act.
 
-(2) If the clinician, psychiatrist, or mental health practitioner considers that it is not practicable for the person to be physically present, the clinician, psychiatrist, or mental health practitioner may use an audiovisual link to access the person to exercise a power under this Act.
+(2) The practitioner may use an audiovisual link to access the person to exercise a power under this Act if the practitioner considers—
+
+- (a) that it is not practicable for the person to be physically present; and
+- (b) the use of an audiovisual link is appropriate in the circumstances.
+
+(2A) The practitioner must apply any relevant guidelines and standards of care and treatment issued by the Director-General of Health under [section 130](#DLM264238) when deciding whether—
+
+- (a) it is not practicable for the person to be physically present; and
+- (b) the use of an audiovisual link is appropriate in the circumstances.
+
+(2B) If an audiovisual link is used to access the person under subsection (2), the practitioner must—
+
+- (a) record in writing the reason that—
+  - (i) it was not practicable for the person to be physically present; and
+  - (ii) the use of an audiovisual link was appropriate in the circumstances; and
+- (b) provide the record to the relevant Director of Area Mental Health Services as soon as practicable after the use of the link.
 
 (3) If the Judge or member of the Review Tribunal considers that it is not practicable for the person to be physically present for an examination, the Judge, a person directed by a Judge, or a member of a Review Tribunal may use an audiovisual link to examine the person under this Act.
 
@@ -341,6 +358,11 @@ Mental Health Act 1983 s 1(3) (UK)
 <details><summary>Amendment history</summary>
 
 - Section 6A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 6A heading: amended, on 30 October 2021, by [section 15(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463563) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 6A(1)(a): replaced, on 30 October 2021, by [section 15(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463563) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 6A(2): replaced, on 30 October 2021, by [section 15(3)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463563) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 6A(2A): inserted, on 30 October 2021, by [section 15(3)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463563) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 6A(2B): inserted, on 30 October 2021, by [section 15(3)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463563) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
 
@@ -359,7 +381,7 @@ For the purposes of this Act, the Director of Area Mental Health Services shall 
 
 (1) In this section, **practitioner** means—
 
-- (a) a health practitioner conducting an assessment examination of a proposed patient under [section 9](#DLM263000); and
+- (a) a mental health practitioner conducting an assessment examination of a proposed patient under [section 9](#DLM263000); and
 - (b) a responsible clinician providing an assessment of, or treatment to, a patient.
 
 (2) A practitioner must consult the family or whanau of the proposed patient or patient. This subsection is subject to subsection (3).
@@ -381,7 +403,7 @@ For the purposes of this Act, the Director of Area Mental Health Services shall 
 
 - Section 7A: inserted, on 1 April 2000, by [section 7](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48996) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 7A heading: amended, on 31 January 2018, by [section 6(1)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984317) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
-- Section 7A(1)(a): amended, on 31 January 2018, by [section 6(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984317) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 7A(1)(a): amended, on 30 October 2021, by [section 16](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463564) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
 
@@ -389,13 +411,13 @@ For the purposes of this Act, the Director of Area Mental Health Services shall 
 
 #### 7B Modification to section 7A during COVID-19 response
 
-In [section 7A(1)(a)](#DLM262790), “health practitioner” is modified to “mental health practitioner”.
-
 <details><summary>Amendment history</summary>
 
-- Section 7B: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 7B: repealed, on 30 October 2021, by [section 34](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463582) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM262793"></a>
 
@@ -444,53 +466,42 @@ An application is made under this section when the Director of Area Mental Healt
 
 (1) This section applies when—
 
-- (a) a health practitioner is asked, by an applicant, to issue a certificate to accompany the application form; or
-- (b) a health practitioner is the applicant and wishes to issue a certificate to accompany his or her application form.
+- (a) a mental health practitioner is asked, by an applicant, to issue a certificate to accompany the application form; or
+- (b) a mental health practitioner is the applicant and wishes to issue a certificate to accompany his or her application form.
 
-(2) A health practitioner to whom subsection (1)(a) applies must not issue a certificate if he or she is related to the applicant or to the person.
+(2) A mental health practitioner to whom subsection (1)(a) applies must not issue a certificate if he or she is related to the applicant or to the person.
 
-(3) A health practitioner to whom subsection (1)(b) applies must not issue a certificate if he or she is related to the person.
+(3) A mental health practitioner to whom subsection (1)(b) applies must not issue a certificate if he or she is related to the person.
 
-(4) The health practitioner must—
+(4) The mental health practitioner must—
 
 - (a) examine the person; and
 - (b) if he or she considers that there are reasonable grounds for believing that the person may be suffering from a mental disorder, issue the certificate.
 
 (5) The certificate must—
 
-- (a) state that the health practitioner has examined the person:
+- (a) state that the mental health practitioner has examined the person:
 - (b) state the date of the examination:
-- (c) state that the health practitioner considers that there are reasonable grounds for believing that the person may be suffering from a mental disorder:
-- (d) set out full particulars of the reasons for that opinion, explaining in what way the health practitioner believes that the person's condition may come within the statutory definition of mental disorder:
-- (e) state that the health practitioner is not related to the person or to the applicant (except when the health practitioner is the applicant).
+- (c) state that the mental health practitioner considers that there are reasonable grounds for believing that the person may be suffering from a mental disorder:
+- (d) set out full particulars of the reasons for that opinion, explaining in what way the mental health practitioner believes that the person's condition may come within the statutory definition of mental disorder:
+- (e) state that the mental health practitioner is not related to the person or to the applicant (except when the mental health practitioner is the applicant).
 
-(6) In this section,—
-
-**health practitioner** means—
-
-- (a) a medical practitioner; or
-- (b) a nurse practitioner; or
-- (c) a registered nurse practising in mental health
-
-**registered nurse practising in mental health** means a health practitioner who—
-
-- (a) is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing and whose scope of practice includes the assessment of a person’s mental capacity; and
-- (b) holds a current practising certificate.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 8B: inserted, on 1 April 2000, by [section 8](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48999) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 8B heading: replaced, on 31 January 2018, by [section 7(1)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
-- Section 8B(1)(a): amended, on 31 January 2018, by [section 7(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
-- Section 8B(1)(b): amended, on 31 January 2018, by [section 7(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
-- Section 8B(2): amended, on 31 January 2018, by [section 7(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
-- Section 8B(3): amended, on 31 January 2018, by [section 7(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
-- Section 8B(4): amended, on 31 January 2018, by [section 7(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
-- Section 8B(5)(a): amended, on 31 January 2018, by [section 7(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
-- Section 8B(5)(c): amended, on 31 January 2018, by [section 7(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
-- Section 8B(5)(d): amended, on 31 January 2018, by [section 7(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
-- Section 8B(5)(e): amended, on 31 January 2018, by [section 7(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
-- Section 8B(6): inserted, on 31 January 2018, by [section 7(3)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984318) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 8B(1)(a): amended, on 30 October 2021, by [section 17(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463565) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 8B(1)(b): amended, on 30 October 2021, by [section 17(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463565) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 8B(2): amended, on 30 October 2021, by [section 17(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463565) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 8B(3): amended, on 30 October 2021, by [section 17(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463565) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 8B(4): amended, on 30 October 2021, by [section 17(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463565) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 8B(5)(a): amended, on 30 October 2021, by [section 17(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463565) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 8B(5)(c): amended, on 30 October 2021, by [section 17(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463565) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 8B(5)(d): amended, on 30 October 2021, by [section 17(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463565) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 8B(5)(e): amended, on 30 October 2021, by [section 17(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463565) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 8B(6): repealed, on 30 October 2021, by [section 17(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463565) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
 
@@ -498,19 +509,19 @@ An application is made under this section when the Director of Area Mental Healt
 
 #### 8C Modification to section 8B during COVID-19 response
 
-In [section 8B(1) to (5)](#DLM262798), “health practitioner” is modified to “mental health practitioner” in each place.
-
 <details><summary>Amendment history</summary>
 
-- Section 8C: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 8C: repealed, on 30 October 2021, by [section 34](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463582) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM263000"></a>
 
 #### 9 Assessment examination to be arranged and conducted
 
-(1) When the Director of Area Mental Health Services or a duly authorised officer receives notice of an application made under [section 8A](#DLM262796) from the health practitioner who issued the certificate accompanying that application, the Director of Area Mental Health Services must make the necessary arrangements for the proposed patient to immediately undergo an assessment examination.
+(1) When the Director of Area Mental Health Services or a duly authorised officer receives notice of an application made under [section 8A](#DLM262796) from the mental health practitioner who issued the certificate accompanying that application, the Director of Area Mental Health Services or duly authorised officer must make the necessary arrangements for the proposed patient to immediately undergo an assessment examination.
 
 (1A) Notice of an application made under [section 8A](#DLM262796) may be given by any means, including by telephone.
 
@@ -525,6 +536,13 @@ In [section 8B(1) to (5)](#DLM262798), “health practitioner” is modified to 
 - (d) ensuring that the purpose of the assessment examination and the requirements of the notice given under paragraph (c) are explained to the proposed patient in the presence of a member of the proposed patient's family, or a caregiver in relation to the proposed patient or other person concerned with the welfare of the proposed patient:
 - (e) ensuring, where necessary, that appropriate arrangements are made to convey the proposed patient at the required time to the place where the assessment examination is to be conducted, and, where it is necessary or desirable that the proposed patient be accompanied on the journey, ensuring that an appropriate person is available to do so.
 
+(2A) For the purposes of subsection (2)(d), a family member or caregiver of, or other person concerned with the welfare of, the proposed patient, may be present by audio or visual link if the Director of Area Mental Health Services or a duly authorised officer is satisfied that their physical presence is not reasonably practicable.
+
+(2B) In this section, **audio or visual link** means facilities that enable audio or visual communication between the family member or caregiver of, or the other person concerned with the welfare of, the proposed patient, and—
+
+- (a) the person giving the explanation; and
+- (b) the proposed patient.
+
 (3) An assessment examination must be conducted by a health practitioner who is—
 
 - (a) a psychiatrist approved by the Director of Area Mental Health Services for the purposes of the assessment examination, or of assessment examinations generally; or
@@ -535,8 +553,12 @@ In [section 8B(1) to (5)](#DLM262798), “health practitioner” is modified to 
 <details><summary>Amendment history</summary>
 
 - Section 9(1): replaced, on 31 January 2018, by [section 8(1)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 9(1): amended, on 30 October 2021, by [section 18(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463566) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 9(1): amended, on 30 October 2021, by [section 18(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463566) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 9(1A): inserted, on 31 January 2018, by [section 8(1)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 9(2)(e): amended, on 1 April 2000, by [section 9(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49305) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 9(2A): inserted, on 30 October 2021, by [section 5](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463531) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 9(2B): inserted, on 30 October 2021, by [section 5](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463531) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 9(3): replaced, on 31 January 2018, by [section 8(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 9(4): replaced, on 31 January 2018, by [section 8(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984323) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 
@@ -546,37 +568,35 @@ In [section 8B(1) to (5)](#DLM262798), “health practitioner” is modified to 
 
 #### 9A Modifications to section 9 during COVID-19 response
 
-(1) In [section 9(1)](#DLM263000), “the Director of Area Mental Health Services must make” is modified to “the Director of Area Mental Health Services or duly authorised officer must make”.
-
-(2) In [section 9(1) and (3)](#DLM263000), “health practitioner” is modified to “mental health practitioner”.
-
 <details><summary>Amendment history</summary>
 
-- Section 9A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 9A: repealed, on 30 October 2021, by [section 34](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463582) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM263006"></a>
 
 #### 10 Certificate of preliminary assessment
 
-(1) After completing the assessment examination, the health practitioner must record his or her findings in a certificate of preliminary assessment, stating—
+(1) After completing the assessment examination, the mental health practitioner must record his or her findings in a certificate of preliminary assessment, stating—
 
 - (a) that he or she has carefully considered the statutory definition of mental disorder and the proposed patient's condition in relation to that definition; and
 - (b) that, in his or her opinion,—
   - (i) the proposed patient is not mentally disordered; or
   - (ii) there are reasonable grounds for believing that the proposed patient is mentally disordered and that it is desirable that the proposed patient be required to undergo further assessment and treatment.
 
-(2) The health practitioner must send to the Director of Area Mental Health Services—
+(2) The mental health practitioner must send to the Director of Area Mental Health Services—
 
 - (a) the certificate of preliminary assessment; and
 - (b) full particulars of the reasons for his or her opinion of the proposed patient's condition, and any relevant reports from other health professionals involved in the case; and
 - (c) a copy of any notice given to the patient under [section 11(1)](#DLM263011); and
-- (d) the application for assessment made under [section 8A](#DLM262796), if it is in the possession of the health practitioner.
+- (d) the application for assessment made under [section 8A](#DLM262796), if it is in the possession of the mental health practitioner.
 
-(3) If the health practitioner is of the opinion that the proposed patient is not mentally disordered, that person is free from further assessment and treatment under this Part (without prejudice to the making of a further application under [section 8A](#DLM262796) in respect of the person at some time in the future).
+(3) If the mental health practitioner is of the opinion that the proposed patient is not mentally disordered, that person is free from further assessment and treatment under this Part (without prejudice to the making of a further application under [section 8A](#DLM262796) in respect of the person at some time in the future).
 
-(4) Where the health practitioner considers that there are reasonable grounds for believing that the proposed patient is mentally disordered and that it is desirable that the proposed patient be required to undergo further assessment and treatment, the health practitioner must—
+(4) Where the mental health practitioner considers that there are reasonable grounds for believing that the proposed patient is mentally disordered and that it is desirable that the proposed patient be required to undergo further assessment and treatment, the mental health practitioner must—
 
 - (a) give or send a copy of the certificate of preliminary assessment to each of the following:
   - (i) the patient:
@@ -589,14 +609,17 @@ In [section 8B(1) to (5)](#DLM262798), “health practitioner” is modified to 
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1): amended, on 30 October 2021, by [section 19](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463567) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 10(1): amended, on 31 January 2018, by [section 9(1)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984324) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 10(1)(b): replaced, on 1 April 2000, by [section 10(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49306) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 10(2): amended, on 30 October 2021, by [section 19](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463567) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 10(2): amended, on 31 January 2018, by [section 9(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984324) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 10(2)(c): amended, on 1 April 2000, by [section 10(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49306) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 10(2)(d): amended, on 31 January 2018, by [section 9(3)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984324) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 10(2)(d): amended, on 30 October 2021, by [section 19](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463567) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 10(2)(d): amended, on 1 April 2000, by [section 10(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49306) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 10(3): replaced, on 1 April 2000, by [section 10(4)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49306) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 10(3): amended, on 31 January 2018, by [section 9(3)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984324) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 10(3): amended, on 30 October 2021, by [section 19](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463567) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 10(4): amended, on 30 October 2021, by [section 19](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463567) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 10(4): amended, on 31 January 2018, by [section 9(4)(a)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984324) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 10(4): amended, on 31 January 2018, by [section 9(4)(b)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984324) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 10(4)(a)(v): amended, on 31 January 2018, by [section 9(5)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984324) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
@@ -607,24 +630,24 @@ In [section 8B(1) to (5)](#DLM262798), “health practitioner” is modified to 
 
 #### 10A Modification to section 10 during COVID-19 response
 
-In [section 10](#DLM263006), “health practitioner” is modified to “mental health practitioner” in each place.
-
 <details><summary>Amendment history</summary>
 
-- Section 10A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 10A: repealed, on 30 October 2021, by [section 34](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463582) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM263011"></a>
 
 #### 11 Further assessment and treatment for 5 days
 
-(1) If the health practitioner records a finding under [section 10(1)(b)(ii)](#DLM263006), the health practitioner must require the patient to undergo further assessment and treatment throughout the first period. The health practitioner must give the patient written notice of this requirement.
+(1) If the mental health practitioner records a finding under [section 10(1)(b)(ii)](#DLM263006), the mental health practitioner must require the patient to undergo further assessment and treatment throughout the first period. The mental health practitioner must give the patient written notice of this requirement.
 
-(2) In the notice, the health practitioner must—
+(2) In the notice, the mental health practitioner must—
 
 - (a) require the patient to attend at the patient's place of residence, or at some other place nominated in the notice, for the purposes of assessment and treatment throughout the first period; or
-- (b) if the health practitioner considers that the patient cannot be further assessed and treated adequately as an outpatient, direct that the patient be admitted to and detained in a specified hospital for the purposes of assessment and treatment throughout the first period.
+- (b) if the mental health practitioner considers that the patient cannot be further assessed and treated adequately as an outpatient, direct that the patient be admitted to and detained in a specified hospital for the purposes of assessment and treatment throughout the first period.
 
 (3) If, at any time during the first period, the responsible clinician considers that a patient who is an outpatient cannot continue to be assessed and treated adequately as an outpatient, the clinician may give a written notice—
 
@@ -650,9 +673,9 @@ In [section 10](#DLM263006), “health practitioner” is modified to “mental 
 <details><summary>Amendment history</summary>
 
 - Section 11: replaced, on 1 April 2000, by [section 11](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49307) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 11(1): amended, on 31 January 2018, by [section 10](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984325) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
-- Section 11(2): amended, on 31 January 2018, by [section 10](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984325) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
-- Section 11(2)(b): amended, on 31 January 2018, by [section 10](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984325) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 11(1): amended, on 30 October 2021, by [section 20](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463568) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 11(2): amended, on 30 October 2021, by [section 20](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463568) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 11(2)(b): amended, on 30 October 2021, by [section 20](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463568) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
 
@@ -660,13 +683,13 @@ In [section 10](#DLM263006), “health practitioner” is modified to “mental 
 
 #### 11A Modification to section 11 during COVID-19 response
 
-In [section 11(1) and (2)](#DLM263011), “health practitioner” is modified to “mental health practitioner” in each place.
-
 <details><summary>Amendment history</summary>
 
-- Section 11A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 11A: repealed, on 30 October 2021, by [section 34](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463582) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM263013"></a>
 
@@ -1302,32 +1325,44 @@ So far as practicable, duly authorised officers shall act as a ready point of co
 - (a) investigate the matter to the extent necessary to satisfy himself or herself—
   - (i) that the concern expressed by the maker of the request is genuine; and
   - (ii) that there are reasonable grounds for believing that the person to whom the request relates may be suffering from a mental disorder; and
-- (b) decide, on reasonable grounds, whether or not the person needs to have a medical examination urgently in the person's own interests or the interests of any other person.
+- (b) decide, on reasonable grounds, whether or not the person needs to have an examination urgently in the person's own interests or the interests of any other person.
 
-(3) If the duly authorised officer decides that the person needs to have a medical examination, but not urgently, he or she must—
+(3) If the duly authorised officer decides that the person needs to have an examination, but not urgently, he or she must—
 
-- (a) arrange, or assist in arranging, for a medical practitioner to examine the person with a view to issuing a certificate under [section 8B(4)(b)](#DLM262798); and
+- (a) arrange, or assist in arranging, for a mental health practitioner to examine the person with a view to issuing a certificate under [section 8B(4)(b)](#DLM262798); and
 - (b) once such a certificate is issued, assist someone else to apply under [section 8A](#DLM262796) for assessment of the person, or apply himself or herself if nobody else is willing to apply; and
 - (c) arrange for an assessment examination to be conducted under [section 9](#DLM263000).
 
-(4) If the duly authorised officer decides that the person needs to have a medical examination urgently, he or she must—
+(4) If the duly authorised officer decides that the person needs to have an examination urgently, he or she must—
 
-- (a) try to get a medical practitioner to come to the person to examine him or her with a view to issuing a certificate under [section 8B(4)(b)](#DLM262798); and
-- (b) if a medical practitioner is available to come to the person, take all reasonable steps to ensure that the medical practitioner is able to examine the person, including calling for Police assistance under [section 41](#DLM263080); and
-- (c) if no medical practitioner is available to come to the person, try to get the person to go willingly to a medical practitioner; and
-- (d) if the person refuses to go willingly to a medical practitioner, take all reasonable steps to—
-  - (i) take the person to a medical practitioner, including calling for Police assistance under [section 41](#DLM263080); and
-  - (ii) ensure that the medical practitioner is able to examine the person, including calling for Police assistance under [section 41](#DLM263080); and
+- (a) try to get a mental health practitioner to come to the person to examine him or her with a view to issuing a certificate under [section 8B(4)(b)](#DLM262798); and
+- (b) if a mental health practitioner is available to come to the person, take all reasonable steps to ensure that the mental health practitioner is able to examine the person, including calling for Police assistance under [section 41](#DLM263080); and
+- (c) if no mental health practitioner is available to come to the person, try to get the person to go willingly to a mental health practitioner; and
+- (d) if the person refuses to go willingly to a mental health practitioner, take all reasonable steps to—
+  - (i) take the person to a mental health practitioner, including calling for Police assistance under [section 41](#DLM263080); and
+  - (ii) ensure that the mental health practitioner is able to examine the person, including calling for Police assistance under [section 41](#DLM263080); and
 - (e) once a certificate is issued under [section 8B(4)(b)](#DLM262798), assist someone else to apply under [section 8A](#DLM262796) for assessment of the person, or apply himself or herself if nobody else is willing to apply; and
 - (f) arrange for an assessment examination to be conducted under [section 9](#DLM263000).
 
-(5) A duly authorised officer who receives a request need not comply with subsections (3)(a) or (4)(a) to (d) if that officer has available to him or her a certificate issued under [section 8B(4)(b)](#DLM262798) by a medical practitioner who examined the person who is the subject of the request within the 72 hours before the receipt of the request.
+(5) A duly authorised officer who receives a request need not comply with subsections (3)(a) or (4)(a) to (d) if that officer has available to him or her a certificate issued under [section 8B(4)(b)](#DLM262798) by a mental health practitioner who examined the person who is the subject of the request within the 72 hours before the receipt of the request.
 
-(6) A medical practitioner doing an examination under subsections (3)(a) or (4)(b) or (d) need not issue another certificate if that medical practitioner has available to him or her a certificate issued under [section 8B(4)(b)](#DLM262798) by a medical practitioner who examined the person who is the subject of the request within the 72 hours before the receipt of the request.
+(6) A mental health practitioner doing an examination under subsections (3)(a) or (4)(b) or (d) need not issue another certificate if that mental health practitioner has available to him or her a certificate issued under [section 8B(4)(b)](#DLM262798) by a mental health practitioner who examined the person who is the subject of the request within the 72 hours before the receipt of the request.
 
 <details><summary>Amendment history</summary>
 
 - Section 38: replaced, on 1 April 2000, by [section 27](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49328) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 38(2)(b): amended, on 30 October 2021, by [section 21(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463569) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 38(3): amended, on 30 October 2021, by [section 21(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463569) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 38(3)(a): amended, on 30 October 2021, by [section 21(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463569) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 38(4): amended, on 30 October 2021, by [section 21(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463569) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 38(4)(a): amended, on 30 October 2021, by [section 21(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463569) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 38(4)(b): amended, on 30 October 2021, by [section 21(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463569) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 38(4)(c): amended, on 30 October 2021, by [section 21(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463569) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 38(4)(d): amended, on 30 October 2021, by [section 21(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463569) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 38(4)(d)(i): amended, on 30 October 2021, by [section 21(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463569) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 38(4)(d)(ii): amended, on 30 October 2021, by [section 21(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463569) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 38(5): amended, on 30 October 2021, by [section 21(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463569) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 38(6): amended, on 30 October 2021, by [section 21(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463569) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
 
@@ -1335,15 +1370,13 @@ So far as practicable, duly authorised officers shall act as a ready point of co
 
 #### 38A Modifications to section 38 during COVID-19 response
 
-(1) In [section 38(2)(b), (3), and (4)](#DLM263074), “medical examination” is modified to “examination”.
-
-(2) In [section 38(3) to (6)](#DLM263074), “medical practitioner” is modified to “mental health practitioner” in each place.
-
 <details><summary>Amendment history</summary>
 
-- Section 38A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 38A: repealed, on 30 October 2021, by [section 34](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463582) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM263076"></a>
 
@@ -1417,14 +1450,14 @@ So far as practicable, duly authorised officers shall act as a ready point of co
 (3) A constable who enters premises under subsection (2) may, for the purposes of [section 38(4)(b)](#DLM263074), detain the person where he or she is for the shorter of—
 
 - (a) 6 hours; and
-- (b) the time it takes to conduct the medical examination.
+- (b) the time it takes to conduct the examination.
 
 (4) A constable who enters premises under subsection (2) may, for the purposes of [section 38(4)(d)](#DLM263074),—
 
-- (a) take the person to the place at which he or she is to have a medical examination; and
+- (a) take the person to the place at which he or she is to have an examination; and
 - (b) detain the person at the place for the shorter of—
   - (i) 6 hours; and
-  - (ii) the time it takes to conduct the medical examination.
+  - (ii) the time it takes to conduct the examination.
 
 (5) A constable who enters premises under subsection (2) may, for the purposes of [section 40(2)(a)](#DLM263078),—
 
@@ -1449,7 +1482,10 @@ So far as practicable, duly authorised officers shall act as a ready point of co
 - Section 41(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 41(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 41(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 41(3)(b): amended, on 30 October 2021, by [section 22(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463570) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 41(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 41(4)(a): amended, on 30 October 2021, by [section 22(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463570) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 41(4)(b)(ii): amended, on 30 October 2021, by [section 22(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463570) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 41(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 41(6): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 41(7): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -1460,13 +1496,13 @@ So far as practicable, duly authorised officers shall act as a ready point of co
 
 #### 41A Modification to section 41 during COVID-19 response
 
-In [section 41(3)(b), (4)(a), and (4)(b)(ii)](#DLM263080), “medical examination” is modified to “examination”.
-
 <details><summary>Amendment history</summary>
 
-- Section 41A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 41A: repealed, on 30 October 2021, by [section 34](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463582) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM263082"></a>
 
@@ -1484,7 +1520,7 @@ In [section 41(3)(b), (4)(a), and (4)(b)(ii)](#DLM263080), “medical examinatio
 
 - (a) notice of the admission:
 - (b) a copy of the order on which the patient was admitted:
-- (c) a copy of every medical certificate and other document that accompanied the order:
+- (c) a copy of every assessment certificate and other document that accompanied the order:
 - (d) a statement of both the mental condition and the physical condition of the patient at the time of the patient's admission.
 
 (3) The person in charge of the hospital must send the information within 14 days after the patient is admitted.
@@ -1492,6 +1528,7 @@ In [section 41(3)(b), (4)(a), and (4)(b)(ii)](#DLM263080), “medical examinatio
 <details><summary>Amendment history</summary>
 
 - Section 42: replaced, on 1 April 2000, by [section 31](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49335) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 42(2)(c): amended, on 30 October 2021, by [section 23](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463571) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
 
@@ -1499,13 +1536,13 @@ In [section 41(3)(b), (4)(a), and (4)(b)(ii)](#DLM263080), “medical examinatio
 
 #### 42A Modification to section 42 during COVID-19 response
 
-In [section 42(2)(c)](#DLM263084), “medical certificate” is modified to “assessment certificate”.
-
 <details><summary>Amendment history</summary>
 
-- Section 42A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 42A: repealed, on 30 October 2021, by [section 34](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463582) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM263086"></a>
 
@@ -1608,7 +1645,7 @@ Subject to the provisions of any other enactment, every special patient shall be
 - (c) where the detained person is removed under paragraph (b) from a prison,—
   - (i) that person shall not be detained in the hospital overnight, except in accordance with a notice of a kind referred to in paragraph (d); and
   - (ii) unless and until such a notice is given, that person shall be deemed to continue to be in the legal custody of the person in whose custody he or she was under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) notwithstanding that the person is absent from the institution:
-- (d) where the certificate of preliminary assessment contains a finding of the kind described in [section 10(1)(b)(ii)](#DLM263006), the medical practitioner giving the certificate shall give a notice in accordance with [section 11(1)](#DLM263011), directing that the person be admitted to and detained in a specified hospital for the purposes of assessment and treatment throughout the first period of assessment and treatment; and, where the assessment interview was conducted in the institution, that notice shall be sufficient authority for the removal of the detained person from the institution to the hospital:
+- (d) where the certificate of preliminary assessment contains a finding of the kind described in [section 10(1)(b)(ii)](#DLM263006), the mental health practitioner giving the certificate shall give a notice in accordance with [section 11(1)](#DLM263011), directing that the person be admitted to and detained in a specified hospital for the purposes of assessment and treatment throughout the first period of assessment and treatment; and, where the assessment interview was conducted in the institution, that notice shall be sufficient authority for the removal of the detained person from the institution to the hospital:
 - (e) on the giving of the notice referred to in paragraph (d) in respect of any person who was detained in a prison, that person is deemed to have ceased to be in legal custody under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848):
 - (f) if the certificate of further assessment contains a finding of the kind described in [section 12(1)(b)(ii)](#DLM263013), the responsible clinician giving the certificate shall give a notice in accordance with [section 13(1)](#DLM263016), directing that the person be admitted to and detained in a specified hospital for the purposes of assessment and treatment during the second period of assessment and treatment:
 - (g) the court shall not make a community treatment order in respect of the person.
@@ -1632,6 +1669,7 @@ Subject to the provisions of any other enactment, every special patient shall be
 - Section 45(4)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 45(4)(c): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 45(4)(c)(ii): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 45(4)(d): amended, on 30 October 2021, by [section 24](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463572) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 45(4)(e): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 45(5): replaced, on 1 April 2000, by [section 32(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49338) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 45(5): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -1642,13 +1680,13 @@ Subject to the provisions of any other enactment, every special patient shall be
 
 #### 45A Modification to section 45 during COVID-19 response
 
-In [section 45(4)(d)](#DLM263090), “medical practitioner” is modified to “mental health practitioner”.
-
 <details><summary>Amendment history</summary>
 
-- Section 45A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 45A: repealed, on 30 October 2021, by [section 34](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463582) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM263406"></a>
 
@@ -1898,6 +1936,46 @@ Any special patient who escapes, or who breaches any condition of leave, or who 
 - Section 53: amended, on 22 August 2017, by [section 46](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887959) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 53: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 53: amended, on 1 April 2000, by [section 34](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49341) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+
+</details>
+
+<a id="LMS588873"></a>
+
+#### 53A Transport of special patients
+
+(1) A special patient custodian may agree in writing that a government agency transport special patients for the purposes of this Part and for either of the following purposes:
+
+- (a) to bring the patient before a court for a hearing or trial:
+- (b) to bring the patient before the New Zealand Parole Board for a hearing under the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631).
+
+(2) The agreement must include a transport management plan that has been approved in writing by the Director of Mental Health.
+
+(3) A transport management plan may authorise—
+
+- (a) the restraint of a transported special patient that is the least restrictive option for both the safety of the patient and the public; and
+- (b) any other use of force in respect of the patient that is reasonably necessary in the circumstances.
+
+(4) If the transport management plan authorises the restraint of a transported special patient or other use of force in respect of the patient,—
+
+- (a) the plan must—
+  - (i) set out the grounds that satisfy the requirements in subsection (3)(a) and (b); and
+  - (ii) state the type of restraint and any other use of force that is authorised; and
+  - (iii) state any additional type of restraint or use of force that is authorised in the event of escalation of risk to any person during transport and that satisfies the requirements in subsection (3)(a) and (b); and
+- (b) a person employed or engaged by the government agency may restrain a special patient and use force in respect of the patient in accordance with the approved transport management plan.
+
+(5) The Director-General of Health must issue guidelines under [section 130(a)](#DLM264238) for the purposes of this section within 12 months of the date on which this section comes into force.
+
+(6) In this section,—
+
+**government agency** means a Crown agent or department as those terms are defined by [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020 or the New Zealand Police
+
+**special patient custodian** means a person who has custody of a special patient under this Act
+
+**transport** includes escorting a special patient to and from a vehicle, and **transported** has a corresponding meaning.
+
+<details><summary>Amendment history</summary>
+
+- Section 53A: inserted, on 30 October 2021, by [section 9](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463552) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
 
@@ -2817,9 +2895,9 @@ in respect of such locations as the Minister may specify in the instrument of ap
 
 (3) All visits made under the authority of this section may be made on such days and at such hours of the day or night, and for such length of time, as the district inspector or the official visitor thinks fit.
 
-(4) On any such visit, the district inspector or the official visitor may, if the Director so permits or requires, be accompanied by a health practitioner named by the Director.
+(4) On any such visit, the district inspector or the official visitor may, if the Director so permits or requires, be accompanied by a mental health practitioner named by the Director.
 
-(5) Any district inspector, and any official visitor, may, in respect of any specific matter, obtain advice from a health practitioner appointed for the purpose by the Director, and that health practitioner shall, for that purpose, have all the powers of visitation and inspection conferred on district inspectors and official visitors by this Act.
+(5) Any district inspector, and any official visitor, may, in respect of any specific matter, obtain advice from a mental health practitioner appointed for the purpose by the Director, and that mental health practitioner shall, for that purpose, have all the powers of visitation and inspection conferred on district inspectors and official visitors by this Act.
 
 1969 No 16 s 56
 
@@ -2827,8 +2905,8 @@ in respect of such locations as the Minister may specify in the instrument of ap
 
 - Section 96(1): replaced, on 1 April 2000, by [section 50(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49364) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 96(2): amended, on 1 April 2000, by [section 50(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49364) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Section 96(4): amended, on 31 January 2018, by [section 17(1)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984332) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
-- Section 96(5): amended, on 31 January 2018, by [section 17(2)](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984332) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
+- Section 96(4): amended, on 30 October 2021, by [section 25](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463573) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 96(5): amended, on 30 October 2021, by [section 25](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463573) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
 
@@ -2836,13 +2914,13 @@ in respect of such locations as the Minister may specify in the instrument of ap
 
 #### 96A Modification to section 96 during COVID-19 response
 
-In [section 96(4) and (5)](#DLM263843), “health practitioner” is modified to “mental health practitioner” in each place.
-
 <details><summary>Amendment history</summary>
 
-- Section 96A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 96A: repealed, on 30 October 2021, by [section 34](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463582) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM263847"></a>
 
@@ -2886,11 +2964,11 @@ In [section 96(4) and (5)](#DLM263843), “health practitioner” is modified to
 
 (4) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2021-12-19
+2022-09-16
 
 [Mental Health (Compulsory Assessment and Treatment) Act 1992](#DLM262175)
 
-Section 97A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2021 (https://gazette.govt.nz/notice/id/2021-go3885) comes into force on 19 September 2021, and renews the principal notice until 19 December 2021, under section 7 of Epidemic Preparedness Act 2006.
+Section 97A is repealed: date could change: when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2022 (https://gazette.govt.nz/notice/id/2022-sl2326) comes into force on 16 June 2022, and renews the principal notice until 16 September 2022, under section 7 of Epidemic Preparedness Act 2006.
 
 <details><summary>Amendment history</summary>
 
@@ -3177,16 +3255,16 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 (1) If any person is found wandering at large in any public place and acting in a manner that gives rise to a reasonable belief that he or she may be mentally disordered, any constable may, if he or she thinks that it would be desirable in the interests of the person or of the public to do so,—
 
 - (a) take that person to a Police station, hospital, or surgery, or to some other appropriate place; and
-- (b) arrange for a medical practitioner to examine the person at that place as soon as practicable.
+- (b) arrange for a mental health practitioner to examine the person at that place as soon as practicable.
 
-(2) If the medical practitioner, having examined the person, does not consider that there are reasonable grounds for believing that the person may be mentally disordered, the person shall be released forthwith.
+(2) If the mental health practitioner, having examined the person, does not consider that there are reasonable grounds for believing that the person may be mentally disordered, the person shall be released forthwith.
 
-(3) Subsection (3A) applies if the medical practitioner, having examined the person, considers that—
+(3) Subsection (3A) applies if the mental health practitioner, having examined the person, considers that—
 
 - (a) there are reasonable grounds for believing that the person may be suffering from a mental disorder; and
 - (b) it is desirable for the person to have an assessment examination urgently in the person's own interests or the interests of any other person.
 
-(3A) The medical practitioner must, as soon as possible,—
+(3A) The mental health practitioner must, as soon as possible,—
 
 - (a) issue a certificate under [section 8B(4)(b)](#DLM262798); and
 - (b) make an application under [section 8A](#DLM262796).
@@ -3194,7 +3272,7 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 (4) Subject to subsection (5), in any case to which subsection (3) applies any constable may—
 
 - (a) continue to detain the proposed patient at that place until the assessment examination has been conducted; or
-- (b) take the proposed patient to some other place nominated by the medical practitioner for the purpose of an assessment examination, and detain the proposed patient at that other place until the assessment examination has been conducted.
+- (b) take the proposed patient to some other place nominated by the mental health practitioner for the purpose of an assessment examination, and detain the proposed patient at that other place until the assessment examination has been conducted.
 
 (5) Detention under this section may last for no longer than the following times:
 
@@ -3207,10 +3285,15 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 
 - Section 109 heading: replaced, on 1 April 2000, by [section 59](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49378) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 109(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 109(1)(b): amended, on 30 October 2021, by [section 26](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463574) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 109(2): amended, on 30 October 2021, by [section 26](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463574) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 109(3): replaced, on 1 April 2000, by [section 59(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49378) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 109(3): amended, on 30 October 2021, by [section 26](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463574) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 109(3A): inserted, on 1 April 2000, by [section 59(1)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49378) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 109(3A): amended, on 30 October 2021, by [section 26](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463574) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 109(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 109(4)(a): amended, on 1 April 2000, by [section 59(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49378) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 109(4)(b): amended, on 30 October 2021, by [section 26](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463574) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 109(4)(b): amended, on 1 April 2000, by [section 59(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49378) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 109(5): replaced, on 1 April 2000, by [section 59(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49378) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
@@ -3220,37 +3303,44 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 
 #### 109A Modification to section 109 during COVID-19 response
 
-In [section 109(1)(b), (2), (3), (3A), and (4)(b)](#DLM263882), “medical practitioner” is modified to “mental health practitioner”.
-
 <details><summary>Amendment history</summary>
 
-- Section 109A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 109A: repealed, on 30 October 2021, by [section 34](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463582) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM263886"></a>
 
-#### 110 Powers of medical practitioner when urgent examination required
+#### 110 Powers of mental health practitioner when urgent examination required
 
-(1) Subsection (2) applies to a medical practitioner who—
+(1) Subsection (2) applies to a mental health practitioner who—
 
-- (a) conducts a medical examination of a person who is acting in a manner that could give rise to a reasonable belief that he or she may be mentally disordered; and
+- (a) conducts an examination of a person who is acting in a manner that could give rise to a reasonable belief that he or she may be mentally disordered; and
 - (b) concludes that—
   - (i) there are reasonable grounds for believing that the person may be mentally disordered; and
   - (ii) it is desirable for the person to have an assessment examination urgently in the person's own interests or the interests of any other person.
 
-(2) The medical practitioner must, as soon as possible,—
+(2) The mental health practitioner must, as soon as possible,—
 
 - (a) issue a certificate under [section 8B(4)(b)](#DLM262798); and
 - (b) make an application under [section 8A](#DLM262796).
 
-(3) A medical practitioner acting under this section must make every reasonable effort to get the advice and assistance of a duly authorised officer.
+(3) A mental health practitioner acting under this section must make every reasonable effort to get the advice and assistance of a duly authorised officer.
 
-(4) A medical practitioner who needs assistance to conduct a medical examination under subsection (1)(a) may call for Police assistance under [section 110C](#DLM263892).
+(4) A mental health practitioner who needs assistance to conduct an examination under subsection (1)(a) may call for Police assistance under [section 110C](#DLM263892).
 
 <details><summary>Amendment history</summary>
 
 - Section 110: replaced, on 1 April 2000, by [section 60](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49379) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 110 heading: amended, on 30 October 2021, by [section 27(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463575) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 110(1): amended, on 30 October 2021, by [section 27(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463575) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 110(1)(a): amended, on 30 October 2021, by [section 27(3)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463575) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 110(2): amended, on 30 October 2021, by [section 27(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463575) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 110(3): amended, on 30 October 2021, by [section 27(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463575) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 110(4): amended, on 30 October 2021, by [section 27(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463575) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 110(4): amended, on 30 October 2021, by [section 27(3)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463575) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
 
@@ -3258,17 +3348,13 @@ In [section 109(1)(b), (2), (3), (3A), and (4)(b)](#DLM263882), “medical pract
 
 #### 110AA Modifications to section 110 during COVID-19 response
 
-(1) In the heading to [section 110](#DLM263886), “**medical practitioner**” is modified to “**mental health practitioner**”.
-
-(2) In [section 110](#DLM263886), “medical practitioner” is modified to “mental health practitioner” in each place.
-
-(3) In [section 110(1)(a) and (4)](#DLM263886), “medical examination” is modified to “examination”.
-
 <details><summary>Amendment history</summary>
 
-- Section 110AA: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 110AA: repealed, on 30 October 2021, by [section 34](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463582) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM263888"></a>
 
@@ -3299,19 +3385,24 @@ In [section 109(1)(b), (2), (3), (3A), and (4)(b)](#DLM263882), “medical pract
 
 <a id="DLM263890"></a>
 
-#### 110B Powers of medical practitioner when urgent assessment required
+#### 110B Powers of mental health practitioner when urgent assessment required
 
-(1) Subsection (2) applies to the medical practitioner nominated to conduct the assessment examination of a proposed patient who is the subject of an application made under [section 110(2)(b)](#DLM263886).
+(1) Subsection (2) applies to the mental health practitioner nominated to conduct the assessment examination of a proposed patient who is the subject of an application made under [section 110(2)(b)](#DLM263886).
 
-(2) The medical practitioner must conduct the assessment examination as soon as possible.
+(2) The mental health practitioner must conduct the assessment examination as soon as possible.
 
-(3) A medical practitioner acting under this section must make every reasonable effort to get the advice and assistance of a duly authorised officer.
+(3) A mental health practitioner acting under this section must make every reasonable effort to get the advice and assistance of a duly authorised officer.
 
-(4) A medical practitioner who needs assistance to conduct an assessment examination under subsection (2) may call for Police assistance under [section 110C](#DLM263892).
+(4) A mental health practitioner who needs assistance to conduct an assessment examination under subsection (2) may call for Police assistance under [section 110C](#DLM263892).
 
 <details><summary>Amendment history</summary>
 
 - Section 110B: inserted, on 1 April 2000, by [section 60](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49379) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 110B heading: amended, on 30 October 2021, by [section 28(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463576) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 110B(1): amended, on 30 October 2021, by [section 28(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463576) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 110B(2): amended, on 30 October 2021, by [section 28(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463576) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 110B(3): amended, on 30 October 2021, by [section 28(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463576) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 110B(4): amended, on 30 October 2021, by [section 28(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463576) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
 
@@ -3319,42 +3410,44 @@ In [section 109(1)(b), (2), (3), (3A), and (4)(b)](#DLM263882), “medical pract
 
 #### 110BA Modifications to section 110B during COVID-19 response
 
-(1) In the heading to [section 110B](#DLM263890), “**medical practitioner**” is modified to “**mental health practitioner**”.
-
-(2) In [section 110B](#DLM263890), “medical practitioner” is modified to “mental health practitioner” in each place.
-
 <details><summary>Amendment history</summary>
 
-- Section 110BA: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 110BA: repealed, on 30 October 2021, by [section 34](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463582) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM263892"></a>
 
 #### 110C Powers of Police when urgent assistance required
 
-(1) A constable called to the assistance of a medical practitioner under [section 110(4)](#DLM263886), [section 110A(5)](#DLM263888), or [section 110B(4)](#DLM263890)—
+(1) A constable called to the assistance of a mental health practitioner under [section 110(4)](#DLM263886), [section 110A(5)](#DLM263888), or [section 110B(4)](#DLM263890)—
 
 - (a) may enter the premises where the person or proposed patient is; and
 - (b) must, if that constable is not in uniform, produce to a person in actual occupation of the premises his or her badge or other evidence that he or she is a constable.
 
-(2) A constable who enters premises under subsection (1) may, at the request of the medical practitioner,—
+(2) A constable who enters premises under subsection (1) may, at the request of the mental health practitioner,—
 
 - (a) detain the person or proposed patient where he or she is; or
-- (b) take the person or proposed patient to a place nominated by the medical practitioner and detain the person or proposed patient at the place.
+- (b) take the person or proposed patient to a place nominated by the mental health practitioner and detain the person or proposed patient at the place.
 
 (3) Detention under subsection (2) may last for no longer than the following times:
 
-- (a) for the purposes of [section 110(1)(a)](#DLM263886), 6 hours or the time it takes to conduct the medical examination, whichever is shorter:
+- (a) for the purposes of [section 110(1)(a)](#DLM263886), 6 hours or the time it takes to conduct the examination, whichever is shorter:
 - (b) for the purposes of [section 110A(2)](#DLM263888), 6 hours or the time it takes to administer the sedative drug, whichever is shorter:
 - (c) for the purposes of [section 110B(2)](#DLM263890), 6 hours or the time it takes to conduct the assessment examination, whichever is shorter.
 
 <details><summary>Amendment history</summary>
 
 - Section 110C: inserted, on 1 April 2000, by [section 60](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49379) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 110C(1): amended, on 30 October 2021, by [section 29(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463577) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 110C(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 110C(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 110C(2): amended, on 30 October 2021, by [section 29(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463577) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 110C(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 110C(2)(b): amended, on 30 October 2021, by [section 29(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463577) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 110C(3)(a): amended, on 30 October 2021, by [section 29(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463577) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
 
@@ -3362,15 +3455,13 @@ In [section 109(1)(b), (2), (3), (3A), and (4)(b)](#DLM263882), “medical pract
 
 #### 110D Modifications to section 110C during COVID-19 response
 
-(1) In [section 110C(1) and (2)](#DLM263892), “medical practitioner” is modified to “mental health practitioner” in each place.
-
-(2) In [section 110C(3)(a)](#DLM263892), “medical examination” is modified to “examination”.
-
 <details><summary>Amendment history</summary>
 
-- Section 110D: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 110D: repealed, on 30 October 2021, by [section 34](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463582) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM263894"></a>
 
@@ -3383,20 +3474,24 @@ In [section 109(1)(b), (2), (3), (3A), and (4)(b)](#DLM263882), “medical pract
   - (i) there are reasonable grounds for believing that the person may be mentally disordered; and
   - (ii) it may be desirable for the person to have an assessment examination urgently in the person's own interests or the interests of any other person,—
 
-the nurse shall arrange as soon as practicable for a medical practitioner to examine the patient with a view to the issue of a certificate by that medical practitioner under [section 8B(4)(b)](#DLM262798).
+the nurse shall arrange as soon as practicable for a mental health practitioner to examine the patient with a view to the issue of a certificate by that mental health practitioner under [section 8B(4)(b)](#DLM262798).
 
 (2) Subject to subsection (3), in any case to which subsection (1) applies, the nurse may—
 
-- (a) detain the person where he or she is until a medical practitioner has examined the patient; or
-- (b) take the person to some other place to enable a medical practitioner to examine the patient, and detain the person at that other place until a medical practitioner has examined the patient.
+- (a) detain the person where he or she is until a mental health practitioner has examined the patient; or
+- (b) take the person to some other place to enable a mental health practitioner to examine the patient, and detain the person at that other place until a mental health practitioner has examined the patient.
 
-(3) No person shall be detained under this section for more than 6 hours from the time when the nurse first calls for a medical practitioner to examine the person.
+(3) No person shall be detained under this section for more than 6 hours from the time when the nurse first calls for a mental health practitioner to examine the person.
 
 <details><summary>Amendment history</summary>
 
 - Section 111(1): amended, on 1 April 2000, by [section 61(b)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49384) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 111(1): amended, on 30 October 2021, by [section 30](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463578) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 111(1)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 111(1)(b)(i): amended, on 1 April 2000, by [section 61(a)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49384) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 111(1)(b)(ii): amended, on 1 April 2000, by [section 61(a)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49384) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 111(2)(a): amended, on 30 October 2021, by [section 30](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463578) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 111(2)(b): amended, on 30 October 2021, by [section 30](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463578) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 111(3): amended, on 30 October 2021, by [section 30](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463578) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
 
@@ -3404,13 +3499,13 @@ the nurse shall arrange as soon as practicable for a medical practitioner to exa
 
 #### 111A Modification to section 111 during COVID-19 response
 
-In [section 111](#DLM263894), “medical practitioner” is modified to “mental health practitioner” in each place.
-
 <details><summary>Amendment history</summary>
 
-- Section 111A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 111A: repealed, on 30 October 2021, by [section 34](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463582) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM263897"></a>
 
@@ -3703,6 +3798,8 @@ Every person who commits an offence against this Act, or against any regulations
 - (b) a power to detain a person, proposed patient, or patient in any of [sections 41(3)](#DLM263080), [41(4)](#DLM263080), [41(5)](#DLM263080), [109(4)](#DLM263882), [110C(2)](#DLM263892), [111(2)](#DLM263894), or [113](#DLM263899):
 - (c) a power to enter premises in either of [sections 41(2)](#DLM263080) or [110C(1)](#DLM263892).
 
+(2A) A person permitted to restrain a transported special patient or use any other force under [section 53A](#LMS588873) may use such force as is reasonably necessary in the circumstances.
+
 (3) A person treating a patient to whom [section 58](#DLM263447) or [section 59](#DLM263449) applies may use such force as is reasonably necessary in the circumstances.
 
 (4) If force has been used under this section,—
@@ -3713,6 +3810,7 @@ Every person who commits an offence against this Act, or against any regulations
 <details><summary>Amendment history</summary>
 
 - Section 122B: inserted, on 1 April 2000, by [section 68](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49399) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 122B(2A): inserted, on 30 October 2021, by [section 11](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463554) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Section 122B(3): amended, on 22 October 2003, by [section 3](../2003/85-mental-health-compulsory-assessment-and-treatment-amendment-act-2003.md#DLM217692) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2003 (2003 No 85).
 
 </details>
@@ -3813,7 +3911,7 @@ Every person who commits an offence against this Act, or against any regulations
 
 (7) The transfer of a patient under this section shall not be deemed to be completed until the patient is actually received into the hospital or service to which the patient is transferred, and the responsibility for the patient's care and control shall be determined accordingly.
 
-(8) On the transfer of a patient from one hospital or service to another in accordance with any provision of this Act, a copy (certified to be a true copy by or on behalf of the person in charge of the hospital or service from which the patient is transferred) of the compulsory treatment order, and of the medical certificates and of the copy of the application that accompanied the order, or of any other instrument of authority under which the patient was admitted or detained, shall be delivered to the person in charge of the hospital or service to which the patient is transferred, together with such copy of the clinical records of the patient as may be appropriate or an adequate summary of the clinical condition of the patient immediately before the patient's transfer.
+(8) On the transfer of a patient from one hospital or service to another in accordance with any provision of this Act, a copy (certified to be a true copy by or on behalf of the person in charge of the hospital or service from which the patient is transferred) of the compulsory treatment order, and of the assessment certificates and of the copy of the application that accompanied the order, or of any other instrument of authority under which the patient was admitted or detained, shall be delivered to the person in charge of the hospital or service to which the patient is transferred, together with such copy of the clinical records of the patient as may be appropriate or an adequate summary of the clinical condition of the patient immediately before the patient's transfer.
 
 (9) The compulsory treatment order or other instrument of authority shall remain in force in the same manner as if the patient had been ordered to be received in the hospital or service to which the patient is so transferred.
 
@@ -3824,6 +3922,7 @@ Every person who commits an offence against this Act, or against any regulations
 - Section 127(4): amended, on 1 April 2000, by [section 70(1)(a)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49603) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 127(4): amended, on 1 April 2000, by [section 70(1)(b)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49603) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 127(5): amended, on 1 April 2000, by [section 70(2)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49603) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 127(8): amended, on 30 October 2021, by [section 31](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463579) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
 
@@ -3831,13 +3930,13 @@ Every person who commits an offence against this Act, or against any regulations
 
 #### 127A Modification to section 127 during COVID-19 response
 
-In [section 127(8)](#DLM264231), “medical certificates” is modified to “assessment certificates”.
-
 <details><summary>Amendment history</summary>
 
-- Section 127A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 127A: repealed, on 30 October 2021, by [section 34](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463582) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM264234"></a>
 
@@ -3996,21 +4095,25 @@ The responsible clinician shall send to the Director-General of Health, or to su
 
 <a id="DLM264246"></a>
 
-#### 134 Fees of medical practitioners
+#### 134 Fees of mental health practitioners
 
-(1) A medical practitioner who issues a certificate, notice, or statement in writing for the purposes of, and in accordance with, this Act must be paid the prescribed fee.
+(1) A mental health practitioner who issues a certificate, notice, or statement in writing for the purposes of, and in accordance with, this Act must be paid the prescribed fee.
 
-(2) If no fee is prescribed, such a medical practitioner must be paid the fee that the Minister, with the concurrence of the Minister of Finance, directs from time to time.
+(2) If no fee is prescribed, such a mental health practitioner must be paid the fee that the Minister, with the concurrence of the Minister of Finance, directs from time to time.
 
 (3) In any particular case to which subsection (2) applies, the Minister may withhold the whole or any part of the fee.
 
 (4) Fees payable under subsection (2) are met from any appropriation by Parliament for the purpose.
 
-(5) No fees are payable under this section to a medical practitioner employed by a service or by the Ministry of Health, for anything done in the course of that employment.
+(5) No fees are payable under this section to a mental health practitioner employed by a service or by the Ministry of Health, for anything done in the course of that employment.
 
 <details><summary>Amendment history</summary>
 
 - Section 134: replaced, on 1 April 2000, by [section 74](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49609) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 134 heading: amended, on 30 October 2021, by [section 32(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463580) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 134(1): amended, on 30 October 2021, by [section 32(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463580) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 134(2): amended, on 30 October 2021, by [section 32(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463580) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
+- Section 134(5): amended, on 30 October 2021, by [section 32(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463580) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
 
@@ -4018,13 +4121,13 @@ The responsible clinician shall send to the Director-General of Health, or to su
 
 #### 134A Modification to section 134 during COVID-19 response
 
-In [section 134(1), (2), and (5)](#DLM264246), “medical practitioner” is modified to “mental health practitioner”.
-
 <details><summary>Amendment history</summary>
 
-- Section 134A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 134A: repealed, on 30 October 2021, by [section 34](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463582) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM264248"></a>
 
@@ -4102,40 +4205,19 @@ Except as expressly provided in this Act, nothing in this Act shall limit or aff
 
 #### 137A Temporary COVID-19 response provisions repealed
 
-(1) [Sections 2AA](#LMS348123), [2B](#LMS348127), [6A](#LMS348131), [7B](#LMS348134), [8C](#LMS348138), [9A](#LMS348142), [10A](#LMS348145), [11A](#LMS348149), [38A](#LMS348153), [41A](#LMS348158), [42A](#LMS348161), [45A](#LMS348173), [96A](#LMS348176), [109A](#LMS348266), [110AA](#LMS348269), [110BA](#LMS348273), [110D](#LMS348276), [111A](#LMS348279), [127A](#LMS348284), [134A](#LMS348289), and [clauses 3A](#LMS348312) and [8A](#LMS348316) of Schedule 1 are repealed on the earlier of the following:
-
-- (a) 31 October 2021:
-- (b) a date set by the Governor-General by Order in Council on the recommendation of the Minister.
-
-(2) The Minister may recommend the making of an Order in Council under subsection (1)(b) only if the Minister is satisfied that it is unnecessary for the provisions specified in subsection (1) to remain in force because—
-
-- (a) the effects of COVID-19 have diminished to such an extent that it is no longer necessary to rely on the changes made to the law by those provisions; or
-- (b) for any other reason arising since the commencement of those provisions, it is no longer necessary for those provisions to remain in force.
-
-(3) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
 OIC 2021-10-31
 
 [Mental Health (Compulsory Assessment and Treatment) Act 1992](#DLM262175)
 
 See section 137A(1) for repeal of sections 2AA, 2B, 6A, 7B, 8C, 9A, 10A, 11A, 38A, 41A, 42A, 45A, 96A, 109A, 110AA, 110BA, 110D, 111A, 127A, 134A, and clauses 3A and 8A of Schedule 1
 
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 137A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
-- Section 137A(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 137A: repealed, on 30 October 2021, by [section 34](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463582) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM264251"></a>
 
@@ -4275,7 +4357,7 @@ Where a Review Tribunal is to review the condition of any patient under any of t
 
 <a id="LMS348312"></a>
 
-#### 3A Attendance by remote technology during COVID-19 response
+#### 3A Attendance by remote technology
 
 (1) A Review Tribunal may determine that a participant be permitted to appear at a hearing by remote technology if the Tribunal considers that it is not practicable for the participant to be physically present.
 
@@ -4299,6 +4381,7 @@ Where a Review Tribunal is to review the condition of any patient under any of t
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 3A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Schedule 1 clause 3A heading: amended, on 30 October 2021, by [section 33(1)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463581) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
 
@@ -4385,7 +4468,7 @@ For the purposes of any review of a patient's condition, a Review Tribunal may r
 
 - (a) is of a bona fide professional or technical nature; and
 - (b) is intended for circulation among—
-  - (i) members of the legal or medical professions:
+  - (i) members of the legal profession or health professions:
   - (ii) psychologists:
   - (iii) social workers:
   - (iv) employees of a service or the Ministry of Health.
@@ -4393,6 +4476,7 @@ For the purposes of any review of a patient's condition, a Review Tribunal may r
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 8(2)(b): replaced, on 1 April 2000, by [section 75(3)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49611) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Schedule 1 clause 8(2)(b)(i): replaced, on 30 October 2021, by [section 33(2)](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463581) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 - Schedule 1 clause 8(2)(b)(iv): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 </details>
@@ -4401,13 +4485,13 @@ For the purposes of any review of a patient's condition, a Review Tribunal may r
 
 #### 8A Clause 8 modified during COVID-19 response
 
-In [clause 8(2)(b)(i)](#DLM264272), “medical professions” is modified to “health professions”.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 8A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Schedule 1 clause 8A: repealed, on 30 October 2021, by [section 34](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463582) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021 (2021 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM264275"></a>
 
@@ -4550,6 +4634,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463518) (2021 No 41)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
