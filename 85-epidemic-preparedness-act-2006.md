@@ -9,9 +9,9 @@ assent: "2006-12-18"
 
 # Epidemic Preparedness Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/85-epidemic-preparedness-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/85/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/85-epidemic-preparedness-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/85/en/2021-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 31 October 2021
 
 **Assent:** 18 December 2006
 
@@ -657,42 +657,19 @@ While a person’s rights, available remedies or courses of action, or legal sit
 
 #### 27 Provisions regarding COVID-19 set out in Schedule 2
 
-(1) Provisions regarding COVID-19 are set out in [Schedule 2](#LMS350050).
-
-(2) This section and [Schedule 2](#LMS350050) are repealed on the earlier of the following:
-
-- (a) 31 October 2021:
-- (b) a date set by the Governor-General by Order in Council made on the recommendation of the Minister of Health with the agreement of the Minister of Justice.
-
-(3) The Minister of Health may recommend the making of an Order in Council under subsection (2)(b) only if the Minister is satisfied that it is unnecessary for this section to remain in force because—
-
-- (a) the effects of COVID-19 have diminished to such an extent that it is no longer necessary to rely on the changes made to the law by this section; or
-- (b) for any other reason arising since the commencement of this section, it is no longer necessary for this section to remain in force.
-
-(4) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
 2021-10-31
 
 [Epidemic Preparedness Act 2006](#DLM404458)
 
 This section and Schedule 2. May be repealed earlier by OIC. (see s 27(2)).
 
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 27: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
-- Section 27(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 27: repealed, on 31 October 2021, by section 27(2).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS350047"></a>
 
@@ -732,7 +709,7 @@ This section and Schedule 2. May be repealed earlier by OIC. (see s 27(2)).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Schedule 2: repealed, on 31 October 2021, by [section 27(2)](#LMS350037).
 
 </details>
 
@@ -740,17 +717,13 @@ This section and Schedule 2. May be repealed earlier by OIC. (see s 27(2)).
 
 #### 1 Power of courts to extend or shorten time
 
-(1) In relation to a proceeding before it, a court may, in its discretion, extend or shorten the time appointed by rules of court or an enactment, or fixed by a court order, for doing an act or taking a step on the terms that the court thinks just if satisfied that it is necessary or desirable to do so because of circumstances relating to COVID-19.
-
-(2) In this clause, **court** includes a tribunal.
-
-2011 No 12 [s 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 1: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Schedule 2 clause 1: repealed, on 31 October 2021, by [section 27(2)](#LMS350037).
 
 </details>
+
+*\[Repealed\]*
 
 **Notes**
 
@@ -783,3 +756,5 @@ Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicia
 Parliamentary Privilege Act 2014 (2014 No 58): [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md)
 
 [Epidemic Preparedness Amendment Act 2010](../2010/64-epidemic-preparedness-amendment-act-2010.md#DLM3042000) (2010 No 64)
+
+Epidemic Preparedness Act 2006 (2006 No 85): [section 27(2)](#LMS350037)
