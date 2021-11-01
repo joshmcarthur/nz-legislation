@@ -10,9 +10,9 @@ gazetted: "2006-06-15"
 
 # Wine Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/147/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/147/en/2021-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 November 2021
 
 Dame Sian Elias, Administrator of the Government
 
@@ -22,9 +22,9 @@ At Wellington this 12th day of June 2006
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -426,17 +426,26 @@ The following provisions saved under [section 129](../../../act/public/2003/114-
 | --- | --- | --- | --- |
 | 1 | Notification for an exemption under [regulation 5A](#DLM1756307) from operating under a registered wine standards management plan | $135 per notification | The notifying winemaker |
 | 2 | Notification of change in operator’s recognised verifying agency under [section 13(f)](../../../act/public/2003/114-wine-act-2003.md#DLM222948) of Act | $67.50 per notification | The operator of a wine standards management plan |
-| 3 | Application based solely on template approved by Director-General for registration of wine standards management plan in accordance with [section 18](../../../act/public/2003/114-wine-act-2003.md#DLM222954) of Act | $135 per application | The applicant |
-| 4 | Application not based solely on template approved by Director-General for registration of wine standards management plan in accordance with [section 18](../../../act/public/2003/114-wine-act-2003.md#DLM222954) of Act | $135 per application | The applicant |
-| 5 | Application for registration of significant amendment to wine standards management plan under [section 22](../../../act/public/2003/114-wine-act-2003.md#DLM222959) of Act | $67.50 per application | The applicant |
+| 3 | Application under [section 18](../../../act/public/2003/114-wine-act-2003.md#DLM222954) of Act for registration of wine standards management plan fully based on template approved by Director-General | $202.50 per application<br>plus assessment charge on hourly basis after the first 150 minutes, as specified in [Part 2](#LMS221463) | The applicant |
+| 4 | Application under [section 18](../../../act/public/2003/114-wine-act-2003.md#DLM222954) of Act for registration of customised wine standards management plan | $337.50 per application<br>plus assessment charge on hourly basis after the first 210 minutes, as specified in [Part 2](#LMS221463) | The applicant |
+| 5 | Application for registration of significant amendment to wine standards management plan under [section 22](../../../act/public/2003/114-wine-act-2003.md#DLM222959) of Act | $135 per application<br>plus assessment charge on hourly basis after the first 120 minutes, as specified in [Part 2](#LMS221463) | The applicant |
 | 6 | Notification for registration of a minor amendment to wine standards management plan under [section 23](../../../act/public/2003/114-wine-act-2003.md#DLM222960) of Act | $67.50 per notification | The operator of a wine standards management plan |
 | 7 | Application for registration as exporter under [section 48](../../../act/public/2003/114-wine-act-2003.md#DLM222990) of Act | $135 per application | The applicant |
 | 8 | Inspection and other individual-focused compliance activities carried out by wine officer under [Part 3](../../../act/public/2003/114-wine-act-2003.md#DLM222997) of Act | $135 per inspection or activity<br>plus assessment charge on hourly basis after the first 30 minutes, as specified in [Part 2](#LMS221463) | The person who is the subject of the inspection or other compliance activities |
-| 9 | Application for recognition of agency, person, or class of persons under [section 71](../../../act/public/2003/114-wine-act-2003.md#DLM223221), [73](../../../act/public/2003/114-wine-act-2003.md#DLM223223), or [75](../../../act/public/2003/114-wine-act-2003.md#DLM223225) of Act | $135 per application | The applicant |
+| 9 | Application for recognition of agency, person, or class of persons under [section 71](../../../act/public/2003/114-wine-act-2003.md#DLM223221), [73](../../../act/public/2003/114-wine-act-2003.md#DLM223223), or [75](../../../act/public/2003/114-wine-act-2003.md#DLM223225) of Act | $168.75 per application<br>plus assessment charge on hourly basis after the first 135 minutes, as specified in [Part 2](#LMS221463) | The applicant |
 | 10 | Verifications and audits by the Ministry further to its recognition under [section 72(1)](../../../act/public/2003/114-wine-act-2003.md#DLM223222) of Act as a recognised agency | $135 per verification or audit<br>plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#LMS221463) | The person who is verified or audited |
 | 11 | Ongoing recognition fee under [section 82F](../../../act/public/2003/114-wine-act-2003.md#DLM4725932) of Act | $135 payable annually | The agency or person recognised |
 | 12 | Performance or exercise of a function, duty, or power that is—<br>- (a) required to be undertaken under the Act, including under any regulations or notices; and<br>- (b) not prescribed elsewhere in these regulations | $67.50<br>plus assessment charge on hourly basis after the first 30 minutes, as specified in [Part 2](#LMS221463) | The person whose actions resulted in the function, duty, or power being required to be performed or exercised |
 | \*Fee or charge exclusive of any applicable costs payable under [Part 3](#DLM6530431) or [4](#DLM6530435) |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 item 3: replaced, on 1 November 2021, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/287-wine-amendment-regulations-2021.md) of the Wine Amendment Regulations 2021 (LI 2021/287).
+- Schedule 1 Part 1 item 4: replaced, on 1 November 2021, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/287-wine-amendment-regulations-2021.md) of the Wine Amendment Regulations 2021 (LI 2021/287).
+- Schedule 1 Part 1 item 5: replaced, on 1 November 2021, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/287-wine-amendment-regulations-2021.md) of the Wine Amendment Regulations 2021 (LI 2021/287).
+- Schedule 1 Part 1 item 9: replaced, on 1 November 2021, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/287-wine-amendment-regulations-2021.md) of the Wine Amendment Regulations 2021 (LI 2021/287).
+
+</details>
 
 <a id="LMS221463"></a>
 
@@ -448,13 +457,19 @@ The following provisions saved under [section 129](../../../act/public/2003/114-
 
 </details>
 
-Where [Part 1](#LMS221461) specifies an assessment charge on an hourly basis, that charge is to be determined as follows for each hour (or final part-hour) beyond the first 30 minutes or the first hour, as the case may be, spent on assessing the matter concerned:
+Where [Part 1](#LMS221461) specifies an assessment charge on an hourly basis, that charge is to be determined as follows for each hour (or final part-hour) that is spent on assessing the matter concerned beyond the first period of time specified for that matter in Part 1:
 
 |  |  |  |
 | --- | --- | --- |
 | **Category** |  | **Fee ($)** |
 | (a) | for each hour (excluding final part-hour) spent by a person (whether or not employed by the Ministry) | 135.00 |
 | (b) | for each 15-minute block in final part-hour spent under paragraph (a) | 33.75 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: amended, on 1 November 2021, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/287-wine-amendment-regulations-2021.md) of the Wine Amendment Regulations 2021 (LI 2021/287).
+
+</details>
 
 <a id="DLM6530431"></a>
 
@@ -517,25 +532,29 @@ The levy referred to in [regulation 15A](#LMS221084) is payable in respect of th
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 15 June 2006.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Wine Regulations 2006 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Wine Regulations 2006 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Wine Amendment Regulations 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/287-wine-amendment-regulations-2021.md) (LI 2021/287)
 
 [Wine Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/125-wine-amendment-regulations-2019.md) (LI 2019/125)
 
