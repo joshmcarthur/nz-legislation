@@ -10,9 +10,9 @@ gazetted: "2015-05-14"
 
 # Animal Products (Dairy Industry Fees, Charges, and Levies) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/95/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/95/en/2021-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 November 2021
 
 Jerry Mateparae, Governor-General
 
@@ -355,26 +355,34 @@ The [Animal Products (Dairy Industry Fees and Charges) Regulations 2007](https:/
 | **Service area** | **Fee, charge, or levy\*** | **When fee, charge, or levy payable and by whom** |
 | --- | --- | --- |
 | *Standards setting, compliance, and monitoring* |  |  |
-| Development and maintenance of New Zealand standards, performance monitoring, and dairy residue monitoring | L = \[(TCMPI Annual × MS last) ÷ MStotal last\]<br>where—<br>*L* is the levy payable by the processor<br>*TCMPI Annual* is $4,935,867, being the Ministry’s total cost payable by large processors<br>*MS last* is the processor’s milksolids collection for the previous year<br>*MStotal last* is the total milksolids collected for the previous year from all large processors.<br>In the items above, **year** means a 1 July to 30 June year. | Payable by large processors in equal instalments on 30 September, 31 December, 31 March, and 30 June each year |
+| Development and maintenance of New Zealand standards, performance monitoring, and dairy residue monitoring | L = \[(TCMPI Annual × MS last) ÷ MStotal last\]<br>where—<br>*L* is the levy payable by the processor<br>*TCMPI Annual* is $4,279,580, being the Ministry’s total cost payable by large processors<br>*MS last* is the processor’s milksolids collection for the previous year<br>*MStotal last* is the total milksolids collected for the previous year from all large processors.<br>In the items above, **year** means a 1 July to 30 June year. | Payable by large processors in equal instalments on 30 September, 31 December, 31 March, and 30 June each year |
 |  | $400 | Payable by small processors on 30 September each year |
 | Development and maintenance of New Zealand standards relating to RCS raw milk, and performance monitoring and dairy residue monitoring in relation to RCS raw milk | $581.25 | Payable by registered farm dairy operators on 30 September each year |
-| Development and maintenance of market access standards and programme and export standards | L = \[(ETCMPI Annual × EM last) ÷ EMTotal last\]<br>where—<br>*L* is the levy payable by the exporter<br>*ETCMPI Annual* is $1,355,100, being the Ministry’s total cost payable by large exporters<br>*EM last* is the exporter’s dairy export mass for the previous year<br>*EMTotal last* is the total dairy export mass for all large exporters for the previous year.<br>In the items above, **year** means a 1 July to 30 June year. | Payable by large exporters in equal instalments on 30 September, 31 December, 31 March, and 30 June each year, who export dairy products that fall within any of the following Customs tariff codes:<br>- (a) all codes under 04.01 milk and cream, not concentrated nor containing added sugar or other sweetening matter:<br>- (b) all codes under 04.02 milk and cream, concentrated or containing added sugar or other sweetening matter:<br>- (c) all codes under 04.03 buttermilk, curdled milk and cream, yogurt, kephir, and other fermented or acidified milk and cream, whether or not concentrated or containing added sugar or other sweetening matter or flavoured or containing added fruit, nuts, or cocoa:<br>- (d) all codes under 04.04 whey, whether or not concentrated or containing added sugar or other sweetening matter; products consisting of natural milk constituents, whether or not containing added sugar or other sweetening matter, not elsewhere specified or included: |
+| Development and maintenance of market access standards and programme and export standards | L = \[(ETCMPI Annual × EM last) ÷ EMTotal last\]<br>where—<br>*L* is the levy payable by the exporter<br>*ETCMPI Annual* is $834,567, being the Ministry’s total cost payable by large exporters<br>*EM last* is the exporter’s dairy export mass for the previous year<br>*EMTotal last* is the total dairy export mass for all large exporters for the previous year.<br>In the items above, **year** means a 1 July to 30 June year. | Payable by large exporters in equal instalments on 30 September, 31 December, 31 March, and 30 June each year, who export dairy products that fall within any of the following Customs tariff codes:<br>- (a) all codes under 04.01 milk and cream, not concentrated nor containing added sugar or other sweetening matter:<br>- (b) all codes under 04.02 milk and cream, concentrated or containing added sugar or other sweetening matter:<br>- (c) all codes under 04.03 buttermilk, curdled milk and cream, yogurt, kephir, and other fermented or acidified milk and cream, whether or not concentrated or containing added sugar or other sweetening matter or flavoured or containing added fruit, nuts, or cocoa:<br>- (d) all codes under 04.04 whey, whether or not concentrated or containing added sugar or other sweetening matter; products consisting of natural milk constituents, whether or not containing added sugar or other sweetening matter, not elsewhere specified or included: |
 |  |  | - (e) all codes under 04.05 butter and other fats and oils derived from milk; dairy spreads:<br>- (f) all codes under 04.06 cheese and curd:<br>- (g) 35.01 casein, caseinates, and other casein derivatives; casein glues:<br>- (h) 3502.20.00 00C: milk albumin, including concentrates of two or more whey proteins: |
 |  |  | - (i) 21.05 ice cream and other edible ice, whether or not containing cocoa:<br>- (j) 1901.10.09 00C and 1901.90.09 28B: these codes cover infant formula, follow on formula and supplementary food for young children and adult nutritional powders:<br>- (k) 1702.11.00 00F: containing by weight 99% or more lactose, expressed as anhydrous lactose, calculated on the dry matter:<br>- (l) 1702.19.00 00B: containing by weight 99% or more lactose, expressed as anhydrous lactose, calculated on the dry matter and Other:<br>- (m) 2106.10.09 00J: protein concentrates and textured protein substances – Other (non-vegetable protein). |
 |  | $200 | Payable by small exporters on 30 September each year |
 | *Approvals* |  |  |
 | Application for, assessment of, and approval or renewal of registration of person as a registered farm dairy operator or registered depot operator under the regulated control scheme imposed by the [Raw Milk for Sale to Consumers Regulations 2015](309-raw-milk-for-sale-to-consumers-regulations-2015.md#DLM6671300) | $135 per application | Applicant |
-| Application for, evaluation of, and approval or variation of risk management programmes and quota compliance programmes | $135 per application | Applicant |
-| Application for, evaluation of, and approval or variation of approval of laboratories | $135 per application | Applicant |
-| Application for, evaluation of, and approval or variation of codes of practice | $135 per application | Applicant |
-| Application for, evaluation of, and recognition, variation, or renewal of agency or person as recognised agency or recognised person under [Part 8](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715459) of the Act | $135 per application | Applicant |
-| Application for agreement to minor amendments of risk management programme | $67.50 per application | Applicant |
+| Application for, evaluation of, and registration of new risk management programme fully based on a template | $270 per application<br>plus assessment charge on hourly basis after the first 180 minutes as specified in [Part 2](#DLM6466033) | Applicant |
+| Application for, evaluation of, and registration of new customised risk management programme | $405 per application<br>plus assessment charge on hourly basis after the first 240 minutes as specified in [Part 2](#DLM6466033) | Applicant |
+| Application for registration of significant amendment to risk management programme fully based on a template | $202.50 per application<br>plus assessment charge on hourly basis after the first 150 minutes as specified in [Part 2](#DLM6466033) | Applicant |
+| Application for registration of significant amendment to customised risk management programme | $337.50 per application<br>plus assessment charge on hourly basis after the first 210 minutes as specified in [Part 2](#DLM6466033) | Applicant |
+| Application for, evaluation of, and approval of new quota compliance programme fully based on a template | $270 per application<br>plus assessment charge on hourly basis after the first 180 minutes as specified in [Part 2](#DLM6466033) | Applicant |
+| Application for, evaluation of, and approval of new customised quota compliance programme | $405 per application<br>plus assessment charge on hourly basis after the first 240 minutes as specified in [Part 2](#DLM6466033) | Applicant |
+| Application for approval of amendment to quota compliance programme fully based on a template | $202.50 per application<br>plus assessment charge on hourly basis after the first 150 minutes as specified in [Part 2](#DLM6466033) | Applicant |
+| Application for approval of amendment to customised quota compliance programme | $337.50 per application<br>plus assessment charge on hourly basis after the first 210 minutes as specified in [Part 2](#DLM6466033) | Applicant |
+| Approval of code of practice as valid and appropriate for the purpose of [section 12(3A)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34310) of the Act | $135 per approval | Applicant |
+| Application for, evaluation of, and recognition of agency or person as recognised agency or recognised person under [Part 8](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715459) of the Act | $168.75 per application<br>plus assessment charge on hourly basis after the first 135 minutes as specified in [Part 2](#DLM6466033) | Applicant |
+| Application for renewal of recognition of agency or person as recognised agency or recognised person under [Part 8](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715459) of the Act | $67.50 per application<br>plus assessment charge on hourly basis after the first 90 minutes as specified in [Part 2](#DLM6466033) | Applicant |
+| Notification under [section 26](../../../act/public/1999/93-animal-products-act-1999.md#DLM34362) of the Act for minor update to risk management programme, for update of any technical content | $135 per notification<br>plus assessment charge on hourly basis after the first 120 minutes as specified in [Part 2](#DLM6466033) | Applicant |
+| Notification under [section 26](../../../act/public/1999/93-animal-products-act-1999.md#DLM34362) of the Act of minor update to risk management programme, for update of administrative content only | $67.50 per notification<br>plus assessment charge on hourly basis after the first 90 minutes as specified in [Part 2](#DLM6466033) | Applicant |
 | *Market access functions* |  |  |
 | Application for market access functions | $135 per application<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM6466033) | Applicant |
 | *Compliance and monitoring* |  |  |
 | Verification inspection and audits | $135<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM6466033) | Payable by occupier of the premises subject to verification inspection and audits |
 | Application for product disposition | $135 per application | Applicant |
-| *Official assurances* |  |  |
+| <br>*Official assurances* |  |  |
 | Issue of official assurance under [section 61](../../../act/public/1999/93-animal-products-act-1999.md#DLM34841) of the Act | $33.75 per application<br>plus assessment charge on hourly basis after the first 15 minutes as specified in [Part 2](#DLM6466033) | Applicant |
 | Reissue of official assurance under [section 64(2)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34848) of the Act if replacement assurance demanded by importing country | $405 per replacement certificate<br>plus assessment charge on hourly basis after the first 3 hours as specified in [Part 2](#DLM6466033) | Applicant |
 | *Exporter registration* |  |  |
@@ -382,18 +390,28 @@ The [Animal Products (Dairy Industry Fees and Charges) Regulations 2007](https:/
 | *Performance of functions, powers, or duties not elsewhere provided for* |  |  |
 | Performance or exercise of a function, power, or duty that—<br>- is required to be undertaken under the Act, including under any regulations or notices; and<br>- is not prescribed elsewhere in these regulations | $67.50<br>plus assessment charge on hourly basis after the first 30 minutes as specified in [Part 2](#DLM6466033) | The person whose actions resulted in the function, power, or duty being required to be performed or exercised |
 | *Maintenance compounds* |  |  |
-| Application for approval of any maintenance compounds that is required to be undertaken under the Act, including under any regulations or notices | $67.50 per application | Applicant |
+| Approval of any maintenance compound that is required under the Act, including under any regulations or notices | $135 per approval<br>plus assessment charge on hourly basis after the first 120 minutes as specified in [Part 2](#DLM6466033) | Applicant |
+| Renewal of approval of any maintenance compound that is required under the Act, including under any regulations or notices | $67.50 per approval<br>plus assessment charge on hourly basis after the first 90 minutes as specified in [Part 2](#DLM6466033) | Applicant |
 | *Infant formula* |  |  |
 | Issue of exporter declaration for infant formula product or formulated supplementary food for young children (within the meaning of those terms in clause 1.2(1) of the Animal Products Notice: Export Requirements for Infant Formula Products and Formulated Supplementary Foods for Young Children (1 February 2016)) | $33.75 per declaration<br>plus assessment charge on hourly basis after the first 15 minutes as specified in [Part 2](#DLM6466033) | Payable by the exporter within 1 month of issue of the invoice |
 | *Stand-alone animal product storage premises* |  |  |
 | Development and maintenance of standards that apply to premises that—<br>- store animal products; and<br>- are covered by a risk management plan that does not include processing or manufacturing activities | $207.30 per premises | Payable by the operator of the premises on 30 September each year |
 | \*Fee, charge, or levy exclusive of any applicable costs payable under [Parts 3](#DLM6466047) and [4](#DLM6466049) |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule Part 1: amended, on 1 November 2021, by [regulation 4(1)](../2021/286-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS548976) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/286).
+- Schedule Part 1: amended, on 1 November 2021, by [regulation 4(2)](../2021/286-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS548976) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/286).
+- Schedule Part 1: amended, on 1 November 2021, by [regulation 4(3)](../2021/286-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS548976) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/286).
+- Schedule Part 1: amended, on 1 November 2021, by [regulation 4(4)](../2021/286-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS548976) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/286).
+
+</details>
+
 <a id="DLM6466033"></a>
 
 ### Part 2 Assessment charges on hourly basis
 
-Where [Part 1](#DLM6466051) specifies an assessment charge on an hourly basis, that charge is to be determined as follows for each hour (or final part-hour) beyond the first 15 minutes, the first 30 minutes, the first hour, or the first 3 hours, as the case may be, spent on assessing the matter concerned:
+Where [Part 1](#DLM6466051) specifies an assessment charge on an hourly basis, that charge is to be determined as follows for each hour (or final part-hour) that is spent on assessing the matter concerned beyond the first period of time specified for that matter in Part 1:
 
 | **Category** |  | **Fee ($)** |
 | --- | --- | --- |
@@ -402,6 +420,7 @@ Where [Part 1](#DLM6466051) specifies an assessment charge on an hourly basis, t
 
 <details><summary>Amendment history</summary>
 
+- Schedule Part 2: amended, on 1 November 2021, by [regulation 4(5)](../2021/286-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS548976) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/286).
 - Schedule Part 2 item (a): amended, on 1 July 2019, by [regulation 8(2)(a)](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202890) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
 - Schedule Part 2 item (b): amended, on 1 July 2019, by [regulation 8(2)(b)](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202890) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
 
@@ -647,6 +666,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2021](../2021/286-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS548968) (LI 2021/286)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 13](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS506287)
 
