@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Forestry Sector) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2021-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 November 2021
 
 Anand Satyanand, Governor-General
 
@@ -103,6 +103,8 @@ These regulations apply on and after 1 January 2008.
 - (a) a participant-specific forest carbon stock table:
 - (b) a participant-specific residual carbon stock table
 
+**pest management plan** has the same meaning as in [section 2(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314629) of the Biosecurity Act 1993
+
 **post-1989 forest land participant** means a person who is a participant under [section 54(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in relation to an activity listed in [Part 1](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662865) of Schedule 4 of the Act
 
 **pre-1990 forest land participant** means a person who is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in relation to an activity listed in [Part 1](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662842) of Schedule 3 of the Act
@@ -172,6 +174,7 @@ These regulations apply on and after 1 January 2008.
 - Regulation 4(1) **participant-specific residual carbon stock table**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(1) **participant-specific table**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(1) **participant-specific table**: amended, on 22 November 2012, by [regulation 4](../2012/321-climate-change-forestry-sector-amendment-regulations-2012.md#DLM4807907) of the Climate Change (Forestry Sector) Amendment Regulations 2012 (SR 2012/321).
+- Regulation 4(1) **pest management plan**: inserted, on 1 November 2021, by [regulation 4](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539360) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
 - Regulation 4(1) **predominant forest species**: inserted, on 1 October 2010, by [regulation 4(1)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048745) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
 - Regulation 4(1) **regenerate**: substituted, on 1 October 2010, by [regulation 4(2)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048745) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
 - Regulation 4(1) **registered post-1989 forest land**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
@@ -184,6 +187,18 @@ These regulations apply on and after 1 January 2008.
 - Regulation 4(1) **sub-area** paragraph (c): inserted, on 1 January 2013, by [regulation 4(2)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918708) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
 - Regulation 4(1) **tree**: added, on 19 June 2011, by [regulation 4(4)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(3): added, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+
+</details>
+
+<a id="LMS594839"></a>
+
+#### 4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS594859) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4A: inserted, on 1 November 2021, by [regulation 5](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539362) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
 
 </details>
 
@@ -1527,11 +1542,25 @@ Despite anything in [regulations 22A to 22N](#DLM3983423), an FMA participant ma
 
 #### 23 Designation of certain trees as tree weeds
 
-For the purposes of [section 184(9)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662775) of the Act, the trees listed in [Schedule 7](#DLM3085923) are tree weeds.
+(1) A tree listed in [Schedule 7](#DLM3085923) is a tree weed for the purposes of paragraph (b) of the definition of tree weed in [section 4(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158592) of the Act.
+
+(2) *See also* paragraph (a) of that definition (which includes a tree defined or designated as a pest in a pest management strategy under the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622)).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 23: added, on 2 July 2010, by [regulation 9](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048703) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 23: replaced, on 1 November 2021, by [regulation 6](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539363) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
+
+</details>
+
+<a id="LMS594844"></a>
+
+#### 23A Application may be made for any type of tree weed
+
+An application may be made under [section 184](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662775) of the Act in respect of any type of tree weed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23A: inserted, on 1 November 2021, by [regulation 7](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539365) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
 
 </details>
 
@@ -1539,7 +1568,7 @@ For the purposes of [section 184(9)(b)](../../../act/public/2002/40-climate-chan
 
 #### 24 Applications for declarations of exempt land
 
-An application under [section 184(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662775) of the Act for a declaration that pre-1990 forest land specified in the application is exempt land must be accompanied by the following information, in addition to the information required by section 184(4) of the Act:
+An application under [section 184](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662775) of the Act for a declaration that pre-1990 forest land specified in the application is exempt land must be accompanied by the following information:
 
 - (a) the name and contact details of the applicant; and
 - (b) documentation to establish the legal interest of the applicant in the pre-1990 forest land, including,—
@@ -1549,15 +1578,19 @@ An application under [section 184(3)](../../../act/public/2002/40-climate-change
   - (ii) if the applicant is a third party for the purpose of [section 180](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662766) of the Act, further documentation to verify the applicant's status as an eligible third party; and
 - (c) the name and contact details of a person who is able to grant access to the pre-1990 forest land for the purpose of determining any matter relevant to the application; and
 - (d) a declaration that, in relation to the pre-1990 forest land, the applicant—
-  - (i) has not applied for, or been granted, an allocation of units under [section 77](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662639) of the Act; and
-  - (ii) has not applied for, or been granted, a declaration that the pre-1990 forest land is exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act; and
+  - (i) *\[Revoked\]*
+  - (ii) has not applied for, or been granted, a declaration that the pre-1990 forest land is exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) or [183B](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS370842) of the Act; and
 - (e) a declaration that all the information provided with the application is true and accurate to the best of the applicant's knowledge and belief.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 24: added, on 2 July 2010, by [regulation 9](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048703) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 24: amended, on 1 November 2021, by [regulation 8(1)](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539366) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
+- Regulation 24: amended, on 1 November 2021, by [regulation 8(2)](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539366) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
 - Regulation 24(b)(i)(A): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Regulation 24(b)(i)(B): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Regulation 24(d)(i): revoked, on 1 November 2021, by [regulation 8(3)](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539366) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
+- Regulation 24(d)(ii): amended, on 1 November 2021, by [regulation 8(4)](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539366) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
 
 </details>
 
@@ -1565,7 +1598,7 @@ An application under [section 184(3)](../../../act/public/2002/40-climate-change
 
 #### 25 Further information required in relation to application
 
-(1) An application made under [section 184(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662775) of the Act must, in relation to the pre-1990 forest land specified in the application, include the following information:
+(1) An application made under [section 184](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662775) of the Act must, in relation to the pre-1990 forest land specified in the application, include the following information:
 
 - (a) the tree weed species to which the application relates; and
 - (b) the legal description of the pre-1990 forest land where the applicant proposes to undertake deforestation of tree weeds; and
@@ -1574,13 +1607,21 @@ An application under [section 184(3)](../../../act/public/2002/40-climate-change
 - (e) any relevant characteristics in relation to the risk of seed dispersal, including (but not limited to)—
   - (i) the topography and slope of the pre-1990 forest land:
   - (ii) the direction of the prevailing wind and the exposure of the pre-1990 forest land to wind:
-  - (iii) the use of any other land within 2 kilometres of the boundary of the pre-1990 forest land specified in the application.
+  - (iii) the use of any other land within 2 kilometres of the boundary of the pre-1990 forest land specified in the application:
+  - (iv) any areas of value on that other land (*see also* [regulation 27](#DLM3085905) for protected areas); and
+- (f) any information that affects whether the application should be given priority under [regulation 30](#LMS594857) (and is not already required by [regulation 26](#DLM3085904) or [27](#DLM3085905)).
 
 (2) An applicant may include any other relevant information that the applicant considers ought to be taken into account in determining the application.
+
+(3) In this regulation, **area of value** includes an area with natural, landscape, cultural, historical, economic, or recreational values.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 25: added, on 2 July 2010, by [regulation 9](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048703) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 25(1): amended, on 1 November 2021, by [regulation 9(1)](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539367) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
+- Regulation 25(1)(e)(iv): inserted, on 1 November 2021, by [regulation 9(2)](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539367) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
+- Regulation 25(1)(f): inserted, on 1 November 2021, by [regulation 9(3)](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539367) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
+- Regulation 25(3): inserted, on 1 November 2021, by [regulation 9(4)](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539367) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
 
 </details>
 
@@ -1590,7 +1631,7 @@ An application under [section 184(3)](../../../act/public/2002/40-climate-change
 
 (1) This regulation applies if any part of the pre-1990 forest land specified in the application is within an area for which there is—
 
-- (a) a pest management plan, as defined in [section 2(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314629) of the Biosecurity Act 1993; or
+- (a) a pest management plan; or
 - (b) a plan, policy, standard, or other document relating to the management of tree weeds prepared under any other enactment.
 
 (2) The application must include the name of the plan, policy, standard, or other document referred to in subclause (1).
@@ -1598,7 +1639,7 @@ An application under [section 184(3)](../../../act/public/2002/40-climate-change
 <details><summary>Amendment history</summary>
 
 - Regulation 26: added, on 2 July 2010, by [regulation 9](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048703) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
-- Regulation 26(1)(a): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Regulation 26(1)(a): replaced, on 1 November 2021, by [regulation 10](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539368) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
 - Regulation 26(2): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -1631,6 +1672,100 @@ If a notice of any kind has been issued, or any other action taken, under any en
 <details><summary>Amendment history</summary>
 
 - Regulation 28: added, on 2 July 2010, by [regulation 9](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048703) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+
+</details>
+
+<a id="LMS594855"></a>
+
+#### 29 Criteria when EPA considers applications
+
+(1) The EPA must consider an application made under [section 184](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662775) of the Act against the criteria in this regulation, in relation to the pre-1990 forest land specified in the application.
+
+(2) The criteria are—
+
+- (a) the risk of seed dispersal from the pre-1990 forest land because of—
+  - (i) the characteristics of the land, such as its topography, slope, and exposure to wind, and the direction of the prevailing wind; and
+  - (ii) the characteristics of the species of tree weed; and
+- (b) the effects that the seed dispersal may have on any other land within 2 kilometres of the boundary of the pre-1990 forest land, in light of—
+  - (i) the use of that other land; and
+  - (ii) whether that other land contains—
+    - (A) a protected area, as defined by [regulation 27(3)](#DLM3085905); or
+    - (B) any other area of value, as defined by [regulation 25(3)](#DLM3085903).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29: inserted, on 1 November 2021, by [regulation 11](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539371) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
+
+</details>
+
+<a id="LMS594857"></a>
+
+#### 30 Priorities when EPA considers applications
+
+The EPA must consider giving priority to an application made under [section 184](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662775) of the Act that—
+
+- (a) is for pre-1990 forest land covered by—
+  - (i) a relevant pest management plan; or
+  - (ii) a private or council-designed tree weed management plan; or
+- (b) involves a tree weed management programme of central government; or
+- (c) actively involves community groups in tree weed management; or
+- (d) includes evidence of future funding under a long-term plan under the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872); or
+- (e) is for pre-1990 forest land that has already been cleared but not deforested.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30: inserted, on 1 November 2021, by [regulation 11](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539371) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
+
+</details>
+
+<a id="LMS594859"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 4A](#LMS594839)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 November 2021, by [regulation 12](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539372) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
+
+</details>
+
+<a id="LMS594863"></a>
+
+## Part 1 Provisions relating to Climate Change (Forestry Sector) Amendment Regulations 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 1 November 2021, by [regulation 12](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539372) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
+
+</details>
+
+<a id="LMS594861"></a>
+
+#### 1 Interpretation
+
+In a clause in this Part, **as amended** means as amended on and from the commencement of that clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 1 November 2021, by [regulation 12](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539372) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
+
+</details>
+
+<a id="LMS594862"></a>
+
+#### 2 Existing applications for tree weed exemptions
+
+(1) This clause applies if, immediately before its commencement,—
+
+- (a) an application has been made under [section 184](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662775) of the Act; but
+- (b) the EPA has not made a decision on the application.
+
+(2) The EPA must consider, and make a decision on, the application in accordance with these regulations as amended.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 1 November 2021, by [regulation 12](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539372) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
 
 </details>
 
@@ -2485,6 +2620,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Forestry Sector) Amendment Regulations 2021](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539352) (LI 2021/288)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 74](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473410)
 
