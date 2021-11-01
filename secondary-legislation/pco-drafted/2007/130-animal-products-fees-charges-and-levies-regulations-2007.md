@@ -10,9 +10,9 @@ gazetted: "2007-05-31"
 
 # Animal Products (Fees, Charges, and Levies) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2021-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 November 2021
 
 Anand Satyanand, Governor-General
 
@@ -262,9 +262,12 @@ The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) a
 
 | **Matter for which fee or charge payable under Animal Products Act 1999** |  | **Fee or charge\*** |
 | --- | --- | --- |
-| 1 | Application under [section 20](../../../act/public/1999/93-animal-products-act-1999.md#DLM34345) for registration of risk management programme | $135 per application |
-| 2 | Application under [section 25](../../../act/public/1999/93-animal-products-act-1999.md#DLM34359) for agreement to amendment of risk management programme | $67.50 per application |
-| 3 | Fee in relation to update of risk management programme under [section 26](../../../act/public/1999/93-animal-products-act-1999.md#DLM34362) | $67.50 per application |
+| 1 | Application under [section 20](../../../act/public/1999/93-animal-products-act-1999.md#DLM34345) for registration of new risk management programme fully based on a template | $270 per application <br>plus assessment charge on hourly basis after the first 180 minutes as specified in [Part 2](#DLM437413) |
+| 1A | Application under [section 20](../../../act/public/1999/93-animal-products-act-1999.md#DLM34345) for registration of new customised risk management programme | $405 per application <br>plus assessment charge on hourly basis after the first 240 minutes as specified in [Part 2](#DLM437413) |
+| 2 | Application under [section 25](../../../act/public/1999/93-animal-products-act-1999.md#DLM34359) for registration of significant amendment to risk management programme fully based on a template | $202.50 per application <br>plus assessment charge on hourly basis after the first 150 minutes as specified in [Part 2](#DLM437413) |
+| 2A | Application under [section 25](../../../act/public/1999/93-animal-products-act-1999.md#DLM34359) for registration of significant amendment to customised risk management programme | $337.50 per application <br>plus assessment charge on hourly basis after the first 210 minutes as specified in [Part 2](#DLM437413) |
+| 3 | Notification under [section 26](../../../act/public/1999/93-animal-products-act-1999.md#DLM34362) of minor update to risk management programme, for update of any technical content | $135 per notification <br>plus assessment charge on hourly basis after the first 120 minutes as specified in [Part 2](#DLM437413) |
+| 3A | Notification under [section 26](../../../act/public/1999/93-animal-products-act-1999.md#DLM34362) of minor update to risk management programme, for update of administrative content only | $67.50 per notification <br>plus assessment charge on hourly basis after the first 90 minutes as specified in [Part 2](#DLM437413) |
 | 4 | Application under [section 34](../../../act/public/1999/93-animal-products-act-1999.md#DLM34379) for registration of food control plan as risk management programme | $135 per application plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM437413) |
 | 5 | Application for market access functions | $135 per application |
 | 6 | Application under [section 54](../../../act/public/1999/93-animal-products-act-1999.md#DLM34820) for registration as exporter | $135 per application |
@@ -274,10 +277,10 @@ The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) a
 | 10 | Annual listing fee under [section 65L](../../../act/public/1999/93-animal-products-act-1999.md#DLM34875) | $135 |
 | 11 | Application under [section 75](../../../act/public/1999/93-animal-products-act-1999.md#DLM34897) for listing as homekill or recreational catch service provider | $135 per application |
 | 12 | Annual listing fee under [section 77](../../../act/public/1999/93-animal-products-act-1999.md#DLM34899) | $135 |
-| 13 | Application under [section 107](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715474) for recognition | $135 per application |
-| 14 | Application under [section 112D](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715485) for renewal of recognition | $135 per application |
+| 13 | Application under [section 107](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715474) for recognition | $168.75 per application<br>plus assessment charge on hourly basis after the first 135 minutes as specified in [Part 2](#DLM437413) |
+| 14 | Application under [section 112D](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715485) for renewal of recognition | $67.50 per application<br>plus assessment charge on hourly basis after the first 90 minutes as specified in [Part 2](#DLM437413) |
 | 15 | Annual recognition fee under [section 112F](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715487) | $135 |
-| 16 | Application under [section 112E](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715486) for substituted notice of recognition | $67.50 per application |
+| 16 | Application under [section 112E](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715486) for substituted notice of recognition | $67.50 per application<br>plus assessment charge on hourly basis after the first 90 minutes as specified in [Part 2](#DLM437413) |
 | 17 | Issue of official assurance under [section 61](../../../act/public/1999/93-animal-products-act-1999.md#DLM34841) | $33.75 per official assurance<br>plus assessment charge on hourly basis after the first 15 minutes as specified in [Part 2](#DLM437413) |
 | 18 | Issue of official assurances under [section 61](../../../act/public/1999/93-animal-products-act-1999.md#DLM34841) for live animals or germplasm | $46.58 per official assurance<br>plus assessment charge on hourly basis after the first 15 minutes as specified in [Part 2](#DLM437413) |
 | 19 | Reissue of official assurance under [section 64(2)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34848) if replacement assurance demanded by importing country | $405.00 per official assurance<br>plus assessment charge on hourly basis after the first 3 hours as specified in [Part 2](#DLM437413) |
@@ -305,8 +308,25 @@ The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) a
 | 41 | Listing of halal assessment and approval personnel and a competent halal slaughter person under the Animal Products (Overseas Market Access Requirements for Halal Assurances) Notice 2015 or any replacement notice | $135 per listing |
 | 42 | Inspection and audit under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501) | Assessment charge on hourly basis as specified in [Part 2](#DLM437413) |
 | 43 | Performance of a function, power, or duty that is—<br>- required to be undertaken under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501), including under any regulations or notices; and<br>- not prescribed elsewhere in these regulations | $67.50<br>plus assessment charge on hourly basis after the first 30 minutes as specified in [Part 2](#DLM437413) |
-| 44 | Application for approval of any maintenance compounds that is required to be undertaken under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501), including under any regulations or notices | $67.50 per application<br>plus assessment charge on hourly basis after the first 30 minutes as specified in [Part 2](#DLM437413) |
+| 44 | Approval of any maintenance compound that is required under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501), including under any regulations or notices | $135 per approval<br>plus assessment charge on hourly basis after the first 120 minutes as specified in [Part 2](#DLM437413) |
+| 45 | Renewal of an existing approval of any maintenance compound that is required under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501), including under any regulations or notices | $67.50 per approval<br>plus assessment charge on hourly basis after the first 90 minutes as specified in [Part 2](#DLM437413) |
 | \*Fee or charge exclusive of any applicable costs payable under [Parts 3](#DLM437415), [4](#DLM437416), and [5](#DLM437417) |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 item 1: replaced, on 1 November 2021, by [regulation 4(1)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548940) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
+- Schedule 1 Part 1 item 1A: inserted, on 1 November 2021, by [regulation 4(1)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548940) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
+- Schedule 1 Part 1 item 2: replaced, on 1 November 2021, by [regulation 4(1)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548940) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
+- Schedule 1 Part 1 item 2A: inserted, on 1 November 2021, by [regulation 4(1)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548940) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
+- Schedule 1 Part 1 item 3: replaced, on 1 November 2021, by [regulation 4(1)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548940) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
+- Schedule 1 Part 1 item 3A: inserted, on 1 November 2021, by [regulation 4(1)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548940) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
+- Schedule 1 Part 1 item 13: replaced, on 1 November 2021, by [regulation 4(2)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548940) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
+- Schedule 1 Part 1 item 14: replaced, on 1 November 2021, by [regulation 4(2)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548940) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
+- Schedule 1 Part 1 item 16: replaced, on 1 November 2021, by [regulation 4(3)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548940) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
+- Schedule 1 Part 1 item 44: replaced, on 1 November 2021, by [regulation 4(4)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548940) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
+- Schedule 1 Part 1 item 45: replaced, on 1 November 2021, by [regulation 4(4)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548940) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
+
+</details>
 
 <a id="DLM437413"></a>
 
@@ -318,7 +338,7 @@ The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) a
 
 </details>
 
-Where [Part 1](#DLM437411) specifies an assessment charge on an hourly basis, that charge is to be determined as follows for each hour (or final part-hour) beyond the first 15 minutes, the first 30 minutes, the first hour, the first 2 hours and 30 minutes, or the first 3 hours, as the case may be, spent on assessing the matter concerned:
+Where [Part 1](#DLM437411) specifies an assessment charge on an hourly basis, that charge is to be determined as follows for each hour (or final part-hour) that is spent on assessing the matter concerned beyond the first period of time specified for that matter in Part 1:
 
 | **Category** |  | **Fee ($)** |
 | --- | --- | --- |
@@ -330,6 +350,12 @@ Where [Part 1](#DLM437411) specifies an assessment charge on an hourly basis, th
 | (f) | For each 15-minute block in final part-hour spent under paragraph (e) | 33.75 |
 | (g) | For each hour (excluding final part-hour) spent by a person who is not employed by the Ministry | 135 |
 | (h) | For each 15-minute block in final part-hour spent under paragraph (g) | 33.75 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: amended, on 1 November 2021, by [regulation 4(5)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548940) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
+
+</details>
 
 <a id="DLM437415"></a>
 
@@ -550,10 +576,10 @@ In this Part,—
 | Equine animals (per animal) | 41.22 |
 | Equine semen (per straw) | 3.09 |
 | Livestock (only bovine, caprine, cervine, ovine, and porcine) (per animal) | 10.83, with a maximum charge of $54,150 per consignment |
-| Bovine semen (per straw) | 0.06, with a maximum charge of $2,400 per consignment |
-| Caprine and ovine semen (per straw) | 0.06, with a maximum charge of $2,400 per consignment |
-| Cervine semen (per straw) | 0.06, with a maximum charge of $2,400 per consignment |
-| Embryos and ova (only bovine, caprine, cervine, and ovine) (per embryo or ovum) | 0.06 |
+| Bovine semen (per straw) | 0.08, with a maximum charge of $3,200 per consignment |
+| Caprine and ovine semen (per straw) | 7.87, with a maximum charge of $314,800 per consignment |
+| Cervine semen (per straw) | 7.90, with a maximum charge of $316,000 per consignment |
+| Embryos and ova (only bovine, caprine, cervine, and ovine) (per embryo or ovum) | 22.64, with a maximum charge of $905,600 per consignment |
 | Porcine semen (per straw) | 0.17, with a maximum charge of $6,800 per consignment |
 | Day-old chicks and hatching eggs (only poultry and ducklings) (per chick or egg) | 0.02, with a maximum charge of $600 per consignment |
 | Bumble bees | 0.32 |
@@ -586,6 +612,12 @@ In this Part,—
 | - (b) where an employee is entitled, by his or her contract of employment, to double time rates | 318.04 per hour or part of an hour |
 | - (c) where an employee works on a public holiday within the meaning of the [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md#DLM236386) | 845.13 per day or part of a day, plus |
 |  | 211.28 for each hour or part of an hour worked |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 8: amended, on 1 November 2021, by [regulation 4(6)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548940) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
+
+</details>
 
 <a id="DLM437461"></a>
 
@@ -669,7 +701,7 @@ In this schedule, **dual operator butcher**, **homekill**, and **recreational ca
 |  | Pigs |  | $0.311 per head |  | $0.067 per head |  |  |
 |  | Cattle |  | $1.047 per head |  | $0.188 per head |  |  |
 |  | Deer and other large species (horses, ostriches, and emus) |  | $0.872 per head |  | $0.188 per head |  |  |
-|  | Poultry |  | $0.004430 per bird |  | $0.004430 per bird |  |  |
+|  | Poultry |  | $0.00507 per bird |  | $0.00507 per bird |  |  |
 |  | Other species (other than fish) |  | $0.27 per head |  | $0.27 per head |  |  |
 |  |  |  |  |  |  |  |  |
 | 2 | *Annual levies for fish* |  |  |  |  |  |  |
@@ -711,6 +743,8 @@ In this schedule, **dual operator butcher**, **homekill**, and **recreational ca
 <details><summary>Amendment history</summary>
 
 - Schedule 2 item 1: replaced, on 1 July 2018, by [regulation 6(1)](../2018/92-animal-products-fees-charges-and-levies-amendment-regulations-2018.md#LMS45320) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2018 (LI 2018/92).
+- Schedule 2 item 1: amended, on 1 November 2021, by [regulation 5(a)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548941) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
+- Schedule 2 item 1: amended, on 1 November 2021, by [regulation 5(b)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548941) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
 - Schedule 2 item 2: amended, on 1 July 2018, by [regulation 6(2)(a)](../2018/92-animal-products-fees-charges-and-levies-amendment-regulations-2018.md#LMS45320) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2018 (LI 2018/92).
 - Schedule 2 item 2: amended, on 1 July 2018, by [regulation 6(2)(b)](../2018/92-animal-products-fees-charges-and-levies-amendment-regulations-2018.md#LMS45320) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2018 (LI 2018/92).
 - Schedule 2 item 5(f): amended, on 1 July 2019, by [regulation 6(3)](../2019/123-animal-products-fees-charges-and-levies-amendment-regulations-2019.md#LMS202519) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/123).
@@ -741,6 +775,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548929) (LI 2021/285)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 15](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS506283)
 
