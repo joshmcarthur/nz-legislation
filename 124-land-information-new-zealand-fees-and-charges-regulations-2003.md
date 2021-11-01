@@ -10,9 +10,9 @@ gazetted: "2003-05-29"
 
 # Land Information New Zealand (Fees and Charges) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/124/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/124/en/2021-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 1 November 2021
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 26th day of May 2003
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by Land Information New Zealand.
 
@@ -176,9 +176,15 @@ The Land Information New Zealand (Fees and Charges) Regulations 2002 (SR 2002/21
 | **Service** | **Charge ($)** |
 | --- | --- |
 | For the initial registration and issue of a digital certificate to an authorised user | 77 |
-| For the annual renewal of a digital certificate | 56 per annum |
+| For the annual subscription to a digital certificate | 56 per annum |
 | For the revocation and reissue of a digital certificate | 88 |
 | For the setting up of a new authorised user | 17 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 1: amended, on 1 November 2021, by [regulation 5(2)](../2021/274-land-information-new-zealand-fees-and-charges-amendment-regulations-2021.md#LMS547834) of the Land Information New Zealand (Fees and Charges) Amendment Regulations 2021 (LI 2021/274).
+
+</details>
 
 <a id="DLM191886"></a>
 
@@ -186,17 +192,11 @@ The Land Information New Zealand (Fees and Charges) Regulations 2002 (SR 2002/21
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2: substituted, on 1 July 2011, by [regulation 4(1)](../2011/185-land-information-new-zealand-fees-and-charges-amendment-regulations-2011.md#DLM3721111) of the Land Information New Zealand (Fees and Charges) Amendment Regulations 2011 (SR 2011/185).
+- Schedule Part 2: revoked, on 1 November 2021, by [regulation 5(1)](../2021/274-land-information-new-zealand-fees-and-charges-amendment-regulations-2021.md#LMS547834) of the Land Information New Zealand (Fees and Charges) Amendment Regulations 2021 (LI 2021/274).
 
 </details>
 
-| **Item issued** | **Charge ($)** |
-| --- | --- |
-| Dealing licence | 613 |
-| Dealing plus licence | 1,022 |
-| Search licence | 511 |
-| Search plus licence | 1,022 |
-| Survey licence | 1,226 |
+*\[Revoked\]*
 
 <a id="DLM191888"></a>
 
@@ -371,25 +371,29 @@ The Land Information New Zealand (Fees and Charges) Regulations 2002 (SR 2002/21
 
 Martin Bell,<br>Acting for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 29 May 2003.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Land Information New Zealand (Fees and Charges) Regulations 2003 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Land Information New Zealand (Fees and Charges) Regulations 2003 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Land Information New Zealand (Fees and Charges) Amendment Regulations 2021 (LI 2021/274): [regulations 5(1), (2)](../2021/274-land-information-new-zealand-fees-and-charges-amendment-regulations-2021.md#LMS547834)
 
 [Land Information New Zealand (Fees and Charges) Amendment Regulations 2018](../2018/194-land-information-new-zealand-fees-and-charges-amendment-regulations-2018.md#LMS89163) (LI 2018/194)
 
