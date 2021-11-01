@@ -10,9 +10,9 @@ gazetted: "2006-11-30"
 
 # KiwiSaver Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2021-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2021-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2021
+**Version as at:** 1 November 2021
 
 Anand Satyanand, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 27th day of November 2006
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -601,6 +601,39 @@ The terms and conditions of the mortgage diversion facility referred to in these
 
 </details>
 
+### Significant breach of instrument of appointment (providers of default KiwiSaver schemes)
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 November 2021, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/283-kiwisaver-reallocation-and-transfer-of-default-members-regulations-2021.md) of the KiwiSaver (Reallocation and Transfer of Default Members) Regulations 2021 (LI 2021/283).
+
+</details>
+
+<a id="LMS593078"></a>
+
+#### 29A Matters that may be treated by Minister as significant breach of instrument of appointment for purposes of section 137(2) of Act
+
+(1) Subclause (2) applies if—
+
+- (a) the Minister is satisfied that—
+  - (i) the terms and conditions of an instrument of appointment with a provider of a default KiwiSaver scheme require the provider to comply with a direction that a Minister, or the Commissioner, has given to the provider; and
+  - (ii) the provider has not complied with the direction (wholly or in part); and
+  - (iii) the non-compliance risks impeding or unreasonably delaying a reallocation or transfer that is, or will be, required by regulations made under [section 230](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379481) of the Act; or
+- (b) the Minister is satisfied that—
+  - (i) the terms and conditions of an instrument of appointment with a provider require the provider to comply with regulations made under [section 230(1)(ba), (c), or (d)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379481) of the Act; and
+  - (ii) the provider has not complied with those regulations (wholly or in part); and
+  - (iii) the non-compliance risks impeding or unreasonably delaying a reallocation or transfer that is, or will be, required by those regulations.
+
+(2) For the purposes of [section 137(2)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379155) of the Act, the Minister may treat the non-compliance by the provider as a significant breach of the provider’s instrument of appointment.
+
+(3) In this regulation, **instrument of appointment** means an instrument of appointment under [section 132](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379149) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29A: inserted, on 1 November 2021, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/283-kiwisaver-reallocation-and-transfer-of-default-members-regulations-2021.md) of the KiwiSaver (Reallocation and Transfer of Default Members) Regulations 2021 (LI 2021/283).
+
+</details>
+
 ### Qualifying person for withdrawal for purpose of purchase of first home
 
 <details><summary>Amendment history</summary>
@@ -709,6 +742,30 @@ For the purposes of [regulation 30](#DLM1141414), a notice complies with this re
 (1) This clause applies to an application to make a withdrawal under [clause 8(3)(c) or (3B)(c)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379497) of the KiwiSaver scheme rules (set out in Schedule 1 of the Act) if that application is made before 1 July 2016.
 
 (2) [Regulation 31(c)](#DLM1141415), as in force immediately before 1 July 2016, continues to apply for the purposes of the application.
+
+<a id="LMS593080"></a>
+
+## Part 2 Provision relating to KiwiSaver (Reallocation and Transfer of Default Members) Regulations 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 1 November 2021, by [regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/283-kiwisaver-reallocation-and-transfer-of-default-members-regulations-2021.md) of the KiwiSaver (Reallocation and Transfer of Default Members) Regulations 2021 (LI 2021/283).
+
+</details>
+
+<a id="LMS593092"></a>
+
+#### 2 Transitional provision concerning form of annual return for old default schemes for 12-month period ending 31 March 2022
+
+(1) For a KiwiSaver scheme that is an old default scheme (within the meaning of [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/283-kiwisaver-reallocation-and-transfer-of-default-members-regulations-2021.md) of the KiwiSaver (Reallocation and Transfer of Default Members) Regulations 2021), the annual return that relates to the 12-month period ending on 31 March 2022 must be in [form 2](#DLM418846) of Schedule 1.
+
+(2) Subclause (1) applies despite [regulation 9(1)](#DLM418800).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 1 November 2021, by [regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/283-kiwisaver-reallocation-and-transfer-of-default-members-regulations-2021.md) of the KiwiSaver (Reallocation and Transfer of Default Members) Regulations 2021 (LI 2021/283).
+
+</details>
 
 <a id="DLM4376402"></a>
 
@@ -1228,21 +1285,25 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 30 November 2006.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Regulations 2006 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the KiwiSaver Regulations 2006 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+KiwiSaver (Reallocation and Transfer of Default Members) Regulations 2021 (LI 2021/283): [regulations 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/283-kiwisaver-reallocation-and-transfer-of-default-members-regulations-2021.md), [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/283-kiwisaver-reallocation-and-transfer-of-default-members-regulations-2021.md)
 
 [KiwiSaver (Life-shortening Congenital Conditions) Amendment Regulations 2021](../2021/25-kiwisaver-life-shortening-congenital-conditions-amendment-regulations-2021.md#LMS449981) (LI 2021/25)
 
