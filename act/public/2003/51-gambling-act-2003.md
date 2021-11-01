@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2021-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 November 2021
 
 **Assent:** 18 September 2003
 
@@ -617,24 +617,6 @@ The purpose of this Act is to—
 
 #### 4A Modification of definition of remote interactive gambling during specified period due to effects of COVID-19
 
-(1) The purpose of this section is to enable certain class 3 gambling operators to undertake remote interactive gambling for a specified period due to the effects of COVID-19 on their ability to fund-raise.
-
-(2) This section applies during the period—
-
-- (a) beginning on the day on which this section comes into force; and
-- (b) ending on the close of 31 October 2021.
-
-(3) While this section applies, paragraph (b) of the definition of **remote interactive gambling** in [section 4(1)](#DLM207804) must be read as if the following subparagraph were inserted after subparagraph (iv):
-
-- (“(v) class 3 gambling in the form of a raffle conducted by Countdown Kids Charitable Trust, the National Heart Foundation of New Zealand, or Royal New Zealand Coastguard Incorporated (a **specified operator**), but only where all or any of the following apply:
-  - (A) the specified operator offers tickets, or a person makes a request for a ticket, in the raffle by email or telephone:
-  - (B) payment for a ticket is made via a communication device:
-  - (C) a ticket is issued electronically.”
-
-(4) This section is repealed on the close of 31 October 2021.
-
-(5) The repeal of this section does not otherwise affect the previous operation of the definition of remote interactive gambling (as amended by this section) or anything done under it.
-
 2021-11-01
 
 [Gambling Act 2003](#DLM207496)
@@ -643,9 +625,11 @@ Section 4A is repealed on the close of 31 October 2021.
 
 <details><summary>Amendment history</summary>
 
-- Section 4A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 4A: repealed, on the close of 31 October 2021, by section 4A(4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM208224"></a>
 
@@ -10913,8 +10897,6 @@ Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS2
 
 Racing Industry Act 2020 (2020 No 28): [section 129](../2020/28-racing-industry-act-2020.md#LMS292230)
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
 Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Gambling (Problem Gambling Levy) Regulations 2019 (LI 2019/134): [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md)
@@ -10972,5 +10954,7 @@ Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-
 Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
 
 [Gambling Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235757) (SR 2003/384)
+
+Gambling Act 2003 (2003 No 51): [section 4A(4)](#LMS350811)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
