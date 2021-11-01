@@ -9,9 +9,9 @@ assent: "2021-05-24"
 
 # Taxation (Budget 2021 and Remedial Measures) Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/19/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/19/en/2021-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 November 2021
 
 **Assent:** 24 May 2021
 
@@ -57,6 +57,7 @@ This Act is the Taxation (Budget 2021 and Remedial Measures) Act 2021.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(4): sections 8(2) and (4) and 9(2) brought into force, on 1 November 2021, by [clause 2](../../../secondary-legislation/pco-drafted/2021/302-taxation-budget-2021-and-remedial-measures-act-commencement-order-2021.md#LMS553973) of the Taxation (Budget 2021 and Remedial Measures) Act Commencement Order 2021 (LI 2021/302).
 - Section 2(5): inserted, on 28 October 2021, by [regulation 13](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS507297) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
 
 </details>
@@ -223,5 +224,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Taxation (Budget 2021 and Remedial Measures) Act Commencement Order 2021](../../../secondary-legislation/pco-drafted/2021/302-taxation-budget-2021-and-remedial-measures-act-commencement-order-2021.md#LMS553969) (LI 2021/302)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [Part 3](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS507298)
