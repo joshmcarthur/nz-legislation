@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2021-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 3 November 2021
 
 **Assent:** 29 August 2006
 
@@ -2386,6 +2386,31 @@ The coroner on whom an order is served in accordance with [section 100](#DLM3778
 
 1988 No 111 [s 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
 
+### Remote participation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 November 2021, by Schedule 6 [clause 2](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558242) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+
+</details>
+
+<a id="LMS590615"></a>
+
+#### 102A Use of audio-visual links
+
+(1) A coroner may, if satisfied that it is in the interests of justice to do so, permit remote participation through the use of audio or audio-visual links.
+
+(2) If a coroner permits remote participation in respect of a matter, the [Courts (Remote Participation) Act 2010](../2010/94-courts-remote-participation-act-2010.md#DLM2600700) applies as if—
+
+- (a) the matter were a civil proceeding before a court; and
+- (b) the coroner were a judge of that court.
+
+<details><summary>Amendment history</summary>
+
+- Section 102A: inserted, on 3 November 2021, by Schedule 6 [clause 2](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558242) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+
+</details>
+
 <a id="DLM377848"></a>
 
 ## Part 4 Appointments, administration, powers, offences and penalties, and technical provisions
@@ -3844,6 +3869,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 6 [Part 1](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558243)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
