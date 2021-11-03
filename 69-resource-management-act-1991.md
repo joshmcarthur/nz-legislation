@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2021-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 3 November 2021
 
 **Assent:** 22 July 1991
 
@@ -4988,6 +4988,8 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 
 (2) If a change to a national planning standard has not more than a minor effect or corrects errors or makes similar technical alterations, the Minister may make the change without following the process set out in [sections 58D](#DLM7235899) and [58E](#DLM7236200).
 
+(2A) The Minister may change the period for compliance specified in standards 17.2.a and 17.8.a of the National Planning Standards 2019 from 3 years to 5 years without following the process set out in [sections 58D](#DLM7235899) and [58E](#DLM7236200), other than to give notice of the change in the *Gazette* and on the Internet site referred to in [section 58F(2)](#DLM7236201).
+
 (3) The Minister may revoke a national planning standard in whole or in part, but must first give the public and iwi authorities notice, with adequate time and opportunity to comment on the proposed revocation.
 
 (4) The revocation of the whole or part of a national planning standard does not have the effect of revoking any provision of a plan included at the direction of, or in reliance on, a revoked provision of the national planning standard.
@@ -5023,6 +5025,7 @@ The purpose of a New Zealand coastal policy statement is to state objectives and
 
 - Section 58H: inserted, on 19 April 2017, by [section 50](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669205) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 58H(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 58H(2A): inserted, on 3 November 2021, by Schedule 3 [clause 9](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558119) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 - Section 58H(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 58H(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
@@ -6406,6 +6409,39 @@ A local authority may make a rule specifying the activities for which the consen
 - Section 79(3)(b): amended, on 19 April 2017, by [section 63(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7209101) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 79(6): amended, on 19 April 2017, by [section 63(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7209101) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 79(7)(b): amended, on 19 April 2017, by [section 63(4)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7209101) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="LMS594563"></a>
+
+#### 79AA Application of temporary provisions in respect of section 79
+
+(1) The temporary provisions set out in subsections (2) and (3) apply instead of [section 79(1)](#DLM233814) during the period—
+
+- (a) beginning on the commencement date; and
+- (b) ending with the close of 30 September 2024.
+
+(2) A local authority may commence a review of a provision of any of the following documents it has:
+
+- (a) a regional policy statement:
+- (b) a regional plan:
+- (c) a district plan.
+
+(3) However, any review of a provision that would have taken place under [section 79(1)](#DLM233814) (as it read immediately before the commencement date) if it had not been temporarily suspended must be commenced no later than the close of 30 September 2024.
+
+(4) In this section, **commencement date** means the date on which [Schedule 3](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558124) of the COVID-19 Response (Management Measures) Legislation Act 2021 comes into force.
+
+(5) This section is repealed on 1 October 2024.
+
+2024-10-01
+
+[Resource Management Act 1991](#DLM230264)
+
+Section 79AA repealed
+
+<details><summary>Amendment history</summary>
+
+- Section 79AA: inserted, on 3 November 2021, by Schedule 3 [clause 10](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558122) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
@@ -31530,6 +31566,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 3 [Part 3](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558123)
 
 Ngāti Hinerangi Claims Settlement Act 2021 (2021 No 11): [section 47](../2021/11-ngati-hinerangi-claims-settlement-act-2021.md#LMS252297)
 
