@@ -10,7 +10,9 @@ gazetted: "2021-09-16"
 
 # Legislation (Publication) Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/246/en/2021-09-13B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/246/en/2021-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 November 2021
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 13th day of September 2021
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Parliamentary Counsel Office.
 
 These regulations are made under [section 147](../../../act/public/2019/58-legislation-act-2019.md#DLM7298481) of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104)—
 
@@ -223,7 +231,18 @@ The provisions listed in this table are empowering provisions to which [section 
 
 ## Part 2 Customised publication requirements for secondary legislation
 
-There are no customised publication requirements in these regulations as made.
+| **Empowering legislation** |  | **Empowering provisions** | **Customised publication requirement** |
+| --- | --- | --- | --- |
+| [Epidemic Preparedness Act 2006](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404458) |  | [s 24A](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#LMS595086) | If a modification made under this section is to be, or is, in force,— |
+| (a) | all information necessary or desirable to enable a user to access, using the legislation website (https://www.legislation.govt.nz), that modification must be forwarded, without delay, to the PCO; and |  |  |
+| (b) | the PCO must indicate that fact in a suitable place on the legislation website. |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 2: amended, on 3 November 2021, by Schedule 6 [clause 12(1)](../../../act/public/2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS565289) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Schedule 3 Part 2: amended, on 3 November 2021, by Schedule 6 [clause 12(2)](../../../act/public/2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS565289) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+
+</details>
 
 <a id="LMS470264"></a>
 
@@ -257,41 +276,26 @@ There are no provisions listed in Part 2 in these regulations as made.
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS470242"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations are made under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) (the **Act**) and come into force on 28 October 2021.
-
-### Applicable publication requirements
-
-[Section 74](../../../act/public/2019/58-legislation-act-2019.md#LMS260122) of the Act requires the maker of certain secondary legislation to publish, notify, and make it available in accordance with the requirements applying under regulations made under the Act. These regulations set out those requirements.
-
-These requirements apply to secondary legislation that—
-
-- is not published by the PCO; and
-- is made under an empowering provision that—
-  - is enacted on or after 28 October 2021; or
-  - is listed in *[Schedule 2](#LMS470258)*. These are provisions whose administering agency has requested that the publication requirements in these regulations apply instead of the publication requirements that otherwise apply under [section 74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122) of the Act (*see [Schedule 2](#LMS470258)*).
-
-The minimum requirements for this secondary legislation are that it be notified in the *Gazette* and published on the maker’s website. The regulations also allow for customised publication requirements to be imposed for particular empowering provisions (*see [Schedule 3](#LMS470254)*).
-
-### When publication is not required
-
-In rare cases, it is appropriate for secondary legislation not to be published because it contains sensitive information, such as information affecting matters of national security. *[Regulation 9](#LMS470262)* and *[Schedule 4](#LMS470264)* provide for this possibility. In some cases, the disapplication of the publication requirements will apply to all secondary legislation made under an empowering provision. In other cases, the disapplication will apply only if, or to the extent that, specified criteria are met.
-
-There are currently no empowering provisions listed in *[Schedule 4](#LMS470264)*. However, the mechanism for this to be done is included now so that it is already in place if circumstances arise in the future when it is appropriate to allow certain secondary legislation not to be published. It is anticipated that if a Bill includes a new empowering provision for secondary legislation and it would be appropriate to not require it to be published, the Bill will also include an amendment to these regulations to add the provision to *[Schedule 4](#LMS470264)*. This will ensure that the proposal to not require publication is subject to Parliamentary scrutiny as part of the Bill.
-
-### Other matters
-
-The Act requires the PCO to notify in the *Gazette* the secondary legislation that it publishes. *[Regulation 10](#LMS471972)* requires the PCO to include in the notice the same information that makers are required to include when they notify their secondary legislation.
-
-[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Act provides for the PCO to publish official versions of legislation in electronic and printed form. For a document to be recognised as an official version of legislation, it must comply with the requirements set by regulations. *[Regulation 11](#LMS471758)* continues the requirements that applied under the equivalent provision of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), so the regulations made under the 2012 Act are revoked.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 16 September 2021.
 
-These regulations are administered by the Parliamentary Counsel Office.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Legislation (Publication) Regulations 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 6 [clause 12](../../../act/public/2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS565289)
