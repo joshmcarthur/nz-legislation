@@ -9,9 +9,9 @@ assent: "2006-12-18"
 
 # Epidemic Preparedness Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/85-epidemic-preparedness-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/85/en/2021-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/85-epidemic-preparedness-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/85/en/2021-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 October 2021
+**Version as at:** 3 November 2021
 
 **Assent:** 18 December 2006
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Health.
+This Act is administered by the Ministry of Health and the Ministry of Justice.
 
 <a id="DLM404462"></a>
 
@@ -62,6 +62,8 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **epidemic notice** means a notice under [section 5(1)](#DLM404483)
 
+**High Court Rules** has the same meaning as in [section 4(1)](../2016/48-senior-courts-act-2016.md#DLM5759270) of the Senior Courts Act 2016
+
 **immediate modification order** means a modification order made under [section 14(1)](#DLM404494) or [15(1)](#DLM404495)
 
 **modification order** means an order made under [section 11(1)](#DLM404490), [12(1)](#DLM404491), [14(1)](#DLM404494), or [15(1)](#DLM404495)
@@ -70,7 +72,12 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **person** includes the Crown
 
-**prospective modification order** means a modification order made under [section 11(1)](#DLM404490) or [12(1)](#DLM404491).
+**prospective modification order** means a modification order made under [section 11(1)](#DLM404490) or [12(1)](#DLM404491)
+
+**rules of court**, in relation to a court,—
+
+- (a) means rules (for example, the High Court Rules), or any secondary legislation (for example, regulations), regulating the practice and procedure of the court:
+- (b) for the purposes of [section 24](#DLM404606), includes any applicable modifications made, and in force, under [section 24A](#LMS595086).
 
 (2) For the purposes of this Act,—
 
@@ -79,6 +86,8 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1) **High Court Rules**: inserted, on 3 November 2021, by Schedule 6 [clause 8](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS565145) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 4(1) **rules of court**: inserted, on 3 November 2021, by Schedule 6 [clause 8](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS565145) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 - Section 4(2)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -611,7 +620,7 @@ An immediate modification order cannot be disallowed under [Part 5](../2019/58-l
 
 <a id="DLM404606"></a>
 
-#### 24 Judges may modify rules of court during epidemic
+#### 24 Judges may modify rules of court during epidemic: Judge modifications in particular cases
 
 (1) While an epidemic notice is in force, a Judge to whom subsection (2) applies (whether permanently appointed or temporary) may in any particular case modify any rule of court, and to any extent, that he or she thinks necessary in the interests of justice to take account of the effects of the quarantinable disease stated in the notice.
 
@@ -619,9 +628,11 @@ An immediate modification order cannot be disallowed under [Part 5](../2019/58-l
 
 - (a) a Judge of the High Court (whether acting as a Judge of the High Court or a Judge of the Court of Appeal or the Supreme Court):
 - (b) an Associate Judge of the High Court:
-- (ba) a District Court Judge:
+- (ba) *\[Repealed\]*
 - (c) a Judge of the Employment Court:
-- (d) a Judge of the Maori Land Court.
+- (d) a District Court Judge (including a District Court Judge exercising jurisdiction of a Family Court Judge or Youth Court Judge):
+- (e) a Judge of the Environment Court:
+- (f) a Judge of the Māori Land Court.
 
 (3) A modification—
 
@@ -632,7 +643,64 @@ An immediate modification order cannot be disallowed under [Part 5](../2019/58-l
 
 <details><summary>Amendment history</summary>
 
-- Section 24(2)(ba): inserted, on 26 March 2020, by [section 6](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327153) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Section 24 heading: amended, on 3 November 2021, by Schedule 6 [clause 9(1)](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558252) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 24(2)(ba): repealed, on 3 November 2021, by Schedule 6 [clause 9(2)](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558252) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 24(2)(c): replaced, on 3 November 2021, by Schedule 6 [clause 9(2)](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558252) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 24(2)(d): replaced, on 3 November 2021, by Schedule 6 [clause 9(2)](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558252) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 24(2)(e): inserted, on 3 November 2021, by Schedule 6 [clause 9(2)](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558252) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 24(2)(f): inserted, on 3 November 2021, by Schedule 6 [clause 9(2)](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558252) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+
+</details>
+
+<a id="LMS595086"></a>
+
+#### 24A Judges may modify rules of court during epidemic: Head of Bench modifications in categories of proceedings
+
+(1) While an epidemic notice is in force, a Head of Bench (whether permanently appointed or temporary) may, for any category of proceedings in or before that Judge’s court, modify any rule of court, and to any extent, that he or she thinks necessary in the interests of justice to take account of the effects of the quarantinable disease stated in the notice.
+
+(2) A modification made under this section—
+
+- (a) may be absolute or subject to conditions; and
+- (b) may be made by stating alternative means of complying with a requirement or restriction imposed by the rules.
+
+(3) Subsection (2) does not limit subsection (1).
+
+(4) A modification made under this section—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) if it relates to the High Court Rules, is not to be drafted by the PCO under [section 67(d)(ii)](../2019/58-legislation-act-2019.md#DLM7298346) of that Act.
+
+(5) In this section,—
+
+**District Court**—
+
+- (a) includes the division of that court known as the Family Court; and
+- (b) includes the division of that court known as the Youth Court; but
+- (c) excludes the division of that court known as the Disputes Tribunal
+
+**Head of Bench** means,—
+
+- (a) in relation to the Supreme Court, the Chief Justice:
+- (b) in relation to the Court of Appeal, the President of the Court of Appeal:
+- (c) in relation to the High Court, the Chief High Court Judge:
+- (d) in relation to the Employment Court, the Chief Judge of the Employment Court:
+- (e) in relation to the District Court, the Chief District Court Judge:
+- (f) in relation to the Environment Court, the Chief Environment Court Judge:
+- (g) in relation to the Māori Land Court, the Chief Judge of the Māori Land Court.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 24A: inserted, on 3 November 2021, by Schedule 6 [clause 10](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS565033) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
@@ -743,13 +811,13 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 6 [Part 3](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558253)
+
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulations 72](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508197), [73](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504815)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
-COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9): [Part 2](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327154)
 
 Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
