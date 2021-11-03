@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2021-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 3 November 2021
 
 **Assent:** 17 December 1986
 
@@ -8019,13 +8019,23 @@ Residential Tenancies Act 1978–1981 s 95 (SA)
 
 <a id="LMS328944"></a>
 
-#### 145 Provisions relating to outbreak of COVID-19
+#### 145 Provisions relating to COVID-19
 
-The provisions of [Schedule 5](#LMS328971) have effect according to their terms.
+(1) The provisions of [Schedule 5](#LMS328971) have effect according to their terms.
+
+(2) This section and [Schedule 5](#LMS328971) are repealed on the repeal of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md).
+
+2022-07-01
+
+[Residential Tenancies Act 1986](#DLM94277)
+
+See section 145(2) — section 145 and Schedule 5 repealed on repeal of COVID-19 Public Health Response Act 2020 (on 8 December 2021 Parliament agreed to motion that relevant period under section 3(2)(b) of that Act is the period ending on 30 June 2022. (so 1 July 2022 is expiry of relevant period). https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211208\_20211209\_04).
 
 <details><summary>Amendment history</summary>
 
 - Section 145: inserted, on 26 March 2020, by [section 14](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327060) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Section 145 heading: amended, on 3 November 2021, by Schedule 5 [clause 2(1)](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558190) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 145(2): inserted, on 3 November 2021, by Schedule 5 [clause 2(2)](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558190) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
@@ -8448,7 +8458,7 @@ An amendment does not apply to proceedings commenced before the Tribunal before 
 
 (1) An amendment made by [section 19](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298909) or [78](../2020/59-residential-tenancies-amendment-act-2020.md#LMS306829) of the 2020 Act does not apply to an increase of rent by notice given under [section 24](#DLM95057) of this Act if the notice is given before the commencement date for those amendments and relates to an increase with effect on or after 26 September 2020.
 
-(2) *See* [clauses 2](#LMS328952) and [11 to 13](#LMS328965) of Schedule 5.
+(2) *See* clauses 2 and 11 to 13 of Schedule 5.
 
 <details><summary>Amendment history</summary>
 
@@ -8460,7 +8470,7 @@ An amendment does not apply to proceedings commenced before the Tribunal before 
 
 #### 29 Assignment by tenant
 
-Section 43A of this Act (as inserted by [section 24](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298981) of the 2020 Act) does not apply to a tenancy granted before the commencement date.
+[Section 43A](#LMS451315) of this Act (as inserted by [section 24](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298981) of the 2020 Act) does not apply to a tenancy granted before the commencement date.
 
 <details><summary>Amendment history</summary>
 
@@ -8500,7 +8510,7 @@ The amendment made by [section 37](../2020/59-residential-tenancies-amendment-ac
 
 (1) The amendment made by [section 36](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294948) of the 2020 Act does not apply to rent arrears incurred before the commencement date.
 
-(2) Section 55A of this Act (as inserted by [section 38](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294951) of the 2020 Act) does not apply to anti-social behaviour engaged in before the commencement date.
+(2) [Section 55A](#LMS451920) of this Act (as inserted by [section 38](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294951) of the 2020 Act) does not apply to anti-social behaviour engaged in before the commencement date.
 
 <details><summary>Amendment history</summary>
 
@@ -8565,6 +8575,42 @@ The amendment made by [section 73](../2020/59-residential-tenancies-amendment-ac
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 37: inserted, on 12 August 2020, by [section 77](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294954) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
+<a id="LMS593522"></a>
+
+## Part 6 Provisions relating to COVID-19 Response (Management Measures) Legislation Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 6: inserted, on 3 November 2021, by Schedule 5 [clause 3](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558197) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+
+</details>
+
+<a id="LMS593520"></a>
+
+#### 38 Order may be prepared before enactment or commencement of COVID-19 Response (Management Measures) Legislation Act 2021
+
+Any action taken before the enactment or commencement of the [COVID-19 Response (Management Measures) Legislation Act 2021](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558081) by or on behalf of a Minister of the Crown or the Government in relation to an order under [clause 3](#LMS593569) of Schedule 5 of this Act must be treated as having been taken by that Minister or the Government under and for the purposes of the COVID-19 Response (Management Measures) Legislation Act 2021 (as if that Act were already enacted and in force).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 38: inserted, on 3 November 2021, by Schedule 5 [clause 3](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558197) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+
+</details>
+
+<a id="LMS593521"></a>
+
+#### 39 Transitional provision relating to repeal of Schedule 5
+
+(1) Any order that is made under [clause 3](#LMS593569) of Schedule 5, and that is in force when [Schedule 5](#LMS328971) is repealed, is revoked on that repeal.
+
+(2) The repeal of [Schedule 5](#LMS328971) does not affect the application of [clauses 6 to 13](#LMS593577) of Schedule 5 in relation to any tenancy affected, before the repeal, by the operation of Schedule 5 or by anything done under Schedule 5.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 39: inserted, on 3 November 2021, by Schedule 5 [clause 3](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558197) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
@@ -8884,142 +8930,197 @@ The following table sets out the fines and fees for infringement offences under 
 
 <a id="LMS328971"></a>
 
-## Schedule 5 Provisions relating to outbreak of COVID-19
+## Schedule 5 Provisions relating to COVID-19
 
-[s 145](#LMS328944)
+[s 145(1)](#LMS328944)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5: inserted, on 26 March 2020, by [section 15](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327063) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Schedule 5: replaced, on 3 November 2021, by Schedule 5 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558235) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
-<a id="LMS328951"></a>
+<a id="LMS593565"></a>
 
 #### 1 Interpretation
 
-In this schedule,—
+(1) In this schedule,—
 
-**commencement date** means the date on which this schedule comes into force
+**area** means a geographical area comprising all or part of New Zealand
 
-**initial period** means the period described in [clause 3(1)(a)](#LMS328954).
+**COVID-19 public health order** means a COVID-19 order within the meaning of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) (*see* [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act)
+
+**COVID-19 tenancies order** has the meaning given in [clause 3(1)](#LMS593569)
+
+**switching-on date**, in relation to a COVID-19 tenancies order for an area, means the date specified in the order as the date on and from which the order applies to the area.
+
+(2) In this schedule,—
+
+- (a) references to the application of a COVID-19 tenancies order **to an area** are references to the order’s application to tenancies of premises located in the area; and
+- (b) references to a **tenancy in an area** are references to a tenancy of premises located in the area; and
+- (c) references to [section 60A](#DLM3280851) are, in relation to any fixed-term tenancy granted before 11 February 2021, references to that section as in force immediately before that date.
+
+(3) In this schedule, a tenant of any premises **resides** in the premises if the tenant has not permanently vacated them.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 1: inserted, on 26 March 2020, by [section 15](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327063) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Schedule 5 clause 1: replaced, on 3 November 2021, by Schedule 5 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558235) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
-<a id="LMS328952"></a>
+<a id="LMS593566"></a>
 
 #### 2 Schedule applies despite any other provision of Act, etc
 
 This schedule applies—
 
 - (a) to a tenancy to which this Act applies; and
-- (b) despite any other provision in this Act or any other enactment, or any rule of law or agreement.
+- (b) despite any other provision in this Act, or any other enactment, or any rule of law or agreement.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 2: inserted, on 26 March 2020, by [section 15](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327063) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Schedule 5 clause 2: replaced, on 3 November 2021, by Schedule 5 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558235) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
-### Termination of tenancies
+### COVID-19 tenancies orders
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 26 March 2020, by [section 15](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327063) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Heading: replaced, on 3 November 2021, by Schedule 5 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558235) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
-<a id="LMS328954"></a>
+<a id="LMS593569"></a>
 
-#### 3 Application of clauses 4 to 8
+#### 3 Minister may make COVID-19 tenancies order for area
 
-(1) [Clauses 4 to 8](#LMS328955) apply—
+(1) The Minister may make an order for the purpose of restricting the termination of residential tenancies in an area (a **COVID-19 tenancies order**).
 
-- (a) for a period of 3 months starting on the commencement date:
-- (b) if extended by Order in Council under subclause (2), for a further period of up to 3 months starting immediately after the conclusion of the initial period.
+(2) However, the Minister may make the order only if satisfied that—
 
-(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, extend the application of [clauses 4 to 8](#LMS328955) for a period of up to 3 months after the initial period.
+- (a) a COVID-19 public health order is or will be made containing measures that, subject to any exceptions specified in the order, restrict people in the area from moving (including on a permanent or long-term basis) to a new home or other place of residence; and
+- (b) the COVID-19 tenancies order is necessary or desirable to support those measures.
 
-(3) The period may be extended under this clause only once.
+(3) A COVID-19 tenancies order must specify—
 
-(4) The Minister must not recommend the making of an order under subclause (2) unless the Minister is satisfied that it is necessary or desirable to support measures taken to contain or mitigate the outbreak of COVID-19 or its effects.
+- (a) the area to which it applies; and
+- (b) the date on and from which it applies to the area.
 
-(5) The Minister’s reasons for making the recommendation (including why the order is necessary or desirable) must be published together with the order.
+(4) A COVID-19 tenancies order may also specify a date or period after which it will no longer apply to an area.
 
-(6) An order made under this clause must be published under the [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) at least 7 days before the conclusion of the initial period.
+(5) A COVID-19 tenancies order ceases to apply to an area on the earlier of—
 
-(7) An order under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+- (a) the close of the date or period specified for the area under subclause (4) (if any); and
+- (b) the revocation of the order, or the amendment of the order so that it ceases to apply to the area.
+
+(6) A COVID-19 tenancies order may—
+
+- (a) apply to 1 or more areas; and
+- (b) specify different dates or periods for different areas.
+
+(7) Before making or amending a COVID-19 tenancies order, the Minister must consult—
+
+- (a) the Prime Minister; and
+- (b) the Minister responsible for the administration of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md).
+
+(8) The Minister must—
+
+- (a) keep every COVID-19 tenancies order under review; and
+- (b) if satisfied that the criteria in subclause (2)(a) and (b) are no longer met in relation to an area to which a COVID-19 tenancies order applies, revoke the order, or amend it so that it ceases to apply to the area, as soon as is reasonably practicable.
+
+(9) Subclause (8)(b) does not limit the Minister’s ability to revoke or amend a COVID-19 tenancies order at any time.
+
+(10) Despite subclauses (8) and (9), any revocation by the Minister of a COVID-19 tenancies order, or amendment by the Minister of a COVID-19 tenancies order so that it ceases to apply to an area, must not come into force until at least 7 days after the revocation or amendment—
+
+- (a) is published on the legislation website; and
+- (b) has its making notified in the *Gazette*.
+
+(11) An order made under this clause is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
 | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 3: inserted, on 26 March 2020, by [section 15](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327063) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
-- Schedule 5 clause 3(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Schedule 5 clause 3(7): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 5 clause 3: replaced, on 3 November 2021, by Schedule 5 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558235) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
-<a id="LMS328955"></a>
-
-#### 4 Restrictions on termination of tenancy
-
-(1) No tenancy terminates, and every fixed-term tenancy that expires continues under [section 60A(1)](#DLM3280851) as a periodic tenancy, unless—
-
-- (a) the tenancy is terminated, or the tenancy is not continued as a periodic tenancy, on the initiative of the tenant in accordance with a provision of this Act (including by a notice given, or an application made, before, on, or after the commencement date); or
-- (b) the tenancy is terminated with the written agreement of the landlord and the tenant or [section 60A(2)(a)](#DLM3280851) applies; or
-- (c) the termination is in accordance with [section 50A](#DLM3280824), [55](#DLM95518), [59A](#DLM3292150), [61](#DLM95530), [66U(1)(a) or (b)](#DLM3283925), or [66W](#DLM3283927) (but *see* subclause (3)); or
-- (d) the termination is in accordance with [clause 5](#LMS328957) (anti-social behaviour).
-
-(2) Subclause (1) applies to a fixed-term tenancy of 90 days or less as if it were a fixed-term tenancy of more than 90 days.
-
-(3) For the purposes of subclause (1)(c),—
-
-- (a) [section 55(1)(a)](#DLM95518) must be treated as if it referred to rent being at least 60 days in arrear (rather than at least 21 days in arrear):
-- (b) on an application referred to in [section 55(1)(a)](#DLM95518), the Tribunal may refuse to make an order, if—
-  - (i) satisfied that the tenant is making reasonable endeavours to pay rent; and
-  - (ii) after balancing the interests of the tenant and landlord, the Tribunal considers that an order terminating the tenancy is not justified:
-- (c) a landlord seeking to terminate a boarding house tenancy under [section 66U(1)(a) or (b)(ii)](#DLM3283925) must give at least 28 days’ notice:
-- (d) a landlord seeking to terminate a boarding house tenancy under [section 66U(1)(b)(i)](#DLM3283925) must apply to the Tribunal for an order terminating the tenancy and, for the purposes of the application, [section 55](#DLM95518) applies (as modified by paragraphs (a) and (b)) as if the boarding house tenancy were not a boarding house tenancy.
-
-(4) Subclause (3) does not apply for the purposes of [clause 9](#LMS328962) or [10](#LMS328963).
-
-(5) A landlord must not give a notice or make an application for termination of a tenancy except in accordance with a provision specified in subclause (1)(c) or in accordance with [clause 5](#LMS328957).
+### Tenancy terminations restricted while COVID-19 tenancies order applies
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 4: inserted, on 26 March 2020, by [section 15](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327063) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Heading: replaced, on 3 November 2021, by Schedule 5 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558235) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
-<a id="LMS328957"></a>
+<a id="LMS593571"></a>
+
+#### 4 Restrictions on termination of tenancy
+
+(1) While a COVID-19 tenancies order applies to an area, no tenancy in the area terminates, and every fixed-term tenancy in the area that expires continues under [section 60A(1)](#DLM3280851) as a periodic tenancy, unless—
+
+- (a) the tenancy is terminated, or the tenancy is not continued as a periodic tenancy, on the initiative of the tenant in accordance with a provision of this Act (including by a notice given, or an application made, before, on, or after the switching-on date); or
+- (b) the tenancy is terminated with the written agreement of the landlord and the tenant; or
+- (c) the tenancy is a fixed-term tenancy, and the landlord and the tenant have done any of the following in accordance with [section 60A(2)](#DLM3280851):
+  - (i) renewed, extended, or agreed to extend the existing tenancy agreement:
+  - (ii) entered into a new tenancy agreement:
+  - (iii) agreed not to continue with the tenancy; or
+- (d) the termination is in accordance with [section 50A](#DLM3280824), [53(4)](#DLM95516), [55(1)(a), (b), or (c)](#DLM95518), [59A](#DLM3292150), [61](#DLM95530), [66U(1)(a) or (b)](#DLM3283925), [66W](#DLM3283927), or [66X](#DLM3283929) (but *see* subclause (3)); or
+- (e) the termination is in accordance with [clause 5](#LMS593573) (anti-social behaviour); or
+- (f) the tenant no longer resided in the premises on the switching-on date, and the termination or discontinuation is in accordance with a provision of this Act.
+
+(2) Subclause (1) applies to a fixed-term tenancy of 90 days or less as if it were a fixed-term tenancy of more than 90 days.
+
+(3) For the purposes of subclause (1)(d),—
+
+- (a) [section 55(1)(a)](#DLM95518) must be treated as if it referred to rent being at least 60 days in arrear (rather than at least 21 days in arrear):
+- (b) on an application referred to in [section 55(1)(a)](#DLM95518), the Tribunal may refuse to make an order—
+  - (i) if satisfied that the tenant is making reasonable endeavours to pay rent; and
+  - (ii) if, after balancing the interests of the tenant and landlord, the Tribunal considers that an order terminating the tenancy is not justified:
+- (c) a landlord seeking to terminate a boarding house tenancy under [section 66U(1)(a) or (b)(ii)](#DLM3283925) must give at least 7 days’ notice:
+- (d) a landlord seeking to terminate a boarding house tenancy under [section 66U(1)(b)(i)](#DLM3283925) must apply to the Tribunal for an order terminating the tenancy and, for the purposes of the application, [section 55](#DLM95518) applies (as modified by paragraphs (a) and (b) of this subclause) as if the boarding house tenancy were not a boarding house tenancy.
+
+(4) For the purposes of this clause, a termination under [clause 7(3)](#LMS593579), [8(3)](#LMS593581), or [9(3)](#LMS593583) must be treated as being with the written agreement of the landlord and the tenant.
+
+(5) While a COVID-19 tenancies order applies to an area, a landlord must not give a notice, or make an application, for termination of a tenancy in the area unless—
+
+- (a) the notice is given, or the application is made, in accordance with a provision specified in subclause (1)(d) (as modified by subclause (3)); or
+- (b) the application is made in accordance with [clause 5](#LMS593573); or
+- (c) the tenant no longer resided in the premises on the switching-on date, and the notice is given, or the application is made, in accordance with a provision of this Act.
+
+(6) *See* [section 60AA](#LMS451926) (which has the effect that a landlord commits an unlawful act if they breach subclause (5) knowing that they are not entitled, under this Act, to give the notice or to make the application).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 4: replaced, on 3 November 2021, by Schedule 5 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558235) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+
+</details>
+
+<a id="LMS593573"></a>
 
 #### 5 Termination for anti-social behaviour
 
-(1) A landlord may apply to the Tribunal for an order terminating a tenancy on the ground of anti-social behaviour.
+(1) While a COVID-19 tenancies order applies to an area, a landlord of a tenancy in the area may apply to the Tribunal for an order terminating the tenancy on the ground of anti-social behaviour.
 
 (2) The Tribunal may make the order if satisfied that the tenant, or a person in the premises with the tenant’s permission (other than the landlord or a person acting on the landlord’s behalf or with the landlord’s authority), has engaged in anti-social behaviour in connection with the tenancy.
 
 (3) However, the Tribunal must not make the order if satisfied that—
 
-- (a) doing so would be unfair because of the circumstances in which the behaviour occurred or the impact that terminating the tenancy would have on the tenant; or
-- (b) in making the application, the landlord was motivated wholly or partly by the exercise or proposed exercise by the tenant of any right, power, authority, or remedy conferred on the tenant by the tenancy agreement or by this or any other Act or any complaint by the tenant against the landlord relating to the tenancy (unless the Tribunal is satisfied that the purported exercise or the complaint was or would be vexatious or frivolous to such an extent that the landlord was justified in making the application).
+- (a) doing so would be unfair because of the circumstances in which the behaviour occurred (for example, circumstances of family violence) or the impact that terminating the tenancy would have on the tenant; or
+- (b) in making the application, the landlord was motivated wholly or partly by the exercise or proposed exercise by the tenant of any right, power, authority, or remedy conferred on the tenant by the tenancy agreement or by this or any other Act or any complaint by the tenant against the landlord relating to the tenancy (unless the Tribunal is satisfied that the exercise or proposed exercise or the complaint was or would be vexatious or frivolous to such an extent that the landlord was justified in making the application).
 
 (4) In deciding whether to make an order under subclause (2), the Tribunal must take into account the impact that terminating the tenancy would have on the tenant.
 
-(5) For the purposes of subclause (2), if a tenant is in the premises at the time that the other person engages in the anti-social behaviour, the tenant is presumed to have permitted the person to be in the premises unless the tenant proves that they took all reasonable steps to prevent the person from entering the premises or to eject the person from the premises.
+(5) For the purposes of subclause (2), if a tenant is in the premises at the time that another person engages in anti-social behaviour, the tenant is presumed to have permitted the person to be in the premises unless the tenant proves that they took all reasonable steps to prevent the person from entering the premises or to eject the person from the premises.
 
 (6) In this clause, **anti-social behaviour** means—
 
@@ -9028,163 +9129,246 @@ This schedule applies—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 5: inserted, on 26 March 2020, by [section 15](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327063) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Schedule 5 clause 5: replaced, on 3 November 2021, by Schedule 5 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558235) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
-<a id="LMS328958"></a>
-
-#### 6 Taking steps to terminate tenancy without grounds an unlawful act
-
-(1) A landlord commits an unlawful act if they give or purport to give a notice to terminate to the tenant or apply or purport to apply to the Tribunal for an order terminating the tenancy knowing that they are not entitled, under this Act,—
-
-- (a) to give the notice; or
-- (b) to make the application.
-
-(2) The maximum amount that a person may be ordered to pay under [section 109](#DLM95936) for the unlawful act is $6,500.
+### Effect on tenancy terminations initiated before COVID-19 tenancies order began to apply
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 6: inserted, on 26 March 2020, by [section 15](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327063) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Heading: replaced, on 3 November 2021, by Schedule 5 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558235) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
-<a id="LMS328960"></a>
+<a id="LMS593577"></a>
 
-#### 7 Tenant may choose to remain in premises despite having given notice or obtained order for termination or agreed to termination
+#### 6 Tenant may choose to remain in premises despite having initiated or agreed to termination
 
-(1) Subclause (2) applies if,—
+(1) Subclause (2) applies if—
 
-- (a) before the commencement date, a tenant gave a notice to terminate a tenancy under a provision of this Act (a **termination notice**); and
-- (b) the tenancy has not yet terminated under the termination notice.
+- (a) a COVID-19 tenancies order is made for an area; and
+- (b) before the switching-on date,—
+  - (i) a tenant gave notice to terminate a tenancy in the area under a provision of this Act (a **termination notice**); or
+  - (ii) a tenant made an application for, and was granted, an order providing for the termination of a tenancy in the area (a **termination order**); or
+  - (iii) a tenant and a landlord agreed to terminate a tenancy in the area with effect on or after the switching-on date; and
+- (c) the tenancy has not yet terminated under the termination notice, termination order, or agreement.
 
-(2) The tenant may give the landlord written notice of their intention to remain in the premises, in which case the tenancy continues as if the termination notice had not been given.
+(2) The tenant may, before the COVID-19 tenancies order ceases to apply to the area, give the landlord written notice of their intention to remain in the premises, in which case—
 
-(3) Subclause (4) applies if,—
+- (a) the termination notice, termination order, or agreement to terminate the tenancy is of no effect; and
+- (b) the tenancy continues as if the termination notice had not been given, the termination order had not been made, or the agreement to terminate the tenancy had not been entered into.
 
-- (a) before the commencement date, a tenant made an application for and was granted an order providing for the termination of the tenancy; and
-- (b) the tenancy has not yet terminated under that order.
+(3) If a termination order in relation to a tenancy becomes of no effect under subclause (2), the tenant may terminate the tenancy by giving at least 14 days’ notice to the landlord within 14 days after the COVID-19 tenancies order ceases to apply to the area.
 
-(4) The tenant may give the landlord written notice of their intention to remain in the premises, in which case the order is of no effect and the tenancy continues as if the order had not been made.
+(4) Subclause (5) applies in relation to a fixed-term tenancy in an area if—
 
-(5) Subclause (6) applies if,—
+- (a) a COVID-19 tenancies order is made for the area; and
+- (b) before the switching-on date,—
+  - (i) the tenant and landlord agreed under [section 60A(2)](#DLM3280851) not to continue with the tenancy; or
+  - (ii) the tenant gave the landlord notice under [section 60A(2)](#DLM3280851) (in relation to terminating or not continuing with the tenancy); and
+- (c) the tenancy has not yet expired.
 
-- (a) before the commencement date, the tenant and the landlord agreed to terminate the tenancy with effect on or after the commencement date; and
-- (b) the tenancy has not yet terminated under that agreement.
+(5) The tenant may, before the COVID-19 tenancies order ceases to apply to the area, give the landlord written notice of their intention to remain in the premises, in which case—
 
-(6) The tenant may give the landlord written notice of their intention to remain in the premises, in which case the agreement is of no effect and the tenancy continues as if the agreement had not been entered into.
+- (a) the agreement or notice is of no effect; and
+- (b) on expiring, the fixed-term tenancy continues under [section 60A](#DLM3280851) as a periodic tenancy as if the agreement had not been entered into or the notice had not been given.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 7: inserted, on 26 March 2020, by [section 15](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327063) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Schedule 5 clause 6: replaced, on 3 November 2021, by Schedule 5 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558235) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
-<a id="LMS328961"></a>
+<a id="LMS593579"></a>
 
-#### 8 Consequences of tenant remaining in premises
+#### 7 Certain notices to terminate given by landlord suspended or of no effect
 
-(1) If, as a consequence of a notice under [clause 7(2), (4), or (6)](#LMS328960), vacant possession of a premises cannot be delivered up to an incoming or prospective tenant,—
+(1) This clause applies if—
 
-- (a) the incoming or prospective tenant has no right to occupy the premises; and
-- (b) the landlord and the incoming or prospective tenant are released from any obligations owed to each other in relation to the tenancy (except as provided in subclause (2)).
+- (a) a COVID-19 tenancies order is made for an area; and
+- (b) before the switching-on date, a landlord of a tenancy in the area gave notice to terminate the tenancy with effect on or after the switching-on date (a **termination notice**); and
+- (c) the termination notice was given in accordance with a provision of this Act other than a provision specified in [clause 4(1)(d)](#LMS593571) (as modified by clause 4(3)); and
+- (d) on the switching-on date, the tenant still resides in the premises.
 
-(2) A landlord that receives a notice under [clause 7(2), (4), or (6)](#LMS328960) must, as soon as practicable, advise any incoming or prospective tenant that the premises are no longer available.
+(2) The tenant may, by written notice given to the landlord before the termination date provided for by the termination notice, elect to terminate the tenancy on that date.
 
-<details><summary>Amendment history</summary>
+(3) If the tenant makes an election under subclause (2), the tenancy terminates on the termination date provided for by the termination notice.
 
-- Schedule 5 clause 8: inserted, on 26 March 2020, by [section 15](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327063) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+(4) If the tenant does not make an election under subclause (2) and the termination notice was given under [section 51](#DLM95514) or [53B(1)(b)(iii)](#LMS451910), the termination notice takes effect on the later of—
 
-</details>
+- (a) the termination date provided for by the termination notice; and
+- (b) 28 days after the COVID-19 tenancies order ceases to apply to the area.
 
-<a id="LMS328962"></a>
+(5) A termination notice taking effect on the date provided for by subclause (4)(b) takes effect on that date—
 
-#### 9 Certain notices to terminate given before commencement date of no effect
-
-(1) Subclause (2) applies if,—
-
-- (a) before the commencement date, a landlord gave notice to terminate a tenancy, or notice under [section 60A(2)(b)](#DLM3280851) of the landlord’s intention not to continue with the tenancy; and
-- (b) the notice was given under a provision of the Act other than a provision specified in [clause 4(1)(c)](#LMS328955); and
-- (c) on the commencement date, the tenant is still residing in the premises.
-
-(2) The notice is of no effect.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 5 clause 9: inserted, on 26 March 2020, by [section 15](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327063) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
-
-</details>
-
-<a id="LMS328963"></a>
-
-#### 10 Certain tribunal orders for termination made before commencement date suspended until clauses 4 to 8 no longer apply
-
-(1) Subclause (2) applies if,—
-
-- (a) before the commencement date, the Tribunal made an order terminating a tenancy with effect on or after the commencement date (whether or not the order also covers any other matter); and
-- (b) the order was made other than under a provision specified in [clause 4(1)(c)](#LMS328955); and
-- (c) on the commencement date, the tenant is still residing in the premises.
-
-(2) The order is suspended until the 15th day after the end of the period in which [clauses 4 to 8](#LMS328955) apply.
-
-(3) The order takes effect on that date—
-
-- (a) as if the order had provided for the termination to occur on that date; and
+- (a) as if the notice had provided for the termination to occur on that date; and
 - (b) with any other necessary modifications.
 
-(4) This clause does not limit [clause 4](#LMS328955) (for example, the parties could agree to terminate the tenancy rather than wait for the order to take effect).
+(6) If the tenant does not make an election under subclause (2) and the termination notice was given under a provision other than [section 51](#DLM95514) or [53B(1)(b)(iii)](#LMS451910), the termination notice is of no effect and the tenancy continues as if the termination notice had not been given.
+
+(7) Despite subclause (1), this clause does not apply to a termination notice to which [section 60A(2)](#DLM3280851) applies (as to which, *see* [clause 9](#LMS593583)).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 10: inserted, on 26 March 2020, by [section 15](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327063) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Schedule 5 clause 7: replaced, on 3 November 2021, by Schedule 5 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558235) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
-### Rent increases
+<a id="LMS593581"></a>
+
+#### 8 Certain tribunal orders for termination obtained by landlord suspended
+
+(1) This clause applies if—
+
+- (a) a COVID-19 tenancies order is made for an area; and
+- (b) before the switching-on date, the Tribunal made an order terminating a tenancy in the area with effect on or after the switching-on date (a **termination order**) (whether or not the termination order also covers any other matter); and
+- (c) the termination order was made on the application of the landlord in accordance with a provision of this Act other than—
+  - (i) a provision specified in [clause 4(1)(d)](#LMS593571) (as modified by clause 4(3)); and
+  - (ii) [clause 5](#LMS593573); and
+- (d) on the switching-on date, the tenant still resides in the premises.
+
+(2) The tenant may, by written notice given to the landlord before the termination date provided for by the termination order, elect to terminate the tenancy on that date.
+
+(3) If the tenant makes an election under subclause (2), the tenancy terminates on the termination date provided for by the termination order.
+
+(4) If the tenant does not make an election under subclause (2), the termination order takes effect on the later of—
+
+- (a) the termination date provided for by the termination order; and
+- (b) 14 days after the COVID-19 tenancies order ceases to apply to the area.
+
+(5) A termination order taking effect on the date provided for by subclause (4)(b) takes effect on that date—
+
+- (a) as if it had provided for the termination to occur on that date; and
+- (b) with any other necessary modifications.
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 26 March 2020, by [section 15](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327063) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Schedule 5 clause 8: replaced, on 3 November 2021, by Schedule 5 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558235) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
-<a id="LMS328965"></a>
+<a id="LMS593583"></a>
 
-#### 11 Application of clauses 12 and 13
+#### 9 Certain discontinuation notices given by landlord of no effect
 
-[Clauses 12](#LMS328966) and [13](#LMS328967) apply for a period of 6 months starting on the commencement date.
+(1) This clause applies if—
+
+- (a) a COVID-19 tenancies order is made for an area; and
+- (b) before the switching-on date, a landlord of a fixed-term tenancy in the area gave notice under [section 60A(2)](#DLM3280851) that would, if the COVID-19 tenancies order had not applied to the area, have prevented the tenancy from continuing under section 60A(1) as a periodic tenancy (a **discontinuation notice**); and
+- (c) on the switching-on date, the tenant still resides in the premises.
+
+(2) The tenant may, by written notice given to the landlord before the end of the tenancy’s term, elect not to continue with the tenancy.
+
+(3) If the tenant makes an election under subclause (2), the tenancy terminates at the end of the fixed term.
+
+(4) If the tenant does not make an election under subclause (2),—
+
+- (a) the discontinuation notice is of no effect; and
+- (b) the tenancy continues under [section 60A(1)](#DLM3280851) as a periodic tenancy, in accordance with [clause 4(1)](#LMS593571).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 11: inserted, on 26 March 2020, by [section 15](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327063) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Schedule 5 clause 9: replaced, on 3 November 2021, by Schedule 5 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558235) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
-<a id="LMS328966"></a>
+<a id="LMS593584"></a>
 
-#### 12 Rent increases
+#### 10 Landlord may terminate certain periodic tenancies that were formerly fixed-term tenancies once COVID-19 tenancies order no longer applies
 
-(1) The rent payable in respect of any tenancy may not be increased.
+(1) This clause applies if—
 
-(2) If a notice to increase rent was given in accordance with this Act before the commencement date, and the rent increase has not taken effect before the commencement date, the notice is of no effect.
+- (a) a COVID-19 tenancies order is made for an area; and
+- (b) a fixed-term tenancy in the area has continued under [section 60A(1)](#DLM3280851) as a periodic tenancy, in accordance with [clause 4(1)](#LMS593571); and
+- (c) if the COVID-19 tenancies order had not applied to the area, that continuation would not have occurred because—
+  - (i) the fixed-term tenancy was for a term of 90 days or less; or
+  - (ii) before the switching-on date, the landlord gave notice under [section 60A(2)](#DLM3280851) that would have prevented the tenancy from continuing as a periodic tenancy.
+
+(2) The landlord may terminate the tenancy by giving at least 28 days’ notice to the tenant within 28 days after the COVID-19 tenancies order ceases to apply to the area.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 12: inserted, on 26 March 2020, by [section 15](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327063) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Schedule 5 clause 10: replaced, on 3 November 2021, by Schedule 5 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558235) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
-<a id="LMS328967"></a>
+<a id="LMS593588"></a>
 
-#### 13 Increasing rent an unlawful act
+#### 11 Position if COVID-19 tenancies orders apply to area more than once
 
-(1) A landlord commits an unlawful act if they increase or purport to increase rent knowing they are not entitled under this Act to increase the rent.
+(1) [Clauses 4 to 10](#LMS593571) apply afresh if another COVID-19 tenancies order (a **subsequent order**) applies to the same area as an earlier order.
 
-(2) The maximum amount that a person may be ordered to pay under [section 109](#DLM95936) for the unlawful act is $6,500.
+(2) Nothing done under [clauses 6 to 10](#LMS593577) before the switching-on date of a subsequent order limits a tenant’s fresh rights under clauses 6 to 10 after that date (for example, a tenant’s fresh right to continue with a tenancy trumps any termination decision of the tenant made under those clauses before that date (for example, under clause 6(3), [7(2)](#LMS593579), [8(2)](#LMS593581), or [9(2)](#LMS593583))).
+
+(3) However,—
+
+- (a) a tenant may not give notice to terminate a tenancy under [clause 6(3)](#LMS593577) (a **clause 6(3) termination notice**) if—
+  - (i) the tenant was previously entitled to give a clause 6(3) termination notice but did not do so; and
+  - (ii) there was a period of at least 14 consecutive days that commenced on the first day on which the tenant first became so entitled and ended with the close of the day immediately before the switching-on date of a subsequent order:
+- (b) a landlord may not give notice to terminate a tenancy under [clause 10(2)](#LMS593584) (a **clause 10(2) termination notice**) if—
+  - (i) the landlord was previously entitled to give a clause 10(2) termination notice but did not do so; and
+  - (ii) there was a period of at least 28 consecutive days that commenced on the first day on which the landlord first became so entitled and ended with the close of the day immediately before the switching-on date of a subsequent order.
+
+(4) For the purposes of any fresh application of [clause 6](#LMS593577) as a result of a subsequent order, an election by a tenant under [clause 7(2)](#LMS593579), [8(2)](#LMS593581), or [9(2)](#LMS593583) must be treated as being an agreement to which clause 6(1)(b)(iii) applies.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 13: inserted, on 26 March 2020, by [section 15](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327063) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Schedule 5 clause 11: replaced, on 3 November 2021, by Schedule 5 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558235) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+
+</details>
+
+### Consequences of movement restrictions for new tenancies
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 3 November 2021, by Schedule 5 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558235) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+
+</details>
+
+<a id="LMS593590"></a>
+
+#### 12 Consequences of tenant remaining in premises
+
+If, as a consequence of the operation of [clauses 4 to 11](#LMS593571) or anything done under them, vacant possession of any premises cannot be provided to an incoming or prospective tenant,—
+
+- (a) the landlord must, as soon as practicable,—
+  - (i) advise the incoming or prospective tenant that the premises are no longer available; and
+  - (ii) refund the incoming or prospective tenant—
+    - (A) any amount paid to the landlord (or to any person on the landlord’s behalf) by way of rent in advance; and
+    - (B) any amount so paid by way of bond that has not been lodged with the chief executive; and
+- (b) the provisions of this Act that relate to payment of bonds lodged with the chief executive apply, with any necessary modifications, in relation to any bond that has been paid under the tenancy agreement with the incoming or prospective tenant and lodged with the chief executive; and
+- (c) the incoming or prospective tenant has no right to occupy the premises; and
+- (d) the landlord and the incoming or prospective tenant are released from any obligations owed to each other in relation to the tenancy (except as provided by this clause).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 12: replaced, on 3 November 2021, by Schedule 5 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558235) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+
+</details>
+
+<a id="LMS593591"></a>
+
+#### 13 Consequences if new tenant restricted by COVID-19 public health order from moving to premises
+
+(1) An incoming or prospective tenant who is restricted by a COVID-19 public health order from moving to the premises may terminate the tenancy by giving at least 2 days’ notice to the landlord.
+
+(2) Subclause (1) applies regardless of whether—
+
+- (a) the tenancy has commenced; or
+- (b) any other tenant under the tenancy is restricted from moving to the premises; or
+- (c) the tenant or premises are in an area to which a COVID-19 public health order applies.
+
+(3) If a tenant terminates a tenancy under this clause,—
+
+- (a) the landlord must, as soon as practicable, refund—
+  - (i) any amount paid to the landlord (or to any person on the landlord’s behalf) by way of rent in advance that is attributable to the period after the tenancy is terminated; and
+  - (ii) any amount so paid by way of bond that has not been lodged with the chief executive; and
+- (b) the provisions of this Act that relate to payment of bonds lodged with the chief executive apply, with any necessary modifications, in relation to any bond that has been paid under the tenancy agreement with the tenant and lodged with the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 13: replaced, on 3 November 2021, by Schedule 5 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558235) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
@@ -9192,51 +9376,31 @@ This schedule applies—
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 26 March 2020, by [section 15](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327063) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Heading: replaced, on 3 November 2021, by Schedule 5 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558235) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
-<a id="LMS328969"></a>
+<a id="LMS593593"></a>
 
 #### 14 Application of clause 15
 
-(1) [Clause 15(1) and (2)](#LMS328970) applies for a period of 12 months starting on the commencement date (the **12-month period**).
-
-(2) [Clause 15(3) to (6)](#LMS328970) applies for the part (if any) of the 12-month period during which [section 56B](#LMS533544) (as inserted by [section 39](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385764) of the Residential Tenancies Amendment Act 2020) is in force.
+[Clause 15](#LMS593594) applies for a period of 12 months starting with the coming into force of [Schedule 5](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558238) of the COVID-19 Response (Management Measures) Legislation Act 2021.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 14: replaced, on 12 August 2020, by [section 81(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385791) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Schedule 5 clause 14: replaced, on 3 November 2021, by Schedule 5 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558235) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
-<a id="LMS328970"></a>
+<a id="LMS593594"></a>
 
 #### 15 Tribunal proceedings
 
-(1) The Tribunal may conduct its proceedings (whether they relate to this schedule or otherwise) as it sees fit, including on the papers.
-
-(2) If the Tribunal decides to hold a hearing, it may hold the hearing in any manner that the Tribunal thinks fit (including by telephone or video conference).
-
-(3) In relation to any proceedings that relate to withdrawal from a tenancy under [section 56B](#LMS533544), subclauses (1) and (2) are subject to subclauses (4) to (6).
-
-(4) If the Tribunal decides to hold a hearing, it must order that the whole of the hearing be held in private.
-
-(5) The Tribunal must, on the application of any party to the proceedings, permit the party’s evidence to be given remotely if the necessary facilities are available.
-
-(6) If evidence is to be given remotely under subclause (5), the Tenancy Adjudicator conducting the hearing or a Registrar of the Tribunal may determine which 1 or more of the following are to be used:
-
-- (a) telephone:
-- (b) audiovisual link:
-- (c) any other remote access facility that the Tenancy Adjudicator or Registrar considers appropriate.
+The Tribunal may conduct its proceedings (whether they relate to this schedule or otherwise) as it sees fit, including on the papers.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 15: inserted, on 26 March 2020, by [section 15](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327063) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
-- Schedule 5 clause 15(3): inserted, on 12 August 2020, by [section 81(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385791) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
-- Schedule 5 clause 15(4): inserted, on 12 August 2020, by [section 81(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385791) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
-- Schedule 5 clause 15(5): inserted, on 12 August 2020, by [section 81(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385791) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
-- Schedule 5 clause 15(6): inserted, on 12 August 2020, by [section 81(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385791) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Schedule 5 clause 15: replaced, on 3 November 2021, by Schedule 5 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558235) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
@@ -9453,6 +9617,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 5 [clauses 2–4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558190)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
