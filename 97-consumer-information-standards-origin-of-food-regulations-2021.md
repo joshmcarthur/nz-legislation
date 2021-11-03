@@ -10,7 +10,9 @@ gazetted: "2021-05-12"
 
 # Consumer Information Standards (Origin of Food) Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/97-consumer-information-standards-origin-of-food-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/97-consumer-information-standards-origin-of-food-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/97-consumer-information-standards-origin-of-food-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/97/en/2021-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/97-consumer-information-standards-origin-of-food-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/97-consumer-information-standards-origin-of-food-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/97-consumer-information-standards-origin-of-food-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/97/en/2021-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 November 2021
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 10th day of May 2021
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [section 27](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96959) of the [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96438)—
 
@@ -37,7 +45,13 @@ These regulations are the Consumer Information Standards (Origin of Food) Regula
 
 #### 2 Commencement
 
-These regulations come into force on 12 November 2021.
+These regulations come into force on 12 February 2022.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2: amended, on 3 November 2021, by Schedule 4 [clause 31](../../../act/public/2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558186) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+
+</details>
 
 <a id="LMS270575"></a>
 
@@ -316,29 +330,26 @@ Despite [regulation 5](#LMS270572), any food that is frozen is not a regulated f
 
 Michael Webster, <br>Clerk of the Executive Council.
 
-<a id="LMS270580"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations come into force on 12 November 2021. They prescribe a consumer information standard that requires the disclosure of origin or other information about a regulated food item.
-
-The regulated food items cover certain simple foods and cured pork that are supplied, or offered or advertised for supply, at retail. But frozen food is excluded for the first 18 months.
-
-In general, the information about a regulated food item must be disclosed when it is supplied or offered or advertised for supply. The information generally relates to a country (but sometimes an ocean). There are some special cases that have special requirements or do not require disclosure.
-
-**Regulatory impact assessment**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact assessment on 11 September 2019 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of the regulatory impact assessment can be found at—
-
-- https://www.mbie.govt.nz/dmsdocument/7490-impact-summary-consumer-information-standard-for-country-of-origin-labelling-proactiverelease-pdf
-- http://www.treasury.govt.nz/publications/informationreleases/ria
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 12 May 2021.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Consumer Information Standards (Origin of Food) Regulations 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 4 [Part 4](../../../act/public/2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558187)
