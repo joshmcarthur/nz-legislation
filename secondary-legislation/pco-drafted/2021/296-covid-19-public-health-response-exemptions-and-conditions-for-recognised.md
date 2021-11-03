@@ -10,7 +10,15 @@ gazetted: "2021-10-01"
 
 # COVID-19 Public Health Response (Exemptions and Conditions for Recognised Seasonal Employer Flights) Notice 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/296-covid-19-public-health-response-exemptions-and-conditions-for-recognised.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/296-covid-19-public-health-response-exemptions-and-conditions-for-recognised.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/296-covid-19-public-health-response-exemptions-and-conditions-for-recognised.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/296/en/2021-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/296-covid-19-public-health-response-exemptions-and-conditions-for-recognised.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/296-covid-19-public-health-response-exemptions-and-conditions-for-recognised.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/296-covid-19-public-health-response-exemptions-and-conditions-for-recognised.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/296/en/2021-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 November 2021
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This notice is administered by the Ministry of Health.
 
 Pursuant to [clause 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of the [COVID-19 Public Health Response (Air Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md), the Minister for COVID-19 Response gives the following notice after complying with that clause.
 
@@ -108,17 +116,23 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS54
 
 ### Condition for RSE workers before boarding
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, at 11.59 pm on 3 November 2021, pursuant to [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/346-covid-19-public-health-response-exemption-from-vaccination-requirements-for-rse.md) of the COVID-19 Public Health Response (Exemption from Vaccination Requirements for RSE Workers) Notice 2021 (SL 2021/346).
+
+</details>
+
 <a id="LMS548893"></a>
 
 #### 7 RSE worker must be vaccinated unless excluded
 
-(1) An exemption under [clause 6(1)](#LMS548889) for an RSE worker is subject to the condition set out in this clause.
+<details><summary>Amendment history</summary>
 
-(2) The condition is that, before the person boards the aircraft, the Ministry of Health is notified that the person—
+- Clause 7: revoked, at 11.59 pm on 3 November 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/346-covid-19-public-health-response-exemption-from-vaccination-requirements-for-rse.md) of the COVID-19 Public Health Response (Exemption from Vaccination Requirements for RSE Workers) Notice 2021 (SL 2021/346).
 
-- (a) has received at least 1 injection of a COVID-19 vaccine approved by authorities in the person’s RSE place; or
-- (b) is under the age of 18 years; or
-- (c) has a certificate from a medical practitioner verifying their advice that, for medical reasons, the person should not receive a COVID-19 vaccine.
+</details>
+
+*\[Revoked\]*
 
 ### Conditions for RSE workers and aircrew members before boarding
 
@@ -426,72 +440,26 @@ Dated at Wellington this 1st day of October 2021.
 
 Hon Chris Hipkins,<br>Minister for COVID-19 Response.
 
-<a id="LMS548913"></a>
-
-## Explanatory note
-
-**This note is not part of the notice, but is intended to indicate its general effect.**
-
-This notice is made under the [COVID-19 Public Health Response (Air Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) (the **Air Border Order**). It comes into force at 11.59 pm on 3 October 2021 and applies immediately to RSE (or Recognised Seasonal Employer) flights departing from Vanuatu to New Zealand. It applies to RSE flights departing from Samoa or Tonga to New Zealand at or after 11.59 pm on 11 October 2021. All times are New Zealand time.
-
-An **RSE flight** is a chartered flight with conditions of carriage relating to prerequisites and conditions for RSE workers. The notice exempts a person who arrives in New Zealand on an RSE flight from the requirements for—
-
-- a confirmed allocation to enter a managed isolation or quarantine facility; and
-- isolation or quarantine in accordance with the [COVID-19 Public Health Response (Isolation and Quarantine) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md).
-
-The exemptions apply only if certain conditions are met.
-
-### Conditions of exemption for RSE worker
-
-An RSE worker on an RSE flight is exempt if—
-
-**Before boarding**
-
-- (a) the Ministry of Health is notified that they are vaccinated against COVID-19, younger than 18 years old, or have a medical certificate advising against vaccination; and
-- (b) they are not a close or casual contact from an event within 14 days before departure; and
-- (c) they make a statement confirming that they meet all applicable RSE prerequisites and the condition about close and casual contacts; and
-
-**On arrival**
-
-- (d) they meet the applicable RSE prerequisites, which relate to—
-  - not being in any other country in the specified 14-day period:
-  - not ending isolation or quarantine early in the specified 14-day period:
-  - not testing positive, or awaiting the results of a test, for COVID-19 in the specified 14-day period:
-  - not being directed to have a test for COVID-19 or to isolate:
-  - not having symptoms of COVID-19:
-  - providing information for contact tracing; and
-- (e) they wear a face covering on the aircraft and airside at the airport; and
-- (f) they give evidence and answers to officials; and
-- (g) they are not determined as being at more than a low risk of having or transmitting COVID-19 or being a close contact of such a person; and
-
-**After arrival**
-
-- (h) they are supervised and provided for by their RSE; and
-- (i) they travel directly and privately to, and self-isolate at, accommodation provided by their RSE near the RSE’s place of employment; and
-- (j) they are tested for COVID-19 on the day on which, and the fifth day after, they arrive.
-
-### Conditions of exemption for aircrew member
-
-An aircrew member on an RSE flight is exempt if—
-
-**Before boarding**
-
-- (a) they are not a close or casual contact from an event within 14 days before departure; and
-- (b) they make a statement confirming that they meet all applicable RSE prerequisites and the condition about close and casual contacts; and
-
-**On arrival**
-
-- (c) they meet the applicable RSE prerequisites, which relate to—
-  - not testing positive for COVID-19 in the specified 14-day period:
-  - not being directed to have a test for COVID-19 or to isolate:
-  - testing negative for COVID-19, but only if they took a relevant flight in the specified 14-day period:
-  - not having symptoms of COVID-19; and
-- (d) they wear a face covering on the aircraft and airside at the airport; and
-- (e) they give evidence and answers to officials; and
-- (f) they are not determined as being at more than a low risk of having or transmitting COVID-19 or being a close contact of such a person.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 1 October 2021.
 
-This notice is administered by the Ministry of Health.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the COVID-19 Public Health Response (Exemptions and Conditions for Recognised Seasonal Employer Flights) Notice 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Exemption from Vaccination Requirements for RSE Workers) Notice 2021 (SL 2021/346): [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/346-covid-19-public-health-response-exemption-from-vaccination-requirements-for-rse.md)
