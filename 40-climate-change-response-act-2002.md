@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2021-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 3 November 2021
 
 **Assent:** 18 November 2002
 
@@ -1725,13 +1725,13 @@ The purpose of this subpart and [subparts 3](#LMS282046) and [4](#LMS282050) is 
 
 (1) The Minister must set an emissions budget for each emissions budget period in accordance with this subpart.
 
-(2) From 31 December 2021, there must be 3 consecutive emissions budgets, 1 current and 2 prospective, in place at any one time.
+(2) From 31 May 2022, there must be 3 consecutive emissions budgets, 1 current and 2 prospective, in place at any one time.
 
 (3) An emissions budget must be set and notified in the *Gazette* under [section 5ZD](#LMS282035) as follows:
 
-- (a) for the emissions budget period 2022 to 2025, by 31 December 2021:
-- (b) for the emissions budget period 2026 to 2030, by 31 December 2021:
-- (c) for the emissions budget period 2031 to 2035, by 31 December 2021:
+- (a) for the emissions budget period 2022 to 2025, by 31 May 2022:
+- (b) for the emissions budget period 2026 to 2030, by 31 May 2022:
+- (c) for the emissions budget period 2031 to 2035, by 31 May 2022:
 - (d) for the emissions budget period 2036 to 2040, by 31 December 2025:
 - (e) for the emissions budget period 2041 to 2045, by 31 December 2030:
 - (f) for the emissions budget period 2046 to 2050, by 31 December 2035:
@@ -1739,9 +1739,16 @@ The purpose of this subpart and [subparts 3](#LMS282046) and [4](#LMS282050) is 
 
 (4) The Minister must ensure that the net accounting emissions do not exceed the emissions budget for the relevant emissions budget period.
 
+(5) To avoid doubt, the emissions budget for the first emissions budget period applies to that whole period, commencing on 1 January 2022, even if it is set and notified after that.
+
 <details><summary>Amendment history</summary>
 
 - Section 5X: inserted, on 14 November 2019, by [section 8](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183848) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+- Section 5X(2): amended, on 3 November 2021, by Schedule 3 [clause 2(1)](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558110) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 5X(3)(a): amended, on 3 November 2021, by Schedule 3 [clause 2(2)](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558110) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 5X(3)(b): amended, on 3 November 2021, by Schedule 3 [clause 2(2)](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558110) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 5X(3)(c): amended, on 3 November 2021, by Schedule 3 [clause 2(2)](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558110) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 5X(5): inserted, on 3 November 2021, by Schedule 3 [clause 2(3)](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558110) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
@@ -2003,7 +2010,10 @@ The purpose of this subpart and [subparts 3](#LMS282046) and [4](#LMS282050) is 
 
 #### 5ZG Requirement for emissions reduction plan
 
-(1) The Minister must prepare and make publicly available a plan setting out the policies and strategies for meeting the next emissions budget, and may include policies and strategies for meeting emissions budgets that have been notified under [section 5ZD](#LMS282035) in accordance with the dates set out in [section 5X(3)](#LMS282028).
+(1) For each emissions budget period, the Minister—
+
+- (a) must prepare and make publicly available a plan setting out the policies and strategies for meeting the relevant emissions budget; and
+- (b) may include in the plan policies and strategies for meeting any emissions budgets that have been notified under [section 5ZD](#LMS282035) for the 2 emissions budget periods after that.
 
 (2) The plan must be prepared and made publicly available by the deadlines specified in [section 5ZI](#LMS282045).
 
@@ -2017,6 +2027,7 @@ The purpose of this subpart and [subparts 3](#LMS282046) and [4](#LMS282050) is 
 <details><summary>Amendment history</summary>
 
 - Section 5ZG: inserted, on 14 November 2019, by [section 8](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183848) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+- Section 5ZG(1): replaced, on 3 November 2021, by Schedule 3 [clause 3](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558111) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 - Section 5ZG(2): replaced, on 23 June 2020, by [section 15](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325824) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
@@ -2061,7 +2072,7 @@ The purpose of this subpart and [subparts 3](#LMS282046) and [4](#LMS282050) is 
 (2A) However, for the plan for the first emissions budget period, the Minister—
 
 - (a) may prepare the plan before the relevant emissions budget has been notified under [section 5ZD](#LMS282035); and
-- (b) must do the following before the commencement of the budget period:
+- (b) must do the following at the same time as, or after, that emissions budget is notified under [section 5ZD](#LMS282035), but no later than 31 May 2022:
   - (i) publish the plan in the *Gazette*; and
   - (ii) make the plan publicly available; and
   - (iii) present a copy of the plan to the House of Representatives.
@@ -2071,6 +2082,8 @@ The purpose of this subpart and [subparts 3](#LMS282046) and [4](#LMS282050) is 
 - (a) using the same process as required for preparing the plan; or
 - (b) in the case of a minor or technical change, without repeating the process used for preparing the plan.
 
+(4) To avoid doubt, the plan for the first emissions budget period applies to that whole period, commencing on 1 January 2022, even if it is published, made available, and presented after that.
+
 (4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
@@ -2078,6 +2091,8 @@ The purpose of this subpart and [subparts 3](#LMS282046) and [4](#LMS282050) is 
 - Section 5ZI: inserted, on 14 November 2019, by [section 8](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183848) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Section 5ZI(2): replaced, on 23 June 2020, by [section 17(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325825) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 5ZI(2A): inserted, on 23 June 2020, by [section 17(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325825) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 5ZI(2A)(b): amended, on 3 November 2021, by Schedule 3 [clause 4(1)](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558112) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 5ZI(4): inserted, on 3 November 2021, by Schedule 3 [clause 4(2)](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558112) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 - Section 5ZI(4): repealed, on 23 June 2020, by [section 17(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325825) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
@@ -14737,10 +14752,12 @@ Any regulations made under this Act before the commencement of this clause may c
 
 - (a) the Minister must recommend the making of regulations under [section 30GB](#DLM4970254) to prescribe new limits or price control settings as required to comply with [section 30GC(2)](#LMS364586); and
 - (b) the Minister may recommend prescribing a new limit or price control settings for 1 or both of the 2 calendar years after the year in which the amendment is made, despite [section 30GB(5)](#DLM4970254).
+- (c) [section 30H(3)](#DLM1661795) does not apply to those regulations.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 7: inserted, on 23 June 2020, by [section 198](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325756) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Schedule 1AA clause 7(2)(c): inserted, on 3 November 2021, by Schedule 3 [clause 5](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558113) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
 </details>
 
@@ -16866,6 +16883,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 3 [Part 1](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558114)
 
 Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39): [section 55(1)](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479816)
 
