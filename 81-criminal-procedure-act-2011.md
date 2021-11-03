@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2021-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 3 November 2021
 
 **Assent:** 17 October 2011
 
@@ -115,14 +115,14 @@ The purpose of this Act is to—
 **Category 2 offences**
 
 - (h) in general terms, a category 2 offence is an offence punishable by a term of imprisonment of less than 2 years:
-- (i) a trial for a category 2 offence will be in the District Court unless an order is made transferring the proceeding to the High Court for trial (see [sections 68](#DLM3360130) and [70](#DLM3360133)):
+- (i) a trial for a category 2 offence will be in the District Court unless an order is made transferring the proceeding to the High Court for trial (see [sections 68](#DLM3360130), [68A](#LMS592370), and [70](#DLM3360133)):
 - (j) if the matter proceeds to trial, the trial will be a Judge-alone trial:
 
 **Category 3 offences**
 
 - (k) in general terms, a category 3 offence is an offence punishable by a term of imprisonment of 2 years or more (other than a category 4 offence):
 - (l) a defendant charged with a category 3 offence has a choice about whether or not to elect a trial by jury (*see* [section 50](#DLM3360100)):
-- (m) a trial for a category 3 offence will be in the District Court unless an order is made transferring the proceeding to the High Court for trial (see [sections 68](#DLM3360130) and [70](#DLM3360133)):
+- (m) a trial for a category 3 offence will be in the District Court unless an order is made transferring the proceeding to the High Court for trial (see [sections 68](#DLM3360130), [68A](#LMS592370), and [70](#DLM3360133)):
 - (n) the procedure for a category 3 offence generally depends on whether the defendant elects trial by jury:
 - (o) if the defendant does not elect trial by jury, and the matter proceeds to trial, the trial will be a Judge-alone trial:
 - (p) if the defendant elects trial by jury, and the matter proceeds to trial, the trial will be a jury trial (unless a Judge-alone trial is ordered under [section 102](#DLM3360166) or [103](#DLM3360167)):
@@ -181,7 +181,9 @@ The purpose of this Act is to—
 
 - Section 4(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4(1)(f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 4(1)(i): amended, on 3 November 2021, by Schedule 6 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS565832) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 - Section 4(1)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 4(1)(m): amended, on 3 November 2021, by Schedule 6 [clause 4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS565832) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 - Section 4(1)(m): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4(1)(y) heading: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4(1)(y): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -1413,11 +1415,52 @@ The fact that a defendant made a request for a sentence indication is not admiss
 
 (3) No party may appeal against an order under subsection (1).
 
+<a id="LMS592370"></a>
+
+#### 68A High Court Judge may reconsider orders made under section 68 in certain circumstances
+
+(1) A High Court Judge may, on the Judge’s own motion,—
+
+- (a) reconsider an order made under [section 68(1)](#DLM3360130), if there has been any relevant change in circumstances, including (but not limited to)—
+  - (i) the addition of a co-defendant to, or removal of a co-defendant from, the proceedings:
+  - (ii) an increase or a decrease in—
+    - (A) the resources available to the court:
+    - (B) the complexity of the proceedings:
+  - (iii) a jury backlog arising out of particular circumstances (for example, compliance with rules to prevent the spread of COVID-19); and
+- (b) make a new order under [section 68(1)](#DLM3360130) without seeking a recommendation from the District Court Judge under [section 67](#DLM3360129).
+
+(2) Before making a new order under [section 68(1)](#DLM3360130) after reconsideration under this section, the High Court Judge must consider the matters specified in [sections 67(4)](#DLM3360129) and 68(2)(a) and (b).
+
+(3) No party may appeal against an order made under [section 68(1)](#DLM3360130) after reconsideration under this section.
+
+(4) A reference, in legislation or an administrative document, to an order made under [section 68](#DLM3360130) or 68(1) includes, without limitation, a reference to an order of that kind made after reconsideration under this section.
+
+(5) If a conflict arises between this section and [section 135](#DLM3865755), section 135 prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 68A: inserted, on 3 November 2021, by Schedule 6 [clause 5](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558246) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+
+</details>
+
 <a id="DLM3360131"></a>
 
 #### 69 Proceedings not invalid
 
-No proceeding that relates to a protocol offence is invalid only because it failed to be identified as a protocol offence and considered in accordance with [sections 67](#DLM3360129) and [68](#DLM3360130).
+(1) No proceeding that relates to a protocol offence is invalid only because it failed to be identified as a protocol offence and considered in accordance with [sections 67](#DLM3360129) and [68](#DLM3360130).
+
+(2) No proceeding that relates to a protocol offence is invalid only because—
+
+- (a) the offence was identified as a protocol offence; and
+- (b) an order was made under [section 68(1)](#DLM3360130); and
+- (c) the order was reconsidered (with or without being replaced by a new order made under [section 68(1)](#DLM3360130)); but
+- (d) the order was not reconsidered in accordance with [section 68A](#LMS592370).
+
+<details><summary>Amendment history</summary>
+
+- Section 69(2): inserted, on 3 November 2021, by Schedule 6 [clause 6](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS565921) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+
+</details>
 
 ### Order that proceeding for category 2 or 3 offence be tried in High Court
 
@@ -17526,6 +17569,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 6 [Part 2](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558249)
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2002/34-terrorism-suppression-act-2002.md#DLM153326)
 
