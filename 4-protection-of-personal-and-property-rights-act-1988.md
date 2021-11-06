@@ -9,9 +9,9 @@ assent: "1988-03-11"
 
 # Protection of Personal and Property Rights Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2021-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 6 November 2021
 
 **Assent:** 12 March 1988
 
@@ -399,7 +399,8 @@ On an application for the exercise of a court's jurisdiction under this Part, th
 - (c) to refuse consent to the administering to that person of any standard medical treatment or procedure intended to save that person's life or to prevent serious damage to that person's health; or
 - (d) to consent to the administering to that person of electro-convulsive treatment; or
 - (e) to consent to the performance on that person of any surgery or other treatment designed to destroy any part of the brain or any brain function for the purpose of changing that person's behaviour; or
-- (f) to consent to that person's taking part in any medical experiment other than one to be conducted for the purpose of saving that person's life or of preventing serious damage to that person's health.
+- (f) to consent to that person's taking part in any medical experiment other than one to be conducted for the purpose of saving that person's life or of preventing serious damage to that person's health; or
+- (g) to request, on behalf of the person, the option of receiving assisted dying under the [End of Life Choice Act 2019](../2019/67-end-of-life-choice-act-2019.md#DLM7285902).
 
 (2) Subject to subsection (1), a welfare guardian shall have all such powers as may be reasonably required to enable the welfare guardian to make and implement decisions for the person for whom the welfare guardian is acting in respect of each aspect specified by the court in the order by which the appointment of the welfare guardian is made.
 
@@ -421,6 +422,7 @@ On an application for the exercise of a court's jurisdiction under this Part, th
 <details><summary>Amendment history</summary>
 
 - Section 18(1)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 18(1)(g): inserted, on 6 November 2021, by [section 41](../2019/67-end-of-life-choice-act-2019.md#LMS168876) of the End of Life Choice Act 2019 (2019 No 67).
 
 </details>
 
@@ -3589,6 +3591,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+End of Life Choice Act 2019 (2021 No 67): [section 41](../2019/67-end-of-life-choice-act-2019.md#LMS168876)
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [section 97](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704)
 
