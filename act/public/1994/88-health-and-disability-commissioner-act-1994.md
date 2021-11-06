@@ -9,9 +9,9 @@ assent: "1994-10-20"
 
 # Health and Disability Commissioner Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2021-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 6 November 2021
 
 **Assent:** 20 October 1994
 
@@ -138,7 +138,8 @@ An Act to promote and protect the rights of health consumers and disability serv
   - (iv) treatment services:
   - (v) nursing services:
   - (vi) rehabilitative services:
-  - (vii) diagnostic services; and
+  - (vii) diagnostic services:
+  - (viii) services provided to a person who has requested assisted dying under the [End of Life Choice Act 2019](../2019/67-end-of-life-choice-act-2019.md#DLM7285902); and
 - (b) includes—
   - (i) psychotherapy and counselling services:
   - (ii) reproductive health services, including—
@@ -192,6 +193,8 @@ An Act to promote and protect the rights of health consumers and disability serv
 - Section 2(1) **health practitioner** paragraph (b): replaced, on 28 February 2019, by [section 148(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396719) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 2(1) **health professional body**: repealed, on 18 September 2004, by [section 3(3)](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM206868) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 2(1) **health registration enactment**: repealed, on 18 September 2004, by [section 3(3)](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM206868) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
+- Section 2(1) **health services** paragraph (a)(vii): replaced, on 6 November 2021, by [section 41](../2019/67-end-of-life-choice-act-2019.md#LMS168876) of the End of Life Choice Act 2019 (2019 No 67).
+- Section 2(1) **health services** paragraph (a)(viii): inserted, on 6 November 2021, by [section 41](../2019/67-end-of-life-choice-act-2019.md#LMS168876) of the End of Life Choice Act 2019 (2019 No 67).
 - Section 2(1) **health services** paragraph (b)(ii): replaced, on 24 March 2020, by [section 17](../2020/6-abortion-legislation-act-2020.md#LMS237623) of the Abortion Legislation Act 2020 (2020 No 6).
 - Section 2(1) **health services** paragraph (b)(iii): repealed, on 24 March 2020, by [section 17](../2020/6-abortion-legislation-act-2020.md#LMS237623) of the Abortion Legislation Act 2020 (2020 No 6).
 - Section 2(1) **health services** paragraph (b)(iv): repealed, on 24 March 2020, by [section 17](../2020/6-abortion-legislation-act-2020.md#LMS237623) of the Abortion Legislation Act 2020 (2020 No 6).
@@ -2125,6 +2128,8 @@ Mental Health and Wellbeing Commission Act 2020 (2020 No 32): [section 18](../20
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Abortion Legislation Act 2020 (2020 No 6): Part 2 [subpart 3](../2020/6-abortion-legislation-act-2020.md#LMS237624)
+
+End of Life Choice Act 2019 (2019 No 67): [section 41](../2019/67-end-of-life-choice-act-2019.md#LMS168876)
 
 Social Workers Registration Legislation Act 2019 (2019 No 3): [section 148](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396719)
 
