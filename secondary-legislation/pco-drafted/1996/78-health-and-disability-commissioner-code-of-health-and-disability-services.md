@@ -10,9 +10,9 @@ gazetted: "1996-05-02"
 
 # Health and Disability Commissioner (Code of Health and Disability Services Consumers' Rights) Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/78-health-and-disability-commissioner-code-of-health-and-disability-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/78-health-and-disability-commissioner-code-of-health-and-disability-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/78-health-and-disability-commissioner-code-of-health-and-disability-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/78/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/78-health-and-disability-commissioner-code-of-health-and-disability-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/78-health-and-disability-commissioner-code-of-health-and-disability-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/78-health-and-disability-commissioner-code-of-health-and-disability-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/78/en/2021-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 6 November 2021
 
 Michael Hardie Boys, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 29th day of April 1996
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Health.
 
@@ -311,6 +311,26 @@ In this Code, unless the context otherwise requires,—
 
 Nothing in this Code requires a provider to act in breach of any duty or obligation imposed by any enactment or prevents a provider doing an act authorised by any enactment.
 
+<a id="LMS603631"></a>
+
+#### 5A End of Life Choice Act 2019
+
+(1) This clause sets out how this Code operates with the [End of Life Choice Act 2019](../../../act/public/2019/67-end-of-life-choice-act-2019.md#DLM7285902) (the **EOLC Act**).
+
+(2) For Right 4(2) of this Code, contravening [section 10(1)](../../../act/public/2019/67-end-of-life-choice-act-2019.md#LMS195465) of the EOLC Act may be found or held to be providing services that do not comply with relevant legal standards.
+
+(3) Right 6(1)(b) and (c), and (2) of this Code is overridden by [section 10](../../../act/public/2019/67-end-of-life-choice-act-2019.md#LMS195465) (assisted dying must not be initiated by health practitioner) of the EOLC Act.
+
+(4) Right 7(2) to (5) of this Code is overridden by [section 6](../../../act/public/2019/67-end-of-life-choice-act-2019.md#LMS195439) (meaning of competent to make an informed decision about assisted dying) of the EOLC Act.
+
+(5) Under [clause 5](#DLM209621) of this Code (and without limiting that clause), nothing in this Code requires a provider to act in breach of any duty or obligation imposed by the EOLC Act or prevents a provider from doing an act authorised by the EOLC Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 5A: inserted, on 6 November 2021, by [section 41](../../../act/public/2019/67-end-of-life-choice-act-2019.md#LMS168876) of the End of Life Choice Act 2019 (2019 No 67).
+
+</details>
+
 <a id="DLM209622"></a>
 
 #### 6 Other rights not affected
@@ -319,26 +339,30 @@ An existing right is not overridden or restricted simply because the right is no
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 2 May 1996.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Health and Disability Commissioner (Code of Health and Disability Services Consumers’ Rights) Regulations 1996 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Health and Disability Commissioner (Code of Health and Disability Services Consumers' Rights) Regulations 1996 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
+
+End of Life Choice Act 2019 (2019 No 67): [section 41](../../../act/public/2019/67-end-of-life-choice-act-2019.md#LMS168876)
 
 [Health and Disability Commissioner (Code of Health and Disability Services Consumers' Rights) Amendment Regulations 2004](../2004/116-health-and-disability-commissioner-code-of-health-and-disability-services.md#DLM256841) (SR 2004/116)
