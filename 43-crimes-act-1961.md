@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2021-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 6 November 2021
 
 **Assent:** 1 November 1961
 
@@ -1048,9 +1048,17 @@ provided that, except in the case of a constable or a person called upon by a co
 
 #### 41 Prevention of suicide or certain offences
 
-Every one is justified in using such force as may be reasonably necessary in order to prevent the commission of suicide, or the commission of an offence which would be likely to cause immediate and serious injury to the person or property of any one, or in order to prevent any act being done which he or she believes, on reasonable grounds, would, if committed, amount to suicide or to any such offence.
+(1) Every one is justified in using such force as may be reasonably necessary in order to prevent the commission of suicide, or the commission of an offence which would be likely to cause immediate and serious injury to the person or property of any one, or in order to prevent any act being done which he or she believes, on reasonable grounds, would, if committed, amount to suicide or to any such offence.
+
+(2) This section is subject to [section 37](../2019/67-end-of-life-choice-act-2019.md#LMS167599) of the End of Life Choice Act 2019.
 
 1908 No 32 s 72
+
+<details><summary>Amendment history</summary>
+
+- Section 41(2): inserted, on 6 November 2021, by [section 41](../2019/67-end-of-life-choice-act-2019.md#LMS168876) of the End of Life Choice Act 2019 (2019 No 67).
+
+</details>
 
 ### Breach of the peace
 
@@ -1130,11 +1138,14 @@ Every one, whether a member of the New Zealand forces or not, who believes, in g
 
 #### 48 Self-defence and defence of another
 
-Every one is justified in using, in the defence of himself or herself or another, such force as, in the circumstances as he or she believes them to be, it is reasonable to use.
+(1) Every one is justified in using, in the defence of himself or herself or another, such force as, in the circumstances as he or she believes them to be, it is reasonable to use.
+
+(2) This section is subject to [section 37](../2019/67-end-of-life-choice-act-2019.md#LMS167599) of the End of Life Choice Act 2019.
 
 <details><summary>Amendment history</summary>
 
 - Section 48: replaced, on 1 January 1981, by section 2(1) of the Crimes Amendment Act 1980 (1980 No 63).
+- Section 48(2): inserted, on 6 November 2021, by [section 41](../2019/67-end-of-life-choice-act-2019.md#LMS168876) of the End of Life Choice Act 2019 (2019 No 67).
 
 </details>
 
@@ -4167,12 +4178,15 @@ Infanticide Act 1938 s 1 (UK)
 
 (3) A person who commits an offence against subsection (2) is liable on conviction to imprisonment for a term not exceeding 3 years.
 
+(4) This section is subject to [section 37](../2019/67-end-of-life-choice-act-2019.md#LMS167599) of the End of Life Choice Act 2019.
+
 1908 No 32 s 192
 
 <details><summary>Amendment history</summary>
 
 - Section 179(2): inserted, on 3 July 2015, by [section 30](../2015/63-harmful-digital-communications-act-2015.md#DLM5711871) of the Harmful Digital Communications Act 2015 (2015 No 63).
 - Section 179(3): inserted, on 3 July 2015, by [section 30](../2015/63-harmful-digital-communications-act-2015.md#DLM5711871) of the Harmful Digital Communications Act 2015 (2015 No 63).
+- Section 179(4): inserted, on 6 November 2021, by [section 41](../2019/67-end-of-life-choice-act-2019.md#LMS168876) of the End of Life Choice Act 2019 (2019 No 67).
 
 </details>
 
@@ -10599,6 +10613,8 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Abortion Legislation Act 2020 (2020 No 6): Part 2 [subpart 1](../2020/6-abortion-legislation-act-2020.md#LMS237616)
+
+End of Life Choice Act 2019 (2019 No 67): [section 41](../2019/67-end-of-life-choice-act-2019.md#LMS168876)
 
 Criminal Cases Review Commission Act 2019 (2019 No 66): [section 54](../2019/66-criminal-cases-review-commission-act-2019.md#LMS90680)
 
