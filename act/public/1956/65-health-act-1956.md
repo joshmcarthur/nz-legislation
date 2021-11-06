@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2021-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 6 November 2021
 
 **Assent:** 25 October 1956
 
@@ -7034,7 +7034,7 @@ In this Part, unless the context otherwise requires,—
 
 **evaluation material** means any information about, and any specimen taken from, an identifiable individual that was obtained by a screening programme evaluator under this Part
 
-**health information** has the meaning set out in paragraphs (a) and (c) of the definition of that term in [section 22B](#DLM306584)
+**health information** has the meaning set out in paragraphs (a) and (c) of the definition of that term in [section 22B](#DLM306584), but does not include information about assisted dying services provided under the [End of Life Choice Act 2019](../2019/67-end-of-life-choice-act-2019.md#DLM7285902).
 
 **health practitioner** has the meaning set out in [section 5](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
 
@@ -7071,6 +7071,7 @@ In this Part, unless the context otherwise requires,—
 - Section 112B: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 - Section 112B **cervical screening service**: inserted, on 29 June 2021, by [section 5(3)](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13685) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
 - Section 112B **diagnostic test**: amended, on 29 June 2021, by [section 5(1)](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13685) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
+- Section 112B **health information**: replaced, on 6 November 2021, by [section 41](../2019/67-end-of-life-choice-act-2019.md#LMS168876) of the End of Life Choice Act 2019 (2019 No 67).
 - Section 112B **NCSP information**: inserted, on 29 June 2021, by [section 5(3)](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13685) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
 - Section 112B **NCSP register**: amended, on 29 June 2021, by [section 5(2)](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13685) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
 - Section 112B **register information**: inserted, on 29 June 2021, by [section 5(3)](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13685) of the Health (National Cervical Screening Programme) Amendment Act 2021 (2021 No 26).
@@ -10098,6 +10099,8 @@ Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS2
 [Infectious and Notifiable Diseases Order (No 2) 2020](../../../secondary-legislation/pco-drafted/2020/31-infectious-and-notifiable-diseases-order-no-2-2020.md#LMS321203) (LI 2020/31)
 
 [Infectious and Notifiable Diseases Order 2020](../../../secondary-legislation/pco-drafted/2020/1-infectious-and-notifiable-diseases-order-2020.md#LMS306883) (LI 2020/1)
+
+End of Life Choice Act 2019 (2019 No 67): [section 41](../2019/67-end-of-life-choice-act-2019.md#LMS168876)
 
 [Health (Drinking Water) Amendment Act 2019](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53607) (2019 No 41)
 
