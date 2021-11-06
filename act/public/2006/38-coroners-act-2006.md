@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2021-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2021-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 November 2021
+**Version as at:** 6 November 2021
 
 **Assent:** 29 August 2006
 
@@ -442,6 +442,8 @@ This Act binds the Crown.
 
 (2) A person who learns of a death of a kind described in [section 14](#DLM377533) must report that death to a Police employee as soon as practicable unless the person believes that the death is already known to the New Zealand Police, or will be reported to a Police employee by another person.
 
+(2A) However, subsections (1) and (2) do not apply in any case in which the death was a result of assisted dying under the [End of Life Choice Act 2019](../2019/67-end-of-life-choice-act-2019.md#DLM7285902).
+
 (3) Any person may, but is not required to, report an overseas death to a Police employee if—
 
 - (a) the person is concerned that overseas authorities have not established the cause and circumstances of the death, or there is doubt about the accuracy of any conclusion reached by an overseas authority; and
@@ -450,6 +452,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 13: replaced, on 21 July 2016, by [section 10](../2016/29-coroners-amendment-act-2016.md#DLM6223453) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 13(2A): inserted, on 6 November 2021, by [section 41](../2019/67-end-of-life-choice-act-2019.md#LMS168876) of the End of Life Choice Act 2019 (2019 No 67).
 
 </details>
 
@@ -681,11 +684,11 @@ A coroner is not required to view any body.
 
 (3) This section is repealed immediately after the expiry of the 30-day period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2022-01-18
+2022-07-17
 
 [Coroners Act 2006](#DLM377056)
 
-Section 21B is repealed by subsection (3) 30 days after notice expires or is revoked; currently 19 December 2021 after being renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2021 (https://gazette.govt.nz/notice/id/2021-go3885) (can be further renewed under section 7 of Epidemic Preparedness Act 2006).
+Section 21B is repealed by subsection (3) 30 days after notice expires or is revoked; currently 17 June 2022 after being renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice 2022 (https://gazette.govt.nz/notice/id/2022-sl842) (can be further renewed under section 7 of Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -1615,7 +1618,7 @@ In ascertaining whether the family members or other people to whom the body is t
 
 (1) A responsible coroner must open and conduct an inquiry into a death if—
 
-- (a) the death appears to have been self-inflicted; or
+- (a) the death appears to have been self-inflicted (other than as a result of assisted dying under the [End of Life Choice Act 2019](../2019/67-end-of-life-choice-act-2019.md#DLM7285902)); or
 - (b) the dead person appears to have been a person in official custody or care; or
 - (c) the coroner is not satisfied that the matters required by this Act to be established by an inquiry are already adequately disclosed in respect of the death by information arising from investigations or examinations the coroner has made or caused to be made.
 
@@ -1624,6 +1627,7 @@ In ascertaining whether the family members or other people to whom the body is t
 <details><summary>Amendment history</summary>
 
 - Section 60: replaced, on 21 July 2016, by [section 39](../2016/29-coroners-amendment-act-2016.md#DLM6223498) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 60(1)(a): amended, on 6 November 2021, by [section 41](../2019/67-end-of-life-choice-act-2019.md#LMS168876) of the End of Life Choice Act 2019 (2019 No 67).
 
 </details>
 
@@ -1836,9 +1840,12 @@ A coroner who opens an inquiry under any of [sections 60](#DLM377596), [62](#DLM
 - (a) a person may make public that the death is a suspected suicide; and
 - (b) a person may describe the death as a suicide if the coroner has completed a certificate of findings under [section 94](#DLM377838) stating that the death was a suicide.
 
+(4) In this section, **self-inflicted**, in relation to a death, does not include a death that was the result of assisted dying under the [End of Life Choice Act 2019](../2019/67-end-of-life-choice-act-2019.md#DLM7285902) (*see* [section 36](../2019/67-end-of-life-choice-act-2019.md#LMS225667) of that Act, which restricts making public details of assisted dying deaths).
+
 <details><summary>Amendment history</summary>
 
 - Section 71: replaced, on 21 July 2016, by [section 46](../2016/29-coroners-amendment-act-2016.md#DLM6223504) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 71(4): inserted, on 6 November 2021, by [section 41](../2019/67-end-of-life-choice-act-2019.md#LMS168876) of the End of Life Choice Act 2019 (2019 No 67).
 
 </details>
 
@@ -3877,6 +3884,8 @@ Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legi
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
+
+End of Life Choice Act 2019 (2019 No 67): [section 41](../2019/67-end-of-life-choice-act-2019.md#LMS168876)
 
 Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
