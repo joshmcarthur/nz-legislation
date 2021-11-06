@@ -10,9 +10,9 @@ gazetted: "1995-09-07"
 
 # Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/183/en/2018-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/183/en/2021-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2018
+**Version as at:** 6 November 2021
 
 **Former title:** Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Regulations 1995
 
@@ -24,9 +24,9 @@ At Wellington this 4th day of September 1995
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Department of Internal Affairs.
 
@@ -327,7 +327,11 @@ A notification of death for registration under [section 47](https://github.com/j
   - (xiic) in respect of each time (if any) that the person entered a de facto relationship, the partner's full name, and the sex and age of the partner when the person died (if still living at that time):
   - (xiid) the sex and age of any children of the person who were still living when the person died:
   - (xiie) the sex and age at death of any children of the person who were deceased when the person died (and an indication that they are deceased):
-  - (xiii) the cause or causes of the person's death, and (if more than 1, in respect of each) the interval between onset and death:
+  - (xiii) the cause or causes of the person’s death, subject to subparagraph (xiiia):
+  - (xiiia) in respect of a person who died as a result of assisted dying under the [End of Life Choice Act 2019](../../../act/public/2019/67-end-of-life-choice-act-2019.md#DLM7285902), the terminal illness that gave rise to the person’s eligibility for assisted dying:
+  - (xiiib) in respect of a person who died as a result of assisted dying under the [End of Life Choice Act 2019](../../../act/public/2019/67-end-of-life-choice-act-2019.md#DLM7285902), the fact that the person died as a result of assisted dying under that Act:
+  - (xiiic) the interval between the onset of the cause of death and the death, in respect of each cause of death, subject to subparagraph (xiiid):
+  - (xiiid) in respect of a person who died as a result of assisted dying under the [End of Life Choice Act 2019](../../../act/public/2019/67-end-of-life-choice-act-2019.md#DLM7285902), the interval between the onset of the terminal illness that gave rise to the person’s eligibility for assisted dying and the person’s death by assisted dying:
   - (xiv) the name of the health practitioner who gave the certificate of cause of death and, if applicable, the date on which the person was last attended by that health practitioner:
   - (xv) the date on which and place where the person's body was buried, cremated, or otherwise disposed of; and
 - (b) in the case of death in respect of which the information was expressly recorded,—
@@ -354,6 +358,11 @@ A notification of death for registration under [section 47](https://github.com/j
 - Regulation 7(1)(a)(xiic): inserted, on 26 April 2005, by [regulation 6(2)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
 - Regulation 7(1)(a)(xiid): replaced, on 5 November 2018, by [regulation 4](../2018/182-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS86772) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2018 (LI 2018/182).
 - Regulation 7(1)(a)(xiie): inserted, on 5 November 2018, by [regulation 4](../2018/182-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS86772) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2018 (LI 2018/182).
+- Regulation 7(1)(a)(xiii): replaced, on 6 November 2021, by [section 41](../../../act/public/2019/67-end-of-life-choice-act-2019.md#LMS168876) of the End of Life Choice Act 2019 (2019 No 67).
+- Regulation 7(1)(a)(xiiia): inserted, on 6 November 2021, by [section 41](../../../act/public/2019/67-end-of-life-choice-act-2019.md#LMS168876) of the End of Life Choice Act 2019 (2019 No 67).
+- Regulation 7(1)(a)(xiiib): inserted, on 6 November 2021, by [section 41](../../../act/public/2019/67-end-of-life-choice-act-2019.md#LMS168876) of the End of Life Choice Act 2019 (2019 No 67).
+- Regulation 7(1)(a)(xiiic): inserted, on 6 November 2021, by [section 41](../../../act/public/2019/67-end-of-life-choice-act-2019.md#LMS168876) of the End of Life Choice Act 2019 (2019 No 67).
+- Regulation 7(1)(a)(xiiid): inserted, on 6 November 2021, by [section 41](../../../act/public/2019/67-end-of-life-choice-act-2019.md#LMS168876) of the End of Life Choice Act 2019 (2019 No 67).
 - Regulation 7(1)(a)(xiv): replaced, on 31 January 2018, by [section 11](../../../act/public/2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Regulation 7(1)(a)(xv): amended, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Regulation 7(1)(c)(iv): amended, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -493,25 +502,29 @@ The following information must be contained in a name change certificate, in rel
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 7 September 1995.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Regulations 1995 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Regulations 1995 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+End of Life Choice Act 2019 (2019 No 67): [section 41](../../../act/public/2019/67-end-of-life-choice-act-2019.md#LMS168876)
 
 Family Violence (Amendments) Act 2018 (2018 No 47): [sections 36](../../../act/public/2018/47-family-violence-amendments-act-2018.md#LMS113504), [37](../../../act/public/2018/47-family-violence-amendments-act-2018.md#LMS113505)
 
