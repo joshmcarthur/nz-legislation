@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Isolation and Quarantine) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/241/en/2021-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/241/en/2021-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2021
+**Version as at:** 7 November 2021
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -273,6 +273,15 @@ A relevant person must report for, and undergo, medical examination and testing 
 
 (5) *See also* the [COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md), which provides for an early end to the period of isolation or quarantine for certain people.
 
+**Exception for certain arrivals from Samoa, Tokelau, Tonga, or Vanuatu**
+
+(6) Subclause (7) applies to a person who arrived in New Zealand by air from Samoa, Tokelau, Tonga, or Vanuatu before 11.59 pm on 7 November 2021.
+
+(7) The chief executive of MBIE may end the person’s **period of isolation or quarantine** earlier than it would otherwise end under [clause 10(1)](#LMS401711) if satisfied—
+
+- (a) that the person has not, during the period of 14 days before 8 November 2021, been in any country other than New Zealand, Samoa, Tokelau, Tonga, or Vanuatu; and
+- (b) that the person meets the low-risk indicators, based on the advice of a suitably qualified health practitioner.
+
 <details><summary>Amendment history</summary>
 
 - Clause 11(3): replaced, at 11.59 pm on 4 October 2020, by [clause 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
@@ -284,6 +293,9 @@ A relevant person must report for, and undergo, medical examination and testing 
 - Clause 11(4C): inserted, at 11.59 pm on 4 October 2020, by [clause 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 11(4D) heading: inserted, at 11.59 pm on 30 June 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/163-covid-19-public-health-response-isolation-and-quarantine-amendment-order-2021.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order 2021 (LI 2021/163).
 - Clause 11(4D): inserted, at 11.59 pm on 30 June 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/163-covid-19-public-health-response-isolation-and-quarantine-amendment-order-2021.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order 2021 (LI 2021/163).
+- Clause 11(6) heading: inserted, at 11.59 pm on 7 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/357-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-4.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 4) 2021 (SL 2021/357).
+- Clause 11(6): inserted, at 11.59 pm on 7 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/357-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-4.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 4) 2021 (SL 2021/357).
+- Clause 11(7): inserted, at 11.59 pm on 7 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/357-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-4.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 4) 2021 (SL 2021/357).
 
 </details>
 
@@ -1653,6 +1665,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 4) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/357-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-4.md) (SL 2021/357)
 
 [COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 3) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/313-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-3.md) (LI 2021/313)
 
