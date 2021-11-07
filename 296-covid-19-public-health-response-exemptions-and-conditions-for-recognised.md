@@ -10,15 +10,21 @@ gazetted: "2021-10-01"
 
 # COVID-19 Public Health Response (Exemptions and Conditions for Recognised Seasonal Employer Flights) Notice 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/296-covid-19-public-health-response-exemptions-and-conditions-for-recognised.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/296-covid-19-public-health-response-exemptions-and-conditions-for-recognised.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/296-covid-19-public-health-response-exemptions-and-conditions-for-recognised.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/296/en/2021-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/296-covid-19-public-health-response-exemptions-and-conditions-for-recognised.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/296-covid-19-public-health-response-exemptions-and-conditions-for-recognised.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/296-covid-19-public-health-response-exemptions-and-conditions-for-recognised.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/296/en/2021-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 November 2021
+**Version as at:** 7 November 2021
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This notice is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- COVID-19 Public Health Response (Exemptions and Conditions for Recognised Seasonal Employer Flights) Notice 2021: revoked, at 11.59 pm on 7 November 2021, by [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/345-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-12-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 12) 2021 (SL 2021/345).
+
+</details>
 
 Pursuant to [clause 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of the [COVID-19 Public Health Response (Air Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md), the Minister for COVID-19 Response gives the following notice after complying with that clause.
 
@@ -463,3 +469,5 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 COVID-19 Public Health Response (Exemption from Vaccination Requirements for RSE Workers) Notice 2021 (SL 2021/346): [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/346-covid-19-public-health-response-exemption-from-vaccination-requirements-for-rse.md)
+
+COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 12) 2021 (SL 2021/345): [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/345-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-12-2021.md)
