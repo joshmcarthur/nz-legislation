@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2021-11-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 8 November 2021
 
 Patsy Reddy, Governor-General
 
@@ -1858,7 +1858,7 @@ SR 2005/334 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 [Part 3](#LMS96507) deals with the following topics:
 
 - (a) [subpart 1](#LMS96446) ([regulation 73](#LMS96445)) deals with when work-test obligations apply:
-- (b) [subpart 2](#LMS96454) ([regulations 74 to 80](#LMS96447)) deals with deferral of work-test obligations:
+- (b) [subpart 2](#LMS96454) ([regulations 75 to 80](#LMS96448)) deals with deferral of work-test obligations:
 - (c) [subpart 3](#LMS96475) ([regulations 81 to 89](#LMS96463)) provides for drug testing of beneficiaries:
 - (d) [subpart 4](#LMS96485) ([regulations 90 to 92](#LMS96482)) deals with social obligations in relation to dependent children:
 - (e) [subpart 5](#LMS96487) ([regulation 93](#LMS96486)) prescribes health practitioners for social obligations of a young person granted a young parent payment and relating to health care enrolment of a dependent child:
@@ -1866,6 +1866,12 @@ SR 2005/334 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - (g) [subpart 7](#LMS96492) ([regulations 95](#LMS96490) and [96](#LMS96491)) provides for participation allowances:
 - (h) [subpart 8](#LMS96502) ([regulations 97 to 104](#LMS96493)) provides for exemptions from work-preparation or work-test obligations:
 - (i) [subpart 9](#LMS96506) ([regulations 105 to 107](#LMS96503)) sets out various exemptions from obligations under the Act of certain young people.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 72(b): amended, on 8 November 2021, by [section 12](../../../act/public/2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466982) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
+
+</details>
 
 <a id="LMS96446"></a>
 
@@ -1891,16 +1897,13 @@ SR 2007/230 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 74 Deferral of work-test obligations of person with dependent child under age of 1 year
 
-(1) This regulation applies to a person who—
+<details><summary>Amendment history</summary>
 
-- (a) receives jobseeker support (other than on the ground of health condition, injury, or disability); and
-- (b) is subject to work-test obligations; and
-- (c) is a sole parent with a dependent child under the age of 1 year; and
-- (d) is under [section 222](../../../act/public/2018/32-social-security-act-2018.md#DLM6783588) of the Act a recipient of jobseeker support instead of sole parent support solely because that child is an additional dependent child.
+- Regulation 74: revoked, on 8 November 2021, by [section 13](../../../act/public/2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466983) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
 
-(2) On the application of a person to whom this regulation applies or of its own initiative, MSD may defer all of that person’s work-test obligations.
+</details>
 
-1964 No 136 [ss 88H(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [88I(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+*\[Revoked\]*
 
 <a id="LMS96448"></a>
 
@@ -1966,18 +1969,25 @@ SR 2007/230 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) MSD may require an applicant for deferral of the applicant’s work-test obligations to verify particulars relevant to the application in the manner that MSD specifies, either generally or specifically.
 
-(2) A deferral under [regulation 74](#LMS96447), [75](#LMS96448), [76](#LMS96449), [77](#LMS96450), or [78](#LMS96451) must be in writing and may be granted—
+(2) A deferral under [regulation 75](#LMS96448), [76](#LMS96449), [77](#LMS96450), or [78](#LMS96451) must be in writing and may be granted—
 
 - (a) for a period set by MSD; or
 - (b) on conditions set by MSD; or
 - (c) both for a period, and on conditions, set by MSD.
 
-(3) Before deciding whether to defer a person’s work-test obligations under [regulation 74](#LMS96447), [75](#LMS96448), or [76](#LMS96449), MSD must have regard to—
+(3) Before deciding whether to defer a person’s work-test obligations under [regulation 75](#LMS96448) or [76](#LMS96449), MSD must have regard to—
 
 - (a) the certificate for the purpose of [section 27](../../../act/public/2018/32-social-security-act-2018.md#DLM6783161) of the Act and any relevant report obtained under [section 28](../../../act/public/2018/32-social-security-act-2018.md#DLM6783163) of the Act; and
 - (b) any relevant work ability assessment under [sections 115 to 119](../../../act/public/2018/32-social-security-act-2018.md#DLM6783345) of the Act.
 
 1964 No 136 [ss 88H(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [88I(3), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 79(2): amended, on 8 November 2021, by [section 14(1)](../../../act/public/2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466984) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
+- Regulation 79(3): amended, on 8 November 2021, by [section 14(2)](../../../act/public/2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466984) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
+
+</details>
 
 <a id="LMS96453"></a>
 
@@ -1985,10 +1995,16 @@ SR 2007/230 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 MSD may—
 
-- (a) review a deferral granted under [regulation 74](#LMS96447), [75](#LMS96448), [76](#LMS96449), [77](#LMS96450), or [78](#LMS96451); and
+- (a) review a deferral granted under [regulation 75](#LMS96448), [76](#LMS96449), [77](#LMS96450), or [78](#LMS96451); and
 - (b) extend, vary, or revoke it.
 
 1964 No 136 [s 88I(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80(a): amended, on 8 November 2021, by [section 15](../../../act/public/2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466985) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
+
+</details>
 
 <a id="LMS96475"></a>
 
@@ -8042,6 +8058,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38): [sections 12–15](../../../act/public/2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466982)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 120](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509251), [121](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS504623)
 
