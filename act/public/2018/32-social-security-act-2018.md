@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2021-11-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 8 November 2021
 
 **Assent:** 28 September 2018
 
@@ -621,7 +621,7 @@ A person is entitled to sole parent support if the person—
 
 #### 30 What is sole parent requirement
 
-(1) A person (**P**) meets the sole parent requirement if P is the mother or father of, and caring for, at least 1 dependent child aged under 14 years and—
+A person (**P**) meets the sole parent requirement if P is the mother or father of, and caring for, at least 1 dependent child aged under 14 years and—
 
 - (a) P is single; or
 - (b) P’s spouse or partner has died; or
@@ -631,9 +631,13 @@ A person is entitled to sole parent support if the person—
   - (i) is subject to a sentence of imprisonment and is serving the sentence in a prison or is subject to release conditions that prevent that spouse or partner from undertaking employment; or
   - (ii) is subject to a sentence of supervision, intensive supervision, or home detention and is subject to conditions (including post-detention conditions of a sentence of home detention) that prevent that spouse or partner from undertaking employment.
 
-(2) An additional dependent child aged 1 year or over is not a dependent child for the purposes of P’s eligibility for sole parent support (*see* [section 222(2)](#DLM6783588)).
-
 1964 No 136 [s 20A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 30(1) and (2): replaced, on 8 November 2021, by [section 4](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466973) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
+
+</details>
 
 <a id="DLM6783169"></a>
 
@@ -2312,7 +2316,7 @@ A person (**P**) is subject to a sanction under [section 236](#DLM6783630), [237
 The following persons must comply with [section 124](#DLM6783357) and may be required to do any of the things set out in [section 125](#DLM6783358):
 
 - (a) a person who receives sole parent support and whose youngest dependent child is under the age of 3 years:
-- (b) a person who would receive sole parent support but has a dependent child under 12 months old and receives jobseeker support instead solely because that child is an additional dependent child (as defined in [section 222](#DLM6783588)):
+- (b) *\[Repealed\]*
 - (c) a person who is a work-tested beneficiary and who has been granted under regulations made under [section 431](#DLM6784002) a deferral of that person’s work-test obligations:
 - (d) a person who—
   - (i) is the spouse or partner of a person who—
@@ -2325,6 +2329,12 @@ The following persons must comply with [section 124](#DLM6783357) and may be req
 - (f) a person under the age of 65 granted an emergency benefit under [section 17(2)(c)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114223) of the New Zealand Superannuation and Retirement Act 2001.
 
 1964 No 136 [ss 20E(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [40G(1), (2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [60Q(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [88G(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 121(b): repealed, on 8 November 2021, by [section 5](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466974) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
+
+</details>
 
 <a id="DLM6783355"></a>
 
@@ -3401,14 +3411,14 @@ In [sections 177 to 179](#DLM6783471), **rate**, in relation to an overseas pens
 - (o) the issue of a warrant for a beneficiary’s arrest:
 - (p) custody in prison or on remand:
 - (q) absence from New Zealand:
-- (r) an additional dependent child:
+- (r) *\[Repealed\]*
 - (s) voluntary unemployment or loss of employment through misconduct, etc:
 - (t) a non-entitlement period, stand down, or 100% suspension of benefit.
 
 <details><summary>Amendment history</summary>
 
 - Section 183(2)(d): repealed, on 1 April 2020, by [section 5](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206290) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
--
+- Section 183(2)(r): repealed, on 8 November 2021, by [section 6](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466975) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
 
 </details>
 
@@ -4099,75 +4109,59 @@ In [section 213](#DLM6783566),—
 
 ### Factors affecting benefit: additional dependent child
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 8 November 2021, by [section 7](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466976) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
+
+</details>
+
 <a id="DLM6783587"></a>
 
 #### 221 Purpose of sections 222 to 224
 
-(1) The purpose of [sections 222 to 224](#DLM6783588) is to improve the financial and social outcomes for families that include people to whom those sections apply.
+<details><summary>Amendment history</summary>
 
-(2) [Sections 222 to 224](#DLM6783588) achieve their purpose—
+- Section 221: repealed, on 8 November 2021, by [section 7](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466976) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
 
-- (a) by providing earlier access to employment services and expectations; and
-- (b) while recognising the care and development needs of children.
+</details>
 
-1964 No 136 [s 60GAD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+*\[Repealed\]*
 
 <a id="DLM6783588"></a>
 
 #### 222 Additional dependent child must not be taken into account in certain cases
 
-(1) This section applies when a person (**P**)—
+<details><summary>Amendment history</summary>
 
-- (a) receives 1 of the following benefits (whether in P’s own right or as the spouse or partner of the person granted the benefit):
-  - (i) sole parent support:
-  - (ii) a supported living payment:
-  - (iii) jobseeker support:
-  - (iv) an emergency benefit; and
-- (b) is the caregiver, or principal caregiver, of a dependent child or children; and
-- (c) becomes the caregiver, or principal caregiver, of a dependent child (an **additional dependent child**) who is additional to the existing dependent child or children.
+- Section 222: repealed, on 8 November 2021, by [section 7](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466976) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
 
-(2) An additional dependent child aged 1 year or over is not a dependent child for the purposes of P’s eligibility for sole parent support (*see* [section 30](#DLM6783167)).
+</details>
 
-(3) An additional dependent child aged 1 year or over is—
-
-- (a) not a dependent child for the purposes of the criteria stated in [section 121](#DLM6783354) for imposing work-preparation obligations on P or P’s spouse or partner under [sections 120 to 125](#DLM6783353):
-- (b) not a dependent child for the purposes of determining whether P or P’s spouse or partner falls within the definitions of any of the following terms (*see* [Schedule 2](#DLM6784375)):
-  - (i) part-time work-tested beneficiary:
-  - (ii) work-tested sole parent support beneficiary:
-  - (iii) work-tested spouse or partner.
-
-(4) Subsection (1) does not apply when—
-
-- (a) P is the resident of another country; and
-- (b) there is in force under [section 380](#DLM6783894) an order declaring that the provisions contained in an agreement (for example, a convention) with the government of that other country set out in a schedule of the order have force and effect so far as they relate to New Zealand.
-
-(5) In applying subsection (2) to a beneficiary for the purposes only of determining that person’s eligibility for sole parent support, in a case where the beneficiary’s sole parent support expired on the date that the beneficiary’s youngest child turned 14 years old and has been replaced with jobseeker support, “An additional dependent child aged 1 year or over” must be read as “An additional dependent child at all times after that child is born”.
-
-1964 No 136 [s 60GAE(1), (1A), (2), (3A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+*\[Repealed\]*
 
 <a id="DLM6783591"></a>
 
 #### 223 Extended application of additional dependent child rules
 
-(1) MSD may apply the additional dependent child rules in [section 222(2) and (3)](#DLM6783588) in relation to any dependent child or children of whom a person (**P**) who already has any dependent child or children becomes a caregiver, or the principal caregiver, if MSD is satisfied that—
+<details><summary>Amendment history</summary>
 
-- (a) P's situation is analogous to that of a person to whom [section 222(1)](#DLM6783588) applies; or
-- (b) to apply those rules will best achieve the purpose stated in [section 221](#DLM6783587).
+- Section 223: repealed, on 8 November 2021, by [section 7](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466976) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
 
-(2) An example of a situation that is analogous to that of a person to whom [section 222(1)](#DLM6783588) applies is that of a woman who gives birth during a period when the woman has temporarily ceased receiving a benefit (whether the woman has ceased receiving the benefit in the woman’s own right, or as the spouse or partner of the person granted the benefit).
+</details>
 
-1964 No 136 [s 60GAE(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+*\[Repealed\]*
 
 <a id="DLM6783593"></a>
 
 #### 224 Limited application of additional dependent child rules
 
-MSD may elect (for any period MSD thinks fit) not to apply the additional dependent child rules in [section 222(2) and (3)](#DLM6783588) in relation to any additional dependent child or children if MSD is satisfied in any particular case that—
+<details><summary>Amendment history</summary>
 
-- (a) not to apply those rules will best achieve the purpose stated in [section 221](#DLM6783587); or
-- (b) there are circumstances beyond the control of the beneficiary parent concerned making it inappropriate or unreasonable to apply those rules.
+- Section 224: repealed, on 8 November 2021, by [section 7](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466976) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
 
-1964 No 136 [s 60GAF](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+</details>
+
+*\[Repealed\]*
 
 ### Factors affecting benefit: voluntary unemployment or loss of employment through misconduct, etc
 
@@ -5624,7 +5618,7 @@ A benefit of a kind specified in regulations made under [section 440](#DLM678401
 - (a) sole parent support; or
 - (b) a supported living payment; or
 - (c) jobseeker support granted on the ground of health condition, injury, or disability; or
-- (d) jobseeker support granted to a sole parent, or to a person to whom [section 30(1)(e)](#DLM6783167) (which relates to having lost the regular support of a spouse or partner who is subject to a sentence of imprisonment, etc) applies; or
+- (d) jobseeker support granted to a sole parent, or to a person to whom [section 30(e)](#DLM6783167) (which relates to having lost the regular support of a spouse or partner who is subject to a sentence of imprisonment, etc) applies; or
 - (e) jobseeker support granted to a person who has recently lost the financial support of the person’s spouse or partner because of death, the spouses or partners commencing to live apart, or the ending of a de facto relationship; or
 - (f) a youth payment; or
 - (g) a young parent payment.
@@ -5640,6 +5634,12 @@ A benefit of a kind specified in regulations made under [section 440](#DLM678401
 - (b) of seasonal workers who are made redundant after a benefit commences.
 
 1964 No 136 [ss 80B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [80BA(1), (2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 316(2)(d): amended, on 8 November 2021, by [section 8](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466977) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
+
+</details>
 
 <a id="DLM6783789"></a>
 
@@ -9027,6 +9027,16 @@ A power in this Part to make any Orders in Council is not limited by any power o
 
 1964 No 136 [s 61H(1), (1A), (2), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), Schedule 32, [cl 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+2023-07-01
+
+[Social Security (Rates of Benefits and Allowances) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/28-social-security-rates-of-benefits-and-allowances-order-2022.md)
+
+This order is deemed revoked on the close of 30 June 2023 unless confirmed prior to that date.
+
+2023-07-01
+
+[Social Security (Rates of Benefits and Allowances) Order (No 2) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/67-social-security-rates-of-benefits-and-allowances-order-no-2-2022.md)
+
 **Example**
 
 |  |  |  |
@@ -9161,24 +9171,6 @@ A power in this Part to make any Orders in Council is not limited by any power o
 <a id="DLM6784031"></a>
 
 #### 454 Certain orders are confirmable instruments
-
-2022-07-01
-
-[Social Security (Rates of Benefits and Allowances) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/15-social-security-rates-of-benefits-and-allowances-order-2021.md)
-
-This order is deemed revoked on the close of 30 June 2022 unless confirmed prior to that date.
-
-2022-07-01
-
-[Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021](../../../secondary-legislation/pco-drafted/2021/16-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md#LMS453380)
-
-This order is deemed revoked on the close of 30 June 2022 unless confirmed prior to that date.
-
-2022-07-01
-
-[Social Security (Rates of Main Benefits) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/120-social-security-rates-of-main-benefits-order-2021.md)
-
-This order is deemed revoked on the close of 30 June 2022 unless confirmed prior to that date.
 
 <details><summary>Amendment history</summary>
 
@@ -10612,7 +10604,13 @@ In this Part, unless the context otherwise requires,—
 
 ## Schedule 2 Dictionary
 
-[ss 4](#DLM6783122), [5](#DLM6783123), [6](#DLM6783124), [141](#DLM6783379), [168](#DLM6783443), [187](#DLM6783495), [222](#DLM6783588), [271](#DLM6783717), [282](#DLM6783732), [313](#DLM6783785), [324](#DLM6783799), [351](#DLM6783844), [418](#DLM6783988), [423](#DLM6783993), [452](#DLM6784026), [Schedules 1](#DLM6784291), [4](#DLM6784849), [6](#DLM6784897)
+[ss 4](#DLM6783122), [5](#DLM6783123), [6](#DLM6783124), [141](#DLM6783379), [168](#DLM6783443), [187](#DLM6783495), [271](#DLM6783717), [282](#DLM6783732), [313](#DLM6783785), [324](#DLM6783799), [351](#DLM6783844), [418](#DLM6783988), [423](#DLM6783993), [452](#DLM6784026), [Schedules 1](#DLM6784291), [4](#DLM6784849), [6](#DLM6784897)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 heading: amended, on 8 November 2021, by [section 9](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466978) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
+
+</details>
 
 In this Act, unless the context otherwise requires,—
 
@@ -12017,7 +12015,7 @@ The estimated income for the period for which the calculation under [clause 12(1
 |  | (b) | a beneficiary who (as a person without a dependent child aged under 14 years) was on 15 July 2013 transferred to jobseeker support by clause 2(9) and (11) of Schedule 32 of the Social Security Act 1964; or |  |  |  |
 |  | (c) | a beneficiary whose entitlement to jobseeker support arose from applying for it, and being granted it, after 14 July 2013. |  |  |  |
 | 5 | For the purposes of clause 1(e) and of clause 1(f), MSD may disregard up to $20 a week of the beneficiary’s personal earnings used to meet the cost of childcare for any of the beneficiary’s dependent children. |  |  |  |  |
-| 6 | A person to whom [section 30(1)(e)](#DLM6783167) (which relates to having lost the regular support of a spouse or partner who is subject to a sentence of imprisonment, etc) applies is treated as a single beneficiary for the purposes of clauses 1(e) and (f) and 4. |  |  |  |  |
+| 6 | A person to whom [section 30(e)](#DLM6783167) (which relates to having lost the regular support of a spouse or partner who is subject to a sentence of imprisonment, etc) applies is treated as a single beneficiary for the purposes of clauses 1(e) and (f) and 4. |  |  |  |  |
 | 7 | In this Part, **dependent child** (as defined in [Schedule 2](#DLM6784375)) excludes a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid. |  |  |  |  |
 | 8 | In this Part, **living with a parent**, in relation to a person and a parent (which, in this definition, means a parent, a guardian, or a person acting as a parent),— |  |  |  |  |
 |  | (a) | means living in the same home as a parent of the person; but |  |  |  |
@@ -12046,6 +12044,7 @@ The estimated income for the period for which the calculation under [clause 12(1
 - Schedule 4 Part 1 clause 2: amended, on 1 July 2021, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/120-social-security-rates-of-main-benefits-order-2021.md) of the Social Security (Rates of Main Benefits) Order 2021 (LI 2021/120).
 - Schedule 4 Part 1 clause 3(i): amended, on 1 July 2021, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/120-social-security-rates-of-main-benefits-order-2021.md) of the Social Security (Rates of Main Benefits) Order 2021 (LI 2021/120).
 - Schedule 4 Part 1 clause 3(ii): amended, on 1 July 2021, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/120-social-security-rates-of-main-benefits-order-2021.md) of the Social Security (Rates of Main Benefits) Order 2021 (LI 2021/120).
+- Schedule 4 Part 1 clause 6: amended, on 8 November 2021, by [section 10(1)](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466979) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
 
 </details>
 
@@ -12057,12 +12056,13 @@ The estimated income for the period for which the calculation under [clause 12(1
 | --- |
 | - (1) To a beneficiary with 1 or more dependent children: $406.78 a week, subject to Income Test 1. |
 | - (2) For the purposes of clause 1, MSD may disregard up to $20 a week of the beneficiary's personal earnings used to meet the cost of childcare for any of the beneficiary's dependent children. |
-| - (3) For the purposes of clause 1, MSD may treat all or any part of the income (including, without limitation, any pension or allowance under the [Veterans' Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772)) of the spouse or partner of an applicant to whom [section 30(1)(b) or (e)](#DLM6783167) applies as if it were income derived by that applicant if MSD—<br>- (a) has had regard to its nature and the means by which it was derived; and<br>- (b) considers that treatment of it to be reasonable in the circumstances. |
+| - (3) For the purposes of clause 1, MSD may treat all or any part of the income (including, without limitation, any pension or allowance under the [Veterans' Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772)) of the spouse or partner of an applicant to whom [section 30(b) or (e)](#DLM6783167) applies as if it were income derived by that applicant if MSD—<br>- (a) has had regard to its nature and the means by which it was derived; and<br>- (b) considers that treatment of it to be reasonable in the circumstances. |
 | - (4) In this Part, **dependent child** (as defined in [Schedule 2](#DLM6784375)) excludes a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid. |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4 Part 2 clause 1: amended, on 1 July 2021, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/120-social-security-rates-of-main-benefits-order-2021.md) of the Social Security (Rates of Main Benefits) Order 2021 (LI 2021/120).
+- Schedule 4 Part 2 clause 3: amended, on 8 November 2021, by [section 10(2)](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466979) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
 
 </details>
 
@@ -16092,7 +16092,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38): [section 16](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466988)
+Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38): [sections 4–10](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466973), [16](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466988)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 87](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504305)
 
