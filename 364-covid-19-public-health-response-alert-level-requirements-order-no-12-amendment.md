@@ -10,7 +10,7 @@ gazetted: "2021-11-11"
 
 # COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 14) 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/364-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/364-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/364-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/364/en/2021-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/364-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/364-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/364-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/364/en/2021-11-11B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 This order is made by the Minister for COVID-19 Response under [sections 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) and [15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -195,9 +195,9 @@ In [clause 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 20 Schedule 2 amended
 
-(1) In [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), Part 1, replace item 18 with the item 18 set out in the Schedule of this order.
+(1) In [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), replace item 16 with the item 16 set out in the Schedule of this order.
 
-(2) In [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), Part 1, revoke item 18B.
+(2) In [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), revoke item 18.
 
 (3) In [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), Part 2, replace item 18 with the item 18 set out in the Schedule of this order.
 
@@ -222,14 +222,14 @@ In [clause 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="LMS595814"></a>
 
-## Schedule Item 18 replaced in Parts 1 and 2 of Schedule 2
+## Schedule Item 16 replaced in Schedule 2
 
 [cl 20](#LMS595807)
 
 > |  |  | **Customers and clients allowed in workplace (clause 30)** | **Face covering rule for all persons in parts of premises open to public (clause 23)** | **1 m (rather than 2 m) physical distancing rule applies to all persons (clause 22)** | **Additional conditions (clauses 28, 29, 30)** |
 > | --- | --- | --- | --- | --- | --- |
 > |  | **Education entities** |  |  |  |  |
-> | 18 | Education entities (except early childhood services described in item 18A) | ✓ | *See* clause 23(5A) | Exempt—*see* clauses 22A and 30(2) | Must have systems and processes in place to manage numbers of students on site (including by allowing for part-time physical attendance) |
+> | 16 | Education entities (except early childhood services described in item 17) | ✓ | *See* clause 23(5A) | Exempt—*see* clauses 22A and 30(2) | Must have systems and processes in place to manage numbers of students on site (including by allowing for part-time physical attendance) |
 
 Dated at Wellington this 11th day of November 2021.
 
