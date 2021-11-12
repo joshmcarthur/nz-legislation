@@ -10,9 +10,9 @@ gazetted: "2021-08-23"
 
 # COVID-19 Resurgence Support Payments Scheme (August 2021) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/222-covid-19-resurgence-support-payments-scheme-august-2021-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/222-covid-19-resurgence-support-payments-scheme-august-2021-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/222-covid-19-resurgence-support-payments-scheme-august-2021-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/222/en/2021-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/222-covid-19-resurgence-support-payments-scheme-august-2021-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/222-covid-19-resurgence-support-payments-scheme-august-2021-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/222-covid-19-resurgence-support-payments-scheme-august-2021-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/222/en/2021-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2021
+**Version as at:** 12 November 2021
 
 Patsy Reddy, Governor-General
 
@@ -211,7 +211,7 @@ A specified person living, or (if a non-natural person) registered or otherwise 
 - (a) the person has a minimum 30% decline in revenue in relation to their business or organisation, which is calculated by comparing the following:
   - (i) the revenue received by the person during a 7-day period nominated by the person—
     - (A) in accordance with the eligibility criteria set by the Commissioner; and
-    - (B) which period must be during the period starting on or after 22 October 2021 and ending immediately before all areas of New Zealand return to COVID-19 alert level 1:
+    - (B) which period must be during the period starting on or after 22 October 2021 and ending immediately before all areas of New Zealand either return to COVID-19 alert level 1 or are at Orange or Green under the COVID-19 Protection Framework:
   - (ii) the revenue received by the person during a 7-day period nominated by the person—
     - (A) in accordance with eligibility criteria set by the Commissioner; and
     - (B) which period must be during the comparator period set by the Commissioner that applies to that person’s business or organisation; and
@@ -223,12 +223,54 @@ A specified person living, or (if a non-natural person) registered or otherwise 
 <details><summary>Amendment history</summary>
 
 - Clause 5E: inserted, on 29 October 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/299-covid-19-resurgence-support-payments-scheme-august-2021-amendment-order-no-3.md) of the COVID-19 Resurgence Support Payments Scheme (August 2021) Amendment Order (No 3) 2021 (LI 2021/299).
+- Clause 5E(a)(i)(B): amended, on 12 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/362-covid-19-resurgence-support-payments-scheme-august-2021-amendment-order-no-5.md) of the COVID-19 Resurgence Support Payments Scheme (August 2021) Amendment Order (No 5) 2021 (SL 2021/362).
+
+</details>
+
+<a id="LMS596303"></a>
+
+#### 5F Circumstances required before fifth grant payable
+
+(1) A fifth grant is payable to eligible persons under [clause 5G](#LMS596308) only if, at all times during the relevant period,—
+
+- (a) at least part of New Zealand was at COVID-19 alert level 2, 3, or 4; and
+- (b) Auckland has not moved to the COVID-19 Protection Framework.
+
+(2) The relevant period starts at 11.59 pm on 17 August 2021 and ends at 12.01 am on 12 November 2021.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5F: inserted, on 12 November 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/362-covid-19-resurgence-support-payments-scheme-august-2021-amendment-order-no-5.md) of the COVID-19 Resurgence Support Payments Scheme (August 2021) Amendment Order (No 5) 2021 (SL 2021/362).
+
+</details>
+
+<a id="LMS596308"></a>
+
+#### 5G Persons eligible for fifth grant under this order
+
+A specified person living, or (if a non-natural person) registered or otherwise established, in New Zealand is eligible to receive a fifth grant of money under the CRSP scheme if—
+
+- (a) the person has a minimum 30% decline in revenue in relation to their business or organisation, which is calculated by comparing the following:
+  - (i) the revenue received by the person during a 7-day period nominated by the person—
+    - (A) in accordance with the eligibility criteria set by the Commissioner; and
+    - (B) which period must be during the period starting on or after 5 November 2021 and ending immediately before all areas of New Zealand either return to COVID-19 alert level 1 or are at Orange or Green under the COVID-19 Protection Framework:
+  - (ii) the revenue received by the person during a 7-day period nominated by the person—
+    - (A) in accordance with eligibility criteria set by the Commissioner; and
+    - (B) which period must be during the comparator period set by the Commissioner that applies to that person’s business or organisation; and
+- (b) the person has been operating the business or organisation in relation to which the revenue is received for a period of at least 1 month before 17 August 2021; and
+- (c) in the case of a person who is one of a commonly owned group of specified persons, those persons collectively have a 30% decline in revenue, which is calculated by comparing the following:
+  - (i) the revenue received by the commonly owned group of specified persons during the same 7-day period nominated by the person in paragraph (a)(i):
+  - (ii) the revenue received by the commonly owned group of specified persons during the same 7-day period nominated by the person in paragraph (a)(ii).
+
+<details><summary>Amendment history</summary>
+
+- Clause 5G: inserted, on 12 November 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/362-covid-19-resurgence-support-payments-scheme-august-2021-amendment-order-no-5.md) of the COVID-19 Resurgence Support Payments Scheme (August 2021) Amendment Order (No 5) 2021 (SL 2021/362).
 
 </details>
 
 <a id="LMS537582"></a>
 
-#### 6 Amount of grant
+#### 6 Amount of first, second, third, and fourth grants
 
 (1) A person who is eligible to receive a grant of money under 1 or more of [clauses 5](#LMS537581), [5A](#LMS550179), [5C](#LMS565931), and [5E](#LMS582118) is eligible for 1 grant only under each applicable clause.
 
@@ -246,6 +288,7 @@ A specified person living, or (if a non-natural person) registered or otherwise 
 <details><summary>Amendment history</summary>
 
 - Clause 6: replaced, on 17 September 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/245-covid-19-resurgence-support-payments-scheme-august-2021-amendment-order-no-2.md) of the COVID-19 Resurgence Support Payments Scheme (August 2021) Amendment Order (No 2) 2021 (LI 2021/245).
+- Clause 6 heading: replaced, on 12 November 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/362-covid-19-resurgence-support-payments-scheme-august-2021-amendment-order-no-5.md) of the COVID-19 Resurgence Support Payments Scheme (August 2021) Amendment Order (No 5) 2021 (SL 2021/362).
 - Clause 6(1): replaced, on 8 October 2021, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/299-covid-19-resurgence-support-payments-scheme-august-2021-amendment-order-no-3.md) of the COVID-19 Resurgence Support Payments Scheme (August 2021) Amendment Order (No 3) 2021 (LI 2021/299).
 - Clause 6(2): replaced, on 8 October 2021, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/299-covid-19-resurgence-support-payments-scheme-august-2021-amendment-order-no-3.md) of the COVID-19 Resurgence Support Payments Scheme (August 2021) Amendment Order (No 3) 2021 (LI 2021/299).
 - Clause 6(3): revoked, on 8 October 2021, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/299-covid-19-resurgence-support-payments-scheme-august-2021-amendment-order-no-3.md) of the COVID-19 Resurgence Support Payments Scheme (August 2021) Amendment Order (No 3) 2021 (LI 2021/299).
@@ -253,11 +296,34 @@ A specified person living, or (if a non-natural person) registered or otherwise 
 
 </details>
 
+<a id="LMS596340"></a>
+
+#### 6A Amount of fifth grant
+
+(1) This clause applies to a grant under [clause 5G](#LMS596308).
+
+(2) A person who is eligible to receive a grant of money under [clause 5G](#LMS596308) is eligible for 1 grant only under that clause.
+
+(3) The amount of each grant must be calculated under subclauses (4) and (5) (but a person who is one of a commonly owned group of specified persons may apply the modifications in [clause 7](#LMS565941)).
+
+(4) The amount of each grant is the lesser of the following:
+
+- (a) $3,000 plus an additional amount of $800 for each full-time equivalent worker employed by the person (up to a maximum of 50 full-time equivalent workers); or
+- (b) 8 times the amount by which the eligible person’s revenue has declined (as calculated in accordance with [clause 5G](#LMS596308), and declared by the person in their application).
+
+(5) For the purposes of calculating the number of full-time equivalent workers employed by a person, the number of full-time and part-time workers must be added together (applying [clause 3(2)](#LMS537579)) and if that addition produces a fraction it must be rounded up to the nearest whole number.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6A: inserted, on 12 November 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/362-covid-19-resurgence-support-payments-scheme-august-2021-amendment-order-no-5.md) of the COVID-19 Resurgence Support Payments Scheme (August 2021) Amendment Order (No 5) 2021 (SL 2021/362).
+
+</details>
+
 <a id="LMS565941"></a>
 
 #### 7 Calculating number of workers for members of commonly owned group
 
-(1) A person who is one of a commonly owned group of specified persons may calculate the number of full-time equivalent workers it employs in accordance with [clause 6(4) and (5)](#LMS537582), as modified by this clause.
+(1) A person who is one of a commonly owned group of specified persons may calculate the number of full-time equivalent workers it employs in accordance with [clause 6(4) and (5)](#LMS537582) or [clause 6A(4) and (5)](#LMS596340), as the case may be, as modified by this clause.
 
 (2) The person may count an employee of another member of the commonly owned group as their own employee if that employee regularly works for them.
 
@@ -268,6 +334,7 @@ A specified person living, or (if a non-natural person) registered or otherwise 
 <details><summary>Amendment history</summary>
 
 - Clause 7: inserted, on 8 October 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/299-covid-19-resurgence-support-payments-scheme-august-2021-amendment-order-no-3.md) of the COVID-19 Resurgence Support Payments Scheme (August 2021) Amendment Order (No 3) 2021 (LI 2021/299).
+- Clause 7(1): amended, on 12 November 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/362-covid-19-resurgence-support-payments-scheme-august-2021-amendment-order-no-5.md) of the COVID-19 Resurgence Support Payments Scheme (August 2021) Amendment Order (No 5) 2021 (SL 2021/362).
 
 </details>
 
@@ -342,6 +409,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Resurgence Support Payments Scheme (August 2021) Amendment Order (No 5) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/362-covid-19-resurgence-support-payments-scheme-august-2021-amendment-order-no-5.md) (SL 2021/362)
 
 [COVID-19 Resurgence Support Payments Scheme (August 2021) Amendment Order (No 4) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/341-covid-19-resurgence-support-payments-scheme-august-2021-amendment-order-no-4.md) (SL 2021/341)
 
