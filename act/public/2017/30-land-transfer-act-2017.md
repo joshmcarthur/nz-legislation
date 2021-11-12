@@ -9,9 +9,9 @@ assent: "2017-07-10"
 
 # Land Transfer Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/30-land-transfer-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/30-land-transfer-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/30-land-transfer-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/30/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/30-land-transfer-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/30-land-transfer-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/30-land-transfer-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/30/en/2021-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 November 2021
 
 **Assent:** 10 July 2017
 
@@ -4399,40 +4399,19 @@ The Crown must meet the cost of a survey certified by the Surveyor-General as re
 
 #### 228 Regulations providing for transitional matters
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
-
-- (a) providing transitional and savings provisions concerning the coming into force of this Act that may be in addition to, or in place of, the transitional and savings provisions in [Schedule 1](#DLM6731494):
-- (b) providing that specified provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), of regulations made under that Act, of this Act, or of other enactments amended, revoked, or repealed by this Act, do not apply, or continue to apply or apply with modifications or additions, or both, for a specified time.
-
-(2) The Minister must not recommend the making of regulations under this section unless the Minister is satisfied that the regulations are necessary or desirable for the orderly implementation of this Act.
-
-(3) No regulations made under this section may be made, or continue in force, later than 3 years after the date on which this section comes into force.
-
-(4) This section is repealed on the expiry of 3 years after the date on which it comes into force.
-
-(5) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
 OIC LI 2018/192 2021-11-12
 
 [Land Transfer Act 2017](#DLM6731002)
 
 This section is repealed on the expiry of 3 years after the date on which section 228 comes into force. section 228(4). Section 228 is repealed 3 years after it comes into force
 
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 228(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 228: repealed, on 12 November 2021, by section 228(4).
 
 </details>
+
+*\[Repealed\]*
 
 ### Fees and charges
 
@@ -9885,3 +9864,5 @@ Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Re
 Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 [Land Transfer Act 2017 Commencement Order 2018](../../../secondary-legislation/pco-drafted/2018/192-land-transfer-act-2017-commencement-order-2018.md#LMS89266) (LI 2018/192)
+
+Land Transfer Act 2017 (2017 No 30): [section 228(4)](#DLM6962708)
