@@ -10,9 +10,9 @@ gazetted: "2021-04-28"
 
 # COVID-19 Public Health Response (Vaccinations) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2021-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2021-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 November 2021
+**Version as at:** 12 November 2021
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -433,7 +433,7 @@ An affected person must not carry out certain work unless they are—
 
 #### 9B Director-General may grant COVID-19 vaccination exemption
 
-(1) A suitably qualified medical practitioner or nurse practitioner (the **applicant**) may apply for a COVID-19 vaccination exemption on behalf of a person who—
+(1) A suitably qualified medical practitioner or nurse practitioner (the **applicant**) may apply to the Director-General for a COVID-19 vaccination exemption on behalf of a person who—
 
 - (a) belongs to a group specified in Part 6, 7, 8, or 9 of the table in [Schedule 2](#LMS487909); and
 - (b) is not vaccinated.
@@ -472,6 +472,7 @@ An affected person must not carry out certain work unless they are—
 <details><summary>Amendment history</summary>
 
 - Clause 9B: inserted, at 11.59 pm on 7 November 2021, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
+- Clause 9B(1): amended, at 11.59 pm on 12 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/366-covid-19-public-health-response-vaccinations-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2021 (SL 2021/366).
 
 </details>
 
@@ -566,7 +567,7 @@ An affected person must not carry out certain work unless they are—
   - (ii) the date or dates on which they received a dose of the vaccine or vaccines:
 - (f) if the affected person is not vaccinated because they have received a first, but not a second, dose of a COVID-19 vaccine, the latest date by which they must have the second dose of a COVID-19 vaccine to be vaccinated:
 - (g) if the affected person is not vaccinated because they have not received a dose of a COVID-19 vaccine, the latest dates by which they must have their first and second doses of a COVID-19 vaccine to be vaccinated:
-- (h) if the affected person is not vaccinated in reliance on an exemption under [clause 7A](#LMS522626) or [12A](#LMS534056), or an authorisation under [clause 9](#LMS487897) or [9A](#LMS572999),—
+- (h) if the affected person is not vaccinated in reliance on an exemption under [clause 9B](#LMS594432) or [12A](#LMS534056), or an authorisation under [clause 9](#LMS487897) or [9A](#LMS572999),—
   - (i) confirmation of that fact; and
   - (ii) a copy of the exemption or authorisation.
 
@@ -580,6 +581,7 @@ An affected person must not carry out certain work unless they are—
 <details><summary>Amendment history</summary>
 
 - Clause 11A: inserted, at 11.59 pm on 25 October 2021, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
+- Clause 11A(2)(h): amended, at 11.59 pm on 12 November 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/366-covid-19-public-health-response-vaccinations-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2021 (SL 2021/366).
 
 </details>
 
@@ -934,6 +936,42 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 </details>
 
+<a id="LMS596914"></a>
+
+## Part 5 Provision relating to COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 5: inserted, at 11.59 pm on 12 November 2021, by [clause 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/366-covid-19-public-health-response-vaccinations-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2021 (SL 2021/366).
+
+</details>
+
+<a id="LMS596913"></a>
+
+#### 11 Transitional provision for FENZ personnel working where health services are provided or at or for affected education services before commencement
+
+(1) This clause applies despite [clauses 5](#LMS580712) and [7](#LMS580716).
+
+(2) If an affected person who belongs to a group specified in item 7.2 or 9.1 of the table in [Schedule 2](#LMS487909) is a FENZ personnel member and is not vaccinated before the commencement of this clause, the affected person must—
+
+- (a) be treated as vaccinated until 29 November 2021 if they have their first dose of a COVID-19 vaccine before the close of that date:
+- (b) be treated as vaccinated until 14 January 2022 (and after that date) if they—
+  - (i) have their first dose of a COVID-19 vaccine before the close of 29 November 2021; and
+  - (ii) have their second dose of a COVID-19 vaccine before the close of 14 January 2022.
+
+(3) If an affected person who belongs to a group specified in item 7.2 or 9.1 of the table in [Schedule 2](#LMS487909) is a FENZ personnel member who is not vaccinated before the commencement of this clause and does not have their first dose of a COVID-19 vaccine before the close of 29 November 2021, the affected person must be treated as vaccinated—
+
+- (a) on the date on which they have their first dose of a COVID-19 vaccine; and
+- (b) from that date until 14 January 2022 (and after that date) if they have their second dose of a COVID-19 vaccine before the close of 14 January 2022.
+
+(4) In this clause, **FENZ personnel** has the same meaning as in [section 6](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11: inserted, at 11.59 pm on 12 November 2021, by [clause 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/366-covid-19-public-health-response-vaccinations-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2021 (SL 2021/366).
+
+</details>
+
 <a id="LMS487909"></a>
 
 ## Schedule 2 Groups of affected persons
@@ -1043,6 +1081,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/366-covid-19-public-health-response-vaccinations-amendment-order-no-4-2021.md) (SL 2021/366)
 
 COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md)
 
