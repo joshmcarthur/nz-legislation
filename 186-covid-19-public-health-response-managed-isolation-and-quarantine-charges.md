@@ -10,9 +10,9 @@ gazetted: "2020-08-10"
 
 # COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/186/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/186/en/2021-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 14 November 2021
 
 Patsy Reddy, Governor-General
 
@@ -157,21 +157,21 @@ These regulations prescribe charges payable for MIQF costs.
 
 (1) The charge for the first or only person in a room is—
 
-- (a) $5,520, if the person is a temporary entry class visa holder; or
-- (b) $3,100, in any other case.
+- (a) $2,760, if the person is a temporary entry class visa holder; or
+- (b) $1,610, in any other case.
 
 (2) The charge for a fellow resident of the first person is,—
 
 - (a) for an adult,—
-  - (i) $2,990, if the person is a temporary entry class visa holder; or
-  - (ii) $950, in any other case:
+  - (i) $1,495, if the person is a temporary entry class visa holder; or
+  - (ii) $460, in any other case:
 - (b) for a child who is aged 3 years or older at the time they enter the MIQF,—
-  - (i) $1,610, if the person is a temporary entry class visa holder; or
-  - (ii) $475, in any other case.
+  - (i) $805, if the person is a temporary entry class visa holder; or
+  - (ii) $230, in any other case.
 
 (3) A charge is not payable in respect of a child who is aged under 3 years at the time they enter the MIQF if the child is a fellow resident of the first person.
 
-(4) The chief executive may determine that a lesser charge is payable in respect of a person who stays in an MIQF for less than 14 days. The lesser charge must be calculated on a pro rata basis (rounded up to a number of whole days).
+(4) The chief executive may determine that a lesser charge is payable in respect of a person who stays in an MIQF for less than 7 days. The lesser charge must be calculated on a pro rata basis (rounded up to a number of whole days).
 
 (5) All adults in a room are jointly and severally liable to pay any charges that apply in respect of themselves and their fellow residents.
 
@@ -200,8 +200,15 @@ These regulations prescribe charges payable for MIQF costs.
 
 - Regulation 7 heading: replaced, on 1 January 2021, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/324-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2020 (LI 2020/324).
 - Regulation 7(1): replaced, on 25 March 2021, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
+- Regulation 7(1)(a): amended, on 14 November 2021, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021 (SL 2021/350).
+- Regulation 7(1)(b): amended, on 14 November 2021, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021 (SL 2021/350).
 - Regulation 7(2): replaced, on 25 March 2021, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
+- Regulation 7(2)(a)(i): amended, on 14 November 2021, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021 (SL 2021/350).
+- Regulation 7(2)(a)(ii): amended, on 14 November 2021, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021 (SL 2021/350).
+- Regulation 7(2)(b)(i): amended, on 14 November 2021, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021 (SL 2021/350).
+- Regulation 7(2)(b)(ii): amended, on 14 November 2021, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021 (SL 2021/350).
 - Regulation 7(3): amended, on 1 January 2021, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/324-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2020 (LI 2020/324).
+- Regulation 7(4): amended, on 14 November 2021, by [regulation 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021 (SL 2021/350).
 - Regulation 7(8): amended, on 1 January 2021, by [regulation 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/324-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2020 (LI 2020/324).
 - Regulation 7(8)(a): amended, on 1 January 2021, by [regulation 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/324-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2020 (LI 2020/324).
 - Regulation 7(8A): inserted, on 25 March 2021, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
@@ -218,16 +225,16 @@ These regulations prescribe charges payable for MIQF costs.
 - (a) an other critical worker referred to in [regulation 6(2)(d)(ii)](#LMS389345); and
 - (b) any spouse, partner, or child of that worker.
 
-(2) The charge for the first or only person in a room is $5,520.
+(2) The charge for the first or only person in a room is $2,760.
 
 (3) The charge for a fellow resident of the first person is—
 
-- (a) $2,990 for an adult:
-- (b) $1,610 for a child who is aged 3 years or older at the time they enter the MIQF.
+- (a) $1,495 for an adult:
+- (b) $805 for a child who is aged 3 years or older at the time they enter the MIQF.
 
 (4) A charge is not payable for a child who is aged under 3 years at the time they enter the MIQF if the child is a fellow resident of the first person.
 
-(5) The chief executive may determine that a lesser charge is payable in respect of a person who stays in an MIQF for less than 14 days. The lesser charge must be calculated on a pro rata basis (rounded up to a number of whole days).
+(5) The chief executive may determine that a lesser charge is payable in respect of a person who stays in an MIQF for less than 7 days. The lesser charge must be calculated on a pro rata basis (rounded up to a number of whole days).
 
 (6) An other critical worker’s supporting agency is liable to pay any charges in respect of the other critical worker and any spouse, partner, or child of the other critical worker.
 
@@ -246,6 +253,10 @@ These regulations prescribe charges payable for MIQF costs.
 <details><summary>Amendment history</summary>
 
 - Regulation 7A: inserted, on 1 January 2021, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/324-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2020 (LI 2020/324).
+- Regulation 7A(2): amended, on 14 November 2021, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021 (SL 2021/350).
+- Regulation 7A(3)(a): amended, on 14 November 2021, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021 (SL 2021/350).
+- Regulation 7A(3)(b): amended, on 14 November 2021, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021 (SL 2021/350).
+- Regulation 7A(5): amended, on 14 November 2021, by [regulation 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021 (SL 2021/350).
 
 </details>
 
@@ -581,6 +592,40 @@ If a person’s stay at an MIQF began before 12.01 am on 1 June 2021, the person
 
 </details>
 
+<a id="LMS596752"></a>
+
+## Part 4 Provisions relating to COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 4: inserted, on 14 November 2021, by [regulation 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021 (SL 2021/350).
+
+</details>
+
+<a id="LMS596754"></a>
+
+#### 8 Interpretation
+
+In this Part, **amendment regulations** means the [COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: inserted, on 14 November 2021, by [regulation 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021 (SL 2021/350).
+
+</details>
+
+<a id="LMS596758"></a>
+
+#### 9 Effect of amendment regulations
+
+If a person’s stay at an MIQF began before 14 November 2021, the person’s stay is not affected by the amendments made by the amendment regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9: inserted, on 14 November 2021, by [regulation 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021 (SL 2021/350).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -604,6 +649,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) (SL 2021/350)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 112](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS507554)
 
