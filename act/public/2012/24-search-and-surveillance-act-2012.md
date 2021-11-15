@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 15 November 2021
 
 **Assent:** 5 April 2012
 
@@ -6984,6 +6984,10 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 | [Waste Minimisation Act 2008](../2008/89-waste-minimisation-act-2008.md#DLM999800) | [79(1)](../2008/89-waste-minimisation-act-2008.md#DLM1154666) | Enforcement officer may enter land or buildings to inspect property and obtain information | All (except [subpart 3](#DLM2136781) and [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [80(3)](../2008/89-waste-minimisation-act-2008.md#DLM1154667) | Enforcment officer may enter a dwellinghouse or marae with a warrant | All ([sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [82(1)](../2008/89-waste-minimisation-act-2008.md#DLM1154673) | Enforcement officer may enter private land with warrant and seize property materially involved in commission of offence | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
+| [Water Services Act 2021](../2021/36-water-services-act-2021.md#LMS374529) | [108](../2021/36-water-services-act-2021.md#LMS374810) | Compliance officer may inspect and copy documents and direct person to produce documents, and may take photographs and make recordings and electronic records | [Subpart 4](#DLM2136801) |
+|  | [109](../2021/36-water-services-act-2021.md#LMS374811) | Compliance officer may require person to provide person’s name and residential address | [Subpart 4](#DLM2136801) |
+|  | [110](../2021/36-water-services-act-2021.md#LMS374812) | Compliance officer may direct drinking water supplier to answer questions | [Subpart 4](#DLM2136801) |
+|  | [112](../2021/36-water-services-act-2021.md#LMS374813) | Compliance officer may, without warrant, enter and search place and may exercise powers under [sections 104 to 110](../2021/36-water-services-act-2021.md#LMS374802) of that Act if officer believes, on reasonable grounds, that is required in relation to serious risk to public health | All (except [subparts 2](#DLM4355336), [3](#DLM2136781), [6](#DLM2136860), and [8](#DLM2136883) and [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Weights and Measures Act 1987](../1987/15-weights-and-measures-act-1987.md#DLM102241) | [28(3)](../1987/15-weights-and-measures-act-1987.md#DLM102900) | Inspector of Weights and Measures may obtain and execute search warrant if issuing officer is satisfied that it is necessary for inspector to enter dwellinghouse to exercise certain entry, examination, and related powers conferred by [section 28(1)](../1987/15-weights-and-measures-act-1987.md#DLM102900) of Weights and Measures Act 1987 | [Subparts 1](#DLM2136771), [3](#DLM2136781), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 | [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622) | [12(10)](../1977/111-wild-animal-control-act-1977.md#DLM17209) | Warranted officer may enter land or premises of licence or permit holder under [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), or any other land or premises on which he or she suspects animal is being kept in breach of [section 12](../1977/111-wild-animal-control-act-1977.md#DLM17209) of that Act, in order to ascertain whether conditions of licence or permit are being complied with, or whether animal is being kept in contravention of section 12 (note: a dwellinghouse may not be entered without obtaining a warrant) | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [12(11)](../1977/111-wild-animal-control-act-1977.md#DLM17209) | Warranted officer may obtain and execute warrant to enter dwellinghouse for purpose of detecting offence if issuing officer is satisfied that there is probable cause to suspect that breach of [section 12](../1977/111-wild-animal-control-act-1977.md#DLM17209) of Wild Animal Control Act 1977 has been, or is being, committed | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
@@ -6998,6 +7002,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Schedule: amended, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Schedule: amended (with effect on 18 March 2019), on 23 March 2020, by [section 276](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296229) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Schedule: amended, on 17 December 2019, by [section 34](../2019/27-building-amendment-act-2019.md#LMS73775) of the Building Amendment Act 2019 (2019 No 27).
@@ -7051,6 +7056,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): Part 2 [subpart 1](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479422)
+
+Water Services Act 2021 (2021 No 36): [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
