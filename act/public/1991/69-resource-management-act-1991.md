@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2021-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 November 2021
+**Version as at:** 15 November 2021
 
 **Assent:** 22 July 1991
 
@@ -8991,6 +8991,11 @@ and any consent shall be issued by the relevant consent authority accordingly.
 
 (2C) Subsection (2B) applies until such time as the regional council, in the case of a consent authority that is a regional council, has completed its obligations in relation to its regional planning documents under [section 93](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597408) of the Marine and Coastal Area (Takutai Moana) Act 2011.
 
+(2D) When considering a resource consent application that relates to a wastewater network, as defined in [section 5](../2021/36-water-services-act-2021.md#LMS374656) of the Water Services Act 2021, a consent authority—
+
+- (a) must not grant the consent contrary to a wastewater environmental performance standard made under [section 138](../2021/36-water-services-act-2021.md#LMS556268) of that Act; and
+- (b) must include, as a condition of granting the consent, requirements that are no less restrictive than is necessary to give effect to the wastewater environmental performance standard.
+
 (3) A consent authority must not,—
 
 - (a) when considering an application, have regard to—
@@ -9026,6 +9031,7 @@ and any consent shall be issued by the relevant consent authority accordingly.
 - Section 104(2B): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 104(2B): amended, on 4 September 2013, by [section 17](../2013/63-resource-management-amendment-act-2013.md#DLM5463521) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 104(2C): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 104(2D): inserted, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 104(3): amended, on 1 October 2009, by [section 83(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(3)(a): replaced, on 1 October 2009, by [section 83(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(3)(b): repealed, on 1 October 2009, by [section 83(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -9160,6 +9166,21 @@ If a national environmental standard is made to control the effects on climate c
 - Section 104F: amended, on 10 August 2005, by [section 61(2)(a)](../2005/87-resource-management-amendment-act-2005.md#DLM360120) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 104F(a): amended, on 10 August 2005, by [section 61(2)(b)](../2005/87-resource-management-amendment-act-2005.md#DLM360120) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 104F(b): amended, on 10 August 2005, by [section 61(2)(b)](../2005/87-resource-management-amendment-act-2005.md#DLM360120) of the Resource Management Amendment Act 2005 (2005 No 87).
+
+</details>
+
+<a id="LMS607938"></a>
+
+#### 104G Consideration of activities affecting drinking water supply source water
+
+When considering an application for a resource consent, the consent authority must have regard to—
+
+- (a) the actual or potential effect of the proposed activity on the source of a drinking water supply that is registered under [section 55](../2021/36-water-services-act-2021.md#LMS374736) of the Water Services Act 2021; and
+- (b) any risks that the proposed activity may pose to the source of a drinking water supply that are identified in a source water risk management plan prepared in accordance with the requirements of the [Water Services Act 2021](../2021/36-water-services-act-2021.md#LMS374529).
+
+<details><summary>Amendment history</summary>
+
+- Section 104G: inserted, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -9433,9 +9454,10 @@ the inclusion of that condition is the most efficient and effective means of pre
 (1) A consent authority must not include a condition in a resource consent for an activity unless—
 
 - (a) the applicant for the resource consent agrees to the condition; or
-- (b) the condition is directly connected to 1 or both of the following:
+- (b) the condition is directly connected to 1 or more of the following:
   - (i) an adverse effect of the activity on the environment:
-  - (ii) an applicable district or regional rule, or a national environmental standard; or
+  - (ii) an applicable district or regional rule, or a national environmental standard:
+  - (iii) a wastewater environmental performance standard made under [section 138](../2021/36-water-services-act-2021.md#LMS556268) of the Water Services Act 2021; or
 - (c) the condition relates to administrative matters that are essential for the efficient implementation of the relevant resource consent.
 
 (2) Subsection (1) does not limit this Act or regulations made under it.
@@ -9449,6 +9471,7 @@ the inclusion of that condition is the most efficient and effective means of pre
 <details><summary>Amendment history</summary>
 
 - Section 108AA: inserted, on 18 October 2017, by [section 147](../2017/15-resource-legislation-amendment-act-2017.md#DLM6981219) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 108AA(1)(b): replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -31568,6 +31591,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 3 [Part 3](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558123)
+
+Water Services Act 2021 (2021 No 36): [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952)
 
 Ngāti Hinerangi Claims Settlement Act 2021 (2021 No 11): [section 47](../2021/11-ngati-hinerangi-claims-settlement-act-2021.md#LMS252297)
 
