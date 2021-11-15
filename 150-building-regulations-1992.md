@@ -10,9 +10,9 @@ gazetted: "1992-06-11"
 
 # Building Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/150/en/2017-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/150/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2017
+**Version as at:** 15 November 2021
 
 **Former title:** Building Code
 
@@ -24,9 +24,9 @@ At Wellington this 8th day of June 1992
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -466,6 +466,8 @@ In this building code unless the context otherwise requires, words shall have th
 
 **drain** a pipe normally laid below ground level including fittings and equipment and intended to convey *foul water* or *surface water* to an *outfall*
 
+**drinking water standards** means the standards made under [section 47](../../../act/public/2021/36-water-services-act-2021.md#LMS374727) of the Water Services Act 2021
+
 **electrical fixed appliance** an electrical appliance which is fixed-wired to the *electrical installation*, or intended to remain permanently attached and form part of the *building*
 
 **electrical installation** any *electrical fixed appliances*, and components used in the reticulation of electricity, which are intended to remain permanently attached to and form part of the *building*
@@ -600,6 +602,11 @@ and includes any road
 
 **plumbing system** pipes, joints and fittings laid above ground and used for the conveyance of *foul water* to the *foul water drain*, and includes *vent pipes*
 
+**potable water** means water that—
+
+- (a) is safe to drink; and
+- (b) complies with the drinking water standards
+
 **principal user** a member of the primary group for which a *building* was constructed, and therefore explicitly excludes persons or groups of persons providing care or control of that *principal user* group
 
 **radiocommunications** has the same meaning as in [section 2(1)](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM195581) of the Radiocommunications Act 1989
@@ -704,6 +711,7 @@ and includes any road
 - Schedule 1 clause A2 **degree-day total**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **Department of Conservation**: inserted, on 31 October 2008, by [regulation 5](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644736) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
 - Schedule 1 clause A2 **Director-General**: inserted, on 31 October 2008, by [regulation 5](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644736) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
+- Schedule 1 clause A2 **drinking water standards**: inserted, on 15 November 2021, by [section 206(2)](../../../act/public/2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Schedule 1 clause A2 **evacuation time**: replaced, on 10 April 2012, by [regulation 4(2)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 - Schedule 1 clause A2 **fire hazard**: revoked, on 10 April 2012, by [regulation 4(1)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 - Schedule 1 clause A2 **fire intensity**: revoked, on 10 April 2012, by [regulation 4(1)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
@@ -724,6 +732,7 @@ and includes any road
 - Schedule 1 clause A2 **open path**: revoked, on 10 April 2012, by [regulation 4(1)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 - Schedule 1 clause A2 **open space**: inserted, on 10 April 2012, by [regulation 4(2)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 - Schedule 1 clause A2 **place of safety**: inserted, on 10 April 2012, by [regulation 4(2)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+- Schedule 1 clause A2 **potable water**: inserted, on 15 November 2021, by [section 206(2)](../../../act/public/2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Schedule 1 clause A2 **protected path**: revoked, on 10 April 2012, by [regulation 4(1)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 - Schedule 1 clause A2 **purpose group**: revoked, on 10 April 2012, by [regulation 4(1)](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326007) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
 - Schedule 1 clause A2 **radiocommunications**: inserted, on 31 October 2008, by [regulation 5](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644736) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
@@ -1715,7 +1724,7 @@ For the purposes of [clause C](#DLM164793), a *building* has one of the importan
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 11 June 1992.
 
@@ -1961,21 +1970,25 @@ Rebecca Kitteridge, <br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 8 March 2012.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Building Regulations 1992 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Building Regulations 1992 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Water Services Act 2021 (2021 No 36): [section 206(2)](../../../act/public/2021/36-water-services-act-2021.md#LMS374952)
 
 Building (Pools) Amendment Act 2016 (2016 No 71): [section 20](../../../act/public/2016/71-building-pools-amendment-act-2016.md#DLM6581370)
 
