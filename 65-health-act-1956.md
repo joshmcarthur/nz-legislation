@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2021-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 November 2021
+**Version as at:** 15 November 2021
 
 **Assent:** 25 October 1956
 
@@ -61,6 +61,8 @@ An Act to consolidate and amend the law relating to public health
 **Director-General** means the chief executive under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) of the Ministry of Health; and, in relation to any power or function delegated by that chief executive, includes any person to whom that chief executive has delegated that power or function
 
 **district health board** means a district health board established by or under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
+
+**drinking water standards** means the standards made under [section 47](../2021/36-water-services-act-2021.md#LMS374727) of the Water Services Act 2021
 
 **dwellinghouse** means any building, tent, caravan, or other structure or erection, whether permanent or temporary, that is used or intended to be used in whole or in part for human habitation, and includes the land and any outbuildings and appurtenances belonging thereto or usually enjoyed therewith
 
@@ -115,6 +117,11 @@ An Act to consolidate and amend the law relating to public health
 **personal health** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
 **personal health services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
+
+**potable water** means water that—
+
+- (a) is safe to drink; and
+- (b) complies with the drinking water standards
 
 **premises** includes any commercial premises, private premises, vehicle, ship, or aircraft
 
@@ -174,6 +181,7 @@ An Act to consolidate and amend the law relating to public health
 - Section 2(1) **Director-General**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 -
 - Section 2(1) **district health board**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) **drinking water standards**: inserted, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 2(1) **educational institution**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **educational institution** paragraph (b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) **environmental health officer**: replaced, on 1 July 1993, by [section 2(2)](../1993/24-health-amendment-act-1993.md#DLM295792) of the Health Amendment Act 1993 (1993 No 24).
@@ -199,6 +207,7 @@ An Act to consolidate and amend the law relating to public health
 - Section 2(1) **personal health**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(1) **personal health services**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(1) **port health officer**: repealed, on 26 November 1982, by section 2(b) of the Health Amendment Act 1982 (1982 No 34).
+- Section 2(1) **potable water**: inserted, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 2(1) **premises**: replaced, on 4 January 2017, by [section 4(3)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **public health**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(1) **public health order**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
@@ -1033,7 +1042,7 @@ Subject to the provisions of this Act, it shall be the duty of every local autho
 - (c) if satisfied that any nuisance, or any condition likely to be injurious to health or offensive, exists in the district, to cause all proper steps to be taken to secure the abatement of the nuisance or the removal of the condition:
 - (d) subject to the direction of the Director-General, to enforce within its district the provisions of all regulations under this Act for the time being in force in that district:
 - (e) to make bylaws under and for the purposes of this Act or any other Act authorising the making of bylaws for the protection of public health:
-- (f) to furnish from time to time to the medical officer of health such reports as to diseases, drinking water, and sanitary conditions within its district as the Director-General or the medical officer of health may require.
+- (f) to furnish from time to time to the medical officer of health such reports as to diseases and sanitary conditions within its district as the Director-General or the medical officer of health may require.
 
 1920 No 45 s 20
 
@@ -1044,7 +1053,7 @@ Subject to the provisions of this Act, it shall be the duty of every local autho
 - Section 23(d): amended, on 23 March 1987, by [section 7(2)](../1987/10-health-amendment-act-1987.md#DLM101380) of the Health Amendment Act 1987 (1987 No 10).
 - Section 23(e): amended, on 22 January 1996, by [section 3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
 - Section 23(f): replaced, on 22 January 1996, by [section 3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
-- Section 23(f): amended, on 1 July 2008, by [section 4](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969842) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 23(f): amended, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -2047,7 +2056,7 @@ The local authority shall cause printed copies of all its bylaws under this Act 
 
 <details><summary>Amendment history</summary>
 
-- Part 2A: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Part 2A: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -2055,34 +2064,19 @@ The local authority shall cause printed copies of all its bylaws under this Act 
 
 #### 69A Purpose
 
-(1) The purpose of this Part is to protect the health and safety of people and communities by promoting adequate supplies of safe and wholesome drinking water from all drinking-water supplies.
-
-(2) Accordingly, this Part—
-
-- (a) provides for the Ministry to maintain a register of all drinking-water suppliers; and
-- (b) provides for the Minister to issue or adopt drinking-water standards; and
-- (c) imposes a range of duties on drinking-water suppliers, including duties to—
-  - (i) monitor drinking water; and
-  - (ii) take all practicable steps to comply with the drinking-water standards; and
-  - (iii) implement risk management plans; and
-- (d) imposes a range of duties on water carriers; and
-- (e) provides for the appointment of drinking-water assessors to assess compliance with this Part, and sets out their functions and powers; and
-- (f) provides for the Director-General to recognise laboratories for the purposes of analysing drinking water; and
-- (g) sets out certain emergency powers that are available during public health emergencies relating to drinking water; and
-- (h) creates various offences; and
-- (i) provides for the dissemination of information about drinking water.
-
 <details><summary>Amendment history</summary>
 
-- Section 69A: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69A: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 ### Application of this Part
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Heading: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -2090,127 +2084,67 @@ The local authority shall cause printed copies of all its bylaws under this Act 
 
 #### 69B This Part generally to apply on commencement
 
-(1) The provisions of this Part (except [sections 69S to 69ZC](#DLM1410277)) apply on and after their commencement.
-
-(2) The provisions of [sections 69S to 69ZC](#DLM1410277) apply to drinking-water suppliers in accordance with [sections 69C to 69F](#DLM1409675).
-
-(3) [Section 69ZA](#DLM1410285) applies to a temporary drinking-water supplier on and after 1 July 2009.
-
 <details><summary>Amendment history</summary>
 
-- Section 69B: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69B: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1409675"></a>
 
 #### 69C Application of sections 69S to 69ZC generally
 
-(1) A drinking-water supplier who, on or after 1 July 2009 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council, commences supplying drinking water using a new drinking-water supply that is a large, medium, minor, small, neighbourhood, or rural agricultural drinking-water supply, must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that drinking-water supply, on and after the commencement of supply.
-
-(2) A networked supplier who uses a large drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2009 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
-
-(3) A networked supplier who uses a medium drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2010 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
-
-(4) A networked supplier who uses a minor drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2011 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
-
-(5) A networked supplier who uses a small drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2012 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
-
-(6) A networked supplier who uses a neighbourhood drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2013 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
-
-(7) Despite subsections (2) to (6), a networked supplier who uses a rural agricultural drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply on the latest of the following dates:
-
-- (a) 1 July 2013:
-- (b) the date on which the drinking-water standards are amended to make specific provision in respect of rural agricultural drinking-water supplies:
-- (c) any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
-
-(8) [Sections 69S to 69ZC](#DLM1410277) do not apply to a drinking-water supplier who—
-
-- (a) supplies drinking water from a supply that is smaller than a neighbourhood drinking-water supply; and
-- (b) is not a water carrier.
-
-(9) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 69C: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69C(1): 1 July 2012 appointed as date for the purposes of section 69C(1), on 26 June 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
-- Section 69C(2): amended, on 1 August 2019, by [section 4](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53618) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69C(2): 1 July 2012 appointed as date for the purposes of section 69C(2), on 26 June 2009, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
-- Section 69C(3): amended, on 1 August 2019, by [section 4](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53618) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69C(3): 1 July 2013 appointed as date for the purposes of section 69C(3), on 26 June 2009, by [clause 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
-- Section 69C(4): amended, on 1 August 2019, by [section 4](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53618) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69C(4): 1 July 2014 appointed as date for the purposes of section 69C(4), on 26 June 2009, by [clause 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
-- Section 69C(5): amended, on 1 August 2019, by [section 4](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53618) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69C(5): 1 July 2015 appointed as date for the purposes of section 69C(5), on 26 June 2009, by [clause 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
-- Section 69C(6): amended, on 1 August 2019, by [section 4](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53618) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69C(6): 1 July 2016 appointed as date for the purposes of section 69C(6), on 26 June 2009, by [clause 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
-- Section 69C(7): amended, on 1 August 2019, by [section 4](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53618) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69C(7): 1 July 2016 appointed as date for the purposes of section 69C(7), on 26 June 2009, by [clause 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
-- Section 69C(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 69C: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1409676"></a>
 
 #### 69D Application of sections 69S to 69ZC to bulk suppliers
 
-A bulk supplier must comply with [sections 69S to 69ZC](#DLM1410277) in respect of each supply of water made by that supplier to another drinking-water supplier, on and after the date on which any drinking-water supplier to whom the supply is made is required to comply with those sections in respect of their own supply.
-
 <details><summary>Amendment history</summary>
 
-- Section 69D: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69D: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1409677"></a>
 
 #### 69E Application of sections 69S to 69ZC to water carriers
 
-(1) A water carrier who supplies water provided by a networked supplier from a drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) on and after the date on which the supplier who operates the supply is required to comply with those sections, in respect of that supply.
-
-(2) A water carrier who provides water from a drinking-water supply operated by a person other than a networked supplier must comply with [sections 69S to 69ZC](#DLM1410277) on and after a date determined by the medical officer of health and notified in writing to the water carrier.
-
 <details><summary>Amendment history</summary>
 
-- Section 69E: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69E(1): amended, on 1 August 2019, by [section 16](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53628) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69E(2): amended, on 1 August 2019, by [section 16](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53628) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69E: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1409678"></a>
 
 #### 69F Bulk suppliers, networked suppliers, and water carriers may elect earlier compliance
 
-(1) Any bulk supplier, networked supplier, or water carrier may, by notice in writing to the Director-General, elect to comply with all the provisions of this Part before that person would be required to comply with those provisions under any of [sections 69C to 69E](#DLM1409675).
-
-(2) If any notice is given to the Director-General under subsection (1) the provisions of this Part apply to the bulk supplier, networked supplier, or water carrier concerned on and after the date on which the notice is received.
-
 <details><summary>Amendment history</summary>
 
-- Section 69F: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69F heading: amended, on 1 August 2019, by [section 17(1)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53629) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69F(1): amended, on 1 August 2019, by [section 17(2)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53629) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69F(2): amended, on 1 August 2019, by [section 17(2)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53629) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69F: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 ### Interpretation
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Heading: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -2218,271 +2152,43 @@ A bulk supplier must comply with [sections 69S to 69ZC](#DLM1410277) in respect 
 
 #### 69G Interpretation
 
-In this Part, unless the context otherwise requires,—
-
-**adequate supply**, in relation to the drinking water supplied to a property, means either—
-
-- (a) the minimum quantity of drinking water that is required by the occupants of that property, on an ongoing basis, for their ordinary domestic and food preparation use and sanitary needs; or
-- (b) if regulations have been made under [section 69ZZY(1)(a)](#DLM1410346) prescribing the quantity of drinking water, or a formula for determining the quantity of drinking water, that is an adequate supply to a property, the amount specified in, or calculated according to the formula set out in, those regulations
-
-**adverse aesthetic effect** means an effect on the colour, clarity, smell, taste, or general appearance of drinking water that exceeds any aesthetic guideline values set out in the drinking-water standards
-
-**bulk supplier** means a drinking-water supplier who supplies drinking water solely or primarily to another drinking-water supplier or suppliers
-
-**contamination** means,—
-
-- (a) in relation to raw water that does not normally require treatment to be suitable for use as drinking water, the introduction of a substance or organism into that water or a source of that water, which—
-  - (i) makes that water unpalatable or unsuitable for human consumption; or
-  - (ii) requires that water to be treated to make it palatable or suitable for human consumption; and
-- (b) in relation to raw water that normally requires treatment to become suitable for use as drinking water, the introduction of a substance or organism into that water or a source of that water, which makes that water unpalatable or unsuitable for human consumption, without intensified, or enhanced, or alternative, drinking-water treatment to make it palatable or suitable for human consumption
-
-**critical points**—
-
-- (a) means the points in a drinking-water supply at which it is possible for the supplier to eliminate, minimise, or isolate hazards to the drinking water that may result in failure to comply with this Part or with the drinking-water standards; and
-- (b) includes (without limitation) any points where drinking water is transferred from—
-  - (i) a networked supplier to a water carrier; or
-  - (ii) a water carrier to a networked supplier; or
-  - (iii) a bulk supplier to a networked supplier; or
-  - (iv) a networked supplier to any other networked supplier
-  - (v) *\[Repealed\]*
-  - (vi) *\[Repealed\]*
-
-**designated officer** means a person designated under [section 7A](#DLM306518) as a medical officer of health, or as a health protection officer
-
-**determinand** means—
-
-- (a) a substance or organism in water in circumstances where the extent to which any water contains that substance or organism may be determined or estimated reasonably accurately; or
-- (b) a characteristic or possible characteristic of water in circumstances where the extent to which any water exhibits that characteristic may be determined or estimated reasonably accurately
-
-**domestic and food preparation use**, in relation to water, means use for any of the following purposes:
-
-- (a) human consumption:
-- (b) preparing food or drink for human consumption:
-- (c) preparing or processing products ultimately intended for human consumption:
-- (d) washing utensils used for preparing, storing, or serving food or drink for human consumption:
-- (e) washing utensils used by people for eating or drinking:
-- (f) human oral hygiene
-
-**drinking water**—
-
-- (a) means—
-  - (i) water that is potable; or
-  - (ii) in the case of water available for supply, water that is—
-    - (A) held out by its supplier as being suitable for drinking and other forms of domestic and food preparation use, whether in New Zealand or overseas; or
-    - (B) supplied to people known by its supplier to have no reasonably available and affordable source of water suitable for drinking and other forms of domestic and food preparation use other than the supplier and to be likely to use some of it for drinking and other forms of domestic and food preparation use; but
-- (b) while standards applying to bottled water are in force under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802), does not include—
-  - (i) any bottled water that is covered by those standards; or
-  - (ii) any bottled water that is exported; and
-- (c) to avoid doubt, does not include any water used by animals or for irrigation purposes that does not enter a dwellinghouse or other building in which water is drunk by people or in which other domestic and food preparation use occurs
-
-**drinking-water assessor** means an individual appointed under [section 69ZK](#DLM1410296) as a drinking-water assessor
-
-**drinking-water emergency declaration** means a declaration under [section 69ZZA](#DLM1410318)
-
-**drinking-water register** means the register of drinking-water suppliers and supplies maintained under [section 69J](#DLM1410266)
-
-**drinking-water standards** means—
-
-- (a) standards issued or adopted under [section 69O](#DLM1410272); or
-- (b) if [section 14(5)](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970046) of the Health (Drinking Water) Amendment Act 2007 applies, the *Drinking-Water Standards for New Zealand 2000*
-
-**drinking-water supplier** means a person who supplies drinking water to people in New Zealand or overseas from a drinking-water supply, and—
-
-- (a) includes that person's employees, agents, lessees, and subcontractors while carrying out duties in respect of that drinking-water supply; and
-- (b) includes (without limitation)—
-  - (i) a networked supplier; and
-  - (ii) a water carrier; and
-  - (iii) *\[Repealed\]*
-  - (iv) a bulk supplier; and
-  - (v) any person or class of person declared by regulations made under [section 69ZZY](#DLM1410346) to be a drinking-water supplier for the purposes of this Part (a **prescribed supplier**); but
-- (c) does not include—
-  - (i) a temporary drinking-water supplier; or
-  - (ii) a self-supplier; or
-  - (iii) any person or class of person declared by regulations made under [section 69ZZY](#DLM1410346) not to be a drinking-water supplier for the purposes of this Part
-
-**drinking-water supply**—
-
-- (a) means a publicly or privately owned system for supplying drinking water to a person or group of persons, on a temporary or permanent basis, up to but not including the point of supply; and
-- (b) includes, without limitation, a networked reticulation system, a well, a reservoir, or a tanker
-
-**large drinking-water supply** means a drinking-water supply that is used to supply drinking water to more than 10 000 people for at least 60 days per year
-
-**maximum acceptable value**, in relation to a determinand, means a value stated in the drinking-water standards as the maximum extent to which drinking water may contain or exhibit that determinand without being likely to present a significant risk to an average person consuming that water over a lifetime
-
-**medium drinking-water supply** means a drinking-water supply that is used to supply drinking water to between 5 001 and 10 000 people (inclusive) for at least 60 days per year
-
-**minor drinking-water supply** means a drinking-water supply that is used to supply drinking water to between 501 and 5 000 people (inclusive) for at least 60 days per year
-
-**neighbourhood drinking-water supply** means a drinking-water supply that is used to supply drinking water to—
-
-- (a) between 25 and 100 people (inclusive) for at least 60 days per year; or
-- (b) any number of persons for at least 60 days per year if—
-  - (i) the number of those persons when multiplied by the number of days per year during which those persons receive water from that supply is 6 000 or greater; but
-  - (ii) the number of those persons is not greater than 100 on 60 or more days in any year
-
-**networked supplier**—
-
-- (a) means a drinking-water supplier who supplies drinking water from the place where the supply is to 1 or more other properties, by means of a pipe connecting those properties; but
-- (b) does not include a bulk supplier
-
-**owner**, in relation to any land (including buildings on that land), means the person who is for the time being entitled to the rent on that land or who would be so entitled if the land were let to a tenant for rent and includes—
-
-- (a) the owner of the fee simple of the land; and
-- (b) any person who has agreed in writing to purchase the land or any leasehold estate or interest in the land, or to take a lease of the land—
-  - (i) once the conditions in the agreement relating to the purchase have been satisfied; and
-  - (ii) if subparagraph (i) applies, while the agreement is in force
-
-**point of supply** means—
-
-- (a) in the case of drinking water supplied through a networked reticulated system to any property, whichever of the following is applicable:
-  - (i) the point of supply as defined in any bylaw, supply agreement, or local Act that applies in respect of that system:
-  - (ii) if subparagraph (i) does not apply, the point immediately on the property owner's side of the toby:
-  - (iii) if neither subparagraph (i) nor (ii) applies and there is no toby, the point at which that system joins the pipework that forms part of—
-    - (A) the water supply utility system from any building on that property; or
-    - (B) any other pipework on that property (whether or not used for the supply of drinking water):
-  - (iv) if neither subparagraph (i) nor (ii) applies, and there is no point referred to in subparagraph (iii), the last point at which the supply of water can be interrupted or stopped before it reaches any tap on the property:
-- (b) in the case of drinking water supplied by a water carrier, the end of the hose or fitting used by that carrier to supply drinking water from that carrier's means of transportation:
-- (c) in the case of drinking water placed into a container, the point at which the water is placed into that container
-
-**pollution** means the introduction of a substance or organism into drinking water or a drinking-water supply system that causes or may cause that water, or as the case requires, water in that system, to exceed the maximum acceptable values for determinands specified in the drinking-water standards
-
-**port** includes an anchorage, a harbour, and a wharf
-
-**potable**, in relation to drinking water, means water that does not contain or exhibit any determinands to any extent that exceeds the maximum acceptable values (other than aesthetic guideline values) specified in the drinking-water standards
-
-**raw water**—
-
-- (a) means water intended for domestic and food preparation use that has been taken from a source of water but—
-  - (i) has not been assessed for suitability for that use without treatment; or
-  - (ii) is not suitable for that use without treatment and has not yet been treated to make it suitable for that use; but
-- (b) does not include—
-  - (i) water that has been assessed as suitable for that use without treatment; or
-  - (ii) water that has been treated to make it suitable for that use; or
-  - (iii) water that has not entered any pipe, tank, or cistern leading from a source of raw water
-
-**rural agricultural drinking-water supply** means—
-
-- (a) a large, medium, minor, small, or neighbourhood drinking-water supply from which 75% or more of the water supplied—
-  - (i) is used for the purposes of agriculture; and
-  - (ii) does not enter a dwellinghouse or other building in which water is drunk by people or other domestic and food preparation use occurs; but
-- (b) does not include that part of a drinking-water supply that uses a single connection to provide water to—
-  - (i) a town; or
-  - (ii) a village or other place with a permanent population of 50 people or more that is used primarily for residential purposes
-
-**self-supplier** means a person who owns a drinking-water supply that is exclusively used to supply water to—
-
-- (a) 1 property that is also owned by that person; or
-- (b) 1 or more buildings that are also owned by that person
-
-**small drinking-water supply** means a drinking-water supply that—
-
-- (a) is used to supply drinking water to between 101 and 500 people (inclusive) for at least 60 days per year; and
-- (b) is not a drinking-water supply to which paragraph (a) or (b) of the definition of neighbourhood drinking-water supply applies
-
-**specified drinking-water supplier** has the meaning set out in [section 69J(1)(a)](#DLM1410266)
-
-**specified self-supplier** has the meaning set out in [section 69J(1)(b)](#DLM1410266)
-
-**temporary drinking-water supplier**—
-
-- (a) means a person who—
-  - (i) supplies drinking water to a place on a temporary basis for a particular event, function, or gathering where the number of persons attending on any one day is 25 or greater; or
-  - (ii) from time to time, supplies drinking water to any person (including the supplier), but not for more than 59 days per year in total; or
-  - (iii) supplies drinking water on a temporary basis when a drinking-water supply used to supply drinking water to a person or group of persons on a permanent basis is not functioning for any reason; but
-- (b) does not include—
-  - (i) a person who exports drinking water to another country; or
-  - (ii) any other person or class of person declared by regulations made under [section 69ZZY](#DLM1410346) not to be a temporary drinking-water supplier
-
-**toby**, in relation to any property, means the valve at the end of the service pipe that forms part of a networked reticulated system and that connects to the supply pipe forming part of—
-
-- (a) the water supply utility system of any building on the property; or
-- (b) any other pipework on the property (whether or not used for the supply of drinking water)
-
-**water carrier**—
-
-- (a) means any drinking-water supplier, temporary drinking-water supplier, or prescribed class of person who transports or otherwise supplies raw water or drinking water—
-  - (i) in trucks or other vehicles; or
-  - (ii) by rail; or
-  - (iii) in ships or other vessels; or
-  - (iv) by any means other than by pipes connecting the place where the supply is to the other property or properties to which the water is delivered from the place where the supply is to another property; but
-- (b) does not include any other person or class of person declared by regulations made under [section 69ZZY](#DLM1410346) not to be a water carrier
-
-**water safety plan** means a plan prepared and operated by a drinking-water supplier or other person under [section 69Z](#DLM1410284) or [69ZA](#DLM1410285)
-
-**wholesome**, in relation to drinking water, means—
-
-- (a) being potable; and
-- (b) not containing or exhibiting any determinand in an amount that exceeds the value stated in the guideline values for aesthetic determinands in the drinking-water standards as being the maximum extent to which drinking water may contain or exhibit the determinand without being likely to have an adverse aesthetic effect on the drinking water
-
-**working day** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002.
-
 <details><summary>Amendment history</summary>
 
-- Section 69G: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69G **critical points** paragraph (b)(v): repealed, on 1 August 2019, by [section 18(1)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53639) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69G **critical points** paragraph (b)(vi): repealed, on 1 August 2019, by [section 18(1)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53639) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69G **designated port or airport**: repealed, on 1 August 2019, by [section 18(2)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53639) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69G **drinking water** paragraph (b): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
-- Section 69G **drinking-water assessor**: replaced, on 1 August 2019, by [section 18(3)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53639) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69G **drinking-water supplier** paragraph (b)(iii): repealed, on 1 August 2019, by [section 18(4)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53639) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69G **medical officer of health**: repealed, on 1 August 2019, by [section 18(2)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53639) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69G **public health risk management plan**: repealed, on 5 December 2013, by [section 4(1)](../2013/119-health-amendment-act-2013.md#DLM5622408) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69G **rural agricultural drinking-water supply** paragraph (a)(i): amended, on 1 August 2019, by [section 18(5)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53639) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69G **rural agricultural drinking-water supply** paragraph (b): amended, on 1 August 2019, by [section 18(6)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53639) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69G **water safety plan**: inserted, on 5 December 2013, by [section 4(2)](../2013/119-health-amendment-act-2013.md#DLM5622408) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69G: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410262"></a>
 
 #### 69H All practicable steps
 
-(1) In this Part, **all practicable steps**, in relation to the achievement of any particular result by a person, means all steps to achieve that result that it is reasonably practicable to take in the circumstances, taking into account and weighing up all relevant matters, including—
-
-- (a) the nature and severity of the harm that may be suffered if the result is not achieved; and
-- (b) the current state of knowledge about the likelihood that harm of that nature and severity will be suffered if the result is not achieved; and
-- (c) the current state of knowledge about harm of that nature; and
-- (d) the current state of knowledge about the means available to achieve the result, and about the likely efficacy of each; and
-- (e) their availability; and
-- (f) their affordability, in light of the person’s financial position.
-
-(2) To avoid doubt, a person required by this Part to take all practicable steps is required to take those steps only in respect of circumstances that the person knows or ought reasonably to know about.
-
-(3) A person who wishes to rely on subsection (1)(f) as a reason for not taking any step or steps to achieve a result—
-
-- (a) must keep a full and complete record of that person’s financial position and those of any associated person (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007); and
-- (b) must, as soon as practicable and in any event not more than 28 days after being so requested by a drinking-water assessor or designated officer,—
-  - (i) produce evidence that the step or steps are not affordable, including a copy of the records referred to in paragraph (a); and
-  - (ii) justify to the assessor or officer why it was not practicable to take the step or steps.
-
 <details><summary>Amendment history</summary>
 
-- Section 69H: replaced, on 1 August 2019, by [section 5](../2019/41-health-drinking-water-amendment-act-2019.md#LMS180982) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69H: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410264"></a>
 
 #### 69I Part binds the Crown
 
-(1) This Part binds the Crown except as provided in subsection (2).
-
-(2) This Part does not apply in respect of drinking water supplied by the New Zealand Defence Force—
-
-- (a) other than through a networked supply; and
-- (b) in compliance with international drinking-water code QSTAG245 or other similar standard regulating the quality of drinking water used for military purposes.
-
 <details><summary>Amendment history</summary>
 
-- Section 69I: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69I: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 ### Registration of drinking-water suppliers and certain self-suppliers
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Heading: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -2490,142 +2196,67 @@ In this Part, unless the context otherwise requires,—
 
 #### 69J Drinking-water register
 
-(1) The Director-General must maintain a register of persons who are—
-
-- (a) networked suppliers, bulk suppliers, water carriers, or prescribed suppliers (**specified drinking-water suppliers**); or
-- (b) self-suppliers who supply water to community-purpose buildings owned by them (**specified self-suppliers**).
-
-(2) The purpose of the register is—
-
-- (a) to enable members of the public to know who is registered as a specified drinking-water supplier or a specified self-supplier and to provide information about their supplies or sources of water; and
-- (b) to facilitate the ability of the Director-General to provide information to drinking-water suppliers and specified self-suppliers; and
-- (c) to facilitate the exercise of the compliance, assessment, and enforcement functions and powers of drinking-water assessors, designated officers, and the Director-General.
-
-(3) The following particulars must be recorded in the register in respect of every person registered as a drinking-water supplier (other than as a water carrier) or as a specified self-supplier:
-
-- (a) the name and contact address (including the electronic address, if available) of the supplier:
-- (b) the nature of the person's drinking-water supply and the maximum daily volume it is capable of delivering:
-- (c) the date on which the supplier was registered:
-- (d) the source or sources of water used for drinking-water purposes:
-- (e) in the case of a drinking-water supplier, whether that person is a networked supplier, bulk supplier, or a prescribed supplier:
-- (f) any other particulars that may be required by or under this Part or regulations made under [section 69ZZY](#DLM1410346).
-
-(4) The following particulars must be recorded in the register in respect of every drinking-water supplier registered as a water carrier:
-
-- (a) the name and contact address (including the electronic address, if available) of the carrier:
-- (b) the date on which the water carrier was registered and the date of each renewal of that person's registration:
-- (c) the source or sources of raw water or drinking water that is transported by the water carrier:
-- (d) prescribed particulars relating to each vehicle, vessel, or rail wagon (and any associated equipment such as demountable tanks, hoses, and fittings) used by a water carrier to transport raw water or drinking water:
-- (e) any other particulars that may be required by or under this Part or regulations made under [section 69ZZY](#DLM1410346).
-
-(5) The register may also include any other information relevant to a drinking-water supplier, specified self-supplier, or a drinking-water supply that the Director-General considers appropriate.
-
 <details><summary>Amendment history</summary>
 
-- Section 69J: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69J(1)(a): amended, on 1 August 2019, by [section 19(1)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53640) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69J(3)(e): amended, on 1 August 2019, by [section 19(2)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53640) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69J: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410267"></a>
 
 #### 69K Applications for registration
 
-(1) A person who supplies or intends to supply drinking water from a drinking-water supply (other than as a self-supplier) must apply to the Director-General, in a manner approved by the Director-General, for registration on the drinking-water register.
-
-(2) Every specified self-supplier must apply to the Director-General, in a manner approved by the Director-General, for registration on the drinking-water register.
-
-(3) Every application for registration must be in the form provided for the purpose by the Director-General.
-
-(4) On receiving an application that complies with the requirements of this section, the Director-General must—
-
-- (a) register the person as a specified drinking-water supplier, or a specified self-supplier, and in the case of a person registered as a specified drinking-water supplier, also as—
-  - (i) a networked supplier; or
-  - (ii) a water carrier; or
-  - (iii) *\[Repealed\]*
-  - (iv) a bulk supplier; or
-  - (v) a prescribed supplier; and
-- (b) show the date of registration on the register; and
-- (c) notify the person in writing accordingly.
-
 <details><summary>Amendment history</summary>
 
-- Section 69K: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69K(4)(a)(iii): repealed, on 1 August 2019, by [section 20](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53641) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69K: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410268"></a>
 
 #### 69L Renewal of registration by water carriers
 
-(1) Every person registered as a water carrier must in each 12-month period, during a month allocated for the purpose by the Director-General, apply for a renewal of registration as a water carrier.
-
-(2) Every application for a renewal of registration must be in the form provided for the purpose by the Director-General, and must be accompanied by—
-
-- (a) a certificate, from a drinking-water assessor, no more than 3 months old, stating that the assessor has assessed the practices and procedures of the water carrier and certifies that those practices and procedures comply with this Part; and
-- (b) the prescribed particulars for each vehicle, vessel, or rail wagon (and any associated equipment such as demountable tanks, hoses, and fittings) used by the water carrier to transport raw water or drinking water.
-
-(3) On receiving an application that complies with the requirements of this section, the Director-General must, unless subsection (4) applies,—
-
-- (a) renew the registration of the person as a water carrier, showing the date of renewal of registration; and
-- (b) notify the person in writing accordingly.
-
-(4) The Director-General may refuse to renew the registration of a person as a water carrier if the Director-General is satisfied that the water carrier—
-
-- (a) has failed to comply with the requirements of this Part; or
-- (b) is unable to comply with the requirements of this Part.
-
 <details><summary>Amendment history</summary>
 
-- Section 69L: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69L: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410269"></a>
 
 #### 69M Duty to update details on register
 
-(1) A drinking-water supplier or specified self-supplier who intends to change any particulars that are recorded in respect of that person or that person's drinking-water supply on the drinking-water register or to cease operation as a supplier must notify the Director-General, in writing, of the change and the proposed date of the change, at least 2 weeks before the proposed date of the change.
-
-(2) A water carrier who intends to cease operation as a carrier or to change any particulars that are recorded in respect of that person or in respect of any vehicle, vessel, or rail wagon used for water transportation or who begins to use a vehicle, vessel, or rail wagon (and any associated equipment such as demountable tanks, hoses, and fittings) for the purposes of water transportation or who ceases to use a vehicle, vessel, or rail wagon for the purposes of water transportation must notify the Director-General, in writing, of the change and the proposed date of the change.
-
-(3) A notice under subsection (1) or (2) must be given as soon as practicable after the details of the proposed change are known to the supplier.
-
 <details><summary>Amendment history</summary>
 
-- Section 69M: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69M: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410270"></a>
 
 #### 69N Removal from register
 
-(1) The Director-General must remove a person's name from the drinking-water register if—
-
-- (a) that person is registered as a water carrier or as a specified self-supplier, and applies to the Director-General, in writing, to have that person's name removed from the register; and
-- (b) the Director-General is satisfied that the person has ceased to carry on business as a water carrier or has ceased to be a specified self-supplier, as the case requires.
-
-(2) The Director-General may remove the name of any person registered as a water carrier from the drinking-water register if the Director-General is satisfied that the water carrier—
-
-- (a) has failed to comply with the requirements of this Part; or
-- (b) is unable to comply with the requirements of this Part.
-
-(3) Despite subsections (1) and (2), the Director-General may retain on the register all relevant details relating to the water-supply activities of a person whose name has been removed from the register, if the fact of that removal is clearly noted on the register to avoid any confusion.
-
 <details><summary>Amendment history</summary>
 
-- Section 69N: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69N: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 ### Drinking-water standards
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Heading: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -2633,89 +2264,25 @@ In this Part, unless the context otherwise requires,—
 
 #### 69O Minister may issue, adopt, amend, or revoke drinking-water standards
 
-(1) The Minister may, by written notice,—
-
-- (a) issue or adopt standards applicable to drinking water; and
-- (b) revoke or amend any existing standards.
-
-(2) Standards issued or adopted under this section may, without limitation, specify or provide for all or any of the following:
-
-- (a) requirements for drinking water safety (including requirements relating to the transportation of raw water or drinking water):
-- (b) requirements for drinking water composition, including—
-  - (i) maximum amounts of substances or organisms or contaminants or residues that may be present in drinking water; and
-  - (ii) maximum amounts of substances that may be present in drinking water; and
-  - (iii) maximum acceptable values for chemical, radiological, microbiological, and other characteristics of drinking water:
-- (c) criteria and procedures for demonstrating compliance with the standards, including the methods or tests by which the levels of determinands present in raw water or drinking water must be calculated or ascertained:
-- (d) monitoring analytical and calibration requirements, including minimum sampling and testing frequencies, and procedural requirements relating to sampling and analysis:
-- (e) performance standards that drinking-water suppliers, drinking-water assessors, and recognised laboratories are required to meet when sampling and testing raw water or drinking water:
-- (f) remedial actions to be taken if non-compliance with different aspects of the standards is detected:
-- (g) records that must be kept by drinking-water suppliers:
-- (h) any other matters relating to raw water or drinking water that may affect public health.
-
-(3) Standards issued or adopted under this section—
-
-- (a) may include guideline values for aesthetic determinands for avoiding adverse aesthetic effects in drinking water; and
-- (b) may contain different provisions for different categories of bulk supplier, networked supplier, or water carrier, or different provisions for each class of drinking-water supplier; but
-- (c) must not include any requirement that fluoride be added to drinking water.
-
-(4) Despite [clause 5](../2020/40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020, the Minister may not delegate any of the powers conferred by subsection (1).
-
-(5) Standards issued or adopted under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-|  | • notify it in the *Gazette* with a statement giving a general indication of its nature and the places where current copies of the standard are available for inspection (but that statement is not required for a revocation) |  |
-|  | • ensure that current copies of the standards are available for inspection by members of the public free of charge |  |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 69O: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69O(3)(b): amended, on 1 August 2019, by [section 21](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53642) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69O(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 69O(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 69O: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410273"></a>
 
 #### 69P Minister must consult before issuing, adopting, or amending drinking-water standards
 
-(1) The Minister must not issue, adopt, or amend drinking-water standards unless the Minister is satisfied that adequate consultation has been carried out with respect to the proposed standards or proposed amendments, including (without limitation)—
-
-- (a) adequate and appropriate notice of the intention to issue, adopt, or amend the standards published in accordance with subsection (3); and
-- (b) a reasonable opportunity for interested persons to make submissions; and
-- (c) appropriate consideration of any submissions received.
-
-(2) Despite subsection (1), the Minister is not required to consult anyone if the Minister is satisfied that—
-
-- (a) the standards need to be issued, adopted, or amended either—
-  - (i) urgently; or
-  - (ii) to deal with transitional issues; or
-- (b) the amendment is minor and will not adversely and substantially affect the interest of any person.
-
-(3) The notice under subsection (1)(a) must be published—
-
-- (a) on an Internet site to which the public has free access; or
-- (b) in 1 or more newspapers circulating in the area likely to be affected by the matter to which the notice relates.
-
-(4) The Minister may also publish the notice in any other way the Minister considers desirable.
-
 <details><summary>Amendment history</summary>
 
-- Section 69P: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69P(1): amended, on 1 August 2019, by [section 6(1)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53619) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69P(1)(a): amended, on 1 August 2019, by [section 6(2)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53619) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69P(3): inserted, on 1 August 2019, by [section 6(3)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53619) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69P(4): inserted, on 1 August 2019, by [section 6(3)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53619) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69P: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410274"></a>
 
@@ -2733,19 +2300,19 @@ In this Part, unless the context otherwise requires,—
 
 #### 69R Commencement of drinking-water standards
 
-Drinking-water standards (and any amendments to those standards) come into force on a day that is at least 28 days after the date of publication.
-
 <details><summary>Amendment history</summary>
 
-- Section 69R: replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 69R: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 ### Duties of drinking-water suppliers and temporary drinking-water suppliers
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Heading: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -2753,463 +2320,223 @@ Drinking-water standards (and any amendments to those standards) come into force
 
 #### 69S Duty of suppliers in relation to provision of drinking water
 
-(1) Every networked supplier, bulk supplier, and water carrier must ensure that an adequate supply of drinking water is provided to each point of supply to which that supplier supplies drinking water.
-
-(2) Subsection (1) does not—
-
-- (a) require a networked supplier or a bulk supplier to ensure the uninterrupted provision of drinking water to all points of supply at all times; or
-- (b) prevent a networked supplier or a bulk supplier restricting or interrupting the provision of drinking water to any point of supply, if, in the opinion of the supplier, such action is necessary for the purposes—
-  - (i) of planned maintenance or improvement; or
-  - (ii) of emergency repairs.
-
-(3) Any restriction or interruption of the provision of drinking water by a networked supplier or a bulk supplier in reliance on subsection (2)(a) must not exceed 8 hours on any one occasion unless,—
-
-- (a) in the event of planned works,—
-  - (i) approval has been given by the medical officer of health; and
-  - (ii) the supplier has taken all practicable steps to warn the affected persons before the restriction or interruption of the provision of water occurs; or
-- (b) in the event of an emergency,—
-  - (i) the supplier notifies the medical officer of health of the reasons for the interruption or restriction as soon as practicable and, in any event, not later than 24 hours after the commencement of the interruption or restriction; and
-  - (ii) the supplier has taken all practicable steps to advise the affected persons of the restriction to or interruption of the provision of water.
-
-(4) A networked supplier or bulk supplier—
-
-- (a) may restrict supply to a point of supply if the relevant customer has unpaid accounts for any previous supply of drinking water or has failed to remedy water leaks that the customer is obliged to remedy; but
-- (b) must, despite any non-payment or failure referred to in paragraph (a), continue to provide an adequate supply of drinking water.
-
-(5) This section is subject to [section 69T](#DLM1410278) and to any contrary provisions in the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
-
 <details><summary>Amendment history</summary>
 
-- Section 69S: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69S(1): amended, on 1 August 2019, by [section 8](../2019/41-health-drinking-water-amendment-act-2019.md#LMS180987) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69S: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410278"></a>
 
 #### 69T Duties where risk to water is actual or foreseeable
 
-If any drinking-water supplier considers that its ability to maintain an adequate supply of drinking water is or may be at imminent risk for any reason, it must—
-
-- (a) notify the medical officer of health, Fire and Emergency New Zealand, and the territorial authorities and regional councils in the area where the water is supplied of the circumstances giving rise to the risk; and
-- (b) request that 1 or more of those territorial authorities and regional councils exercise its powers under any enactment (for example, by making a bylaw to restrict the use of water for other than essential purposes) to assist that supplier to continue to provide an adequate supply of drinking water; and
-- (c) if the supplier is a bulk supplier, notify the drinking-water supplier to which the bulk supplier supplies water of the circumstances giving rise to the risk.
-
 <details><summary>Amendment history</summary>
 
-- Section 69T: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69T(a): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 69T: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410279"></a>
 
 #### 69U Duty to take reasonable steps to contribute to protection of source of drinking water
 
-(1) Every drinking-water supplier must take reasonable steps to—
-
-- (a) contribute to the protection from contamination of each source of raw water from which that drinking-water supplier takes raw water:
-- (b) protect from contamination all raw water used by that drinking-water supplier.
-
-(2) Every drinking-water supplier who is a bulk supplier or a networked supplier must take reasonable steps to protect from pollution all aspects of the drinking-water supply system of that drinking-water supplier.
-
-(3) Every drinking-water supplier who is a water carrier must take reasonable steps to protect from contamination or pollution all aspects of the water supply operation of that water carrier.
-
-(4) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 69U: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69U(4): repealed, on 1 August 2019, by [section 9](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53622) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69U: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410280"></a>
 
 #### 69V Duty to comply with drinking-water standards
 
-(1) Every drinking-water supplier must ensure that the drinking water supplied by that supplier complies with the drinking-water standards.
-
-(2) A drinking-water supplier complies with subsection (1) if the supplier implements those provisions of the supplier's approved water safety plan relating to the drinking-water standards to the satisfaction of a drinking-water assessor.
-
-(3) Subsection (2) does not limit the ways in which a drinking-water supplier is able to comply with subsection (1).
-
-(4) Subsection (1) applies to each drinking-water supplier subject to any exemption or variation that has been granted to that supplier under [section 69ZZD(2)(k)](#DLM1410321).
-
-(5) Subsection (1) does not apply to those drinking-water standards that are identified in those standards as guideline values for aesthetic determinands for avoiding adverse aesthetic effects in drinking water.
-
 <details><summary>Amendment history</summary>
 
-- Section 69V: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69V heading: amended, on 1 August 2019, by [section 10(1)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS180990) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69V(1): amended, on 1 August 2019, by [section 10(2)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS180990) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69V(2): amended, on 1 August 2019, by [section 10(3)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS180990) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69V(2): amended, on 5 December 2013, by [section 5](../2013/119-health-amendment-act-2013.md#DLM5622412) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69V: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410281"></a>
 
 #### 69W Duty to take reasonable steps to supply wholesome drinking water
 
-Every drinking-water supplier must take reasonable steps to ensure that the drinking water supplied by that drinking-water supplier is wholesome.
-
 <details><summary>Amendment history</summary>
 
-- Section 69W: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69W: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410282"></a>
 
 #### 69X Duties in relation to new water sources
 
-Before connecting a new source of raw water to the drinking-water supply, a drinking-water supplier must ensure that raw water from that new source,—
-
-- (a) if untreated, will contain no determinands that exceed the maximum acceptable values specified in the drinking-water standards when it is supplied; or
-- (b) is, or will be, treated in such a way that it will contain no determinands that exceed the maximum acceptable values specified in those standards when it is supplied.
-
 <details><summary>Amendment history</summary>
 
-- Section 69X: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69X: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410283"></a>
 
 #### 69Y Duty to monitor drinking water
 
-(1) Every drinking-water supplier must monitor the drinking water supplied or transported by that drinking-water supplier to—
-
-- (a) determine whether it complies with the drinking-water standards; and
-- (b) detect and assess public health risks generally.
-
-(2) Monitoring under subsection (1) must be carried out in accordance with the drinking-water standards.
-
 <details><summary>Amendment history</summary>
 
-- Section 69Y: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69Y: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410284"></a>
 
 #### 69Z Duty to prepare and implement water safety plan
 
-(1) Every drinking-water supplier must, on or before the date on which this section begins to apply to that drinking-water supplier, prepare in writing either or both of the following, whichever is applicable:
-
-- (a) a water safety plan in relation to that drinking-water supplier's drinking-water supply:
-- (b) in the case of a drinking-water supplier who is a water carrier, a water safety plan in relation to that water carrier's method of transporting raw water or drinking water.
-
-(2) A water safety plan prepared under subsection (1) must,—
-
-- (a) if prepared by a drinking-water supplier in relation to that drinking-water supplier's drinking-water supply,—
-  - (i) identify the public health risks (if any) associated with that drinking-water supply; and
-  - (ii) identify critical points in that drinking-water supply; and
-  - (iii) identify mechanisms for—
-    - (A) preventing public health risks arising in that drinking-water supply; and
-    - (B) reducing and eliminating those risks if they do arise; and
-  - (iv) include information about the estimated costs and benefits of the mechanisms referred to in subparagraph (iii); and
-  - (v) set out a timetable for managing the public health risks that have been identified as being associated with that drinking-water supply; and
-  - (vi) comply with any additional requirements imposed by the Director-General by notice in writing given to the supplier, as to the content and format of water safety plans:
-- (b) if prepared by a water carrier in relation to that water carrier's method of transporting raw water or drinking water,—
-  - (i) identify the public health risks (if any) associated with that method of transporting raw water or drinking water; and
-  - (ii) identify critical points in that method of transporting raw water or drinking water; and
-  - (iii) identify mechanisms for—
-    - (A) preventing public health risks arising from that method of transportation; and
-    - (B) reducing and eliminating those risks if they do arise; and
-  - (iv) set out a timetable for managing the public health risks that have been identified as being associated with that method of transportation; and
-  - (v) comply with any additional requirements imposed by the Director-General by notice in writing given to the water carrier as to the content and format of water safety plans (including, without limitation, any requirement contained in a model plan issued by the Director-General).
-
-(3) A water safety plan may incorporate other material by reference if that incorporation helps the plan to comply with the requirements of subsection (2).
-
-(4) Every drinking-water supplier's water safety plan must be submitted by the drinking-water supplier to a drinking-water assessor for approval.
-
-(5) A drinking-water assessor—
-
-- (a) must, within 20 working days after receiving a water safety plan submitted under subsection (4),—
-  - (i) decide to approve it or disapprove it; or
-  - (ii) require its alteration within a specified period; or
-  - (iii) require the provision of more information within a specified period; and
-- (b) if the assessor issues a requirement under paragraph (a)(ii) or (iii), may, after any alteration to the water safety plan that is considered necessary by the assessor and made by agreement with the supplier or the water carrier, as the case may be, approve that plan.
-
-(6) The period of 20 working days referred to in subsection (5)(a) ceases to run during any specified period referred to in subsection (5)(a)(ii) or (iii).
-
-(7) If a drinking-water assessor does not approve a water safety plan, the assessor must notify the drinking-water supplier and give reasons for the non-approval.
-
-(8) Every drinking-water supplier must—
-
-- (a) take all practicable steps to ensure that the supplier's water safety plan is approved under subsection (5) within a 12-month period after the date on which this section begins to apply to the supplier (excluding any specified period referred to in subsection (5)(a)(ii) or (iii)):
-- (b) start to implement a water safety plan within 1 month after the date on which that plan is approved under subsection (5):
-- (c) take all reasonable steps to—
-  - (i) comply with the timetable set out in the supplier’s water safety plan in accordance with subsection (2)(a)(v) and (b)(iv); and
-  - (ii) manage and control the critical points identified in the supplier’s water safety plan.
-
-(9) This section does not apply to a drinking-water supplier who supplies drinking water from a small drinking-water supply or a neighbourhood drinking-water supply.
-
 <details><summary>Amendment history</summary>
 
-- Section 69Z: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69Z heading: amended, on 5 December 2013, by [section 6(1)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69Z(1)(a): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69Z(1)(b): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69Z(2): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69Z(2)(a)(vi): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69Z(2)(b)(v): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69Z(3): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69Z(4): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69Z(5)(a): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69Z(5)(b): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69Z(7): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69Z(8)(a): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69Z(8)(b): amended, on 1 August 2019, by [section 11(1)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53623) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69Z(8)(b): amended, on 5 December 2013, by [section 6(2)](../2013/119-health-amendment-act-2013.md#DLM5622413) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69Z(8)(c): inserted, on 1 August 2019, by [section 11(2)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53623) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69Z: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410285"></a>
 
 #### 69ZA Medical officer of health may require preparation and implementation of water safety plan
 
-(1) Despite [section 69Z(9)](#DLM1410284), a medical officer of health may, if he or she considers it to be in the interests of public health to do so, require a drinking-water supplier who supplies drinking water from a small drinking-water supply, a neighbourhood drinking-water supply, or a temporary drinking-water supplier, to prepare and implement a water safety plan in relation to that supplier's drinking-water supply.
-
-(2) A water safety plan under subsection (1) must—
-
-- (a) identify the public health risks (if any) associated with that drinking-water supply; and
-- (b) identify critical points in that drinking-water supply; and
-- (c) identify mechanisms for—
-  - (i) preventing public health risks arising in that drinking-water supply; and
-  - (ii) reducing and eliminating those risks if they do arise; and
-- (d) set out a timetable for managing the public health risks that have been identified as being associated with that drinking-water supply; and
-- (e) comply with any additional requirements imposed by the Director-General and notified to the supplier in accordance with subsection (3), as to the content and format of water safety plans.
-
-(3) If a medical officer of health requires a supplier of the kind referred to in subsection (1) to prepare and implement an approved water safety plan, that requirement must—
-
-- (a) be made by notice in writing; and
-- (b) specify the date by which the supplier must prepare and submit a draft plan to a drinking-water assessor for approval; and
-- (c) specify the date by which the supplier must implement an approved plan.
-
-(4) The dates specified in accordance with subsection (3)(b) and (c) must be reasonable.
-
-(5) If a drinking-water supplier or temporary drinking-water supplier receives a notice under this section, that supplier must comply with that notice and the provisions of [section 69Z(4) to (8)](#DLM1410284) apply with any necessary modifications.
-
-(6) A medical officer of health may not make any requirement under subsection (1) in respect of any drinking-water supply unless—
-
-- (a) the drinking-water supply is used by at least 25 people; and
-- (b) the persons who use the supply (other than the occupiers of the property on which it is situated) have access to it for more than 60 days in each year.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZA: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69ZA heading: amended, on 5 December 2013, by [section 7(1)](../2013/119-health-amendment-act-2013.md#DLM5622414) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69ZA(1): amended, on 5 December 2013, by [section 7(2)](../2013/119-health-amendment-act-2013.md#DLM5622414) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69ZA(2): amended, on 5 December 2013, by [section 7(2)](../2013/119-health-amendment-act-2013.md#DLM5622414) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69ZA(2)(e): amended, on 5 December 2013, by [section 7(2)](../2013/119-health-amendment-act-2013.md#DLM5622414) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69ZA(3): amended, on 5 December 2013, by [section 7(2)](../2013/119-health-amendment-act-2013.md#DLM5622414) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZA: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410286"></a>
 
 #### 69ZB Duration of plans
 
-A water safety plan approved under [section 69Z](#DLM1410284) or [69ZA](#DLM1410285) remains in force—
-
-- (a) for the period of time stated in the plan; or
-- (b) if the period of time stated in the plan exceeds 5 years from the date of completion or approval or if no period is stated in the plan, until the date that is 5 years after the date on which the plan is completed or approved or most recently reviewed or approved, whichever occurs later.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZB: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69ZB: amended, on 5 December 2013, by [section 8](../2013/119-health-amendment-act-2013.md#DLM5622415) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZB: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410287"></a>
 
 #### 69ZC Review and renewal of plans
 
-(1) Not later than 2 months before a water safety plan approved under [section 69Z](#DLM1410284) or [69ZA](#DLM1410285) is due to expire, the drinking-water supplier who prepared the plan must—
-
-- (a) review it, to assess whether it needs to be altered for any reason or replaced with a new plan; and
-- (b) submit the existing, revised, or new plan to a drinking-water assessor under [section 69Z(4)](#DLM1410284).
-
-(2) The provisions of [sections 69Z(4) to (8)](#DLM1410284) and [69ZA](#DLM1410285) apply in respect of any existing, revised, or new plan submitted to a drinking-water assessor under section 69Z(4), in accordance with this section.
-
-(3) This section does not apply in respect of any person who, as at the date when the relevant water safety plan expires, has ceased to be—
-
-- (a) a drinking-water supplier; or
-- (b) a drinking-water supplier of a kind who is required to prepare and implement a water safety plan; or
-- (c) in the case of a temporary drinking-water supplier who was required to prepare and implement a water safety plan, a temporary drinking-water supplier.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZC: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69ZC(1): amended, on 5 December 2013, by [section 9](../2013/119-health-amendment-act-2013.md#DLM5622416) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69ZC(3): amended, on 5 December 2013, by [section 9](../2013/119-health-amendment-act-2013.md#DLM5622416) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69ZC(3)(b): amended, on 5 December 2013, by [section 9](../2013/119-health-amendment-act-2013.md#DLM5622416) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69ZC(3)(c): amended, on 5 December 2013, by [section 9](../2013/119-health-amendment-act-2013.md#DLM5622416) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZC: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410288"></a>
 
 #### 69ZD Duty to keep records and make them available
 
-(1) Every drinking-water supplier and every temporary drinking-water supplier who is required to prepare a water safety plan under [section 69Z](#DLM1410284) or [69ZA](#DLM1410285) must—
-
-- (a) keep records that contain sufficient information to enable a drinking-water assessor to ascertain whether or not that drinking-water supplier or temporary drinking-water supplier is complying with the requirements of—
-  - (i) this Part; and
-  - (ii) the drinking-water standards; and
-  - (iii) that drinking-water supplier's or temporary drinking-water supplier's water safety plan; and
-- (b) keep records of any other risk management plan relevant to that supplier's supply.
-
-(2) Without limiting subsection (1), in the case of a drinking-water supplier, the records kept must include details of—
-
-- (a) the steps taken to prevent contamination of the raw water used by that drinking-water supplier; and
-- (b) the steps taken to maintain the quality of that raw water and to protect its source or sources; and
-- (c) the source or sources from which the raw water used by the drinking-water supplier to supply drinking water is obtained; and
-- (d) the treatment of that drinking water; and
-- (e) any risk analysis, or asset management or emergency management plans undertaken or devised by the supplier to assist the supplier to comply with the supplier's duties under this Part; and
-- (f) the steps taken by the drinking-water supplier to protect that drinking water from pollution after it has been treated or assessed as not in need of treatment, and before it is supplied to the point of supply; and
-- (g) the monitoring of that drinking water; and
-- (h) any complaints received from its customers or users in relation to that drinking water, and the actions taken in relation to those complaints.
-
-(3) Without limiting subsection (1), in the case of a drinking-water supplier who is a water carrier, the records kept must include—
-
-- (a) details of the steps taken by that water carrier to protect the raw water carried by that carrier from contamination and the drinking water transported by that water carrier from pollution before or during transportation; and
-- (b) details of the monitoring of that raw water or drinking water; and
-- (c) details of any complaints received in relation to that raw water or drinking water, and the actions taken in relation to those complaints; and
-- (d) the keeping in each vehicle, vessel, or rail wagon used to transport water of all the information required to be kept by regulations made under this Act.
-
-(4) Records kept under this section must be made available, on request by a drinking-water assessor or designated officer, for inspection or assessment by the assessor or officer.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZD: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69ZD(1): amended, on 5 December 2013, by [section 10](../2013/119-health-amendment-act-2013.md#DLM5622417) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69ZD(1)(a)(iii): amended, on 5 December 2013, by [section 10](../2013/119-health-amendment-act-2013.md#DLM5622417) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZD: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410289"></a>
 
 #### 69ZE Duty to investigate complaints
 
-Every drinking-water supplier who receives a complaint about the quality (including the wholesomeness) of the drinking water supplied by that supplier, or, as the case may require, transported by that supplier in the supplier's capacity as a water carrier, must investigate that complaint and,—
-
-- (a) if the complaint relates to the wholesomeness of the drinking water and is upheld, take all reasonable steps to improve the wholesomeness of that drinking water; or
-- (b) if the complaint relates to a failure to meet the drinking-water standards and is upheld, take the appropriate remedial action specified in [section 69ZF](#DLM1410290).
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZE: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZE: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410290"></a>
 
 #### 69ZF Duty to take remedial action if drinking-water standards breached
 
-(1) Every drinking-water supplier who becomes aware that the drinking water supplied by that supplier, or, as the case requires, transported by that supplier in the supplier's capacity as a water carrier, is not meeting the drinking-water standards must—
-
-- (a) take all practicable steps to carry out the appropriate remedial action set out in the drinking-water standards to correct the problem; or
-- (b) if no remedial action is set out in the drinking-water standards, take all practicable steps to correct the problem.
-
-(2) If a drinking-water supplier implementing provisions of an approved water safety plan for the purpose of [section 69V(2)](#DLM1410280) becomes aware of a risk to the drinking-water supply, the supplier must take all practicable steps to correct the problem.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZF: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69ZF(2): inserted, on 1 August 2019, by [section 12](../2019/41-health-drinking-water-amendment-act-2019.md#LMS180993) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69ZF: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410291"></a>
 
 #### 69ZG Duty to provide reasonable assistance to drinking-water assessors, designated officers, and medical officers of health
 
-(1) Every drinking-water supplier must, at all reasonable times, provide—
-
-- (a) the means required by a drinking-water assessor for an entry, inspection, examination, or inquiry, or to enable the exercise of any other power set out in [section 69ZP](#DLM1410301); and
-- (b) the means required by a designated officer for an entry, inspection, examination, or inquiry, or to enable the exercise of any other power set out in [section 69ZP](#DLM1410301), or any other power conferred by this Part; and
-- (c) reasonable assistance to a medical officer of health to enable that officer to exercise any power set out in [section 69ZJ](#DLM1410294).
-
-(2) Every temporary drinking-water supplier must, at all reasonable times, provide reasonable assistance to a medical officer of health for the exercise of any power set out in [section 69ZJ](#DLM1410294).
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZG: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZG: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410292"></a>
 
 #### 69ZH Duty to provide information to territorial authority
 
-(1) This section applies to a drinking-water supplier who considers that the connection of additional residential properties to that supplier's drinking-water supply may compromise the supplier's ability to provide an adequate supply of drinking water to any property.
-
-(2) If this section applies, the drinking-water supplier must notify each territorial authority in which the affected properties are located either—
-
-- (a) that the supplier will not connect any further residential properties to the supplier's drinking-water supply; or
-- (b) that any further residential properties that are connected to the supplier's drinking-water supply will be subject to conditions limiting the amount of water to be supplied.
-
-(3) A drinking-water supplier who has notified a territorial authority under subsection (2) may withdraw that notice at any time if the circumstances described in subsection (1) no longer exist.
-
-(4) A drinking-water supplier who has notified a territorial authority under subsection (2)(a) may refuse to connect further residential properties to that supplier's drinking-water supply after the date of that notice.
-
-(5) A drinking-water supplier who has notified a territorial authority under subsection (2)(b) may impose conditions limiting the amount of drinking water supplied to any further residential properties that are connected to that supplier's drinking-water supply after the date of that notice.
-
-(6) No condition may be imposed under subsection (5) limiting the amount of drinking water to be supplied to a residential property to such an extent that there is no adequate supply (as defined in [section 69G](#DLM1409680)) to that property.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZH: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZH: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410293"></a>
 
 #### 69ZI Temporary supplier to notify medical officer of health of source and quality of raw water
 
-(1) Every temporary drinking-water supplier must advise the medical officer of health, in writing, of—
-
-- (a) each source of raw water to be used by that supplier to supply drinking water; and
-- (b) the quality of the raw water taken from that source.
-
-(2) The advice referred to in subsection (1) must be given—
-
-- (a) as early as practicable before the supplier begins to supply drinking water from raw water taken from the source; or
-- (b) as soon as practicable after the supplier has begun supplying drinking water that was raw water taken from the source if, due to an unforeseen event, it is necessary, as a matter of urgency, to supply drinking water that was raw water taken from the source.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZI: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZI: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410294"></a>
 
 #### 69ZJ Powers of medical officer of health relating to temporary drinking-water suppliers
 
-(1) A medical officer of health may, by notice in writing, impose reasonable requirements on a temporary drinking-water supplier to monitor the drinking water supplied by that supplier.
-
-(2) A medical officer of health may, by notice in writing, prohibit a temporary drinking-water supplier from supplying drinking water from a particular source.
-
-(3) A temporary drinking-water supplier must comply with a notice issued to that supplier under subsection (1) or (2).
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZJ: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZJ: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 ### Drinking-water assessors and designated officers
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Heading: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -3217,352 +2544,175 @@ Every drinking-water supplier who receives a complaint about the quality (includ
 
 #### 69ZK Director-General may appoint drinking-water assessors
 
-(1) The Director-General may appoint 1 or more individuals as drinking-water assessors on any terms and conditions that the Director-General considers appropriate (including, without limitation, terms enabling the Director-General to suspend or revoke the appointment in any specified circumstances).
-
-(2) Before appointing an individual as a drinking-water assessor, the Director-General must be satisfied that the individual—
-
-- (a) has the experience, technical competence, and other qualifications to undertake the functions of a drinking-water assessor; and
-- (b) *\[Repealed\]*
-- (c) has in place effective arrangements to avoid or manage any conflicts of interest that may arise.
-
-(3) *\[Repealed\]*
-
-(4) No individual appointed by the Director-General under subsection (1) to be a drinking-water assessor is, because of that appointment, employed in the public service for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](47-superannuation-act-1956.md#DLM446000).
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZK: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69ZK(1): amended, on 1 August 2019, by [section 13(1)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53624) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69ZK(2): amended, on 1 August 2019, by [section 13(2)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53624) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69ZK(2): amended, on 1 August 2019, by [section 13(3)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53624) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69ZK(2)(b): repealed, on 1 August 2019, by [section 13(4)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53624) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69ZK(3): repealed, on 1 August 2019, by [section 13(4)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53624) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69ZK(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 69ZK(4): amended, on 1 August 2019, by [section 13(5)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53624) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69ZK: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410297"></a>
 
 #### 69ZL Functions of drinking-water assessors
 
-(1) The functions of a drinking-water assessor are—
-
-- (a) to assess the performance of drinking-water suppliers to determine whether or not they are—
-  - (i) complying with the requirements of this Part; and
-  - (ii) complying with the requirements of the drinking-water standards; and
-  - (iii) implementing their water safety plans; and
-- (b) to notify designated officers and drinking-water suppliers of any non-compliance with those requirements; and
-- (c) to ensure that records from which compliance, or non-compliance, with those requirements may be ascertained are provided to the Director-General; and
-- (d) to provide information to the Director-General in relation to the compliance of drinking-water suppliers with those requirements; and
-- (e) to assess the competence of persons to analyse samples of raw water or drinking water, to calibrate equipment used to treat or monitor raw water or drinking water, or to undertake any other task required to ensure compliance with this Part, the drinking-water standards, or a water safety plan; and
-- (f) to authorise persons with sufficient competence to undertake 1 or more of those tasks for the purposes of ensuring compliance with this Part, the drinking-water standards, and any water safety plan; and
-- (g) to verify the adequacy of, and, where appropriate, approve water safety plans prepared by drinking-water suppliers or other persons and to certify the implementation of those plans; and
-- (h) to check that complaints received by drinking-water suppliers are recorded and responded to appropriately; and
-- (i) to provide to the Director-General information of a kind specified by the Director-General that is obtained under this Act; and
-- (j) to carry out—
-  - (i) any other functions and duties conferred on drinking-water assessors by this Part or any other enactment; and
-  - (ii) any other functions and duties, in relation to the assessment of drinking water, that the Director-General specifies by notice in writing signed by the Director-General and given to the drinking-water assessor.
-
-(2) The functions referred to in subsection (1)(e) and (f) do not apply in relation to any recognised laboratory.
-
-(3) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZL: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69ZL(1)(a)(iii): amended, on 5 December 2013, by [section 11](../2013/119-health-amendment-act-2013.md#DLM5622418) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69ZL(1)(e): amended, on 5 December 2013, by [section 11](../2013/119-health-amendment-act-2013.md#DLM5622418) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69ZL(1)(f): amended, on 5 December 2013, by [section 11](../2013/119-health-amendment-act-2013.md#DLM5622418) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69ZL(1)(g): amended, on 5 December 2013, by [section 11](../2013/119-health-amendment-act-2013.md#DLM5622418) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69ZL(3): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 69ZL: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410298"></a>
 
 #### 69ZM Drinking-water assessors accountable to Director-General for performance of functions
 
-(1) A drinking-water assessor is accountable to the Director-General for the discharge of the assessor's statutory functions.
-
-(2) On the request of the Director-General, a drinking-water assessor must give the Director-General reasonable access to any records held by the assessor in connection with the assessor's functions under this Part, to enable the Director-General to assess whether the assessor is properly discharging those functions.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZM: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZM: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410299"></a>
 
 #### 69ZN Functions of designated officers
 
-The functions of designated officers are—
-
-- (a) to ensure that the provisions of this Part are complied with, and in particular that—
-  - (i) any requirement imposed, or direction given, by a drinking-water assessor under this Part is complied with; and
-  - (ii) any compliance order issued by a medical officer of health under this Part is complied with:
-- (b) to exercise, where appropriate, the powers conferred by [section 69ZO](#DLM1410300):
-- (c) to investigate the commission of offences under this Part and to bring proceedings in respect of those offences.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZN: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZN: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410300"></a>
 
 #### 69ZO Powers of designated officers
 
-(1) Despite any other enactment, a designated officer may exercise 1 or more of the powers set out in subsection (2) if the officer—
-
-- (a) believes, on reasonable grounds, that there is a serious risk to public health arising from the drinking water supplied to those people, or from a lack of drinking water available to those people; and
-- (b) complies with subsections (3), (4), and (5) (if applicable).
-
-(2) The powers referred to in subsection (1) are to—
-
-- (a) take immediate action, or to require any person to take immediate action, to prevent, reduce, or eliminate any risk to public health arising from a drinking-water supply:
-- (b) require any drinking-water supplier to stop supplying drinking water that has not been treated to make it potable:
-- (c) require all persons within a specific area to use an alternative drinking-water supply:
-- (d) for the purpose of protecting the public, publish statements relating to the serious risk of harm to health or safety, including, without limitation, statements about the boiling of water.
-
-(3) The exercise of any power referred to in subsection (2) that would otherwise involve the contravention of any of [sections 9](../1991/69-resource-management-act-1991.md#DLM231918), [12](../1991/69-resource-management-act-1991.md#DLM231949), [13](../1991/69-resource-management-act-1991.md#DLM231970), [14](../1991/69-resource-management-act-1991.md#DLM231974), or [15](../1991/69-resource-management-act-1991.md#DLM231978) of the Resource Management Act 1991 is not a contravention of any of those sections if, before the exercise of the power, the designated officer—
-
-- (a) consults with the relevant consent authority and takes account of any views expressed by the authority about the way in which the power is to be exercised; and
-- (b) obtains the consent of the Director-General to the exercise of the power.
-
-(4) A designated officer must—
-
-- (a) take all practicable steps to consult with affected drinking-water suppliers before exercising a power referred to in subsection (2); and
-- (b) in every case, take all reasonable steps to comply with rules relating to health and safety at any place, while the officer exercises any power referred to in subsection (2) in respect of that place.
-
-(5) Every person who is required by a designated officer, under this section, to take any action, or not to take any action, must comply with that requirement.
-
-(6) A requirement imposed under this section ceases to have effect at the expiry of 72 hours after it is imposed unless, before the expiry of that period, the Minister—
-
-- (a) is satisfied that the requirement ought to continue in effect; and
-- (b) has declared a drinking-water emergency under [section 69ZZA](#DLM1410318) in relation to the risk of harm that was the reason for imposing that requirement.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZO: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZO: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410301"></a>
 
 #### 69ZP Powers of drinking-water assessors and designated officers
 
-(1) For the purpose of performing any function as a drinking-water assessor or designated officer, a drinking-water assessor or designated officer may—
-
-- (a) exercise the powers in [sections 128](#DLM308490) and [128A](#DLM308492) for that purpose in their own right (whether or not they hold any office or authorisation referred to in section 128), as long as they comply with [sections 69ZR](#DLM1410304) (which restricts the exercise of their powers) and [69ZS](#DLM1410305) (which requires a warrant to enter a dwellinghouse); and
-- (b) inspect, at all reasonable times, all records and documents of every description in the possession or control of a drinking-water supplier that are required to be kept under [section 69ZD](#DLM1410288), and make copies of, or take extracts from, those records and documents; and
-- (c) require a drinking-water supplier to supply any information or answer any question relating to that drinking-water supplier's—
-  - (i) compliance with this Part; and
-  - (ii) compliance with the drinking-water standards; and
-  - (iii) implementation of that drinking-water supplier's water safety plan; and
-- (d) require, by notice in writing, any person who has possession or control of information, records, or documents of the kind described in paragraphs (b) and (c) to supply to the drinking-water assessor or the designated officer, in a manner specified in the notice, all or any of that information, or all or any of those records or documents; and
-- (e) conduct any inspections, surveys, inquiries, tests, and measurements in relation to raw water taken by a drinking-water supplier or drinking water supplied by a drinking-water supplier or any source of water used by a drinking-water supplier that are reasonably necessary, and do all things that are reasonably necessary to enable those inspections, surveys, inquiries, tests, and measurements to be carried out (including the marking or photographing of any thing or article); and
-- (f) direct any drinking-water supplier to conduct any inspections, surveys, inquiries, tests, and measurements that are reasonably necessary; and
-- (g) take samples of any raw water or drinking water and of any substance or organism that the drinking-water assessor has reasonable cause to suspect is a contaminant of that raw water or pollutant of drinking water, as the case requires; and
-- (h) take whatever steps he or she thinks fit to verify the competence of persons who have performed, or are performing, tests and analyses of raw water or drinking water if those tests have not been or are not being performed by a laboratory recognised by the Director-General under [section 69ZY](#DLM1410312); and
-- (i) provide information obtained from drinking-water suppliers under this Part to the Director-General.
-
-(2) For the purposes of this section **reasonable time** means—
-
-- (a) during normal working hours; or
-- (b) at any time,—
-  - (i) with the agreement of the drinking-water supplier; or
-  - (ii) if the drinking-water assessor or designated officer believes that there is an emergency.
-
-(3) This section and [section 69ZQ](#DLM1410303) do not limit the powers exercisable by a designated officer under the other Parts of this Act or any other enactment.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZP: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69ZP(1)(a): replaced, on 1 August 2019, by [section 14](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53625) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69ZP(1)(c)(iii): amended, on 5 December 2013, by [section 12](../2013/119-health-amendment-act-2013.md#DLM5622419) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZP: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410303"></a>
 
 #### 69ZQ Ancillary powers
 
-(1) When entering land, buildings, vehicles, vessels, or rail wagons under [section 69ZP](#DLM1410301) or in accordance with a warrant issued under [section 69ZS](#DLM1410305), a drinking-water assessor or designated officer may—
-
-- (a) be accompanied and assisted by any other person; and
-- (b) take on to the land or into the building, vehicle, vessel, or rail wagon, any appliances, machinery, and equipment reasonably necessary to carry out the drinking-water assessor's functions or the designated officer's functions, as the case may be.
-
-(2) Any person who accompanies or assists a drinking-water assessor or designated officer under this section may act only under the supervision or in accordance with the instructions of the assessor or officer.
-
-(3) A drinking-water assessor or designated officer must take all practicable steps to ensure that any thing taken onto a property in reliance on subsection (1)(b) is—
-
-- (a) free from contamination; and
-- (b) in good working order.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZQ: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZQ: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410304"></a>
 
 #### 69ZR Restrictions on exercise of powers
 
-(1) Despite [section 69ZP](#DLM1410301), a drinking-water assessor or designated officer—
-
-- (a) must not exercise any power conferred by [section 69ZP(1)(a)](#DLM1410301) unless the drinking-water assessor or designated officer has taken all practicable steps to obtain the information sought from other sources (for example, the relevant regional council); and
-- (b) must not exercise any power conferred by [section 69ZP(1)(g)](#DLM1410301) unless he or she takes all practicable steps to ensure that—
-  - (i) the power is exercised in the presence of a representative of the drinking-water supplier concerned; and
-  - (ii) a duplicate sample is given to that representative or left at the premises; and
-- (c) must not, in the case of a drinking-water assessor, exercise any power conferred by [section 69ZP(1)(a)](#DLM1410301), unless that assessor has obtained, in respect of the particular exercise of the power, the written approval of a medical officer of health; and
-- (d) must, if a large drinking-water supplier considers that a proposed exercise of any power under [section 69ZP](#DLM1410301) will place its water supply at risk and advises the assessor or officer of that opinion in writing, consult with an expert nominated for the purpose by the Director-General, before exercising the power; and
-- (e) in a case where the assessor or officer proposes to exercise the power conferred by [section 69ZP](#DLM1410301) to enter a dwellinghouse, must not exercise that power unless he or she has obtained a warrant under [section 69ZS](#DLM1410305).
-
-(2) Despite [section 69ZP](#DLM1410301), neither a drinking-water assessor nor a designated officer may enter any land or building that is a defence area (within the meaning of [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990) except in accordance with a written agreement between the Director-General and the Chief of Defence Force entered into for the purposes of this section and for the time being in force.
-
-(3) Nothing in [section 69ZP](#DLM1410301) limits any enactment that imposes a prohibition or restriction on the availability of any information.
-
-(4) No person may be required, on examination or inquiry under [section 69ZP](#DLM1410301), to give any answer or information tending to incriminate that person, and each person from whom an answer or information is sought must be informed of that right before the power to demand that answer or information is exercised.
-
-(5) Nothing in this section, or in [section 69ZP](#DLM1410301), limits [section 128](#DLM308490).
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZR: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69ZR(1)(c): amended, on 1 August 2019, by [section 22(a)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53643) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
-- Section 69ZR(1)(c): amended, on 1 August 2019, by [section 22(b)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53643) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69ZR: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410305"></a>
 
 #### 69ZS Requirement for warrant to enter dwellinghouse
 
-(1) A drinking-water assessor or designated officer may not exercise the powers conferred by [section 69ZP](#DLM1410301) to enter a dwellinghouse unless that drinking-water assessor or designated officer has obtained a search warrant in accordance with subsection (2).
-
-(2) Any District Court Judge or Justice of the Peace or Community Magistrate or any Registrar who is satisfied, on application in writing from a drinking-water assessor or designated officer made on oath, that there are reasonable grounds for believing that a drinking-water assessor or designated officer needs to enter a dwellinghouse in order to exercise a power under [section 69ZP](#DLM1410301), may issue a search warrant in the prescribed form.
-
-(3) Every search warrant must be directed either to a drinking-water assessor or designated officer by name or to every drinking-water assessor or designated officer, but in any of those cases, the warrant may be executed by any drinking-water assessor or designated officer.
-
-(4) On issuing a warrant, the Judge, Justice of the Peace, Community Magistrate, or Registrar may impose any reasonable conditions on its execution that he or she thinks fit.
-
-(5) Every warrant must, subject to any conditions imposed under subsection (4), authorise the drinking-water assessor or designated officer who is executing it, and any person assisting that drinking-water assessor or designated officer under [section 69ZQ](#DLM1410303),—
-
-- (a) to enter the dwelling on 1 occasion within 14 days after the date of the issue of the warrant at any time that is reasonable in the circumstances; and
-- (b) to use any force, both for making entry (either by breaking open doors or otherwise) and for breaking open anything on the premises or dwelling, that is reasonable in the circumstances; and
-- (c) to exercise any power conferred by [section 69ZP](#DLM1410301).
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZS: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZS: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410306"></a>
 
 #### 69ZT Standard conditions applying where warrant executed
 
-(1) Any drinking-water assessor or designated officer who executes a search warrant must carry the warrant with him or her, and must produce it for inspection,—
-
-- (a) on first entering the dwelling, to the person appearing to be in charge of the dwelling; and
-- (b) whenever subsequently required to do so, at the dwelling, by any other person appearing to be in charge of the dwelling or any part of the dwelling.
-
-(2) If the occupier of the dwelling is not present at the time the search warrant is executed, the drinking-water assessor or designated officer must leave in a prominent place at the dwelling a written statement of the time and date of the search, and of the drinking-water assessor or designated officer's name and the address of the office to which inquiries should be made.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZT: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZT: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410307"></a>
 
 #### 69ZU Drinking-water assessors and designated officers must produce identification
 
-(1) The Director-General must provide an identity card or other means of identification to each drinking-water assessor and each designated officer.
-
-(2) Whenever a drinking-water assessor or designated officer exercises any power under this Part, that drinking-water assessor or designated officer must, on request, produce the identity card or other means of identification for inspection.
-
-(3) Whenever a drinking-water assessor or designated officer enters any land, building, vehicle, vessel, or rail wagon under [section 69ZP](#DLM1410301), he or she must, on first entering and, if requested, at any later time, produce to the person apparently in charge, his or her identity card or other means of identification, for inspection.
-
-(4) Whenever a drinking-water assessor or designated officer enters any land, building, vehicle, vessel, or rail wagon under [section 69ZP](#DLM1410301) and is unable, despite reasonable efforts, to find any person apparently in charge, he or she must before leaving that place leave a written notice stating—
-
-- (a) his or her identity; and
-- (b) an address where he or she may be contacted; and
-- (c) the date and time of entry; and
-- (d) his or her reasons for entering.
-
-(5) A person or agency who ceases to be a drinking-water assessor or designated officer must, as soon as possible, return the identity card or other means of identification to the Director-General.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZU: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZU: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410308"></a>
 
 #### 69ZV Inventory of things seized to be provided
 
-If any thing is seized by a drinking-water assessor or designated officer under [section 69ZP](#DLM1410301) or a person accompanying that officer the drinking-water assessor or designated officer must leave in a prominent location at the place, or send to the occupier within 10 working days after the search, a written inventory of all things seized.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZV: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZV: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410309"></a>
 
 #### 69ZW Review of decisions of drinking-water assessors
 
-(1) A drinking-water supplier may request a review by the Director-General of any of the following decisions by a drinking-water assessor:
-
-- (a) a finding, assessment, or recommendation in relation to the compliance of that drinking-water supplier with the requirements of this Part, that drinking-water supplier's water safety plan, or the drinking-water standards; or
-- (b) a refusal to approve that drinking-water supplier's water safety plan, or to certify its implementation.
-
-(2) Any request for a review made under this section must be forwarded to the Director-General within 2 months after the date when the decision of the drinking-water assessor is made known to the drinking-water supplier.
-
-(3) The Director-General must, after seeking any advice that he or she considers necessary, confirm, vary, or reverse the decision of the drinking-water assessor.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZW: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69ZW(1)(a): amended, on 5 December 2013, by [section 13](../2013/119-health-amendment-act-2013.md#DLM5622420) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69ZW(1)(b): amended, on 5 December 2013, by [section 13](../2013/119-health-amendment-act-2013.md#DLM5622420) of the Health Amendment Act 2013 (2013 No 119).
+- Section 69ZW: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410310"></a>
 
 #### 69ZX Register of drinking-water assessors
 
-(1) The Director-General must maintain a register of individuals who have been appointed as drinking-water assessors.
-
-(2) The following particulars must be recorded in the register in respect of every individual registered as a drinking-water assessor:
-
-- (a) the individual’s name and any business contact details; and
-- (b) the date and term of the individual’s appointment; and
-- (c) any conditions on the individual’s appointment; and
-- (d) any other particulars that may be required by or under this Part or regulations made under [section 69ZZY](#DLM1410346).
-
-(3) The register may also include any other information relevant to an individual’s appointment as a drinking-water assessor that the Director-General considers appropriate.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZX: replaced, on 1 August 2019, by [section 23](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53645) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69ZX: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 ### Recognised laboratories
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Heading: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -3570,62 +2720,31 @@ If any thing is seized by a drinking-water assessor or designated officer under 
 
 #### 69ZY Director-General may recognise laboratories
 
-(1) The Director-General may recognise 1 or more laboratories to conduct tests and analyses of raw water and drinking water for the purposes of—
-
-- (a) this Part; and
-- (b) the drinking-water standards.
-
-(2) The Director-General must not recognise a laboratory under subsection (1) unless that laboratory—
-
-- (a) is—
-  - (i) accredited under [subpart 3](../2015/91-standards-and-accreditation-act-2015.md#DLM5946955) of Part 1 of the Standards and Accreditation Act 2015; or
-  - (ii) accredited by International Accreditation New Zealand (**IANZ**) or any other prescribed body, for the purposes of this section; or
-  - (iii) recognised by the International Organization for Standardization (**ISO**) or the International Electrotechnical Commission (**IEC**) as meeting the ISO/IEC 17025: 1999 (General requirements for the competence of testing and calibration laboratories) standard or an equivalent standard, for the purposes of this section; and
-- (b) complies with any criteria for the recognition of laboratories that are specified in regulations made under [section 69ZZY(1)(d)](#DLM1410346).
-
-(3) A laboratory may be recognised on whatever terms and conditions the Director-General considers appropriate (including, without limitation, terms enabling the Director-General to suspend or withdraw recognition in any specified circumstances).
-
-(4) The Director-General must maintain a register of recognised laboratories.
-
-(5) The following particulars must be recorded in the register in respect of every recognised laboratory:
-
-- (a) the name and business details of the person or agency that operates the laboratory:
-- (b) the date of the laboratory's recognition:
-- (c) any conditions relating to the recognition of the laboratory:
-- (d) the test methods and determinands in respect of which the laboratory has—
-  - (i) expertise; and
-  - (ii) the appropriate testing equipment:
-- (e) any other particulars that may be required by or under this Part or regulations made under [section 69ZZY](#DLM1410346).
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZY: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69ZY(2)(a)(i): amended, on 21 October 2015, by [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
+- Section 69ZY: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410316"></a>
 
 #### 69ZZ Compliance tests must be carried out by recognised laboratory
 
-(1) If, under this Part or the drinking-water standards, a drinking-water supplier or a drinking-water assessor is required to obtain an analysis of, or to perform a test on, raw water or drinking water, that analysis or test must be performed at a laboratory that has been recognised under [section 69ZY](#DLM1410312) unless—
-
-- (a) it is not reasonably practicable to do so; and
-- (b) the Director-General has approved, in writing, the alternative procedures that are to be used to analyse or test the raw water or drinking water.
-
-(2) A copy of the results of any analysis or test referred to in subsection (1) that indicate any non-compliance with a maximum acceptable value set out in the drinking-water standards must be forwarded to the Director-General by the operator of the laboratory or the person who performs the analysis or test as soon as practicable after the test or analysis is conducted.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZ: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZ: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 ### Emergency powers
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Heading: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -3633,198 +2752,91 @@ If any thing is seized by a drinking-water assessor or designated officer under 
 
 #### 69ZZA Minister may declare drinking-water emergency
 
-(1) If the Minister believes, on reasonable grounds, that there is a serious risk of harm to the health or safety of any people arising from the drinking water supplied to those people, or from a lack of drinking water available to those people, the Minister may declare a drinking-water emergency in relation to—
-
-- (a) a drinking-water supply; or
-- (b) all drinking-water supplies within an area specified in the declaration.
-
-(2) A drinking-water emergency declaration must specify—
-
-- (a) the nature of the emergency; and
-- (b) the purpose of the declaration; and
-- (c) the geographical area, or specific drinking-water supplies, to which the declaration relates; and
-- (d) the period of time during which the declaration remains in force.
-
-(3) The Minister may amend a drinking-water emergency declaration.
-
-(4) As soon as possible after making or amending a drinking-water emergency declaration, the Minister must—
-
-- (a) give a copy of the declaration or amended declaration to every affected drinking-water supplier; and
-- (b) publish a copy of the declaration or amended declaration—
-  - (i) in the *Gazette*; and
-  - (ii) in a daily newspaper circulating in the affected area.
-
-(5) Despite [clause 5](../2020/40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020, the Minister may not delegate any of the powers conferred by subsection (1) or (2).
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZA: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69ZZA(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 69ZZA: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410319"></a>
 
 #### 69ZZB Maximum duration of drinking-water emergency declaration
 
-No drinking-water emergency declaration may remain in force for longer than 28 days unless regulations are made under [section 69ZZY(1)(e)](#DLM1410346) extending the period of the drinking-water emergency.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZB: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZB: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410320"></a>
 
 #### 69ZZC Drinking-water emergency may be declared or continued even if other emergency declared
 
-(1) A drinking-water emergency—
-
-- (a) may be declared even if an emergency has been declared under another enactment:
-- (b) remains in force in accordance with [section 69ZZB](#DLM1410319), even if an emergency has been declared under another enactment.
-
-(2) Despite subsection (1), if an emergency is declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), unless the Director-General directs otherwise, any designated officer is, when exercising any powers conferred by [section 69ZZD](#DLM1410321), subject to the direction of,—
-
-- (a) in the case of an emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), the Controller (within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002); or
-- (b) in the case of an emergency declared under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), the relevant office-holder who appointed the enforcement officer who declared the emergency.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZC: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZC: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410321"></a>
 
 #### 69ZZD Special powers of designated officers during drinking-water emergency
 
-(1) If a drinking-water emergency in relation to drinking water has been declared, a designated officer may exercise all or any of the emergency powers given by subsection (2) for the purpose of preventing, reducing, or eliminating the risk of harm to people arising from the drinking water supplied to them.
-
-(2) The emergency powers are to—
-
-- (a) take immediate action, or require any person to take immediate action, to prevent, reduce, or eliminate any risk to public health arising from a drinking-water supply:
-- (b) require any drinking-water supplier to stop supplying, or, as the case requires, transporting drinking water that is not potable:
-- (c) require all persons within a specified area to use an alternative drinking-water supply:
-- (d) require emergency work to be done to provide an alternative supply of drinking water, and, subject to subsection (4), to recover the reasonable costs of that work from—
-  - (i) any 1 or more drinking-water suppliers specified in the drinking-water emergency declaration; or
-  - (ii) any 1 or more drinking-water suppliers within the geographical area specified in the drinking-water emergency declaration:
-- (e) forbid the discharge of any substance or organism that might contaminate or pollute a source of drinking water or a drinking-water supply system:
-- (f) require any place, building, vehicle, vessel, rail wagon, or thing to be isolated, quarantined, or disinfected, or any thing to be relocated or secured:
-- (g) close any public place, or any part of a public place, that does not have an adequate supply of safe drinking water:
-- (h) cancel any public event, function, or gathering at any place that does not have an adequate supply of drinking water:
-- (i) require any person to leave any place, or not to enter any place, in the vicinity of the emergency:
-- (j) require any person to stop any activity that, in the designated officer's opinion, may be contributing to the drinking-water emergency:
-- (k) grant to any drinking-water supplier or other person a conditional or unconditional exemption from the duty to comply with all or any of the provisions of this Part or the drinking-water standards during the period of the drinking-water emergency:
-- (l) take any other action reasonably necessary to control, reduce, or avoid the risk of harm to people arising from the drinking water supplied to them.
-
-(3) Every person who is required by a designated officer, under subsection (2), to take any action, or not to take any action, must comply with that requirement.
-
-(4) Costs may not be recovered from a drinking-water supplier under subsection (2)(d) unless the emergency was caused or contributed to by the acts or omissions of that drinking-water supplier.
-
-(5) If a designated officer decides to recover costs from a drinking-water supplier under subsection (2)(d), that drinking-water supplier may appeal to the District Court against that decision.
-
-(6) If a drinking-water supplier appeals, under subsection (5), against a decision to recover costs from that drinking-water supplier, the court must inquire into the circumstances of the emergency work and must determine—
-
-- (a) whether any costs are to be recovered from that drinking-water supplier; and
-- (b) the amount of the costs (if any) to be recovered.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZD: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZD: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410322"></a>
 
 #### 69ZZE Compensation for property requisitioned or destroyed
 
-(1) Reasonable compensation is payable for any loss or destruction of property if a designated officer, or any person acting at a designated officer's request made under [section 69ZZD](#DLM1410321),—
-
-- (a) requisitions any property from any person for use in a drinking-water emergency; or
-- (b) destroys any property in order to prevent, remedy, or mitigate any risk to public health from a drinking-water supply.
-
-(2) Reasonable compensation under subsection (1) is payable, on written application by any person having an interest in the property, by the Director-General or out of money appropriated by Parliament for the purpose.
-
-(3) Compensation is not payable under this section to any person who caused or contributed substantially to the emergency that brought about the requisition or destruction.
-
-(4) The Director-General may—
-
-- (a) require a drinking-water supplier who has caused or contributed substantially to an emergency to reimburse the Crown for all or part of any compensation paid on behalf of the Crown under this section in relation to that emergency:
-- (b) require 1 or more territorial authorities whose district or districts were affected by that emergency to reimburse the Crown for any shortfall between the amount of compensation paid under this section and the amount of any reimbursement received under paragraph (a).
-
-(5) If there is any dispute as to the entitlement of any person to compensation under this section, or as to the amount of that compensation, or as to the liability of the Crown to pay compensation, or as to the liability of any person to reimburse the Crown under subsection (4), the matter must be determined by a court of competent jurisdiction.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZE: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZE: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410323"></a>
 
 #### 69ZZF Actions taken under emergency powers may be exempted from requirements of Part 3 of Resource Management Act 1991
 
-(1) If any action under [section 69ZO](#DLM1410300) or [69ZZD](#DLM1410321) would be in breach of the provisions of [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991, the Minister may exempt the action taken from the provisions of Part 3 of the Resource Management Act 1991 for up to 28 days.
-
-(2) Before making a decision under subsection (1), the Minister—
-
-- (a) must consult with the relevant consent authority (to the extent that is possible in the circumstances); and
-- (b) may consult with any other persons that the Minister considers appropriate.
-
-(3) A failure to comply with the provisions of subsection (2) does not affect the validity of any exemption given under this section.
-
-(4) Despite subsection (1), if, during any period while an exemption by the Minister is in force, a consent authority refuses to issue a resource consent in respect of the action which is the subject of the exemption, the exemption, if not expiring earlier, expires at the close of 5 working days after the date of the decision of the consent authority unless—
-
-- (a) regulations continuing the exemption are made under subsection (5); or
-- (b) any appeal is lodged against the decision of the consent authority, in which case the exemption expires on the determination of the appeal or at the time specified by the court that determines the appeal.
-
-(5) If any action has been exempted from [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991 under subsection (1) and the Minister considers that it is necessary to continue the action beyond the duration of the exemption in order to prevent, reduce, or eliminate the risk of harm to people arising from the drinking-water supplied to them,—
-
-- (a) the Minister may recommend that regulations be made continuing the exemption; and
-- (b) the Governor-General may, by Order in Council, make regulations for that purpose.
-
-(6) Regulations made under this section—
-
-- (aaa) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
-- (a) come into force on the date of their publication in accordance with paragraph (aaa) or at the time specified in the regulations, whichever is the later; and
-- (b) continue in force until revoked or until a date not later than the day 2 years after the regulations came into force, on which date the regulations expire and are deemed to have been revoked.
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZF: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69ZZF(6)(aaa): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 69ZZF(6)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 69ZZF: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410324"></a>
 
 #### 69ZZG Effect of exemption
 
-If an exemption is granted under [section 69ZZF](#DLM1410323), the provisions of [Part 3](../1991/69-resource-management-act-1991.md#DLM231916) of the Resource Management Act 1991 do not apply to the actions taken under [section 69ZO](#DLM1410300) or [section 69ZZD](#DLM1410321) to which the exemption relates while the exemption remains in force.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZG: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZG: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 ### Compliance orders
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Heading: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -3832,165 +2844,91 @@ If an exemption is granted under [section 69ZZF](#DLM1410323), the provisions of
 
 #### 69ZZH Medical officer of health may issue compliance order
 
-(1) A medical officer of health may serve a compliance order on any drinking-water supplier or temporary drinking-water supplier—
-
-- (a) requiring that person to stop, or prohibiting that person from starting, anything done or to be done by, or on behalf of, that person that the medical officer of health believes, on reasonable grounds,—
-  - (i) contravenes, or is likely to contravene, this Part; or
-  - (ii) will or may create a risk to public health arising from that person's drinking-water supply; or
-- (b) requiring that person to do something that the medical officer of health believes, on reasonable grounds, is necessary to—
-  - (i) ensure compliance by, or on behalf of, that person with this Part; or
-  - (ii) prevent, remedy, or mitigate any risk to public health arising from that person's drinking-water supply.
-
-(2) A compliance order may be made subject to conditions.
-
-(3) A compliance order may specify the time within which compliance must be achieved.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZH: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZH: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410327"></a>
 
 #### 69ZZI Compliance with compliance order
 
-(1) A drinking-water supplier or temporary drinking-water supplier on whom a compliance order is served must—
-
-- (a) comply with the order within the period specified in it; and
-- (b) unless the order directs otherwise, pay all the costs and expenses of complying with it.
-
-(2) This section is subject to the rights of appeal in [section 69ZZK](#DLM1410329).
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZI: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZI: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410328"></a>
 
 #### 69ZZJ Form and content of compliance order
 
-Every compliance order must state—
-
-- (a) the name of the drinking-water supplier or temporary drinking-water supplier to whom it is addressed; and
-- (b) the reasons for the order; and
-- (c) the action required to be taken, stopped, or not taken; and
-- (d) the period within which the action must be taken or stopped, being a reasonable period within which to take the action required or to stop the action; and
-- (e) the consequences of not complying with the order or lodging a notice of appeal; and
-- (f) the rights of appeal under [section 69ZZK](#DLM1410329); and
-- (g) the name and office address of the medical officer of health who issued the order.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZJ: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZJ: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410329"></a>
 
 #### 69ZZK Appeals
 
-(1) Any drinking-water supplier or temporary drinking-water supplier on whom a compliance order is served may appeal to the District Court in accordance with subsection (2) against the whole or any part of that order.
-
-(2) A notice of an appeal must—
-
-- (a) state the reasons for the appeal and the relief sought; and
-- (b) be lodged with the District Court and served on the medical officer of health who issued the order.
-
-(3) An appeal against a compliance order does not operate as a stay of that order unless a stay is granted by the District Court under [section 69ZZL](#DLM1410330).
-
-(4) On an appeal under this section, the District Court may—
-
-- (a) confirm the compliance order; or
-- (b) vary the compliance order; or
-- (c) set the compliance order aside.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZK: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZK: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410330"></a>
 
 #### 69ZZL Stay of compliance order pending appeal
 
-(1) Any drinking-water supplier or temporary drinking-water supplier who appeals under [section 69ZZK](#DLM1410329) may also apply to a District Court Judge for a stay of the compliance order pending a decision on the appeal.
-
-(2) An application for a stay must—
-
-- (a) state the reasons why the drinking-water supplier or temporary drinking-water supplier considers it unreasonable to comply with the compliance order; and
-- (b) state the likely effect on the people who will drink the drinking water supplied or transported by the drinking-water supplier or temporary drinking-water supplier if the stay is granted; and
-- (c) state the likely effect on the drinking-water supplier or temporary drinking-water supplier or, if relevant, their drinking-water supply, if the stay is not granted; and
-- (d) be lodged with the District Court and served immediately on the medical officer of health who issued the order.
-
-(3) If a drinking-water supplier or temporary drinking-water supplier applies for a stay, a District Court Judge must consider the application for a stay as soon as practicable after the application has been lodged.
-
-(4) Before granting a stay, the District Court Judge must consider—
-
-- (a) the likely effect of granting a stay on the people who will drink the drinking water supplied or transported by that drinking-water supplier or temporary drinking-water supplier, if the stay is granted; and
-- (b) whether it is unreasonable for the drinking-water supplier or temporary drinking-water supplier to comply with the compliance order pending the decision on the appeal; and
-- (c) any other matters that the Judge considers appropriate.
-
-(5) The District Court Judge may grant or refuse a stay and, if the Judge grants a stay, may impose any terms and conditions on that stay that the Judge considers appropriate.
-
-(6) Any drinking-water supplier or temporary drinking-water supplier to whom a stay is granted must serve a copy of it on the medical officer of health who issued the order.
-
-(7) A stay does not have effect until it is served in accordance with subsection (6).
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZL: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZL: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410331"></a>
 
 #### 69ZZM Variation and cancellation of compliance order
 
-(1) If a medical officer of health considers that a compliance order is no longer required, he or she may cancel the compliance order.
-
-(2) The medical officer of health must give written notice of his or her decision to cancel a compliance order to the drinking-water supplier or temporary drinking-water supplier who is subject to that compliance order.
-
-(3) Any person who is directly affected by a compliance order may apply in writing to the medical officer of health to change or cancel the compliance order.
-
-(4) The medical officer of health—
-
-- (a) must, as soon as practicable, consider the application, having regard to—
-  - (i) the purpose for which the compliance order was issued; and
-  - (ii) the effect of a change or cancellation on that purpose; and
-  - (iii) any other matter that the medical officer of health considers appropriate; and
-- (b) may confirm, change, or cancel the compliance order.
-
-(5) The medical officer of health must give written notice of his or her decision to the person who applied under subsection (3) for a change or cancellation of the compliance order.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZM: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZM: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410332"></a>
 
 #### 69ZZN Appeals against decision on change or cancellation of compliance order
 
-(1) If the medical officer of health, after considering an application made under [section 69ZZM(3)](#DLM1410331) by a person who is directly affected by a compliance order, confirms that compliance order or changes it in a way other than that sought by that person, that person may appeal to the District Court in accordance with [section 69ZZK](#DLM1410329) against the whole or any part of the compliance order.
-
-(2) No person who lodges an appeal under subsection (1) may apply for, or be granted, a stay of the compliance order pending a decision on that appeal.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZN: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZN: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 ### Contamination of water supplies and sources
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Heading: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -3998,43 +2936,31 @@ Every compliance order must state—
 
 #### 69ZZO Contamination of raw water or pollution of water supply
 
-(1) Every person commits an offence who does any act likely to contaminate any raw water or pollute any drinking water, knowing that the act is likely to contaminate or pollute that water, or being reckless as to the consequences of that act.
-
-(2) Every person who commits an offence under subsection (1) is liable on conviction to imprisonment for a term not exceeding 5 years, or to a fine not exceeding $200,000, or both.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZO: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69ZZO(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 69ZZO: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410335"></a>
 
 #### 69ZZP Local authority may be required to warn users of self-supplied building water supplies about contamination
 
-(1) A medical officer of health who believes that a source of water for a drinking-water supply is contaminated in a way that affects or is likely to affect self-supplied building water supplies provided from that source may issue a notice to the territorial authority or regional council responsible for the area to which water is supplied from that source, or to both.
-
-(2) A territorial authority or regional council that receives a notice under subsection (1) must—
-
-- (a) ensure that an assessment is made as to whether drinking water that is not potable has been or is being supplied to a self-supplied building water supply from the source specified in the notice; and
-- (b) if that assessment so requires, take all practicable steps—
-  - (i) to warn users of that supply—
-    - (A) that drinking water must not be used for domestic use and food preparation; or
-    - (B) that drinking water may only be used for domestic use and food preparation if certain steps are first taken (for example, boiling the water); and
-  - (ii) to exercise any other power or take any action to remedy the situation.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZP: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZP: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 ### Offences
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Heading: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -4042,201 +2968,103 @@ Every compliance order must state—
 
 #### 69ZZQ Offence to supply or transport water if not registered
 
-(1) Every drinking-water supplier commits an offence who supplies water for more than 5 days unless that supplier is—
-
-- (a) registered under [section 69K](#DLM1410267); or
-- (b) authorised to supply water by a medical officer of health.
-
-(2) Every drinking-water supplier who is a water carrier commits an offence if the water carrier—
-
-- (a) transports raw water or drinking water for more than 5 days in any 12-month period unless that carrier is—
-  - (i) registered under [section 69K](#DLM1410267); or
-  - (ii) authorised to supply water by a medical officer of health:
-- (b) exports raw water or drinking water while not registered under [section 69K](#DLM1410267).
-
-(3) Every person who commits an offence against subsection (1) or (2) is liable on conviction to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZQ: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69ZZQ(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 69ZZQ: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410338"></a>
 
 #### 69ZZR Offences against sections in this Part
 
-(1) Every person commits an offence who contravenes, or permits a contravention of, any of the following:
-
-- (a) [section 69U](#DLM1410279) (duty to protect source of drinking water):
-- (b) [section 69V](#DLM1410280) (duty to take all practicable steps to comply with drinking-water standards):
-- (c) [section 69Y](#DLM1410283) (duty to monitor drinking water):
-- (d) [section 69Z](#DLM1410284) (duty to prepare and implement water safety plan):
-- (e) [section 69ZA(5)](#DLM1410285) (duty of certain drinking-water suppliers or temporary drinking-water suppliers to prepare and implement a water safety plan if required to do so):
-- (f) [section 69ZF](#DLM1410290) (duty to take remedial action if drinking-water standards breached):
-- (g) [section 69ZZD(3)](#DLM1410321) (duty to comply with requirements of a designated officer acting under emergency powers).
-
-(2) Every person commits an offence who contravenes, or permits a contravention of, any of the following:
-
-- (a) [section 69ZD](#DLM1410288) (duty to keep records and make them available):
-- (b) [section 69ZG](#DLM1410291) (duty to provide reasonable assistance to drinking-water assessors, designated officers, and medical officers of health):
-- (c) [section 69ZZI](#DLM1410327) (compliance with compliance order).
-
-(3) Every person commits an offence who contravenes, or permits a contravention of, any of the following:
-
-- (a) [section 69K](#DLM1410267) (applications for registration):
-- (b) [section 69L](#DLM1410268) (renewal of registration by water carriers):
-- (c) [section 69M](#DLM1410269) (duty to update details on register):
-- (d) [section 69S](#DLM1410277) (duty of suppliers in relation to provision of drinking water):
-- (e) [section 69T](#DLM1410278) (duties where risk to water is actual or foreseeable):
-- (f) [section 69X](#DLM1410282) (duty to test new water sources):
-- (g) [section 69ZI](#DLM1410293) (duty to notify medical officer of health of source and quality of raw water).
-
-(4) Every person commits an offence who, without reasonable excuse, takes any water from a fire hydrant, unless—
-
-- (a) that person is an employee, volunteer, or contractor of Fire and Emergency New Zealand and is carrying out an operational activity; or
-- (b) *\[Repealed\]*
-- (c) *\[Repealed\]*
-- (d) that person—
-  - (i) has the written approval of the drinking-water supplier who supplies water to the hydrant; and
-  - (ii) has been assessed by that drinking-water supplier as being competent to take water from that hydrant in a way that does not endanger the networked system of which the hydrant forms a part or the water in that system.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZR: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69ZZR(1)(d): amended, on 5 December 2013, by [section 14](../2013/119-health-amendment-act-2013.md#DLM5622421) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69ZZR(1)(e): amended, on 5 December 2013, by [section 14](../2013/119-health-amendment-act-2013.md#DLM5622421) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69ZZR(4)(a): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
-- Section 69ZZR(4)(b): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
-- Section 69ZZR(4)(c): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 69ZZR: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410339"></a>
 
 #### 69ZZS Strict liability and defence to offences
 
-(1) In any prosecution for an offence under [section 69ZZQ](#DLM1410337) or [69ZZR](#DLM1410338), it is not necessary to prove that the defendant intended to commit the offence.
-
-(2) It is a defence to prosecution for an offence under [section 69ZZQ](#DLM1410337) or [69ZZR](#DLM1410338) if the defendant proves—
-
-- (a) that the defendant did not intend to commit the offence; and
-- (b) that the defendant took all practicable steps to prevent the commission of the offence.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZS: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZS: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410340"></a>
 
 #### 69ZZT Offences involving deception
 
-(1) Every person commits an offence who, with intent to deceive,—
-
-- (a) makes any false or misleading statement or any material omission in any communication, record, or return for the purpose of this Part or the drinking-water standards; or
-- (b) destroys, cancels, conceals, alters, obliterates, or fails to provide, any document, record, return, or information that is required to be kept or communicated under this Part or under the drinking-water standards; or
-- (c) falsifies, removes, suppresses, or tampers with any samples, test procedures, test results, or evidence taken by a drinking-water assessor in the exercise of that drinking-water assessor's functions or powers under this Part; or
-- (d) falsifies, removes, suppresses, or tampers with any samples, test procedures, or test results taken under, or for the purposes of,—
-  - (i) the drinking-water standards; or
-  - (ii) a drinking-water supplier's water safety plan.
-
-(2) Every person who commits an offence against subsection (1) is liable on conviction to the penalty set out in [section 69ZZV(1)](#DLM1410342).
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZT: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69ZZT(1)(d)(ii): amended, on 5 December 2013, by [section 15](../2013/119-health-amendment-act-2013.md#DLM5622422) of the Health Amendment Act 2013 (2013 No 119).
-- Section 69ZZT(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 69ZZT: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410341"></a>
 
 #### 69ZZU Time for filing charging document
 
-Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence under this Part ends on the date that is 3 years after the date on which the offence was committed.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZU: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 69ZZU: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410342"></a>
 
 #### 69ZZV Penalties
 
-(1) Every person who commits an offence against [section 69ZZR(1)](#DLM1410338) or [69ZZT](#DLM1410340) is liable on conviction to a fine not exceeding $200,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence continues.
-
-(2) Every person who commits an offence against [section 69ZZR(2)](#DLM1410338) is liable on conviction to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues.
-
-(3) Every person who commits an offence against [section 69ZZR(3)](#DLM1410338) or (4) is liable on conviction to a fine not exceeding $5,000.
-
-(4) The continued existence of any thing, or the intermittent repetition of any action, that constitutes an offence under [section 69ZZR](#DLM1410338) is a continuing offence for the purposes of this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZV: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69ZZV(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 69ZZV(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 69ZZV(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 69ZZV: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410343"></a>
 
 #### 69ZZW Additional penalty for certain offences for commercial gain
 
-(1) If a person is convicted of an offence against [section 69ZZR](#DLM1410338) or [69ZZT](#DLM1410340), the court may, if it is satisfied that the offence was committed in the course of producing a commercial gain, and in addition to any penalty that the court may impose under [section 69ZZV](#DLM1410342), order that person to pay an amount not exceeding—
-
-- (a) 3 times the value of any commercial gain resulting from the commission of the offence; or
-- (b) if the person is a body corporate, and the value of any gain cannot be readily ascertained, 10% of the turnover of the body corporate and all of its interconnected bodies corporate (if any).
-
-(2) For the purposes of subsection (1), the value of any gain (if readily ascertainable) must be assessed by the court, and any amount ordered to be paid under subsection (1)(a) or (b) is recoverable in the same manner as a fine.
-
-(3) In this section, **interconnected** and **turnover** have the same meaning as in the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622).
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZW: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZW: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410344"></a>
 
 #### 69ZZX Liability of principal for acts of agents
 
-(1) If an offence is committed against this Part by any person (**person A**) acting as the agent (including any contractor) or employee of another person (**person B**), person B is, without prejudice to the liability of person A, liable under this Part in the same manner and to the same extent as if he, she, or it had personally committed the offence.
-
-(2) Despite subsection (1), if any proceedings are brought under that subsection, it is a good defence if the defendant proves,—
-
-- (a) in the case of a natural person (including a partner in a firm), that—
-  - (i) he or she did not know, and could not reasonably be expected to have known, that the offence was to be or was being committed; or
-  - (ii) he or she took all practicable steps to prevent the commission of the offence; or
-- (b) in the case of a body corporate, that—
-  - (i) neither the directors nor any person concerned in the management of the body corporate knew, or could reasonably be expected to have known, that the offence was to be or was being committed; or
-  - (ii) the body corporate took all practicable steps to prevent the commission of the offence; and
-- (c) in all cases, that the defendant took all practicable steps to remedy any effects of the act or omission giving rise to the offence.
-
-(3) If any body corporate is convicted of an offence against this Part, every director and every person concerned in the management of the body corporate is also guilty of that offence if it is proved—
-
-- (a) that the act that constituted the offence took place with his or her authority, permission, or consent; and
-- (b) that he or she knew, or could reasonably be expected to have known, that the offence was to be or was being committed and failed to take all practicable steps to prevent or stop it.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZX: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZX: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 ### Miscellaneous
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Heading: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -4244,170 +3072,85 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 69ZZY Regulations
 
-(1) The Governor-General may, from time to time, by Order in Council, make regulations for all or any of the following purposes:
-
-- (a) prescribing the quantity of drinking water, or a formula for determining the quantity of drinking water, that is an adequate supply to a property for the purposes of this Part:
-- (b) regulating the carriage of raw water, drinking water, or both—
-  - (i) in trucks or other vehicles:
-  - (ii) by rail:
-  - (iii) in ships or other vessels:
-- (c) requiring the Director-General to issue guidelines to facilitate compliance with the requirements of [section 69U](#DLM1410279), and requiring the Director-General to follow any specified process before issuing those guidelines:
-- (d) prescribing criteria, in addition to the criteria set out in [section 69ZY(2)](#DLM1410312), for the recognition of laboratories:
-- (e) extending the period, up to a maximum of 2 years, during which a drinking-water emergency declaration under [section 69ZZA](#DLM1410318) remains in force:
-- (f) prescribing specifications for metal and other materials that may be used for pipes, valves, taps, or other fittings susceptible to corrosion that come into contact with raw water or drinking water prior to the point of supply:
-- (g) regulating the nature of substances permitted to come into contact with raw water or drinking water prior to the point of supply:
-- (h) prescribing required competencies and other requirements in relation to the management, operation, and maintenance of drinking-water supply systems or components of those systems, or any of those matters:
-- (i) prescribing the form of warrant to be issued under [section 69ZS](#DLM1410305):
-- (j) providing for any other matters contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
-
-(2) Regulations may not be made for the purpose described in subsection (1)(a) except on the advice of the Minister provided after consultation with those bodies or organisations that appear to the Minister to be representative of persons likely to be substantially affected by the regulations.
-
-(3) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZY: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69ZZY(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 69ZZY: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410347"></a>
 
 #### 69ZZZ Protecting water supplies from risk of back-flow
 
-(1) This section applies if a networked supplier considers that there is a need to protect the networked system from risks of pollution caused by water and other substances on properties connected to the networked system.
-
-(2) A networked supplier may,—
-
-- (a) if the supplier considers it desirable or necessary,—
-  - (i) install a back-flow prevention system in the network on the side of the point of supply for which the supplier is responsible for maintaining; or
-  - (ii) allow the owner of property to which water is supplied to install a back-flow prevention system that incorporates a verifiable monitoring system (being a monitoring system approved by both the supplier and a drinking-water assessor):
-- (b) require the owner of the property in respect of which the back-flow prevention system operates or the person who is required (whether under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) or any contract) to pay for drinking water supplied to that property,—
-  - (i) if paragraph (a)(i) applies, to reimburse the supplier for the cost of that system (including the cost of installation, testing, and on-going maintenance); and
-  - (ii) if paragraph (a)(i) or (ii) applies, to repair or modify any back-flow prevention system that, in the opinion of the supplier, is not functioning adequately.
-
-(3) A person who installs a back-flow protection device must take all reasonable steps to ensure it can operate in a way that does not compromise the operation of any automatic sprinkler system connected to the water supply.
-
-(4) A networked supplier—
-
-- (a) must test each back-flow protection device operating in its network at least once a year; and
-- (b) must advise the territorial authority in its area of the results; and
-- (c) may require the occupier of the property in respect of which the device operates to pay the reasonable costs involved in conducting the test.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZZ: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZZ: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410348"></a>
 
 #### 69ZZZA Keeping, inspection, and copying of registers
 
-(1) Any register that is required to be kept under this Part may be kept in any manner that the Director-General considers appropriate, including, either wholly or partly, by means of a device or facility that—
-
-- (a) records or stores information electronically or by other means; and
-- (b) permits the information so recorded to be readily inspected or reproduced in usable form; and
-- (c) permits the information in the register to be accessed by electronic means, including (without limitation) by means of remote logon access.
-
-(2) The Director-General must keep any register that is required to be kept under this Part open for public inspection—
-
-- (a) on the Ministry's website in an electronic form that is publicly accessible; and
-- (b) during ordinary office hours, at—
-  - (i) the head office of the Ministry; or
-  - (ii) an office of the Ministry for the time being specified for the purposes of this subsection by notice published in the *Gazette*.
-
-(3) The Director-General must supply to any person a copy of all or part of any register that is required to be kept under this Part, on request, and on payment of a reasonable charge for the production of the copy.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZZA: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZZA: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410349"></a>
 
 #### 69ZZZB Director-General must publish annual report
 
-(1) The Director-General must ensure that a report on drinking water is prepared and published, by or on behalf of the Director-General, before 1 July in each year.
-
-(2) A report under subsection (1) must include information about—
-
-- (a) the quality of drinking water supplied by each drinking-water supplier (other than neighbourhood drinking-water suppliers), including whether that drinking water is potable; and
-- (b) the compliance or non-compliance of those drinking-water suppliers with this Part and the drinking-water standards.
-
-(3) The Director-General must ensure that copies of the most recent report are available—
-
-- (a) on the Ministry's website in an electronic form that is publicly accessible; and
-- (b) for inspection by members of the public free of charge during ordinary office hours at the head office of the Ministry; and
-- (c) for purchase by members of the public at a reasonable price.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZZB: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69ZZZB(1): replaced, on 1 August 2019, by [section 15](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53626) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69ZZZB: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410350"></a>
 
 #### 69ZZZC Statements by Director-General
 
-The Director-General may, for the purpose of protecting the public, publish statements relating to any drinking-water emergency, or to the performance or non-performance of any duty imposed on any person by or under this Part.
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZZC: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZZC: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410351"></a>
 
 #### 69ZZZD Protection of persons performing or exercising functions, duties, or powers under this Part
 
-(1) No specified person who does or omits to do any act in connection with the performance or exercise of a function or power under this Part is under any civil or criminal liability in respect of that act or omission, unless the act or omission was done in bad faith or without reasonable care.
-
-(2) Every statement, notice, warning, or declaration, issued under this Part, is protected by qualified privilege.
-
-(3) In this section, a **specified person** is—
-
-- (a) the Director-General:
-- (b) a drinking-water assessor:
-- (c) a designated officer:
-- (d) a local authority (other than when acting in its capacity as a drinking-water supplier).
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZZD: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZZD: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1410353"></a>
 
 #### 69ZZZE Relationship between this Part and other enactments
 
-This Part does not apply to any water—
-
-- (a) supplied for food preparation use that is regulated under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802); or
-- (b) that is subject to regulations or notices made or issued under the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) or the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446).
-
 <details><summary>Amendment history</summary>
 
-- Section 69ZZZE: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 69ZZZE(a): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
-- Section 69ZZZE(b): amended, on 2 March 2018, by [section 254(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 69ZZZE: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM307082"></a>
 
@@ -8792,7 +7535,7 @@ For the purposes of this Act any medical officer of health, or any health protec
 
 (5) In granting leave to bring any such proceedings as aforesaid, the Judge may limit the time within which such leave may be exercised.
 
-(6) This section does not apply in respect of any person who does or omits to do any act in connection with the performance or exercise of a function or power under [Part 2A](#DLM1409671).
+(6) *\[Repealed\]*
 
 1940 No 17 s 14
 
@@ -8804,7 +7547,7 @@ For the purposes of this Act any medical officer of health, or any health protec
 - Section 129(2): amended, on 9 December 1994, by section 3(c) of the Health Amendment Act (No 3) 1994 (1994 No 137).
 - Section 129(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 129(4): amended, on 9 December 1994, by section 3(d) of the Health Amendment Act (No 3) 1994 (1994 No 137).
-- Section 129(6): inserted, on 1 July 2008, by [section 9](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970030) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 129(6): repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -10082,6 +8825,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Water Services Act 2021 (2021 No 36): [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952)
+
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 75](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS507398)
 
 [Health (National Cervical Screening Programme) Amendment Act 2021](../2021/26-health-national-cervical-screening-programme-amendment-act-2021.md#LMS13666) (2021 No 26)
@@ -10102,21 +8847,15 @@ Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS2
 
 End of Life Choice Act 2019 (2019 No 67): [section 41](../2019/67-end-of-life-choice-act-2019.md#LMS168876)
 
-[Health (Drinking Water) Amendment Act 2019](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53607) (2019 No 41)
-
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 6](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374275)
 
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
-Food Safety Law Reform Act 2018 (2018 No 3): [section 254](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md)
-
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
-
-Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
@@ -10125,10 +8864,6 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 Standards and Accreditation Act 2015 (2015 No 91): [section 45](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 [Infectious and Notifiable Diseases Order 2014](../../../secondary-legislation/pco-drafted/2014/293-infectious-and-notifiable-diseases-order-2014.md#DLM6248500) (LI 2014/293)
-
-Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
-
-[Health Amendment Act 2013](../2013/119-health-amendment-act-2013.md#DLM5622400) (2013 No 119)
 
 [Infectious and Notifiable Diseases Order 2013](../../../secondary-legislation/pco-drafted/2013/355-infectious-and-notifiable-diseases-order-2013.md#DLM5553700) (SR 2013/355)
 
@@ -10145,8 +8880,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
-
-[Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) (SR 2009/176)
 
 [Health (Non-Seasonal Influenza) Order 2009](../../../secondary-legislation/pco-drafted/2009/113-health-non-seasonal-influenza-order-2009.md#DLM2008600) (SR 2009/113)
 
