@@ -10,7 +10,7 @@ gazetted: "2021-11-18"
 
 # Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/372/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/372/en/2021-11-15B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Cindy Kiro, Governor-General
 
@@ -386,7 +386,7 @@ In [regulation 13.38(1)](../2017/131-health-and-safety-at-work-hazardous-substan
 > - (a) the PCBU takes alternative measures to control hazards and risk associated with the proximity of the class 6.1A, 6.1B, or 6.1C substances to the protected place; and
 > - (b) those alternative control measures are taken in accordance with WorkSafe’s determination under that regulation.
 
-(3) In [regulation 13.41(2)](../2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md#DLM7366750), replace “However, in any retail store to which the public has access and that holds class 6.1A, 6.1B, or 6.1C substances” with “In any retail shop to which the public has access and that holds packaged class 6.1A, 6.1B, or 6.1C substances”.
+(3) In [regulation 13.41(2)](../2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md#DLM7366750), replace “However, in any retail store to which the public has access and that holds class 6.1B or 6.1C substances” with “In any retail shop to which the public has access and that holds packaged class 6.1B or 6.1C substances”.
 
 (4) In [regulation 13.41(3)](../2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md#DLM7366750), replace “class 6.1A, 6.1B, or 6.1C substance” with “packaged class 6.1A, 6.1B, or 6.1C substance”.
 
