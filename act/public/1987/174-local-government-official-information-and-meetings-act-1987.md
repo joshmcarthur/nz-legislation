@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 15 November 2021
 
 **Assent:** 17 July 1987
 
@@ -1118,11 +1118,12 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
   - (i) is known to the territorial authority; but
   - (ii) is not apparent from the district scheme under the Town and Country Planning Act 1977 or a district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (b) information on private and public stormwater and sewerage drains as shown in the territorial authority's records:
-- (ba) any information that has been notified to the territorial authority by a drinking-water supplier under [section 69ZH](../1956/65-health-act-1956.md#DLM1410292) of the Health Act 1956:
+- (ba) *\[Repealed\]*
 - (bb) information on—
-  - (i) whether the land is supplied with drinking water and if so, whether the supplier is the owner of the land or a networked supplier:
-  - (ii) if the land is supplied with drinking water by a networked supplier, any conditions that are applicable to that supply:
+  - (i) whether the land is supplied with drinking water and if so, whether the supplier is the owner of the land or a drinking water supplier:
+  - (ii) if the land is supplied with drinking water by a drinking water supplier, any conditions that are applicable to that supply:
   - (iii) if the land is supplied with water by the owner of the land, any information the territorial authority has about the supply:
+  - (iv) any exemption that has been notified by Taumata Arowai to the territorial authority under [section 57](../2021/36-water-services-act-2021.md#LMS374739) of the Water Services Act 2021:
 - (c) information relating to any rates owing in relation to the land:
 - (ca) if the land concerned is located in a levy area that is subject to a levy order under the [Infrastructure Funding and Financing Act 2020](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235092), information about—
   - (i) the levy period:
@@ -1151,8 +1152,11 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 <details><summary>Amendment history</summary>
 
 - Section 44A: inserted, on 1 December 1992, by section 2 of the Local Government Official Information and Meetings Amendment Act (No 2) 1991 (1991 No 151).
-- Section 44A(2)(ba): inserted, on 1 July 2008, by [section 18](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970056) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 44A(2)(ba): repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 44A(2)(bb): inserted, on 1 July 2008, by [section 18](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970056) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 44A(2)(bb)(i): amended, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 44A(2)(bb)(ii): amended, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Section 44A(2)(bb)(iv): inserted, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 44A(2)(ca): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 44A(2)(cb): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 - Section 44A(2)(d): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
@@ -1327,11 +1331,11 @@ The only provisions of this Part that apply to the following local authorities a
 
 (3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2021-12-19
+2022-06-17
 
 [Local Government Official Information and Meetings Act 1987](#DLM122241)
 
-Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368, renewed by 2021-go3885) expires on 19 December 2021, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368, renewed by 2022-sl842) expires on 17 June 2022, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -1362,11 +1366,11 @@ Except as otherwise provided by this Part, every meeting of a local authority sh
 
 (3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2021-12-19
+2022-06-17
 
 [Local Government Official Information and Meetings Act 1987](#DLM122241)
 
-Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368, renewed by 2021-go3885) expires on 19 December 2021, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368, renewed by 2022-sl842) expires on 17 June 2022, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -1474,11 +1478,11 @@ and shall be dealt with by that local authority accordingly.
 
 (3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2021-12-19
+2022-06-17
 
 [Local Government Official Information and Meetings Act 1987](#DLM122241)
 
-Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368, renewed by 2021-go3885) expires on 19 December 2021, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368, renewed by 2022-sl842) expires on 17 June 2022, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -2108,6 +2112,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Act 2021 (2021 No 36): [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
