@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 15 November 2021
 
 **Assent:** 24 December 2002
 
@@ -4665,7 +4665,13 @@ This Part contains provisions that set out specific obligations and restrictions
 
 <a id="DLM172911"></a>
 
-### Subpart 1 Specific obligations to make assessments of water and sanitary services
+### Subpart 1 Specific obligations to make assessments of drinking water, wastewater, and sanitary services and to ensure communities have access to safe drinking water
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: replaced, on 15 November 2021, by [section 208](../2021/36-water-services-act-2021.md#LMS374982) of the Water Services Act 2021 (2021 No 36).
+
+</details>
 
 <a id="DLM172912"></a>
 
@@ -4673,62 +4679,157 @@ This Part contains provisions that set out specific obligations and restrictions
 
 In this Part,—
 
-**assessment** means—
+**assessment**,—
 
-- (a) an assessment of water services and other sanitary services available to communities in the district of the territorial authority; but
-- (b) does not include assessments in relation to individual properties
+- (a) in relation to drinking water,—
+  - (i) means an assessment of drinking water services available to communities in the district of the territorial authority, including private and community-owned or community-operated drinking water supplies; but
+  - (ii) does not include assessments in relation to domestic self-suppliers; and
+- (b) in relation to wastewater and other sanitary services,—
+  - (i) means an assessment of wastewater services and other sanitary services available to communities in the district of the territorial authority; but
+  - (ii) does not include assessments in relation to individual properties
 
-**local government organisation** means a local authority, council-controlled organisation, or a subsidiary of a council-controlled organisation, that provides water services
+**domestic self-supplier** has the meaning given in [section 10](../2021/36-water-services-act-2021.md#LMS374671) of the Water Services Act 2021
+
+**drinking water** has the meaning given in [section 6](../2021/36-water-services-act-2021.md#LMS374659) of the Water Services Act 2021
+
+**drinking water services** means the supply of drinking water to communities to the point of supply of each dwelling house and commercial premise to which drinking water is supplied
+
+**local government organisation** means a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation, that provides water services
+
+**point of supply** has the meaning given in [section 13](../2021/36-water-services-act-2021.md#LMS374679) of the Water Services Act 2021
 
 **sanitary services** has the same meaning as sanitary works in [section 25(1)(a), (b), (d), (h), and (i)](../1956/65-health-act-1956.md#DLM306699) of the Health Act 1956
 
-**wastewater services** means sewerage, treatment and disposal of sewage, and stormwater drainage
+**sufficient quantity**, in relation to the drinking water supplied to a point of supply, has the meaning given in [section 25](../2021/36-water-services-act-2021.md#LMS374697) of the Water Services Act 2021
 
-**water services** means water supply and wastewater services
+**Taumata Arowai** means Taumata Arowai–the Water Services Regulator established under [section 8](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294381) of the Taumata Arowai–the Water Services Regulator Act 2020
 
-**water supply** means the provision of drinking water to communities by network reticulation to the point of supply of each dwellinghouse and commercial premise to which drinking water is supplied.
+**wastewater services** means sewerage, treatment and disposal of sewage, and stormwater drainage.
 
 <details><summary>Amendment history</summary>
 
-- Section 124 **sanitary services**: amended, on 1 July 2009, by [section 62(1)](../2008/89-waste-minimisation-act-2008.md#DLM1235832) of the Waste Minimisation Act 2008 (2008 No 89).
+- Section 124: replaced, on 15 November 2021, by [section 208](../2021/36-water-services-act-2021.md#LMS374982) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
 <a id="DLM172925"></a>
 
-#### 125 Requirement to assess water and other sanitary services
+#### 125 Requirement to assess drinking water services
 
-(1) A territorial authority must, from time to time, assess the provision within its district of—
+(1) A territorial authority must inform itself about the access that each community in its district has to drinking water services by undertaking an assessment of drinking water services in accordance with this section.
 
-- (a) water services; and
-- (b) other sanitary services.
+(2) An assessment of drinking water services must—
 
-(2) One type of service may be assessed in conjunction with another type of service.
+- (a) identify each community that receives a drinking water service; and
+- (b) describe the nature of existing drinking water services to the community; and
+- (c) describe the characteristics of the community; and
+- (d) assess the extent to which the community is currently receiving, and will continue to receive, a sufficient quantity of drinking water, including a consideration of—
+  - (i) the community’s existing access to drinking water services; and
+  - (ii) any reasonably foreseeable risks to the community’s access to drinking water services in the future; and
+  - (iii) the current and estimated future demands for drinking water services within the community; and
+- (e) describe the safety and quality of drinking water currently being supplied to the community, using information collected and made available by Taumata Arowai and any other organisations that the territorial authority considers relevant; and
+- (f) identify and assess any other public health risks relating to the drinking water services supplied to the community; and
+- (g) include an assessment of wastewater and sanitary services in accordance with [section 128](#LMS609187); and
+- (h) based on the assessment under paragraphs (b) to (g),—
+  - (i) assess the consequences if the community loses access to drinking water services in the future, or is provided with drinking water services that are deficient in any way, including the implications for that community’s public health; and
+  - (ii) outline a plan to provide for the community’s ongoing access to drinking water services.
 
-(3) *\[Repealed\]*
+(3) A territorial authority must conduct an assessment of drinking water services under subsection (2)—
+
+- (a) at least once every 3 years, which may be carried out when other assessments are carried out or at different times; or
+- (b) at an earlier date than required by paragraph (a), if the territorial authority is made aware of concerns about the access that a community has to drinking water services.
+
+(4) A territorial authority must provide opportunities for any person to alert the territorial authority at any time to concerns about a community’s access to drinking water services.
+
+(5) For the purposes of this section,—
+
+- (a) references to assessments include—
+  - (i) assessing a service for the first time; and
+  - (ii) reviewing and updating an existing assessment:
+- (b) the scope of each assessment must include—
+  - (i) communities that receive drinking water services from the territorial authority or other local government organisation; and
+  - (ii) communities that do not receive drinking water services from the territorial authority or other local government organisation; and
+  - (iii) all types of water supply arrangements, including communities (and households within those communities) that do not receive drinking water services supplied by network reticulation:
+- (c) territorial authorities need not consider within an assessment drinking water services that are owned or operated by the Crown:
+- (d) an assessment may be carried out by the territorial authority, or undertaken on its behalf (whether in whole or in part) by another appropriate organisation, including an iwi or Māori organisation.
 
 <details><summary>Amendment history</summary>
 
-- Section 125(1): amended, on 27 November 2010, by [section 29](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922451) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 125(3): repealed, on 8 August 2014, by [section 43](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707229) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 125: replaced, on 15 November 2021, by [section 208](../2021/36-water-services-act-2021.md#LMS374982) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
 <a id="DLM172926"></a>
 
-#### 126 Purpose of assessments
+#### 126 Requirements following assessment of community drinking water service
 
-The purpose of an assessment under [section 125](#DLM172925) is to assess, from a public health perspective, the adequacy of water and other sanitary services available to communities within a territorial authority's district, in light of—
+(1) On completion of an assessment of a community drinking water service, a territorial authority must—
 
-- (a) the health risks to communities arising from any absence of, or deficiency in, water or other sanitary services; and
-- (b) the quality of services currently available to communities within the district; and
-- (c) the current and estimated future demands for such services; and
-- (d) the extent to which drinking water provided by water supply services meets applicable regulatory standards; and
-- (e) the actual or potential consequences of stormwater and sewage discharges within the district.
+- (a) make the assessment available to the public on an Internet site maintained by or on behalf of the territorial authority; and
+- (b) provide Taumata Arowai with a copy of the assessment in electronic form.
+
+(2) A territorial authority must also notify Taumata Arowai about—
+
+- (a) any suppliers of drinking water services that are, or appear to be, failing to meet the supplier’s statutory obligations or are at risk of doing so; and
+- (b) any other matters of concern arising from the assessment, including potential risks to communities affected by the assessment that relate to—
+  - (i) any absence of, or deficiency in, a drinking water service; or
+  - (ii) a drinking water supplier that is at risk of ceasing to provide a service.
+
+(3) A territorial authority must also consider the findings and implications of the assessment in relation to—
+
+- (a) the territorial authority’s current and future infrastructure strategy and long-term plan; and
+- (b) the territorial authority’s district plan prepared under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+- (c) the territorial authority’s broader duty to improve, promote, and protect public health within its district in accordance with [section 23](../1956/65-health-act-1956.md#DLM306680) of the Health Act 1956.
 
 <details><summary>Amendment history</summary>
 
-- Section 126: replaced, on 8 August 2014, by [section 44](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707230) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 126: replaced, on 15 November 2021, by [section 208](../2021/36-water-services-act-2021.md#LMS374982) of the Water Services Act 2021 (2021 No 36).
+
+</details>
+
+<a id="LMS609184"></a>
+
+#### 127 Duty to ensure communities have access to drinking water if existing suppliers facing significant problems
+
+(1) Subsection (2) applies if—
+
+- (a) a territorial authority’s or Taumata Arowai’s assessment of a drinking water supply is that the supplier (not being the territorial authority) is facing a significant problem or potential problem with any of its drinking water services, and the territorial authority has notified Taumata Arowai of those concerns and discussed them with Taumata Arowai; or
+- (b) Taumata Arowai requires the territorial authority to take action under subsection (2).
+
+(2) If this subsection applies, a territorial authority must—
+
+- (a) work collaboratively with the supplier, the consumers of the supply, and Taumata Arowai to identify, as the circumstances allow and within a time frame determined by Taumata Arowai, 1 or more of the following:
+  - (i) an immediate solution to the problem:
+  - (ii) a temporary solution to the problem:
+  - (iii) a long-term, permanent solution to the problem; and
+- (b) ensure that drinking water is provided to the affected consumers, on a temporary or permanent basis, if—
+  - (i) the supplier is unable to continue to provide a service that meets the statutory requirements; and
+  - (ii) an alternative solution is not readily available, or cannot be agreed by the parties involved within the time frame determined by Taumata Arowai.
+
+(3) For the purposes of this section,—
+
+- (a) a **significant problem or potential problem** includes where—
+  - (i) a drinking water supplier has persistently failed to comply with legislative requirements; or
+  - (ii) there is a serious risk to public health relating to the drinking water services provided by a drinking water supplier; or
+  - (iii) a drinking water supplier has ceased to operate a drinking water service, or is, in Taumata Arowai’s opinion, at significant risk of ceasing to operate a service:
+- (b) if a territorial authority is obliged to ensure access to drinking water, the territorial authority may consider a range of options to fulfil its obligation, including—
+  - (i) taking over the management and operations of the drinking water service, on a temporary or permanent basis:
+  - (ii) ensuring drinking water continues to be provided through alternative supply arrangements:
+- (c) nothing in paragraph (b) obliges a territorial authority to provide the supply via a reticulated network:
+- (d) if a territorial authority takes over the management and operations of a drinking water service on a permanent basis, the territorial authority, Taumata Arowai, the former supplier, and (if relevant) the affected consumers must work together to determine how to deal with—
+  - (i) any assets and liabilities that may relate to the service; and
+  - (ii) any legal or other issues that may affect the territorial authority’s ability to manage and operate the service, such as access to the land on, or beneath which, assets are situated; and
+  - (iii) how the territorial authority might be compensated for the costs incurred in taking over responsibility for the service:
+- (e) a territorial authority may charge for any drinking water services that are provided to affected consumers, and may recover its costs from the previous supplier, but, when making decisions about future charges and funding arrangements, the territorial authority must—
+  - (i) take reasonable steps to ascertain and consider the financial circumstances facing the affected consumers; and
+  - (ii) consider the range of funding sources provided for in its revenue and financing policy, including the potential use of general rates; and
+  - (iii) on request, demonstrate that it has considered those factors.
+
+(4) *See also* [subpart 12](../2021/36-water-services-act-2021.md#LMS374777) of Part 2 of the Water Services Act 2021 (statutory management and transfer of operations).
+
+<details><summary>Amendment history</summary>
+
+- Section 127: inserted, on 15 November 2021, by [section 208](../2021/36-water-services-act-2021.md#LMS374982) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -4743,6 +4844,30 @@ The purpose of an assessment under [section 125](#DLM172925) is to assess, from 
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS609187"></a>
+
+#### 128 Requirement to assess wastewater and other sanitary services
+
+(1) A territorial authority must assess the provision within its district of—
+
+- (a) wastewater services; and
+- (b) other sanitary services.
+
+(2) The purpose of an assessment under subsection (1) is to assess, from a public health perspective, the adequacy of wastewater services and other sanitary services available to communities within a territorial authority’s district, in light of—
+
+- (a) the health risks to communities arising from any absence of, or deficiency in, the services; and
+- (b) the quality of the services currently available to communities within the district; and
+- (c) the current and estimated future demands for any of those services; and
+- (d) the actual or potential consequences of stormwater and sewage discharges within the district.
+
+(3) One type of service may be assessed in conjunction with another type of service.
+
+<details><summary>Amendment history</summary>
+
+- Section 128: inserted, on 15 November 2021, by [section 208](../2021/36-water-services-act-2021.md#LMS374982) of the Water Services Act 2021 (2021 No 36).
+
+</details>
 
 <a id="DLM172929"></a>
 
@@ -4790,7 +4915,7 @@ The purpose of an assessment under [section 125](#DLM172925) is to assess, from 
 - (c) not lose control of, sell, or otherwise dispose of, the significant infrastructure necessary for providing water services in its region or district, unless, in doing so, it retains its capacity to meet its obligations:
 - (d) not, in relation to a property to which it supplies water,—
   - (i) restrict the water supply unless [section 193](#DLM173490) applies; or
-  - (ii) stop the water supply unless [section 69S](../1956/65-health-act-1956.md#DLM1410277) of the Health Act 1956 applies.
+  - (ii) stop the water supply unless [section 25](../2021/36-water-services-act-2021.md#LMS374697) of the Water Services Act 2021 applies.
 
 (4) This section—
 
@@ -4799,7 +4924,7 @@ The purpose of an assessment under [section 125](#DLM172925) is to assess, from 
 
 <details><summary>Amendment history</summary>
 
-- Section 130(3)(d)(ii): amended, on 27 November 2010, by [section 31](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922453) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 130(3)(d)(ii): amended, on 15 November 2021, by [section 209](../2021/36-water-services-act-2021.md#LMS506243) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -4817,9 +4942,9 @@ The purpose of an assessment under [section 125](#DLM172925) is to assess, from 
 (2) A local government organisation must not close down or transfer a water service unless—
 
 - (a) there are 200 or fewer persons to whom the water service is delivered and who are ordinarily resident in the district, region, or other subdivision; and
-- (b) it has consulted on the proposal with the Medical Officer of Health for the district; and
+- (b) it has consulted on the proposal with the Medical Officer of Health for the district or Taumata Arowai; and
 - (c) it has made publicly available in a balanced and timely manner—
-  - (i) the views of the Medical Officer of Health; and
+  - (i) the views of the Medical Officer of Health or Taumata Arowai; and
   - (ii) the information it has received in the course of—
     - (A) undertaking a review, assessment, and comparison under [section 134(a) and (b)](#DLM172938); or
     - (B) preparing a management plan and making assessments under [section 135(a), (b), and (c)](#DLM172939); and
@@ -4828,6 +4953,13 @@ The purpose of an assessment under [section 125](#DLM172925) is to assess, from 
   - (ii) in the case of a proposal to transfer a water service, by more than 50% of the votes cast in accordance with [section 132](#DLM172936).
 
 (3) For the purpose of subsection (2)(a), a certificate signed by the chief executive of the local government organisation as to the number of persons to whom the water service is delivered in the district, region, or other subdivision at any date is conclusive evidence of that number.
+
+<details><summary>Amendment history</summary>
+
+- Section 131(2)(b): amended, on 15 November 2021, by [section 210](../2021/36-water-services-act-2021.md#LMS374983) of the Water Services Act 2021 (2021 No 36).
+- Section 131(2)(c)(i): amended, on 15 November 2021, by [section 210](../2021/36-water-services-act-2021.md#LMS374983) of the Water Services Act 2021 (2021 No 36).
+
+</details>
 
 <a id="DLM172936"></a>
 
@@ -5173,7 +5305,7 @@ A territorial authority may make bylaws for its district for 1 or more of the fo
 
 #### 146 Specific bylaw-making powers of territorial authorities
 
-Without limiting [section 145](#DLM172978), a territorial authority may make bylaws for its district for the purposes—
+(1) Without limiting [section 145](#DLM172978), a territorial authority may make bylaws for its district for the purposes—
 
 - (a) of regulating 1 or more of the following:
   - (i) on-site wastewater disposal systems:
@@ -5191,9 +5323,15 @@ Without limiting [section 145](#DLM172978), a territorial authority may make byl
   - (vi) reserves, recreation grounds, or other land under the control of the territorial authority:
 - (c) *\[Repealed\]*
 
+(2) If a territorial authority makes bylaws under [section 145](#DLM172978) or subsection (1) regulating a wastewater network, as defined in [section 5](../2021/36-water-services-act-2021.md#LMS374656) of the Water Services Act 2021, the bylaws must give effect to any wastewater environmental performance standards made under [section 138](../2021/36-water-services-act-2021.md#LMS556268) of that Act.
+
+(3) Subsection (2) applies to bylaws made on and after the commencement of [section 211](../2021/36-water-services-act-2021.md#LMS556297) of the Water Services Act 2021.
+
 <details><summary>Amendment history</summary>
 
-- Section 146(c): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 146(1)(c): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 146(2): inserted, on 15 November 2021, by [section 211](../2021/36-water-services-act-2021.md#LMS556297) of the Water Services Act 2021 (2021 No 36).
+- Section 146(3): inserted, on 15 November 2021, by [section 211](../2021/36-water-services-act-2021.md#LMS556297) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -11152,6 +11290,28 @@ In Schedule 1AA Part 4 repealed
 
 *\[Repealed\]*
 
+<a id="LMS609202"></a>
+
+## Part 5 Provisions relating to Water Services Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 5: inserted, on 15 November 2021, by [section 212](../2021/36-water-services-act-2021.md#LMS374986) of the Water Services Act 2021 (2021 No 36).
+
+</details>
+
+<a id="LMS609203"></a>
+
+#### 23 Requirements in subpart 1 of Part 7
+
+Despite [section 125(3)](#DLM172925), every territorial authority must complete an assessment of drinking water services in accordance with section 125 by 1 July 2026.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 23: inserted, on 15 November 2021, by [section 212](../2021/36-water-services-act-2021.md#LMS374986) of the Water Services Act 2021 (2021 No 36).
+
+</details>
+
 <a id="DLM174248"></a>
 
 ## Schedule 1 Acts under which responsibilities, powers, and duties are conferred or imposed on Minister of Local Government and Secretary for Local Government
@@ -14641,11 +14801,11 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 (7) This clause is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2021-12-19
+2022-06-17
 
 [Local Government Act 2002](#DLM170872)
 
-Subclause (7): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368 renewed by 2021-go3885) now expires on 19 December 2021, UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Subclause (7): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368 renewed by 2022-sl842) now expires on 17 June 2022, UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -15593,8 +15753,14 @@ A long-term plan must, in relation to each group of activities of the local auth
 
 A long-term plan for a territorial authority must identify and explain any significant variation between the proposals outlined in the long-term plan and the territorial authority's—
 
-- (a) assessment of water and other sanitary services under [section 125](#DLM172925):
+- (a) assessment of drinking water, wastewater, and other sanitary services under [sections 125](#DLM172925) and [128](#LMS609187):
 - (b) waste management and minimisation plans adopted under [section 43](../2008/89-waste-minimisation-act-2008.md#DLM1235822) of the Waste Minimisation Act 2008.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 6(a): replaced, on 15 November 2021, by [section 213](../2021/36-water-services-act-2021.md#LMS374987) of the Water Services Act 2021 (2021 No 36).
+
+</details>
 
 <a id="DLM3419216"></a>
 
@@ -21454,6 +21620,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Water Services Act 2021 (2021 No 36): [Part 5](../2021/36-water-services-act-2021.md#LMS374988)
+
 Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29): [Part 2](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517874)
 
 Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [sections 77](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS290598), [78](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464705)
@@ -21537,8 +21705,6 @@ Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [sect
 [Local Government Amendment Act 2009](../2009/48-local-government-amendment-act-2009.md#DLM2491200) (2009 No 48)
 
 Local Government (Auckland Council) Act 2009 (2009 No 32): [section 36](../2009/32-local-government-auckland-council-act-2009.md#DLM2044958)
-
-Waste Minimisation Act 2008 (2008 No 89): [sections 62](../2008/89-waste-minimisation-act-2008.md#DLM1235832), [63](../2008/89-waste-minimisation-act-2008.md#DLM1235834)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
