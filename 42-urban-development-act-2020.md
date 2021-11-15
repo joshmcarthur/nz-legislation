@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Urban Development Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/42-urban-development-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/42-urban-development-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/42-urban-development-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/42/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/42-urban-development-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/42-urban-development-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/42-urban-development-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/42/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 15 November 2021
 
 **Assent:** 6 August 2020
 
@@ -3422,7 +3422,7 @@ Once the development plan for a specified development project becomes operative,
 - (d) that the alterations will not be contrary to an obligation of the controlling authority that relates to the quality of services and is imposed by—
   - (i) any enactment; or
   - (ii) the existing conditions of any resource consent; or
-  - (iii) any drinking-water standards (within the meaning of [section 69G](../1956/65-health-act-1956.md#DLM1409680) of the Health Act 1956).
+  - (iii) any drinking water standards made under [section 47](../2021/36-water-services-act-2021.md#LMS374727) of the Water Services Act 2021.
 
 (4) However, despite subsection (3), a condition is not reasonable in circumstances where—
 
@@ -3430,6 +3430,12 @@ Once the development plan for a specified development project becomes operative,
 - (b) the condition would, or would likely, prevent or unreasonably delay delivery of the project or achieving the project objectives.
 
 (5) If Kāinga Ora and the controlling authority dispute whether a condition is reasonable or Kāinga Ora otherwise objects to a condition, the matter must be referred to the District Court, and the decision of the court is final.
+
+<details><summary>Amendment history</summary>
+
+- Section 161(3)(d)(iii): replaced, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+
+</details>
 
 <a id="LMS291267"></a>
 
@@ -6876,6 +6882,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Act 2021 (2021 No 36): [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
