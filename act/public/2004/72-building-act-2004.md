@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 15 November 2021
 
 **Assent:** 24 August 2004
 
@@ -332,6 +332,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 **determination** means a determination made by the chief executive under [subpart 1](#DLM307364) of Part 3
 
+**drinking water standards** means the standards made under [section 47](../2021/36-water-services-act-2021.md#LMS374727) of the Water Services Act 2021
+
 **earthquake-prone building** has the meaning given in [section 133AB](#DLM7333573)
 
 **earthquake rating** has the meaning given in [section 133AC](#DLM7340921)
@@ -525,6 +527,11 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 **pool operator** means a person who operates and maintains a pool on a day-to-day basis
 
+**potable water** means water that—
+
+- (a) is safe to drink; and
+- (b) complies with the drinking water standards
+
 **prescribed** means prescribed by regulations made under this Act
 
 **prescribed electrical work** has the meaning given to it by [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866) of the Electricity Act 1992
@@ -664,6 +671,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - Section 7(1) **constable**: inserted, on 17 December 2019, by [section 5](../2019/27-building-amendment-act-2019.md#LMS73640) of the Building Amendment Act 2019 (2019 No 27).
 - Section 7(1) **crest**: inserted, on 28 November 2013, by [section 4(6)](../2013/100-building-amendment-act-2013.md#DLM3957243) of the Building Amendment Act 2013 (2013 No 100).
 - Section 7(1) **dam** paragraph (a)(iii): repealed, on 15 March 2008, by [section 6(1)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
+- Section 7(1) **drinking water standards**: inserted, on 15 November 2021, by [section 206](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 7(1) **earthquake-prone building**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 7(1) **earthquake rating**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
 - Section 7(1) **employee** paragraph (a): amended, on 25 January 2005, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
@@ -701,6 +709,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - Section 7(1) **plans and specifications** paragraph (c)(iii): amended, on 13 March 2012, by [section 6(10)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7(1) **pool**: inserted, on 1 January 2017, by [section 5](../2016/71-building-pools-amendment-act-2016.md#DLM6581319) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 - Section 7(1) **pool operator**: inserted, on 1 January 2017, by [section 5](../2016/71-building-pools-amendment-act-2016.md#DLM6581319) of the Building (Pools) Amendment Act 2016 (2016 No 71).
+- Section 7(1) **potable water**: inserted, on 15 November 2021, by [section 206](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Section 7(1) **prescribed**: inserted, on 13 March 2012, by [section 6(4)](../2012/23-building-amendment-act-2012.md#DLM3387719) of the Building Amendment Act 2012 (2012 No 23).
 - Section 7(1) **prescribed fee**: inserted, on 15 March 2008, by [section 6(5)](../2008/4-building-amendment-act-2008.md#DLM1149749) of the Building Amendment Act 2008 (2008 No 4).
 - Section 7(1) **priority building**: inserted, on 1 July 2017, by [section 6](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616110) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
@@ -16498,6 +16507,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Act 2021 (2021 No 36): [section 206](../2021/36-water-services-act-2021.md#LMS374952)
 
 Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021 (2021 No 21): [Part 1](../2021/21-building-building-products-and-methods-modular-components-and-other-matters.md#LMS264849)
 
