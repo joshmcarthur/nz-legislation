@@ -9,11 +9,17 @@ assent: "2019-05-27"
 
 # Gore District Council (Otama Rural Water Supply) Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2019/1-gore-district-council-otama-rural-water-supply-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2019/1-gore-district-council-otama-rural-water-supply-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2019/1-gore-district-council-otama-rural-water-supply-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/local/2019/1/en/2019-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2019/1-gore-district-council-otama-rural-water-supply-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2019/1-gore-district-council-otama-rural-water-supply-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2019/1-gore-district-council-otama-rural-water-supply-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/local/2019/1/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 November 2021
 
 **Assent:** 27 May 2019
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -73,7 +79,15 @@ In this Act, unless the context otherwise requires,—
   - (xi) the water treatment chlorination system; and
 - (c) includes the resource consent granted under the Resource Management Act 1991: Water Permit 202102 (to take up to 2 600 cubic metres per day of surface water from a bore for the Otama Water Supply scheme)
 
-**scheme distribution area** means the area coloured blue on the map set out in [Schedule 2](#LMS64743).
+**scheme distribution area** means the area coloured blue on the map set out in [Schedule 2](#LMS64743)
+
+**Taumata Arowai** means Taumata Arowai established under [section 8](../../public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294381) of the Taumata Arowai–the Water Services Regulator Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **Taumata Arowai**: inserted, on 15 November 2021, by [section 206(1)](../../public/2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+
+</details>
 
 <a id="LMS64731"></a>
 
@@ -137,7 +151,13 @@ A person is eligible to vote in a referendum conducted under [section 5(1)(b)](#
 
 (2) The assessment under subsection (1)(d) must include an assessment of the Company’s ability and commitment in relation to any property within the scheme distribution area if the property were to be transferred or leased to another person.
 
-(3) In addition to the requirement under subsection (1)(d), the Company must provide a report in which it assesses, to the satisfaction of the Medical Officer of Health, the Company’s capacity to provide a safe drinking-water supply in accordance with any relevant regulatory requirements.
+(3) In addition to the requirement under subsection (1)(d), the Company must provide a report in which it assesses, to the satisfaction of Taumata Arowai, the Company’s capacity to provide a safe drinking-water supply in accordance with any relevant regulatory requirements.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(3): amended, on 15 November 2021, by [section 206(1)](../../public/2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+
+</details>
 
 <a id="LMS64730"></a>
 
@@ -221,18 +241,22 @@ A supply of goods as part of the transfer of the scheme from the Council to the 
 
 ![Map of scheme distribution area](1-gore-district-council-otama-rural-water-supply-act-2019/goresch2g1v1.jpg)
 
-**Legislative history**
+**Notes**
 
-2018-07-23 Introduction (Bill 78–1)
+### 1 General
 
-2018-08-08 First reading and referral to Governance and Administration Committee
+This is a consolidation of the Gore District Council (Otama Rural Water Supply) Act 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2019-03-11 Reported from Governance and Administration Committee (Bill 78–2)
+### 2 Legal status
 
-2019-04-03 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2019-05-01 Committee of the whole House (Bill 78–3)
+[Section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2019-05-22 Third reading
+### 3 Editorial and format changes
 
-2019-05-27 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Water Services Act 2021 (2021 No 36): [section 206(1)](../../public/2021/36-water-services-act-2021.md#LMS374952)
