@@ -10,9 +10,9 @@ gazetted: "1984-06-07"
 
 # Medicines Regulations 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2021-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 November 2021
+**Version as at:** 15 November 2021
 
 David Beattie, Governor-General
 
@@ -1833,7 +1833,7 @@ In this Part, unless the context otherwise requires, **data sheet**, in relation
 
 #### 58B Fluoridating agents and fluoridated water not medicines or related products
 
-(1) This regulation applies in relation to drinking water in a drinking-water supply.
+(1) This regulation applies in relation to drinking water in a drinking water supply.
 
 (2) Fluoridating agents for use in fluoridating drinking water are not medicines or related products for the purposes of the Act.
 
@@ -1841,7 +1841,9 @@ In this Part, unless the context otherwise requires, **data sheet**, in relation
 
 (4) In this regulation,—
 
-**drinking water** and **drinking-water supply** have the same meanings as in [section 69G](../../../act/public/1956/65-health-act-1956.md#DLM1409680) of the Health Act 1956
+**drinking water** has the same meaning as in [section 6](../../../act/public/2021/36-water-services-act-2021.md#LMS374659) of the Water Services Act 2021
+
+**drinking water supply** has the same meaning as in [section 9](../../../act/public/2021/36-water-services-act-2021.md#LMS374665) of the Water Services Act 2021
 
 **fluoridating agent** means—
 
@@ -1853,6 +1855,9 @@ In this Part, unless the context otherwise requires, **data sheet**, in relation
 <details><summary>Amendment history</summary>
 
 - Regulation 58B: inserted, on 30 January 2015, by [regulation 4](../2015/7-medicines-amendment-regulations-2015.md#DLM6375017) of the Medicines Amendment Regulations 2015 (LI 2015/7).
+- Regulation 58B(1): amended, on 15 November 2021, by [section 206(2)](../../../act/public/2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Regulation 58B(4) **drinking water**: replaced, on 15 November 2021, by [section 206(2)](../../../act/public/2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Regulation 58B(4) **drinking water supply**: replaced, on 15 November 2021, by [section 206(2)](../../../act/public/2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -5621,6 +5626,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Act 2021 (2021 No 36): [section 206(2)](../../../act/public/2021/36-water-services-act-2021.md#LMS374952)
 
 [Medicines (Assisted Dying Medications) Amendment Regulations 2021](../2021/266-medicines-assisted-dying-medications-amendment-regulations-2021.md#LMS506724) (LI 2021/266)
 
