@@ -10,9 +10,9 @@ gazetted: "2015-12-10"
 
 # Food Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/310/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/310/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 15 November 2021
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -2754,18 +2754,30 @@ This Part applies to any person who trades in food.
 (1) This regulation applies to water that—
 
 - (a) may be added to food; and
-- (b) is supplied by a drinking-water supplier.
+- (b) is supplied by a drinking water supplier.
 
 (2) The water—
 
 - (a) must be potable; and
-- (b) may include fluoride to a level permitted under any drinking-water standard.
+- (b) may include fluoride to a level permitted under any drinking water standard.
 
-(3) In this regulation, **drinking-water standard**, **drinking-water supplier**, and **potable** have the meanings given to them by [section 69G](../../../act/public/1956/65-health-act-1956.md#DLM1409680) of the Health Act 1956.
+(3) In this regulation,—
+
+**drinking water standards** means the standards made under [section 47](../../../act/public/2021/36-water-services-act-2021.md#LMS374727) of the Water Services Act 2021
+
+**drinking water supplier** has the meaning given by [section 8](../../../act/public/2021/36-water-services-act-2021.md#LMS374663) of the Water Services Act 2021
+
+**potable water** means water that—
+
+- (a) is safe to drink; and
+- (b) complies with the drinking water standards.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 156: inserted, on 1 July 2017, by [regulation 16](../2017/99-food-amendment-regulations-2017.md#DLM7247799) of the Food Amendment Regulations 2017 (LI 2017/99).
+- Regulation 156(1)(b): amended, on 15 November 2021, by [section 206(2)](../../../act/public/2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Regulation 156(2)(b): amended, on 15 November 2021, by [section 206(2)](../../../act/public/2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
+- Regulation 156(3): replaced, on 15 November 2021, by [section 206(2)](../../../act/public/2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 
 </details>
 
@@ -3346,6 +3358,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Water Services Act 2021 (2021 No 36): [section 206(2)](../../../act/public/2021/36-water-services-act-2021.md#LMS374952)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 59](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS533739)
 
