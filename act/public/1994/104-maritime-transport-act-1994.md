@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2021-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 16 November 2021
 
 **Assent:** 17 November 1994
 
@@ -7069,6 +7069,12 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 - (a) any agent in New Zealand of the owner of the ship; and
 - (b) any agent for the ship
 
+**Annex VI** means Annex VI of MARPOL (regulations for the prevention of air pollution from ships)
+
+**Annex VI requirements** means requirements imposed for the purposes of Annex VI under this Act, or under any regulations or rules made under this Act
+
+**Annex VI substance** means any substance specified as an Annex VI substance for the purposes of this definition by the marine protection rules
+
 **Civil Liability Convention** has the meaning given to it by [section 342](#DLM337864)
 
 **CLC owner** has the meaning given to it by [section 342](#DLM337864)
@@ -7079,13 +7085,20 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 
 **controlled offshore installation** has the meaning given to it by [section 257](#DLM337352)
 
-**discharge** has the meaning given to it by [section 225](#DLM337265)
+**discharge**—
+
+- (a) includes any release, disposal, spilling, leaking, pumping, emitting, or emptying; but
+- (b) does not include—
+  - (i) dumping in accordance with a permit issued by the Director under [section 262](#DLM337385); or
+  - (ii) the release of harmful substances for the purposes of legitimate scientific research into pollution abatement and control
 
 **dumping** has the meaning given to it by [section 257](#DLM337352)
 
 **emergency dumping permit** has the meaning given in [section 257](#DLM337352)
 
 **exclusive economic zone of New Zealand** has the meaning given to it by [section 9](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442682) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977; and **exclusive economic zone** has the same meaning
+
+**fuel oil** means any fuel delivered to and intended for combustion purposes for propulsion or operation on board a ship, including gas, distillate, and residual fuels
 
 **Fund Convention** has the meaning given to it by [section 370](#DLM338172)
 
@@ -7107,7 +7120,13 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 - (b) any certificate of insurance issued, recognised, or accepted by the Director under [section 363](#DLM338160), [363A](#DLM6276223), or [385H](#DLM5692741):
 - (c) any permit, certificate, licence, or other document issued or recognised by the Director under [section 270](#DLM337601) or any permit, certificate, licence, or other document issued by another person and accepted by the Director under [section 271](#DLM337602)
 
-**marine protection product** has the meaning given to it by [section 225](#DLM337265)
+**marine protection product** means—
+
+- (a) anything or any substance specified as a marine protection product for the purposes of this definition by the marine protection rules; and
+- (b) anything that comprises, or is intended to comprise, any part of a ship, offshore installation, or pipeline, or that is or is intended to be installed on or fitted or supplied to a ship, offshore installation, or pipeline for the purpose of preventing, limiting, or controlling a discharge or the escape of a harmful substance, ballast water, or an Annex VI substance, including (but not limited to)—
+  - (i) any plant or equipment that treats or is intended to treat a harmful substance, ballast water, or an Annex VI substance; and
+  - (ii) any plant or equipment that monitors or is intended to monitor the discharge or escape of a harmful substance, ballast water, or an Annex VI substance; and
+- (c) any substance used or intended to be used for the dispersal or emulsification of a harmful substance or ballast water in the sea
 
 **marine protection rules** means the marine protection rules made by the Minister or the Director under [Part 27](#DLM338332)
 
@@ -7155,8 +7174,6 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 
 **pollution incident** has the meaning given to it by [section 225](#DLM337265)
 
-**reception facility** has the meaning given to it by [section 225](#DLM337265)
-
 **region** means a region within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
 **regional council** or **council** means a regional council within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); and includes—
@@ -7185,6 +7202,16 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 **transfer facility** has the meaning given to it by [section 225](#DLM337265)
 
 **waste or other matter** has the meaning given to it by [section 257](#DLM337352).
+
+(1A) In this Part and in [Parts 19 to 30](#DLM337264), unless the context otherwise requires,—
+
+**reception facility** means a facility for the reception of—
+
+- (a) harmful substances from ships (as defined in [section 2(1)](#DLM334667)); or
+- (b) sediment (as defined in [section 444A(3)](#LMS618333)); or
+- (c) Annex VI substances from ships (within the meaning of MARPOL)
+
+**ship**, for the purposes of implementing Annex VI, means a ship within the meaning of Article 2(4) of MARPOL.
 
 (2) In this Part, [Parts 19 to 27](#DLM337264), and [section 418](#DLM338376), unless the context otherwise requires, **owner**,—
 
@@ -7222,18 +7249,26 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 
 <details><summary>Amendment history</summary>
 
+- Section 222(1) **Annex VI**: inserted, on 16 November 2021, by [section 4(1)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495970) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
+- Section 222(1) **Annex VI**: inserted, on 16 November 2021, by [section 4(1)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495970) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
+- Section 222(1) **Annex VI substance**: inserted, on 16 November 2021, by [section 4(1)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495970) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
+- Section 222(1) **discharge**: replaced, on 16 November 2021, by [section 4(2)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495970) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 222(1) **emergency dumping permit**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) **exclusive economic zone of New Zealand**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 222(1) **fuel oil**: inserted, on 16 November 2021, by [section 4(1)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495970) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 222(1) **harbourmaster**: repealed, on 23 October 2013, by [section 41(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698861) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 222(1) **marine protection document** paragraph (a): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) **marine protection document** paragraph (b): amended, on 1 October 2014, by [section 91](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644507) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 222(1) **marine protection product**: replaced, on 16 November 2021, by [section 4(3)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495970) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 222(1) **mining activity**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) **mining discharge**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) **New Zealand structure**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) **oil**: amended, on 23 October 2013, by [section 41(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698861) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 222(1) **reception facility**: repealed, on 16 November 2021, by [section 4(4)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495970) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 222(1) **region**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 222(1) **regional council** or **council**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 222(1) **structure**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 222(1A): inserted, on 16 November 2021, by [section 4(5)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495970) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 222(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -7242,7 +7277,15 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 
 #### 223 Application of Parts 19 to 27 to ships of New Zealand Defence Force
 
-Without limiting [section 4(2)](#DLM335618), [Parts 19 to 27](#DLM337264) shall apply to every warship and every other ship of the New Zealand Defence Force that is in waters outside the territorial sea of New Zealand, to the extent that those Parts apply to such waters.
+(1) Without limiting [section 4(2)](#DLM335618), [Parts 19 to 27](#DLM337264) shall apply to every warship and every other ship of the New Zealand Defence Force that is in waters outside the territorial sea of New Zealand, to the extent that those Parts apply to such waters.
+
+(2) Despite subsection (1), Annex VI requirements do not apply to ships referred to in that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 223(2): inserted, on 16 November 2021, by [section 5](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495971) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
+
+</details>
 
 <a id="DLM337263"></a>
 
@@ -7298,22 +7341,7 @@ Without limiting [section 4(2)](#DLM335618), [Parts 19 to 27](#DLM337264) shall 
 
 In this Part, unless the context otherwise requires,—
 
-**discharge** includes any release, disposal, spilling, leaking, pumping, emitting, or emptying; but does not include—
-
-- (a) dumping in accordance with a permit issued by the Director under [section 262](#DLM337385); or
-- (b) release of harmful substances for the purposes of legitimate scientific research into pollution abatement and control;—
-
-and **to discharge** and **discharged** have corresponding meanings
-
 **harmful substance** means any substance specified as a harmful substance for the purposes of this definition by the marine protection rules
-
-**marine protection product** means—
-
-- (aa) anything or any substance specified as a marine protection product for the purposes of this definition by the marine protection rules; and
-- (a) anything that comprises, or is intended to comprise, any part of a ship, offshore installation, or pipeline, or that is or is intended to be installed on or fitted or supplied to a ship, offshore installation, or pipeline for the purpose of preventing, limiting, or controlling a discharge or the escape of a harmful substance or ballast water, including (but not limited to)—
-  - (i) any plant or equipment that treats or is intended to treat a harmful substance or ballast water; and
-  - (ii) any plant or equipment that monitors or is intended to monitor the discharge or escape of a harmful substance or ballast water; and
-- (b) any substance used or intended to be used for the dispersal or emulsification of a harmful substance or ballast water in the sea
 
 **MARPOL** means the International Convention for the Prevention of Pollution from Ships, 1973, as modified by the Protocol of 1978 relating thereto; and includes any subsequent protocol or amendment to, or revision of, that convention accepted or ratified by New Zealand
 
@@ -7329,24 +7357,18 @@ and **to discharge** and **discharged** have corresponding meanings
 
 **pollution incident** means an event involving the probable discharge or escape into the sea or seabed of a harmful substance in contravention of this Act or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410)
 
-**reception facility** means a facility for the reception of harmful substances from ships
-
 **transfer facility** means any facility, structure, or building for transferring liquids to or from a ship or an offshore installation; and includes any storage tanks or pipelines connected to the facility.
 
 1974 No 14 s 2(1), (3)
 
 <details><summary>Amendment history</summary>
 
-- Section 225 **marine protection product**: amended, on 16 December 2017, by [section 36(c)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028328) of the Maritime Transport Amendment Act 2017 (2017 No 48).
-- Section 225 **marine protection product** paragraph (aa): inserted, on 16 December 2017, by [section 36(a)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028328) of the Maritime Transport Amendment Act 2017 (2017 No 48).
-- Section 225 **marine protection product**  paragraph (a): amended, on 8 September 2017, by [section 86(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 225 **marine protection product**  paragraph (a)(i): amended, on 8 September 2017, by [section 86(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 225 **marine protection product**  paragraph (a)(ii): amended, on 8 September 2017, by [section 86(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 225 **marine protection product** paragraph (b): amended, on 16 December 2017, by [section 36(b)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028328) of the Maritime Transport Amendment Act 2017 (2017 No 48).
-- Section 225 **marine protection product**  paragraph (b): amended, on 8 September 2017, by [section 86(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 225 **discharge**: repealed, on 16 November 2021, by [section 6](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495975) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
+- Section 225 **marine protection product**: repealed, on 16 November 2021, by [section 6](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495975) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 225 **mining activity**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 225 **mining discharge**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 225 **pollution incident**: amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 225 **reception facility**: repealed, on 16 November 2021, by [section 6](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495975) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 
 </details>
 
@@ -7637,7 +7659,13 @@ For the purposes of an investigation under [section 235](#DLM337295), but withou
 
 #### 236 Power to require reception facilities
 
-The Director may from time to time, by notice in writing, require any person who operates a port in New Zealand, or New Zealand continental waters, to provide at that port a reception facility for the reception of harmful substances from ships which complies with the requirements of the marine protection rules.
+<details><summary>Amendment history</summary>
+
+- Section 236: repealed, on 16 November 2021, by [section 7](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495976) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
+
+</details>
+
+*\[Repealed\]*
 
 ### Offences in respect of discharge or escape of harmful substances into sea or seabed
 
@@ -7703,7 +7731,13 @@ If, without reasonable excuse, any oil or noxious liquid substance is transferre
 
 #### 242 Failure to comply with requirement of Director
 
-Every person commits an offence who fails to comply with a requirement of the Director under any of [sections 232](#DLM337292), [233](#DLM337293), [234](#DLM337294), and [236](#DLM337300).
+Every person commits an offence who fails to comply with a requirement of the Director under any of [sections 232](#DLM337292), [233](#DLM337293), [234](#DLM337294), and [444A](#LMS618333).
+
+<details><summary>Amendment history</summary>
+
+- Section 242: amended, on 16 November 2021, by [section 8](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS510379) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
+
+</details>
 
 <a id="DLM5692405"></a>
 
@@ -8709,7 +8743,7 @@ United Nations Convention on the Law of the Sea art 230
 
 - (a) the condition of the ship or marine protection product does not correspond substantially with the particulars of any document relating to the ship or marine protection product; or
 - (b) the ship or marine protection product has been materially altered without the sanction of the State that issued or approved the document; or
-- (c) the ship is not fit to proceed to sea without presenting an unreasonable threat of harm to the marine environment; or
+- (c) the ship is not fit to proceed to sea without presenting an unreasonable threat of harm to the environment, including the marine environment; or
 - (ca) for a document issued under the convention, the ship cannot discharge ballast water without presenting a threat of harm to the environment, human health, property, or resources (**convention** and **ship** having the meanings given to them in [section 246A(2) and (3)(a)](#DLM7443418)); or
 - (d) any provision or condition of the document is not being met.
 
@@ -8723,6 +8757,7 @@ United Nations Convention on the Law of the Sea art 230
 
 <details><summary>Amendment history</summary>
 
+- Section 271(2)(c): amended, on 16 November 2021, by [section 9](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495977) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 271(2)(ca): inserted, on 8 September 2017, by [section 86(6)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
@@ -8748,6 +8783,7 @@ if he or she considers such action necessary in the interests of protecting the 
   - (iv) any regulations made under any of paragraphs (ha) to (he) of [section 360(1)](../1991/69-resource-management-act-1991.md#DLM239372) of the Resource Management Act 1991; or
   - (v) [section 20B](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM6642354) or [20C](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM6642355) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
   - (vi) any regulations made under [section 29A](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM5965677) or [29B](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM5965678) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
+- (ea) is satisfied that the holder has failed to take corrective action to ensure the condition of the ship’s equipment (including the ship’s systems, fittings, arrangements, and materials) corresponds substantially to the particulars of the relevant marine protection document; or
 - (f) considers that the privileges or duties for which the marine protection document has been granted, or the relevant document has been recognised as a marine protection document, are being or have been carried out by the holder in a careless or incompetent manner.
 
 (2) The suspension of any marine protection document, or the suspension of recognition of any document as a marine protection document, or the imposition of conditions in respect of any such document, by the Director, shall remain in force until the Director has determined, after due investigation, the action to be taken in respect of the causes requiring the suspension or imposition of conditions, but the duration of any such suspension or conditions shall not exceed 14 days unless the Director directs that a further specified period is necessary for the purposes of the investigation.
@@ -8767,6 +8803,7 @@ if he or she considers such action necessary in the interests of protecting the 
 - Section 272(1)(aa): inserted, on 8 September 2017, by [section 86(7)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 272(1)(e)(v): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 272(1)(e)(vi): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 272(1)(ea): inserted, on 16 November 2021, by [section 10](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495978) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 272(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -11349,9 +11386,24 @@ The owner and person in charge of a regulated offshore installation each commits
 - (k) shipping exclusion zones and navigation and shipping lanes within the territorial sea of New Zealand:
 - (l) the requirements and procedures for the discharge or escape of water produced from geologic formations by marine operations in the high seas:
 - (m) the requirements and procedures for the transfer of oil or noxious liquid substances to or from transfer facilities or ships:
-- (n) prescribing requirements and procedures relating to the control and management of ballast water for the purposes of the convention, including, but not limited to, provision for the Director to issue guidelines that allow for exemptions from the requirements and procedures for ships complying with the guidelines.
+- (n) prescribing requirements and procedures relating to the control and management of ballast water for the purposes of the convention, including, but not limited to, provision for the Director to issue guidelines that allow for exemptions from the requirements and procedures for ships complying with the guidelines:
+- (o) prescribing requirements, procedures, and standards relating to the prevention of air pollution from ships for the purposes of implementing Annex VI.
 
 (2) Marine protection rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* with a statement of where it is available for inspection and purchase |  |
+|  | • make it available for inspection free of charge |  |
+|  | • make it available for sale at a reasonable price |  |
+|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -11372,6 +11424,7 @@ The owner and person in charge of a regulated offshore installation each commits
 - Section 388(1)(l): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 388(1)(m): amended, on 16 December 2017, by [section 37(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7253205) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 388(1)(n): inserted, on 8 September 2017, by [section 86(10)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 388(1)(o): inserted, on 16 November 2021, by [section 11](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495979) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 388(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -11663,10 +11716,11 @@ The provisions of [sections 446 to 452](#DLM338864) apply in relation to marine 
   - (i) the requirement has been substantially complied with and further compliance is unnecessary:
   - (ii) the manner in which the requirement has been, or is sought to be, fulfilled is as effective as or more effective than actual compliance with the requirement:
   - (iii) the requirement is clearly unreasonable or inappropriate in this particular case:
+  - (iiia) compliance with the requirement could impede research into the development of emission reduction and control technologies and engine design programmes in relation to ships:
   - (iv) events have occurred that make the requirement unnecessary or inappropriate in this particular case; and
 - (c) the risk to safety will not be significantly increased by granting the exemption; and
 - (d) the granting of the exemption will not significantly increase the risk of harm,—
-  - (i) for a marine protection rule on ballast water, to the environment, human health, property, or resources; or
+  - (i) for a marine protection rule on ballast water or for the purposes of implementing Annex VI, to the environment, human health, property, or resources; or
   - (ii) for any other marine protection rule, to the marine environment.
 
 (3) The power under subsection (1) must not be used to provide an exemption from a requirement of a rule if the relevant rule specifically provides that no exemptions from the requirement may be granted.
@@ -11693,6 +11747,8 @@ The provisions of [sections 446 to 452](#DLM338864) apply in relation to marine 
 <details><summary>Amendment history</summary>
 
 - Section 395: replaced, on 1 April 2021, by [section 40](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290374) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 395(2)(b)(iiia): inserted, on 16 November 2021, by [section 12(1)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495980) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
+- Section 395(2)(d)(i): amended, on 16 November 2021, by [section 12(2)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495980) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 
 </details>
 
@@ -11710,7 +11766,7 @@ A person in respect of whom any decision is taken to grant (or not to grant), to
 
 <a id="DLM338349"></a>
 
-#### 396 Inspections and audits
+#### 396 Inspections and audits (other than in relation to Annex VI)
 
 (1) The Director may from time to time, in writing, require any person who—
 
@@ -11731,13 +11787,50 @@ to undergo, or carry out, such inspections or audits, or both, as the Director c
 - (b) require that person to demonstrate to the Director the familiarity of the master or crew with essential shipboard procedures for the prevention of marine pollution:
 - (c) require that person to demonstrate to the Director that any operational, maintenance, or servicing procedure in respect of a ship or marine protection product is capable of being carried out in a competent manner.
 
+(4) This section does not apply to inspections and audits for the purposes of implementing Annex VI.
+
 1990 No 98 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 396 heading: replaced, on 16 November 2021, by [section 13(1)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495981) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 396(1): amended, on 8 September 2017, by [section 86(12)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 396(2): amended, on 8 September 2017, by [section 86(13)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 396(3)(aa): inserted, on 8 September 2017, by [section 86(14)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 396(4): inserted, on 16 November 2021, by [section 13(2)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495981) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
+
+</details>
+
+<a id="LMS618264"></a>
+
+#### 396A Inspections and audits in relation to Annex VI
+
+(1) The Director may, in writing, require any person described in subsection (2) to undergo, or carry out, such inspections or audits, or both, as the Director considers necessary in the interests of—
+
+- (a) protecting the environment, including the marine environment, from harm from discharges from ships that are subject to the provisions of Annex VI; or
+- (b) verifying whether a ship has discharged any substance that is subject to the provisions of Annex VI in contravention of the regulations and rules made under this Act; or
+- (c) facilitating and reviewing trials of ship emission reduction and control technologies; or
+- (d) monitoring compliance with conditions of exemptions.
+
+(2) This section applies to a person who—
+
+- (a) holds any marine protection document; or
+- (b) is required to hold any marine protection document by this Act or any regulations or marine protection rules made under this Act; or
+- (c) operates, maintains, or services, or does any other act in respect of, any ship, marine protection product, or reception facility.
+
+(3) The Director may, in respect of any person described in subsection (2), carry out such inspections or audits, or both, as the Director considers necessary in the interests of 1 or more of the matters specified in subsection (1)(a) to (d).
+
+(4) For the purposes of any inspection or audit carried out in respect of any person under subsection (3), the Director may, in writing,—
+
+- (a) require that person to provide to the Director such information as the Director considers relevant to the inspection or audit:
+- (b) in respect of a ship, require the person to—
+  - (i) allow the Director to take a sample of the ship’s fuel oil for the purposes of testing the sample in accordance with any requirements specified in the marine protection rules:
+  - (ii) demonstrate to the Director the familiarity of the master or crew with essential shipboard procedures for the prevention of marine pollution:
+  - (iii) demonstrate to the Director that any operational, maintenance, or servicing procedure in respect of a ship or a marine protection product is capable of being carried out in a competent manner.
+
+<details><summary>Amendment history</summary>
+
+- Section 396A: inserted, on 16 November 2021, by [section 14](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495983) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 
 </details>
 
@@ -11765,10 +11858,13 @@ to undergo, or carry out, such inspections or audits, or both, as the Director c
 - (d) there has not been issued in respect of the ship or the marine protection product, as the case may be, a marine protection document as required by this Act or any regulations or marine protection rules made under this Act; or
 - (e) a marine protection document in respect of the ship or marine protection product, as the case may be, has expired; or
 - (f) any provision or condition of a marine protection document in respect of the ship, or marine protection product, as the case may be, is not being met; or
-- (g) the ship or the marine protection product presents an unreasonable threat of harm to the marine environment; or
+- (g) the ship or the marine protection product presents an unreasonable threat of harm to the environment, including the marine environment; or
+- (ga) there is likely to be a contravention of Annex VI requirements under this Act or regulations or rules made under this Act; or
 - (h) any conditions imposed under paragraph (b) or paragraph (d) of subsection (1) have not been complied with.
 
 (3) The powers under subsection (1) may also be exercised where the Director believes on clear grounds that the master or crew are not familiar with essential shipboard procedures for the prevention of marine pollution or essential procedures on a ship, as defined in [section 246A(3)(a)](#DLM7443418), for the prevention of harm to the environment, human health, property, or resources from ballast water.
+
+(3A) The powers under subsection (1) may also be exercised if the Director believes on clear grounds that the master or crew are not familiar with essential shipboard procedures relating to the prevention of air pollution from ships for the purposes of implementing Annex VI.
 
 (4) Without limiting the generality of subsection (2), the Director may detain any ship to which [section 232](#DLM337292) applies if the owner of that ship has not provided a contract of insurance or other financial security in accordance with the provisions of that section.
 
@@ -11797,7 +11893,10 @@ to undergo, or carry out, such inspections or audits, or both, as the Director c
 - Section 397(2)(b): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 397(2)(c): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 397(2)(ca): inserted, on 8 September 2017, by [section 86(15)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 397(2)(g): amended, on 16 November 2021, by [section 15(1)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495984) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
+- Section 397(2)(ga): inserted, on 16 November 2021, by [section 15(2)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495984) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 397(3): amended, on 8 September 2017, by [section 86(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 397(3A): inserted, on 16 November 2021, by [section 15(3)](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495984) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 - Section 397(7): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 397(11): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
@@ -11823,9 +11922,15 @@ to undergo, or carry out, such inspections or audits, or both, as the Director c
 
 #### 399 Failure to comply with Director’s inspection or audit requirements
 
-Every person commits an offence who, without reasonable excuse, fails to comply with any requirement of the Director under subsection (1) or subsection (3) of [section 396](#DLM338349).
+Every person commits an offence who, without reasonable excuse, fails to comply with any requirement of the Director under [section 396(1) or (3)](#DLM338349) or [396A(1) or (4)](#LMS618264).
 
 1990 No 98 [s 44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 399: amended, on 16 November 2021, by [section 16](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495985) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
+
+</details>
 
 <a id="DLM338354"></a>
 
@@ -12792,6 +12897,38 @@ whether the direction has been given or the appointment has been made before the
 - Section 444(9): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 444(10): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 444(12): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+<a id="LMS618333"></a>
+
+#### 444A Power to require reception facilities
+
+(1) The Director may, by notice in writing, require any person who operates a port in New Zealand or in New Zealand continental waters to provide at that port a reception facility to receive from ships all or any of the following:
+
+- (a) harmful substances:
+- (b) sediment:
+- (c) Annex VI substances.
+
+(2) A person required by the Director to provide a reception facility under subsection (1) must comply with the requirements of the marine protection rules.
+
+(3) In this section,—
+
+**Annex VI substance** has the meaning given to it by [section 222(1)](#DLM336955)
+
+**harmful substance** has the meaning given to it by [section 225](#DLM337265)
+
+**marine protection rules** has the meaning given to it by [section 222(1)](#DLM336955)
+
+**New Zealand continental waters** has the meaning given to it by [section 222(1)](#DLM336955)
+
+**reception facility** has the meaning given to it by [section 222(1A)](#DLM336955)
+
+**sediment** means matter that has settled out of ballast water (as defined in [section 246A(1)](#DLM7443418)) within a ship (as defined in section 246A(3)(a)).
+
+<details><summary>Amendment history</summary>
+
+- Section 444A: inserted, on 16 November 2021, by [section 17](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS495999) of the Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45).
 
 </details>
 
@@ -16574,6 +16711,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Maritime Transport (MARPOL Annex VI) Amendment Act 2021 (2021 No 45): [Part 1](../2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md#LMS496000)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 97](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS507304)
 
