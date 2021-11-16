@@ -9,9 +9,9 @@ assent: "2014-08-07"
 
 # Veterans' Support Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2021-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 16 November 2021
 
 **Assent:** 7 August 2014
 
@@ -3609,7 +3609,7 @@ The proportion referred to in [section 183(1)](#DLM5650813) is to be calculated 
 
 #### 185 Treatment of certain absences for purposes of calculation
 
-For the purposes of [section 184](#DLM5537756), a person must be treated as having resided in New Zealand during a period of absence from New Zealand if [section 9](../2001/84-new-zealand-superannuation-act-2001.md#DLM113990), [10](../2001/84-new-zealand-superannuation-act-2001.md#DLM113991), or 10A of the New Zealand Superannuation and Retirement Income Act 2001 requires the person to be treated as having been resident and present in New Zealand during the period.
+For the purposes of [section 184](#DLM5537756), a person must be treated as having resided in New Zealand during a period of absence from New Zealand if [section 9](../2001/84-new-zealand-superannuation-act-2001.md#DLM113990), [10](../2001/84-new-zealand-superannuation-act-2001.md#DLM113991), or [10A](../2001/84-new-zealand-superannuation-act-2001.md#LMS424108) of the New Zealand Superannuation and Retirement Income Act 2001 requires the person to be treated as having been resident and present in New Zealand during the period.
 
 <details><summary>Amendment history</summary>
 
@@ -3776,7 +3776,7 @@ The explanatory note of an Order in Council made under [section 190(2)](#DLM5538
 
 - (a) who, on or after the date this subsection comes into force, makes an application to be paid a veteran’s pension in a specified Pacific country; and
 - (b) who is resident in the Cook Islands, Niue, or Tokelau on the date of the application; and
-- (c) who has met the residential qualifications for New Zealand superannuation set out in [section 8(b) and (c)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113989) of the New Zealand Superannuation and Retirement Income Act 2001; and
+- (c) who has met the residency requirements for New Zealand superannuation set out in [section 8(2) and (3)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113989) of the New Zealand Superannuation and Retirement Income Act 2001; and
 - (d) who is resident in a specified Pacific country when each payment of the veteran’s pension is due to be paid to him or her.
 
 (5) If subsection (4) applies, an application to be paid a veteran’s pension in a specified Pacific country must be made in addition to an application to be paid a veteran’s pension under [section 297](../2018/32-social-security-act-2018.md#DLM6783764) (and regulations made under [section 438](../2018/32-social-security-act-2018.md#DLM6784010)) of the Social Security Act 2018.
@@ -3792,7 +3792,7 @@ The explanatory note of an Order in Council made under [section 190(2)](#DLM5538
 
 - Section 191(1): amended, on 1 July 2015, by [section 9(1)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222924) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
 - Section 191(4): inserted, on 1 July 2015, by [section 9(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222924) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
-- Section 191(4)(c): amended, on 21 January 2019, by [section 11](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26078) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
+- Section 191(4)(c): replaced, on 16 November 2021, by [section 12](../2021/46-new-zealand-superannuation-and-retirement-income-fair-residency-amendment-act.md#LMS489243) of the New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46).
 - Section 191(5): inserted, on 1 July 2015, by [section 9(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222924) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
 - Section 191(5): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 191(6): inserted, on 1 July 2015, by [section 9(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222924) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
@@ -5669,15 +5669,24 @@ In this Part,—
 
 <a id="LMS153597"></a>
 
-#### 17 Application of section 8(c) of the New Zealand Superannuation and Retirement Income Act 2001
+#### 17 Application of section 8(3) of the New Zealand Superannuation and Retirement Income Act 2001
 
 (1) This clause applies to a person who, on or after the date on which the 2018 Act comes into force, applies for a veteran’s pension.
 
-(2) In determining for the purposes of [section 161(1)(b) or (2)(a)](#DLM6209616), [162(1)(b) or (2)(a)](#DLM5538024), or [163(1)(a) or (2)(a)](#DLM5650803) of this Act whether the person is eligible to receive New Zealand superannuation and, specifically whether he or she meets the residential qualification under [section 8(c)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113989) of the 2001 Act, the person’s residence and presence in any of the countries or the territory before the 2018 Act came into force must be taken into account.
+(2) In determining for the purposes of [section 161(1)(b) or (2)(a)](#DLM6209616), [162(1)(b) or (2)(a)](#DLM5538024), or [163(1)(a) or (2)(a)](#DLM5650803) of this Act whether the person is eligible to receive New Zealand superannuation and, specifically whether he or she meets the residential qualification under [section 8(3)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113989) of the 2001 Act, the person’s residence and presence in any of the countries or the territory before the 2018 Act came into force must be taken into account.
 
-(3) In determining for the purposes of [section 163(1)(c)](#DLM5650803) of this Act whether a veteran, had he or she not died, would have been eligible to receive New Zealand superannuation and, specifically whether the veteran would have met the residential qualification under [section 8(c)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113989) of the 2001 Act, the veteran’s residence and presence in any of the countries or the territory before the 2018 Act came into force must be taken into account.
+(3) In determining for the purposes of [section 163(1)(c)](#DLM5650803) of this Act whether a veteran, had he or she not died, would have been eligible to receive New Zealand superannuation and, specifically whether the veteran would have met the residential qualification under [section 8(3)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113989) of the 2001 Act, the veteran’s residence and presence in any of the countries or the territory before the 2018 Act came into force must be taken into account.
 
-(4) In determining for the purposes of [section 191(4)(c)](#DLM5537707) whether a person has met the residential qualification for New Zealand superannuation under [section 8(c)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113989) of the 2001 Act, the person’s residence and presence in any of the countries or the territory before the 2018 Act came into force must be taken into account.
+(4) In determining for the purposes of [section 191(4)(c)](#DLM5537707) whether a person has met the residential qualification for New Zealand superannuation under [section 8(3)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113989) of the 2001 Act, the person’s residence and presence in any of the countries or the territory before the 2018 Act came into force must be taken into account.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 17 heading: amended, on 16 November 2021, by [section 13(1)](../2021/46-new-zealand-superannuation-and-retirement-income-fair-residency-amendment-act.md#LMS483607) of the New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46).
+- Schedule 1 clause 17(2): amended, on 16 November 2021, by [section 13(2)](../2021/46-new-zealand-superannuation-and-retirement-income-fair-residency-amendment-act.md#LMS483607) of the New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46).
+- Schedule 1 clause 17(3): amended, on 16 November 2021, by [section 13(2)](../2021/46-new-zealand-superannuation-and-retirement-income-fair-residency-amendment-act.md#LMS483607) of the New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46).
+- Schedule 1 clause 17(4): amended, on 16 November 2021, by [section 13(2)](../2021/46-new-zealand-superannuation-and-retirement-income-fair-residency-amendment-act.md#LMS483607) of the New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46).
+
+</details>
 
 <a id="LMS226767"></a>
 
@@ -5828,12 +5837,12 @@ In this Part,—
 - (a) the person is a veteran; and
 - (b) the person is married or in a civil union or in a de facto relationship; and
 - (c) the person’s spouse or partner is not entitled to New Zealand superannuation or a veteran’s pension; and
-- (d) immediately before 9 November 2020, an election of the person to receive a veteran’s pension, or New Zealand superannuation, at a non-standard couple rate was in effect (*see* clauses 8 to 10 of [Schedule 1AA](../2001/84-new-zealand-superannuation-act-2001.md#LMS153483) of the New Zealand Superannuation and Retirement Income Act 2001); and
-- (e) the person is not barred under clause 7 of [Schedule 1AA](../2001/84-new-zealand-superannuation-act-2001.md#LMS153483) of the New Zealand Superannuation and Retirement Income Act 2001 from receiving New Zealand superannuation at the rate specified in clause 1(b) of Part 2 of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of that Act.
+- (d) immediately before 9 November 2020, an election of the person to receive a veteran’s pension, or New Zealand superannuation, at a non-standard couple rate was in effect (*see* [clauses 8 to 10](../2001/84-new-zealand-superannuation-act-2001.md#LMS424477) of Schedule 1AA of the New Zealand Superannuation and Retirement Income Act 2001); and
+- (e) the person is not barred under [clause 7](../2001/84-new-zealand-superannuation-act-2001.md#LMS424472) of Schedule 1AA of the New Zealand Superannuation and Retirement Income Act 2001 from receiving New Zealand superannuation at the rate specified in clause 1(b) of [Part 2](../2001/84-new-zealand-superannuation-act-2001.md#LMS424862) of Schedule 1 of that Act.
 
 (2) In this clause,—
 
-**non-standard couple rate** has the same meaning as in clause 7(3) of [Schedule 1AA](../2001/84-new-zealand-superannuation-act-2001.md#LMS153483) of the New Zealand Superannuation and Retirement Income Act 2001
+**non-standard couple rate** has the same meaning as in [clause 7(3)](../2001/84-new-zealand-superannuation-act-2001.md#LMS424472) of Schedule 1AA of the New Zealand Superannuation and Retirement Income Act 2001
 
 **relationship (partner not receiving superannuation or pension) rate** means the rate of that name referred to in [section 169](#DLM5538031).
 
@@ -7985,6 +7994,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46): [Part 2](../2021/46-new-zealand-superannuation-and-retirement-income-fair-residency-amendment-act.md#LMS475378)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
