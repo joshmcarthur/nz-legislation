@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2021-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 16 November 2021
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -294,23 +294,85 @@ This Act binds the Crown.
 
 #### 8 Residential qualification for New Zealand superannuation
 
-No person is entitled to New Zealand superannuation unless the person—
+(1) A person (**A**) is entitled to New Zealand superannuation only if A—
 
 - (a) is ordinarily resident in New Zealand on the date of application for New Zealand superannuation, unless [section 31(4)](#DLM114270) of this Act or [section 191(4)](../2014/56-veterans-support-act-2014.md#DLM5537707) of the Veterans’ Support Act 2014 applies; and
-- (b) has been both resident and present in New Zealand for a period or periods aggregating not less than 10 years since attaining the age of 20 years; and
-- (c) has been both resident and present for a period or periods aggregating not less than 5 years since attaining the age of 50 years in any 1 or more of—
-  - (i) New Zealand:
-  - (ii) the Cook Islands:
-  - (iii) Niue:
-  - (iv) Tokelau.
+- (b) meets the residency requirements in subsections (2) and (3).
 
-1990 No 26 [s 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+(2) Since reaching the age of 20 years, A must have been both resident and present for a period or periods totalling not less than the total time requirement calculated under subsection (4)—
+
+- (a) in New Zealand for 10 years of the total time requirement; and
+- (b) in any 1 or more of New Zealand, the Cook Islands, Niue, and Tokelau for the remaining time (if any) of the total time requirement.
+
+(3) Since reaching the age of 50 years, A must have been both resident and present in any 1 or more of New Zealand, the Cook Islands, Niue, and Tokelau for a period or periods totalling not less than 5 years.
+
+**How to calculate total time requirement**
+
+(4) For the purposes of subsection (2), if A was born during the period specified in column 1 of the following table, A’s total time requirement is the number of years specified in column 2:
+
+| **Column 1**<br>**Period during which A was born** | **Column 2**<br>**Total time requirement** |
+| --- | --- |
+| On or before 30 June 1959 | 10 years |
+| Between 1 July 1959 and 30 June 1961 (inclusive) | 11 years |
+| Between 1 July 1961 and 30 June 1963 (inclusive) | 12 years |
+| Between 1 July 1963 and 30 June 1965 (inclusive) | 13 years |
+| Between 1 July 1965 and 30 June 1967 (inclusive) | 14 years |
+| Between 1 July 1967 and 30 June 1969 (inclusive) | 15 years |
+| Between 1 July 1969 and 30 June 1971 (inclusive) | 16 years |
+| Between 1 July 1971 and 30 June 1973 (inclusive) | 17 years |
+| Between 1 July 1973 and 30 June 1975 (inclusive) | 18 years |
+| Between 1 July 1975 and 30 June 1977 (inclusive) | 19 years |
+| On or after 1 July 1977 | 20 years |
+
+**Example**
+
+**Example**
+
+A person (**B**) is born overseas on 30 June 1967. B moves to New Zealand and becomes both resident and present in New Zealand on 1 July 2022 at age 55. The earliest date on which B can meet their total time requirement is 14 years later, on 1 July 2036, at age 69. B meets this requirement by being both resident and present in New Zealand for a total of 12 years, in the Cook Islands for a total of 1 year, and in Niue for a total of 1 year.
 
 <details><summary>Amendment history</summary>
 
-- Section 8(a): replaced, on 1 July 2015, by [section 5](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222919) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
-- Section 8(c): replaced, on 21 January 2019, by [section 5](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26069) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
-- Section 8(c): amended, on 9 November 2020, by [section 8](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS254223) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 8: replaced, on 16 November 2021, by [section 4](../2021/46-new-zealand-superannuation-and-retirement-income-fair-residency-amendment-act.md#LMS478061) of the New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46).
+
+</details>
+
+<a id="LMS614181"></a>
+
+#### 8A Special total time requirement for refugees or protected persons 45 years of age or older on relevant date
+
+**Application of this section**
+
+(1) This section applies to a person (**A**) who—
+
+- (a) is recognised as a refugee or protected person in New Zealand; and
+- (b) is 45 years of age or older on the relevant date.
+
+(2) For the purposes of [section 8(2)](#DLM113989), A’s total time requirement must be calculated under this section instead of under section 8(4).
+
+**Requirement for persons between 45 and 55 years of age**
+
+(3) If A is 45 years of age or older but younger than 55 years of age on the relevant date, A’s total time requirement is the lesser of the following:
+
+- (a) the period, calculated in days, that starts on the relevant date and ends on A’s 65th birthday:
+- (b) the total time requirement calculated under [section 8(4)](#DLM113989).
+
+**Example**
+
+**Example**
+
+A person (**B**) is born overseas on 1 January 1975. B moves to New Zealand on 1 January 2025 at age 50. B is also recognised as a refugee in New Zealand, and becomes both resident and present in New Zealand, on that date. The earliest date on which B can meet their total time requirement is their 65th birthday, 15 years after B arrives in New Zealand.
+
+**Requirement for persons 55 years of age or older**
+
+(4) If A is 55 years of age or older on the relevant date, A’s total time requirement is 10 years.
+
+**Meaning of relevant date**
+
+(5) In this section, **relevant date** means the date on which A first becomes both resident and present in New Zealand, whether that date is before, on, or after the date on which A is recognised as a refugee or protected person in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 16 November 2021, by [section 5](../2021/46-new-zealand-superannuation-and-retirement-income-fair-residency-amendment-act.md#LMS482186) of the New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46).
 
 </details>
 
@@ -318,7 +380,7 @@ No person is entitled to New Zealand superannuation unless the person—
 
 #### 9 Treatment of various periods of absence
 
-(1) For the purposes of [section 8(b) and (c)(i)](#DLM113989), a person must be treated as having been both resident and present in New Zealand during a period of absence from New Zealand if the chief executive is satisfied that—
+(1) For the purposes of [section 8(2) and (3)](#DLM113989), a person must be treated as having been both resident and present in New Zealand during a period of absence from New Zealand if the chief executive is satisfied that—
 
 - (a) the person was ordinarily resident in New Zealand during the period; and
 - (b) the person—
@@ -345,6 +407,7 @@ No person is entitled to New Zealand superannuation unless the person—
 <details><summary>Amendment history</summary>
 
 - Section 9: replaced, on 9 November 2020, by [section 9](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242788) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 9(1): amended, on 16 November 2021, by [section 6](../2021/46-new-zealand-superannuation-and-retirement-income-fair-residency-amendment-act.md#LMS481774) of the New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46).
 
 </details>
 
@@ -352,7 +415,7 @@ No person is entitled to New Zealand superannuation unless the person—
 
 #### 10 Treatment of periods of absence as missionary
 
-(1) For the purposes of section 8(b) and (c)(i), a person must be treated as having been both resident and present in New Zealand during a period of absence from New Zealand if the chief executive is satisfied that—
+(1) For the purposes of [section 8(2) and (3)](#DLM113989), a person must be treated as having been both resident and present in New Zealand during a period of absence from New Zealand if the chief executive is satisfied that—
 
 - (a) immediately before the period, the person was ordinarily resident in New Zealand (*see* [clause 5](#LMS424463) of Schedule 1AA in relation to absences commencing before 9 November 2020); and
 - (b) one or both of the following apply in relation to the person’s absence:
@@ -372,6 +435,7 @@ No person is entitled to New Zealand superannuation unless the person—
 
 - Section 10 heading: replaced, on 9 November 2020, by [section 10(1)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242789) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 10(1): replaced, on 9 November 2020, by [section 10(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242789) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 10(1): amended, on 16 November 2021, by [section 7](../2021/46-new-zealand-superannuation-and-retirement-income-fair-residency-amendment-act.md#LMS481778) of the New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46).
 - Section 10(2): replaced, on 9 November 2020, by [section 10(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242789) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
@@ -380,7 +444,7 @@ No person is entitled to New Zealand superannuation unless the person—
 
 #### 10A Treatment of periods of absence if New Zealand income tax withheld on overseas earnings
 
-(1) For the purposes of [section 8(b) and (c)(i)](#DLM113989), a person must be treated as having been both resident and present in New Zealand during a period of absence from New Zealand if the chief executive is satisfied that one or both of the following apply in relation to the person’s absence:
+(1) For the purposes of [section 8(2) and (3)](#DLM113989), a person must be treated as having been both resident and present in New Zealand during a period of absence from New Zealand if the chief executive is satisfied that one or both of the following apply in relation to the person’s absence:
 
 - (a) while absent, the person was employed outside New Zealand and the person’s employer (or any other relevant person) made specified payments with respect to the person’s period of employment:
 - (b) the person was absent with the person’s spouse or partner who was employed outside New Zealand and the spouse’s or partner’s employer (or any other relevant person) made specified payments with respect to the spouse’s or partner’s period of employment.
@@ -403,6 +467,7 @@ No person is entitled to New Zealand superannuation unless the person—
 <details><summary>Amendment history</summary>
 
 - Section 10A: inserted, on 9 November 2020, by [section 11](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242792) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 10A(1): amended, on 16 November 2021, by [section 8](../2021/46-new-zealand-superannuation-and-retirement-income-fair-residency-amendment-act.md#LMS481780) of the New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46).
 
 </details>
 
@@ -1039,7 +1104,7 @@ A person is not entitled to be paid New Zealand superannuation under section 26 
 
 - (a) who, on or after the date this subsection comes into force, makes an application to be paid New Zealand superannuation in a specified Pacific country; and
 - (b) who is resident in the Cook Islands, Niue, or Tokelau on the date of the application; and
-- (c) who has met the residential qualifications for New Zealand superannuation set out in [section 8(b) and (c)](#DLM113989); and
+- (c) who has met the residency requirements for New Zealand superannuation set out in [section 8(2) and (3)](#DLM113989); and
 - (d) who is resident in a specified Pacific country when each payment of New Zealand superannuation is due to be paid to him or her.
 
 (5) If subsection (4) applies, an application to be paid New Zealand superannuation in a specified Pacific country must be made in addition to an application to be paid New Zealand superannuation under [section 297](../2018/32-social-security-act-2018.md#DLM6783764) (and regulations made under [section 438](../2018/32-social-security-act-2018.md#DLM6784010)) of the Social Security Act 2018.
@@ -1055,7 +1120,7 @@ A person is not entitled to be paid New Zealand superannuation under section 26 
 
 - Section 31(1): amended, on 1 July 2015, by [section 6(1)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222920) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
 - Section 31(4): inserted, on 1 July 2015, by [section 6(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222920) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
-- Section 31(4)(c): amended, on 21 January 2019, by [section 6](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26070) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
+- Section 31(4)(c): replaced, on 16 November 2021, by [section 9](../2021/46-new-zealand-superannuation-and-retirement-income-fair-residency-amendment-act.md#LMS482392) of the New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46).
 - Section 31(5): inserted, on 1 July 2015, by [section 6(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222920) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
 - Section 31(5): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 31(6): inserted, on 1 July 2015, by [section 6(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222920) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
@@ -2300,11 +2365,18 @@ In this Part, **2018 Act** means the [Social Assistance (Residency Qualification
 
 <a id="LMS153481"></a>
 
-#### 3 Application of section 8(c)
+#### 3 Application of section 8(3)
 
 (1) This clause applies to a person who, on or after the date on which the 2018 Act comes into force, applies for New Zealand superannuation.
 
-(2) In determining whether the person has met the residential qualification in [section 8(c)](#DLM113989), the person’s residence and presence in any of the countries or the territory before the 2018 Act came into force must be taken into account.
+(2) In determining whether the person has met the residential qualification in [section 8(3)](#DLM113989), the person’s residence and presence in any of the countries or the territory before the 2018 Act came into force must be taken into account.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3 heading: amended, on 16 November 2021, by [section 13(1)](../2021/46-new-zealand-superannuation-and-retirement-income-fair-residency-amendment-act.md#LMS483607) of the New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46).
+- Schedule 1AA clause 3: amended, on 16 November 2021, by [section 13(2)](../2021/46-new-zealand-superannuation-and-retirement-income-fair-residency-amendment-act.md#LMS483607) of the New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46).
+
+</details>
 
 <a id="LMS424482"></a>
 
@@ -3690,6 +3762,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46): [Part 1](../2021/46-new-zealand-superannuation-and-retirement-income-fair-residency-amendment-act.md#LMS475364)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
