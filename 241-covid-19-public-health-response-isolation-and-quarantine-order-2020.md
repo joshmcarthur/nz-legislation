@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Isolation and Quarantine) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/241/en/2021-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/241/en/2021-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2021
+**Version as at:** 20 November 2021
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -69,7 +69,7 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
 
 **health protection officer** has the meaning given by [section 2(1)](../../../act/public/1956/65-health-act-1956.md#DLM305845) of the Health Act 1956
 
-**high-risk MIQF** means an MIQF designated by the chief executive of MBIE, after consulting and considering the advice of the Director-General, for the purposes of isolating or quarantining people in a way appropriate for people with a high risk of transmitting COVID-19
+**high-risk MIQF** means an MIQF designated by the chief executive, after consulting and considering the advice of the Director-General, for the purposes of isolating or quarantining people in a way appropriate for people with a high risk of transmitting COVID-19
 
 **low-risk indicators**, for a person, means that—
 
@@ -78,7 +78,7 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
   - (ii) has been determined by a medical officer of health or health protection officer to have particular physical or other needs that make it inappropriate for them to undergo that medical examination and testing; and
 - (b) other medical tests or information relating to the person (if any) indicate that the person is at low risk of having or transmitting COVID-19
 
-**low-risk MIQF** means an MIQF designated by the chief executive of MBIE, after consulting and considering the advice of the Director-General, for the purposes of isolating or quarantining people in a way appropriate for people with a low risk of transmitting COVID-19
+**low-risk MIQF** means an MIQF designated by the chief executive, after consulting and considering the advice of the Director-General, for the purposes of isolating or quarantining people in a way appropriate for people with a low risk of transmitting COVID-19
 
 **medical examination and testing** means examination or testing that involves any of (or a combination of any of) the following:
 
@@ -120,6 +120,8 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
 - Clause 4(1) **aircrew member**: replaced, at 11.59 pm on 20 December 2020, by [clause 9(1)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437675) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 4(1) **airside**: inserted, at 11.59 pm on 20 December 2020, by [clause 9(2)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437675) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 4(1) **fellow resident**: replaced, at 11.59 pm on 4 October 2020, by [clause 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 4(1) **high-risk MIQF**: amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Clause 4(1) **low-risk MIQF**: amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Clause 4(1) **medical examination and testing**: replaced, at 11.59 pm on 24 September 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/264-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-2.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 2) 2021 (LI 2021/264).
 - Clause 4(1) **period of self-isolation**: inserted, at 11.59 pm on 4 October 2020, by [clause 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 4(1) **relevant worker**: inserted, at 11.59 pm on 4 October 2020, by [clause 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
@@ -173,7 +175,7 @@ This order applies to the whole of New Zealand.
 
 (1) A relevant person must be isolated or quarantined as required by this clause throughout their period of isolation or quarantine.
 
-(2) They must remain in their room at their place of isolation or quarantine, except as permitted by [clause 13](#LMS401721) or [14](#LMS401723).
+(2) *\[Revoked\]*
 
 (3) They must maintain physical distancing (to the greatest extent practicable) from every person in or outside their place of isolation or quarantine,—
 
@@ -181,6 +183,12 @@ This order applies to the whole of New Zealand.
 - (b) not including their fellow residents (if any).
 
 (4) They must wear personal protective equipment as directed by a medical officer of health or a health protection officer.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8(2): revoked, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
 
 <a id="LMS401707"></a>
 
@@ -194,10 +202,10 @@ A relevant person must report for, and undergo, medical examination and testing 
 
 (1) A person’s **period of isolation or quarantine** is—
 
-- (a) the period ending at the same time of day as, but on the 7th day after, their start time if the chief executive of MBIE is satisfied that the person meets the low-risk indicators, as determined—
+- (a) the period ending at the same time of day as, but on the 7th day after, their start time if the chief executive is satisfied that the person meets the low-risk indicators, as determined—
   - (i) as close as is reasonably practicable to the end of that period; and
   - (ii) based on the advice of a suitably qualified health practitioner; or
-- (b) any longer period needed to satisfy the chief executive of MBIE, based on the advice of a suitably qualified health practitioner, that the person meets the low-risk indicators, but no longer than the period ending at the same time of day as, but on the 20th day after, their start time.
+- (b) any longer period needed to satisfy the chief executive, based on the advice of a suitably qualified health practitioner, that the person meets the low-risk indicators, but no longer than the period ending at the same time of day as, but on the 20th day after, their start time.
 
 **Start time**
 
@@ -222,7 +230,9 @@ A relevant person must report for, and undergo, medical examination and testing 
 
 <details><summary>Amendment history</summary>
 
+- Clause 10(1)(a): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Clause 10(1)(a): amended, at 11.59 pm on 13 November 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/365-covid-19-public-health-response-isolation-and-quarantine-and-maritime-border.md) of the COVID-19 Public Health Response (Isolation and Quarantine and Maritime Border) Amendment Order 2021 (SL 2021/365).
+- Clause 10(1)(b): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Clause 10(1)(b): amended, at 11.59 pm on 13 November 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/365-covid-19-public-health-response-isolation-and-quarantine-and-maritime-border.md) of the COVID-19 Public Health Response (Isolation and Quarantine and Maritime Border) Amendment Order 2021 (SL 2021/365).
 - Clause 10(2)(a): amended, at 11.59 pm on 4 October 2020, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 10(3): replaced, at 11.59 pm on 4 October 2020, by [clause 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
@@ -257,7 +267,7 @@ A relevant person must report for, and undergo, medical examination and testing 
 
 - (a) they—
   - (i) have been in New Zealand for less than 72 hours; or
-  - (ii) have been in New Zealand for 72 hours or more and the chief executive of MBIE is satisfied, based on the advice of a suitably qualified health practitioner, that they meet the low-risk indicators; and
+  - (ii) have been in New Zealand for 72 hours or more and the chief executive is satisfied, based on the advice of a suitably qualified health practitioner, that they meet the low-risk indicators; and
 - (b) they leave their place of isolation or quarantine only to travel to the place of departure and depart accordingly.
 
 **Exception for overseas-based aircrew and medical attendants**
@@ -271,11 +281,11 @@ A relevant person must report for, and undergo, medical examination and testing 
 
 (4B) Their **period of isolation or quarantine** ends 12 hours before their scheduled departure from New Zealand, as long as they leave their place of isolation or quarantine only to travel to the place of departure and depart accordingly.
 
-(4C) A scheduled departer whose period of isolation or quarantine ends under subclause (4) or (4B) must comply with any directions of the chief executive of MBIE (given on the advice of a medical officer of health or a health protection officer) relating to the travel of the scheduled departer to the place of departure.
+(4C) A scheduled departer whose period of isolation or quarantine ends under subclause (4) or (4B) must comply with any directions of the chief executive (given on the advice of a medical officer of health or a health protection officer) relating to the travel of the scheduled departer to the place of departure.
 
 **Exception for New Zealand-based aircrew**
 
-(4D) If an aircrew member who is ordinarily resident in New Zealand is isolated or quarantined at an MIQF, the chief executive of MBIE may end the aircrew member’s **period of isolation or quarantine** earlier than it would otherwise end under [clause 10(1)](#LMS401711) if satisfied—
+(4D) If an aircrew member who is ordinarily resident in New Zealand is isolated or quarantined at an MIQF, the chief executive may end the aircrew member’s **period of isolation or quarantine** earlier than it would otherwise end under [clause 10(1)](#LMS401711) if satisfied—
 
 - (a) that it is a practical time for the aircrew member to leave the MIQF; and
 - (b) that, based on the advice of a medical officer of health, the aircrew member meets the low-risk indicators.
@@ -298,12 +308,15 @@ A relevant person must report for, and undergo, medical examination and testing 
 - Clause 11(3): replaced, at 11.59 pm on 4 October 2020, by [clause 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 11(3) heading: amended, at 11.59 pm on 20 December 2020, by [clause 11(1)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437678) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 11(3): amended, at 11.59 pm on 20 December 2020, by [clause 11(2)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437678) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+- Clause 11(4)(a)(ii): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Clause 11(4A) heading: inserted, at 11.59 pm on 4 October 2020, by [clause 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 11(4A): inserted, at 11.59 pm on 4 October 2020, by [clause 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 11(4B): replaced, at 11.59 pm on 20 December 2020, by [clause 11(3)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437678) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 11(4C): inserted, at 11.59 pm on 4 October 2020, by [clause 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 11(4C): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Clause 11(4D) heading: inserted, at 11.59 pm on 30 June 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/163-covid-19-public-health-response-isolation-and-quarantine-amendment-order-2021.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order 2021 (LI 2021/163).
 - Clause 11(4D): inserted, at 11.59 pm on 30 June 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/163-covid-19-public-health-response-isolation-and-quarantine-amendment-order-2021.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order 2021 (LI 2021/163).
+- Clause 11(4D): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Clause 11(6) heading: inserted, at 11.59 pm on 7 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/357-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-4.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 4) 2021 (SL 2021/357).
 - Clause 11(6): inserted, at 11.59 pm on 7 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/357-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-4.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 4) 2021 (SL 2021/357).
 - Clause 11(7): inserted, at 11.59 pm on 7 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/357-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-4.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 4) 2021 (SL 2021/357).
@@ -316,7 +329,7 @@ A relevant person must report for, and undergo, medical examination and testing 
 
 (1) A person’s **place of isolation or quarantine** means the high-risk MIQF or low-risk MIQF that is allocated to the person—
 
-- (a) by the chief executive of MBIE; and
+- (a) by the chief executive; and
 - (b) after a suitably qualified health practitioner determines, in accordance with any guidelines provided by the Director-General, whether the person should be allocated a high-risk MIQF or low-risk MIQF.
 
 (2) However, a medical officer of health may instead determine for any reason (for example, for medical evacuation) that a person’s **place of isolation or quarantine** is any other facility or place.
@@ -326,14 +339,16 @@ A relevant person must report for, and undergo, medical examination and testing 
 - (a) relevant individual and operational implications; and
 - (b) whether the other facility or place is able to meet the person’s particular physical or other needs.
 
-(3) A medical officer of health need not consider making a determination under subclause (2) for a person if the chief executive of MBIE—
+(3) A medical officer of health need not consider making a determination under subclause (2) for a person if the chief executive—
 
 - (a) consults, and considers the advice of, a suitably qualified health practitioner or of a person who is registered or licensed as an equivalent health professional overseas; and
 - (b) determines that the person does not have particular physical or other needs that require another type of facility or place.
 
 <details><summary>Amendment history</summary>
 
+- Clause 12(1)(a): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Clause 12(2A): inserted, at 11.59 pm on 20 December 2020, by [clause 12](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437679) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+- Clause 12(3): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
@@ -341,40 +356,13 @@ A relevant person must report for, and undergo, medical examination and testing 
 
 #### 13 Leaving place of isolation or quarantine
 
-(1) A person is permitted to leave their room at their place of isolation or quarantine—
+(1) A person is permitted to leave their room at their place of isolation or quarantine to visit a fellow resident.
 
-- (a) to do any activity (for example, exercise) of a type, and in accordance with any conditions, authorised by the chief executive of MBIE; or
-- (aa) to visit the room of a fellow resident; or
-- (b) if they need to leave to preserve or protect their own or another person’s life, health, or safety in an emergency; or
-- (c) to attend any court, tribunal, New Zealand Parole Board hearing, or other judicial institution that they are required or permitted to attend by that institution; or
-- (d) if the chief executive of MBIE is satisfied, based on the advice of a suitably qualified health practitioner, that the person needs to leave—
-  - (i) to access medical services; or
-  - (ii) to move to another place of isolation or quarantine (for example, for temporary or emergency care while the person is sick); or
-- (e) if they are required to leave under [Part 4](../../../act/public/1956/65-health-act-1956.md#DLM307455) of the Health Act 1956; or
-- (f) if they are required to move to another place of isolation or quarantine by—
-  - (i) a court order; or
-  - (ii) any other obligation imposed by or under an enactment that is related to the detention of the person (for example, a direction of the New Zealand Parole Board or a probation officer).
-
-(2) However, a person leaving their place of isolation or quarantine under this clause must comply with any directions of, or conditions imposed by, the chief executive of MBIE.
-
-(3) An authorisation made under subclause (1)(a) is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
-| **Publication** | It is not required to be published | LA19 [s 73(2)](../../../act/public/2019/58-legislation-act-2019.md#LMS260120) |
-| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the secondary legislation.* |  |  |
+(2) A person leaving their room at their place of isolation or quarantine under this clause must comply with any directions of, or conditions imposed by, the chief executive.
 
 <details><summary>Amendment history</summary>
 
-- Clause 13(1)(a): amended, at 11.59 pm on 4 October 2020, by [clause 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
-- Clause 13(1)(aa): inserted, at 11.59 pm on 4 October 2020, by [clause 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
-- Clause 13(2): inserted, at 11.59 pm on 20 December 2020, by [clause 13](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437680) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
-- Clause 13(3): inserted, on 28 October 2021, by [regulation 109](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509233) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Clause 13: replaced, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
@@ -384,15 +372,15 @@ A relevant person must report for, and undergo, medical examination and testing 
 
 (1) A person is also permitted to leave their room at their place of isolation or quarantine—
 
-- (a) to assist or accompany a fellow resident to travel somewhere under any provision in [clause 13(b) to (f)](#LMS401721); or
+- (a) to assist or accompany a fellow resident to travel somewhere under any provision in [section 32P(1)(b) to (f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act; or
 - (b) for any exceptional reason.
 
 (2) However, the person may leave only—
 
-- (a) if authorised by the chief executive of MBIE; and
-- (b) in accordance with the conditions (if any) imposed by the chief executive of MBIE.
+- (a) if authorised by the chief executive; and
+- (b) in accordance with the conditions (if any) imposed by the chief executive.
 
-(3) The chief executive of MBIE must not authorise a person to leave under this clause unless—
+(3) The chief executive must not authorise a person to leave under this clause unless—
 
 - (a) the risk assessment tool indicates that the person’s leaving would not create a high risk of the outbreak or spread of COVID-19; and
 - (b) if paragraph (a) is satisfied, the chief executive—
@@ -413,6 +401,15 @@ A relevant person must report for, and undergo, medical examination and testing 
   - (v) any international airports or ports to which the person has been on the way to New Zealand:
   - (vi) any potential exposure of the person to COVID-19 before arriving in New Zealand (for example, from working in healthcare or being somewhere without controls on community transmission):
   - (vii) the length of time for which the person will leave their place of isolation or quarantine.
+
+<details><summary>Amendment history</summary>
+
+- Clause 14(1)(a): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Clause 14(2)(a): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Clause 14(2)(b): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Clause 14(3): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
 
 <a id="LMS415251"></a>
 
@@ -438,14 +435,14 @@ A relevant person must report for, and undergo, medical examination and testing 
 
 #### 15 Caregivers of children and other vulnerable people
 
-(1) A caregiver of a vulnerable person may join them at their place of isolation or quarantine, to care for them, if authorised by the chief executive of MBIE.
+(1) A caregiver of a vulnerable person may join them at their place of isolation or quarantine, to care for them, if authorised by the chief executive.
 
 (2) A caregiver who joins a vulnerable person in accordance with the authorisation—
 
 - (a) is to be treated as being a relevant person, and a fellow resident of the vulnerable person, for the purposes of this Part; and
 - (b) *\[Revoked\]*
 - (c) has the following **start time** for the purposes of [clause 10](#LMS401711):
-  - (i) the same start time as the vulnerable person, but only if the chief executive of MBIE is satisfied, based on the advice of a suitably qualified health practitioner, that the caregiver meets the low-risk indicators when joining the vulnerable person; or
+  - (i) the same start time as the vulnerable person, but only if the chief executive is satisfied, based on the advice of a suitably qualified health practitioner, that the caregiver meets the low-risk indicators when joining the vulnerable person; or
   - (ii) the time and date of their joining the vulnerable person, otherwise.
 
 (2A) This clause does not apply to a caregiver if they are a relevant person independently of this clause.
@@ -458,10 +455,12 @@ A relevant person must report for, and undergo, medical examination and testing 
 <details><summary>Amendment history</summary>
 
 - Clause 15 heading: amended, at 11.59 pm on 4 October 2020, by [clause 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 15(1): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Clause 15(1): amended, at 11.59 pm on 4 October 2020, by [clause 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 15(2)(a): replaced, at 11.59 pm on 4 October 2020, by [clause 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 15(2)(b): revoked, at 11.59 pm on 4 October 2020, by [clause 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 15(2)(c): amended, at 11.59 pm on 4 October 2020, by [clause 19(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 15(2)(c)(i): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Clause 15(2A): inserted, at 11.59 pm on 4 October 2020, by [clause 19(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 
 </details>
@@ -732,8 +731,6 @@ A relevant worker is permitted to leave the accommodation notified to the Minist
 
 In this Part, unless the context otherwise requires,—
 
-**chief executive** means the chief executive of MBIE
-
 **fellow traveller participant**, in relation to a participant (**participant A**), means another person who has been approved by the chief executive as a participant who must self-isolate at the same place of self-isolation as participant A after arriving in New Zealand with participant A
 
 **participant** means a person who—
@@ -759,6 +756,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Clause 15GA: inserted, at 11.59 pm on 29 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/313-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-3.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 3) 2021 (LI 2021/313).
+- Clause 15GA **chief executive**: revoked, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
@@ -1202,7 +1200,7 @@ Any other resident of a place of self-isolation under this Part must not permit 
 |  |  |  |
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
-| **Publication** | The maker must publish it in accordance with the Legislation (Publication) Regulations 2021 | LA19 [s 74(1)(aa)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122) |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122) |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the secondary legislation.* |  |  |
@@ -1229,7 +1227,7 @@ Any other resident of a place of self-isolation under this Part must not permit 
 
 <details><summary>Amendment history</summary>
 
-- Subpart 1: inserted, at 11.59 pm on 9 April 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62).
+- Subpart 1: revoked, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
@@ -1237,109 +1235,73 @@ Any other resident of a place of self-isolation under this Part must not permit 
 
 #### 15H Interpretation
 
-In this subpart, unless the context otherwise requires,—
-
-**chief executive** means the chief executive of MBIE
-
-**confirmed allocation** means a confirmed allocation issued under the managed isolation allocation system to a low-risk MIQF
-
-**managed isolation allocation system** means a managed isolation allocation system operated by or on behalf of the New Zealand Government
-
-**New Zealander** means a person who—
-
-- (a) is a New Zealand citizen; or
-- (b) holds, or is deemed to hold, a permanent resident visa under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300).
-
 <details><summary>Amendment history</summary>
 
-- Clause 15H: inserted, at 11.59 pm on 9 April 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62).
+- Clause 15H: revoked, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS479122"></a>
 
 #### 15I Chief executive responsible for operation of managed isolation allocation system
 
-(1) The chief executive is responsible for the operation of the managed isolation allocation system.
-
-(2) The chief executive must ensure that the managed isolation allocation system does not at any time permit the issue of more confirmed allocations than the number of available allocations.
-
 <details><summary>Amendment history</summary>
 
-- Clause 15I: inserted, at 11.59 pm on 9 April 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62).
+- Clause 15I: revoked, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS479123"></a>
 
 #### 15J Issue of confirmed allocations
 
-(1) A person may obtain a confirmed allocation by—
-
-- (a) registering on the managed isolation allocation system online portal and obtaining a voucher (an **online allocation**); or
-- (b) applying to the chief executive in the form approved by the chief executive and submitting supporting evidence (an **offline allocation**).
-
-(2) The Minister must determine the apportionment between the issue of online allocations and offline allocations.
-
 <details><summary>Amendment history</summary>
 
-- Clause 15J: inserted, at 11.59 pm on 9 April 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62).
+- Clause 15J: revoked, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS479124"></a>
 
 #### 15K Online allocations
 
-(1) Online allocations to low-risk MIQFs may be issued on a basis that the Minister decides.
-
-(2) In making a decision under subclause (1), the Minister must take into account—
-
-- (a) the right of New Zealanders to enter New Zealand; and
-- (b) the need to mitigate, so far as possible, the social, economic, and other impacts of COVID-19.
-
-(3) The basis on which online allocations to low-risk MIQFs are issued may—
-
-- (a) distinguish between different classes of persons entering New Zealand (for example, between New Zealanders and non-New Zealanders); and
-- (b) prioritise allocations as between different classes of persons; and
-- (c) reserve for a particular class, or any classes, of persons a specific proportion of allocations.
-
 <details><summary>Amendment history</summary>
 
-- Clause 15K: inserted, at 11.59 pm on 9 April 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62).
+- Clause 15K: revoked, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS479125"></a>
 
 #### 15L Offline allocations
 
-(1) Offline allocations to low-risk MIQFs may be issued to persons meeting the criteria decided by the Minister and published from time to time by the chief executive on MBIE’s Internet site.
-
-(2) A person may apply to the chief executive for an offline allocation and the chief executive must, as soon as is reasonably practicable, determine that application.
-
-(3) If the chief executive is satisfied that an application meets the criteria, the chief executive may issue to the applicant an offline allocation to a low-risk MIQF.
-
 <details><summary>Amendment history</summary>
 
-- Clause 15L: inserted, at 11.59 pm on 9 April 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62).
+- Clause 15L: revoked, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS479126"></a>
 
 #### 15M Amendment and cancellation of allocations
 
-The chief executive of MBIE may at any time—
-
-- (a) amend an online or offline allocation issued to any person (for example, if the starting date for isolation specified in an offline allocation issued to an individual is required to be changed because of a travel delay):
-- (b) cancel an online or offline allocation issued to any person (for example, if the person no longer requires the allocation, or can no longer use the allocation because of a cancelled flight).
-
 <details><summary>Amendment history</summary>
 
-- Clause 15M: inserted, at 11.59 pm on 9 April 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021 (LI 2021/62).
+- Clause 15M: revoked, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS479112"></a>
 
@@ -1355,10 +1317,16 @@ The chief executive of MBIE may at any time—
 
 #### 16 Appointment of site managers
 
-The chief executive of MBIE may appoint a person as the site manager or deputy site manager of an MIQF if—
+The chief executive may appoint a person as the site manager or deputy site manager of an MIQF if—
 
 - (a) the person is employed or engaged by the Crown; and
 - (b) the chief executive considers that the person is suitably qualified to manage an MIQF.
+
+<details><summary>Amendment history</summary>
+
+- Clause 16: amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
 
 <a id="LMS401728"></a>
 
@@ -1956,6 +1924,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response Amendment Act 2021 (2021 No 48): [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md)
 
 COVID-19 Public Health Response (Isolation and Quarantine and Maritime Border) Amendment Order 2021 (SL 2021/365): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/365-covid-19-public-health-response-isolation-and-quarantine-and-maritime-border.md)
 
