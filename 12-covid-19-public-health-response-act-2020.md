@@ -9,9 +9,9 @@ assent: "2020-05-13"
 
 # COVID-19 Public Health Response Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/12/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/12/en/2021-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 20 November 2021
 
 **Assent:** 13 May 2020
 
@@ -52,7 +52,7 @@ This Act comes into force on Royal assent.
 - (a) the period of 90 days after the commencement date or the date of the most recent resolution referred to in subsection (1):
 - (b) any other period specified by a resolution of the House of Representatives.
 
-(3) If not repealed sooner under subsection (1), this Act is repealed on the date that is 2 years after the date of its commencement.
+(3) If not repealed sooner under subsection (1), this Act is repealed on the close of 13 May 2023.
 
 (4) A resolution under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -64,7 +64,7 @@ This Act comes into force on Royal assent.
 
 [COVID-19 Public Health Response Act 2020](#LMS344121)
 
-See section 3(2)(b) — on 15 April 2021 Parliament agreed to motion that relevant period under section 3(2)(b) is the period ending on 31 December 2021. (so 1 January 2022 is expiry of relevant period). https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20210415\_20210415\_20 Note. see also section 3(3) — if not repealed sooner, it is repealed on the date that is 2 years after the date of its commencement (13 May 2022). NOTE: If date of repeal of this Act changes from 1 January 2022, update the amends-note under section 145 of the Residential Tenancies Act 1986 (PCO 7840).
+See section 3(2)(b) — on 15 April 2021 Parliament agreed to motion that relevant period under section 3(2)(b) is the period ending on 31 December 2021. (so 1 January 2022 is expiry of relevant period). https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20210415\_20210415\_20 Note. see also section 3(3) — if not repealed sooner, it is repealed on 13 May 2023). NOTE: If date of repeal of this Act changes from 1 January 2022, update the amends-note under section 145 of the Residential Tenancies Act 1986 (PCO 7840).
 
 2022-01-01
 
@@ -84,6 +84,7 @@ See sections 36–39. The amendments made to the Civil Defence Act are repealed 
 
 <details><summary>Amendment history</summary>
 
+- Section 3(3): replaced, on 20 November 2021, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 3(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 3(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 3(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -118,6 +119,8 @@ The purpose of this Act is to support a public health response to COVID-19 that�
 
 **authorised person** means a person authorised under [section 18](#LMS344191)
 
+**chief executive** means the chief executive of the responsible agency
+
 **Commissioner** has the meaning given to it by [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
 **constable** has the meaning given to it by [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
@@ -139,13 +142,13 @@ The purpose of this Act is to support a public health response to COVID-19 that�
 
 **managed isolation or quarantine facility** or **MIQF** means a facility that is designated by the New Zealand Government for use as a place of isolation or quarantine
 
-**MBIE** means the Ministry of Business, Innovation, and Employment
-
 **Minister** means the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
 **MIQF costs** means costs incurred by the New Zealand Government in respect of persons staying at MIQFs
 
 **New Zealand** includes all waters within the outer limits of the territorial sea of New Zealand (as defined by [section 3](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977)
+
+**other place of isolation or quarantine** means a place of isolation or quarantine designated under a COVID-19 order that is not an MIQF
 
 **Police uniform** has the meaning given to it by [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
@@ -155,9 +158,11 @@ The purpose of this Act is to support a public health response to COVID-19 that�
 
 **public place** has the meaning given to it by [section 2(1)](../1981/113-summary-offences-act-1981.md#DLM53353) of the Summary Offences Act 1981
 
-**relevant Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of [subpart 3A](#LMS390412) of Part 2
+**responsible agency** means the department of the public service or agency or entity that, with the authority of the Prime Minister, is responsible for the administration of MIQFs
 
 **road** has the meaning given to it by [section 35(2)](../2008/72-policing-act-2008.md#DLM1102226) of the Policing Act 2008
+
+**room**, in relation to an MIQF, other place of isolation or quarantine, or a place of self-isolation or quarantine, means the area allocated to a person for the purpose of undertaking isolation or quarantine, including 1 or more rooms and any outdoor space such as a garden or balcony
 
 **territorial authority** has the meaning given to it by [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002.
 
@@ -165,13 +170,17 @@ The purpose of this Act is to support a public health response to COVID-19 that�
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1) **chief executive**: inserted, on 20 November 2021, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 5(1) **COVID-19 order**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 5(1) **managed isolation or quarantine facility** or **MIQF**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
-- Section 5(1) **MBIE**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 5(1) **MBIE**: repealed, on 20 November 2021, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 5(1) **Minister**: replaced, on 8 December 2020, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/64-covid-19-public-health-response-amendment-act-no-2-2020.md) of the COVID-19 Public Health Response Amendment Act (No 2) 2020 (2020 No 64).
 - Section 5(1) **MIQF costs**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 5(1) **other place of isolation or quarantine**: inserted, on 20 November 2021, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 5(1) **prescribed charge**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
-- Section 5(1) **relevant Minister**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 5(1) **relevant Minister**: repealed, on 20 November 2021, by [section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 5(1) **responsible agency**: inserted, on 20 November 2021, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 5(1) **room**: inserted, on 20 November 2021, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 5(1) **section 11 order**: repealed, on 6 August 2020, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 
 </details>
@@ -251,17 +260,20 @@ A COVID-19 order may be made under this Act only—
 
 #### 10 Director-General may make COVID-19 orders
 
-The Director-General may make a COVID-19 order that meets both of the following requirements:
+The Director-General may make a COVID-19 order in accordance with the following provisions:
 
-- (a) the order may apply only within the boundaries of a single territorial authority district:
-- (b) in the opinion of the Director-General, the order—
+- (a) the order may apply only within boundaries described in the order that—
+  - (i) are relevant to the circumstances addressed by the order; and
+  - (ii) are described in a practical way, whether by reference to roads, geographical features (such as rivers or ranges), or in any other way that enables the boundaries to be readily ascertained; and
+- (b) the Director-General must be satisfied that the order—
   - (i) is urgently needed to prevent or contain the outbreak or spread of COVID-19; and
-  - (ii) is the most appropriate way of addressing those matters at the time.
+  - (ii) is the most appropriate way of addressing those matters at the time; and
+- (c) the Director-General must be satisfied that the order does not limit or is a justified limit on the rights and freedoms in the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791); and
+- (d) the Director-General must be satisfied that the order is appropriate to achieve the purpose of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 10 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
-- Section 10: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 10: replaced, on 20 November 2021, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
@@ -269,45 +281,64 @@ The Director-General may make a COVID-19 order that meets both of the following 
 
 #### 11 Orders that can be made under this Act
 
-(1) The Minister or Director-General may in accordance with [section 9](#LMS344175) or [10](#LMS344176) (as the case may be) make an order under this section for 1 or more of the following purposes:
+(1) The Minister or the Director-General may, in accordance with [section 9](#LMS344175) or [10](#LMS344176) (as the case may be), make an order under this section for 1 or more of the following purposes:
 
-- (a) to require persons to refrain from taking any specified actions that contribute or are likely to contribute to the risk of the outbreak or spread of COVID-19, or require persons to take any specified actions, or comply with any specified measures, that contribute or are likely to contribute to preventing the risk of the outbreak or spread of COVID-19, including (without limitation) requiring persons to do any of the following:
+- (a) to require persons to refrain from taking any specified actions or to take any specified actions, or comply with any specified measures, so as to contribute or be likely to contribute to either or both of the following:
+  - (i) preventing, containing, reducing, controlling, managing, eliminating, or limiting the risk of the outbreak or spread of COVID-19:
+  - (ii) avoiding, mitigating, or remedying the actual or potential adverse public health effects of the outbreak of COVID-19 (whether direct or indirect):
+- (b) by way of example under paragraph (a), requiring persons to do any of the following:
   - (i) stay in any specified place or refrain from going to any specified place:
   - (ii) refrain from associating with specified persons:
   - (iii) stay physically distant from any persons in any specified way:
   - (iv) refrain from travelling to or from any specified area:
-  - (v) refrain from carrying out specified activities (for example, business activities involving close personal contact) or require specified activities to be carried out only in any specified way or in compliance with specified measures:
+  - (v) refrain from carrying out specified activities (for example, business activities involving close personal contact) or carry out specified activities only in any specified way or in compliance with specified measures:
   - (vi) be isolated or quarantined in any specified place or in any specified way:
   - (vii) refrain from participating in gatherings of any specified kind, in any specified place, or in specified circumstances:
   - (viii) report for and undergo a medical examination or testing of any kind, and at any place or time, specified and in any specified way or specified circumstances:
   - (ix) provide, in specified circumstances or in any specified way, any information necessary for the purpose of contact tracing:
   - (x) satisfy any specified criteria before entering New Zealand from a place outside New Zealand, which may include being registered to enter an MIQF on arrival in New Zealand:
-- (b) in relation to any places, premises, crafts, vehicles, animals, or other things, to require specified actions to be taken, require compliance with any specified measures, or impose specified prohibitions that contribute or are likely to contribute to preventing the risk of the outbreak or spread of COVID-19, including (without limitation) any of the following:
-  - (i) require things to be closed or only open if specified measures are complied with:
-  - (ii) prohibit things from entering any port or place, or permit the entry of things into any port or place only if specified measures are complied with:
-  - (iii) prohibit gatherings of any specified kind in any specified places or premises, or in any specified circumstances:
-  - (iv) require things to be isolated, quarantined, or disinfected in any specified way or specified circumstances:
-  - (v) require the testing of things in any specified way or specified circumstances.
+- (c) in relation to an MIQF, other place of isolation or quarantine, or a place of self-isolation or quarantine, to require specified actions to be taken, or require compliance with any specified measures, for the purpose of managing the movement of people to, from, and within the MIQF, other place of isolation or quarantine, or place of self-isolation or quarantine, including (without limitation) any of the following:
+  - (i) giving directions that relate to the movement of people to, from, and within the MIQF, other place of isolation or quarantine, or place of self-isolation or quarantine:
+  - (ii) imposing restrictions and conditions that relate to the movement of people to, from, and within the MIQF, other place of isolation or quarantine, or place of self-isolation or quarantine:
+  - (iii) permitting people to leave their rooms in the MIQF, other place of isolation or quarantine, or place of self-isolation or quarantine in accordance with any requirements or conditions specified in the order:
+- (d) in relation to any places, premises, craft, vehicles, or other things, to require specified actions to be taken, require compliance with any specified measures, or impose specified prohibitions, so as to contribute or be likely to contribute to either or both of the following:
+  - (i) preventing, containing, reducing, controlling, managing, eliminating, or limiting the risk of the outbreak or spread of COVID-19:
+  - (ii) avoiding, mitigating, or remedying the actual or potential adverse public health effects of the outbreak of COVID-19 (whether direct or indirect):
+- (e) by way of example under paragraph (d), doing any of the following:
+  - (i) requiring any places, premises, craft, vehicles, or other things to be closed or only open if specified measures are complied with:
+  - (ii) prohibiting any craft, vehicles, or other things from entering any port or place, or permitting the entry of any craft, vehicles, or other things into any port or place only if specified measures are complied with:
+  - (iii) prohibiting gatherings of any specified kind in any specified places or premises, or in any specified circumstances:
+  - (iv) requiring any places, premises, craft, vehicles, or other things to be isolated, quarantined, or disinfected in any specified way or specified circumstances:
+  - (v) requiring the testing of any places, premises, craft, vehicles, or other things in any specified way or specified circumstances:
+- (f) in relation to laboratories that undertake COVID-19 testing, by—
+  - (i) setting quality control measures and minimum standards:
+  - (ii) requiring COVID-19 test results to be reported to the Director-General’s public health national testing repository:
+  - (iii) managing the supply of testing consumables (such as reagents and swabs) used by the laboratories:
+  - (iv) providing differently for different classes of testing laboratories (for example, different provisions for laboratories depending on whether they are funded publicly or privately):
+- (g) requiring the owner or any person in charge of a specified laboratory that undertakes COVID-19 testing to—
+  - (i) deliver or use, in accordance with directions given under the order, specified quantities of COVID-19 testing consumables that the Minister considers necessary for the purposes of the public health response to COVID-19:
+  - (ii) undertake COVID-19 testing solely for the purposes of the public health response to COVID-19 while subject to the order, whether or not the laboratory is contracted by the Crown for that purpose.
 
-(2) An order made by the Minister may specify which breaches of an order made by the Minister or the Director-General are infringement offences for the purposes of [section 26(3)](#LMS344200).
+(2) *\[Not in force\]*
 
-(2A) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+(3) For the purposes of this section and [section 12](#LMS344178), **things** includes animals, goods, businesses, records, equipment, and supplies.
 
-(2B) If the order authorises any person or class of persons to grant an exemption or authorise a specified activity under [section 12(1)(d)](#LMS344178),—
+(4) All goods prohibited from import under a COVID-19 order are deemed to be included among goods prohibited from import under [section 96](../2018/4-customs-and-excise-act-2018.md#DLM7039309) of the Customs and Excise Act 2018, and the provisions of that Act apply to those goods accordingly.
 
-- (a) the exemption or authorisation is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons or specified things; and
-- (b) *\[Repealed\]*
-- (c) the order must contain a statement to that effect.
+(5) A COVID-19 order is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-(3) For the purpose of this section and [section 12](#LMS344178), **things** means any things mentioned in subsection (1)(b), including places, premises, ports, crafts, vehicles, and animals.
+(6) If a COVID-19 order authorises the Director-General or chief executive to do anything specified in [section 12(1)(d)](#LMS344178) by notice,—
+
+- (a) the notice is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons or things; and
+- (b) the order must contain a statement to that effect.
 
 **Example**
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (2A)** |  |  |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (5)** |  |  |
 | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
@@ -315,21 +346,33 @@ The Director-General may make a COVID-19 order that meets both of the following 
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (2B)(a)** |  |  |
-| **Publication** | See the relevant publication, presentation, and disallowance table in the secondary legislation referred to in subsection (2A) | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-| **Presentation** | The Minister must present it to the House of Representatives, unless a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)(a)** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228), unless it is published by PCO | LA19 [ss 69](../2019/58-legislation-act-2019.md#DLM7298353), [73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives, unless it is excluded by [section 114(2)](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives, unless it is excluded by [section 115](../2019/58-legislation-act-2019.md#DLM7298431) of the Legislation Act 2019 | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 11(1): amended, on 6 August 2020, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
-- Section 11(1)(a)(viii): replaced, on 6 August 2020, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
-- Section 11(1)(a)(x): inserted, on 6 August 2020, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
-- Section 11(2A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 11(2B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 11(2B)(a): replaced, on 28 October 2021, by [regulation 69](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508195) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
-- Section 11(2B)(b): repealed, on 28 October 2021, by [regulation 69](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508195) of the Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247).
+- Section 11: replaced, on 20 November 2021, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
+
+<a id="LMS600903"></a>
+
+#### 11A Compensation or payment relating to requisitions
+
+(1) This section applies if an order is made under [section 11(1)(g)](#LMS344177).
+
+(2) The owner of a testing laboratory injuriously affected by the requisitioning of testing consumables is entitled to receive compensation from the Crown at the market rate for the consumables requisitioned.
+
+(3) The owner of a testing laboratory required to undertake COVID-19 testing solely for the purposes of the public health response to COVID-19 is entitled to be paid by the Crown for its services at the market rate for those services.
+
+(4) All questions and disputes relating to claims for compensation or payment under this section must be heard and determined by the District Court, whose decision is final.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A: inserted, on 20 November 2021, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
@@ -339,37 +382,37 @@ The Director-General may make a COVID-19 order that meets both of the following 
 
 (1) A COVID-19 order may—
 
-- (a) impose different measures for different circumstances and different classes of persons or things:
+- (a) impose different measures, including requirements, restrictions, directions, and conditions, for different circumstances and different classes of persons, places, premises, craft, vehicles, or other things:
 - (b) apply,—
-  - (i) in relation to people, generally to all people in New Zealand or to any specified class of people in New Zealand:
-  - (ii) in relation to things that can be specified under [section 11](#LMS344177), to any class of those things or to all of those things:
+  - (i) in relation to persons, generally to all persons in New Zealand or to any person or specified class of persons in New Zealand:
+  - (ii) in relation to places, premises, craft, vehicles, or other things, to any class or to all of them:
   - (iii) in relation to anything else,—
     - (A) generally throughout New Zealand:
     - (B) in any area, however described:
-- (c) exempt (with or without conditions) from compliance with or the application of any provisions of the order any person or thing or class of persons or things:
-- (d) authorise any person or class of persons to—
-  - (i) grant an exemption (with or without conditions) referred to in paragraph (c); or
-  - (ii) authorise (with or without conditions) a specified activity that would otherwise be prohibited by the order:
+- (c) provide that any provision of a COVID-19 order (even if the provision is beneficial) does not apply in any specified circumstances, in any specified way, or to any specified persons, places, premises, craft, vehicles, or other things, or to any specified class of persons, places, premises, craft, vehicles, or other things:
+- (d) authorise the Director-General or the chief executive, subject to any criteria or conditions specified in the order, to do any of the following things by written notice:
+  - (i) specify, determine, designate, define, or approve any matters, impose conditions, or give directions, required for the operation of a provision of a COVID-19 order, including matters that affect or determine the application, operation, or scope of a provision:
+  - (ii) determine that any provision of a COVID-19 order (even if the provision is beneficial) does not apply in any specified circumstances, in any specified way, or to any specified persons, places, premises, craft, vehicles, or other things, or to any specified class of persons, places, premises, craft, vehicles, or other things:
 - (e) if any thing can be prohibited under [section 11](#LMS344177), permit that thing but only subject to specified conditions.
 
 (2) However, a COVID-19 order—
 
 - (a) may not apply only to a specific individual:
-- (b) if made by the Director-General, may apply only within the boundaries of a single territorial authority district:
-- (c) may not be made under [section 11(1)(b)(i)](#LMS344177) in relation to—
+- (b) if made by the Director-General, may apply only within the boundaries described under [section 10(a)](#LMS344176):
+- (c) may not be made under [section 11(1)(e)(i)](#LMS344177) in relation to—
   - (i) any premises that are, or any part of any premises that is, used solely as a private dwellinghouse:
   - (ii) any premises that are, or are part of, a prison (within the meaning of [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004):
-- (d) may not be made under [section 11(1)(b)(i) or (iii)](#LMS344177) in relation to—
+- (d) may not be made under [section 11(1)(e)(i) or (iii)](#LMS344177) in relation to—
   - (i) any premises within the parliamentary precincts (within the meaning of [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000):
   - (ii) any premises whose principal or only use is as a courtroom or Judge’s chambers or a court registry.
 
-(3) A breach of a condition of an exemption or a condition of an authorisation is a breach of the provision of the order to which that exemption or authorisation relates.
+(3) If a COVID-19 order or a notice referred to in subsection (1)(d) disapplies a provision or requirement of an order, subject to compliance with a stated condition, a person who breaches the condition must be treated as breaching that provision or requirement.
+
+(4) For the purposes of subsection (1)(c) and (d), it does not matter how the disapplication of a provision of a COVID-19 order is expressed (for example, it may be expressed as an exemption, an exclusion, or an authority to do something that is otherwise prohibited by the order).
 
 <details><summary>Amendment history</summary>
 
-- Section 12 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
-- Section 12(1): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
-- Section 12(2): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 12: replaced, on 20 November 2021, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
@@ -380,7 +423,7 @@ The Director-General may make a COVID-19 order that meets both of the following 
 (1) A COVID-19 order may not be held invalid just because—
 
 - (a) it is, or authorises any act or omission that is, inconsistent with the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) or any other enactment relevant to the subject matter of the order; or
-- (b) it confers any discretion on, or allows any matter to be determined, approved, or exempted by any person.
+- (b) it confers a discretion on any person, or allows any matter or thing to be granted, specified, determined, designated, defined, approved, or disapplied by any person, or allows a person to impose conditions or give directions, whether or not there are prescribed criteria.
 
 (2) However, subsection (1)(a) does not limit or affect the application of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791).
 
@@ -390,6 +433,7 @@ The Director-General may make a COVID-19 order that meets both of the following 
 
 - Section 13 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 13(1): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 13(1)(b): replaced, on 20 November 2021, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 13(3): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 
 </details>
@@ -1199,14 +1243,16 @@ Every enforcement officer (other than a constable in Police uniform) exercising 
 
 #### 21 Power to give directions
 
-An enforcement officer who has reasonable grounds to believe that a person is contravening or likely to contravene a COVID-19 order may—
+An enforcement officer who has reasonable grounds to believe that a person is contravening or likely to contravene a COVID-19 order or a rule made under [section 32Q](#LMS600944) may—
 
-- (a) direct that person to stop any activity that is contravening or likely to contravene the order:
+- (a) direct that person to stop any activity that is contravening or likely to contravene the order or rule:
 - (b) direct that person to take any action to prevent or limit the extent of the person’s non-compliance.
 
 <details><summary>Amendment history</summary>
 
+- Section 21: amended, on 20 November 2021, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 21: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 21(a): amended, on 20 November 2021, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
@@ -1216,16 +1262,36 @@ An enforcement officer who has reasonable grounds to believe that a person is co
 
 (1) Subsection (2) applies if a COVID-19 order provides for the total or partial prohibition or restriction of public access, with or without vehicles, to any road or public place within an area specified in the order for the purpose of this section.
 
-(2) For the purpose of enforcing those measures contained in the order, a constable or an enforcement officer acting under the authority of the constable may totally or partially prohibit or restrict public access, with or without vehicles, to any road or public place in that area.
+(2) For the purpose of enforcing those measures contained in the order, a constable or an enforcement officer acting under the supervision of the constable may totally or partially prohibit or restrict public access, with or without vehicles, to any road or public place in that area.
 
 (3) For the purpose of a COVID-19 order that provides for restriction of movement, a constable may stop a vehicle.
 
+(3A) For the purpose of enforcing or monitoring compliance with a COVID-19 order that restricts movement by persons with or without vehicles, a constable may stop persons and vehicles at any road block or checkpoint established for that purpose.
+
 (4) [Sections 128](../2012/24-search-and-surveillance-act-2012.md#DLM4355802) and [129](../2012/24-search-and-surveillance-act-2012.md#DLM2136830) of the Search and Surveillance Act 2012 (duty to remain stopped and to provide information), with any necessary modifications, apply to the powers conferred by subsection (3) and apply in addition to the requirement to provide evidence of identity in [section 19](#LMS344192).
+
+(5) An enforcement officer may also stop persons and vehicles for the purpose stated in subsection (3A) if acting under the supervision of a constable.
+
+(6) For the purpose of subsection (5) only, **enforcement officer** means a person authorised in accordance with [section 18](#LMS344191) who is—
+
+- (a) a member of the Armed Forces (as defined in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990):
+- (b) any person whom the Commissioner recognises as being—
+  - (i) a Māori warden; or
+  - (ii) a nominated representative of an iwi organisation; or
+  - (iii) a Pasifika warden; or
+  - (iv) a community patroller.
+
+(7) [Section 18](#LMS344191) applies with any necessary modifications for the purpose of subsection (6).
 
 <details><summary>Amendment history</summary>
 
 - Section 22(1): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 22(2): amended, on 20 November 2021, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 22(3): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 22(3A): inserted, on 20 November 2021, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 22(5): inserted, on 20 November 2021, by [section 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 22(6): inserted, on 20 November 2021, by [section 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 22(7): inserted, on 20 November 2021, by [section 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
@@ -1266,26 +1332,27 @@ A direction under this subpart may be given verbally or in writing.
 
 <a id="LMS344200"></a>
 
-#### 26 Offences relating to compliance with orders
+#### 26 Offences and infringement offences
 
 (1) A person commits an offence if the person intentionally fails to comply with a COVID-19 order.
 
-(2) A person who commits an offence against subsection (1) is liable on conviction to—
+(2) A person who commits an offence against subsection (1) is liable on conviction to,—
 
-- (a) imprisonment for a term not exceeding 6 months; or
-- (b) a fine not exceeding $4,000.
+- (a) for an individual,—
+  - (i) imprisonment for a term not exceeding 6 months; or
+  - (ii) a fine not exceeding $12,000:
+- (b) for any other person, a fine not exceeding $15,000.
 
-(3) A person commits an infringement offence if the person does anything specified as an infringement offence in a COVID-19 order.
+(3) A person commits an infringement offence if the person—
 
-(4) A person who commits an infringement offence is liable to—
+- (a) does anything specified as an infringement offence in this Act or a COVID-19 order; or
+- (b) breaches a rule made under [section 32Q](#LMS600944).
 
-- (a) an infringement fee of $300; or
-- (b) a fine imposed by a court not exceeding $1,000.
+(4) *\[Not in force\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 26(1): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
-- Section 26(3): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 26: replaced, on 20 November 2021, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
@@ -1302,10 +1369,18 @@ A direction under this subpart may be given verbally or in writing.
 - (a) fails to stop as soon as practicable when required to do so by a constable exercising the power under [section 22(3)](#LMS344196) to stop a vehicle; and
 - (b) knows or ought reasonably to have known that the person exercising the power is a constable.
 
-(4) A person who commits an offence against any of subsections (1) to (3) is liable on conviction to—
+(4) A person who commits an offence against any of subsections (1) to (3) is liable on conviction to,—
 
-- (a) imprisonment for a term not exceeding 6 months; or
-- (b) a fine not exceeding $4,000.
+- (a) for an individual,—
+  - (i) imprisonment for a term not exceeding 6 months; or
+  - (ii) a fine not exceeding $12,000:
+- (b) for any other person, a fine not exceeding $15,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(4): replaced, on 20 November 2021, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
 
 ### Provisions relating to infringement offences
 
@@ -1318,7 +1393,16 @@ A direction under this subpart may be given verbally or in writing.
 - (a) be proceeded against by the filing of a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
 - (b) be served with an infringement notice issued under [section 30](#LMS344205).
 
-(2) If an infringement notice has been issued under [section 30](#LMS344205), proceedings for the offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, and in that case the provisions of that section apply with all necessary modifications.
+(2) Proceedings commenced in the way described in subsection (1)(a) do not require the leave of a District Court Judge or Registrar under [section 21(1)(a)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+(3) *See* [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 for the procedure that applies if an infringement notice is issued.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(2): replaced, on 20 November 2021, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 28(3): inserted, on 20 November 2021, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
 
 <a id="LMS344204"></a>
 
@@ -1376,11 +1460,12 @@ The purpose of this subpart is to enable the New Zealand Government to recover M
 
 #### 32B MIQF costs subject to recovery
 
-The relevant Minister may recommend the making of regulations under [section 33A](#LMS390448) prescribing charges only if satisfied that the charges concerned relate to MIQF costs (including direct and indirect costs).
+The Minister may recommend the making of regulations under [section 33A](#LMS390448) prescribing charges only if satisfied that the charges concerned relate to MIQF costs (including direct and indirect costs).
 
 <details><summary>Amendment history</summary>
 
 - Section 32B: inserted, on 6 August 2020, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 32B: amended, on 20 November 2021, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
@@ -1388,7 +1473,7 @@ The relevant Minister may recommend the making of regulations under [section 33A
 
 #### 32C Criteria for cost recovery
 
-The relevant Minister may recommend that regulations be made under [section 33A](#LMS390448) only if the Minister is satisfied of the following matters:
+The Minister may recommend that regulations be made under [section 33A](#LMS390448) only if the Minister is satisfied of the following matters:
 
 - (a) the prescribed charges recover from any class of persons no more than an estimate of the actual and reasonable MIQF costs incurred in relation to that class (including both direct and indirect costs); and
 - (b) there is appropriate provision to grant relief from the payment of the prescribed charges in circumstances where payment of the charges would cause undue financial hardship; and
@@ -1397,6 +1482,7 @@ The relevant Minister may recommend that regulations be made under [section 33A]
 <details><summary>Amendment history</summary>
 
 - Section 32C: inserted, on 6 August 2020, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 32C: amended, on 20 November 2021, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
@@ -1465,11 +1551,12 @@ The relevant Minister may recommend that regulations be made under [section 33A]
 
 (1) Regulations made under [section 33A](#LMS390448) may provide for exemptions from, or waivers or refunds of, the whole or part of any prescribed charge in any class or classes of cases.
 
-(2) Regulations made under [section 33A](#LMS390448) may authorise the relevant Minister or the chief executive of MBIE to exempt, waive, or refund the whole or part of any prescribed charge, or defer the time for payment, in any particular case or any class or classes of cases (and may or may not prescribe criteria to be applied by the relevant Minister or the chief executive in doing so).
+(2) Regulations made under [section 33A](#LMS390448) may authorise the Minister or the chief executive to exempt, waive, or refund the whole or part of any prescribed charge, or defer the time for payment, in any particular case or any class or classes of cases (and may or may not prescribe criteria to be applied by the Minister or the chief executive in doing so).
 
 <details><summary>Amendment history</summary>
 
 - Section 32F: inserted, on 6 August 2020, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 32F(2): replaced, on 20 November 2021, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
@@ -1482,13 +1569,14 @@ The relevant Minister may recommend that regulations be made under [section 33A]
 - (a) in the manner prescribed (for example, by instalments); and
 - (b) at the time prescribed.
 
-(2) Regulations made under [section 33A](#LMS390448) may authorise the chief executive of MBIE to specify in relation to 1 or more classes of persons, or all persons, the manner and time of payment of any prescribed charge.
+(2) Regulations made under [section 33A](#LMS390448) may authorise the chief executive to specify in relation to 1 or more classes of persons, or all persons, the manner and time of payment of any prescribed charge.
 
 (3) All prescribed charges received by or on behalf of the New Zealand Government must be paid into a Crown Bank Account.
 
 <details><summary>Amendment history</summary>
 
 - Section 32G: inserted, on 6 August 2020, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 32G(2): amended, on 20 November 2021, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
@@ -1496,11 +1584,12 @@ The relevant Minister may recommend that regulations be made under [section 33A]
 
 #### 32H Express authorisation for purpose of section 65K of Public Finance Act 1989
 
-To the extent that this subpart and any regulations made under [section 33A](#LMS390448) enable the relevant Minister or the chief executive of MBIE on behalf of the Crown to lend money (as that term is defined in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989) to a person or organisation, this subpart is an express authorisation for the purpose of [section 65K](../1989/44-public-finance-act-1989.md#DLM162926) of that Act.
+To the extent that this subpart and any regulations made under [section 33A](#LMS390448) enable the Minister or the chief executive on behalf of the Crown to lend money (as that term is defined in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989) to a person or organisation, this subpart is an express authorisation for the purpose of [section 65K](../1989/44-public-finance-act-1989.md#DLM162926) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 32H: inserted, on 6 August 2020, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 32H: amended, on 20 November 2021, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
@@ -1516,6 +1605,299 @@ A prescribed charge or part of a charge that is not paid by the due date is reco
 
 </details>
 
+<a id="LMS600950"></a>
+
+### Subpart 3B Management of MIQFs and other places of isolation or quarantine
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3B: inserted, on 20 November 2021, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
+
+### Management of allocations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 November 2021, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
+
+<a id="LMS600936"></a>
+
+#### 32J Interpretation
+
+In this subpart, unless the context otherwise requires,—
+
+**confirmed allocation** means a confirmed allocation issued under the managed isolation allocation system to an MIQF
+
+**managed isolation allocation system** means a managed isolation allocation system operated by or on behalf of the New Zealand Government
+
+**offline allocation** means an allocation in the managed isolation allocation system that is not an online allocation
+
+**online allocation** means an allocation obtained by registering on the managed isolation allocation system online portal and obtaining a voucher
+
+**New Zealander** means a person who is a New Zealand citizen or residence class visa holder.
+
+<details><summary>Amendment history</summary>
+
+- Section 32J: inserted, on 20 November 2021, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
+
+<a id="LMS600937"></a>
+
+#### 32K Chief executive responsible for operation of managed isolation allocation system
+
+(1) The chief executive is responsible for the operation of the managed isolation allocation system.
+
+(2) The chief executive must ensure that the managed isolation allocation system does not at any time permit the issue of more confirmed allocations than the number of available allocations.
+
+<details><summary>Amendment history</summary>
+
+- Section 32K: inserted, on 20 November 2021, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
+
+<a id="LMS600938"></a>
+
+#### 32L Apportionment between allocations
+
+The Minister must determine the apportionment between the issue of online allocations and offline allocations.
+
+<details><summary>Amendment history</summary>
+
+- Section 32L: inserted, on 20 November 2021, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
+
+<a id="LMS600939"></a>
+
+#### 32M Online allocations
+
+(1) Online allocations to MIQFs may be issued on a basis that the Minister decides.
+
+(2) In making a decision under subsection (1), the Minister must take into account—
+
+- (a) the right of New Zealanders under [section 18(2)](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM225517) of the New Zealand Bill of Rights Act 1990 to enter New Zealand; and
+- (b) the need to mitigate, so far as possible, the social, economic, and other impacts of COVID-19.
+
+(3) The basis on which online allocations to MIQFs are issued may—
+
+- (a) distinguish between different classes of persons entering New Zealand (for example, between New Zealanders and non-New Zealanders); and
+- (b) prioritise allocations as between different classes of persons; and
+- (c) reserve for a particular class, or any classes, of persons a specific proportion of allocations.
+
+<details><summary>Amendment history</summary>
+
+- Section 32M: inserted, on 20 November 2021, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
+
+<a id="LMS600940"></a>
+
+#### 32N Offline allocations for individuals and groups
+
+(1) Offline allocations to MIQFs may be issued to persons who meet the eligibility criteria determined by the Minister.
+
+(2) An offline allocation may be—
+
+- (a) an individual offline allocation:
+- (b) a group offline allocation.
+
+(3) In determining the eligibility criteria under subsection (1), the Minister must take into account—
+
+- (a) the right of New Zealanders under [section 18(2)](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM225517) of the New Zealand Bill of Rights Act 1990 to enter New Zealand; and
+- (b) the need to mitigate, as far as possible, the social, economic, and other impacts of COVID-19.
+
+(4) The chief executive must determine individual offline allocations on the basis of the eligibility criteria determined under subsection (1) for those allocations.
+
+(5) The Minister must determine group offline allocations on the basis of the eligibility criteria determined under subsection (1) for those allocations.
+
+(6) The chief executive must publish on the responsible agency’s Internet site—
+
+- (a) the eligibility criteria determined under subsection (1) for individual offline allocations and group offline allocations; and
+- (b) approved group offline allocations.
+
+<details><summary>Amendment history</summary>
+
+- Section 32N: inserted, on 20 November 2021, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
+
+<a id="LMS600941"></a>
+
+#### 32O Amendment and cancellation of allocations
+
+The chief executive may at any time—
+
+- (a) amend an online or offline allocation issued to any person (for example, if the starting date for isolation specified in an offline allocation issued to an individual is required to be changed because of a travel delay):
+- (b) cancel an online or offline allocation issued to any person (for example, if the person no longer requires the allocation, or can no longer use the allocation because of a cancelled flight).
+
+<details><summary>Amendment history</summary>
+
+- Section 32O: inserted, on 20 November 2021, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
+
+### Provisions relating to MIQFs or other places of isolation or quarantine
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 November 2021, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
+
+<a id="LMS600943"></a>
+
+#### 32P Restrictions on movement within MIQFs or other places of isolation or quarantine
+
+(1) A person required under a COVID-19 order to reside for any period in an MIQF or other place of isolation or quarantine must remain in their room, except—
+
+- (a) to do an activity (such as taking fresh air) authorised, and subject to any conditions imposed, by the chief executive; or
+- (b) if they need to leave to preserve or protect their own or another person’s life, health, or safety in an emergency; or
+- (c) to attend any court, tribunal, New Zealand Parole Board hearing, or other judicial institution that they are required or permitted to attend by that institution; or
+- (d) if the chief executive is satisfied, on the basis of the advice of a suitably qualified health practitioner, that the person needs to leave—
+  - (i) to access medical services; or
+  - (ii) to move to another place of isolation or quarantine (for example, for temporary or emergency care while the person is sick); or
+- (e) if they are required to leave under [Part 4](../1956/65-health-act-1956.md#DLM307455) of the Health Act 1956; or
+- (f) if they are required to move to another place of isolation or quarantine by—
+  - (i) a court order; or
+  - (ii) any other obligation imposed under an enactment that is related to the detention of the person (for example, a direction of the New Zealand Parole Board or a probation officer); or
+- (g) otherwise as permitted under a COVID-19 order.
+
+(2) However, a person leaving their MIQF or other place of isolation or quarantine under this section must comply with any directions of, or conditions imposed by, the chief executive.
+
+(3) The chief executive may choose not to exercise their power under subsection (1)(a) on any of the following grounds:
+
+- (a) it is necessary to prevent the risk or spread of COVID-19 and the chief executive has consulted the Director-General:
+- (b) to ensure the health and safety of workers and returnees in an MIQF or other place of isolation or quarantine:
+- (c) to ensure the security of an MIQF or other place of isolation or quarantine.
+
+(4) In deciding whether to choose not to exercise their power under subsection (1)(a), the chief executive—
+
+- (a) must consider the impact on the person’s rights and freedoms under the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791); and
+- (b) may have regard to the operational and resourcing implications of the decision.
+
+(5) A person who intentionally fails to comply with subsection (1) or (2) commits an offence and is liable on conviction to—
+
+- (a) imprisonment for a term not exceeding 6 months; or
+- (b) a fine not exceeding $12,000.
+
+(6) A failure to comply with subsection (1) or (2) is an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 32P: inserted, on 20 November 2021, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
+
+<a id="LMS600944"></a>
+
+#### 32Q Chief executive may make rules
+
+(1) The chief executive may make rules for the purpose of ensuring the effective and orderly operation of MIQFs, including (without limitation) rules—
+
+- (a) prohibiting or restricting (with or without conditions) the things (including alcohol, goods, and other items) that can be brought into, sent out of, or removed from an MIQF:
+- (b) restricting or prohibiting (with or without conditions) specified behaviour of persons within, or going to or from, an MIQF:
+- (c) *\[Not in force\]*
+
+(2) The chief executive must be satisfied that the rules do not limit or are a justified limit on the rights and freedoms in the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791).
+
+(3) Rules made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 32Q: inserted, on 20 November 2021, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
+
+<a id="LMS600945"></a>
+
+#### 32R Power to hold things
+
+(1) The chief executive may hold anything that a person in isolation or quarantine in an MIQF possesses in the MIQF, or attempts to bring into the MIQF, in breach of rules made under [section 32Q](#LMS600944) (for example, alcohol in excess of limits specified in the rules).
+
+(2) The chief executive may hold anything being delivered to a person staying in isolation or quarantine in an MIQF if the chief executive has reasonable grounds to believe the thing being delivered is not permitted under the rules.
+
+(3) Anything held by the chief executive under this section may be held only for the duration of the person’s stay in isolation or quarantine in the MIQF.
+
+<details><summary>Amendment history</summary>
+
+- Section 32R: inserted, on 20 November 2021, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
+
+### Complaints process
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 November 2021, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
+
+<a id="LMS600947"></a>
+
+#### 32S Complaints process relating to management of MIQFs
+
+(1) The chief executive must establish a complaints process that provides for the responsible agency to receive and investigate complaints from affected individuals about—
+
+- (a) the operation and day-to-day running of an MIQF; or
+- (b) exemptions from any requirement to remain in an MIQF; or
+- (c) prescribed charges for MIQF costs; or
+- (d) MIQF allocations; or
+- (e) the managed isolation allocation system; or
+- (f) managed isolation and quarantine.
+
+(2) The chief executive must ensure that, as far as practicable, the process enables complaints to be dealt with fairly, efficiently, and effectively.
+
+(3) The chief executive must ensure that the complaints process is publicly available, by publishing details of the complaints process on the responsible agency’s Internet site or in some other manner accessible to the public free of charge.
+
+<details><summary>Amendment history</summary>
+
+- Section 32S: inserted, on 20 November 2021, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
+
+### Information collection
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 November 2021, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
+
+<a id="LMS600949"></a>
+
+#### 32T Persons in respect of whom charges are payable to provide contact details
+
+(1) A person in respect of whom charges are payable under [section 32E](#LMS390407) must provide the responsible agency with the following contact information about the person liable to pay the prescribed charges for MIQF costs for the purpose of invoicing those charges:
+
+- (a) their full name (as it appears on their passport, if the person liable to pay is an individual):
+- (b) a phone number on which they can be contacted:
+- (c) an email address at which they can be contacted:
+- (d) their contact address.
+
+(2) If the contact information required by subsection (1) changes before the prescribed charges are paid, the person responsible must provide those updated details as soon as practicable to the responsible agency.
+
+(3) A failure to comply with subsection (1) or (2) is an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 32T: inserted, on 20 November 2021, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
+
 <a id="LMS344211"></a>
 
 ### Subpart 4 Miscellaneous provisions
@@ -1524,12 +1906,30 @@ A prescribed charge or part of a charge that is not paid by the due date is reco
 
 #### 33 Regulations
 
-(1) The Governor-General may, by Order in Council, make regulations—
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
 
-- (a) prescribing the form of infringement notices and reminder notices, and the information to be included in the notices:
-- (b) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+- (a) prescribing penalties for infringement offences, which,—
+  - (i) in the case of infringement fees, must not be more than—
+    - (A) $4,000, for an individual; or
+    - (B) $12,000, for any other person; and
+  - (ii) in the case of fines, must not be more than—
+    - (A) $12,000, for an individual; or
+    - (B) $15,000, for any other person:
+- (b) prescribing different penalties for different infringement offences or classes of infringement offences, defined in any way (including by the seriousness of the offence or whether it is a repeat offence), so that (for example)—
+  - (i) the regulations may prescribe a fixed infringement fee or fine, or different infringement fees or fines, for an infringement offence under [section 32P(6)](#LMS600943) or [32T(3)](#LMS600949):
+  - (ii) a COVID-19 order may specify that an infringement offence specified in a COVID-19 order belongs to a certain class (with corresponding penalties):
+  - (iii) a rule made under [section 32Q](#LMS600944) may specify that an infringement offence for a breach of the rule belongs to a certain class (with corresponding penalties):
+- (c) prescribing the form of infringement notices and reminder notices, and the information to be included in the notices:
+- (d) providing for anything that this Act says may or must be provided for by regulations:
+- (e) providing for anything incidental that is necessary for carrying out, or giving full effect to, this Act.
 
-(2) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+(2) Before recommending that regulations be made under subsection (1)(a) or (b), the Minister must consider, if relevant,—
+
+- (a) the severity and impact of the breaches specified as infringement offences or classes of infringement offences; and
+- (b) the appropriateness of the penalty for any group likely to be affected by the specified offences or specified classes of offences, including equity considerations; and
+- (c) penalties for comparable offences or classes of offences in other legislation (if any).
+
+(3) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 **Example**
 
@@ -1537,13 +1937,13 @@ A prescribed charge or part of a charge that is not paid by the due date is reco
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
 | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 33(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 33: replaced, on 20 November 2021, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
@@ -1551,7 +1951,7 @@ A prescribed charge or part of a charge that is not paid by the due date is reco
 
 #### 33A Regulations relating to cost recovery
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the relevant Minister made after consultation with the Minister (as defined in this Act),—
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister,—
 
 - (a) make regulations prescribing charges for MIQF costs in accordance with the provisions of [subpart 3A](#LMS390412):
 - (b) make regulations for the purposes of [section 32E](#LMS390407):
@@ -1607,10 +2007,66 @@ A prescribed charge or part of a charge that is not paid by the due date is reco
 <details><summary>Amendment history</summary>
 
 - Section 33A: inserted, on 6 August 2020, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
-- Section 33A(1): amended, on 8 December 2020, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/64-covid-19-public-health-response-amendment-act-no-2-2020.md) of the COVID-19 Public Health Response Amendment Act (No 2) 2020 (2020 No 64).
+- Section 33A(1): amended, on 20 November 2021, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 33A(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 33A(6): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 33A(7): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="LMS601064"></a>
+
+#### 33B Incorporation of material by reference in COVID-19 orders
+
+(1) The following standards, requirements, recommended practices, or material that is relevant to the purpose of this Act may be incorporated by reference into any COVID-19 order or other secondary legislation (an **instrument**) made or given under this Act:
+
+- (a) standards, requirements, or recommended practices published by or on behalf of any body or person in New Zealand or in any other country:
+- (b) standards, requirements, or recommended practices of international or national organisations:
+- (c) standards, requirements, or recommended practices of any country or jurisdiction:
+- (d) any other material that, in the opinion of the Minister (or, as appropriate, the Director-General), is too large or impractical to be printed as part of the instrument concerned.
+
+(2) Material may be incorporated in an instrument in whole or in part, and either unmodified or with any additions, omissions, or variations that are specified in the instrument.
+
+(3) Material that is incorporated by reference in an instrument is to be treated for all purposes as forming part of that instrument.
+
+(4) Every reference in an instrument to the current edition of any standard work of reference is, unless the instrument otherwise specifies, to be construed at any particular time as the latest edition of that work available at that time, together with any amendments, additions, and deletions made to or from it up to that time.
+
+(5) If any amendment to material incorporated by reference under this section (other than to any standard work of reference) is made, that amendment does not take effect until the date specified for that purpose by the Director-General by notification in the *Gazette*.
+
+(6) An instrument that incorporates material by reference under this section must state where the material can be accessed in accordance with [section 33C(3)](#LMS601068).
+
+(7) A **standard work of reference** is a work of reference that the Director-General considers is recognised either domestically by the Ministry of Health or internationally, as one to refer to on its subject matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 33B: inserted, on 20 November 2021, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
+
+<a id="LMS601068"></a>
+
+#### 33C Availability and proof of material incorporated by reference
+
+(1) If material (other than a standard work of reference) is incorporated by reference in an instrument under [section 33B](#LMS601064), a copy of the material and any amendment to the material must be—
+
+- (a) certified as a correct copy of the material by the Director-General; and
+- (b) retained by the Director-General.
+
+(2) The production in proceedings of a certified copy of the material is, in the absence of evidence to the contrary, sufficient evidence of the incorporation in the instrument of that material.
+
+(3) The Director-General must—
+
+- (a) make copies of all material incorporated in an instrument by reference available for inspection, free of charge, at the head office of the Ministry of Health and at other places that the Director-General determines are appropriate; and
+- (b) make copies of the material available, free of charge, on an Internet site maintained by or on behalf of the Ministry of Health; and
+- (c) either make copies of the material available for purchase, at reasonable cost, or advise where copies of the material may be obtained.
+
+(4) The Director-General may comply with subsection (3)(b) by providing a hypertext link from an Internet site maintained by or on behalf of the Ministry of Health to a copy of the material that is available, free of charge, on an Internet site maintained by or on behalf of someone else.
+
+(5) The Director-General is not required to comply with subsection (3)(b) or (c) if doing so would infringe copyright in the material or be inconsistent with any other enactment or rule of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 33C: inserted, on 20 November 2021, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
@@ -1621,6 +2077,29 @@ A prescribed charge or part of a charge that is not paid by the due date is reco
 (1) [Section 129](../1956/65-health-act-1956.md#DLM308498) of the Health Act 1956 (which relates to the protection of persons acting under authority of that Act) applies as if that Act included a reference to this Act.
 
 (2) However, this section does not limit any other protections from liability that apply under any other enactment.
+
+<a id="LMS601084"></a>
+
+#### 34A Protection of contact tracing information
+
+(1) Despite anything in the [Privacy Act 2020](31-privacy-act-2020.md#LMS23193), personal information about an identifiable individual that is provided or obtained for the purpose of contact tracing under this Act (such as through QR scans or paper-based forms) may not be collected, used, or disclosed by anyone except for the purpose of contact tracing under this Act or for the purposes of the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839).
+
+(2) Nothing in this section limits the right of an individual to access or disclose information about them under the [Privacy Act 2020](31-privacy-act-2020.md#LMS23193) or any other Act.
+
+(3) A person who intentionally fails to comply with subsection (1) commits an offence.
+
+(4) A person who commits an offence against subsection (3) is liable on conviction to,—
+
+- (a) for an individual,—
+  - (i) imprisonment for a term not exceeding 6 months; or
+  - (ii) a fine not exceeding $12,000:
+- (b) for any other person, a fine not exceeding $15,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 34A: inserted, on 20 November 2021, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
 
 <a id="LMS344218"></a>
 
@@ -1780,11 +2259,55 @@ Nothing in this Act affects any proceedings commenced before the commencement of
 
 (2) The charge is and always has been validly imposed by regulations made under [section 33A](#LMS390448).
 
-(3) Money received by the chief executive of MBIE in payment of the charge is and always has been lawfully collected and applied.
+(3) Money received by the chief executive in payment of the charge is and always has been lawfully collected and applied.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 5: inserted, on 25 May 2021, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/20-covid-19-public-health-response-validation-of-managed-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Validation of Managed Isolation and Quarantine Charges) Amendment Act 2021 (2021 No 20).
+- Schedule 1 clause 5(3): amended, on 20 November 2021, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
+
+<a id="LMS601095"></a>
+
+## Part 2 Provisions relating to COVID-19 Public Health Response Amendment Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 20 November 2021, by [section 27(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
+
+<a id="LMS601093"></a>
+
+#### 6 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [COVID-19 Public Health Response Amendment Act 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md)
+
+**commencement** means the date appointed under [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) for the commencement of new section 26(4)
+
+**new section 26(4)** means section 26(4) as set out in [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: inserted, on 20 November 2021, by [section 27(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+
+</details>
+
+<a id="LMS601094"></a>
+
+#### 7 Penalties for infringement offences committed before commencement
+
+A person who commits an infringement offence under this Act before commencement is liable to—
+
+- (a) an infringement fee of $300; or
+- (b) a fine imposed by a court not exceeding $1,000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: inserted, on 20 November 2021, by [section 27(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
@@ -2058,6 +2581,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response Amendment Act 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) (2021 No 48)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulations 69](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508195), [70](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS507530)
 
