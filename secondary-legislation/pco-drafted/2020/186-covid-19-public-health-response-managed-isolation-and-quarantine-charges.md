@@ -10,9 +10,9 @@ gazetted: "2020-08-10"
 
 # COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/186/en/2021-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/186/en/2021-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2021
+**Version as at:** 20 November 2021
 
 Patsy Reddy, Governor-General
 
@@ -63,7 +63,7 @@ These regulations come into force at 12.01 am on 11 August 2020.
 
 **charges** means the charges prescribed by [regulation 7](#LMS389347)
 
-**chief executive** means the chief executive of the Ministry for Business, Innovation, and Employment
+**chief executive** has the same meaning as in [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act
 
 **child** means a person who, at the time of entering an MIQF, is younger than 18 years of age
 
@@ -98,6 +98,7 @@ These regulations come into force at 12.01 am on 11 August 2020.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **chief executive**: replaced, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Regulation 3(1) **immigration instructions**: inserted, on 1 January 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/324-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2020 (LI 2020/324).
 - Regulation 3(1) **supporting agency**: inserted, on 1 January 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/324-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2020 (LI 2020/324).
 - Regulation 3(2): inserted, on 25 March 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
@@ -351,19 +352,19 @@ In addition to the persons specified in [section 32E(2)(a) to (e)](https://githu
 
 <a id="LMS533387"></a>
 
-#### 10A Relevant Minister may waive charges when exemption from requirement to stay at MIQF is suspended
+#### 10A Minister may waive charges when exemption from requirement to stay at MIQF is suspended
 
 (1) This regulation applies if—
 
 - (a) a class of persons is exempted by or under a COVID-19 order from a requirement to stay at an MIQF; and
 - (b) the exemption is removed by or under a COVID-19 order by any means that has the effect of reinstating the requirement for that class of persons to stay at an MIQF (including, for example, by making the exemption subject to a condition that the class of persons cannot comply with).
 
-(2) The relevant Minister may waive, in whole or in part, the payment of charges payable by that class of persons if that Minister is satisfied that—
+(2) The Minister may waive, in whole or in part, the payment of charges payable by that class of persons if that Minister is satisfied that—
 
 - (a) the removal of the exemption is likely to be temporary; and
 - (b) the waiver is appropriate.
 
-(3) The relevant Minister may impose conditions on the waiver as they consider necessary.
+(3) The Minister may impose conditions on the waiver as they consider necessary.
 
 (4) The waiver must—
 
@@ -373,18 +374,21 @@ In addition to the persons specified in [section 32E(2)(a) to (e)](https://githu
 <details><summary>Amendment history</summary>
 
 - Regulation 10A: inserted, on 10 August 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/203-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 2) 2021 (LI 2021/203).
+- Regulation 10A heading: amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Regulation 10A(2): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Regulation 10A(3): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
 <a id="LMS533395"></a>
 
-#### 10B Relevant Minister may waive charges for persons arriving from Australia
+#### 10B Minister may waive charges for persons arriving from Australia
 
 (1) This regulation applies to any class of persons, excluding transit passengers, who arrive in New Zealand from Australia and are required to stay at an MIQF.
 
-(2) The relevant Minister may waive, in whole or in part, the payment of charges payable by that class of persons if that Minister is satisfied that the waiver is appropriate.
+(2) The Minister may waive, in whole or in part, the payment of charges payable by that class of persons if that Minister is satisfied that the waiver is appropriate.
 
-(3) The relevant Minister may impose conditions on the waiver as they consider necessary.
+(3) The Minister may impose conditions on the waiver as they consider necessary.
 
 (4) The waiver must—
 
@@ -396,6 +400,9 @@ In addition to the persons specified in [section 32E(2)(a) to (e)](https://githu
 <details><summary>Amendment history</summary>
 
 - Regulation 10B: inserted, on 10 August 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/203-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 2) 2021 (LI 2021/203).
+- Regulation 10B heading: amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Regulation 10B(2): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Regulation 10B(3): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
@@ -649,6 +656,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response Amendment Act 2021 (2021 No 48): [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md)
 
 [COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) (SL 2021/350)
 
