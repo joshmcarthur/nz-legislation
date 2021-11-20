@@ -10,9 +10,9 @@ gazetted: "2021-04-28"
 
 # COVID-19 Public Health Response (Vaccinations) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2021-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2021-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2021
+**Version as at:** 20 November 2021
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -379,7 +379,7 @@ An affected person must not carry out certain work unless they are—
 
 (5) In this clause, **chief executive**,—
 
-- (a) in relation to a worker at a managed isolation facility or a managed quarantine facility, means the chief executive of the Ministry of Business, Innovation, and Employment:
+- (a) in relation to a worker at a managed isolation facility or a managed quarantine facility, means the chief executive of the responsible agency:
 - (b) in relation to a worker who is not a service worker and who works at an affected port or on board an affected ship, means the Director of Maritime New Zealand:
 - (c) in relation to a worker who is not a service worker and who works at an affected airport or on board an affected aircraft, means the Director of Civil Aviation:
 - (ca) in relation to a staff member of a corrections prison, means the chief executive of the Department of Corrections:
@@ -397,6 +397,7 @@ An affected person must not carry out certain work unless they are—
 - Clause 9(4): replaced, at 11.59 pm on 14 July 2021, by [clause 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
 - Clause 9(4): amended, at 11.59 pm on 17 October 2021, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
 - Clause 9(5): replaced, at 11.59 pm on 14 July 2021, by [clause 9(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
+- Clause 9(5)(a): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Clause 9(5)(ca): inserted, at 11.59 pm on 25 October 2021, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
 - Clause 9(5)(ca): amended, at 11.59 pm on 6 November 2021, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
 
@@ -1081,6 +1082,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response Amendment Act 2021 (2021 No 48): [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md)
 
 [COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/366-covid-19-public-health-response-vaccinations-amendment-order-no-4-2021.md) (SL 2021/366)
 
