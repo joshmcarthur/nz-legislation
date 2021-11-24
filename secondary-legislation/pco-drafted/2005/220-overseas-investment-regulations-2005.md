@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2021-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 November 2021
 
 Silvia Cartwright, Governor-General
 
@@ -54,8 +54,6 @@ These regulations come into force on 25 August 2005.
 
 **call-in regime** means the regime in [Part 3](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358413) of the Act in relation to call-in transactions to which [subpart 1](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS358449) of that Part applies
 
-**farm land securities** has the meaning given to it by [regulation 4](#DLM341394)
-
 **owner**, in relation to relevant land,—
 
 - (a) means the owner of that land; and
@@ -76,8 +74,6 @@ These regulations come into force on 25 August 2005.
   - (ii) [section 10(1)(b)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358014) of the Act (which sets out the requirement for consent to be obtained to a transaction that will result in an overseas investment in significant business assets); but
 - (b) does not include [section 57B](../../../act/public/1996/88-fisheries-act-1996.md#DLM396300) of the Fisheries Act 1996 (which sets out the requirement for consent to be obtained to a transaction that will result in an overseas investment in fishing quota)
 
-**special land** has the meaning given to it by [regulation 12](#DLM341904)
-
 **specified persons** means persons—
 
 - (a) who are overseas persons only because of their direct or indirect connection with a person listed in [Schedule 3](#DLM341972) or [Schedule 4](#DLM341980) (if any); but
@@ -94,8 +90,10 @@ These regulations come into force on 25 August 2005.
 
 - Regulation 3(1) **call-in regime**: inserted, on 7 June 2021, by [regulation 4](../2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md#LMS495278) of the Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021 (LI 2021/116).
 - Regulation 3(1) **certificate of title**: revoked, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Regulation 3(1) **farm land securities**: revoked, on 24 November 2021, by [regulation 4](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500824) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
 - Regulation 3(1) **Minister**: revoked, on 1 September 2006, by [regulation 4](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404355) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
 - Regulation 3(1) **permitted security arrangement**: inserted, on 22 October 2018, by [regulation 4](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS76978) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
+- Regulation 3(1) **special land**: revoked, on 24 November 2021, by [regulation 4](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572169) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
 - Regulation 3(1) **specified persons** paragraph (a): amended, on 4 July 2016, by [regulation 4](../2016/101-overseas-investment-amendment-regulations-2016.md#DLM6845756) of the Overseas Investment Amendment Regulations 2016 (LI 2016/101).
 - Regulation 3(1) **specified persons** paragraph (b): amended, on 4 July 2016, by [regulation 4](../2016/101-overseas-investment-amendment-regulations-2016.md#DLM6845756) of the Overseas Investment Amendment Regulations 2016 (LI 2016/101).
 - Regulation 3(2): revoked, on 3 September 2009, by [regulation 4](../2009/210-overseas-investment-amendment-regulations-no-2-2009.md#DLM2242421) of the Overseas Investment Amendment Regulations (No 2) 2009 (SR 2009/210).
@@ -265,7 +263,13 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 ## Part 1 Consent
 
-### Procedure for offering farm land or farm land securities for acquisition on open market
+### Procedure for offering farm land or section 12 interests for acquisition on open market
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 24 November 2021, by [regulation 6](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500827) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
 
 <a id="DLM341394"></a>
 
@@ -273,24 +277,46 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 The purpose of [regulations 5 to 10](#DLM341396) is to—
 
-- (a) prescribe, for the purposes of the criterion in [section 16(1)(f)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act, the procedure for offering the farm land or the securities to which the overseas investment relates (**farm land securities**) for acquisition on the open market to persons who are not overseas persons; and
-- (b) ensure that persons who are not overseas persons but who wish to acquire the farm land or farm land securities have reasonable notice that they are available for acquisition.
+- (a) prescribe, for the purposes of the criterion in [section 16(1)(f)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act, the procedure for offering the farm land or section 12 interest for acquisition on the open market to persons who are not overseas persons; and
+- (b) ensure that persons who are not overseas persons but who wish to acquire the farm land or section 12 interest have reasonable notice that it is available for acquisition.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(a): amended, on 24 November 2021, by [regulation 7(1)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500829) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Regulation 4(b): amended, on 24 November 2021, by [regulation 7(2)(a)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500829) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Regulation 4(b): amended, on 24 November 2021, by [regulation 7(2)(b)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500829) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
 
 <a id="DLM341396"></a>
 
-#### 5 Procedure for offering farm land or farm land securities for acquisition on open market
+#### 5 Procedure for offering farm land or section 12 interest for acquisition on open market
 
-For the purposes of [section 16(1)(f)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act, the farm land or farm land securities must be—
+For the purposes of [section 16(1)(f)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act, the farm land or section 12 interest must be—
 
 - (a) offered for acquisition on the open market, to persons who are not overseas persons, in accordance with [regulations 6 to 8](#DLM341397); and
 - (b) available on the open market for the minimum period required by [regulation 9](#DLM341900); and
 - (c) advertised within the period required by [regulation 10](#DLM341901).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 5 heading: amended, on 24 November 2021, by [regulation 8(1)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500830) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Regulation 5: amended, on 24 November 2021, by [regulation 8(2)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500830) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
+
 <a id="DLM341397"></a>
 
-#### 6 Obligation of owner to advertise that farm land or farm land securities available for acquisition
+#### 6 Obligation of owner to advertise that farm land or section 12 interest available for acquisition
 
-The owner must advertise that the farm land or the farm land securities are available for acquisition.
+The owner must advertise that the farm land or section 12 interest is available for acquisition.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6 heading: amended, on 24 November 2021, by [regulation 9(1)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500831) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Regulation 6: amended, on 24 November 2021, by [regulation 9(2)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500831) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
 
 <a id="DLM341398"></a>
 
@@ -300,9 +326,15 @@ The advertisement under [regulation 6](#DLM341397) must—
 
 - (a) contain a general description of the relevant land; and
 - (b) contain a statement that says that—
-  - (i) the farm land or the farm land securities are available for acquisition; and
+  - (i) the farm land or section 12 interest is available for acquisition; and
   - (ii) offers are sought from potential purchasers; and
 - (c) state the contact details of the owner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(b)(i): amended, on 24 November 2021, by [regulation 10](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500832) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
 
 <a id="DLM341399"></a>
 
@@ -310,21 +342,40 @@ The advertisement under [regulation 6](#DLM341397) must—
 
 The advertisement under [regulation 6](#DLM341397) must be published—
 
-- (a) in any medium that is—
-  - (i) in the list set out in [Schedule 1](#DLM341958) (or another medium that is generally used for advertising land for acquisition on the open market); and
-  - (ii) generally available to persons in the district in which the relevant land is located; and
-- (b) in accordance with the minimum requirements set out in [Schedule 1](#DLM341958) for that particular medium (or, if another medium is used, in accordance with the general practice for advertising land for acquisition on the open market in that medium).
+- (a) on the Internet and in at least 1 other medium that is in the table set out in paragraph (b); and
+- (b) in accordance with the minimum requirements set out in the following table for that particular medium:
+
+  | **Medium** | **Minimum requirements** |
+  | --- | --- |
+  | Internet | Must be of usual prominence on an Internet site generally used for advertising acquisition of land on the open market for 30 working days |
+  | Newspaper | Must be of usual prominence in the property section of 1 edition that is generally available to persons in the district in which the relevant land is located |
+  | Real estate sales publication | Must be of usual prominence in 1 edition that is generally available to persons in the district in which the relevant land is located |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: replaced, on 24 November 2021, by [regulation 11](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500837) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
 
 <a id="DLM341900"></a>
 
-#### 9 Farm land or farm land securities must be on open market for minimum period
+#### 9 Farm land or section 12 interest must be on open market for minimum period
 
-(1) The farm land or the farm land securities must be available for acquisition on the open market—
+(1) The farm land or section 12 interest must be available for acquisition on the open market—
 
-- (a) for at least 20 working days after an advertisement is first placed under [regulation 6](#DLM341397); or
+- (a) for at least 30 working days after an advertisement is first placed under [regulation 6](#DLM341397); or
 - (b) for a longer period, if the advertisement under [regulation 6](#DLM341397) has stated or implied that offers will be accepted for that longer period.
 
-(2) However, the owner may accept an offer for the farm land or the farm land securities before the end of the period referred to in subclause (1)(a) or (b) from a person who is not an overseas person.
+(2) However, the owner may accept an offer for the farm land or section 12 interest before the end of the period referred to in subclause (1)(a) or (b) from a person who is not an overseas person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9 heading: amended, on 24 November 2021, by [regulation 12(1)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500838) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Regulation 9(1): amended, on 24 November 2021, by [regulation 12(2)(a)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500838) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Regulation 9(1)(a): amended, on 24 November 2021, by [regulation 12(2)(b)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500838) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Regulation 9(2): amended, on 24 November 2021, by [regulation 12(3)](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500838) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
 
 <a id="DLM341901"></a>
 
@@ -333,7 +384,13 @@ The advertisement under [regulation 6](#DLM341397) must be published—
 The advertisement under [regulation 6](#DLM341397) must be published within the period of 12 months that precedes the earlier of the following dates:
 
 - (a) the date on which an application for consent to the relevant overseas investment transaction is made; or
-- (b) the date on which the relevant overseas investment transaction that requires consent (or will require consent before it is given effect) is given effect to.
+- (b) the date on which the relevant overseas investment transaction that requires consent (or will require consent before it is given effect) is entered into.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(b): amended, on 24 November 2021, by [regulation 13](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500839) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
 
 <a id="DLM341902"></a>
 
@@ -341,252 +398,449 @@ The advertisement under [regulation 6](#DLM341397) must be published within the 
 
 To avoid doubt, [regulations 5 to 10](#DLM341396) do not require any person to—
 
-- (a) unconditionally offer the farm land or the farm land securities under any transaction; or
-- (b) enter into any transaction for the farm land or the farm land securities.
-
-### Procedure for offering foreshore, seabed, riverbed, or lakebed to the Crown
-
-<a id="DLM341904"></a>
-
-#### 12 Procedure for offering foreshore, seabed, riverbed, or lakebed to the Crown
-
-For the purposes of [section 17(2)(f)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358028) of the Act, the foreshore, seabed, riverbed, or lakebed (**special land**) must be offered to the Crown (acting by and through the relevant Ministers) for acquisition in accordance with [regulations 13 to 27](#DLM341906).
+- (a) unconditionally offer the farm land or section 12 interest under any transaction; or
+- (b) enter into any transaction for the farm land or section 12 interest.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12: amended, on 1 September 2006, by [regulation 5](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404356) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
+- Regulation 11(a): amended, on 24 November 2021, by [regulation 14](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500840) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+- Regulation 11(b): amended, on 24 November 2021, by [regulation 14](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500840) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
+
+### Fresh or seawater areas (including regulations for purposes of Schedule 5 of Act)
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 24 November 2021, by [regulation 5](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572195) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
+
+<a id="DLM341904"></a>
+
+#### 12 Interpretation: clauses referred to are clauses of Schedule 5 of Act
+
+In [regulations 13 to 25](#DLM341906), a reference to a numbered clause is a reference to the clause with that number in [Schedule 5](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623503) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12: replaced, on 24 November 2021, by [regulation 5](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572195) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
 
 </details>
 
 <a id="DLM341906"></a>
 
-#### 13 Obligation of owner to give notice to relevant Ministers and regulator
+#### 13 Information that must be contained in application for consent related to Schedule 5 of Act
 
-The owner must give written notice to the relevant Ministers and the regulator if—
+**Application that must contain information**
 
-- (a) the owner intends to give effect to an overseas investment transaction in respect of any relevant land; and
-- (b) the relevant land is or includes special land.
+(1) This regulation applies to an application for an overseas person or their associate to obtain consent for an overseas investment in sensitive land (*see* [section 12(1)(a)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358017) and [Schedule 1](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358552) of the Act) only if the consent, if obtained by the overseas person or their associate, will result in the application of [Schedule 5](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623503) of the Act (in accordance with [section 25D](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623448) of the Act), because—
+
+- (a) the section 12 interest (as defined in [section 12(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358017) of the Act) to be acquired is or includes a fresh or seawater interest (as defined in [clause 2](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623476)); and
+- (b) the criteria that are to be satisfied as part of the application for consent include the benefit to New Zealand test (as defined in [section 6(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM356891), and set out in [section 16A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592), of the Act).
+
+**Information that application must contain**
+
+(2) The application must, under [section 23(1)(c)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358035) of the Act, contain all of the following information that is available to, or can with reasonable efforts be obtained by, the overseas person or their associate:
+
+- (a) the legal description, record(s) of title, size, location, and transaction history of the parcel of the relevant land any part of which is a fresh or seawater area (as defined in [clause 2](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623476)):
+- (b) the type of, a description of, and any available plans or aerial photographs of—
+  - (i) each fresh or seawater area contained in that parcel of land; and
+  - (ii) that parcel of land:
+- (c) details of any existing structures on that parcel of land and any third party interests in those structures or in that parcel of land:
+- (d) any known pests that exist on that parcel of land and that are specified in a relevant regional pest management plan in force under the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622):
+- (e) details of any Treaty of Waitangi claim, whether a historical Treaty claim (as defined in [section 2](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md#DLM435375) of the Treaty of Waitangi Act 1975) or other claim, made about all or any of that parcel of land:
+- (f) whether that parcel of land contains an area or areas that are all or any of the following:
+  - (i) land held for conservation purposes under the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609):
+  - (ii) land subject to a heritage order, or a requirement for a heritage order, as defined in the [Heritage New Zealand Pouhere Taonga Act 2014](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
+  - (iii) a historic place, or a wāhi tapu area, under the [Heritage New Zealand Pouhere Taonga Act 2014](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
+  - (iv) coastal and marine area subject to customary marine title under the [Marine and Coastal Area (Takutai Moana) Act 2011](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102):
+  - (v) a historic reserve, or a scenic reserve, nature reserve, or scientific reserve, under any of [sections 18 to 21](../../../act/public/1977/66-reserves-act-1977.md#DLM444607) of the Reserves Act 1977:
+- (g) whether that parcel of land contains an area or areas that is or are contaminated land (as defined in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991):
+- (h) whether that parcel of land contains an area or areas that is or are, or is or are likely to be, subject to 1 or more natural hazards (as defined in [section 71(3)](../../../act/public/2004/72-building-act-2004.md#DLM306818) of the Building Act 2004).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 13 heading: amended, on 1 September 2006, by [regulation 6](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404357) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
-- Regulation 13: amended, on 1 September 2006, by [regulation 6](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404357) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
+- Regulation 13: replaced, on 24 November 2021, by [regulation 5](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572195) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
 
 </details>
 
 <a id="DLM341908"></a>
 
-#### 14 Content of notice
+#### 14 Registration of water areas acquisition notice
 
-A notice under [regulation 13](#DLM341906) must—
+**Who must lodge notice for registration and when**
 
-- (a) state that the relevant land is or includes special land; and
-- (b) contain a legal description of the relevant land, including a copy of its record of title (if it has one); and
-- (c) provide the postal address of the relevant land or, if the relevant land does not have a postal address, a narrative or diagrammatic description of the relevant land that contains sufficient information for a person who was not previously familiar with the land to locate and inspect—
-  - (i) the relevant land:
-  - (ii) the special land; and
-- (d) state the proposed consideration for the relevant overseas investment transaction; and
-- (e) state all the other terms and conditions of the relevant overseas investment transaction; and
-- (f) if possible, identify the area of the relevant land that is special land; and
-- (g) state—
-  - (i) whether the special land needs to be surveyed before its market value can be determined and before it can be acquired by the Crown; or
-  - (ii) whether the special land has previously been surveyed; and
-- (h) if paragraph (g)(ii) applies, be accompanied by a copy of the plan of survey of the special land (if a copy of the plan is available); and
-- (i) state the owner’s intention to offer to the Crown the right to acquire the special land; and
-- (j) state the contact details of the owner.
+(1) Lodging a water areas acquisition notice for registration with the Registrar must be done, for the purposes of [clause 12(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623488),—
+
+- (a) by the overseas person or their associate who is acquiring the estate or interest in land (also known as the section 12 interest) under the consent; and
+- (b) immediately on the owner receiving title to an estate or interest in the land part of which is a fresh or seawater area; and
+- (c) so that the water areas acquisition notice is lodged before, and has priority under [section 35](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731151) of the Land Transfer Act 2017 over, any other instrument that relates to an estate or interest—
+  - (i) in all or any of that land (for example, a mortgage or charge against all or any of that land); and
+  - (ii) that is granted by the owner to any other person (for example, a mortgagee).
+
+**Information that lodged notice must contain**
+
+(2) A water areas acquisition notice lodged for registration with the Registrar must contain the following information:
+
+- (a) that the type of instrument is a water areas acquisition notice; and
+- (b) that it is lodged under [clause 12(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623488); and
+- (c) the land registration district for the land; and
+- (d) the record of title for the land affected by the instrument (which, in the circumstances set out in [clause 18](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623497), will be the adjacent title); and
+- (e) the full name of the owner; and
+- (f) a reference to the Crown’s right to acquire the fresh or seawater interest under [Schedule 5](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623503) of the Act (*see* [clause 1(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623456)); and
+- (g) that the acquisition notice is, under [clause 1(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623456), binding on any owner of the land; and
+- (h) a reference to [Part 1](#LMS619218) (prescribed terms: vesting of fresh or seawater area) or, as applicable, [Part 2](#LMS619219) (prescribed terms: granting of water areas covenant) of Schedule 1 of these regulations.
+
+**Notifying regulator in writing of registration and providing specified information**
+
+(3) As soon as practicable after the lodging of the notice for registration, and the registration of the notice, the owner must—
+
+- (a) notify the regulator in writing of the registration of the notice; and
+- (b) provide the regulator with any information specified in [regulation 13(2)](#DLM341906) not earlier provided under regulation 13(2).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14(b): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Regulation 14: replaced, on 24 November 2021, by [regulation 5](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572195) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
 
 </details>
 
 <a id="DLM341909"></a>
 
-#### 15 The Crown may waive right to acquire special land
+#### 15 Provision to the Crown of water areas acquisition notice that cannot be registered
 
-(1) The relevant Ministers may give written notice to the owner at any time that the Crown waives its right to acquire the special land.
+**When notice must be provided, by whom, and how**
 
-(2) If a notice under subclause (1) is given, the factor set out in [section 17(2)(f)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358028) of the Act must be taken to have been complied with in respect of the relevant overseas investment.
+(1) If [clause 19(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623498) applies, the owner of the fresh or seawater interest must provide to the Crown a water areas acquisition notice for the purposes of clause 19(2) by notifying the regulator in writing of the notice.
 
-(3) To avoid doubt, a notice under subclause (1) may be given—
+**Information that provided notice must contain**
 
-- (a) at the outset, after the notice under [regulation 13](#DLM341906) has been given; or
-- (b) at any other time until an agreement (if any at all) is entered into between the Crown and the owner for the acquisition by the Crown of the special land.
+(2) A water areas acquisition notice provided to the Crown must contain the following information:
+
+- (a) the full name of the owner; and
+- (b) a reference to the Crown’s right to acquire the fresh or seawater interest under [Schedule 5](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623503) of the Act (*see* [clause 1(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623456)); and
+- (c) that the acquisition notice is, under [clause 1(2)(d)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623456), binding on any owner (as defined in [section 5(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731040) of the Land Transfer Act 2017) of the fresh or seawater interest that has notice of the Crown’s right to acquire the fresh or seawater interest; and
+- (d) a reference to [Part 2](#LMS619219) (prescribed terms: granting of water areas covenant) of Schedule 1 of these regulations.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 15(1): amended, on 1 September 2006, by [regulation 7](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404358) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
+- Regulation 15: replaced, on 24 November 2021, by [regulation 5](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572195) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
 
 </details>
 
 <a id="DLM341911"></a>
 
-#### 16 Procedure if the Crown does not waive right to acquire special land at outset
+#### 16 Term prescribed for expiry of water areas acquisition notice
 
-(1) This regulation applies if, after the notice under [regulation 13](#DLM341906) is given, the relevant Ministers decide not to give the notice under [regulation 15](#DLM341909) that the Crown waives its right to acquire the special land.
+(1) A water areas acquisition notice expires, for the purposes of [clause 14(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623490), at the end of 10 years starting on the date of registration of the notice.
 
-(2) The relevant Ministers may give written notice to the owner that the Crown wishes to have the market value of the special land determined by a public valuer if—
-
-- (a) the notice under [regulation 13](#DLM341906) states that the special land has previously been surveyed and a copy of the plan of survey is available; or
-- (b) subclause (3) applies and the special land has been surveyed in accordance with that subclause.
-
-(3) If the notice under [regulation 13](#DLM341906) states that the special land needs to be surveyed, the relevant Ministers must arrange for a survey of the special land to be carried out to the standard appropriate for determining—
-
-- (a) the market value of the special land; and
-- (b) whether the Crown would want to acquire that land.
-
-(4) The Crown must meet—
-
-- (a) the costs of the survey of the special land referred to in subclause (3) and of any subsequent surveys of the special land that may be required for the purpose set out in that subclause; and
-- (b) any other incidental costs or expenses relating to those surveys.
+(2) However, in the circumstances described in [clause 19(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623498), a water areas acquisition notice expires, for the purposes of [clause 14(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623490), at the end of 10 years starting on the date of provision, under clause 19(2), of the water areas acquisition notice.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 16(1): amended, on 1 September 2006, by [regulation 8(1)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404359) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
-- Regulation 16(2): amended, on 1 September 2006, by [regulation 8(2)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404359) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
-- Regulation 16(3): amended, on 1 September 2006, by [regulation 8(3)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404359) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
+- Regulation 16: replaced, on 24 November 2021, by [regulation 5](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572195) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
 
 </details>
 
 <a id="DLM341915"></a>
 
-#### 17 Valuation of special land
+#### 17 Variation of water areas acquisition notice
 
-(1) If a notice under [regulation 16(2)](#DLM341911) is given, the relevant Ministers and the owner must, within 20 working days after the date of the notice, appoint a public valuer to determine the market value of the special land.
+**Who must lodge variation instrument for registration and when**
 
-(2) If the relevant Ministers and the owner cannot agree on the public valuer to be appointed under subclause (1), then each party must, within 30 working days after the date of the notice given under [regulation 16(2)](#DLM341911), appoint a public valuer to determine jointly the market value of the special land.
+(1) Lodging an instrument varying the water areas acquisition notice for registration with the Registrar must be done, for the purposes of [clause 13(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623489),—
 
-(3) The public valuer or valuers, as the case may be, must determine the market value of the special land within 20 working days of being appointed or, if the public valuers were appointed on different dates, within 20 working days of the second public valuer being appointed.
+- (a) by the owner who acquired the estate or interest in land (also known as the section 12 interest) under the consent; and
+- (b) as soon as is reasonably practicable after the agreement or extension in [clause 13(1)(a), (b), or (c)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623489).
 
-(4) If 2 public valuers have been appointed and they cannot agree on the market value of the special land within the time specified in subclause (3), they must appoint another public valuer to determine that value.
+**Information that lodged variation instrument must contain**
 
-(5) If the valuers cannot agree on the public valuer to be appointed under subclause (4), then either the relevant Ministers or the owner may request the President of the New Zealand Institute of Valuers to appoint a public valuer to determine the market value of the special land.
+(2) A variation instrument lodged for registration with the Registrar must contain the following information:
+
+- (a) that the type of instrument is an instrument varying the water areas acquisition notice; and
+- (b) that it is lodged under [clause 13](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623489); and
+- (c) the land registration district for the land; and
+- (d) the record of title for the land affected by the instrument (which, in the circumstances set out in [clause 18](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623497), will be the adjacent title); and
+- (e) the unique identifier of the water areas acquisition notice affected by the instrument; and
+- (f) the full name of the owner; and
+- (g) any agreed amendments, additions, and deletions to the terms of the acquisition under [clause 6(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623481); and
+- (h) any agreed different amount or procedure for determining an amount of compensation under [clause 9(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623484); and
+- (i) any agreed extension of the term of a water areas acquisition notice under [clause 14(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623490).
+
+**Certifications required with lodged variation instrument**
+
+(3) A variation instrument may be lodged for registration with the Registrar only if a certifier with authority to act for the owner certifies as to the following matters:
+
+- (a) that the certifier has authority to act for the party and the party has the legal capacity to give the authority; and
+- (b) that the certifier has taken reasonable steps to confirm the identity of the party; and
+- (c) if statutory requirements have been specified by the Registrar for instruments of a particular type, that the instrument complies with those requirements; and
+- (d) the certification about evidence in relation to the certified matters in paragraphs (a) to (c); and
+- (e) that, if [clause 13(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623489) applies, the registered mortgagee has consented to registration of the instrument, and the certifier holds the consent.
+
+(4) In this regulation, **certification about evidence** means that the certifier has evidence relating to the certified matters—
+
+- (a) that shows the truth of those certifications; and
+- (b) that is relied on in support of those certified matters; and
+- (c) that the certifier will retain for the retention period under [section 30(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Land Transfer Act 2017 (*see also* [regulation 7(6)](../2018/193-land-transfer-regulations-2018.md#LMS48727) of the Land Transfer Regulations 2018).
+
+**Notifying regulator in writing of registration**
+
+(5) As soon as practicable after the lodging of the variation instrument for registration, and the registration of the variation instrument, the owner must notify the regulator in writing of the registration of the variation instrument.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17(1): amended, on 1 September 2006, by [regulation 9(1)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404360) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
-- Regulation 17(2): amended, on 1 September 2006, by [regulation 9(2)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404360) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
-- Regulation 17(5): amended, on 1 September 2006, by [regulation 9(3)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404360) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
+- Regulation 17: replaced, on 24 November 2021, by [regulation 5](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572195) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
 
 </details>
 
 <a id="DLM341919"></a>
 
-#### 18 Costs of valuation
+#### 18 Cancellation of water areas acquisition notice
 
-The costs of a public valuer appointed under [regulation 17](#DLM341915) must be met as follows:
+**When regulation applies**
 
-- (a) if the public valuer is appointed jointly by the relevant Ministers and the owner, the costs must be met equally by the Crown and the owner:
-- (b) if the public valuer is appointed by the relevant Ministers or the owner, the costs must be met by the Crown or the owner, as the case may be:
-- (c) if the public valuer is appointed under [regulation 17(4) or (5)](#DLM341915), the costs must be met as determined by that public valuer.
+(1) This regulation applies if a water areas acquisition notice for a fresh or seawater area—
+
+- (a) may be cancelled under [clause 15(1)(a)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623491), because the owner of the fresh or seawater interest receives from the Crown a notice, given under [clause 4](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623479)or [5](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623480), that the Crown has decided not to acquire the fresh or seawater area; or
+- (b) may be cancelled under [clause 15(1)(b)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623491), and the owner of the fresh or seawater interest receives from the Crown a notice that the water areas acquisition notice has expired under [clause 14](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623490); or
+- (c) may be cancelled under [clause 15(1)(c)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623491), and the owner of the land against which the water areas acquisition notice is registered receives from the Crown a notice that a record of title for that land does not contain any fresh or seawater areas.
+
+**Who must lodge instrument cancelling notice, when, and how**
+
+(2) Lodging an instrument cancelling a water areas acquisition notice with the Registrar must be done, for the purposes of [clause 15(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623491),—
+
+- (a) by an owner who receives a notice mentioned in subclause (1)(a), (b), or (c) of this regulation; and
+- (b) as soon as is reasonably practicable after the owner receives the notice mentioned in subclause (1)(a), (b), or (c) of this regulation.
+
+(3) However, lodging an instrument cancelling a water areas acquisition notice with the Registrar must be done, for the purposes of [clause 15(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623491), by the Crown, if the Crown is satisfied that—
+
+- (a) an owner has received a notice mentioned in subclause (1)(a), (b), or (c) of this regulation, but has not complied, and is unlikely to comply, with subclause (2) of this regulation; and
+- (b) it is in the public interest for the Crown to lodge an instrument cancelling the notice.
+
+(4) The instrument must meet all requirements (for example, all applicable certification requirements) in the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002) or [Land Transfer Regulations 2018](../2018/193-land-transfer-regulations-2018.md#LMS48705) for, and for lodging or registering, a discharge instrument.
+
+**Regulation does not affect Registrar’s duty to cancel notice on acquisition**
+
+(5) This regulation does not affect [clause 7(5)(b)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623482).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 18(a): amended, on 1 September 2006, by [regulation 10](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404361) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
-- Regulation 18(b): amended, on 1 September 2006, by [regulation 10](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404361) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
+- Regulation 18: replaced, on 24 November 2021, by [regulation 5](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572195) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
 
 </details>
 
 <a id="DLM341921"></a>
 
-#### 19 Appointment of valuer is not an arbitration
+#### 19 Prescribed terms of acquisition
 
-(1) The appointment of a public valuer under [regulation 17(4) or (5)](#DLM341915) is not to be regarded as a submission to arbitration or an arbitration agreement.
+**Vesting of fresh or seawater area**
 
-(2) A public valuer appointed under [regulation 17(4) or (5)](#DLM341915) is not to be regarded as an arbitrator, and the [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md#DLM403276) does not apply in respect of the determination of the market value of the special land by that public valuer.
+(1) The prescribed terms, for the purposes of [clauses 6](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623481) and [22(1)(c)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623501), of an acquisition under [clause 7](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623482) are set out in [Part 1](#LMS619218) of Schedule 1.
 
-<a id="DLM341922"></a>
+**Granting of water areas covenant**
 
-#### 20 Valuer may determine market value of special land with reference to market value of relevant land
-
-If only part of the relevant land is special land and that part is of a size, shape, or nature for which there is no general demand or market, the public valuer or public valuers, as the case may be, may—
-
-- (a) determine the market value of the whole of the relevant land; and
-- (b) use that value as a basis for determining the market value of the special land.
-
-<a id="DLM341923"></a>
-
-#### 21 Valuer must give notice to parties on determining market value of special land
-
-As soon as practicable after determining the market value of the special land, the public valuer or public valuers, as the case may be, must give written notice of that market value to the relevant Ministers and the owner.
+(2) The prescribed terms, for the purposes of [clauses 6](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623481) and [22(1)(c)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623501), of an acquisition under [clause 20](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623499) are set out in [Part 2](#LMS619219) of Schedule 1.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 21: amended, on 1 September 2006, by [regulation 11](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404362) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
+- Regulation 19: replaced, on 24 November 2021, by [regulation 5](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572195) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
+
+<a id="DLM341922"></a>
+
+#### 20 Water areas covenant
+
+**Prescribed terms and form**
+
+(1) The prescribed terms and form of a water areas covenant (*see* [clause 22(1)(h)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623501)) are set out in [Part 3](#LMS619222) of Schedule 1.
+
+**Registration**
+
+(2) Registration of a water areas covenant against the adjacent title, under [clause 20(4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623499), is done by the covenant being lodged, by the owner or the Crown, with the Registrar for registration.
+
+**Cancellation of registration**
+
+(3) An instrument cancelling a water areas covenant granted to the Crown may be lodged, by the owner who granted the water areas covenant, with the Registrar for registration if—
+
+- (a) that owner and the Crown have agreed in writing that the covenant is to be cancelled; and
+- (b) the cancellation of the covenant is not inconsistent with that written agreement.
+
+(4) The instrument must meet all requirements (for example, all applicable certification requirements) in the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002) or [Land Transfer Regulations 2018](../2018/193-land-transfer-regulations-2018.md#LMS48705) for, and for lodging or registering, a discharge instrument.
+
+**Notifying regulator in writing of registration**
+
+(5) As soon as practicable after the lodging of the covenant, or the instrument cancelling a water areas covenant, for registration, and the registration of the covenant or instrument, the owner must notify the regulator in writing of the registration of the covenant or instrument.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20: replaced, on 24 November 2021, by [regulation 5](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572195) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
+
+<a id="DLM341923"></a>
+
+#### 21 Last date for giving notice of decision not to acquire under clause 4
+
+(1) This regulation prescribes, for [clause 4(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623479), the date that the notice must be given no later than.
+
+(2) The date prescribed is the last day of the 12 months starting on the date of registration of the water areas acquisition notice.
+
+(3) However, in the circumstances described in [clause 19(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623498), the date prescribed is instead the last day of the 12 months starting on the date of provision, under clause 19(2), of the water areas acquisition notice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21: replaced, on 24 November 2021, by [regulation 5](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572195) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
 
 </details>
 
 <a id="DLM341925"></a>
 
-#### 22 Relevant Ministers and owner must negotiate in good faith
+#### 22 Manner of acquisition: survey requirements
 
-(1) As soon as practicable after receiving notice of the market value of the special land under [regulation 21](#DLM341923), the relevant Ministers and the owner must negotiate in good faith to attempt to conclude an agreement in principle to the terms and conditions of the acquisition by the Crown of the special land.
+For the purposes of [clause 7(2)(a)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623482),—
 
-(2) Despite subclause (1), the agreement in principle must provide that the consideration for the acquisition by the Crown of the special land must be equal to, or less than, the market value of that land specified in the notice under [regulation 21](#DLM341923).
-
-(3) If the relevant Ministers consider that the market value of the special land is negligible, the relevant Ministers may negotiate the agreement in principle to provide that, subject to consent being given to the relevant overseas investment transaction, the Crown is to acquire the special land for no consideration.
-
-(4) If the relevant Ministers and the owner conclude the agreement in principle, the owner must offer to the Crown the right to acquire the special land for the consideration and on the terms and conditions stated in that agreement.
-
-(5) The offer under subclause (4)—
-
-- (a) must be made in writing; and
-- (b) must be given to the relevant Ministers.
+- (a) a survey of the fresh or seawater area must be done, by or on behalf of the Crown, and in accordance with [Part 5](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142497) (conduct of cadastral surveys) of the Cadastral Survey Act 2002; and
+- (b) the Crown must meet the costs of, and any other incidental costs or expenses relating to, the survey of that area.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 22 heading: amended, on 1 September 2006, by [regulation 12(1)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404363) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
-- Regulation 22(1): amended, on 1 September 2006, by [regulation 12(1)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404363) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
-- Regulation 22(3): substituted, on 1 September 2006, by [regulation 12(2)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404363) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
-- Regulation 22(4): amended, on 1 September 2006, by [regulation 12(1)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404363) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
-- Regulation 22(5)(b): amended, on 1 September 2006, by [regulation 12(1)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404363) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
+- Regulation 22: replaced, on 24 November 2021, by [regulation 5](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572195) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
 
 </details>
 
 <a id="DLM341928"></a>
 
-#### 23 Effect of offering special land to the Crown
+#### 23 Process for claiming and determining compensation
 
-If the owner makes the offer under [regulation 22](#DLM341925), the factor set out in [section 17(2)(f)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358028) of the Act must be taken to have been complied with in respect of the relevant overseas investment.
+**Notice of entitlement**
 
-<a id="DLM341929"></a>
+(1) If a water areas acquisition notice is registered, or provided, under [clause 12](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623488) or [19(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623498), for a fresh or seawater interest, the Crown must take all reasonably practicable steps to give notice in writing to the following potential claimants of their entitlement to claim compensation under [clause 9](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623484) or [10](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623485):
 
-#### 24 Relevant Ministers must decide on whether to accept offer to acquire special land
+- (a) the owner of the fresh or seawater interest:
+- (b) any other registered owner of an estate or interest in land that is extinguished because of the operation of [clause 8](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623483) in respect of the fresh or seawater interest.
 
-(1) The relevant Ministers must decide whether to take either of the actions specified in subclause (2) within 30 working days after the date on which the offer under [regulation 22](#DLM341925) is made.
+(2) A notice given under subclause (1) to a potential claimant must refer to—
 
-(2) The actions are—
+- (a) any record of title for the relevant land any part of which is a fresh or seawater area; and
+- (b) their estate or interest that is, or may be, affected by the acquisition of the fresh or seawater interest (*see* the exceptions, specified in [clause 8](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623483), to vesting in the Crown); and
+- (c) their entitlement to claim compensation under [clause 9](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623484) or [10](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623485).
 
-- (a) to accept the offer for the consideration, and on the terms and conditions, stated or referred to in the offer; or
-- (b) to waive the Crown’s right to acquire the special land in accordance with [regulation 15](#DLM341909).
+**Period within which potential claimant may claim compensation**
+
+(3) To claim compensation under [clause 9(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623484) or [10(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623485), a potential claimant must give notice in writing to the Crown, within 2 years starting on the day after the date on which the potential claimant was given notice under subclause (1) of their entitlement to claim.
+
+(4) After the 2-year period in subclause (3), the potential claimant can no longer claim compensation under [clause 9(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623484) or [10(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623485).
+
+**Determining compensation**
+
+(5) Compensation claimed under this regulation must be determined—
+
+- (a) by or on behalf of the Minister for Land Information; and
+- (b) for the fresh or seawater interest, at 5% of the average rateable value of land in the vicinity of the fresh or seawater area; and
+- (c) for an estate or interest in land to which subclause (1)(b) applies, based on the value of the loss caused by its extinguishment (in whole or in part).
+
+(6) In this regulation,—
+
+**land in the vicinity**, of a fresh or seawater area (the **area**), means at least 5 rating units that are—
+
+- (a) in the local authority district that contains the area; and
+- (b) adjoining, or in close proximity to (because they are within 15 kilometres from), the area; and
+- (c) if the area is the bed of a lake, or the bed of a river,—
+  - (i) land with the category P (for pastoral) in Appendix F of the Rating Valuations Rules 2008; or
+  - (ii) to the extent that, in a particular case, there is not enough land that complies with paragraph (b) and that is land with the category specified in subparagraph (i) of this paragraph, land with the category O (for other) in Appendix F of the Rating Valuations Rules 2008; and
+- (d) if the area is marine and coastal area, land with the category O (for other) in Appendix F of the Rating Valuations Rules 2008
+
+**rating unit** has the same meaning as in the Rating Valuations Rules 2008 (*see* rules 1 and 2.4)
+
+**Rating Valuations Rules 2008** means the Rating Valuations Rules 2008 (version date 1 October 2010) as—
+
+- (a) made under the [Rating Valuations Act 1998](../../../act/public/1998/69-rating-valuations-act-1998.md#DLM427296); and
+- (b) in force at the start of 24 November 2021; and
+- (c) at that time, available via the following URL: http://www.linz.govt.nz/valuation/rules-and-regulations
+
+**rateable value**, of land, means the rateable value of the land under the [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM131393).
+
+**Notice of determination**
+
+(7) The Crown must give prompt notice in writing to a potential claimant of compensation claimed by the potential claimant, and determined—
+
+- (a) under this regulation; or
+- (b) by agreement under [clause 9(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623484) or [10(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623485).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 24 heading: amended, on 1 September 2006, by [regulation 13](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404364) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
-- Regulation 24(1): amended, on 1 September 2006, by [regulation 13](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404364) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
+- Regulation 23: replaced, on 24 November 2021, by [regulation 5](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572195) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
+
+<a id="DLM341929"></a>
+
+#### 24 Last date for giving notice of decision not to acquire under clause 5
+
+(1) This regulation prescribes, for [clause 5(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623480), the date that the notice must be given no later than.
+
+(2) If [clause 5(1)(a) or (b)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623480) applies, the date prescribed is the 30th working day after the date on which the amount of compensation to be paid under [clause 9](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623484) to the owner of a fresh or seawater interest was notified to that owner by a compensation notice given under [regulation 23(7)](#DLM341928).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24: replaced, on 24 November 2021, by [regulation 5](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572195) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
 
 </details>
 
 <a id="DLM341931"></a>
 
-#### 25 Agreement for acquisition of special land by the Crown must be conditional on overseas investment receiving consent and being given effect to
+#### 25 Mediation of dispute about compensation for acquisition
 
-An agreement between the Crown and the owner for the acquisition by the Crown of the special land must be conditional on—
+**Dispute**
 
-- (a) consent being granted to the relevant overseas investment; and
-- (b) the overseas investment transaction being given effect to.
+(1) This regulation applies to an unresolved dispute, between the Crown and all or any of the following other parties, about the amount of compensation to be paid by the Crown under [clause 9](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623484) or [10](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623485) (or both):
+
+- (a) an owner of a fresh or seawater interest:
+- (b) any other registered owner of an estate or interest in land that is, or is to be but has not yet been, extinguished because of the operation of [clause 8](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623483).
+
+**Owner-initiated mediation**
+
+(2) The owner or owners may, by notice in writing given to the Crown within 20 working days after the date prescribed by [regulation 24(2)](#DLM341929), initate, and require the Crown to participate in, mediation of the dispute with the owner, or with each owner (separately, or with all or any other owners), giving notice under this subclause.
+
+**Crown-initated mediation**
+
+(3) The Crown may, by notice in writing given to the owner or owners within 20 working days after the date prescribed by [regulation 24(2)](#DLM341929), initiate, and enable (but not require) the owner or owners to participate in, mediation of the dispute with the owner or owners given the notice under this subclause.
+
+**Initiation even if compensation determined and paid**
+
+(4) Initiation of mediation under subclause (2) or (3)—
+
+- (a) can occur even if all or any of the following apply:
+  - (i) compensation has already been determined, or determined and paid:
+  - (ii) the owner or owners concerned has or have already agreed under [clause 9(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623484) or [10(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623485) another procedure for determining the amount of compensation; but
+- (b) cannot occur if the owner or owners concerned has or have already agreed under [clause 9(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623484) or [10(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623485) the amount of compensation.
+
+**Process after initiation**
+
+(5) If mediation is initiated, the Crown must arrange at least 2 potential mediators, and give notice in writing of them to all other parties, who must decide whether to proceed, and with what mediator, and give notice in writing of those decisions to the Crown.
+
+**Costs of mediation**
+
+(6) Actual and reasonable costs of mediation initiated, and carried out, under this regulation must be shared equally between all the parties participating in that mediation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25: replaced, on 24 November 2021, by [regulation 5](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572195) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
 
 <a id="DLM341932"></a>
 
 #### 26 What happens if there is material change to terms and conditions of overseas investment transaction
 
-(1) This regulation applies if there is a material change to the terms and conditions of the relevant overseas investment transaction after—
+<details><summary>Amendment history</summary>
 
-- (a) the notice under [regulation 13](#DLM341906) is given; or
-- (b) the offer under [regulation 22](#DLM341925) is made.
+- Regulation 26: revoked, on 24 November 2021, by [regulation 5](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572195) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
 
-(2) If this regulation applies, the provisions of [regulations 12 to 25](#DLM341904) and of this regulation apply (with all necessary modifications) in respect of the special land as if those provisions had not yet been applied or had not been complied with.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM341933"></a>
 
@@ -710,21 +964,19 @@ The other factors that are referred to in [section 17(2)(g)](../../../act/public
 
 (8) Paragraph (b) of the definition of existing in subclause (5) does not apply where a standing consent under [clause 3](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111258) of Schedule 4 of the Act is being relied on for the overseas investment.
 
-**Special land**
+(9) *\[Revoked\]*
 
-(9) The requirement set out in subclause (10) applies for the purposes of [section 16A(4)(f)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act if—
+(10) *\[Revoked\]*
 
-- (a) the relevant land is or includes special land (as defined in [section 16A(9)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act); and
-- (b) the overseas investment falls within [section 12(a)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358017) of the Act; and
-- (c) the interest in land described in [section 12(a)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358017) of the Act is a freehold estate.
-
-(10) The special land must be offered to the Crown in accordance with [regulations 13 to 26](#DLM341906).
-
-(11) In applying [regulations 13 to 26](#DLM341906) for the purposes of subclause (10), in [regulations 15(2)](#DLM341909) and [23](#DLM341928), the reference to the factor set out in [section 17(2)(f)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358028) of the Act must be read as a reference to the requirement set out in subclause (10).
+(11) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 29: inserted, on 22 October 2018, by [regulation 6](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77006) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
+- Regulation 29(9) heading: revoked, on 24 November 2021, by [regulation 6](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572196) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+- Regulation 29(9): revoked, on 24 November 2021, by [regulation 6](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572196) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+- Regulation 29(10): revoked, on 24 November 2021, by [regulation 6](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572196) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+- Regulation 29(11): revoked, on 24 November 2021, by [regulation 6](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572196) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
 
 </details>
 
@@ -2562,6 +2814,58 @@ A’s consent also relates to other interests in securities.
 
 </details>
 
+<a id="LMS619138"></a>
+
+### Subpart 5 Other time frames and information requirements
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5: inserted, on 24 November 2021, by [regulation 7](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572200) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
+
+<a id="LMS619136"></a>
+
+#### 69E Time frames relating to applications
+
+*See* [Schedule 5](#DLM5051606) for certain time frames relating to applications.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 69E: inserted, on 24 November 2021, by [regulation 7](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572200) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
+
+<a id="LMS619137"></a>
+
+#### 69F Information required in applications for consent
+
+(1) For the purpose of [section 23(1)(c)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358035) of the Act, an application for consent must contain the following information (unless the information is not relevant to the relevant application or it is not practicable for the applicant to provide the information):
+
+- (a) details of the investor as follows:
+  - (i) full ownership details, including information relating to all direct and indirect beneficial owners:
+  - (ii) full control details, including decision-making delegations and formal or informal management arrangements:
+- (b) details of the investment as follows:
+  - (i) full details of the transaction or transactions for which consent is sought:
+  - (ii) advice commissioned by the applicant and prepared by third parties relating to the proposed application:
+  - (iii) vendor information, including the current operations and state of the investment:
+- (c) details of the land (if relevant) as follows:
+  - (i) information relating to any fresh or seawater areas present on or adjacent to the relevant land:
+  - (ii) a description of the relevant sensitivities of the land:
+  - (iii) a legal description of the relevant land:
+- (d) submissions addressing all of the relevant criteria of consent:
+- (e) the tax information prescribed in [regulation 69D](#LMS518731).
+
+(2) *See also* [regulation 13](#DLM341906) (which relates to fresh or seawater areas) and [regulation 69D](#LMS518731) (which relates to tax).
+
+(3) *See also* [regulation 34(2)](#DLM341939) if an application is made but rejected.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 69F: inserted, on 24 November 2021, by [regulation 7](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572200) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
+
 <a id="LMS109860"></a>
 
 ## Part 4 Exemptions in respect of overseas investments in sensitive land to implement obligations under international agreements
@@ -4212,20 +4516,151 @@ A fee or charge in Part 6A of Schedule 2 is not payable in relation to an applic
 
 </details>
 
+<a id="LMS619188"></a>
+
+## Part 8 Provisions relating to Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 8: inserted, on 24 November 2021, by [regulation 8(a)](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572201) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
+
+<a id="LMS619184"></a>
+
+#### 15 Definitions for this Part
+
+In this Part,—
+
+**amendments** means the amendments made to these regulations by [regulation 5](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572195) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021
+
+**owner** has the meaning given in [clause 1(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623456) of Schedule 5 of the Act
+
+**transitional provision in the Act** means [clause 38](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS519813) of Schedule 1AA of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 15: inserted, on 24 November 2021, by [regulation 8(a)](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572201) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
+
+<a id="LMS619185"></a>
+
+#### 16 Regulation 13 applies only to applications related to Schedule 5 of Act
+
+[Regulation 13](#DLM341906) (information that must be contained in application for consent related to [Schedule 5](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623503) of Act) as inserted by the amendments applies only to applications for consent that, if that consent is obtained by the overseas person or their associate, will result in the application of Schedule 5 of the Act (in accordance with [section 25D](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623448) of the Act).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 16: inserted, on 24 November 2021, by [regulation 8(a)](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572201) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
+
+<a id="LMS619186"></a>
+
+#### 17 Other amendments apply only to owners to whom Schedule 5 of Act applies
+
+The rest of the amendments apply only to owners to whom [Schedule 5](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623503) of the Act applies under the transitional provision in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 17: inserted, on 24 November 2021, by [regulation 8(a)](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572201) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
+
+<a id="LMS619187"></a>
+
+#### 18 Application of time frames
+
+The time frames set out in [Schedule 5](#LMS619243) apply to applications received by the regulator on or after 24 November 2021 (regardless of when the transaction is or was entered into or whether it has been given effect to).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 18: inserted, on 24 November 2021, by [regulation 8(a)](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572201) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
+
+<a id="LMS619223"></a>
+
+## Schedule 1 Prescribed terms of acquisition of fresh or seawater area, and prescribed terms and form of water areas covenant
+
+[rr 19](#DLM341921), [20](#DLM341922)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 24 November 2021, by [regulation 9](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572202) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
+
+<a id="LMS619218"></a>
+
+### Part 1 Prescribed terms: vesting of fresh or seawater area
+
+- (1) The owner must not wilfully or negligently damage the fresh or seawater area.
+- (2) The owner and its successors in title may not require the Crown or its successors in title to contribute towards the cost of work on a fence between the fresh or seawater area and adjoining land, and the owner must on request grant the Crown and its successors in title a registrable fencing agreement (under [section 5](../../../act/public/1978/50-fencing-act-1978.md#DLM21851) of the Fencing Act 1978) recording that covenant, in a form acceptable to the Crown.
+- (3) The owner will allow the Crown to have access across the owner’s land to and from the fresh or seawater area, at all reasonable times on reasonable notice, for the purpose of inspecting or maintaining the fresh or seawater area, or meeting the requirements of [clause 7(2)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623482) of Schedule 5 of the Overseas Investment Act 2005.
+- (4) The owner may apply to the Crown for continued access over, or use of, the fresh or seawater area or structures on that area following acquisition by the Crown. The Crown may grant that access or use, where practicable, in a form and on terms acceptable to the Crown, if the access or use is reasonably necessary for the owner’s continued use of the adjacent land.
+- (5) The owner will remain responsible for all rates, charges, levies, assessments, duties, impositions, and fees payable to any local or other authority from time to time in respect of the fresh or seawater area, incurred before the fresh or seawater area is acquired by the Crown.
+- (6) The Crown and the owner will each meet their own costs in relation to the acquisition of the fresh or seawater interest by the Crown, except as otherwise provided in the [Overseas Investment Act 2005](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM356880) or Overseas Investment Regulations 2005.
+- (7) The owner will indemnify the Crown against any liability in relation to any act or omission by the owner on, or in relation to, the fresh or sea water area.
+- (8) The owner must promptly notify the Crown in writing if the owner becomes aware of anything on the fresh or seawater area that may be dangerous to people or property, or if the owner receives a notice issued by a regulator under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
+- (9) The owner will co-operate with the Crown to enable the Crown to remove, so far as it is reasonably practicable for the Crown to do so, any hazard to the health and safety of people that the Crown is aware of and that emanates from the fresh or seawater area.
+
+<a id="LMS619219"></a>
+
+### Part 2 Prescribed terms: granting of water areas covenant
+
+- (1) The owner must not wilfully or negligently damage the fresh or seawater area.
+- (2) The owner will allow the Crown to have access across the owner’s land to and from the fresh or seawater area, at all reasonable times on reasonable notice, for the purpose of inspecting or maintaining the fresh or seawater area, or meeting the requirements of [clause 20(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623499) of Schedule 5 of the Overseas Investment Act 2005.
+- (3) The owner may apply to the Crown for continued access over, or use of, the fresh or seawater area or structures on that area following acquisition by the Crown. The Crown may grant that access or use, where practicable, in a form and on terms acceptable to the Crown, if the access or use is reasonably necessary for the owner’s continued use of the adjacent land.
+- (4) The owner will remain responsible for all rates, charges, levies, assessments, duties, impositions, and fees payable to any local or other authority from time to time in respect of the fresh or seawater area, incurred before the fresh or seawater area is acquired by the Crown.
+- (5) The Crown and the owner will each meet their own costs in relation to the acquisition of the fresh or seawater interest by the Crown, except as otherwise provided in the [Overseas Investment Act 2005](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM356880) or Overseas Investment Regulations 2005.
+- (6) The owner will indemnify the Crown against any liability in relation to any act or omission by the owner on, or in relation to, the fresh or sea water area.
+- (7) The owner must promptly notify the Crown in writing if the owner becomes aware of anything on the fresh or seawater area that may be dangerous to people or property, or if the owner receives a notice issued by a regulator under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
+- (8) The owner will co-operate with the Crown to enable the Crown to remove, so far as it is reasonably practicable for the Crown to do so, any hazard to the health and safety of people that the Crown is aware of and that emanates from the fresh or seawater area.
+- (9) Before selling any part of the section 12 interest (as defined in [section 12(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358017) of the Overseas Investment Act 2005) that is or includes the fresh or seawater interest, the owner must give the purchaser notice in writing of the Crown’s right to acquire the fresh or seawater interest.
+
+<a id="LMS619222"></a>
+
+### Part 3 Terms and form of water areas covenant
+
+<a id="LMS619220"></a>
+
+##### Terms
+
+- (1) The common law presumption of usque ad medium filum aquae to the fresh or seawater area has been rebutted and the owner agrees not to exercise its right under that presumption (if any) in respect of the fresh and seawater area.
+- (2) This water areas covenant does not otherwise affect any rights that the owner may have in respect of the water on or flowing through the fresh or seawater area.
+- (3) The owner will indemnify the Crown against any liability in relation to any act or omission by the owner on, or in relation to, the fresh or sea water area.
+- (4) The owner may not require the Crown or its successors in title to contribute towards the cost of work on a fence between the fresh or seawater area and adjoining land.
+- (5) Unless this water areas covenant is registered against the adjacent land, before selling the relevant land, the owner must first arrange for the purchaser to grant a water areas covenant to the Crown, on materially the same terms as this covenant (including the requirement in this clause).
+
+<a id="LMS619221"></a>
+
+##### Form
+
+- (6) The information that a water areas covenant lodged for registration (under [clause 20(4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623499) of Schedule 5 of the Overseas Investment Act 2005 and [regulation 20(2)](#DLM341922) of the Overseas Investment Regulations 2005) must contain is as follows:
+  - (a) that the type of instrument is a water areas covenant; and
+  - (b) that it is lodged under [regulation 20(2)](#DLM341922) of the Overseas Investment Regulations 2005; and
+  - (c) the land registration district for the land; and
+  - (d) the record of title for the land affected by the instrument (which will be the adjacent title); and
+  - (e) that the covenant is binding on the owner’s successors in title.
+- (7) The information and terms that all water areas covenants (both registered and unregistered) must contain are as follows:
+  - (a) the full name of the owner; and
+  - (b) a description of the relevant fresh or seawater area; and
+  - (c) the terms specified in clauses (1) to (5), subject to, and with, any additions, deletions, or amendments to them agreed between the Crown and the owner, before the covenant is granted.
+- (8) The covenant must be executed by the owner as a deed.
+
 <a id="DLM341958"></a>
 
 ## Schedule 1 Form of advertisement
 
 [r 8](#DLM341399)
 
-|  |  |
-| --- | --- |
-| **Medium** | **Minimum requirements** |
-| Internet | Must be of usual prominence on an Internet site generally used for advertising acquisition of land on the open market for 20 working days |
-| Newspaper | Must be of usual prominence in the property section of 1 edition |
-| Notice or sign | Must be of usual prominence at the real estate agent’s office for 20 working days |
-| Placard | Must be displayed on the relevant land for 20 working days and in a manner that ensures, as far as is reasonably practicable, that it attracts the attention of the persons to whom the advertisement is directed |
-| Real estate sales publication | Must be of usual prominence in 1 edition |
+<details><summary>Amendment history</summary>
+
+- Schedule 1: revoked, on 24 November 2021, by [regulation 28](../2021/170-overseas-investment-amendment-regulations-2021.md#LMS500887) of the Overseas Investment Amendment Regulations 2021 (LI 2021/170).
+
+</details>
 
 <a id="DLM341960"></a>
 
@@ -4499,6 +4934,157 @@ Infratil Limited
 - Schedule 4 Infratil Limited: inserted, on 19 June 2008, by [regulation 5(2)](../2008/120-overseas-investment-amendment-regulations-no-2-2008.md#DLM1325808) of the Overseas Investment Amendment Regulations (No 2) 2008 (SR 2008/120).
 - Schedule 4 TrustPower Limited: revoked, on 22 October 2018, by [regulation 21](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS77230) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
 - Schedule 4 Waste Management N.Z. Limited: revoked, on 1 September 2006, by [regulation 16](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404367) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
+
+</details>
+
+<a id="LMS619243"></a>
+
+## Schedule 5 Time frames relating to applications
+
+[r 69E](#LMS619136)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: inserted, on 24 November 2021, by [regulation 11](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572204) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
+
+<a id="LMS619234"></a>
+
+#### 1 Purpose of time frames in this schedule
+
+(1) This schedule sets time frames relating to applications for the purpose of [section 37B](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357721) of the Act.
+
+(2) These are the total time frames for applications to be granted or refused.
+
+(3) The regulator must include information in its annual report about the extent to which those time frames are met.
+
+(4) *See* [section 37B(2) and (3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357721) of the Act for the effect of the time frames (for example, that the time frames do not create any legal right).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 1: inserted, on 24 November 2021, by [regulation 11](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572204) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
+
+<a id="LMS619236"></a>
+
+#### 2 Total time frames
+
+(1) The total time frames for the purpose of [section 37B](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357721) of the Act are as set out in the following table.
+
+| **Total time frame** | **Type of application** |
+| --- | --- |
+| 200 working days | Application for consent relating to an overseas investment in fishing quota ([section 57D](../../../act/public/1996/88-fisheries-act-1996.md#DLM396304) of the Fisheries Act 1996) |
+| 100 working days | Application for consent where the modified benefit test for farm land applies ([section 16A(1C)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act)<br>Application for a standing consent ([section 23A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111133) of the Act) |
+| 70 working days | Application for consent where the benefit to New Zealand test applies (other than where [section 16A(1C), (3), or (4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies)<br>Application for consent where the modified benefit to New Zealand test in [section 16A(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies, for things described in section 16A(2) (forestry activities)<br>Application for a variation of consent or a condition of consent, other than a variation for which the total time frame is 30 working days (*see below*) |
+| 55 working days | Application for consent where a test in [section 16(1)(b)(i)(B) to (D)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623494) of the Act applies (the increased housing test, the non-residential use test, and the incidental residential use test)<br>Application for consent relating to a transaction of national interest ([section 20A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357515) or [20B](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357519) of the Act)<br>Application for consent where the special test relating to forestry activities in [section 16A(4)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act applies<br>Application for exemption, exemption certificate, or waiver, other than under [section 20](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623499) of the Act<br>Application for consent where [section 16(1)(c)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623494) of the Act applies |
+| 35 working days | Application for consent relating to an overseas investment in significant business assets ([section 13](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623489) of the Act) |
+| 30 working days | Application for consent where [section 16(1)(d)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623494) of the Act applies (the commitment to reside in New Zealand test)<br>Application for exemption under [section 20](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623499) of the Act (exemptions from farm land offer criterion)<br>Application for a variation of consent or a condition of consent, where the only variation is to extend the specified period within which a matter must occur or to extend the use-by date of the consent<br>Application for an assessment of whether a person meets the investor test ([section 29A(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS518920) of the Act) |
+| 10 working days | Application for consent where [section 16(1)(b)(i)(A)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS623494) of the Act applies (the commitment to reside in New Zealand test) |
+
+(2) However, if an application is of 2 or more types, the applicable total time frame is the longer of the time frames that apply (for example, if an application for consent relating to an overseas investment in fishing quota relates to a transaction of national interest, the total time frame will be 200 working days, that is, the longer of 55 working days and 200 working days).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 2: inserted, on 24 November 2021, by [regulation 11](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572204) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
+
+<a id="LMS619237"></a>
+
+#### 3 When total time frame commences
+
+Each total time frame commences on the working day after the day on which the regulator has received both the application and the fees and charges that are payable on making the application (*see* [Schedule 2](#DLM341960)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 3: inserted, on 24 November 2021, by [regulation 11](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572204) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
+
+<a id="LMS619238"></a>
+
+#### 4 How time frames work
+
+(1) Each total time frame consists of—
+
+- (a) an initial assessment period of 15 working days at the start of the time frame; and
+- (b) a period that consists of the balance of the total time frame (that is, the total time frame minus 15 working days).
+
+(2) If a total time frame is 15 working days or less, the whole period is treated as part of the initial assessment period.
+
+(3) The time frames in this schedule apply to an application except to the extent that—
+
+- (a) a longer time frame is agreed between the regulator and the applicant; or
+- (b) the regulator is investigating conduct by the applicant, or conduct by another person that is relevant to the application, that constitutes or may constitute—
+  - (i) a contravention, or an involvement in a contravention, of the Act or the regulations; or
+  - (ii) an offence under the Act; or
+- (c) the regulator is enforcing this Act or the regulations (or both) in relation to conduct referred to in paragraph (b).
+
+(4) *See also*—
+
+- (a) [clauses 5](#LMS619239) and [6](#LMS619240) for pauses in time frames. These processes may happen more than once (for example, the time frame can pause and will resume only once all outstanding requests and requirements are met); and
+- (b) [clause 7](#LMS619242) for extensions of time frames.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 4: inserted, on 24 November 2021, by [regulation 11](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572204) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
+
+<a id="LMS619239"></a>
+
+#### 5 Pauses related to initial process
+
+(1) Subclause (2) applies if,—
+
+- (a) during the initial assessment period, the regulator requests or requires (for example, under [section 23](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358035) of the Act or [regulation 64](#DLM341952)) further information from the applicant, or that the requirements of an application be met, in relation to the application; or
+- (b) there is an interval between the regulator accepting the application and the applicant paying any fee that is payable on that acceptance.
+
+(2) In this case, the total time frame will pause on the making of the request or requirement or the issue of the invoice (as the case may be) and will resume only on the working day after the regulator receives the information or fee or the applicant meets the requirements (as the case may be).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 5: inserted, on 24 November 2021, by [regulation 11](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572204) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
+
+<a id="LMS619240"></a>
+
+#### 6 Position with other requests made by regulator
+
+(1) This clause applies if—
+
+- (a) the regulator requests or requires further information from the applicant, or that the applicant comply with any of the requirements of the Act or these regulations that have not been met, in relation to the application; and
+- (b) [clause 5](#LMS619239) does not apply to the request or requirement (for example, if, after the initial assessment period, the regulator requests a statutory declaration under [section 23(1)(d)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358035) of the Act or requests comments on proposed conditions of consent or a proposal to decline an application).
+
+(2) In this case, the regulator will include a reasonable period for the applicant to respond to the request or requirement, and the time frame will not pause for that period.
+
+(3) However, at the point when the applicant exceeds that period in responding to the request or requirement, the time frame will pause and will resume only on the working day after the regulator receives the information or the applicant meets the requirements (as the case may be).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 6: inserted, on 24 November 2021, by [regulation 11](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572204) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
+
+</details>
+
+<a id="LMS619242"></a>
+
+#### 7 Extension circumstances
+
+The total time frame is extended by 30 working days if the regulator needs to take any of the following actions:
+
+- (a) consider significant new information obtained after the 15-working-day initial assessment period (whether provided by the applicant or otherwise):
+- (b) carry out third party consultation or consider third party submissions:
+- (c) consider an application of significant complexity:
+- (d) enable the relevant Minister to obtain and consider information about an application that is being assessed under a delegated decision-making power:
+- (e) enable the relevant Minister to decide an application that would ordinarily be subject to a delegated decision-making power that is called in for decision by the relevant Minister:
+- (f) enable the relevant Minister to consider an application that is called in for a national interest assessment under [section 20B](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS357519) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 7: inserted, on 24 November 2021, by [regulation 11](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572204) of the Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330).
 
 </details>
 
@@ -4862,7 +5448,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021 (LI 2021/330): [regulation 10](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572203)
+[Overseas Investment (Fresh or Seawater Areas and Time Frames) Amendment Regulations 2021](../2021/330-overseas-investment-fresh-or-seawater-areas-and-time-frames-amendment.md#LMS572162) (LI 2021/330)
 
 [Overseas Investment (CPTPP—Peru) Amendment Regulations 2021](../2021/218-overseas-investment-cptppperu-amendment-regulations-2021.md#LMS533120) (LI 2021/218)
 
