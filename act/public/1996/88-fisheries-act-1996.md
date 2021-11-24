@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2021-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 November 2021
 
 **Assent:** 13 August 1996
 
@@ -2913,7 +2913,7 @@ A transaction requires consent under the overseas investment fishing provisions 
 An **overseas investment in fishing quota** is the acquisition by an overseas person, or an associate of an overseas person, of—
 
 - (a) an interest in fishing quota; or
-- (b) rights or interests in securities of a person (**A**) if A owns or controls (directly or indirectly) an interest in fishing quota and, as a result of the acquisition, 1 or more of the things referred to in [section 12(b)(i) to (iii)](../2005/82-overseas-investment-act-2005.md#DLM358017) of the Overseas Investment Act 2005 happens.
+- (b) rights or interests in securities of a person (**A**) if A owns or controls (directly or indirectly) an interest in fishing quota and, as a result of the acquisition, 1 or more of the things referred to in [section 12(1)(b)(i) to (iii)](../2005/82-overseas-investment-act-2005.md#DLM358017) of the Overseas Investment Act 2005 happens.
 
 <details><summary>Amendment history</summary>
 
@@ -2969,56 +2969,40 @@ An **overseas investment in fishing quota** is the acquisition by an overseas pe
 
 #### 57G Criteria for overseas investments in fishing quota
 
-(1) The criteria for an overseas investment in fishing quota are all of the following:
+The criteria for an overseas investment in fishing quota are all of the following:
 
 - (a) the investor test is met:
-- (b) *\[Repealed\]*
-- (c) *\[Repealed\]*
-- (d) *\[Repealed\]*
-- (e) *\[Repealed\]*
-- (f) the interest in fishing quota is capable of being registered in the Quota Register or the Annual Catch Entitlement Register:
-- (g) the granting of consent is in the national interest, as determined by the relevant Ministers under [section 57H](#DLM396316):
-- (h) if the overseas investment in fishing quota is a transaction of national interest, the Minister has not declined consent to the transaction (*see* [section 20C](../2005/82-overseas-investment-act-2005.md#LMS357521) of the Overseas Investment Act 2005).
-
-(2) *\[Repealed\]*
+- (b) the overseas investment will, or is likely to, benefit New Zealand (or any part of it or group of New Zealanders) to the extent required by [section 16A(1A)](../2005/82-overseas-investment-act-2005.md#LMS110592) of the Overseas Investment Act 2005, as determined by the relevant Ministers under [section 57H](#DLM396316):
+- (c) if the overseas investment in fishing quota is a transaction of national interest, the Minister has not declined consent to the transaction (*see* [section 20C](../2005/82-overseas-investment-act-2005.md#LMS357521) of the Overseas Investment Act 2005):
+- (d) the interest in fishing quota is capable of being registered in the Quota Register or the Annual Catch Entitlement Register.
 
 <details><summary>Amendment history</summary>
 
-- Section 57G: inserted, on 25 August 2005, by [section 73](../2005/82-overseas-investment-act-2005.md#DLM358500) of the Overseas Investment Act 2005 (2005 No 82).
-- Section 57G(1)(a): replaced, on 22 March 2021, by [section 63(2)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342583) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 57G(1)(b): repealed, on 22 March 2021, by [section 63(2)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342583) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 57G(1)(c): repealed, on 22 March 2021, by [section 63(2)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342583) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 57G(1)(d): repealed, on 22 March 2021, by [section 63(2)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342583) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 57G(1)(e): repealed, on 22 March 2021, by [section 63(2)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342583) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 57G(1)(h): inserted, on 16 June 2020, by [section 63(1)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342583) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 57G(2): repealed, on 22 March 2021, by [section 63(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342583) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 57G: replaced, on 24 November 2021, by [section 38](../2021/17-overseas-investment-amendment-act-2021.md#LMS342750) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 
 </details>
 
 <a id="DLM396316"></a>
 
-#### 57H Factors for determining whether or not overseas investment in fishing quota is in national interest
+#### 57H Factors for determining whether or not overseas investment in fishing quota will, or is likely to, benefit New Zealand
 
-(1) The relevant Ministers—
+**What are the factors**
 
-- (a) must consider all the factors in subsection (2) to determine which factor or factors (or parts of them) are relevant to the overseas investment; and
-- (b) must determine whether the criterion in [section 57G(1)(g)](#DLM396314) is met after having regard to those relevant factors; and
-- (c) may, in doing so, determine the relative importance to be given to each relevant factor (or part).
+(1) The factors for assessing the benefit of overseas investments in fishing quota are whether the overseas investment will, or is likely to,—
 
-(2) The factors are—
+- (a) result in economic benefits for New Zealand (for example, the creation and retention of jobs, introduction of technology or business skills, increased export receipts, increased processing in New Zealand of fish, aquatic life, or seaweed, or a reduced risk of illiquid assets):
+- (b) result in benefits to the natural environment (for example, protection of indigenous fish or mitigation of environmental impacts by innovations in fishing technologies):
+- (c) give effect to or advance a significant Government policy:
+- (d) involve oversight of, or participation in, the overseas investment and any relevant overseas person by persons who are not overseas persons:
+- (e) result in other consequential benefits to New Zealand.
 
-- (a) whether the overseas investment will, or is likely to, result in—
-  - (i) the creation of new job opportunities in New Zealand or the retention of existing jobs in New Zealand that would or might otherwise be lost; or
-  - (ii) the introduction into New Zealand of new technology or business skills; or
-  - (iii) increased export receipts for New Zealand exporters; or
-  - (iv) added market competition, greater efficiency or productivity, or enhanced domestic services, in New Zealand; or
-  - (v) the introduction into New Zealand of additional investment for purposes of significant development; or
-  - (vi) increased processing in New Zealand of fish, aquatic life, or seaweed:
-- (b) any other factors that are set out in regulations under the [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880) or that the relevant Ministers, having regard to the circumstances and the nature of the application, think fit.
+**How factors must be considered**
+
+(2) [Section 17(2)](../2005/82-overseas-investment-act-2005.md#DLM358028) of the Overseas Investment Act 2005 applies with necessary modifications.
 
 <details><summary>Amendment history</summary>
 
-- Section 57H: inserted, on 25 August 2005, by [section 73](../2005/82-overseas-investment-act-2005.md#DLM358500) of the Overseas Investment Act 2005 (2005 No 82).
+- Section 57H: replaced, on 24 November 2021, by [section 38](../2021/17-overseas-investment-amendment-act-2021.md#LMS342750) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 
 </details>
 
@@ -3802,12 +3786,6 @@ then the requirements of subsection (1) shall apply as if the minimum amount of 
 <a id="DLM6709202"></a>
 
 #### 74A Orders under section 74(7) are confirmable instruments
-
-2022-07-01
-
-[Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021](../../../secondary-legislation/pco-drafted/2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503537)
-
-This order deemed revoked on close of 30 June 2022 unless confirmed prior to that date.
 
 <details><summary>Amendment history</summary>
 
@@ -19914,6 +19892,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulations 22–26](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508175)
 
 Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153): [Part 1](../../../secondary-legislation/pco-drafted/2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503549)
+
+Overseas Investment Amendment Act 2021 (2021 No 17): [section 38](../2021/17-overseas-investment-amendment-act-2021.md#LMS342750)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
