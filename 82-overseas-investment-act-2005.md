@@ -9,9 +9,9 @@ assent: "2005-06-21"
 
 # Overseas Investment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2021-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 November 2021
 
 **Assent:** 21 June 2005
 
@@ -392,7 +392,7 @@ where terms used in this definition have the same meanings as in the [Financial 
 
 **relevant government investor** means a non-NZ government investor or an associate of a non-NZ government investor
 
-**relevant land**, in relation to an overseas investment in sensitive land, means the land that the estate or interest referred to in [section 12(a) or (b)](#DLM358017) relates to
+**relevant land**, in relation to an overseas investment in sensitive land, means the land that the estate or interest referred to in [section 12(1)(a) or (b)](#DLM358017) relates to
 
 **relevant Minister or Ministers** means,—
 
@@ -981,7 +981,10 @@ This Act binds the Crown.
 **Criteria if some relevant land is residential and some or all is sensitive for some other reason**
 
 - (e) if the relevant land is not described in paragraphs (b) to (d), the benefit to New Zealand test is met:
-- (f) if the relevant land is or includes farm land, either that farm land or the securities to which the overseas investment relates have been offered for acquisition on the open market to persons who are not overseas persons in accordance with the procedure set out in regulations (unless the overseas investment is exempt from this criterion under [section 20](#DLM358031)):
+
+**Additional criteria if land includes farm land**
+
+- (f) if the relevant land is or includes farm land, before a transaction is entered into with the relevant overseas person, the farm land or section 12 interest has been offered for acquisition on the open market to persons who are not overseas persons as required by the regulations (but *see* [section 20](#DLM358031)):
 
 **Additional criteria for transaction of national interest**
 
@@ -1016,6 +1019,8 @@ This Act binds the Crown.
 - Section 16(1)(d): replaced, on 22 October 2018, by [section 12(1)](../2018/25-overseas-investment-amendment-act-2018.md#LMS39730) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 16(1)(e) heading: inserted, on 16 June 2020, by [section 12(5)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 16(1)(e): replaced, on 22 October 2018, by [section 12(1)](../2018/25-overseas-investment-amendment-act-2018.md#LMS39730) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 16(1)(f) heading: inserted, on 24 November 2021, by [section 8](../2021/17-overseas-investment-amendment-act-2021.md#LMS342702) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 16(1)(f): replaced, on 24 November 2021, by [section 8](../2021/17-overseas-investment-amendment-act-2021.md#LMS342702) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 - Section 16(1)(g) heading: inserted, on 16 June 2020, by [section 12(6)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 16(1)(g): inserted, on 16 June 2020, by [section 12(6)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 16(2): repealed, on 22 March 2021, by [section 12(7)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
@@ -1031,13 +1036,51 @@ This Act binds the Crown.
 
 #### 16A Benefit to New Zealand test
 
+**Outline**
+
+(1AA) This subsection shows the ways in which the benefit to New Zealand test can be met, but it is a guide only to the general scheme and effect of this section.
+
+| **Pathway** | **Which subsections apply** | **Which counterfactual applies** |
+| --- | --- | --- |
+| General test | Subsections (1), (1A) | Subsection (1A)(a) |
+| Modified benefit test if relevant land is or includes farm land described in subsection (1C) | Subsections (1), (1A), (1C), (1D) | Subsection (1A)(a) |
+| Modified benefit test for things described in subsection (2) (forestry activities) | Subsections (1), (3), (7), (9) | Subsection (3) |
+| Special benefit test relating to forestry activities | Subsections (4) to (9) | N/a |
+
 **General test**
 
-(1) The benefit to New Zealand test is met if all of the following are met:
+(1) The benefit to New Zealand test is met if both of the following are met:
 
-- (a) the overseas investment will, or is likely to, benefit New Zealand (or any part of it or group of New Zealanders), as determined by the relevant Ministers under [section 17](#DLM358028); and
-- (b) if the relevant land is or includes non-urban land that, in area (either alone or together with any associated land) exceeds 5 hectares, the relevant Ministers determine that that benefit will be, or is likely to be, substantial and identifiable; and
-- (c) if the relevant land is or includes residential land, the relevant Ministers are satisfied that the conditions that the relevant Ministers will impose on the consent in accordance with [section 16B](#LMS111995) will be, or are likely to be, met.
+- (a) the overseas investment will, or is likely to, benefit New Zealand (or any part of it or group of New Zealanders) to the extent required by this section, as determined by the relevant Ministers under [section 17](#DLM358028); and
+- (b) if the relevant land is or includes residential land, the relevant Ministers are satisfied that the conditions that the relevant Ministers will impose on the consent in accordance with [section 16B](#LMS111995) will be, or are likely to be, met.
+
+(1A) For the purposes of subsection (1)(a), the relevant Ministers—
+
+- (a) must assess the benefit to New Zealand (or any part of it or group of New Zealanders) by comparing the likely result of the overseas investment against the existing state of affairs as at the time the overseas investment transaction is entered into or the time the application is made, whichever occurs first (**counterfactual**); and
+- (b) must take a proportionate approach to whether the benefit test is met, by taking into account whether that benefit is proportionate to the following:
+  - (i) the sensitivity of the land (for example, the importance to New Zealand of the purpose for which the land is used, the size and value of the land, any sensitive features associated with the land, and the level of interest that the public have in the land) or the fishing quota; and
+  - (ii) the nature of the overseas investment transaction (for example, the estate or interest being acquired, whether the estate or interest is temporary or permanent, and the degree of overseas ownership or control of the land or of the estate or interest in land).
+
+(1B) However, subsection (1A) does not apply if subsection (3) or (4) applies.
+
+**Modified benefit test if relevant land is or includes farm land**
+
+(1C) If the relevant land is or includes farm land that in area exceeds 5 hectares, the relevant Ministers must—
+
+- (a) give the following factors high relative importance:
+  - (i) the economic benefits factor in [section 17(1)(a)](#DLM358028) and, in particular, the creation or retention of jobs, introduction of technology or business skills, increased export receipts, and increased processing of primary products; and
+  - (ii) the oversight or participation factor in [section 17(1)(f)](#DLM358028); and
+- (b) ensure that the applicant has demonstrated, in relation to 1 or more of those factors, that the benefits of the investment are of a size or nature that represent a substantial benefit to New Zealand.
+
+(1D) However, the relevant Ministers may determine not to apply subsection (1C) if they are satisfied that—
+
+- (a) the transaction is minor or technical; or
+- (b) the transaction does not materially change the level of ownership or control that the relevant overseas person has over the asset; or
+- (c) the farm land has no or limited productive capacity as farm land and will, or is likely to, be used promptly, as a result of the overseas investment, for industrial or commercial development (for example, a supermarket) or for the construction of 1 or more buildings that, taken together, will consist of 20 or more new residential dwellings.
+
+(1E) Subsection (1C) does not preclude the relevant Ministers also giving other factors high relative importance.
+
+**Modified benefit test for things described in subsection (2) (forestry activities)**
 
 (2) Subsection (3) applies if the relevant Ministers are satisfied—
 
@@ -1050,7 +1093,7 @@ This Act binds the Crown.
   - (ii) all buildings being used for that accommodation are located on land on which some or all of those forestry activities are being carried out or on land that adjoins land on which some or all of those forestry activities are being carried out; and
 - (d) that, whenever a crop of trees is harvested on the relevant land, a new crop will be, or is likely to be, established on the relevant land to replace the crop that is harvested (subject to subsection (7)).
 
-(3) For the purposes of subsection (1)(a) and (b), the relevant Ministers may assess the benefit to New Zealand (or any part of it or group of New Zealanders) by comparing the expected result of the overseas investment with what is expected to happen in relation to the relevant land if—
+(3) For the purposes of subsection (1)(a), the relevant Ministers may assess the benefit to New Zealand (or any part of it or group of New Zealanders) by comparing the expected result of the overseas investment with what is expected to happen in relation to the relevant land if—
 
 - (a) the overseas investment is not given effect to; and
 - (b) there were to be no future changes to the ownership or control (direct or indirect) of—
@@ -1070,7 +1113,7 @@ This Act binds the Crown.
   - (ii) all buildings being used for that accommodation are located on land on which some or all of those forestry activities are being carried out or on land that adjoins land on which some or all of those forestry activities are being carried out; and
 - (d) that any requirements set out in regulations in accordance with subsection (5) will be, or are likely to be, met (subject to subsection (8)); and
 - (e) that, whenever a crop of trees is harvested on the relevant land, a new crop will be, or is likely to be, established on the relevant land to replace the crop that is harvested (subject to subsection (7)); and
-- (f) if the relevant land is or includes special land and regulations require the special land, or any part of it, to be offered to the Crown, that the special land, or the part of it, has been offered to the Crown in accordance with regulations; and
+- (f) *\[Repealed\]*
 - (g) that any other requirements set out in regulations are met.
 
 (5) Regulations may, for the purposes of subsection (4)(d), set out requirements that must be met after the overseas investment is given effect to.
@@ -1100,14 +1143,25 @@ This Act binds the Crown.
 
 - (a) maintaining a crop of trees:
 - (b) harvesting a crop of trees:
-- (c) establishing a crop of trees
-
-**special land** means marine and coastal area or a bed of a river or lake.
+- (c) establishing a crop of trees.
 
 <details><summary>Amendment history</summary>
 
 - Section 16A: inserted, on 22 October 2018, by [section 13](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512956) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 16A(9) **special land**: amended, on 16 June 2020, by [section 13](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342394) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 16A(1AA) heading: inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 16A(1AA): inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 16A(1) heading: replaced, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 16A(1): replaced, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 16A(1A): inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 16A(1B): inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 16A(1C) heading: inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 16A(1C): inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 16A(1D): inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 16A(1E): inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 16A(2) heading: inserted, on 24 November 2021, by [section 9(1)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 16A(3): amended, on 24 November 2021, by [section 9(2)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 16A(4)(f): repealed, on 24 November 2021, by [section 9(3)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+- Section 16A(9) **special land**: repealed, on 24 November 2021, by [section 9(4)](../2021/17-overseas-investment-amendment-act-2021.md#LMS342706) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 
 </details>
 
@@ -1195,41 +1249,51 @@ If consent is granted, each part of the residential land will be covered by a se
 
 #### 17 Factors for assessing benefit of overseas investments in sensitive land
 
-(1) For the purposes of [section 16A(1)(a) and (b)](#LMS110592) (including where section 16A(3) is being applied), the relevant Ministers—
+**What are the factors**
 
-- (a) must consider all the factors in subsection (2) to determine which factor or factors (or parts of them) are relevant to the overseas investment; and
-- (b) must determine whether the criteria in [section 16A(1)(a) and (b)](#LMS110592) (including where section 16A(3) is being applied) are met after having regard to those relevant factors; and
-- (c) may, in doing so, determine the relative importance to be given to each relevant factor (or part).
+(1) The factors for assessing the benefit of overseas investments in sensitive land are whether the overseas investment will, or is likely to,—
 
-(2) The factors are the following:
+- (a) result in economic benefits for New Zealand (for example, the creation or retention of jobs, the introduction of technology or business skills, increases in productivity or export receipts, or a reduced risk of illiquid assets):
+- (b) result in benefits to the natural environment (for example, protection of indigenous flora and fauna or erosion control):
+- (c) result in continued or enhanced access by the public, or any section of the public, within or over the sensitive land or the features giving rise to the sensitivity (for example, access for recreational purposes or for the purposes of undertaking stewardship of, or exercising kaitiakitanga in relation to, historic heritage or the natural environment):
+- (d) result in continued or enhanced protection of historic heritage in or on the relevant land (for example, agreement to execute a heritage covenant (or comply with existing covenants), agreement to support entry to wāhi tūpuna, wāhi tapu, or wāhi tapu areas on the New Zealand Heritage List/ Rārangi Kōrero, taking other actions under the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402) to recognise or protect heritage values, or agreement to land being set apart as a Māori reservation):
+- (e) give effect to or advance a significant Government policy:
+- (f) involve oversight of, or participation in, the overseas investment or any relevant overseas person by persons who are not overseas persons:
+- (g) result in other consequential benefits to New Zealand.
 
-- (a) whether the overseas investment will, or is likely to, result in—
-  - (i) the creation of new job opportunities in New Zealand or the retention of existing jobs in New Zealand that would or might otherwise be lost; or
-  - (ii) the introduction into New Zealand of new technology or business skills; or
-  - (iii) increased export receipts for New Zealand exporters; or
-  - (iv) added market competition, greater efficiency or productivity, or enhanced domestic services, in New Zealand; or
-  - (v) the introduction into New Zealand of additional investment for development purposes; or
-  - (vi) increased processing in New Zealand of New Zealand's primary products:
-- (b) whether there are or will be adequate mechanisms in place for protecting or enhancing existing areas of significant indigenous vegetation and significant habitats of indigenous fauna, for example, any 1 or more of the following:
-  - (i) conditions as to pest control, fencing, fire control, erosion control, or riparian planting:
-  - (ii) covenants over the land:
-- (c) whether there are or will be adequate mechanisms in place for—
-  - (i) protecting or enhancing existing areas of significant habitats of trout, salmon, wildlife protected under [section 3](../1953/31-wildlife-act-1953.md#DLM277090) of the Wildlife Act 1953, and game as defined in [sections 2(1)](../1953/31-wildlife-act-1953.md#DLM276819) of that Act (for example, any 1 or more of the mechanisms referred to in paragraph (b)(i) and (ii)); and
-  - (ii) providing, protecting, or improving walking access to those habitats by the public or any section of the public:
-- (d) whether there are or will be adequate mechanisms in place for protecting or enhancing historic heritage within the relevant land, for example, any 1 or more of the following:
-  - (i) conditions for conservation (including maintenance and restoration) and access:
-  - (ii) agreement to support the entry on the New Zealand Heritage List/Rārangi Kōrero of any historic place, historic area, wahi tapu, or wahi tapu area under the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
-  - (iii) agreement to execute a heritage covenant:
-  - (iv) compliance with existing covenants:
-- (e) whether there are or will be adequate mechanisms in place for providing, protecting, or improving walking access over the relevant land or a relevant part of that land by the public or any section of the public:
-- (f) if the relevant land is or includes foreshore, seabed, or a bed of a river or lake, whether that foreshore, seabed, riverbed, or lakebed has been offered to the Crown in accordance with regulations:
-- (g) any other factors set out in regulations.
+**How factors must be considered**
+
+(2) For the purposes of [section 16A(1)(a) and (b)](#LMS110592) (including where section 16A(3) is being applied), the relevant Ministers—
+
+- (a) must consider all the factors in subsection (1) to determine which factor or factors are relevant to the overseas investment; and
+- (b) must determine whether the criteria in [section 16A(1)(a) and (b)](#LMS110592) (including where section 16A(3) is being applied) are met after having regard to those relevant factors and, in doing so,—
+  - (i) must deduct from any benefit arising under a factor any directly comparable aspect of the counterfactual, and any negative impact of the overseas investment that is directly comparable, but must stop deducting at zero unless subsection (3) applies:
+  - (ii) must not deduct from any benefit arising under a factor any non-directly comparable aspect of the counterfactual or any negative impact of the overseas investment that is not directly comparable unless subsection (3) applies:
+
+    **Example**
+
+    **Examples**
+
+    **Directly comparable**
+
+    If a company is generating $10 million in export receipts at the time that the overseas investment transaction is entered into and the overseas investment will result in a total of $15 million in export receipts, the net benefit in respect of export receipts under the economic factor is $5 million.
+
+    **Non-directly comparable**
+
+    If the overseas investment will result in an increase in jobs, but a decrease in export receipts, as compared with the counterfactual, the decrease in export receipts cannot be deducted from the benefit associated with the increase in jobs.
+
+    If an overseas investment will result in the introduction of technology but a decrease in export receipts, the decrease in export receipts must not be deducted from any benefits arising from the introduction of technology.
+
+  - (iii) must determine the relative importance to be given to each relevant factor or particular benefit arising under a factor, subject to [section 16A(1C)](#LMS110592).
+
+(3) If the overseas investment involves the extraction of water for bottling, or other extraction of water in bulk for human consumption,—
+
+- (a) an additional factor is whether the overseas investment will, or is likely to, result in a negative impact on water quality or sustainability; and
+- (b) the relevant Ministers must determine the relative importance to be given to this factor and deduct that from any overall benefit to New Zealand that has been determined under [section 16A(1)(a)](#LMS110592).
 
 <details><summary>Amendment history</summary>
 
-- Section 17(1): amended, on 22 October 2018, by [section 14(1)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512978) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 17(1)(b): amended, on 22 October 2018, by [section 14(2)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512978) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 17(2)(d)(ii): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 17: replaced, on 24 November 2021, by [section 10](../2021/17-overseas-investment-amendment-act-2021.md#LMS342708) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 
 </details>
 
@@ -1323,28 +1387,69 @@ The criteria for an overseas investment in significant business assets are both 
 
 #### 20 Exemptions from farm land offer criterion
 
+**Powers to exempt**
+
 (1) [Section 16(1)(f)](#DLM358027) does not apply to an overseas investment if—
 
-- (a) the relevant Ministers consider that the overseas investment need not meet this criterion by reason of the circumstances relating to the particular overseas investment, interest in land, or rights or interests in securities; or
+- (a) the relevant Ministers consider that the overseas investment need not meet this criterion by reason of the circumstances relating to the particular overseas investment or section 12 interest or the nature of the land to which the section 12 interest relates (for example, its productive capacity); or
 - (b) the overseas person making the overseas investment belongs to a class of overseas persons, or the overseas investment transaction belongs to a class of transactions, that is exempted from this criterion by the relevant Ministers.
 
-(2) An exemption under subsection (1)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+(2) The relevant Ministers may also exempt a person or transaction from—
+
+- (a) the requirement that offers for acquisition must be on the open market:
+- (b) any other requirement in regulations about how farm land or section 12 interests must be advertised.
+
+**Restrictions on powers to exempt**
+
+(3) The relevant Ministers may grant an exemption under this section only if those Ministers consider that—
+
+- (a) there are circumstances that mean that it is necessary, appropriate, or desirable to provide an exemption; and
+- (b) the extent of the exemption is not broader than is reasonably necessary to address those circumstances.
+
+(4) In so considering, the relevant Ministers—
+
+- (a) must have regard to the purpose of this Act; and
+- (b) may have regard to any other factors that seem to those Ministers to be relevant to the circumstances.
+
+**Applications**
+
+(5) An application for an exemption under this section may be made at any time by written notice to the regulator accompanied by the fee required by regulations.
+
+**Conditions**
+
+(6) An exemption under this section may be made subject to any conditions.
+
+**Class exemptions**
+
+(7) An exemption made under subsection (1)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(8) The reasons of the relevant Ministers for granting the exemption must be published with the exemption.
+
+**Other exemptions**
+
+(9) An exemption made under subsection (1)(a) or (2) must be published on an Internet site maintained by, or on behalf of, the regulator, together with the reasons of the relevant Ministers for granting the exemption.
+
+(10) However, publication under subsection (9) may be deferred or dispensed with (in whole or in part) if the relevant Ministers are satisfied on reasonable grounds that good reason for withholding the exemption or the reasons (as the case may be) would exist under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), in which case the relevant Ministers must publish the reason for deferring or dispensing with publication and the grounds in support of that reason.
+
+**Maximum duration**
+
+(11) An exemption under this section may continue in force for not more than 5 years (and at the close of the date that is 5 years after the exemption first comes into force, the exemption must be treated as having been revoked unless it sooner is revoked or expires).
 
 **Example**
 
 |  |  |  |
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | The maker must publish it in the *Gazette* | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-|  | The Ministry of Foreign Affairs and Trade considers that the secondary legislation may have international transparency obligations under the CPTPP. As a result the maker may also have to comply with [s 75](../2019/58-legislation-act-2019.md#LMS260406) of the Legislation Act 2019 | LA19 [ss 74(2)](../2019/58-legislation-act-2019.md#LMS260122), [75](../2019/58-legislation-act-2019.md#LMS260406) |
+| **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
+|  | • publish it in the *Gazette* |  |
+|  | • publish it on a website maintained by, or on behalf of, the regulator |  |
 | **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Section 20(1)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 20(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 20: replaced, on 24 November 2021, by [section 11](../2021/17-overseas-investment-amendment-act-2021.md#LMS432772) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 
 </details>
 
@@ -1366,13 +1471,13 @@ The criteria for an overseas investment in significant business assets are both 
 
 **Investment by non-NZ government investors**
 
-- (a) a transaction of a kind described in [section 12(a)](#DLM358017) or [13(1)(c)](#DLM358019) of this Act, or in [section 57D(a)](../1996/88-fisheries-act-1996.md#DLM396304) of the Fisheries Act 1996, where, as a result of the acquisition, the relevant estate or interest in land, property, or fishing quota is acquired by a non-NZ government investor:
-- (b) a transaction of a kind described in [section 12(b)(i) or (ii)](#DLM358017) or [13(1)(a)](#DLM358019) of this Act, or in [section 57D(b)](../1996/88-fisheries-act-1996.md#DLM396304) of the Fisheries Act 1996, where, as a result of the acquisition, a non-NZ government investor has more than 25% ownership or control interest in A:
+- (a) a transaction of a kind described in [section 12(1)(a)](#DLM358017) or [13(1)(c)](#DLM358019) of this Act, or in [section 57D(a)](../1996/88-fisheries-act-1996.md#DLM396304) of the Fisheries Act 1996, where, as a result of the acquisition, the relevant estate or interest in land, property, or fishing quota is acquired by a non-NZ government investor:
+- (b) a transaction of a kind described in [section 12(1)(b)(i) or (ii)](#DLM358017) or [13(1)(a)](#DLM358019) of this Act, or in [section 57D(b)](../1996/88-fisheries-act-1996.md#DLM396304) of the Fisheries Act 1996, where, as a result of the acquisition, a non-NZ government investor has more than 25% ownership or control interest in A:
 
 **Investment in strategically important businesses**
 
-- (c) a transaction of a kind described in [section 12(a)](#DLM358017) where the estate or interest in land is used in carrying on a SIB:
-- (d) a transaction of a kind described in [section 12(b)(i) or (ii)](#DLM358017) or [13(1)(a)](#DLM358019) where A is carrying on a SIB:
+- (c) a transaction of a kind described in [section 12(1)(a)](#DLM358017) where the estate or interest in land is used in carrying on a SIB:
+- (d) a transaction of a kind described in [section 12(1)(b)(i) or (ii)](#DLM358017) or [13(1)(a)](#DLM358019) where A is carrying on a SIB:
 - (e) a transaction of a kind described in [section 13(1)(c)](#DLM358019) where the acquisition is of or includes property (including goodwill and other intangible assets) in New Zealand used in carrying on a SIB.
 
 (1A) However, for the purpose of subsection (1)(a) and (b), references to a “relevant government investor or investors” in the definition of relevant government enterprise in [section 6(1)](#DLM356891) include only relevant government investors from the same country.
@@ -1610,7 +1715,7 @@ An application for consent must be made in accordance with this Act and regulati
 (1) The following persons must apply for consent to an overseas investment transaction:
 
 - (a) each overseas person or associate making the overseas investment; and
-- (b) if the transaction comes within [section 12(b)](#DLM358017) or [section 13(1)(a)](#DLM358019) because of the issue, buyback, or cancellation of securities, and consent has not been obtained by a person under paragraph (a), the issuer of the securities.
+- (b) if the transaction comes within [section 12(1)(b)](#DLM358017) or [section 13(1)(a)](#DLM358019) because of the issue, buyback, or cancellation of securities, and consent has not been obtained by a person under paragraph (a), the issuer of the securities.
 
 (2) In addition, the regulator may require any other party to the overseas investment transaction, or any associate of the person referred to in subsection (1)(a) in relation to the overseas investment, to be a party to the application.
 
@@ -1699,7 +1804,7 @@ An application for consent must be made in accordance with this Act and regulati
 
 #### 25A Conditions of consent
 
-(1) A consent granted under this Act may, in addition to the automatic conditions in [sections 25B](#LMS111997), [25C](#LMS357667), and 25D and any conditions that this Act requires be imposed on the consent, be made subject to such other conditions (if any) that the relevant Minister or Ministers think appropriate.
+(1) A consent granted under this Act may, in addition to the automatic conditions in [sections 25B](#LMS111997), [25C](#LMS357667), and [25D](#LMS623448) and any conditions that this Act requires be imposed on the consent, be made subject to such other conditions (if any) that the relevant Minister or Ministers think appropriate.
 
 (2) Nothing in this Act limits the discretion of the relevant Minister or Ministers under subsection (1). For example, conditions of a consent may—
 
@@ -1740,6 +1845,24 @@ It is a condition of every consent relating to a transaction of national interes
 <details><summary>Amendment history</summary>
 
 - Section 25C: inserted, on 16 June 2020, by [section 20](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342425) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
+</details>
+
+<a id="LMS623448"></a>
+
+#### 25D Automatic condition: transactions involving fresh or seawater areas
+
+(1) [Schedule 5](#LMS623503) applies if—
+
+- (a) an overseas person or their associate obtains consent for an overseas investment in sensitive land; and
+- (b) the section 12 interest to be acquired is or includes a fresh or seawater interest; and
+- (c) the criteria that were satisfied as part of the application for consent included the benefit to New Zealand test.
+
+(2) If [Schedule 5](#LMS623503) applies, it is a condition of every consent, whether or not it is stated in the consent, that each consent holder must comply with the provisions of that schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 25D: inserted, on 24 November 2021, by [section 17](../2021/17-overseas-investment-amendment-act-2021.md#LMS342713) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 
 </details>
 
@@ -3082,7 +3205,7 @@ The regulator may defer or dispense with publication of a matter under this subp
 
 #### 51C Conveyancer must obtain and keep statement
 
-(1) A conveyancer must not lodge, or direct the lodgement of, the instrument referred to in [section 51A(1)(c)](#LMS112015) if the conveyancer—
+(1) A conveyancer must not lodge, or direct the lodgement of, the instrument referred to in [section 51A(1)(b)](#LMS112015) if the conveyancer—
 
 - (a) has not obtained the statement or a copy of the statement that is required to be provided under [section 51A(5) or (6)](#LMS112015); or
 - (b) has reasonable grounds for believing that the statement or copy that is provided is not correct in a material particular.
@@ -3645,16 +3768,13 @@ The purpose of [sections 61C](#LMS112018) and [61D](#LMS112019) is to—
 
 #### 62 Foreshore, seabed, riverbed, or lakebed acquired by the Crown under consent process is not subdivision
 
-Nothing in [section 11](../1991/69-resource-management-act-1991.md#DLM231942) or [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 applies to—
-
-- (a) any acquisition by the Crown of land as a direct or indirect consequence of an offer made to the Crown to satisfy [section 16A(4)(f)](#LMS110592) or [17(2)(f)](#DLM358028); or
-- (b) any matter incidental to, or required for the purpose of, any acquisition of that kind.
-
 <details><summary>Amendment history</summary>
 
-- Section 62(a): amended, on 22 October 2018, by [section 24](../2018/25-overseas-investment-amendment-act-2018.md#LMS46174) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 62: repealed, on 24 November 2021, by [section 27](../2021/17-overseas-investment-amendment-act-2021.md#LMS342727) of the Overseas Investment Amendment Act 2021 (2021 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM358086"></a>
 
@@ -6749,8 +6869,8 @@ A applies for consent on the basis of the commitment to reside in New Zealand te
 
 (1) The relevant Ministers may decide not to impose a condition requiring the on-sale outcome if—
 
-- (a) a person (**OP**) has applied for consent under the benefit to New Zealand test in respect of an acquisition of rights or interests in securities referred to in [section 12(b)](#DLM358017); and
-- (b) as a result of that acquisition, OP will have an indirect interest or a minority interest in an overseas person (**A**) that directly owns or controls an estate or interest in residential land described in [section 12(a)](#DLM358017) (the **relevant land**).
+- (a) a person (**OP**) has applied for consent under the benefit to New Zealand test in respect of an acquisition of rights or interests in securities referred to in [section 12(1)(b)](#DLM358017); and
+- (b) as a result of that acquisition, OP will have an indirect interest or a minority interest in an overseas person (**A**) that directly owns or controls an estate or interest in residential land described in [section 12(1)(a)](#DLM358017) (the **relevant land**).
 
 (2) The exemption applies if the relevant Ministers are satisfied that, by reason of the circumstances relating to OP and the degree of control that OP will have in A, OP and its associates would not have, or would be unlikely to exercise or control the exercise of, any substantial influence over the relevant land.
 
@@ -6807,7 +6927,7 @@ A transaction does not require consent for the purposes of [section 10(1)(a)](#D
 
 #### 2 Periodic lease
 
-(1) A transaction does not require consent for the purposes of [section 10(1)(a)](#DLM358014) to the extent that it will result in an overseas investment in sensitive land if the estate or interest in land described in [section 12(a)](#DLM358017) is a periodic lease.
+(1) A transaction does not require consent for the purposes of [section 10(1)(a)](#DLM358014) to the extent that it will result in an overseas investment in sensitive land if the estate or interest in land described in [section 12(1)(a)](#DLM358017) is a periodic lease.
 
 (2) In this clause, **periodic lease** means a lease that—
 
@@ -6829,7 +6949,7 @@ A transaction does not require consent for the purposes of [section 10(1)(a)](#D
 
 (1) A transaction does not require consent for the purposes of [section 10(1)(a)](#DLM358014) to the extent that it will result in an overseas investment in sensitive land if—
 
-- (a) the estate or interest in land described in [section 12(a)](#DLM358017) is a residential tenancy for a term of less than 5 years (including rights of renewal, whether of the grantor or grantee); and
+- (a) the estate or interest in land described in [section 12(1)(a)](#DLM358017) is a residential tenancy for a term of less than 5 years (including rights of renewal, whether of the grantor or grantee); and
 - (b) the relevant land is residential (but not otherwise sensitive) land.
 
 (2) In this clause, **residential tenancy** means a tenancy to which the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) applies (including a periodic tenancy within the meaning of [section 2(1)](../1986/120-residential-tenancies-act-1986.md#DLM94283) of that Act).
@@ -6943,7 +7063,7 @@ OP2 later buys a different apartment to which the exemption certificate does not
 
 (2) Subclause (3) applies to a transaction that will result in an overseas investment in sensitive land (the **relevant forestry investment**) if—
 
-- (a) the relevant forestry investment is the acquisition of rights or interests in securities of a person who owns or controls (directly or indirectly) a forestry right that is an interest in land described in [section 12(a)](#DLM358017) (the **relevant forestry right**); and
+- (a) the relevant forestry investment is the acquisition of rights or interests in securities of a person who owns or controls (directly or indirectly) a forestry right that is an interest in land described in [section 12(1)(a)](#DLM358017) (the **relevant forestry right**); and
 - (b) the area of the relevant forestry right is less than 1 000 hectares.
 
 (3) To the extent that the transaction will result in the relevant forestry investment, it does not require consent for the purposes of [section 10(1)(a)](#DLM358014) in relation to the relevant forestry right.
@@ -7014,7 +7134,7 @@ OP2 later buys a different apartment to which the exemption certificate does not
 
 (2) Subclause (3) applies to a transaction that will result in an overseas investment in sensitive land (the **relevant profit investment**) if—
 
-- (a) the relevant *profit* investment is the acquisition of rights or interests in securities of a person who owns or controls (directly or indirectly) a regulated *profit à prendre* that is an interest in land described in [section 12(a)](#DLM358017) but is not a forestry right (the **relevant profit**); and
+- (a) the relevant *profit* investment is the acquisition of rights or interests in securities of a person who owns or controls (directly or indirectly) a regulated *profit à prendre* that is an interest in land described in [section 12(1)(a)](#DLM358017) but is not a forestry right (the **relevant profit**); and
 - (b) the area of the relevant *profit* is less than 5 hectares.
 
 (3) To the extent that the transaction will result in the relevant *profit* investment, it does not require consent for the purposes of [section 10(1)(a)](#DLM358014) in relation to the relevant *profit*.
@@ -7250,6 +7370,503 @@ The relevant Ministers may revoke or vary a standing consent (including by varyi
 #### 7 Schedule does not limit other provisions
 
 This schedule does not limit other provisions of this Act (for example, [subpart 2](#DLM358032) of Part 2).
+
+<a id="LMS623503"></a>
+
+## Schedule 5 Fresh or seawater areas
+
+[s 25D](#LMS623448)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623477"></a>
+
+## Part 1 Application and interpretation
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 1: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623456"></a>
+
+#### 1 Which owners of land this schedule applies to
+
+(1) This schedule gives the Crown the right to acquire fresh or seawater interests from the owners of the fresh or seawater interests.
+
+(2) In this schedule, **owner**, in relation to a fresh or seawater interest, means—
+
+**Overseas person and their associate**
+
+- (a) the relevant overseas person that acquires the fresh or seawater interest as a result of an overseas investment in sensitive land; and
+- (b) any owner (as defined in [section 5(1)](../2017/30-land-transfer-act-2017.md#DLM6731040) of the Land Transfer Act 2017) of the fresh or seawater interest that is an associate of the relevant overseas person; and
+
+**Other owners, but only if a notice is registered or covenant is entered into**
+
+- (c) if a water areas acquisition notice has been registered under [clause 12](#LMS623488) or [18](#LMS623497) in relation to the fresh or seawater interest, any other owner (as defined in [section 5(1)](../2017/30-land-transfer-act-2017.md#DLM6731040) of the Land Transfer Act 2017) of that fresh or seawater interest; and
+- (d) if a water areas acquisition notice has been provided under [clause 19](#LMS623498), any owner (as defined in [section 5(1)](../2017/30-land-transfer-act-2017.md#DLM6731040) of the Land Transfer Act 2017) of that fresh or seawater interest that has notice of the Crown’s right to acquire the fresh or seawater interest.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 1: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623476"></a>
+
+#### 2 Interpretation
+
+In this schedule,—
+
+**fresh or seawater area** means any part of the relevant land that is marine or coastal area, the bed of a lake, or the bed of a river, and a reference to a **fresh or seawater area** is a reference to the whole or any part of that area
+
+**fresh or seawater interest** means the freehold estate or pastoral lease interest that relates to the fresh or seawater area
+
+**owner** has the meaning set out in [clause 1(2)](#LMS623456)
+
+**pastoral lease** has the meaning set out in [section 2](../1998/65-crown-pastoral-land-act-1998.md#DLM426899) of the Crown Pastoral Land Act 1998
+
+**prescribed manner** means the manner prescribed in regulations under [clause 22](#LMS623501)
+
+**record of title** has the meaning set out in [section 5(1)](../2017/30-land-transfer-act-2017.md#DLM6731040) of the Land Transfer Act 2017
+
+**Registrar** means the Registrar-General of Land
+
+**water areas acquisition notice** means a notice under [clause 12](#LMS623488) or [19](#LMS623498)
+
+**water areas covenant** means a covenant between an owner and the Crown under [clause 20](#LMS623499) on the terms and in the form prescribed by regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 2: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623486"></a>
+
+## Part 2 Crown acquisition of fresh or seawater interest
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 2: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623478"></a>
+
+#### 3 Crown must acquire fresh or seawater interest
+
+(1) The Crown must acquire, and the owner must allow the Crown to acquire, the fresh or seawater interest in accordance with this schedule.
+
+(2) The Crown must acquire the fresh or seawater interest before the water areas acquisition notice expires (*see* [clause 14](#LMS623490)).
+
+(3) However, the Crown need not acquire the fresh or seawater interest if the owner is notified of a decision not to acquire in accordance with [clause 4](#LMS623479) or [5](#LMS623480).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 3: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623479"></a>
+
+#### 4 Acquisition not required if amenity and conservation value outweighed
+
+(1) The Crown may decide not to acquire a fresh or seawater interest (in whole or in part) if the Minister for Land Information is not satisfied that the amenity and conservation value of the fresh or seawater area outweighs the potential risks, liability, and costs of acquisition and ownership of the area.
+
+(2) A decision not to acquire a fresh or seawater interest must be notified in writing to the owner of the fresh or seawater interest.
+
+(3) The notice must be given no later than the date prescribed in regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 4: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623480"></a>
+
+#### 5 Acquisition not required if Minister not satisfied with amount of compensation to be paid
+
+(1) The Crown may decide not to acquire a fresh or seawater interest (in whole or in part) if the Minister for Land Information is not satisfied with—
+
+- (a) the amount of compensation to be paid under [clauses 9](#LMS623484) and [10](#LMS623485); or
+- (b) if the compensation payable under [clause 10](#LMS623485) has not yet been assessed, the amount of compensation to be paid under [clause 9](#LMS623484) and likely to be paid under clause 10.
+
+(2) A decision not to acquire a fresh or seawater interest must be notified in writing to the owner of the fresh or seawater interest.
+
+(3) The notice must be given no later than the date prescribed in regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 5: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623481"></a>
+
+#### 6 Terms of acquisition
+
+(1) Unless the Crown and the owner of a fresh or seawater interest agree otherwise, the terms of the acquisition are those prescribed in regulations.
+
+(2) The Crown and the owner may agree amendments, additions, and deletions to the terms of the acquisition.
+
+(3) An agreement under subclause (2), when recorded in an instrument registered under [clause 13](#LMS623489), runs with and binds the land that is subject to the water areas acquisition notice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 6: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623482"></a>
+
+#### 7 Manner of acquisition
+
+(1) The Minister for Land Information may, by notice in the *Gazette*, vest a fresh or seawater area in the Crown.
+
+(2) Before making a notice under subclause (1), the Minister for Land Information must—
+
+- (a) ensure that any requirements or steps prescribed in regulations are met or taken; and
+- (b) agree or determine the amount of compensation to be paid to the owner in accordance with [clause 9](#LMS623484).
+
+(3) If a notice is made under subclause (1),—
+
+- (a) any part of the fresh or seawater area that is marine and coastal area vests in the Crown (and, to avoid doubt, becomes part of the common marine and coastal area under the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102)); and
+- (b) any other part of the fresh or seawater area that is the bed of a lake or a river vests in the Crown as Crown land under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
+
+(4) The Minister for Land Information must lodge the notice with the Registrar in the prescribed manner.
+
+(5) On receipt of a notice, the Registrar must—
+
+- (a) register the notice:
+- (b) cancel any relevant water areas acquisition notice:
+- (c) comply with [clause 16](#LMS623494) (if applicable).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 7: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623483"></a>
+
+#### 8 Effect of acquisition on estates or interests in land
+
+A fresh or seawater area is vested in the Crown free from all estates or interests in land including any encumbrances (without the necessity of any instrument of release or discharge or otherwise), except any estate or interest in land prescribed in regulations or specified in the notice under [clause 7](#LMS623482) as an interest to which the vesting does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 8: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623484"></a>
+
+#### 9 Compensation payable to owner of fresh or seawater interest
+
+(1) An owner of a fresh or seawater interest is entitled to claim compensation from the Crown.
+
+(2) The compensation may be claimed and must be determined in the manner prescribed by regulations.
+
+(3) However, the Crown and the owner may agree a different amount or procedure for determining an amount of compensation.
+
+(4) An agreement under subclause (3), when recorded in an instrument registered under [clause 13](#LMS623489), runs with and binds the land that is subject to the water areas acquisition notice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 9: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623485"></a>
+
+#### 10 Compensation payable for other registered interests in land
+
+(1) Any other registered owner of an estate or interest in land that is extinguished because of the operation of [clause 8](#LMS623483) is entitled to claim compensation from the Crown.
+
+(2) The compensation may be claimed and must be determined in the manner prescribed by regulations.
+
+(3) However, the Crown and the person may agree a different amount or procedure for determining an amount of compensation.
+
+(4) However, a person is not entitled to compensation if either or both of the following apply:
+
+- (a) the water areas acquisition notice has priority over the instrument relating to the person’s estate or interest (*see* [section 35](../2017/30-land-transfer-act-2017.md#DLM6731151) of the Land Transfer Act 2017):
+- (b) the person consented to the registration of the water areas acquisition notice.
+
+(5) The consent of a person under subclause (4) binds—
+
+- (a) that person; and
+- (b) any person who subsequently derives their estate or interest from that person.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 10: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623492"></a>
+
+## Part 3 Water areas acquisition notice
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 3: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623487"></a>
+
+#### 11 Crown’s right is interest in land
+
+The Crown’s right to acquire a fresh or seawater area under this schedule is an interest in land within the meaning of [section 51](../2017/30-land-transfer-act-2017.md#DLM6731181) of the Land Transfer Act 2017.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 11: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623488"></a>
+
+#### 12 Registration of water areas acquisition notice
+
+(1) The Crown’s right must be registered by lodging a water areas acquisition notice for registration with the Registrar in the prescribed manner.
+
+(2) The Registrar must register a water areas acquisition notice on receipt of a notice.
+
+(3) Every water areas acquisition notice, when registered, runs with and binds the land that is subject to the water areas acquisition notice.
+
+(4) Subclause (3) applies despite anything to the contrary in [section 103](../2017/30-land-transfer-act-2017.md#DLM6731246) of the Land Transfer Act 2017.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 12: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623489"></a>
+
+#### 13 Variation of water areas acquisition notice
+
+(1) The following may be registered by lodging an instrument varying the water areas acquisition notice with the Registrar in the prescribed manner:
+
+- (a) an agreement under [clause 6](#LMS623481) (relating to the terms of the acquisition):
+- (b) an agreement under [clause 9](#LMS623484) (relating to the compensation payable to the owner of the fresh or seawater interest):
+- (c) an extension under [clause 14](#LMS623490) (relating to the term of the water areas acquisition notice).
+
+(2) The Registrar must register a variation instrument on receipt of an instrument.
+
+(3) The consent of a registered mortgagee of an estate or interest in the fresh or seawater area must be obtained before registration of the instrument.
+
+(4) The consent of a mortgagee under subclause (3) binds—
+
+- (a) the mortgagee; and
+- (b) any person who subsequently derives an interest in the mortgage from the mortgagee.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 13: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623490"></a>
+
+#### 14 Expiration of water areas acquisition notice
+
+(1) A water areas acquisition notice expires at the end of the term prescribed in regulations.
+
+(2) However, the Crown and the owner may agree an extension (but not a reduction) of the term of a water areas acquisition notice.
+
+(3) An extension under subclause (2), when recorded in an instrument registered under [clause 13](#LMS623489), runs with and binds the land that is subject to the water areas acquisition notice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 14: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623491"></a>
+
+#### 15 Cancellation of water areas acquisition notice
+
+(1) A water areas acquisition notice may be cancelled if—
+
+- (a) the Crown gives a notice under [clause 4](#LMS623479) or [5](#LMS623480):
+- (b) the water areas acquisition notice has expired (*see* [clause 14](#LMS623490)):
+- (c) the Minister for Land Information is satisfied that a record of title does not contain any fresh or seawater areas:
+- (d) any other event specified in regulations occurs.
+
+(2) The cancellation of a water areas acquisition notice may be registered by lodging an instrument cancelling the notice with the Registrar in the prescribed manner.
+
+(3) The Registrar must cancel a water areas acquisition notice on receipt of an instrument.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 15: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623502"></a>
+
+## Part 4 Miscellaneous provisions
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 4: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623494"></a>
+
+#### 16 Cancellation and issue of records of title
+
+(1) If any record of title comprises any fresh or seawater area that is vested under [clause 7](#LMS623482) and any adjacent land (the **adjacent land**), the Registrar must, despite anything in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002),—
+
+- (a) cancel the record of title that comprises the fresh or seawater area and the adjacent land; and
+- (b) issue a record of title in the name of the owner of the adjacent land for the adjacent land; and
+- (c) note any current registered interest or current registered notification that relates to the adjacent land against that record of title in the order in which it appears on the record of title cancelled under paragraph (a); and
+- (d) issue a record of title for any current registered notification, or registered estate or interest not extinguished because of the operation of [clause 8](#LMS623483), that relates to the fresh or seawater area that was part of the record of title cancelled under paragraph (a).
+
+(2) The Registrar may require the Minister for Land Information or the owner to deposit any survey plan necessary for the issue of a record of title under subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 16: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623495"></a>
+
+#### 17 Acquisition relating to Māori freehold land
+
+If the owner’s acquisition of the relevant fresh or seawater interest is confirmed by the Māori Land Court under [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) (the Maori Land Act 1993), that confirmation includes a confirmation of the Crown’s right to acquire the fresh or seawater interest (and, for the avoidance of doubt, the notice under [clause 7](#LMS623482) and the water areas acquisition notice (including any variations to that notice) need not be separately confirmed by the court).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 17: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623497"></a>
+
+#### 18 Water areas acquisition notice relating to fresh or seawater interest held off-register: notice on adjacent title
+
+(1) This clause applies if—
+
+- (a) a water areas acquisition notice cannot be registered against a record of title relating to a fresh or seawater area (for example, because it is a presumptive interest only or there is no record of title for the fresh or seawater interest for any other reason); and
+- (b) the owner of the fresh or seawater interest is also the registered owner of a record of title relating to land adjoining the fresh or seawater area (an **adjacent title**).
+
+(2) A water areas acquisition notice may instead be registered against the adjacent title.
+
+(3) [Clauses 7](#LMS623482), [8](#LMS623483), and [10](#LMS623485) do not apply in relation to the fresh or seawater interest.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 18: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623498"></a>
+
+#### 19 Water areas acquisition notice relating to fresh or seawater interest held off-register: owner does not own adjacent title
+
+(1) This clause applies if—
+
+- (a) a water areas acquisition notice cannot be registered against a record of title relating to a fresh or seawater area under [clause 12](#LMS623488) (for example, because it is a presumptive interest only or there is no record of title for the fresh or seawater interest for any other reason); and
+- (b) [clause 18(1)(b)](#LMS623497) does not apply (that is, the owner of the fresh or seawater interest is not also the registered owner of an adjacent title).
+
+(2) The owner of the fresh or seawater interest must provide a water areas acquisition notice to the Crown in the prescribed manner.
+
+(3) [Clauses 7](#LMS623482), [8](#LMS623483), [10](#LMS623485), [12](#LMS623488), [13](#LMS623489), [14(3)](#LMS623490), and [15(2) and (3)](#LMS623491) do not apply in relation to the fresh or seawater interest.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 19: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623499"></a>
+
+#### 20 Acquisition relating to fresh or seawater interest held off-register
+
+(1) This clause applies, in place of [clause 7](#LMS623482), in the circumstances described in [clauses 18(1)](#LMS623497) and [19(1)](#LMS623498).
+
+(2) The Minister for Land Information may, by requiring the owner to grant a water areas covenant to the Crown, acquire the fresh or seawater interest.
+
+(3) Before requiring the grant of a water areas covenant, the Minister for Land Information must—
+
+- (a) ensure that any requirements or steps prescribed in regulations are met or taken; and
+- (b) agree or determine the amount of compensation to be paid to the owner in accordance with [clause 9](#LMS623484).
+
+(4) If the owner of the fresh or seawater interest is also the registered owner of an adjacent title, a water areas covenant may be registered against the adjacent title.
+
+(5) The Crown only acquires the fresh or seawater interest under this clause to the extent that there is no better claim to the fresh or seawater interest than the claim that the owner had immediately prior to the vesting.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 20: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623500"></a>
+
+#### 21 Acquisition is not subdivision
+
+Nothing in [section 11](../1991/69-resource-management-act-1991.md#DLM231942) or [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 applies to—
+
+- (a) any acquisition by the Crown of land as a direct or indirect consequence of the operation of this schedule; or
+- (b) any matter incidental to, or required for the purpose of, any acquisition of that kind.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 21: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
+
+<a id="LMS623501"></a>
+
+#### 22 Regulations regarding acquisition of fresh or seawater areas
+
+(1) For the purposes of this schedule, the Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for the purposes of this schedule that prescribe any or all of the following:
+
+- (a) the terms and form of a water areas acquisition notice:
+- (b) the date before which a notice under [clause 4](#LMS623479) or [5](#LMS623480) must be given:
+- (c) the terms of the acquisition for the purposes of [clause 6](#LMS623481):
+- (d) processes or steps for the purposes of [clause 7](#LMS623482) (for example, requirements to survey the fresh or seawater area or the adjacent land (as defined in [clause 16](#LMS623494))):
+- (e) interests in land for the purposes of [clause 8](#LMS623483):
+- (f) the process for claiming and determining compensation payable to an owner of a fresh or seawater interest for the purposes of [clauses 9](#LMS623484) and [10](#LMS623485), including—
+  - (i) the manner in which compensation may be claimed and the consequences of failure to claim compensation:
+  - (ii) a procedure for determining compensation:
+- (g) an event for the purposes of [clause 15](#LMS623491):
+- (h) the terms and form of a water areas covenant:
+- (i) for the purposes of any provision of this schedule that requires a thing to be done in a prescribed manner, the manner in which the thing must be done, including—
+  - (i) by whom, when, where, and how the thing must be done:
+  - (ii) any form that must be used in connection with doing the thing:
+  - (iii) any information or other evidence or documents that must be provided in connection with the thing.
+
+(2) Regulations made under this clause are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 22: inserted, on 24 November 2021, by [section 36](../2021/17-overseas-investment-amendment-act-2021.md#LMS342745) of the Overseas Investment Amendment Act 2021 (2021 No 17).
+
+</details>
 
 **Notes**
 
