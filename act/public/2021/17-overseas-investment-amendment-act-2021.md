@@ -9,11 +9,19 @@ assent: "2021-05-24"
 
 # Overseas Investment Amendment Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/17-overseas-investment-amendment-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/17-overseas-investment-amendment-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/17-overseas-investment-amendment-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/17/en/2021-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/17-overseas-investment-amendment-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/17-overseas-investment-amendment-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/17-overseas-investment-amendment-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/17/en/2021-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 November 2021
 
 **Assent:** 24 May 2021
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Treasury.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -36,7 +44,7 @@ This Act is the Overseas Investment Amendment Act 2021.
   - (ii) [sections 9(3) and (4)](#LMS342706), [27](#LMS342727), and [36](#LMS342745) (which relate to special land/fresh or seawater areas):
   - (iii) [section 11](#LMS432772) (which relates to farm land advertising):
   - (iv) [section 17](#LMS342713) (which relates to automatic conditions for fresh or seawater areas):
-- (b) [sections 9(1) and (2)](#LMS342706) and [10](#LMS342708) (replacement of [sections 16A(1)](../2005/82-overseas-investment-act-2005.md#LMS110592) and [17](../2005/82-overseas-investment-act-2005.md#DLM358028) (which relate to the benefit test) and [subpart 1](#LMS342751) of Part 2 (fisheries) come into force on a date appointed by the Governor-General by Order in Council or, if not earlier brought into force, 1 year after the date on which this Act receives the Royal assent.
+- (b) [sections 9(1) and (2)](#LMS342706) and [10](#LMS342708) (replacement of sections 16A(1) and 17 (which relate to the benefit test) and [subpart 1](#LMS342751) of Part 2 (fisheries) come into force on a date appointed by the Governor-General by Order in Council or, if not earlier brought into force, 1 year after the date on which this Act receives the Royal assent.
 
 (3) In subsection (2)(a) and (b), 1 or more orders may be made appointing different dates for different provisions and for different purposes.
 
@@ -53,6 +61,12 @@ This Act is the Overseas Investment Amendment Act 2021.
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2)(b): sections 9(1) and (2), and 10, and subpart 1 of Part 2 brought into force, on 24 November 2021, by [clause 2](../../../secondary-legislation/pco-drafted/2021/331-overseas-investment-amendment-act-2021-commencement-order-benefit-test-and.md#LMS570261) of the Overseas Investment Amendment Act 2021 Commencement Order (Benefit Test and Fisheries) 2021 (LI 2021/331).
+
+</details>
 
 <a id="LMS342746"></a>
 
@@ -80,7 +94,7 @@ OIC LI 2021/331 2021-11-24
 
 [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880)
 
-Sections 9(1) & (2), 10 (re replacement of ss 16A(1) & 17), subpart 1 of Part 2 (see s 2(2)(b)).
+Sections 9(1) & (2), 10, and subpart 1 of Part 2 (see s 2(2)(b)).
 
 <a id="LMS342686"></a>
 
@@ -893,11 +907,11 @@ After [Schedule 4](../2005/82-overseas-investment-act-2005.md#LMS111264), insert
 
 This subpart amends the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191).
 
-2022-05-24
+OIC LI 2021/331 2021-11-24
 
 [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
 
-See s 2(2)(b). Can be brought into force earlier, and different provisions can be brought into force on different dates.
+See s 2(2)(b). Subpart 1 of Part 2 brought into force by the Overseas Investment Amendment Act 2021 Commencement Order (Benefit Test and Fisheries) 2021.
 
 <a id="LMS342750"></a>
 
@@ -1416,18 +1430,22 @@ In [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definit
 > | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 > | *This note is not part of the Act.* |  |  |
 
-**Legislative history**
+**Notes**
 
-2020-05-14 Introduction (Bill 265–1), first reading and referral to Finance and Expenditure Committee
+### 1 General
 
-2021-03-04 Reported from Finance and Expenditure Committee (Bill 265–2)
+This is a consolidation of the Overseas Investment Amendment Act 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2021-05-13 Second reading
+### 2 Legal status
 
-2021-05-18 Committee of the whole House
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2021-05-19 Third reading
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2021-05-24 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Treasury.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Overseas Investment Amendment Act 2021 Commencement Order (Benefit Test and Fisheries) 2021](../../../secondary-legislation/pco-drafted/2021/331-overseas-investment-amendment-act-2021-commencement-order-benefit-test-and.md#LMS570257) (LI 2021/331)
