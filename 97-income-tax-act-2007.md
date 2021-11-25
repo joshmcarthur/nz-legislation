@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2021-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 25 November 2021
 
 **Assent:** 1 November 2007
 
@@ -83739,7 +83739,7 @@ amount, beneficiary income, Commissioner, family scheme income, income year, pay
 - (i) a payment under an insurance contract, other than a payment for a loss of income:
 - (j) compensation for a loss other than a loss of income:
 - (jb) a loan made under the small business cashflow scheme:
-- (jc) a payment made under the COVID-19 resurgence support payments scheme, as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994:
+- (jc) a payment made under the COVID-19 resurgence support payments scheme, or another COVID-19 support payments scheme, as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994:
 - (k) lump sum compensation under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
 - (kb) a payment of a foster care allowance under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989:
 - (kc) a payment under [section 386AAG](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS223421) or [386B](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Oranga Tamariki Act 1989:
@@ -83771,6 +83771,7 @@ assessable income, dispose, exempt income, family scheme income, income, income 
 - Section MB 13(2)(g): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section MB 13(2)(jb): inserted (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section MB 13(2)(jc): inserted, on 18 February 2021, by [section 9](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452952) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
+- Section MB 13(2)(jc): amended, on 25 November 2021, by [section 9](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602694) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section MB 13(2)(kb): inserted (with effect on 1 April 2011), on 2 November 2012, by [section 123](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985894) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MB 13(2)(kb): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section MB 13(2)(kc): inserted, on 1 July 2019, by [section 70](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175805) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
@@ -85551,7 +85552,7 @@ amount, apply, Commissioner, family scheme, income tax liability, notice of enti
 (1) The Governor-General may, by Order in Council,—
 
 - (a) increase the amounts in [section MD 3(4)(a) and (b)](#DLM1518515) (Calculation of family tax credit) by amounts that—
-  - (i) correspond to the movement in the New Zealand Consumers Price Index that has not yet been taken into account by an increase:
+  - (i) correspond to the movement in the New Zealand Consumers Price Index after the quarter ended with 30 September 2021 that has not yet been taken into account by an increase:
   - (ii) are rounded up to the nearest whole dollar, without affecting the calculation of later increases made under this paragraph:
 - (ab) *\[Repealed\]*
 - (b) increase the amounts appearing as items in the formula for the in-work tax credit set out in [section MD 10(3)](#DLM1518534) (Calculation of in-work tax credit):
@@ -85559,7 +85560,7 @@ amount, apply, Commissioner, family scheme, income tax liability, notice of enti
 - (cb) increase the amounts appearing as the amount of the threshold set out in [section MD 13(3)](#DLM1518553):
 - (d) increase the amount appearing as an item in the formula for the minimum family tax credit in [section ME 1(3)](#DLM1518564) (Minimum family tax credit):
 - (db) change the amounts in [section MG 2(2)(a)](#LMS63785) (Best Start tax credit) by an amount that—
-  - (i) corresponds to the movement in the New Zealand Consumers Price Index that has not yet been taken into account by an increase:
+  - (i) corresponds to the movement in the New Zealand Consumers Price Index after the quarter ended with 30 September 2021 that has not yet been taken into account by an increase:
   - (ii) is rounded up to the nearest whole dollar, without affecting the calculation of later increases made under this paragraph:
 - (dc) change the amounts in [section MG 3(2)(a)](#LMS63788) (Best Start tax credit abatement):
 - (e) replace [schedule 31](#DLM1523391) (Annualised equivalent amount for [Part M](#DLM1518405)).
@@ -85568,23 +85569,23 @@ amount, apply, Commissioner, family scheme, income tax liability, notice of enti
 
 (2) An Order in Council under subsection (1)(a),—
 
-- (a) in the case of the first Order in Council made under subsection (1)(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 October 2008 is 5% or more:
-- (b) in the case of the second Order in Council under subsection (1)(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 July 2018 is 5% or more:
+- (a) *\[Repealed\]*
+- (b) in the case of the first Order in Council made under subsection (1)(a) after the date on which the [Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602669) receives the Royal assent, must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 October 2021 is 5% or more:
 - (c) in the case of a subsequent Order in Council under subsection (1)(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on the date when the requirement to make the immediately preceding adjustment arose is 5% or more.
 
 **Order in Council under subsection (1)(db): requirements**
 
 (2BA) An Order in Council under subsection (1)(db),—
 
-- (a) in the case of the first Order in Council made under subsection (1)(db), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 July 2018 is 5% or more:
+- (a) in the case of the first Order in Council made under subsection (1)(db) after the date on which the [Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602669) receives the Royal assent, must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 October 2021 is 5% or more:
 - (b) in the case of a subsequent Order in Council under subsection (1)(db), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on the date when the requirement to make the immediately preceding adjustment arose is 5% or more.
 
 **How movement in CPI determined**
 
 (2B) For the purposes of subsections (1)(a)(i) and (db)(i), (2), and (2BA), a movement in the New Zealand Consumers Price Index over a period is determined by comparing the following numbers:
 
-- (a) the number that, when the period started, was the most recent quarterly index number of the New Zealand Consumers Price Index all groups excluding cigarettes and other tobacco products:
-- (b) the number that, when the period ended, was the most recent quarterly index number of the New Zealand Consumers Price Index all groups excluding cigarettes and other tobacco products.
+- (a) the number that, when the period started, was the most recent quarterly index number of the New Zealand Consumers Price Index (All Groups) published by Statistics New Zealand:
+- (b) the number that, when the period ended, was the most recent quarterly index number of the New Zealand Consumers Price Index (All Groups) published by Statistics New Zealand.
 
 **Order in Council under subsection (1)(ab)**
 
@@ -85609,7 +85610,7 @@ amount, apply, Commissioner, family scheme, income tax liability, notice of enti
 - (a) in the case of the first review, not later than 30 June 2008; and
 - (b) in the case of subsequent reviews, not later than 30 June in the third year after each preceding review.
 
-amount, family tax credit, in-work tax credit, minimum family tax credit
+amount, family tax credit, in-work tax credit, minimum family tax credit, quarter
 
 2004 No 35 s [KD 5C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -85629,22 +85630,26 @@ amount, family tax credit, in-work tax credit, minimum family tax credit
 - Section MF 7(1)(a): amended, on 24 May 2011, by [section 6(1)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(1)(a): amended (with effect on 20 May 2010), on 28 May 2010, by [section 94(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(a): amended, on 1 April 2008, by [section 489(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 7(1)(a)(i): replaced, on 1 April 2018, by [section 56(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) (and see [section 56(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 7(1)(a)(i): replaced, on 25 November 2021, by [section 13(1)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602698) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section MF 7(1)(ab): repealed (with effect on 1 July 2018), on 18 March 2019, by [section 241(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55570) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MF 7(1)(b): amended, on 1 April 2008, by [section 489(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(1)(c): repealed, on 30 March 2021, by [section 123(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352660) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section MF 7(1)(cb): inserted (with effect on 20 May 2010), on 28 May 2010, by [section 94(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(d): amended, on 1 April 2008, by [section 489(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(1)(db): inserted, on 1 July 2018, by [section 21(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512348) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 7(1)(db)(i): replaced, on 25 November 2021, by [section 13(2)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602698) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section MF 7(1)(dc): inserted, on 1 July 2018, by [section 21(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512348) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
-- Section MF 7(2)(a): replaced, on 1 April 2018, by [section 56(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) (and see [section 56(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
-- Section MF 7(2)(b): replaced, on 1 April 2018, by [section 56(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) (and see [section 56(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 7(2)(a): repealed, on 25 November 2021, by [section 13(3)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602698) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
+- Section MF 7(2)(b): replaced, on 25 November 2021, by [section 13(3)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602698) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section MF 7(2)(c): inserted, on 1 April 2018, by [section 56(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) (and see [section 56(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2BA) heading: inserted, on 1 July 2018, by [section 21(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512348) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2BA): inserted, on 1 July 2018, by [section 21(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512348) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 7(2BA)(a): replaced, on 25 November 2021, by [section 13(4)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602698) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section MF 7(2B) heading: replaced, on 1 April 2018, by [section 56(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) (and see [section 56(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2B): replaced, on 1 April 2018, by [section 56(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) (and see [section 56(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2B): amended, on 1 July 2018, by [section 21(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512348) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 7(2B)(a): replaced, on 25 November 2021, by [section 13(5)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602698) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
+- Section MF 7(2B)(b): replaced, on 25 November 2021, by [section 13(5)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602698) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section MF 7(2C) heading: repealed (with effect on 1 July 2018), on 18 March 2019, pursuant to [section 241(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55570) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MF 7(2C): repealed (with effect on 1 July 2018), on 18 March 2019, by [section 241(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55570) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MF 7(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -85660,6 +85665,7 @@ amount, family tax credit, in-work tax credit, minimum family tax credit
 - Section MF 7 list of defined terms **in-work tax credit**: inserted, on 1 April 2008, by [section 489(6)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms **minimum family tax credit**: inserted, on 1 April 2008, by [section 489(6)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms **parental tax credit**: repealed, on 30 March 2021, by [section 123(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352660) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section MF 7 list of defined terms **quarter**: inserted, on 25 November 2021, by [section 13(6)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602698) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 
 </details>
 
@@ -109320,7 +109326,7 @@ In this Act, unless the context requires otherwise,—
 - (c) exempt income under [section CW 8](#DLM1513142) (Money lent to government of New Zealand); or
 - (d) payable under a specified lease or a finance lease; or
 - (db) payable in relation to a loan made under the small business cashflow scheme; or
-- (dc) payable in relation to the repayment of a grant under the COVID-19 resurgence support payments scheme, as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994; or
+- (dc) payable in relation to the repayment of a grant under the COVID-19 resurgence support payments scheme, or another COVID-19 support payments scheme, as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994; or
 - (e) payable for bonus bonds or Post Office bonus bonds (as each of those terms is defined in [section 2](../1987/114-post-office-bank-act-1987.md#DLM118764) of the Post Office Bank Act 1987); or
 - (f) payable on an overpaid levy under [section 173](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102413) of the Accident Compensation Act 2001; or
 - (g) payable by the Commissioner under [section 84](../2006/40-kiwisaver-act-2006.md#DLM379063) of the KiwiSaver Act 2006
@@ -113894,6 +113900,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **exempt interest** paragraph (c): amended, on 1 April 2020, by [section 243(29)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **exempt interest** paragraph (db): inserted (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section YA 1 **exempt interest** paragraph (dc): inserted, on 18 February 2021, by [section 11](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452955) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
+- Section YA 1 **exempt interest** paragraph (dc): amended, on 25 November 2021, by [section 15](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602701) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section YA 1 **exempt interest** paragraph (f): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **exemption certificate**: repealed, on 1 April 2019, by [section 243(30)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **existing business**: inserted, on 1 July 2010, by [section 557(65)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -137583,6 +137590,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52): [sections 9](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602694), [13](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602698), [15](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602701)
 
 [Income Tax (Crown Regional Holdings Limited) Order 2021](../../../secondary-legislation/pco-drafted/2021/178-income-tax-crown-regional-holdings-limited-order-2021.md#LMS511590) (LI 2021/178)
 
