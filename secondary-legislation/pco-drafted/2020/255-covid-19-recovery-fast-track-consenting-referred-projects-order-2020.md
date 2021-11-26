@@ -10,9 +10,9 @@ gazetted: "2020-09-21"
 
 # COVID-19 Recovery (Fast-track Consenting) Referred Projects Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2021-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/255-covid-19-recovery-fast-track-consenting-referred-projects-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/255/en/2021-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 November 2021
+**Version as at:** 26 November 2021
 
 Patsy Reddy, Governor-General
 
@@ -6300,6 +6300,602 @@ Having considered the application against the criteria in the [COVID-19 Recovery
 - the project will increase housing supply through the construction of up to 248 new residential units; and
 - the project is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes.
 
+<a id="LMS605773"></a>
+
+## Schedule 35 Flint’s Park, Ladies Mile—Te Pūtahi
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 35: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/375-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-15.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 15) 2021 (SL 2021/375).
+
+</details>
+
+<a id="LMS605761"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/375-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-15.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 15) 2021 (SL 2021/375).
+
+</details>
+
+<a id="LMS605763"></a>
+
+#### 1 Name of project
+
+The name of the project is the Flint’s Park, Ladies Mile—Te Pūtahi (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 35 clause 1: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/375-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-15.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 15) 2021 (SL 2021/375).
+
+</details>
+
+<a id="LMS605764"></a>
+
+#### 2 Authorised person
+
+The authorised person for the project is Glenpanel Development Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 35 clause 2: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/375-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-15.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 15) 2021 (SL 2021/375).
+
+</details>
+
+<a id="LMS605765"></a>
+
+#### 3 Description of project
+
+(1) The scope of the project is to subdivide land (15.6 hectares) in Lake Hayes, Queenstown and construct a housing development on that land.
+
+(2) The development will consist of—
+
+- (a) approximately 384 residential units or (if a proposed primary school is constructed) approximately 179 residential units; and
+- (b) a neighbourhood commercial centre; and
+- (c) an early childhood centre; and
+- (d) a heritage building, Glenpanel Homestead (which will be retained, with additions for commercial use); and
+- (e) public open space; and
+- (f) infrastructure associated with the subdivision and the development described in paragraphs (a) to (e), including roads, parking, and infrastructure for three waters services.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 35 clause 3: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/375-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-15.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 15) 2021 (SL 2021/375).
+
+</details>
+
+<a id="LMS605766"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) subdividing land:
+- (b) clearing vegetation:
+- (c) carrying out earthworks (including disturbing potentially contaminated soils):
+- (d) constructing roads, parking, and public-transport related structures:
+- (e) constructing infrastructure for three waters services:
+- (f) discharging stormwater run-off and contaminants onto land:
+- (g) diverting, and laying pipes in, existing drainage structures:
+- (h) constructing residential units:
+- (i) constructing commercial buildings:
+- (j) adding to a heritage building (Glenpanel Homestead):
+- (k) developing land for public open space, including by landscaping and planting:
+- (l) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (k); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS605765) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 35 clause 4: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/375-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-15.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 15) 2021 (SL 2021/375).
+
+</details>
+
+<a id="LMS605767"></a>
+
+#### 5 Approximate geographical location
+
+The project will occur at 429 Frankton-Ladies Mile Highway (State Highway 6), Lake Hayes, Queenstown.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 35 clause 5: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/375-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-15.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 15) 2021 (SL 2021/375).
+
+</details>
+
+<a id="LMS605768"></a>
+
+#### 6 Further information to be submitted
+
+The following information must be submitted to the panel with any consent application relating to the project (in addition to other information required by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) an assessment of the activities involved in the project against the following documents:
+  - (i) the Queenstown Lakes Spatial Plan:
+  - (ii) proposed Plan Change 8 (Discharge management) to the Regional Plan: Water for Otago:
+- (b) an assessment (accompanied by engineering plans and prepared in consultation with local authorities) of—
+  - (i) the existing condition and capacity of the relevant infrastructure for three waters services; and
+  - (ii) any upgrades to that infrastructure that are required to service the development; and
+  - (iii) any funding required to carry out those upgrades (including how they will be funded):
+- (c) an integrated transport assessment, prepared in consultation with the New Zealand Transport Agency, that—
+  - (i) identifies the existing capacity of State Highway 6 to service additional traffic arising from the development; and
+  - (ii) identifies any upgrades to the road network in the vicinity of the project that are required as a result of that additional traffic; and
+  - (iii) addresses traffic safety issues, during and after construction, arising from the proposed means of access to the site; and
+  - (iv) identifies access, during and after construction, that is an alternative to direct access from State Highway 6; and
+  - (v) identifies how public transport-related structures included in the development (for example, bus shelters) will support the use of public transport; and
+  - (vi) identifies the availability and feasibility of safe spaces for active modes of transport (such as cycling and walking):
+- (d) an assessment of the potential greenhouse gas emissions resulting from the project, including consideration of options to avoid, remedy, and mitigate those emissions:
+- (e) an archaeological assessment of the project site.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 35 clause 6: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/375-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-15.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 15) 2021 (SL 2021/375).
+
+</details>
+
+<a id="LMS605769"></a>
+
+#### 7 Persons who must be invited to comment on project
+
+An expert consenting panel must invite comments on any consent application relating to the project from the following persons in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act:
+
+- (a) the New Zealand Transport Agency:
+- (b) Aukaha (1997) Limited and Te Ao Mārama Incorporated (as agents of the relevant Ngāi Tahu Papatipu Rūnanga).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 35 clause 7: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/375-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-15.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 15) 2021 (SL 2021/375).
+
+</details>
+
+<a id="LMS605770"></a>
+
+#### 8 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 35 clause 8: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/375-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-15.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 15) 2021 (SL 2021/375).
+
+</details>
+
+<a id="LMS605771"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/375-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-15.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 15) 2021 (SL 2021/375).
+
+</details>
+
+<a id="LMS605772"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the relevant Ministers, Queenstown-Lakes District Council, Otago Regional Council, and the New Zealand Transport Agency. The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act:
+- the project will have positive effects on social well-being by providing additional housing in an area that has a housing shortage and by providing public open space:
+- the project will generate employment by providing approximately 181 full-time equivalent jobs per year over a 5-year construction period:
+- the project will increase housing supply through the construction of approximately 384 residential units or (if a proposed primary school is constructed) approximately 179 residential units:
+- the project is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to mitigate adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
+<a id="LMS605814"></a>
+
+## Schedule 36 Federal Street Residences
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 36: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605801"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605803"></a>
+
+#### 1 Name of project
+
+The name of the project is the Federal Street Residences (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 36 clause 1: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605804"></a>
+
+#### 2 Authorised person
+
+The authorised person for the project is P0012 Auckland NZ Pty Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 36 clause 2: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605805"></a>
+
+#### 3 Description of project
+
+(1) The scope of the project is—
+
+- (a) to demolish an existing 7-storey car parking building on land in Auckland Central, Auckland; and
+- (b) to construct a mixed-use building on that land that is approximately 55 storeys and 183 metres high.
+
+(2) The development resulting from the project will consist of—
+
+- (a) a high-rise, mixed-use building that contains—
+  - (i) approximately 357 residential units; and
+  - (ii) retail and commercial premises; and
+  - (iii) parking areas for cars, motorbikes, and bicycles; and
+- (b) private communal space and public open space associated with the building; and
+- (c) infrastructure associated with the building.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 36 clause 3: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605806"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) demolishing an existing building and infrastructure:
+- (b) carrying out earthworks (including disturbing potentially contaminated soil):
+- (c) taking, diverting, and discharging groundwater onto land:
+- (d) diverting and discharging stormwater and contaminants into a stormwater network:
+- (e) constructing infrastructure for three waters services:
+- (f) constructing a high-rise, mixed-use building:
+- (g) constructing vehicle access, loading, and parking areas:
+- (h) developing land for open space, including by landscaping and planting:
+- (i) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (h); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS605805) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 36 clause 4: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605808"></a>
+
+#### 5 Approximate geographical location
+
+The project will occur at 65–71 Federal Street, Auckland Central, Auckland (the **project site**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 36 clause 5: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605809"></a>
+
+#### 6 Further information to be submitted
+
+The following information must be submitted to the panel with any consent application relating to the project (in addition to the information required by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) an assessment of—
+  - (i) the existing condition and capacity of the relevant infrastructure for three waters services; and
+  - (ii) any upgrades to that infrastructure that are required to service the development:
+- (b) a wind tunnel assessment (relating to wind tunnel effects connected with the high-rise, mixed-use building) that is prepared by a suitably qualified and experienced person:
+- (c) details of the interim streetscape design that the authorised person proposes to implement before Auckland Council’s scheduled upgrades to Federal Street and Kingston Street:
+- (d) an integrated transport assessment that—
+  - (i) addresses vehicle access into and out of the project site during and after construction, including measures to ensure priority and safety of pedestrians and safe sight distances; and
+  - (ii) addresses the need for manoeuvrability of vehicles within the project site during and after construction; and
+  - (iii) addresses the loading of vehicles, and the operation of loading bays, within or adjacent to the mixed-use building; and
+  - (iv) identifies measures to ensure that queuing does not occur on Federal Street as a result of additional traffic arising from the development; and
+  - (v) identifies and addresses other effects of that additional traffic on the local road network, including the effect on traffic safety; and
+  - (vi) addresses parking in the mixed-use building, including parking allocations and bicycle parking that is required by the Auckland Unitary Plan (*see*  Table E27.6.2.5).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 36 clause 6: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605810"></a>
+
+#### 7 Persons who must be invited to comment on project
+
+An expert consenting panel must invite comments on any consent application relating to the project from the following persons in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act:
+
+- (a) Auckland Transport:
+- (b) Watercare Services Limited:
+- (c) Ngāti Koheriki Claims Committee:
+- (d) Skycity Entertainment Group Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 36 clause 7: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605811"></a>
+
+#### 8 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 36 clause 8: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605812"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605813"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the relevant Ministers and Auckland Council. The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act:
+- the project will have positive effects on social well-being by—
+  - providing additional housing in a location that is well serviced by public transport; and
+  - providing employment (including employment targeted at under-represented groups and the long-term unemployed); and
+  - reflecting the historical use and cultural significance of the site in the building design:
+- the project will generate employment by providing approximately 327 direct full-time equivalent jobs per year over a 4-year planning and construction period:
+- the project will increase housing supply through the construction of approximately 357 residential units for owner-occupiers and tenants:
+- the project will contribute to a well-functioning urban environment by providing—
+  - housing of varied sizes that has on-site amenities and is in a location with good access to places of employment and public transport; and
+  - ground-floor public space:
+- the project will support a transition to an economy of low greenhouse gas emissions through a reduction in private vehicle use (by only providing vehicle parking spaces for approximately 50% of the residential units):
+- the project will minimise waste by diverting 80% of construction waste away from landfill to be re-used for other purposes:
+- the project is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and proposed measures to avoid, remedy, mitigate, offset, or compensate for adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
+<a id="LMS605854"></a>
+
+## Schedule 37 Bellgrove
+
+[cl 5](#LMS404910)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 37: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605839"></a>
+
+##### Project referred to expert consenting panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605841"></a>
+
+#### 1 Name of project
+
+The name of the project is Bellgrove (the **project**).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 37 clause 1: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605842"></a>
+
+#### 2 Authorised person
+
+The authorised person for the project is Bellgrove Rangiora Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 37 clause 2: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605843"></a>
+
+#### 3 Description of project
+
+(1) The scope of the project is—
+
+- (a) to subdivide land in Rangiora, Canterbury; and
+- (b) to construct a housing development and a neighbourhood commercial centre on that land.
+
+(2) The development resulting from the project will include—
+
+- (a) approximately 209 residential units; and
+- (b) the neighbourhood commercial centre; and
+- (c) open spaces; and
+- (d) restored ecological areas; and
+- (e) infrastructure that is associated with the subdivision, housing development, and neighbourhood commercial centre, including roads, parking areas, and infrastructure for three waters services.
+
+(3) The historic farm homestead that is listed on the New Zealand Heritage List/Rārangi Kōrero as Belgrove will be retained on the land for residential purposes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 37 clause 3: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605844"></a>
+
+#### 4 Description of activities involved in project
+
+The project may involve the following activities:
+
+- (a) subdividing land:
+- (b) demolishing existing buildings and infrastructure associated with those buildings:
+- (c) clearing vegetation, including in riparian areas:
+- (d) landscaping, including by planting:
+- (e) carrying out earthworks, including—
+  - (i) earthworks in riparian areas and over an aquifer; and
+  - (ii) disturbing potentially contaminated soil:
+- (f) damming, disturbing, depositing material in, and reclaiming a riverbed:
+- (g) taking groundwater and diverting surface water:
+- (h) discharging surface water, groundwater, and stormwater (including contaminants) onto land:
+- (i) constructing infrastructure for three waters services:
+- (j) constructing roads and parking areas:
+- (k) constructing residential units and commercial buildings:
+- (l) developing land for open space, including by landscaping and planting:
+- (m) carrying out any other activities that are—
+  - (i) associated with the activities described in paragraphs (a) to (l); and
+  - (ii) within the scope of the project as described in [clause 3](#LMS605843) of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 37 clause 4: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605846"></a>
+
+#### 5 Approximate geographical location
+
+(1) The project will occur at 52 and 76 Kippenberger Avenue, Rangiora, Canterbury (the **project site**).
+
+(2) The legal description of the project site is as follows:
+
+**52 Kippenberger Avenue**
+
+- (a) Lot 2 Deposited Plan 24808, Part Lot 2 Deposited Plan 9976, and Part Rural Section 267:
+
+**76 Kippenberger Avenue**
+
+- (b) Lot 1 Deposited Plan 22674.
+
+(3) The development will be located on the land identified as stage 1 land on the map named “Bellgrove Rangiora Limited Locality Plan and Stage 1”, which is attached as Appendix 1 to the application for referral of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 37 clause 5: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605848"></a>
+
+#### 6 Further information to be submitted
+
+(1) The following information must be submitted to the panel with any consent application relating to the project (in addition to the information required by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act):
+
+- (a) an assessment (accompanied by engineering plans and prepared in consultation with local authorities) of—
+  - (i) the existing condition and capacity of the relevant infrastructure for three waters services; and
+  - (ii) any upgrades to that infrastructure that are required to service the housing development and neighbourhood commercial centre; and
+  - (iii) any funding for carrying out those upgrades (including how they will be funded):
+- (b) an assessment of the historical, social, architectural, and landmark significance of the historic farm homestead (Belgrove) and its setting:
+- (c) an archaeological assessment of the project site:
+- (d) the report on a detailed site investigation of any piece of land that is in the project site and is described in [clause 5(7)](../2011/361-resource-management-national-environmental-standard-for-assessing-and-managing.md#DLM4052203) of the Resource Management (National Environmental Standard for Assessing and Managing Contaminants in Soil to Protect Human Health) Regulations 2011:
+- (e) a stormwater assessment for the project (including an assessment of the results of infiltration testing) and a draft stormwater management plan:
+- (f) a geotechnical report that identifies any relevant risks arising from earthquakes and liquefaction:
+- (g) a surface water assessment that—
+  - (i) includes an assessment of the effects of the project on water quality, water quantity (including stream depletion), and riverbed and bank stability:
+  - (ii) takes into account tangata whenua values relating to water:
+- (h) an assessment of the effects of the project on groundwater quality and quantity, including —
+  - (i) changes in groundwater recharge; and
+  - (ii) effects on groundwater users; and
+  - (iii) localised changes in groundwater level; and
+  - (iv) interference with wells:
+- (i) a draft erosion and sediment control plan for the project site:
+- (j) an assessment of the effects of the project on local ecology and biodiversity, including on the ecology and biodiversity of aquatic fauna:
+- (k) an urban design assessment of the development:
+- (l) an assessment of the potential transport-related greenhouse gas emissions arising from the project, including (to avoid doubt) while the project is being carried out:
+- (m) an integrated transport assessment that—
+  - (i) addresses the effects of the project on the surrounding road network and intersections; and
+  - (ii) addresses the cumulative effects of the project on the transport network; and
+  - (iii) addresses the existing capacity of the public transport system to service additional demand arising from the housing development and commercial neighbourhood centre; and
+  - (iv) identifies the availability of safe spaces for active modes of transport (including walking and cycling) on the land described in [clause 5(3)](#LMS605846):
+- (n) a draft construction management plan for the project that specifies—
+  - (i) construction methodology and staging; and
+  - (ii) measures to manage construction traffic, dust, and noise.
+
+(2) In this clause, **detailed site investigation** has the meaning given in [clause 3](../2011/361-resource-management-national-environmental-standard-for-assessing-and-managing.md#DLM4052233) of the Resource Management (National Environmental Standard for Assessing and Managing Contaminants in Soil to Protect Human Health) Regulations 2011.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 37 clause 6: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605849"></a>
+
+#### 7 Persons who must be invited to comment on project
+
+An expert consenting panel must invite comments on any consent application relating to the project from the following persons in addition to the persons listed in [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of Schedule 6 of the Act:
+
+- (a) Christchurch City Council:
+- (b) the Greater Christchurch Partnership:
+- (c) Ngāi Tahu Papatipu Rūnanga, through their agent Mahaanui Kurataiao Limited.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 37 clause 7: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605850"></a>
+
+#### 8 No further provision required
+
+No further provision is necessary to give effect to decisions made by the Minister under [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) of the Act in respect of the project.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 37 clause 8: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605851"></a>
+
+##### Statement of reasons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) of the COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021 (SL 2021/376).
+
+</details>
+
+<a id="LMS605852"></a>
+
+###### This statement of reasons is published for the purposes of clause 4 of Schedule 3 of the Act
+
+The Minister for the Environment has accepted this application for referral. The Minister considered the application against the criteria in the [COVID-19 Recovery (Fast-track Consenting) Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/35-covid-19-recovery-fast-track-consenting-act-2020.md) (the **Act**) and the Act’s purpose, and sought and considered written comments from the relevant Ministers, Waimakariri District Council, Canterbury Regional Council, Christchurch City Council, the Greater Christchurch Partnership, Te Rūnanga o Ngāi Tahu, and the New Zealand Transport Agency. The Minister has accepted this application for the following reasons:
+
+- the project will help to achieve the purpose of the Act:
+- the project will have positive effects on social well-being by providing additional housing in an area that has a housing shortfall and has been identified as an appropriate future growth area:
+- the project will generate approximately 229 direct full-time equivalent jobs in planning, design, construction, sales, and marketing:
+- the project will increase housing supply by approximately 209 residential units:
+- the project is likely to progress faster than would otherwise be the case under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) standard processes:
+- any actual and potential effects on the environment, and measures to mitigate adverse effects, can be appropriately tested by an expert consenting panel against [Part 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM231904) of the Resource Management Act 1991 and the purpose of the Act.
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -6323,6 +6919,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 16) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/376-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-16.md) (SL 2021/376)
+
+[COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 15) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/375-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-15.md) (SL 2021/375)
 
 [COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 14) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/352-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-14.md) (SL 2021/352)
 
