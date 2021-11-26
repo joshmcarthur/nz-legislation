@@ -9,9 +9,9 @@ assent: "2020-05-13"
 
 # COVID-19 Public Health Response Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/12/en/2021-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/12/en/2021-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 November 2021
+**Version as at:** 26 November 2021
 
 **Assent:** 13 May 2020
 
@@ -64,7 +64,7 @@ This Act comes into force on Royal assent.
 
 [COVID-19 Public Health Response Act 2020](#LMS344121)
 
-See section 3(2)(b) — on 15 April 2021 Parliament agreed to motion that relevant period under section 3(2)(b) is the period ending on 31 December 2021. (so 1 January 2022 is expiry of relevant period). https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20210415\_20210415\_20 Note. see also section 3(3) — if not repealed sooner, it is repealed on 13 May 2023). NOTE: If date of repeal of this Act changes from 1 January 2022, update the amends-note under section 145 of the Residential Tenancies Act 1986 (PCO 7840).
+See section 3(2)(b) — on 15 April 2021 Parliament agreed to motion that relevant period under section 3(2)(b) is the period ending on 31 December 2021. (so 1 January 2022 is expiry of relevant period). https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20210415\_20210415\_20 Note. see also section 3(3) — if not repealed sooner, it is repealed on 13 May 2023). NOTE: If date of repeal of this Act changes from 1 January 2022, update the amends-notes under section 145 of the Residential Tenancies Act 1986 (PCO 7840) and clause 18, Schedule 1AA of the Employment Relations Act 2000 (PCO 3432).
 
 2022-01-01
 
@@ -117,7 +117,11 @@ The purpose of this Act is to support a public health response to COVID-19 that�
 
 (1) In this Act, unless the context otherwise requires,—
 
-**authorised person** means a person authorised under [section 18](#LMS344191)
+**affected worker** means a worker who is employed or engaged by a PCBU to carry out specified work
+
+**authorised enforcement person** means a person authorised under [section 18](#LMS344191)
+
+**authorised person**, in relation to COVID-19 vaccinations, means a person who is authorised by a COVID-19 order to carry out work despite being unvaccinated
 
 **chief executive** means the chief executive of the responsible agency
 
@@ -125,11 +129,22 @@ The purpose of this Act is to support a public health response to COVID-19 that�
 
 **constable** has the meaning given to it by [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
-**COVID-19 order** means an order made under [section 11](#LMS344177) (as may be amended or extended from time to time under [section 15](#LMS344183))
+**COVID-19 order** means an order made under [section 11](#LMS344177) or [11AB](#LMS606183) (as may be amended or extended from time to time under [section 15](#LMS344183))
+
+**COVID-19 vaccination authorisation**, in relation to a person, means an authorisation granted to the person under a COVID-19 order to carry out specified work despite being unvaccinated
+
+**COVID-19 vaccination certificate** means a certificate that is issued to a person in accordance with a COVID-19 order made under [section 11](#LMS344177) certifying that the person is—
+
+- (a) vaccinated; or
+- (b) an exempt person
+
+**COVID-19 vaccination exemption**, in relation to a person, means a COVID-19 vaccination exemption granted to the person under a COVID-19 order on the ground that the person meets the specified COVID-19 vaccination exemption criteria
 
 **Director-General** means the Director-General of Health
 
 **district** has the meaning given to it by [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
+**document** has the same meaning as in [section 4(1)](../2006/69-evidence-act-2006.md#DLM393471) of the Evidence Act 2006
 
 **enforcement officer** means—
 
@@ -138,17 +153,28 @@ The purpose of this Act is to support a public health response to COVID-19 that�
 - (c) a constable:
 - (d) in relation to any function or power, a person authorised to perform that function or power under [section 18](#LMS344191) or a person in a class of persons authorised to perform that function or power under section 18
 
+**exempt person** means a person who has been granted a COVID-19 vaccination exemption
+
 **infringement offence** means an infringement offence against [section 26(3)](#LMS344200)
 
 **managed isolation or quarantine facility** or **MIQF** means a facility that is designated by the New Zealand Government for use as a place of isolation or quarantine
 
-**Minister** means the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
+**Minister** means,—
+
+- (a) for the purposes of [sections 11AA](#LMS606175), [11AB](#LMS606183), and [33AA](#LMS606310),—
+  - (i) the Minister for Workplace Relations and Safety; or
+  - (ii) the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of those sections:
+- (b) for the purposes of any other section,—
+  - (i) the Minister for COVID-19 Response; or
+  - (ii) the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
 **MIQF costs** means costs incurred by the New Zealand Government in respect of persons staying at MIQFs
 
 **New Zealand** includes all waters within the outer limits of the territorial sea of New Zealand (as defined by [section 3](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977)
 
 **other place of isolation or quarantine** means a place of isolation or quarantine designated under a COVID-19 order that is not an MIQF
+
+**PCBU** has the meaning given to it by [section 17](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976849) of the Health and Safety at Work Act 2015
 
 **Police uniform** has the meaning given to it by [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
@@ -158,30 +184,80 @@ The purpose of this Act is to support a public health response to COVID-19 that�
 
 **public place** has the meaning given to it by [section 2(1)](../1981/113-summary-offences-act-1981.md#DLM53353) of the Summary Offences Act 1981
 
+**representative** has the same meaning as in [section 16](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976687) of the Health and Safety at Work Act 2015
+
 **responsible agency** means the department of the public service or agency or entity that, with the authority of the Prime Minister, is responsible for the administration of MIQFs
 
 **road** has the meaning given to it by [section 35(2)](../2008/72-policing-act-2008.md#DLM1102226) of the Policing Act 2008
 
 **room**, in relation to an MIQF, other place of isolation or quarantine, or a place of self-isolation or quarantine, means the area allocated to a person for the purpose of undertaking isolation or quarantine, including 1 or more rooms and any outdoor space such as a garden or balcony
 
-**territorial authority** has the meaning given to it by [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002.
+**specified COVID-19 vaccination exemption criteria** means the criteria for determining whether a person may be granted a COVID-19 vaccination exemption that the Director-General specifies in a notice made under subsection (3)(a)
+
+**specified work** means work, or classes of work, specified in a COVID-19 order made under [section 11AB](#LMS606183)
+
+**territorial authority** has the meaning given to it by [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
+**vaccinated**, in relation to a person, means the person has received all the required doses of a COVID-19 vaccine or combination of COVID-19 vaccines that—
+
+- (a) the Minister or Director-General specifies in a COVID-19 order:
+- (b) the Director-General specifies in a notice made under subsection (3)(b)
+
+**worker** has the meaning given to it by [section 19](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976853) of the Health and Safety at Work Act 2015
+
+**workplace** has the meaning given to it by [section 20](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976855) of the Health and Safety at Work Act 2015.
 
 (2) Terms and expressions used and not defined in this Act, but defined in the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), have the same meanings as in the Health Act 1956.
 
+(3) The Director-General may make a notice specifying (for the purposes of all or any legislation in, or made under, this Act)—
+
+- (a) COVID-19 vaccination exemption criteria:
+- (b) for the purposes of a COVID-19 vaccination, the required doses for each COVID-19 vaccine or combination of COVID-19 vaccines.
+
+(4) A notice made under subsection (3) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
 <details><summary>Amendment history</summary>
 
+- Section 5(1) **affected worker**: inserted, on 26 November 2021, by [section 4(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 5(1) **authorised enforcement person**: inserted, on 26 November 2021, by [section 4(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 5(1) **authorised person**: replaced, on 26 November 2021, by [section 4(2)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 - Section 5(1) **chief executive**: inserted, on 20 November 2021, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 5(1) **COVID-19 order**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 5(1) **COVID-19 order**: amended, on 26 November 2021, by [section 4(3)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 5(1) **COVID-19 vaccination authorisation**: inserted, on 26 November 2021, by [section 4(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 5(1) **COVID-19 vaccination certificate**: inserted, on 26 November 2021, by [section 4(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 5(1) **COVID-19 vaccination exemption**: inserted, on 26 November 2021, by [section 4(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 5(1) **document**: inserted, on 26 November 2021, by [section 4(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 5(1) **exempt person**: inserted, on 26 November 2021, by [section 4(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 - Section 5(1) **managed isolation or quarantine facility** or **MIQF**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 5(1) **MBIE**: repealed, on 20 November 2021, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
-- Section 5(1) **Minister**: replaced, on 8 December 2020, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/64-covid-19-public-health-response-amendment-act-no-2-2020.md) of the COVID-19 Public Health Response Amendment Act (No 2) 2020 (2020 No 64).
+- Section 5(1) **Minister**: replaced, on 26 November 2021, by [section 4(4)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 - Section 5(1) **MIQF costs**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 5(1) **other place of isolation or quarantine**: inserted, on 20 November 2021, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 5(1) **PCBU**: inserted, on 26 November 2021, by [section 4(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 - Section 5(1) **prescribed charge**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 5(1) **relevant Minister**: repealed, on 20 November 2021, by [section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 5(1) **representative**: inserted, on 26 November 2021, by [section 4(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 - Section 5(1) **responsible agency**: inserted, on 20 November 2021, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 5(1) **room**: inserted, on 20 November 2021, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 5(1) **section 11 order**: repealed, on 6 August 2020, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 5(1) **specified COVID-19 vaccination exemption criteria**: inserted, on 26 November 2021, by [section 4(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 5(1) **specified work**: inserted, on 26 November 2021, by [section 4(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 5(1) **vaccinated**: inserted, on 26 November 2021, by [section 4(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 5(1) **worker**: inserted, on 26 November 2021, by [section 4(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 5(1) **workplace**: inserted, on 26 November 2021, by [section 4(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 5(3): inserted, on 26 November 2021, by [section 4(5)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 5(4): inserted, on 26 November 2021, by [section 4(5)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 
 </details>
 
@@ -231,9 +307,9 @@ A COVID-19 order may be made under this Act only—
 
 <a id="LMS344175"></a>
 
-#### 9 Minister may make COVID-19 orders
+#### 9 Requirements for making COVID-19 orders under section 11
 
-(1) The Minister may make a COVID-19 order in accordance with the following provisions:
+(1) The Minister may make a COVID-19 order under [section 11](#LMS344177) in accordance with the following provisions:
 
 - (a) the Minister must have had regard to advice from the Director-General about—
   - (i) the risks of the outbreak or spread of COVID-19; and
@@ -249,7 +325,8 @@ A COVID-19 order may be made under this Act only—
 
 <details><summary>Amendment history</summary>
 
-- Section 9 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 9 heading: replaced, on 26 November 2021, by [section 5(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603406) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 9(1): amended, on 26 November 2021, by [section 5(2)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603406) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 - Section 9(1): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 9(1)(ba): inserted, on 6 August 2020, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 9(1)(c): replaced, on 8 December 2020, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/64-covid-19-public-health-response-amendment-act-no-2-2020.md) of the COVID-19 Public Health Response Amendment Act (No 2) 2020 (2020 No 64).
@@ -287,10 +364,11 @@ The Director-General may make a COVID-19 order in accordance with the following 
   - (i) preventing, containing, reducing, controlling, managing, eliminating, or limiting the risk of the outbreak or spread of COVID-19:
   - (ii) avoiding, mitigating, or remedying the actual or potential adverse public health effects of the outbreak of COVID-19 (whether direct or indirect):
 - (b) by way of example under paragraph (a), requiring persons to do any of the following:
-  - (i) stay in any specified place or refrain from going to any specified place:
+  - (i) stay in any specified area, place, or premises or refrain from going to any specified area, place, or premises (including in specified circumstances or unless in compliance with specified measures):
+  - (ia) permit entry to any specified areas, places, or premises only in specified circumstances or in compliance with specified measures:
   - (ii) refrain from associating with specified persons:
   - (iii) stay physically distant from any persons in any specified way:
-  - (iv) refrain from travelling to or from any specified area:
+  - (iv) refrain from travelling to or from any specified area or place, or refrain from travelling to or from any specified area or place in specified circumstances or unless in compliance with specified measures (for example, refrain from leaving an area unless the person has a COVID-19 vaccination certificate):
   - (v) refrain from carrying out specified activities (for example, business activities involving close personal contact) or carry out specified activities only in any specified way or in compliance with specified measures:
   - (vi) be isolated or quarantined in any specified place or in any specified way:
   - (vii) refrain from participating in gatherings of any specified kind, in any specified place, or in specified circumstances:
@@ -317,7 +395,16 @@ The Director-General may make a COVID-19 order in accordance with the following 
   - (iv) providing differently for different classes of testing laboratories (for example, different provisions for laboratories depending on whether they are funded publicly or privately):
 - (g) requiring the owner or any person in charge of a specified laboratory that undertakes COVID-19 testing to—
   - (i) deliver or use, in accordance with directions given under the order, specified quantities of COVID-19 testing consumables that the Minister considers necessary for the purposes of the public health response to COVID-19:
-  - (ii) undertake COVID-19 testing solely for the purposes of the public health response to COVID-19 while subject to the order, whether or not the laboratory is contracted by the Crown for that purpose.
+  - (ii) undertake COVID-19 testing solely for the purposes of the public health response to COVID-19 while subject to the order, whether or not the laboratory is contracted by the Crown for that purpose:
+- (h) requiring persons to permit individuals to enter a place or receive a service whether or not those individuals are vaccinated, have a COVID-19 vaccination certificate, or are otherwise able to produce evidence of their vaccination status:
+- (i) specifying the evidence that may be required to be produced, and the person to whom the evidence may be required to be produced to, to demonstrate compliance with a specified measure (for example, specifying that a COVID-19 vaccination certificate is required to be produced to enter certain premises) and providing for any prohibitions or duties that apply in respect of the use or production of that evidence:
+- (j) specifying, for the purposes of a COVID-19 vaccination, the required doses for each COVID-19 vaccine or combination of COVID-19 vaccines:
+- (k) in relation to COVID-19 vaccination certificates,—
+  - (i) specifying who is eligible to be issued with a COVID-19 vaccination certificate:
+  - (ii) specifying how an application for a COVID-19 vaccination certificate must be made, and the information required to accompany that application:
+  - (iii) providing for the issue, renewal, and extension of COVID-19 vaccination certificates by the Director-General or by the use of automated electronic systems (which certificates are to be treated as if they were issued, renewed, or extended by the Director-General):
+  - (iv) providing for the form and content of COVID-19 vaccination certificates to be determined by the Director-General:
+  - (v) specifying the period for which COVID-19 vaccination certificates are valid, or the conditions under which COVID-19 vaccination certificates may expire.
 
 (2) *\[Not in force\]*
 
@@ -325,7 +412,7 @@ The Director-General may make a COVID-19 order in accordance with the following 
 
 (4) All goods prohibited from import under a COVID-19 order are deemed to be included among goods prohibited from import under [section 96](../2018/4-customs-and-excise-act-2018.md#DLM7039309) of the Customs and Excise Act 2018, and the provisions of that Act apply to those goods accordingly.
 
-(5) A COVID-19 order is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+(5) A COVID-19 order made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (6) If a COVID-19 order authorises the Director-General or chief executive to do anything specified in [section 12(1)(d)](#LMS344178) by notice,—
 
@@ -355,6 +442,14 @@ The Director-General may make a COVID-19 order in accordance with the following 
 <details><summary>Amendment history</summary>
 
 - Section 11: replaced, on 20 November 2021, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 11(1)(b)(i): replaced, on 26 November 2021, by [section 6(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603407) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 11(1)(b)(ia): inserted, on 26 November 2021, by [section 6(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603407) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 11(1)(b)(iv): replaced, on 26 November 2021, by [section 6(2)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603407) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 11(1)(h): inserted, on 26 November 2021, by [section 6(3)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603407) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 11(1)(i): inserted, on 26 November 2021, by [section 6(3)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603407) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 11(1)(j): inserted, on 26 November 2021, by [section 6(3)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603407) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 11(1)(k): inserted, on 26 November 2021, by [section 6(3)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603407) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 11(5): amended, on 26 November 2021, by [section 6(4)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603407) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 
 </details>
 
@@ -376,13 +471,79 @@ The Director-General may make a COVID-19 order in accordance with the following 
 
 </details>
 
+<a id="LMS606175"></a>
+
+#### 11AA Requirements for making COVID-19 orders under section 11AB
+
+(1) The Minister may make a COVID-19 order under [section 11AB](#LMS606183) in accordance with the following provisions:
+
+- (a) the Minister must be satisfied that the order does not limit or is a justified limit on the rights and freedoms in the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791); and
+- (b) the Minister—
+  - (i) must have consulted the Prime Minister, the Minister for COVID-19 Response, the Minister of Justice, and the Minister of Health; and
+  - (ii) may have consulted any other Minister as the Minister thinks fit; and
+- (c) before making the order, the Minister—
+  - (i) may consult the Director-General; and
+  - (ii) must be satisfied that the order is in the public interest and is appropriate to achieve the purpose of this Act.
+
+(2) For the purposes of subsection (1)(c)(ii), **public interest** includes (without limitation)—
+
+- (a) ensuring continuity of services that are essential for public safety, national defence, or crisis response:
+- (b) supporting the continued provision of lifeline utilities or other essential services:
+- (c) maintaining trust in public services:
+- (d) maintaining access to overseas markets.
+
+<details><summary>Amendment history</summary>
+
+- Section 11AA: inserted, on 26 November 2021, by [section 7](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603411) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
+<a id="LMS606183"></a>
+
+#### 11AB Orders that can be made under this Act relating to specified work
+
+(1) The Minister may, in accordance with [section 11AA](#LMS606175), make an order for 1 or more of the following purposes:
+
+- (a) specifying work, or classes of work, that may not be carried out by an affected worker unless the affected worker is vaccinated, an exempt person, or an authorised person:
+- (b) specifying work, or classes of work, that may not be carried out by an affected worker unless the affected worker reports for and undergoes medical examination or testing for COVID-19, or is otherwise permitted to do the work—
+  - (i) at any specified place or time:
+  - (ii) in any specified way or specified circumstances:
+- (c) imposing further duties or obligations relating to specified work carried out by affected workers:
+- (d) prescribing how duties imposed under [subpart 2A](#LMS606253) or a COVID-19 order made under this section are to be performed:
+- (e) prescribing record-keeping requirements for the purposes of [subpart 2A](#LMS606253) or a COVID-19 order made under this section, including the content of the records and the manner in which records must be kept.
+
+(2) An order made under this section may specify which breaches of the order are infringement offences for the purposes of [section 26(3)](#LMS344200), and may specify that a breach of an order is a particular class of infringement offence (with the corresponding penalties) for the purposes of regulations made under [section 33(1)(b)](#LMS344209).
+
+(3) To avoid doubt, nothing in this section limits the purposes for which an order may be made under [section 11](#LMS344177).
+
+(4) If a conflict arises between an order made under this section and an order made under [section 11](#LMS344177), the order made under section 11 prevails unless specified otherwise in the order made under this section.
+
+(5) A COVID-19 order made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 11AB: inserted, on 26 November 2021, by [section 7](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603411) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
 <a id="LMS344178"></a>
 
 #### 12 General provisions relating to COVID-19 orders
 
 (1) A COVID-19 order may—
 
-- (a) impose different measures, including requirements, restrictions, directions, and conditions, for different circumstances and different classes of persons, places, premises, craft, vehicles, or other things:
+- (a) impose different measures, including requirements, restrictions, directions, and conditions, for different circumstances and different classes of persons, places, premises, craft, vehicles, or other things (for example, different restrictions may be imposed on persons depending on whether they have a COVID-19 vaccination certificate or on their vaccination status):
+- (aa) specify the evidence (including any particular form of evidence) that may be required to be produced to demonstrate compliance with a requirement, restriction, direction, or condition:
 - (b) apply,—
   - (i) in relation to persons, generally to all persons in New Zealand or to any person or specified class of persons in New Zealand:
   - (ii) in relation to places, premises, craft, vehicles, or other things, to any class or to all of them:
@@ -391,9 +552,9 @@ The Director-General may make a COVID-19 order in accordance with the following 
     - (B) in any area, however described:
 - (c) provide that any provision of a COVID-19 order (even if the provision is beneficial) does not apply in any specified circumstances, in any specified way, or to any specified persons, places, premises, craft, vehicles, or other things, or to any specified class of persons, places, premises, craft, vehicles, or other things:
 - (d) authorise the Director-General or the chief executive, subject to any criteria or conditions specified in the order, to do any of the following things by written notice:
-  - (i) specify, determine, designate, define, or approve any matters, impose conditions, or give directions, required for the operation of a provision of a COVID-19 order, including matters that affect or determine the application, operation, or scope of a provision:
-  - (ii) determine that any provision of a COVID-19 order (even if the provision is beneficial) does not apply in any specified circumstances, in any specified way, or to any specified persons, places, premises, craft, vehicles, or other things, or to any specified class of persons, places, premises, craft, vehicles, or other things:
-- (e) if any thing can be prohibited under [section 11](#LMS344177), permit that thing but only subject to specified conditions.
+  - (i) specify, determine, designate, define, or approve any matters, impose conditions, or give directions, required for the operation of a provision of this Act or a COVID-19 order, including matters that affect or determine the application, operation, or scope of a provision:
+  - (ii) determine that any provision of this Act or a COVID-19 order (even if the provision is beneficial) does not apply in any specified circumstances, in any specified way, or to any specified persons, places, premises, craft, vehicles, or other things, or to any specified class of persons, places, premises, craft, vehicles, or other things:
+- (e) if any thing can be prohibited under [section 11](#LMS344177) or [11AB](#LMS606183), permit that thing but only subject to specified conditions.
 
 (2) However, a COVID-19 order—
 
@@ -413,6 +574,11 @@ The Director-General may make a COVID-19 order in accordance with the following 
 <details><summary>Amendment history</summary>
 
 - Section 12: replaced, on 20 November 2021, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 12(1)(a): amended, on 26 November 2021, by [section 8(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603412) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 12(1)(aa): inserted, on 26 November 2021, by [section 8(2)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603412) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 12(1)(d)(i): amended, on 26 November 2021, by [section 8(3)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603412) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 12(1)(d)(ii): amended, on 26 November 2021, by [section 8(4)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603412) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 12(1)(e): amended, on 26 November 2021, by [section 8(5)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603412) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 
 </details>
 
@@ -1070,7 +1236,7 @@ s 16(1): section 11 order made by the Minister is revoked (unless it is earlier 
 
 2022-01-02
 
-[COVID–19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 12) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/344-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
+[COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 12) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/344-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
 
 s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 2 January 2022 is expiry of 60 day period after order made on 2 November 2021.
 
@@ -1082,25 +1248,25 @@ s 16(1): section 11 order made by the Minister is revoked (unless it is earlier 
 
 2022-01-05
 
-[COVID–19 Public Health Response (Isolation and Quarantine) Amendment Order (No 4) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/357-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-4.md)
+[COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 4) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/357-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-4.md)
 
 s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 5 January 2022 is expiry of 60 day period after order made on 5 November 2021.
 
 2022-01-05
 
-[COVID–19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md)
+[COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md)
 
 s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 5 January 2022 is expiry of 60 day period after order made on 5 November 2021.
 
 2022-01-09
 
-[COVID–19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 13) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/361-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
+[COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 13) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/361-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
 
 s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 9 January 2022 is expiry of 60 day period after order made on 9 November 2021.
 
 2022-01-11
 
-[COVID–19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 14) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/364-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
+[COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 14) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/364-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
 
 s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 11 January 2022 is expiry of 60 day period after order made on 11 November 2021.
 
@@ -1112,13 +1278,13 @@ s 16(1): section 11 order made by the Minister is revoked (unless it is earlier 
 
 2022-01-12
 
-[COVID–19 Public Health Response (Vaccinations) Amendment Order (No 4) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/366-covid-19-public-health-response-vaccinations-amendment-order-no-4-2021.md)
+[COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/366-covid-19-public-health-response-vaccinations-amendment-order-no-4-2021.md)
 
 s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 12 January 2022 is expiry of 60 day period after order made on 12 November 2021.
 
 2022-01-16
 
-[COVID–19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 15) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/367-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
+[COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 15) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/367-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
 
 s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 16 January 2022 is expiry of 60 day period after order made on 16 November 2021.
 
@@ -1127,6 +1293,60 @@ s 16(1): section 11 order made by the Minister is revoked (unless it is earlier 
 [COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 13) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/373-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-13-2021.md)
 
 s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 17 January 2022 is expiry of 60 day period after order made on 17 November 2021.
+
+2022-01-26
+
+[COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/382-covid-19-public-health-response-covid-19-vaccination-certificate-order-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 26 January 2022 is expiry of 60 day period after order made on 26 November 2021.
+
+2022-01-28
+
+[COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 14) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/383-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-14-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 28 January 2022 is expiry of 60 day period after order made on 28 November 2021.
+
+2022-01-29
+
+[COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 29 January 2022 is expiry of 60 day period after order made on 29 November 2021.
+
+2022-01-30
+
+[COVID-19 Public Health Response (Vaccinations) Amendment Order (No 6) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/385-covid-19-public-health-response-vaccinations-amendment-order-no-6-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 30 January 2022 is expiry of 60 day period after order made on 30 November 2021.
+
+2022-01-30
+
+[COVID-19 Public Health Response (Protection Framework) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 30 January 2022 is expiry of 60 day period after order made on 30 November 2021.
+
+2022-01-31
+
+[COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 31 January 2022 is expiry of 60 day period after order made on 1 December 2021.
+
+2022-01-31
+
+[COVID-19 Public Health Response (Protection Framework) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 31 January 2022 is expiry of 60 day period after order made on 1 December 2021.
+
+2022-01-31
+
+[COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 5) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/389-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-5.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 31 January 2022 is expiry of 60 day period after order made on 1 December 2021.
+
+2022-02-01
+
+[COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/411-covid-19-public-health-response-covid-19-vaccination-certificate-amendment.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 1 February 2022 is expiry of 60 day period after order made on 2 December 2021.
 
 **Example**
 
@@ -1168,15 +1388,147 @@ s 16(1): section 11 order made by the Minister is revoked (unless it is earlier 
 
 *\[Repealed\]*
 
+<a id="LMS606253"></a>
+
+### Subpart 2A Duties in relation to specified work
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2A: inserted, on 26 November 2021, by [section 9](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603422) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
+<a id="LMS606245"></a>
+
+#### 17A Application of this subpart
+
+(1) The duties set out in this subpart apply only if a COVID-19 order is made under [section 11AB(1)(a)](#LMS606183).
+
+(2) Nothing in this subpart applies to a person to whom the same, or substantially the same, duty is imposed in relation to COVID-19 vaccinations by an order made under [section 11](#LMS344177).
+
+<details><summary>Amendment history</summary>
+
+- Section 17A: inserted, on 26 November 2021, by [section 9](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603422) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
+### Duties of PCBUs
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 November 2021, by [section 9](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603422) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
+<a id="LMS606247"></a>
+
+#### 17B Duty to keep vaccination records
+
+(1) A PCBU must, for each affected worker who carries out specified work for the PCBU, keep a record of the affected worker’s vaccination status.
+
+(2) The record must contain the information and be kept in the manner prescribed by a COVID-19 order made under [section 11AB](#LMS606183).
+
+(3) If an affected worker provides the PCBU with updated information under [section 17F](#LMS606252), the PCBU must update the vaccination record as soon as practicable after being provided with the information.
+
+(4) A failure to comply with this section is an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 17B: inserted, on 26 November 2021, by [section 9](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603422) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
+<a id="LMS606248"></a>
+
+#### 17C Duty to prevent affected worker from carrying out specified work unless vaccinated
+
+(1) A PCBU must not allow an affected worker (other than an exempt person or an authorised person) to carry out specified work unless satisfied that the affected worker is vaccinated.
+
+(2) A PCBU—
+
+- (a) must notify each affected worker who carries out specified work for the PCBU of the affected worker’s duty not to carry out that work unless they are vaccinated, an exempt person, or an authorised person; and
+- (b) must not prevent the affected worker from being vaccinated during their normal working hours, if vaccinations are available during those hours.
+
+(3) A failure to comply with this section is an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 17C: inserted, on 26 November 2021, by [section 9](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603422) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
+### Duties of affected workers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 November 2021, by [section 9](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603422) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
+<a id="LMS606250"></a>
+
+#### 17D Duty not to carry out specified work unless vaccinated, exempt, or authorised
+
+(1) An affected worker must not carry out specified work unless they are—
+
+- (a) vaccinated; or
+- (b) an exempt person; or
+- (c) an authorised person.
+
+(2) A failure to comply with subsection (1) is an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 17D: inserted, on 26 November 2021, by [section 9](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603422) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
+<a id="LMS606251"></a>
+
+#### 17E Duty to provide information of vaccination status
+
+(1) For the purposes of ensuring compliance with the duties set out in [sections 17B](#LMS606247) and [17C](#LMS606248), a PCBU may request an affected worker to provide information (whether in written or electronic form on a device) that verifies the affected worker’s vaccination status (for example, a COVID-19 vaccination certificate, a COVID-19 vaccination exemption, or a COVID-19 vaccination authorisation).
+
+(2) If a document that is provided under subsection (1) is handed over to a PCBU, the PCBU must immediately return it to the affected worker after—
+
+- (a) inspecting the document; and
+- (b) taking any copies or images of the document, or extracts from the document, that may reasonably be required for the purpose of verifying compliance with the duties referred to in subsection (1).
+
+(3) If the affected worker fails to comply with the requirement in subsection (1), the PCBU may treat the affected worker as being unvaccinated or not otherwise permitted to perform their work.
+
+<details><summary>Amendment history</summary>
+
+- Section 17E: inserted, on 26 November 2021, by [section 9](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603422) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
+<a id="LMS606252"></a>
+
+#### 17F Duty to update information
+
+If an affected worker has provided information to a PCBU under this subpart, the affected worker must ensure that the information is updated as soon as practicable after it changes.
+
+<details><summary>Amendment history</summary>
+
+- Section 17F: inserted, on 26 November 2021, by [section 9](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603422) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
 <a id="LMS344208"></a>
 
 ### Subpart 3 Enforcement, offences, and penalties
 
-### Authorised persons
+### Authorised enforcement persons
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 26 November 2021, by [section 10](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603424) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
 
 <a id="LMS344191"></a>
 
-#### 18 Authorised persons
+#### 18 Authorised enforcement persons
 
 (1) The Director-General may authorise a suitably qualified and trained person who is employed or engaged by the Crown or a Crown entity (if specified in [Part 1](../2004/115-crown-entities-act-2004.md#DLM331114) of Schedule 1 of the Crown Entities Act 2004), or a class of suitably qualified and trained persons who are employed or engaged by the Crown or a Crown entity (if specified in Part 1 of Schedule 1 of the Crown Entities Act 2004), to carry out any functions and powers of an enforcement officer under this Act.
 
@@ -1184,8 +1536,8 @@ s 16(1): section 11 order made by the Minister is revoked (unless it is earlier 
 
 - (a) be in writing; and
 - (b) specify—
-  - (i) the authorised person or the class of persons; and
-  - (ii) the functions and powers that may be carried out by the authorised person or class of persons; and
+  - (i) the authorised enforcement person or the class of persons; and
+  - (ii) the functions and powers that may be carried out by the authorised enforcement person or class of persons; and
   - (iii) the term of the authorisation.
 
 (3) The Director-General may renew any authorisation given under subsection (1).
@@ -1193,10 +1545,20 @@ s 16(1): section 11 order made by the Minister is revoked (unless it is earlier 
 (4) The Director-General may revoke an authorisation given under this section—
 
 - (a) in the case of an individual, for incapacity, neglect of duty, or misconduct; or
-- (b) in the case of an individual, on the written request of the authorised person; or
+- (b) in the case of an individual, on the written request of the authorised enforcement person; or
 - (c) if the Director-General considers that the authorisation is no longer necessary or desirable.
 
-(5) If a person ceases to be an authorised person, they must surrender to the Director-General all articles and documents received by the person in relation to the authorisation.
+(5) If a person ceases to be an authorised enforcement person, they must surrender to the Director-General all articles and documents received by the person in relation to the authorisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 18 heading: amended, on 26 November 2021, by [section 11(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603425) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 18(2)(b)(i): amended, on 26 November 2021, by [section 11(2)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603425) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 18(2)(b)(ii): amended, on 26 November 2021, by [section 11(2)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603425) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 18(4)(b): amended, on 26 November 2021, by [section 11(2)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603425) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 18(5): amended, on 26 November 2021, by [section 11(2)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603425) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
 
 <a id="LMS344192"></a>
 
@@ -1300,6 +1662,25 @@ An enforcement officer who has reasonable grounds to believe that a person is co
 #### 23 Power to direct person to provide identifying information
 
 For the purpose of exercising powers under this subpart, an enforcement officer may direct a person to give the person’s full name, full address, date of birth, occupation, and telephone number, or any of those particulars that the enforcement officer may specify.
+
+<a id="LMS606307"></a>
+
+#### 23A Power to direct person to produce evidence of compliance with specified measure
+
+(1) This section applies if [subpart 2A](#LMS606253) of this Part or a COVID-19 order permits a person to do anything or go anywhere (for example, enter any areas, places, or premises) only if 1 or more specified measures are complied with.
+
+(2) For the purpose of enforcing any specified measure under [subpart 2A](#LMS606253) of this Part or contained in the order, an enforcement officer may direct a person to produce evidence (whether in written form or in electronic form on a device) that verifies compliance with the specified measure (for example, produce a COVID-19 vaccination certificate or a test result).
+
+(3) If a document that is produced as evidence of compliance with a specified measure is handed over to an enforcement officer, the enforcement officer must immediately return it to the person who produced it after—
+
+- (a) inspecting the document; and
+- (b) taking any copies or images of the document, or extracts from the document, that may reasonably be required for the purpose of enforcing the specified measure.
+
+<details><summary>Amendment history</summary>
+
+- Section 23A: inserted, on 26 November 2021, by [section 12](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603427) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
 
 <a id="LMS344198"></a>
 
@@ -2014,6 +2395,66 @@ The chief executive may at any time—
 
 </details>
 
+<a id="LMS606310"></a>
+
+#### 33AA Regulations may prescribe assessment tool
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing an assessment tool that a PCBU may use to ascertain whether it is reasonable to require workers of the PCBU not to carry out work for the PCBU unless either or both of the following apply:
+
+- (a) the workers are vaccinated:
+- (b) the workers are required to undergo medical examination or testing for COVID-19.
+
+(2) The assessment tool may provide—
+
+- (a) the means of assessing the risk and adverse effects of COVID-19 in respect of ensuring the health and safety of workers and workplaces to support the public health response to COVID-19:
+- (b) for any other matters that the Minister considers relevant for a PCBU to take into account when assessing the risk and adverse effects of COVID-19.
+
+(3) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 33AA: inserted, on 26 November 2021, by [section 13](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603431) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
+<a id="LMS606357"></a>
+
+#### 33AB PCBU may conduct work assessment
+
+(1) To assist a PCBU in meeting their primary duty of care under [section 36](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976895) of the Health and Safety at Work Act 2015, the PCBU may, in accordance with the assessment tool, conduct an assessment of the work carried out by workers of the PCBU to ascertain whether it is reasonable to require those workers not to carry out that work unless either or both of the following apply:
+
+- (a) the workers are vaccinated:
+- (b) the workers are required to undergo medical examination or testing for COVID-19.
+
+(2) In conducting the assessment, the PCBU may, in the PCBU’s absolute discretion, decide whether to conduct the assessment in accordance with the assessment tool.
+
+(3) If the assessment is conducted in accordance with the assessment tool, the PCBU must, so far as is reasonably practicable, consult the PCBU’s workers and, if those workers are represented by a representative, the engagement must involve that representative.
+
+(4) However, a PCBU—
+
+- (a) must not allow a representative to have access to any personal information concerning a worker without the worker’s consent unless the information is in a form that—
+  - (i) does not identify the worker; and
+  - (ii) could not reasonably be expected to identify the worker; and
+- (b) may refuse, on reasonable grounds, to grant access to the workplace to a representative or a person assisting a representative.
+
+(5) In this section, **assessment tool** means the assessment tool prescribed by regulations made under [section 33AA](#LMS606310).
+
+<details><summary>Amendment history</summary>
+
+- Section 33AB: inserted, on 26 November 2021, by [section 13](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603431) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
 <a id="LMS601064"></a>
 
 #### 33B Incorporation of material by reference in COVID-19 orders
@@ -2082,7 +2523,11 @@ The chief executive may at any time—
 
 #### 34A Protection of contact tracing information
 
-(1) Despite anything in the [Privacy Act 2020](31-privacy-act-2020.md#LMS23193), personal information about an identifiable individual that is provided or obtained for the purpose of contact tracing under this Act (such as through QR scans or paper-based forms) may not be collected, used, or disclosed by anyone except for the purpose of contact tracing under this Act or for the purposes of the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839).
+(1) Despite anything in the [Privacy Act 2020](31-privacy-act-2020.md#LMS23193), personal information about an identifiable individual that is collected or obtained for the purpose of contact tracing under this Act (such as through QR scans or paper forms) may not be held, stored, used, or disclosed by anyone except for the purpose of—
+
+- (a) contact tracing under this Act; or
+- (b) enforcing the Act or a COVID-19 order (including for the purposes of proceedings against a person for non-compliance); or
+- (c) the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839).
 
 (2) Nothing in this section limits the right of an individual to access or disclose information about them under the [Privacy Act 2020](31-privacy-act-2020.md#LMS23193) or any other Act.
 
@@ -2098,6 +2543,47 @@ The chief executive may at any time—
 <details><summary>Amendment history</summary>
 
 - Section 34A: inserted, on 20 November 2021, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 34A(1): replaced, on 26 November 2021, by [section 14](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603432) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
+<a id="LMS606314"></a>
+
+#### 34B Protection of evidence collected or obtained for purpose of determining whether person is vaccinated or has complied with Act or COVID-19 order
+
+(1) Despite anything in the [Privacy Act 2020](31-privacy-act-2020.md#LMS23193), personal information about an identifiable individual that is collected or obtained by any person for the purpose of determining whether the individual is vaccinated, has been issued with a COVID-19 vaccination certificate, or has complied with this Act or a COVID-19 order may not be held, stored, used, or disclosed by the person except for the purposes of—
+
+- (a) ascertaining whether the individual is vaccinated or has been issued with a COVID-19 vaccination certificate; or
+- (b) demonstrating or ascertaining compliance with this Act or a COVID-19 order; or
+- (c) enforcing the Act or a COVID-19 order (including for the purposes of proceedings against a person for non-compliance); or
+- (d) the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839).
+
+(2) Nothing in this section limits the right of an individual to access information about them under the [Privacy Act 2020](31-privacy-act-2020.md#LMS23193) or any other Act.
+
+(3) A person who intentionally fails, without reasonable excuse, to comply with subsection (1) commits an offence.
+
+(4) A person who commits an offence against subsection (1) is liable on conviction to,—
+
+- (a) for an individual,—
+  - (i) imprisonment for a term not exceeding 6 months; or
+  - (ii) a fine not exceeding $12,000:
+- (b) for any other person, a fine not exceeding $15,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 34B: inserted, on 26 November 2021, by [section 15](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603435) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
+<a id="LMS606316"></a>
+
+#### 34C Breach of section 34A or 34B constitutes interference with privacy of individual under Privacy Act 2020
+
+A breach of [section 34A](#LMS601084) or [34B](#LMS606314) constitutes an action that is an interference with the privacy of an individual under [section 69](31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 34C: inserted, on 26 November 2021, by [section 15](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603435) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 
 </details>
 
@@ -2311,6 +2797,114 @@ A person who commits an infringement offence under this Act before commencement 
 
 </details>
 
+<a id="LMS606332"></a>
+
+## Part 3 Provisions relating to COVID-19 Response (Vaccinations) Legislation Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 26 November 2021, by [section 16(a)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603436) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
+<a id="LMS606326"></a>
+
+#### 8 Interpretation
+
+In this Part,—
+
+**Act** means the COVID-19 Public Health Response Act 2020
+
+**amendment Act** means the [COVID-19 Response (Vaccinations) Legislation Act 2021](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603361)
+
+**commencement day** means the day on which the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: inserted, on 26 November 2021, by [section 16(a)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603436) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
+<a id="LMS606327"></a>
+
+#### 9 Transitional provision for COVID-19 vaccination documents issued before commencement day
+
+The following documents issued by the Ministry of Health before commencement day must on and from commencement day be treated as COVID-19 vaccination certificates issued in accordance with a COVID-19 order made under [section 11](#LMS344177) of the Act (as amended by the amendment Act):
+
+- (a) My Vaccine Pass:
+- (b) International Travel Vaccination Certificate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9: inserted, on 26 November 2021, by [section 16(a)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603436) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
+<a id="LMS606328"></a>
+
+#### 10 Savings provision for COVID-19 Public Health Response (Vaccinations) Order 2021
+
+Despite [section 5(1)](#LMS344170) of the Act (as amended by [section 4](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the amendment Act), the following definitions in [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Order 2021 continue to apply for the purposes of that order until revoked:
+
+- (a) COVID-19 vaccination exemption:
+- (b) exempt person:
+- (c) vaccinated.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: inserted, on 26 November 2021, by [section 16(a)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603436) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
+<a id="LMS606329"></a>
+
+#### 11 Savings provision for COVID-19 Public Health Response (Air Border) Order (No 2) 2020
+
+(1) Despite [section 5(1)](#LMS344170) of the Act (as amended by [section 4](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the amendment Act), the following definitions in [clause 7E(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) 2020 continue to apply for the purposes of that order until revoked:
+
+- (a) COVID-19 vaccine:
+- (b) exempt person:
+- (c) vaccination requirement.
+
+(2) For the purposes of the definition of vaccination requirement in [clause 7E(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) 2020, the definition of vaccinated in [section 5(1)](#LMS344170) of the Act (as amended by [section 4(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the amendment Act) does not apply until the definition of vaccination requirement is revoked.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11: inserted, on 26 November 2021, by [section 16(a)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603436) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
+<a id="LMS606330"></a>
+
+#### 12 Transitional provision for specified COVID-19 vaccination exemption criteria
+
+(1) This clause applies to the specified COVID-19 vaccination exemption criteria (the **criteria**) approved by the Director-General under [clause 9B(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Order 2021 and published under that provision in the *Gazette* on 12 November 2021 (2021-go4910).
+
+(2) The criteria must be treated as having been made under [section 5(3)(a)](#LMS344170) of the Act (as inserted by [section 4(5)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the amendment Act) for the purposes of legislation made in or under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: inserted, on 26 November 2021, by [section 16(a)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603436) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
+<a id="LMS606331"></a>
+
+#### 13 Penalties for infringement offences committed before commencement of section 26(4)
+
+(1) This clause applies if an order made under [section 11AB(1)(a)](#LMS606183) (as inserted by the amendment Act) is in force before the date on which [section 26(4)](#LMS344200) of the Act comes into force.
+
+(2) A person who commits an infringement offence under [subpart 2A](#LMS606253) of Part 2 (as inserted by the amendment Act) before the commencement of [section 26(4)](#LMS344200) of the Act is liable to—
+
+- (a) an infringement fee of $300; or
+- (b) a fine imposed by a court not exceeding $1,000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13: inserted, on 26 November 2021, by [section 16(a)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603436) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
 <a id="LMS344230"></a>
 
 ## Schedule 2 Orders under section 70 of Health Act 1956 relating to COVID-19
@@ -2341,7 +2935,7 @@ Date of notice:
 
 ###### Enforcement authority
 
-This infringement notice is issued by \[*name or identification number of authorised person*\].
+This infringement notice is issued by \[*name or identification number of authorised enforcement person*\].
 
 Address for correspondence:
 
@@ -2443,6 +3037,12 @@ If there is anything in these notes you do not understand, you should consult a 
 
 - (14) Further details of your rights and obligations are set out in [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form 1: amended, on 26 November 2021, by [section 17](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603437) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
 <a id="LMS344232"></a>
 
 ### 2 Reminder notice
@@ -2457,7 +3057,7 @@ This notice is to remind you that you have been issued with an infringement noti
 
 ###### Enforcement authority
 
-The infringement notice was issued by \[*name or identification number of authorised person*\].
+The infringement notice was issued by \[*name or identification number of authorised enforcement person*\].
 
 Address for correspondence:
 
@@ -2564,6 +3164,12 @@ If there is anything in these notes you do not understand, you should consult a 
 
 - (13) Further details of your rights and obligations are set out in [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form 2: amended, on 26 November 2021, by [section 17](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603437) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+
+</details>
+
 **Notes**
 
 ### 1 General
@@ -2581,6 +3187,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51): [Part 1](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603439)
 
 [COVID-19 Public Health Response Amendment Act 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) (2021 No 48)
 
