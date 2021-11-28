@@ -9,9 +9,9 @@ assent: "1990-08-28"
 
 # Smokefree Environments and Regulated Products Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2021-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 28 November 2021
 
 **Former title:** Smoke-free Environments Act 1990
 
@@ -523,11 +523,12 @@ This Act shall bind the Crown.
 - (f) to monitor and regulate the presence of harmful constituents found in regulated products and their emissions; and
 - (g) to give effect to certain obligations and commitments that New Zealand has as a party to the WHO Framework Convention on Tobacco Control, done at Geneva on 21 May 2003.
 
-(2) Subsection (1) does not limit or affect the particular purposes of [Parts 1](#DLM223919), [2](#LMS428483), [3](#LMS428644), and [4](#LMS428707).
+(2) Subsection (1) does not limit or affect the particular purposes of [Parts 1](#DLM223919), [1A](#LMS629061), [2](#LMS428483), [3](#LMS428644), and [4](#LMS428707).
 
 <details><summary>Amendment history</summary>
 
 - Section 3A: replaced, on 11 November 2020, by [section 6](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313915) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 3A(2): amended, on 28 November 2021, by [section 5](../2020/19-smoke-free-environments-prohibiting-smoking-in-motor-vehicles-carrying-children.md#LMS211292) of the Smoke-free Environments (Prohibiting Smoking in Motor Vehicles Carrying Children) Amendment Act 2020 (2020 No 19).
 
 </details>
 
@@ -585,6 +586,8 @@ The purposes of this Part are—
 
 (2) No employee or volunteer may smoke or vape at any time in a workplace that is not a vehicle in which smoking or vaping is permitted under [section 5A](#DLM223925).
 
+(3) Nothing in this section permits smoking or vaping in a vehicle carrying child occupants (*see* [section 20D](#LMS629070)).
+
 <details><summary>Amendment history</summary>
 
 - Section 5: substituted, on 10 December 2004, by [section 5](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235535) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
@@ -594,6 +597,7 @@ The purposes of this Part are—
 - Section 5(1)(b): amended, on 11 November 2020, by [section 10(4)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313921) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 5(2): amended, on 11 November 2020, by [section 10(3)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313921) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 5(2): amended, on 11 November 2020, by [section 10(5)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313921) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 5(3): inserted, on 28 November 2021, by [section 6](../2020/19-smoke-free-environments-prohibiting-smoking-in-motor-vehicles-carrying-children.md#LMS211293) of the Smoke-free Environments (Prohibiting Smoking in Motor Vehicles Carrying Children) Amendment Act 2020 (2020 No 19).
 
 </details>
 
@@ -601,7 +605,7 @@ The purposes of this Part are—
 
 #### 5A Employer may permit smoking or vaping in vehicle with consent of users
 
-An employer may permit smoking or vaping in a vehicle provided by the employer and normally used by employees or volunteers if—
+(1) An employer may permit smoking or vaping in a vehicle provided by the employer and normally used by employees or volunteers if—
 
 - (a) the public does not normally have access to any part of it; and
 - (b) all the employees and volunteers who use it regularly or from time to time have jointly or individually given the employer written notice—
@@ -611,15 +615,18 @@ An employer may permit smoking or vaping in a vehicle provided by the employer a
   - (i) no longer wishes the employer to permit smoking or vaping in it; or
   - (ii) now objects to other employees and volunteers smoking or vaping in it.
 
+(2) Nothing in this section permits smoking or vaping in a vehicle carrying child occupants (*see* [section 20D](#LMS629070)).
+
 <details><summary>Amendment history</summary>
 
 - Section 5A: inserted, on 10 December 2004, by [section 5](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235535) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 5A heading: amended, on 11 November 2020, by [section 11(1)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313922) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 5A: amended, on 11 November 2020, by [section 11(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313922) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 5A(b)(i): amended, on 11 November 2020, by [section 11(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313922) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 5A(b)(ii): amended, on 11 November 2020, by [section 11(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313922) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 5A(c)(i): amended, on 11 November 2020, by [section 11(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313922) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
-- Section 5A(c)(ii): amended, on 11 November 2020, by [section 11(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313922) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 5A(1): amended, on 11 November 2020, by [section 11(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313922) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 5A(1)(b)(i): amended, on 11 November 2020, by [section 11(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313922) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 5A(1)(b)(ii): amended, on 11 November 2020, by [section 11(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313922) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 5A(1)(c)(i): amended, on 11 November 2020, by [section 11(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313922) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 5A(1)(c)(ii): amended, on 11 November 2020, by [section 11(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313922) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 5A(2): inserted, on 28 November 2021, by [section 7](../2020/19-smoke-free-environments-prohibiting-smoking-in-motor-vehicles-carrying-children.md#LMS211294) of the Smoke-free Environments (Prohibiting Smoking in Motor Vehicles Carrying Children) Amendment Act 2020 (2020 No 19).
 
 </details>
 
@@ -784,6 +791,8 @@ An employer may permit smoking or vaping in a vehicle provided by the employer a
 
 **small passenger service vehicle** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998.
 
+(5) Nothing in this section permits smoking or vaping in a vehicle carrying child occupants (*see* [section 20D](#LMS629070)).
+
 <details><summary>Amendment history</summary>
 
 - Section 9 heading: amended, on 11 November 2020, by [section 15(1)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313926) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
@@ -795,6 +804,7 @@ An employer may permit smoking or vaping in a vehicle provided by the employer a
 - Section 9(3): replaced, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 9(3): amended, on 11 November 2020, by [section 15(2)](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313926) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 9(4): inserted, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 9(5): inserted, on 28 November 2021, by [section 8](../2020/19-smoke-free-environments-prohibiting-smoking-in-motor-vehicles-carrying-children.md#LMS211295) of the Smoke-free Environments (Prohibiting Smoking in Motor Vehicles Carrying Children) Amendment Act 2020 (2020 No 19).
 
 </details>
 
@@ -1170,6 +1180,139 @@ Nothing in this Part, and no steps taken in compliance or purported compliance w
 <details><summary>Amendment history</summary>
 
 - Section 20A: replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
+
+<a id="LMS629061"></a>
+
+## Part 1A Smoke-free motor vehicles carrying child occupants
+
+<details><summary>Amendment history</summary>
+
+- Part 1A: inserted, on 28 November 2021, by [section 9](../2020/19-smoke-free-environments-prohibiting-smoking-in-motor-vehicles-carrying-children.md#LMS211309) of the Smoke-free Environments (Prohibiting Smoking in Motor Vehicles Carrying Children) Amendment Act 2020 (2020 No 19).
+
+</details>
+
+<a id="LMS629062"></a>
+
+#### 20B Purpose of this Part
+
+The purpose of this Part is to limit children’s exposure to second-hand smoke and other emissions by prohibiting smoking or vaping when they are in motor vehicles.
+
+<details><summary>Amendment history</summary>
+
+- Section 20B: inserted, on 28 November 2021, by [section 9](../2020/19-smoke-free-environments-prohibiting-smoking-in-motor-vehicles-carrying-children.md#LMS211309) of the Smoke-free Environments (Prohibiting Smoking in Motor Vehicles Carrying Children) Amendment Act 2020 (2020 No 19).
+
+</details>
+
+<a id="LMS629069"></a>
+
+#### 20C Interpretation for this Part
+
+In this Part, unless the context otherwise requires,—
+
+**child occupant** means a person under the age of 18 years who is in a motor vehicle
+
+**motor vehicle** has the meaning given to it in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
+**road** has the meaning given to it in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998.
+
+<details><summary>Amendment history</summary>
+
+- Section 20C: inserted, on 28 November 2021, by [section 9](../2020/19-smoke-free-environments-prohibiting-smoking-in-motor-vehicles-carrying-children.md#LMS211309) of the Smoke-free Environments (Prohibiting Smoking in Motor Vehicles Carrying Children) Amendment Act 2020 (2020 No 19).
+
+</details>
+
+<a id="LMS629070"></a>
+
+#### 20D Smoking or vaping prohibited in motor vehicle carrying child occupant
+
+(1) A person must not smoke or vape in a motor vehicle, whether moving or stationary, that is on a road and has a child occupant.
+
+(2) However, a person may smoke or vape in a motor vehicle if—
+
+- (a) the person is the only occupant of the motor vehicle who is under the age of 18 years; or
+- (b) the motor vehicle is—
+  - (i) manufactured for use as an occasional or permanent dwelling; and
+  - (ii) stationary on a road and in use as a dwelling.
+
+(3) A person who contravenes subsection (1) commits an infringement offence and is liable to—
+
+- (a) an infringement fee of $50; or
+- (b) a fine imposed by a court not exceeding $100.
+
+(4) [Sections 88 to 90](#LMS428805) apply to the infringement offence in subsection (3) as if—
+
+- (a) the infringement offence were an infringement offence defined in [section 87](#LMS428804); and
+- (b) the infringement fee in subsection (3)(a) were an infringement fee specified in [section 87](#LMS428804) for the infringement offence; and
+- (c) a constable were the enforcement officer referred to in those sections.
+
+<details><summary>Amendment history</summary>
+
+- Section 20D: inserted, on 28 November 2021, by [section 9](../2020/19-smoke-free-environments-prohibiting-smoking-in-motor-vehicles-carrying-children.md#LMS211309) of the Smoke-free Environments (Prohibiting Smoking in Motor Vehicles Carrying Children) Amendment Act 2020 (2020 No 19).
+
+</details>
+
+<a id="LMS629071"></a>
+
+#### 20E Constable’s powers
+
+(1) A constable who sees a person smoking or vaping in a motor vehicle that is on a road and that appears to have a child occupant may do 1 or more of the following, if the constable is in uniform, or wearing a distinctive cap, hat, or helmet, with a badge of authority affixed to it:
+
+- (a) signal or request the driver of the motor vehicle to stop the vehicle as soon as practicable:
+- (b) require the driver to remain stopped for as long as is reasonably necessary for the constable to make the inquiries and complete the exercise of powers under this section:
+- (c) require the person who is smoking or vaping to stop smoking or vaping in the motor vehicle:
+- (d) require any person who is smoking or vaping or appears to be aged under 18 years to provide the person’s—
+  - (i) full name; and
+  - (ii) full address; and
+  - (iii) date of birth; and
+  - (iv) occupation; and
+  - (v) telephone number.
+
+(2) A constable who sees a person smoking or vaping in a motor vehicle that is on a road and that appears to have a child occupant may do 1 or more of the following, if the constable is in another vehicle following the motor vehicle:
+
+- (a) by displaying flashing blue, or blue and red, lights or sounding a siren, require the driver of the other vehicle to stop:
+- (b) require the driver to remain stopped for as long as is reasonably necessary for the constable to make the inquiries and complete the exercise of powers under this section:
+- (c) require the person who is smoking or vaping to stop smoking or vaping in the motor vehicle:
+- (d) require any person who is smoking or vaping or appears to be aged under 18 years to provide the person’s—
+  - (i) full name; and
+  - (ii) full address; and
+  - (iii) date of birth; and
+  - (iv) occupation; and
+  - (v) telephone number.
+
+(3) Despite subsection (1), a constable must not take either of the actions referred to in subsection (1)(c) and (d) if the motor vehicle is—
+
+- (a) manufactured for use as an occasional or permanent dwelling; and
+- (b) stationary on a road and in use as a dwelling.
+
+<details><summary>Amendment history</summary>
+
+- Section 20E: inserted, on 28 November 2021, by [section 9](../2020/19-smoke-free-environments-prohibiting-smoking-in-motor-vehicles-carrying-children.md#LMS211309) of the Smoke-free Environments (Prohibiting Smoking in Motor Vehicles Carrying Children) Amendment Act 2020 (2020 No 19).
+
+</details>
+
+### Offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 November 2021, by [section 9](../2020/19-smoke-free-environments-prohibiting-smoking-in-motor-vehicles-carrying-children.md#LMS211309) of the Smoke-free Environments (Prohibiting Smoking in Motor Vehicles Carrying Children) Amendment Act 2020 (2020 No 19).
+
+</details>
+
+<a id="LMS629073"></a>
+
+#### 20F Offences in respect of constables
+
+A person commits an offence, and is liable on conviction to a fine not exceeding $1,000, if the person—
+
+- (a) intentionally obstructs, hinders, or resists a constable exercising or attempting to exercise powers under [section 20E](#LMS629071); or
+- (b) intentionally fails to comply with a requirement under [section 20E](#LMS629071); or
+- (c) when required under [section 20E(1)(d) or (2)(d)](#LMS629071) to give information, gives information the person knows to be false or misleading.
+
+<details><summary>Amendment history</summary>
+
+- Section 20F: inserted, on 28 November 2021, by [section 9](../2020/19-smoke-free-environments-prohibiting-smoking-in-motor-vehicles-carrying-children.md#LMS211309) of the Smoke-free Environments (Prohibiting Smoking in Motor Vehicles Carrying Children) Amendment Act 2020 (2020 No 19).
 
 </details>
 
@@ -4908,6 +5051,8 @@ Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legi
 Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): [Part 1](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314080)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+[Smoke-free Environments (Prohibiting Smoking in Motor Vehicles Carrying Children) Amendment Act 2020](../2020/19-smoke-free-environments-prohibiting-smoking-in-motor-vehicles-carrying-children.md#LMS211278) (2020 No 19) (as amended by [Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS313850) (2020 No 62))
 
 Land Transport Amendment Act 2017 (2017 No 34): [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
