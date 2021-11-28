@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Air Border) Order (No 2) 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/239/en/2021-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/239/en/2021-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 November 2021
+**Version as at:** 28 November 2021
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -1085,31 +1085,25 @@ A person arriving by air in New Zealand is exempt from [clause 8A](#LMS481617) i
 
 #### 18F Arrivals from Fiji transiting through New Zealand
 
-A person arriving by air in New Zealand from Fiji is exempt from [clause 8A](#LMS481617) if they are in transit to another overseas destination and are not intending to enter or remain in New Zealand.
-
 <details><summary>Amendment history</summary>
 
-- Clause 18F: inserted, at 11.59 pm on 15 August 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/209-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-10-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 10) 2021 (LI 2021/209).
+- Clause 18F: revoked, at 11.59 pm on 28 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/383-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-14-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 14) 2021 (SL 2021/383).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS535121"></a>
 
 #### 18G Medical transfers between Fiji and New Zealand
 
-The following persons arriving by air in New Zealand from Fiji are exempt from [clause 8A](#LMS481617):
-
-- (a) a person who is assisting, as a medical attendant, with a medical transfer from Fiji to New Zealand:
-- (b) a person who is arriving to assist, as a medical attendant, with a medical transfer from New Zealand to Fiji:
-- (c) a person who is returning from assisting, as a medical attendant, with a medical transfer from New Zealand to Fiji and who is ordinarily resident in New Zealand:
-- (d) a patient who is being medically transferred from Fiji to New Zealand:
-- (e) a person accompanying a patient described in paragraph (d) for the purpose of providing support to the patient.
-
 <details><summary>Amendment history</summary>
 
-- Clause 18G: inserted, at 11.59 pm on 15 August 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/209-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-10-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 10) 2021 (LI 2021/209).
+- Clause 18G: revoked, at 11.59 pm on 28 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/383-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-14-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 14) 2021 (SL 2021/383).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS439192"></a>
 
@@ -1913,6 +1907,30 @@ An international flight meeting the criteria in [clause 4A(1)](#LMS483882) is no
 
 </details>
 
+<a id="LMS608229"></a>
+
+## Part 11 Provision relating to COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 14) 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 11: inserted, at 11.59 pm on 28 November 2021, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/383-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-14-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 14) 2021 (SL 2021/383).
+
+</details>
+
+<a id="LMS608228"></a>
+
+#### 10 Flights departing before commencement of Amendment Order
+
+(1) Schedule 3 of this order, as in force immediately before the commencement of the Amendment Order, continues to apply to persons arriving in New Zealand on an aircraft that departed before the commencement of the Amendment Order.
+
+(2) In this clause, **Amendment Order** means the [COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 14) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/383-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-14-2021.md).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: inserted, at 11.59 pm on 28 November 2021, by [clause 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/383-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-14-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 14) 2021 (SL 2021/383).
+
+</details>
+
 <a id="LMS485408"></a>
 
 ## Schedule 2 QFT prerequisites
@@ -2198,21 +2216,30 @@ It is a QFT prerequisite that—
 
 </details>
 
-Brazil
+Botswana
 
-Fiji
+Eswatini
 
-India
+Lesotho
 
-Indonesia
+Malawi
 
-Pakistan
+Mozambique
+
+Namibia
 
 Papua New Guinea
 
+Seychelles
+
+South Africa
+
+Zimbabwe
+
 <details><summary>Amendment history</summary>
 
-- Schedule 3: amended, at 11.59 pm on 15 August 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/209-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-10-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 10) 2021 (LI 2021/209).
+- Schedule 3: amended, at 11.59 pm on 28 November 2021, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/383-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-14-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 14) 2021 (SL 2021/383).
+- Schedule 3: amended, at 11.59 pm on 28 November 2021, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/383-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-14-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 14) 2021 (SL 2021/383).
 
 </details>
 
@@ -2241,6 +2268,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 14) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/383-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-14-2021.md) (SL 2021/383)
 
 COVID-19 Public Health Response Amendment Act 2021 (2021 No 48): [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md)
 
