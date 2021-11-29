@@ -10,9 +10,9 @@ gazetted: "2021-04-28"
 
 # COVID-19 Public Health Response (Vaccinations) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2021-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2021-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2021
+**Version as at:** 29 November 2021
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -816,20 +816,26 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 (1) If an affected person who belongs to a group specified in Part 8 of the table in [Schedule 2](#LMS487909) is not vaccinated before the commencement of this clause, the affected person must—
 
-- (a) be treated as vaccinated until 6 November 2021 if they have their first dose of a COVID-19 vaccine before the close of that date:
+- (a) be treated as vaccinated until 6 November 2021 if they have their first dose of the Pfizer/BioNTech COVID-19 vaccine before the close of that date:
 - (b) be treated as vaccinated until 8 December 2021 (and after that date) if they—
-  - (i) have their first dose of a COVID-19 vaccine before the close of 6 November 2021; and
-  - (ii) have their second dose of a COVID-19 vaccine before the close of 8 December 2021.
+  - (i) have their first dose of the Pfizer/BioNTech COVID-19 vaccine before the close of 6 November 2021; and
+  - (ii) have their second dose of the Pfizer/BioNTech COVID-19 vaccine before the close of 8 December 2021.
 
-(2) If an affected person who belongs to a group specified in Part 8 of the table in [Schedule 2](#LMS487909) is not vaccinated before the commencement of this clause and does not have their first dose of a COVID-19 vaccine before the close of 6 November 2021, the affected person must be treated as vaccinated—
+(2) If an affected person who belongs to a group specified in Part 8 of the table in [Schedule 2](#LMS487909) is not vaccinated before the commencement of this clause and does not have their first dose of the Pfizer/BioNTech COVID-19 vaccine before the close of 6 November 2021, the affected person must be treated as vaccinated—
 
-- (a) on the date on which they have their first dose of a COVID-19 vaccine; and
-- (b) from that date until 8 December 2021 (and after 8 December 2021) if they have their second dose of a COVID-19 vaccine before the close of 8 December 2021.
+- (a) on the date on which they have their first dose of the Pfizer/BioNTech COVID-19 vaccine; and
+- (b) from that date until 8 December 2021 (and after 8 December 2021) if they have their second dose of the Pfizer/BioNTech COVID-19 vaccine before the close of 8 December 2021.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 6: inserted, at 11.59 pm on 25 October 2021, by [clause 13(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
 - Schedule 1 clause 6 heading: amended, at 11.59 pm on 6 November 2021, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
+- Schedule 1 clause 6(1)(a): amended, at 11.59 pm on 29 November 2021, by [clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
+- Schedule 1 clause 6(1)(b)(i): amended, at 11.59 pm on 29 November 2021, by [clause 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
+- Schedule 1 clause 6(1)(b)(ii): amended, at 11.59 pm on 29 November 2021, by [clause 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
+- Schedule 1 clause 6(2): amended, at 11.59 pm on 29 November 2021, by [clause 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
+- Schedule 1 clause 6(2)(a): amended, at 11.59 pm on 29 November 2021, by [clause 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
+- Schedule 1 clause 6(2)(b): amended, at 11.59 pm on 29 November 2021, by [clause 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
 
 </details>
 
@@ -893,21 +899,27 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 (2) If an affected person who belongs to a group specified in item 7.2 or 9.1 of the table in [Schedule 2](#LMS487909) is a Police employee and is not vaccinated before the commencement of this clause, the affected person must—
 
-- (a) be treated as vaccinated until 29 November 2021 if they have their first dose of a COVID-19 vaccine before the close of that date:
-- (b) be treated as vaccinated until 14 January 2022 (and after that date) if they—
-  - (i) have their first dose of a COVID-19 vaccine before the close of 29 November 2021; and
-  - (ii) have their second dose of a COVID-19 vaccine before the close of 14 January 2022.
+- (a) be treated as vaccinated until 17 January 2022 if they have their first dose of a COVID-19 vaccine before the close of that date:
+- (b) be treated as vaccinated until 1 March 2022 (and after that date) if they—
+  - (i) have their first dose of a COVID-19 vaccine before the close of 17 January 2022; and
+  - (ii) have their second dose of a COVID-19 vaccine before the close of 1 March 2022.
 
-(3) If an affected person who belongs to a group specified in item 7.2 or 9.1 of the table in [Schedule 2](#LMS487909) is a Police employee who is not vaccinated before the commencement of this clause and does not have their first dose of a COVID-19 vaccine before the close of 29 November 2021, the affected person must be treated as vaccinated—
+(3) If an affected person who belongs to a group specified in item 7.2 or 9.1 of the table in [Schedule 2](#LMS487909) is a Police employee who is not vaccinated before the commencement of this clause and does not have their first dose of a COVID-19 vaccine before the close of 17 January 2022, the affected person must be treated as vaccinated—
 
 - (a) on the date on which they have their first dose of a COVID-19 vaccine; and
-- (b) from that date until 14 January 2022 (and after that date) if they have their second dose of a COVID-19 vaccine before the close of 14 January 2022.
+- (b) from that date until 1 March 2022 (and after that date) if they have their second dose of a COVID-19 vaccine before the close of 1 March 2022.
 
 (4) In this clause, **Police employee** has the same meaning as in [section 4](../../../act/public/2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 9: inserted, at 11.59 pm on 7 November 2021, by [clause 13(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
+- Schedule 1 clause 9(2)(a): amended, at 11.59 pm on 29 November 2021, by [clause 9(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
+- Schedule 1 clause 9(2)(b): amended, at 11.59 pm on 29 November 2021, by [clause 9(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
+- Schedule 1 clause 9(2)(b)(i): amended, at 11.59 pm on 29 November 2021, by [clause 9(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
+- Schedule 1 clause 9(2)(b)(ii): amended, at 11.59 pm on 29 November 2021, by [clause 9(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
+- Schedule 1 clause 9(3): amended, at 11.59 pm on 29 November 2021, by [clause 9(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
+- Schedule 1 clause 9(3)(b): amended, at 11.59 pm on 29 November 2021, by [clause 9(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
 
 </details>
 
@@ -971,6 +983,53 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 11: inserted, at 11.59 pm on 12 November 2021, by [clause 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/366-covid-19-public-health-response-vaccinations-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2021 (SL 2021/366).
+
+</details>
+
+<a id="LMS608801"></a>
+
+## Part 6 Provision relating to COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 6: inserted, at 11.59 pm on 29 November 2021, by [clause 9(11)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
+
+</details>
+
+<a id="LMS608799"></a>
+
+#### 12 Transitional provision for certain affected persons
+
+(1) This clause applies despite anything in [Part 3](#LMS580718) of this schedule.
+
+(2) If an affected person who belongs to a group specified in item 8.1 of Part 8 of the table in [Schedule 2](#LMS487909)—
+
+- (a) has had no doses of a COVID-19 vaccine before the commencement of this clause, the affected person must be treated as vaccinated if, before the close of 31 March 2022,—
+  - (i) they have 2 doses of a COVID-19 vaccine; and
+  - (ii) at least 1 of the 2 doses is the AstraZeneca vaccine:
+- (b) has had 1 dose of a COVID-19 vaccine before the commencement of this clause, the affected person must be treated as vaccinated if, before the close of 31 March 2022,—
+  - (i) they have 1 more dose of a COVID-19 vaccine; and
+  - (ii) at least 1 of the 2 doses is the AstraZeneca vaccine.
+
+(3) An affected person must not carry out certain work until they have complied with subclause (2).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: inserted, at 11.59 pm on 29 November 2021, by [clause 9(11)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
+
+</details>
+
+<a id="LMS608800"></a>
+
+#### 13 Transitional provision for certain relevant PCBUs
+
+(1) This clause applies on and after 11.59 pm on 1 December 2021.
+
+(2) [Clause 11A](#LMS580570) of this order applies to a relevant PCBU who employs or engages an affected person who belongs to a group specified in item 8.1 of Part 8 of [Schedule 2](#LMS487909) until 11.59 pm on 16 December 2021.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13: inserted, at 11.59 pm on 29 November 2021, by [clause 9(11)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
 
 </details>
 
@@ -1045,18 +1104,23 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: inserted, at 11.59 pm on 17 October 2021, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
+- Schedule 3: replaced, at 11.59 pm on 29 November 2021, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
 
 </details>
 
-| **Doses of COVID-19 vaccine** | **Administration requirements** |
-| --- | --- |
-| 2 doses of Comirnaty (also known as Pfizer/BioNTech) | Either—<br>- (a) both doses received before becoming an affected person; or<br>- (b) 1 dose received before becoming an affected person and the second dose received within 35 days after becoming an affected person |
-| 2 doses of AstraZeneca | Both doses received before becoming an affected person |
-| 2 doses of Moderna | Both doses received before becoming an affected person |
-| 1 dose of Janssen | Dose received before becoming an affected person |
-| 1 dose of AstraZeneca and 1 dose of Comirnaty | 1 dose of AstraZeneca received before becoming an affected person and 1 dose of Comirnaty received within 35 days after becoming an affected person |
-| 1 dose of Moderna and 1 dose of Comirnaty | 1 dose of Moderna received before becoming an affected person and 1 dose of Comirnaty received within 35 days after becoming an affected person |
+| **Item** | **Doses of COVID-19 vaccine** | **Administrative requirements** |
+| --- | --- | --- |
+| 1 | 2 doses of Pfizer/BioNTech (Comirnaty, Tozinameran, BNT162b2) | Either—<br>- (a) both doses received before carrying out certain work; or<br>- (b) 1 dose received before carrying out certain work and the second dose received within 35 days of having the first dose |
+| 2 | 2 doses of AstraZeneca (Vaxzevria, AZD1222) | Either—<br>- (a) both doses received before carrying out certain work; or<br>- (b) 1 dose received before carrying out certain work and the second dose received within 35 days of having the first dose |
+| 3 | 2 doses of AstraZeneca (Covishield) | Both doses received before carrying out certain work |
+| 4 | 2 doses of Moderna (Spikevax, mRNA-1273) | Both doses received before carrying out certain work |
+| 5 | 2 doses of Sinopharm, Beijing (BBIBP-CorV, Sinopharm COVID-19 vaccine, BIBP vaccine, Covilo) | Both doses received before carrying out certain work |
+| 6 | 2 doses of Sinovac (CoronaVac, Sinovac COVID-19 vaccine, PiCoVacc) | Both doses received before carrying out certain work |
+| 7 | 2 doses of Bharat Biotech (Covaxin, BBV152) | Both doses received before carrying out certain work |
+| 8 | 1 dose of Janssen / Johnson & Johnson (Janssen COVID-19 Vaccine, Ad26.COV2.S, Ad26COVS1, JNJ-78436735) | Dose received before carrying out certain work |
+| 9 | 2 doses of any combination of the following:<br>- Pfizer/BioNTech (Comirnaty, Tozinameran, BNT162b2):<br>- Moderna (Spikevax, mRNA-1273):<br>- AstraZeneca (Vaxzevria, AZD1222):<br>- AstraZeneca (Covishield):<br>- Sinopharm, Beijing (BBIBP-CorV, Sinopharm COVID-19 vaccine, BIBP vaccine, Covilo):<br>- Sinovac (CoronaVac, Sinovac COVID-19 vaccine, PiCoVacc):<br>- Bharat Biotech (Covaxin, BBV152) | Both doses received before carrying out certain work |
+| 10 | 1 dose of any of the following:<br>- Pfizer/BioNTech (Comirnaty, Tozinameran, BNT162b2):<br>- Moderna (Spikevax, mRNA-1273):<br>- AstraZeneca (Vaxzevria, AZD1222):<br>- AstraZeneca (Covishield):<br>- Sinopharm, Beijing (BBIBP-CorV, Sinopharm COVID-19 vaccine, BIBP vaccine, Covilo):<br>- Sinovac (CoronaVac, Sinovac COVID-19 vaccine, PiCoVacc):<br>- Bharat Biotech (Covaxin, BBV152) | 1 dose received before before carrying out certain work and 1 dose of Pfizer/BioNTech (Comirnaty, Tozinameran, BNT162b2) or AstraZeneca (Vaxzevria, AZD1222) within 35 days of having the first dose |
+| 11 | If a person has received 1 or 2 doses (or for Zydus Cadila, 1, 2 or 3 doses) of any of the following, then 1 additional dose of Pfizer/BioNTech, Moderna, AstraZeneca (Vaxzevria or Covishield) or Janssen vaccine is required to be treated as fully vaccinated:<br>- Sinopharm, Wuhan (Sinopharm/WIBP COVID-19 vaccine):<br>- Gamaleya Research Institute of Epidemiology and Microbiology (Sputnik V, Gam-COVID-Vac):<br>- Gamaleya Research Institute of Epidemiology and Microbiology (Sputnik light) (single-dose vaccine):<br>- Takeda (TAK-919, COVID-19 Vaccine Moderna Intramuscular Injection) (**note**: this is a Moderna formulation):<br>- CanSino (Convidecia, PakVac, Ad5-nCoV):<br>- Anhui Zhifei Longcom (Zifivax, ZF2001, ZF-UZ-VAC-2001):<br>- Beijing Minhai Biotechnology Co (KCONVAC, Minhai COVID-19 vaccine):<br>- Shifa Pharmed Industrial Co (COVIran Barekat, COVIRAN):<br>- Federal Budgetary Research Institution State Research Center of Virology and Biotechnology VECTOR FBRI (EpiVacCorona):<br>- Chumakov Centre (KoviVac):<br>- Khazakstan Research Institute for Biological Safety Problems, RIBSP (QazVac, QazCovid-in):<br>- Medigen Vaccine Biologics Corporation, MVC (MVC COVID-19 vaccine, Medigen COVID-19 vaccine, MVC-COV1901):<br>- Center for Genetic Engineering and Biotechnology, CIGB (Abdala, CIGB-66):<br>- Vaxine/CinnaGen Co COVAX-19. (SpikoGen):<br>- Serum Institute of India COVOVAX (Novavax formulation)<br>If the additional dose is administered in New Zealand, it should be given at least 28 days after the previous COVID-19 vaccine dose | All doses must be received before carrying out certain work |
 
 Dated at Wellington this 28th day of April 2021.
 
@@ -1083,6 +1147,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) (SL 2021/384)
 
 COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51): [section 18](../../../act/public/2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603438)
 
