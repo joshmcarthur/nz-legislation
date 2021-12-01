@@ -10,7 +10,9 @@ gazetted: "2021-07-08"
 
 # Whitebait Fishing Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/180-whitebait-fishing-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/180-whitebait-fishing-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/180-whitebait-fishing-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/180/en/2021-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/180-whitebait-fishing-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/180-whitebait-fishing-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/180-whitebait-fishing-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/180/en/2021-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2021
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 5th day of July 2021
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Department of Conservation.
 
 These regulations are made under [sections 48](../../../act/public/1987/65-conservation-act-1987.md#DLM106689) and [48A](../../../act/public/1987/65-conservation-act-1987.md#DLM106694) of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) on the advice and with the consent of the Executive Council.
 
@@ -96,24 +104,24 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS51
 
 #### 5 Prohibition on fishing outside open season
 
-(1) A person must not fish for whitebait in any waters or places in New Zealand (other than the West Coast and the Chatham Islands) except in the period starting on 15 August and ending with the close of 30 November, or possess any whitebait taken from any of those waters or places outside of that period.
+(1) A person must not fish for whitebait in any waters or places in New Zealand (other than the Chatham Islands) except in the period starting on 1 September in any year and ending with the close of 30 October in the same year, or be in possession of any whitebait taken from any of those waters or places outside of that period.
 
-**West Coast open season**
+(2) A person must not fish for whitebait in any waters or places in the Chatham Islands except in the period starting on 1 December in any year and ending with the close of the last day of February of the following year, or be in possession of any whitebait taken from any of those waters or places outside of that period.
 
-(2) A person must not fish for whitebait in any waters or places on the West Coast except in the period starting on 1 September and ending with the close of 14 November, or possess any whitebait taken from any of those waters or places outside of that period.
-
-**Chatham Islands open season**
-
-(3) A person must not fish for whitebait in any waters or places in the Chatham Islands except in the period starting on 1 December in any year and ending with the close of the last day of February of the following year, or possess any whitebait taken from any of those waters or places outside of that period.
-
-(4) A person who contravenes this regulation commits an infringement offence and is liable to—
+(3) A person who contravenes this regulation commits an infringement offence and is liable to—
 
 - (a) an infringement fee of $400; or
 - (b) a fine imposed by a court not exceeding $800.
 
-(5) Subclause (4) does not prevent the prosecution of, and conviction for, a contravention of this regulation.
+(4) Subclause (3) does not prevent the prosecution of, and conviction for, a contravention of this regulation.
 
 SR 1994/65 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/65-whitebait-fishing-regulations-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: replaced, on 1 December 2021, by Schedule 1 [clause 2](#LMS513966).
+
+</details>
 
 <a id="LMS513942"></a>
 
@@ -569,31 +577,26 @@ It should be noted that in parts of some of these rivers fishing for whitebait i
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS513972"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations revoke and replace the [Whitebait Fishing Regulations 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/65-whitebait-fishing-regulations-1994.md) and the [Whitebait Fishing (West Coast) Regulations 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/66-whitebait-fishing-west-coast-regulations-1994.md).
-
-The regulations come into force on 15 August 2021, except for *[clauses 2](#LMS513966) and [3](#LMS513967) of Schedule 1*. *Clause 2 of Schedule 1* (establishing new open season dates for all of New Zealand, but excluding the Chatham Islands) comes into force on 1 December 2021. *Clause 3 of Schedule 1* (applying the 6 m total length limit on fishing gear nationwide) comes into force on 1 March 2023.
-
-The regulations carry over the requirements from the 2 sets of 1994 regulations, except for the following changes that provide for improved management of the whitebait fishery:
-
-- *[regulation 5](#LMS513941) and the amendment in [clause 2](#LMS513966) of Schedule 1* replace closed seasons for fishing whitebait with a prohibition on fishing outside of open seasons. The open season in 2021 for New Zealand, other than for the West Coast and the Chatham Islands, commences on 15 August and closes on 30 November. The open season for the West Coast in 2021 commences on 1 September and ends on 14 November. From 2022 the open season for all of New Zealand except the Chatham Islands commences on 1 September and ends on 30 October. The open season for the Chatham Islands is unchanged (1 December to the last day of February):
-- *[regulation 8](#LMS513945)* establishes a nationwide limit of 1 whitebait net at any time (including on licensed structures):
-- *[regulation 10(1)](#LMS513947)* changes the maximum incursion limit for whitebait fishing from a third of the width of the waterway fished to a quarter of the width:
-- *[regulation 10(1)(c)](#LMS513947)* (as amended on 1 March 2023 by *[clause 3](#LMS513967) of Schedule 1*) will apply the 6 m total length limit on fishing gear (excluding licensed structures) nationwide:
-- *[regulation 10(2)](#LMS513947)* sets a minimum of 20 m between any 2 fixed gear rigs in a riverbed (excluding licensed structures):
-- *[regulation 11(1)(a)](#LMS513948)* establishes a nationwide limit of 3 m on the length of screens for whitebait fishing (except when fishing from licensed structures for which resource consents have been granted):
-- *[regulation 11(1)(b) and (c)](#LMS513948)* establishes a nationwide prohibition on diversions (other than screens) for diverting whitebait movement into nets:
-- *[regulation 11(1)(d)](#LMS513948)* establishes a nationwide prohibition on fishing within 20 m of any confluence, culvert, flood gate, groyne, outfall structure, tide gate, or weir, or any unlawful diversion constructed by a person to divert whitebait into a net:
-- *[regulation 13](#LMS513950)* provides for nationwide use of back-pegs to determine upstream limits for whitebait fishing:
-- *paragraphs (j) and (k) of [Schedule 2](#LMS513970)* establish new refuges in streams and rivers in Fiordland and Abel Tasman National Park.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 8 July 2021.
 
-These regulations are administered by the Department of Conservation.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Whitebait Fishing Regulations 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Whitebait Fishing Regulations 2021 (LI 2021/280): Schedule 1 [clause 2](#LMS513966)
