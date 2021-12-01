@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2021-09-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2021-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 September 2021
+**Version as at:** 1 December 2021
 
 Anand Satyanand, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 9th day of August 2010
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -270,7 +270,10 @@ An applicant is exempt from paying the immigration levy imposed under [regulatio
   - (ii) *\[Revoked\]*
   - (iii) the Skilled Migrant Category Job Search immigration instructions; or
 - (g) a citizen of Samoa applying for a resident visa; or
-- (h) a member of, or a person associated with, a scientific programme or expedition under the auspices of a Contracting Party to the Antarctic Treaty (within the meaning of the [Antarctica Act 1960](../../../act/public/1960/47-antarctica-act-1960.md#DLM325093)) or a person to whom [section 5](../../../act/public/1960/47-antarctica-act-1960.md#DLM325218) of that Act applies.
+- (h) a member of, or a person associated with, a scientific programme or expedition under the auspices of a Contracting Party to the Antarctic Treaty (within the meaning of the [Antarctica Act 1960](../../../act/public/1960/47-antarctica-act-1960.md#DLM325093)) or a person to whom [section 5](../../../act/public/1960/47-antarctica-act-1960.md#DLM325218) of that Act applies; or
+- (i) applying for a 2021 Resident Visa and, prior to submitting the application, had made or was included in,—
+  - (i) a residence class visa application—Skilled Migrant Category that has not been determined; or
+  - (ii) a residence class visa application—Residence from Work Category that has not been determined.
 
 <details><summary>Amendment history</summary>
 
@@ -278,6 +281,7 @@ An applicant is exempt from paying the immigration levy imposed under [regulatio
 - Regulation 4C(d): revoked, on 5 November 2018, by [regulation 4](../2018/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2018.md#LMS87223) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2018 (LI 2018/180).
 - Regulation 4C(f)(ii): revoked, on 1 July 2019, by [regulation 22](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210071) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Regulation 4C(h): inserted, on 9 November 2020, by [regulation 5](../2020/277-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS409405) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 2) 2020 (LI 2020/277).
+- Regulation 4C(i): inserted, on 1 December 2021, by [regulation 4](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594903) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021 (SL 2021/377).
 
 </details>
 
@@ -311,6 +315,12 @@ An applicant is exempt from paying the immigration levy imposed under [regulatio
   - (i) the prescribed fee; and
   - (ii) the immigration levy payable by the applicant (if any).
 
+(2AA) However, an application for a 2021 Resident Visa made by the following persons is not required to satisfy subclause (2)(e) until payment is requested by the immigration officer processing the application:
+
+- (a) an applicant who has also made a residence class visa application—Skilled Migrant Category that has not been determined:
+- (b) an applicant who has also made a residence class visa application—Residence from Work Category that has not been determined:
+- (c) an applicant who has notified an expression of interest in applying for a residence class visa—Skilled Migrant Category that has not been determined.
+
 (2A) An application must also comply with [regulation 20(2A)](#DLM3148143), if applicable.
 
 (3) The immigration officer processing the application may require the applicant to do 1 or more of the following before determining the application:
@@ -328,6 +338,7 @@ An applicant is exempt from paying the immigration levy imposed under [regulatio
 - Regulation 5(2)(d)(iia): revoked, on 7 December 2015, by [regulation 7(2)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651142) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 5(2)(d)(v): amended, on 7 December 2015, by [regulation 7(3)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651142) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 5(2)(e): inserted, on 7 December 2015, by [regulation 7(4)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651142) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+- Regulation 5(2AA): inserted, on 1 December 2021, by [regulation 5](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594904) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021 (SL 2021/377).
 - Regulation 5(2A): inserted, on 8 May 2017, by [regulation 5(2)](../2017/52-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2017.md#DLM7177411) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2017 (LI 2017/52).
 
 </details>
@@ -1038,6 +1049,14 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - (j) pay the immigration levy that is payable by the applicant (if any), or arrange for its payment in a manner acceptable to an immigration officer; and
 - (k) pay the IVL that is payable by the applicant (if any), or arrange for its payment in a manner acceptable to an immigration officer.
 
+(5A) However, an application for a 2021 Resident Visa made by the following persons is not required to satisfy subclause (5)(i) until payment is requested by the immigration officer processing the application:
+
+- (a) an applicant who has also made a residence class visa application—Skilled Migrant Category that has not been determined:
+- (b) an applicant who has also made a residence class visa application—Residence from Work Category that has not been determined:
+- (c) an applicant who has notified an expression of interest in applying for a residence class visa—Skilled Migrant Category that has not been determined.
+
+(5B) An application must also comply with [regulation 20(2A)](#DLM3148143), if applicable.
+
 (6) An immigration officer or automated electronic system processing the application may, in order for the application to be determined, require the applicant to—
 
 - (a) be interviewed by an immigration officer:
@@ -1054,6 +1073,8 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - Regulation 23AA: inserted, on 7 December 2015, by [regulation 16](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651151) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 23AA(4): replaced, on 15 July 2021, by [regulation 6](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503651) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
 - Regulation 23AA(5): replaced, on 15 July 2021, by [regulation 6](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503651) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Regulation 23AA(5A): inserted, on 1 December 2021, by [regulation 7](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594906) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021 (SL 2021/377).
+- Regulation 23AA(5B): inserted, on 1 December 2021, by [regulation 7](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594906) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021 (SL 2021/377).
 - Regulation 23AA(6): replaced, on 15 July 2021, by [regulation 6](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503651) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
 - Regulation 23AA(7): inserted, on 15 July 2021, by [regulation 6](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503651) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
 
@@ -1093,6 +1114,14 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - (j) pay the immigration levy that is payable by the applicant (if any), or arrange for its payment in a manner acceptable to an immigration officer; and
 - (k) pay the IVL that is payable by the applicant (if any), or arrange for its payment in a manner acceptable to an immigration officer.
 
+(4A) However, an application for a 2021 Resident Visa made by the following persons is not required to satisfy subclause (4)(i) until payment is requested by the immigration officer processing the application:
+
+- (a) an applicant who has also made a residence class visa application—Skilled Migrant Category that has not been determined:
+- (b) an applicant who has also made a residence class visa application—Residence from Work Category that has not been determined:
+- (c) an applicant who has notified an expression of interest in applying for a residence class visa—Skilled Migrant Category that has not been determined.
+
+(4B) An application must also comply with [regulation 20(2A)](#DLM3148143), if applicable.
+
 (5) An immigration officer or automated electronic system processing the application may, in order for the application to be determined, require the applicant to—
 
 - (a) be interviewed by an immigration officer:
@@ -1109,6 +1138,8 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - Regulation 23A: inserted, on 18 April 2014, by [regulation 11](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975256) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
 - Regulation 23A(3): replaced, on 15 July 2021, by [regulation 7](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503652) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
 - Regulation 23A(4): replaced, on 15 July 2021, by [regulation 7](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503652) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
+- Regulation 23A(4A): inserted, on 1 December 2021, by [regulation 8](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594907) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021 (SL 2021/377).
+- Regulation 23A(4B): inserted, on 1 December 2021, by [regulation 8](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594907) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021 (SL 2021/377).
 - Regulation 23A(5): replaced, on 15 July 2021, by [regulation 7](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503652) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
 - Regulation 23A(6): inserted, on 15 July 2021, by [regulation 7](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503652) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
 
@@ -1964,6 +1995,34 @@ The following people are exempt from the requirement to present themselves to an
 
 </details>
 
+<a id="LMS626997"></a>
+
+#### 36 Refund of prescribed fee for certain 2021 Resident Visa applicants
+
+(1) This regulation applies to a person who—
+
+- (a) has applied for a 2021 Resident Visa (**application A**); and
+- (b) is the principal applicant in an application or expression of interest referred to in [regulation 5(2AA)(a) to (c)](#DLM3148123) (**application B**); and
+- (c) has been notified that the prescribed fee for application A is payable.
+
+(2) Provided that the person withdraws application B, any prescribed fee paid in relation to application B must, in accordance with the person’s preference, be either—
+
+- (a) refunded; or
+- (b) applied towards application A.
+
+(3) If subclause (2)(b) applies, and the prescribed fee for application A is less than the prescribed fee for application B, then the person must be refunded the difference between the prescribed fees.
+
+(4) For the purposes of subclause (1)(b), the **principal applicant** is,—
+
+- (a) if [regulation 20](#DLM3148143) applies to the application or notification, the applicant who is declared to be the principal applicant on the approved form; and
+- (b) in all other cases, the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36: inserted, on 1 December 2021, by [regulation 9](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594910) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021 (SL 2021/377).
+
+</details>
+
 <a id="DLM6682304"></a>
 
 ## Schedule 1AA Application, savings, and transitional provisions relating to amendments made to these regulations after 1 December 2015
@@ -2460,6 +2519,7 @@ Citizens of the following countries, but only if the person concerned is seeking
 |  | Residence class visa application—Samoan Quota scheme | 820 | 800 | - |
 |  | Residence class visa application—Pacific Access Category | 890 | 870 | - |
 |  | Residence class visa application—Refugee Family Support Category | 670 | 660 | 920 |
+|  | Residence class visa application—2021 Resident Visa | 1,330 | 1,330 | 1,330 |
 |  | Residence class visa application—any other residence category | 1,070 | 1,070 | 1,840 |
 | *Residence class visa—application by holder or former holder of resident visa* |  |  |  |  |
 | [6(1)(a) and (2)(d)(iiia)](#DLM3148124) | Permanent resident visa application by person holding resident visa | 210 | 210 | 210 |
@@ -2535,6 +2595,7 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 1 December 2021, by [regulation 10](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594912) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021 (SL 2021/377).
 - Schedule 4: amended, on 15 July 2021, by [regulation 8(1)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503653) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
 - Schedule 4: amended, on 15 July 2021, by [regulation 8(2)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503653) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
 - Schedule 4: amended, on 10 August 2020, by [regulation 10(1)](../2020/173-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS376165) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations 2020 (LI 2020/173).
@@ -2660,6 +2721,24 @@ A person who is applying for a visa on the basis of being the spouse, the partne
 
 </details>
 
+<a id="LMS627297"></a>
+
+#### 12
+
+A person who is applying for a 2021 Resident Visa and—
+
+- (a) who was included as a dependent child of the applicant in any 1 of the following:
+  - (i) a residence class visa application—Skilled Migrant Category made on or before 29 September 2021, but not determined on or before that date:
+  - (ii) a residence class visa application—Residence from Work Category made on or before 29 September 2021, but not determined on or before that date:
+  - (iii) an expression of interest in applying for a residence class visa—Skilled Migrant Category made on or before 29 September 2021, but not determined on or before that date; and
+- (b) who, at the time of their application for the 2021 Resident Visa, is of or over the age of 25 years.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 12: inserted, on 1 December 2021, by [regulation 11](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594914) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021 (SL 2021/377).
+
+</details>
+
 <a id="DLM6682402"></a>
 
 ## Schedule 6 Immigration levy
@@ -2691,30 +2770,41 @@ A person who is applying for a visa on the basis of being the spouse, the partne
 | Applicant for resident visa—Pacific Access Category | 410 |
 | Applicant for resident visa—Parent Retirement Category | 410 |
 | Applicant for resident visa—Pitcairn Islanders | 410 |
+| Applicant for resident visa—2021 Resident Visa | 830 |
 | Applicant for permanent resident visa—Family Category | 410 |
 | Applicant for permanent resident visa—Residence from Work Category | 830 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 6: amended, on 1 December 2021, by [regulation 12](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594916) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021 (SL 2021/377).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 12 August 2010.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594897) (SL 2021/377)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 2) 2021](../2021/262-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS545874) (LI 2021/262)
 
