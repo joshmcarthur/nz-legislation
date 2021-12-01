@@ -10,13 +10,13 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2021-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2021-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2021
+**Version as at:** 1 December 2021
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This rule is administered by the Ministry of Transport.
 
@@ -2156,15 +2156,13 @@ A condition under [clause 57](#DLM281566) does not apply if the person is drivin
 
 (1) A driver licence that is obtained or renewed under this rule may be issued for a period of 10 years except that,—
 
-- (a) if the person is at least 64 years of age but younger than 75 years of age at the date of the issue of the licence, the expiry date specified on the licence must be,—
-  - (i) unless subparagraph (ii) applies, the date of the person's 75th birthday:
-  - (ii) if the licence is of Class 1L, Class 1R, Class 6L, or Class 6R, 5 years after the date of issue, or the person's 75th birthday, whichever is the earlier:
+- (a) if the person is at least 64 years of age but younger than 75 years of age at the date of the issue of the licence, the expiry date specified on the licence must be the date of the person’s 75th birthday:
 - (b) if the person is at least 75 years of age but younger than 80 years of age at the date of the issue of the licence, the expiry date specified on the licence must be the date of the person's 80th birthday:
 - (c) if the person is 80 years of age or over at the date of the issue of the licence, the expiry date specified on the licence must be the next birthday of the applicant that is a whole multiple of 2:
-- (ca) if the licence is of Class 1L, Class 1R, Class 6L, or Class 6R, the expiry date for that licence must be 5 years after the date of the issue of the licence:
+- (ca) *\[Revoked\]*
 - (d) if a renewed licence is issued under [clause 67(5)](#DLM281590) with an expiry date that is more than 10 years after the date of the issue of the licence, the licence expires on the date specified on the licence.
 
-(1A) Nothing in subclause (1)(ca) applies in a case to which subclause (1)(b) or (c) applies.
+(1A) *\[Revoked\]*
 
 (1B) A driver licence of Class 1L, Class 1R, Class 6L, or Class 6R is valid for 2 years after the expiry date of the licence if the expiry date is—
 
@@ -2177,35 +2175,44 @@ A condition under [clause 57](#DLM281566) does not apply if the person is drivin
 
 (1E) Subclause (1B) does not apply to a person whose licence may be reinstated under [clause 67A(1)](#DLM281902), [67B(1)](#DLM3787515), or [67C(1)](#DLM4740205) (which relate to disqualifications, suspensions, alcohol interlock licences, or zero alcohol licences).
 
+(1F) Subclauses (1B) to (1E) and (3B) are revoked on 2 December 2023.
+
 (2) A driver licence that is replaced under this rule must be issued with an expiry date that is the same as the expiry date of the licence being replaced.
 
 (3) Despite subclause (1), but subject to subclause (3A), the Director may extend the period of validity of a driver licence for a period not exceeding 1 year.
 
-(3A) The period of validity of a driver licence of Class 1L, Class 1R, Class 6L, or Class 6R must not be extended beyond the expiry date on the licence unless the holder of the licence passes an appropriate theory test in accordance with [clause 45(1)(b)](#DLM281531).
+(3A) *\[Revoked\]*
 
-(3B) Subclauses (3) and (3A) do not apply in a case to which subclause (1B) applies.
+(3B) Subclause (3) does not apply in a case to which subclause (1B) applies.
 
 (4) The period of validity of a driver licence is not affected by the holder obtaining a driver licence or endorsement of any other class or type.
 
 (5) Despite subclause (4), if a person who holds a driver licence obtains an additional licence class or endorsement, the person's existing licence may be reissued with an expiry date in accordance with subclause (1) from the date of issue, but only if the minimum requirements of that application also satisfy the minimum requirements for renewal of the person's existing licence class or classes under [clause 67](#DLM281590).
 
-(6) Subclause (5) does not apply if the existing licence is of Class 1L, Class 1R, Class 6L, or Class 6R.
+(6) *\[Revoked\]*
+
+2023-12-02
+
+[Land Transport (Driver Licensing) Rule 1999](#DLM280561)
+
+Subclauses (1B) to (1E) and (3B) are revoked on 2 December 2023. See clause 60(1F)
 
 <details><summary>Amendment history</summary>
 
 - Clause 60: replaced, on 1 October 2012, by [clause 26](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956515) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 60(1)(a): replaced, on 1 December 2014, by [clause 21(1)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216935) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
-- Clause 60(1)(ca): inserted, on 1 December 2014, by [clause 21(2)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216935) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
-- Clause 60(1A): inserted, on 1 December 2014, by [clause 21(3)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216935) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
+- Clause 60(1)(a): replaced, on 1 December 2021, by [clause 6(1)](../2021/381-land-transport-driver-licensing-amendment-rule-no-2-2021.md#LMS590843) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2021 (SL 2021/381).
+- Clause 60(1)(ca): revoked, on 1 December 2021, by [clause 6(2)](../2021/381-land-transport-driver-licensing-amendment-rule-no-2-2021.md#LMS590843) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2021 (SL 2021/381).
+- Clause 60(1A): revoked, on 1 December 2021, by [clause 6(3)](../2021/381-land-transport-driver-licensing-amendment-rule-no-2-2021.md#LMS590843) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2021 (SL 2021/381).
 - Clause 60(1B): inserted, on 1 November 2019, by [clause 5(1)](../2019/259-land-transport-driver-licensing-amendment-rule-no-2-2019.md#LMS264758) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2019 (LI 2019/259).
 - Clause 60(1C): inserted, on 1 November 2019, by [clause 5(1)](../2019/259-land-transport-driver-licensing-amendment-rule-no-2-2019.md#LMS264758) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2019 (LI 2019/259).
 - Clause 60(1D): inserted, on 1 November 2019, by [clause 5(1)](../2019/259-land-transport-driver-licensing-amendment-rule-no-2-2019.md#LMS264758) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2019 (LI 2019/259).
 - Clause 60(1E): inserted, on 1 November 2019, by [clause 5(1)](../2019/259-land-transport-driver-licensing-amendment-rule-no-2-2019.md#LMS264758) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2019 (LI 2019/259).
+- Clause 60(1F): inserted, on 1 December 2021, by [clause 6(4)](../2021/381-land-transport-driver-licensing-amendment-rule-no-2-2021.md#LMS590843) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2021 (SL 2021/381).
 - Clause 60(3): replaced, on 1 December 2014, by [clause 21(4)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216935) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 - Clause 60(3): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 60(3A): inserted, on 1 December 2014, by [clause 21(4)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216935) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
-- Clause 60(3B): inserted, on 1 November 2019, by [clause 5(2)](../2019/259-land-transport-driver-licensing-amendment-rule-no-2-2019.md#LMS264758) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2019 (LI 2019/259).
-- Clause 60(6): inserted, on 1 December 2014, by [clause 21(5)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216935) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
+- Clause 60(3A): revoked, on 1 December 2021, by [clause 6(5)](../2021/381-land-transport-driver-licensing-amendment-rule-no-2-2021.md#LMS590843) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2021 (SL 2021/381).
+- Clause 60(3B): replaced, on 1 December 2021, by [clause 6(6)](../2021/381-land-transport-driver-licensing-amendment-rule-no-2-2021.md#LMS590843) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2021 (SL 2021/381).
+- Clause 60(6): revoked, on 1 December 2021, by [clause 6(7)](../2021/381-land-transport-driver-licensing-amendment-rule-no-2-2021.md#LMS590843) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2021 (SL 2021/381).
 
 </details>
 
@@ -2424,12 +2431,7 @@ A driver licence (other than a temporary driver licence) must have the following
 
 (1) The Director may, from time to time, on the application of the holder of a licence, renew the licence.
 
-(1A) The application may be made,—
-
-- (a) in the case of a licence of Class 1L, Class 1R, Class 6L, or Class 6R,—
-  - (i) unless subparagraph (ii) applies, before or after the expiry date, but no earlier than 90 days before the expiry date:
-  - (ii) if the person is renewing a licence for a period beyond the person’s 75th birthday, before or after the expiry of the licence; and
-- (b) in any other case, before or after the expiry of the licence.
+(1A) The application may be made before or after the expiry of the licence.
 
 (2) A person is entitled to have his or her driver licence renewed if the person—
 
@@ -2446,11 +2448,7 @@ A driver licence (other than a temporary driver licence) must have the following
 
 (2A) A person who has been overseas for 5 years or more does not have to comply with subclause (2)(e) or (f), if the person can provide evidence of being licensed to drive (whether in New Zealand or overseas) within the period of 5 years immediately preceding the date of the application.
 
-(2B) A person whose Class 1L, Class 1R, Class 6L, or Class 6R licence has expired, or will expire in 90 days or less, must pass an appropriate theory test in accordance with [clause 45(1)(b)](#DLM281531) for the class of licence the person is applying to renew, unless—
-
-- (a) subclause (2)(e) or (f) applies; or
-- (b) the person is required to pass a theory test under [clause 67A(2)(f) or (g)](#DLM281902); or
-- (c) the person is renewing a licence for a period beyond the person’s 75th birthday.
+(2B) *\[Revoked\]*
 
 (3) If a person to whom subclause (2)(e) applies complies with subclause (2)(e)(i), the person's driver licence may be renewed subject to the condition specified in [clause 16(1)(a)](#DLM281347).
 
@@ -2467,7 +2465,7 @@ A driver licence (other than a temporary driver licence) must have the following
 
 - Clause 67(1): replaced, on 1 December 2014, by [clause 23(1)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216937) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 - Clause 67(1): amended, on 1 April 2021, by [section 175(2)](../../../act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286883) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Clause 67(1A): inserted, on 1 December 2014, by [clause 23(1)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216937) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
+- Clause 67(1A): replaced, on 1 December 2021, by [clause 7(1)](../2021/381-land-transport-driver-licensing-amendment-rule-no-2-2021.md#LMS590844) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2021 (SL 2021/381).
 - Clause 67(1A)(a)(i): replaced, on 1 November 2019, by [clause 6(1)](../2019/259-land-transport-driver-licensing-amendment-rule-no-2-2019.md#LMS264759) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2019 (LI 2019/259).
 - Clause 67(2)(a): replaced, on 1 December 2014, by [clause 23(2)](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216937) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 - Clause 67(2)(c): substituted, on 1 October 2011, by [clause 30(1)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956735) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
@@ -2476,7 +2474,7 @@ A driver licence (other than a temporary driver licence) must have the following
 - Clause 67(2)(f): substituted, on 4 December 2006, by [clause 10(1)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386151) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
 - Clause 67(2)(f)(ii): amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Clause 67(2A): substituted, on 1 October 2011, by [clause 30(2)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956735) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
-- Clause 67(2B): replaced, on 1 November 2019, by [clause 6(2)](../2019/259-land-transport-driver-licensing-amendment-rule-no-2-2019.md#LMS264759) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2019 (LI 2019/259).
+- Clause 67(2B): revoked, on 1 December 2021, by [clause 7(2)](../2021/381-land-transport-driver-licensing-amendment-rule-no-2-2021.md#LMS590844) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2021 (SL 2021/381).
 - Clause 67(4A): inserted, on 1 June 2006, by [clause 24(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376117) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 67(5): substituted, on 1 June 2006, by [clause 24(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376117) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 
@@ -4334,7 +4332,7 @@ Dated at Wellington this 31st day of March 1999.
 
 Maurice Williamson,<br>Minister of Transport.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 1 April 1999.
 
@@ -4435,21 +4433,25 @@ Michael Woodhouse,<br>Associate Minister of Transport.
 
 Date of notification in *Gazette*: 9 May 2013.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Land Transport (Driver Licensing) Rule 1999 that incorporates all the amendments to that rule as at the date of the last amendment to it.
+This is a consolidation of the Land Transport (Driver Licensing) Rule 1999 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Land Transport (Driver Licensing) Amendment Rule (No 2) 2021](../2021/381-land-transport-driver-licensing-amendment-rule-no-2-2021.md#LMS590835) (SL 2021/381)
 
 [Land Transport (Driver Licensing) Amendment Rule 2021](../2021/92-land-transport-driver-licensing-amendment-rule-2021.md#LMS453263) (LI 2021/92)
 
