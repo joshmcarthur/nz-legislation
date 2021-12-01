@@ -10,9 +10,9 @@ gazetted: "2013-12-12"
 
 # Fisheries (Amateur Fishing) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2021-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 December 2021
 
 Jerry Mateparae, Governor-General
 
@@ -4882,8 +4882,8 @@ SR 1986/225 [r 6C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 | Cat's eye | 20 |
 | Cockle (whether of the species *Chione (Austrovenus) stutchburyi* or of the species *Protothaca crassicosta*) | 50 |
 | Kina | 20 |
-| Ordinary paua | 6 |
-| Yellowfoot paua | 6 |
+| Ordinary paua | 5 |
+| Yellowfoot paua | 5 |
 | Any other shellfish (whether of the same or different species) for which a specific limit is not specified in this schedule or in [Schedule 1](#DLM5790113) | 30 |
 | Albacore | 3 |
 | Blue cod (except blue cod taken from Te Taumanu o Te Waka a Māui taiapure or Oaro-Haumuri taiapure) | 6 |
@@ -4902,6 +4902,7 @@ SR 1986/225 [r 6C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 <details><summary>Amendment history</summary>
 
+- Schedule 10A: amended, on 1 December 2021, by [regulation 4](../2021/353-fisheries-amateur-fishing-amendment-regulations-2021.md#LMS576129) of the Fisheries (Amateur Fishing) Amendment Regulations 2021 (LI 2021/353).
 - Schedule 10A: amended, on 1 July 2020, by [regulation 22](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311540) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 
 </details>
@@ -6756,6 +6757,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Amateur Fishing) Amendment Regulations 2021](../2021/353-fisheries-amateur-fishing-amendment-regulations-2021.md#LMS576122) (SL 2021/353)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 23](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509158), [24](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473706)
 
