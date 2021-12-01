@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2021-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2021-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2021
+**Version as at:** 1 December 2021
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 9th day of August 2004
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -43,6 +43,18 @@ These regulations are the Credit Contracts and Consumer Finance Regulations 2004
 #### 2 Commencement
 
 These regulations come into force on 1 April 2005.
+
+<a id="LMS627774"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS627859) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2A: inserted, on 1 December 2021, by [regulation 4](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550322) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
+
+</details>
 
 <a id="DLM277749"></a>
 
@@ -71,6 +83,185 @@ These regulations come into force on 1 April 2005.
 (2) An example used in these regulations is only illustrative of the provision to which it relates. It does not limit the provision.
 
 (3) If an example and the provision to which it relates are inconsistent, the provision prevails.
+
+### Responsibility to ensure advertising complies with advertising standards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2021, by [regulation 4](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS354029) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+
+</details>
+
+<a id="LMS626571"></a>
+
+#### 4AAAP Purpose of regulations 4AAAQ to 4AAB
+
+[Regulations 4AAAQ to 4AAB](#LMS626573) apply for the purpose of [section 9C(3)(b)(i)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AAAP: inserted, on 1 December 2021, by [regulation 4](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS354029) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+
+</details>
+
+<a id="LMS626573"></a>
+
+#### 4AAAQ Advertising of payment amounts
+
+(1) This regulation applies if an advertisement is being distributed to the public, or a section of the public, and it refers to an amount of a payment under consumer credit contracts.
+
+(2) The advertisement must state,—
+
+- (a) if ascertainable, the total amount of the payments (but only if the contract would, on the assumptions set out in [Schedule 1](#DLM278407), be paid out within 7 years of the date on which credit is first provided under the contract); or
+
+  **Example**
+
+  **Example**
+
+  An advertisement says “Buy this TV for $30 a week”. It is a 3-year credit contract. The advertisement must also state that the total amount of payments will be $4,680.
+
+- (b) in any other case, the annual interest rate or rates for the contracts covered by the advertisement (with the rate or rates being expressed in terms of a percentage).
+
+(3) The advertisement must also state, in the case of a credit sale that requires the debtor to make 1 or more lump sum payments (in addition to any regular payments, deposit, or trade-in allowance), the amount of each lump sum payment if ascertainable or, if not ascertainable, the method of calculating the amount.
+
+(4) Information referred to in subclauses (2) and (3) must be stated in a prominent manner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AAAQ: inserted, on 1 December 2021, by [regulation 4](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS354029) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+
+</details>
+
+<a id="LMS626578"></a>
+
+#### 4AAAR Advertising of interest rates or charges
+
+(1) This regulation applies if an advertisement is being distributed to the public, or a section of the public, and it refers to an interest rate or an interest charge.
+
+(2) The advertisement must state—
+
+- (a) the annual interest rate or rates for the consumer credit contracts covered by the advertisement (with the rate or rates being expressed in terms of a percentage); and
+- (b) if the advertised rate or charge may vary from that advertised depending on the debtor’s risk, the range of the rates or charges (for example, that the rates may range between 20% and 30% depending on the debtor’s risk); and
+- (c) if the contract provides for interest rates in addition to those referred to paragraphs (a) and (b), that other interest rates apply in addition to those rates; and
+- (d) if an annual interest rate is fixed for part, but not all, of the term of the contract, the period during which the annual interest rate is fixed; and
+- (e) if an annual interest rate is not fixed for the term, a statement to that effect; and
+- (f) each mandatory credit fee; and
+- (g) the amount of those fees if ascertainable or, if that amount is not ascertainable, that other fees apply; and
+- (h) where information can be found on when other fees referred to in paragraph (g) apply and how they are calculated.
+
+**Example**
+
+**Example**
+
+A creditor that refers to an interest rate in an advertisement might include the following statement: “Interest 9.95%–24.95% per annum. Establishment fee $100.”
+
+(3) The annual interest rate or rates stated in the advertisement—
+
+- (a) must be the rate or rates that are ordinarily available to debtors who meet the creditor’s borrowing requirements for the contracts covered by the advertisement; and
+- (b) must be the current annual interest rate or rates, if the rate is not fixed; and
+- (c) must be stated in a prominent manner.
+
+(4) This regulation does not require the advertisement to state matters in relation to default interest charges.
+
+(5) In this regulation and [regulation 4AAAS](#LMS626580), **mandatory credit fees** includes any establishment fees and regular account management fees, but does not include fees charged to a debtor for debtor-specific decisions or actions.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AAAR: inserted, on 1 December 2021, by [regulation 4](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS354029) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+- Regulation 4AAAR(2)(d): amended, on 1 December 2021, by [regulation 5](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550323) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
+
+</details>
+
+<a id="LMS626580"></a>
+
+#### 4AAAS Advertising of credit fees if advertisement states there is no interest
+
+(1) This regulation applies if—
+
+- (a) an advertisement states that there is no interest under a consumer credit contract; but
+- (b) there are mandatory credit fees under the contract.
+
+(2) The advertisement must state the following:
+
+- (a) each mandatory credit fee; and
+- (b) the amount of those fees if ascertainable or, if that amount is not ascertainable, that other fees apply; and
+- (c) where information can be found on when other fees referred to in paragraph (b) apply and how they are calculated.
+
+(3) The matters stated in subclause (2)(a) and (b) must be stated in a prominent manner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AAAS: inserted, on 1 December 2021, by [regulation 4](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS354029) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+
+</details>
+
+<a id="LMS626587"></a>
+
+#### 4AAAT Prohibited advertising practices
+
+(1) An advertisement must not make any of the following representations, explicitly or by implication:
+
+- (a) that the creditor will not inquire into the debtor’s circumstances (for example, “no credit checks”, “instant approval”, or “guaranteed acceptance”):
+- (b) that the creditor will not take into account a debtor’s circumstances in assessing whether or not to enter into a consumer credit contract (for example, “bankrupt—OK”, “bad credit history—OK”):
+- (c) that a loan has already been approved or granted, if the inquiries required by [section 9C(3)(a)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act have not been completed (for example, “$500 credit available in your account”).
+
+(2) If an advertisement includes a reference to a speed of approval in minutes or hours, it must also contain a prominent reference to responsible lending criteria or inquiries (for example, “subject to responsible lending inquiries”, “affordability tests apply”, or “after responsible lending checks”).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AAAT: inserted, on 1 December 2021, by [regulation 4](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS354029) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+
+</details>
+
+<a id="LMS626589"></a>
+
+#### 4AAAU Requirement for plain language in clear, concise, and intelligible manner
+
+The matters required to be stated in [regulations 4AAAQ to 4AAB](#LMS626573) must be stated in plain language in a clear, concise, and intelligible manner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AAAU: inserted, on 1 December 2021, by [regulation 4](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS354029) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+
+</details>
+
+### Advertisements for high-cost consumer credit contracts
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2021, by [section 69(2)](../../../act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184343) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS626272"></a>
+
+#### 4AAA Advertisements for high-cost consumer credit contracts: financial mentoring services
+
+(1) This regulation applies to the following types of advertisement for a high-cost consumer credit contract:
+
+- (a) the home page of the creditor’s Internet site:
+- (b) any pages on an Internet site to which an advertisement links other than an advertisement on that Internet site:
+- (c) print advertisements (for example, in newspapers, magazines).
+
+(2) The advertisement must disclose in a prominent manner the information about financial mentoring services described in [regulation 5A(6)](#LMS626402) (disclosure about dispute resolution and financial mentoring services).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AAA: inserted, on 1 December 2021, by [section 69(2)](../../../act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184343) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS626275"></a>
+
+#### 4AAB Advertisements for high-cost consumer credit contracts: risk statements
+
+Every advertisement for a high-cost consumer credit contract must include a prominent statement that a high-cost consumer credit contract should not be used for long-term or regular borrowing, and is only suitable to address temporary, short-term cash needs.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AAB: inserted, on 1 December 2021, by [section 69(2)](../../../act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184343) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
 
 ### Publication of costs of borrowing information
 
@@ -206,6 +397,499 @@ National Consumer Credit Protection Regulations 2010 r 79B (Aust)
 
 </details>
 
+### Disclosure
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2021, by [regulation 5](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS354041) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+
+</details>
+
+<a id="LMS626593"></a>
+
+#### 4F Disclosure of agreed changes
+
+(1) This regulation applies for the purposes of [section 22(1)(b)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212764) of the Act.
+
+(2) All of the following is information that must be disclosed, to the extent that it has changed, or will change, as a result of the variation:
+
+**Credit limit**
+
+- (a) the credit limit:
+
+**Annual interest rate**
+
+- (b) the annual interest rate or rates under the contract (with the rate or rates being expressed in terms of a percentage):
+- (c) if there is more than 1 rate, how each rate applies:
+- (d) if an annual interest rate is fixed for the term or any part of the term of the contract, the period during which the annual interest rate is fixed:
+- (e) if an annual interest rate is determined by referring to a base rate, particulars that describe how the annual interest rate is determined, including—
+  - (i) the name of the base rate or a description of it; and
+  - (ii) the margin or margins (if any) above or below the base rate to be applied to determine the annual interest rate; and
+  - (iii) where and when the base rate is published or, if it is not published, how the debtor may ascertain the rate; and
+  - (iv) the current annual interest rate or rates:
+
+**Total interest charges**
+
+- (f) the total amount of interest charges that are payable in the future under the contract, if ascertainable (but only if the contract would, on the assumptions set out in [Schedule 1](#DLM278407), be paid out within 7 years of the date on which credit is first provided under the contract):
+
+**Credit fees and charges**
+
+- (g) if the contract is a high-cost consumer credit contract, a statement of the rate of charge under the contract, as required to be calculated in accordance with [section 45H](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS352922) of the Act and these regulations:
+
+**Payments required**
+
+- (h) if more than 1 payment is to be made,—
+  - (i) the amount of the future payments or the method of calculating the amount; and
+  - (ii) if ascertainable, the number of future payments; and
+  - (iii) if ascertainable, the total amount of future payments (but only if the contract would, on the assumptions set out in [Schedule 1](#DLM278407), be paid out within 7 years of the date on which credit is first provided under the contract); and
+  - (iv) when the next payment is due, if ascertainable, and the frequency of future payments.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4F: inserted, on 1 December 2021, by [regulation 5](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS354041) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+
+</details>
+
+<a id="LMS626595"></a>
+
+#### 4G Disclosure of changes following exercise of power
+
+(1) This regulation applies for the purposes of [section 23(2)(b)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212765) of the Act.
+
+(2) Other information that must be disclosed under [section 23](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212765) of the Act is, if the contract is a high-cost consumer credit contract, a statement of the rate of charge under the contract, as required to be calculated in accordance with [section 45H](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS352922) of the Act and these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4G: inserted, on 1 December 2021, by [regulation 5](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS354041) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+
+</details>
+
+<a id="LMS626597"></a>
+
+#### 4H Disclosure of changes to guarantors
+
+(1) This regulation applies for the purposes of [section 26(2)(b)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212769) of the Act.
+
+(2) Other information that must be disclosed under [section 26](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212769) of the Act is, if the contract is a high-cost consumer credit contract, a statement of the rate of charge under the contract, as required to be calculated in accordance with [section 45H](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS352922) of the Act and these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4H: inserted, on 1 December 2021, by [regulation 5](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS354041) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+
+</details>
+
+### Assessment whether likely that credit or finance will meet borrower’s requirements and objectives
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+
+</details>
+
+<a id="LMS626964"></a>
+
+#### 4AA Lender must collect and assess information
+
+(1) This regulation applies for the purposes of [section 9C(3)(a)(i) and (5A)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act.
+
+**Lender must collect information**
+
+(2) The lender must make reasonable inquiries to enable the lender to determine all of the following aspects of the borrower’s requirements and objectives before a lender enters into an agreement or makes a material change to an agreement (to the extent that the following aspects are relevant to the material change):
+
+- (a) the amount, or credit limit, of credit or finance that the borrower seeks:
+- (b) the purposes for which the credit or finance is to be used or is intended to be used:
+- (c) the term of the credit or finance or, if the agreement is a revolving credit contract, whether the borrower requires credit on an ongoing basis:
+- (d) if the agreement will include any non-avoidable fees or charges for any additional goods or services that were not part of the borrower’s stated purposes for which the credit or finance is to be used or is intended to be used (*see* subclause (4)), whether the borrower requires those goods or services and accepts their costs:
+- (e) if the agreement will provide for any fees or charges to be financed under the agreement, but those fees or charges could be paid for separately (for example, premiums for insurance related to the credit or payment for extended warranties or repayment waivers to be financed), whether the borrower wants that outcome and accepts the additional costs of the fees or charges being financed:
+- (f) if the agreement will require the borrower to make 1 or more lump sum payments (instead of, or in addition to, any regular payments), whether the borrower wants to make lump sum payments in preference to regular payments:
+- (g) if the agreement is a credit sale and the property that is the subject of the credit sale is not to be given or sent within 20 working days of the agreement being entered into, when the borrower wants possession of that property:
+- (h) if the borrower is entering into an agreement where money received under that agreement will be used to pay all or part of the unpaid balance on an existing agreement (**refinancing**), the borrower’s objectives in refinancing and, to the extent that the lender is aware of additional costs that will be charged to the borrower as a result of refinancing, whether the borrower accepts those costs in order to achieve those objectives:
+- (i) if the agreement is a reverse mortgage,—
+  - (i) the borrower’s requirements and objectives in relation to meeting future possible needs, including aged care, whether the borrower wants to leave equity in the residential premises or other property to the borrower’s estate, and the extent to which the value of the residential premises or other property enables those requirements and objectives to be met; and
+  - (ii) the borrower’s preferred form of payment of the advance or advances (for example, lump sum, regular payments, or both).
+
+**Lender must assess information**
+
+(3) The lender must then make the assessment required by [section 9C(3)(a)(i)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act (which is to be satisfied that it is likely that the credit or finance provided under the agreement will meet the borrower’s requirements and objectives), taking into account the results of complying with the obligations in this regulation and other reasonable inquiries required by section 9C(3)(a)(i) of the Act.
+
+**Interpretation**
+
+(4) In subclause (2)(d), **non-avoidable fee or charge**, in respect of any additional goods or services that were not part of the borrower’s stated purposes for which the credit or finance is to be used or is intended to be used, means a fee or charge that applies whether or not the borrower uses those goods or services after the agreement has been entered into (for example, this may include a fee or charge for matters such as airpoints or travel insurance, but does not include a fee or charge that can be avoided by not using the goods or services such as an ATM charge or a charge for foreign exchange transactions).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AA: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+
+</details>
+
+<a id="LMS626971"></a>
+
+#### 4AB Additional requirements for certain waivers, warranties, and insurance
+
+**Purposes and application**
+
+(1) This regulation applies, in addition to [regulation 4AA](#LMS626964),—
+
+- (a) for the purposes of [section 9C(3)(a)(i) and (5A)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act, to the extent that a repayment waiver or an extended warranty is to be financed under an agreement or under a material change to an agreement, in order for a lender to assess whether it is likely that the credit or finance provided under the agreement will meet the borrower’s requirements and objectives; and
+- (b) for the purposes of [section 9C(5)(a)(i) and (5A)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act, in order for a lender to assess whether it is likely that a relevant insurance contract will meet the borrower’s requirements and objectives.
+
+**Lender must collect information**
+
+(2) The lender must make reasonable inquiries to enable the lender to determine the following aspects of the borrower’s requirements and objectives:
+
+- (a) whether the borrower requires the waiver, warranty, or insurance, which must include inquiries into all of the following:
+  - (i) whether the borrower has existing cover, or existing rights under the [Consumer Guarantees Act 1993](../../../act/public/1993/91-consumer-guarantees-act-1993.md#DLM311052), that may protect against some or all of the risks for which the borrower is seeking cover:
+  - (ii) whether the borrower’s employment status, residency, or age may make them ineligible to claim some or all of the benefits under the proposed waiver, warranty, or insurance:
+  - (iii) the benefits and cover that the borrower requires; and
+- (b) whether the borrower accepts the costs of the waiver, warranty, or insurance.
+
+**Lender must assess information**
+
+(3) After taking into account the results of complying with the obligations in this regulation and other reasonable inquiries required by [section 9C(3)(a)(i) and (5)(a)(i)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act, the lender must then make the assessment required by those provisions of the Act (which is to be satisfied,—
+
+- (a) to the extent that the amount of credit or finance relates to the repayment waiver or extended warranty, that it is likely that the credit or finance provided under the agreement will meet the borrower’s requirements and objectives; or
+- (b) that it is likely that the insurance provided under the relevant insurance contract will meet the borrower’s requirements and objectives.)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AB: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+
+</details>
+
+### Assessment of likelihood of substantial hardship
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+
+</details>
+
+<a id="LMS627533"></a>
+
+#### 4AC Purposes
+
+[Regulations 4AD to 4AO](#LMS627535) apply for the purposes of [section 9C(3)(a)(ii) and (5A)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AC: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+
+</details>
+
+<a id="LMS627535"></a>
+
+#### 4AD Outline
+
+(1) [Regulations 4AE to 4AO](#LMS627645) set out requirements for making reasonable inquiries about whether it is likely that the borrower will make the payments under the agreement without suffering substantial hardship, which in general terms are as follows:
+
+|  |  |  |
+| --- | --- | --- |
+| 1 | If the borrower will rely on income to make the payments under the agreement, or if the agreement is a high-cost consumer credit contract,— | [regulation 4AF](#LMS627660) applies and full income and expense estimates are required (*see* [regulations 4AJ to 4AN](#LMS627673)) |
+| 2 | If the lender knows that the borrower will rely on means other than income to make the payments under the agreement,— | [regulation 4AI](#LMS627671) applies |
+| 3 | If both 1 and 2 apply,— | both [regulation 4AF](#LMS627660) and [regulation 4AI](#LMS627671) apply. |
+
+(2) Exceptions and a presumption also apply (*see* [regulations 4AG](#LMS627662), [4AH](#LMS627669), and [4AO](#LMS627755)).
+
+(3) This regulation is only a guide to the general scheme and effect of [regulations 4AE to 4AO](#LMS627645).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AD: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+
+</details>
+
+<a id="LMS627645"></a>
+
+#### 4AE Interpretation
+
+In this regulation and [regulations 4AC to 4AO](#LMS627533), unless the context otherwise requires,—
+
+**bank account** means any account with a registered bank or other financial institution that is of a type that is ordinarily used for the payment of relevant expenses
+
+**income** means net income from any source after tax, KiwiSaver or other superannuation contributions, and other similar deductions
+
+**listed outgoings** means any of the following:
+
+- (a) fixed financial commitments, including accommodation costs, insurance, rates, body corporate fees, school fees, and child support that is payable under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150):
+- (b) payments of any debts (whether existing debts or payments under the agreement being entered into or materially changed):
+- (c) living expenses, including utilities, food and groceries, personal expenses (including clothing and personal care), other costs associated with dependants if applicable (such as child care), medical expenses, and transport expenses:
+- (d) any regular or frequently recurring outgoings (for example, savings, investments, gym memberships, entertainment costs, or tithing) that are material to the estimate of relevant expenses and that the borrower is unable or unwilling to cease after the agreement is entered into or materially changed
+
+**relevant expenses**—
+
+- (a) means any listed outgoings that are in respect of the relevant period (whether or not they fall due to be paid in or after the relevant period); but
+- (b) in the case of a consumer credit contract that is not a high-cost consumer credit contract, may exclude any listed outgoings to the extent that the lender knows that the borrower will rely on means other than income to meet those outgoings
+
+**relevant period** means the period starting with the date on which the agreement is likely to be entered into or materially changed and ending with the earlier of 1 year after that date or the date on which the agreement is likely to terminate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AE: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+
+</details>
+
+<a id="LMS627660"></a>
+
+#### 4AF General rule: full income and expense estimates required in certain cases
+
+(1) This regulation applies to—
+
+- (a) a high-cost consumer credit contract; and
+- (b) a consumer credit contract unless the lender knows that the borrower will rely wholly on means other than income to make payments under the contract.
+
+(2) The lender must—
+
+- (a) make reasonable inquiries to enable the lender to estimate over the relevant period—
+  - (i) the borrower’s likely income on a weekly, fortnightly, or monthly basis (*see* [regulation 4AJ](#LMS627673)); and
+  - (ii) the borrower’s likely relevant expenses on a corresponding basis (*see* [regulations 4AK to 4AN](#LMS627675)); and
+- (b) be satisfied on reasonable grounds that it is likely the borrower will make the payments under the agreement without suffering substantial hardship, because the borrower’s likely income exceeds their likely relevant expenses and 1 or both of the following applies:
+  - (i) there is a reasonable surplus to adequately address the risk that likely income may be overestimated, that likely relevant expenses may be underestimated, or that the borrower may need to incur other expenses that cause them to suffer substantial hardship:
+  - (ii) the lender’s estimates of likely income and likely relevant expenses include reasonable buffers or adjustments to adequately address the risk that likely income may be overestimated, that likely relevant expenses may be underestimated, or that the borrower may need to incur other expenses that cause them to suffer substantial hardship.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AF: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+
+</details>
+
+<a id="LMS627662"></a>
+
+#### 4AG Exception to general rule if obvious no hardship
+
+[Regulation 4AF](#LMS627660) does not apply if—
+
+- (a) the lender makes inquiries that are sufficient to establish that it is obvious in the circumstances of the particular case that the borrower will make the payments under the agreement without suffering substantial hardship, so as to make the inquiries required by [regulation 4AF](#LMS627660) disproportionate; and
+- (b) the agreement is not a high-cost consumer credit contract.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AG: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+
+</details>
+
+<a id="LMS627669"></a>
+
+#### 4AH Exception to general rules for certain variations and replacements of existing contracts
+
+(1) [Regulations 4AF](#LMS627660) and [4AI](#LMS627671) do not apply if—
+
+- (a) the lender is varying (or proposing to vary) an existing consumer credit contract with a borrower or replacing (or proposing to replace) an existing consumer credit contract with a borrower, in whole or in part, with a new consumer credit contract with the same lender; and
+- (b) the lender will not make an additional advance to the borrower under the varied or replaced contract that the lender did not take into account when previously satisfying itself as to the matters in [section 9C(3)(a)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act; and
+- (c) either—
+  - (i) the borrower’s total credit limit will not increase under the varied or replaced contract; or
+  - (ii) the borrower’s total credit limit under the varied or replaced contract will increase only to the extent reasonably necessary to allow for the postponement or reduction of existing repayments to reduce financial difficulties that the borrower is experiencing or reasonably expects to experience.
+
+(2) In this regulation, unless the context otherwise requires, **total credit limit** is calculated as follows:
+
+a + b
+
+where—
+
+*a* is the maximum unpaid balances permitted under all revolving credit contracts between the lender and the borrower
+
+*b* is the unpaid balance on all other credit contracts between the lender and the borrower immediately before the variation or replacement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AH: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+
+</details>
+
+<a id="LMS627671"></a>
+
+#### 4AI General rule in other cases
+
+(1) This regulation applies to a consumer credit contract if the lender knows that the borrower will rely, wholly or in part, on means other than income to make payments under the agreement (for example, if the borrower will rely on the proceeds of the sale of an asset to pay a bridging loan).
+
+(2) The lender must—
+
+- (a) make reasonable inquiries into any other means by which the borrower intends to make payments under the agreement; and
+- (b) be satisfied on reasonable grounds that it is likely that those other means will enable the borrower to make those payments under the agreement without suffering substantial hardship.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AI: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+
+</details>
+
+<a id="LMS627673"></a>
+
+#### 4AJ Lenders must estimate borrower’s likely income
+
+(1) This regulation applies for the purposes of [regulation 4AF](#LMS627660).
+
+(2) The lender, when estimating the borrower’s likely income under that regulation, must—
+
+- (a) make an estimate of the borrower’s likely income in accordance with subclause (3); and
+- (b) ask the borrower about any likely changes to their income.
+
+(3) An estimate of the borrower’s likely income under subclause (2)(a) must be based on either or both of the following:
+
+- (a) asking the borrower about each source of income and then—
+  - (i) verifying this based on reliable evidence; or
+  - (ii) if verification is not reasonably practicable, considering whether the source and amount are realistic; or
+  - (iii) if the borrower will not rely, wholly or in part, on that income to make the payments under the agreement, disregarding that income; or
+- (b) recent and reliable information that the lender holds about the borrower’s income, and confirming with the borrower that the amounts reflect the borrower’s income.
+
+(4) The lender must estimate the borrower’s likely income after taking into account the results of complying with the obligations in this regulation and other reasonable inquiries required by [section 9C(3)(a)(ii)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AJ: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+
+</details>
+
+<a id="LMS627675"></a>
+
+#### 4AK Lenders must do initial estimate of borrower’s likely relevant expenses
+
+(1) This regulation sets out the first stage of an estimate of likely relevant expenses under [regulation 4AF(2)(a)(ii)](#LMS627660).
+
+(2) The lender, when estimating a borrower’s likely relevant expenses under that regulation, must—
+
+- (a) make an initial estimate of the borrower’s likely relevant expenses based on 1 or more of the following:
+  - (i) asking the borrower about their relevant expenses:
+  - (ii) obtaining from the borrower recent transaction records, for a period of at least 90 days, from the bank account or accounts from which those expenses have been paid, and confirming with the borrower that the amounts reflect the borrower’s likely relevant expenses:
+  - (iii) recent and reliable information that the lender holds about the borrower’s relevant expenses, and confirming with the borrower that the amounts reflect the borrower’s likely relevant expenses; and
+- (b) ensure that the information used to make the initial estimate is obtained in sufficient detail to minimise the risk of relevant expenses being missed or underestimated to an extent that is material to the estimate; and
+- (c) make reasonable inquiries, in accordance with subclause (3), about whether any financial commitments may have been omitted from the initial estimate.
+
+(3) **Reasonable inquiries** under subclause (2)(c) must include,—
+
+- (a) in the case of a high-cost consumer credit contract, obtaining a credit report and obtaining from the borrower recent transaction records, for a period of at least 90 days, from the bank account or accounts from which expenses have been paid:
+- (b) in the case of any other consumer credit contract, either or both of the following:
+  - (i) in the case of a borrower who has an existing consumer credit contract with the lender, asking the borrower whether they have taken on any additional financial commitments since the most recent consumer credit contract with that lender was entered into or materially changed:
+  - (ii) obtaining a credit report, unless the lender has already obtained a credit report within the preceding 60 days or, since obtaining the last credit report, has been continuously subscribed to a service that sends notifications to the lender that are relevant to identifying the borrower’s financial commitments.
+
+(4) In this regulation, unless the context otherwise requires, **obtain a credit report** means to obtain from a credit reporter (within the meaning of the Credit Reporting Privacy Code 2020) credit information that is relevant to identifying the borrower’s financial commitments.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AK: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+
+</details>
+
+<a id="LMS627678"></a>
+
+#### 4AL How to calculate certain relevant expenses
+
+(1) This regulation is part of an estimate of likely relevant expenses under [regulation 4AF(2)(a)(ii)](#LMS627660).
+
+**Revolving credit contracts**
+
+(2) Relevant expenses in respect of a payment under any revolving credit contract that has a credit limit must be determined as if—
+
+- (a) the borrower will make regular monthly payments calculated as if the credit limit is borrowed (and, for a credit card, as if those borrowings are at the relevant purchase interest rate); and
+- (b) in the case of a credit card, the borrower will make payments equal to—
+  - (i) the minimum required payment or an amount sufficient to repay the credit contract within no more than 3 years, whichever is greater; or
+  - (ii) if the information required to make either calculation in subparagraph (i) is not readily accessible to the lender, at least 3.8% of the credit limit; and
+- (c) in the case of a revolving credit contract that is a home loan, the borrower will repay the credit contract within no more than 30 years; and
+- (d) in the case of any other revolving credit contract, the borrower will make payments sufficient to pay, within a reasonable period, the total amount advanced to the borrower under the contract.
+
+**Calculation if lump sum payments required**
+
+(3) Subclause (4) applies if any credit contract requires the borrower to make 1 or more lump sum payments (instead of, or in addition to, regular payments).
+
+(4) Relevant expenses must be determined as if lump sum payments are spread evenly over the period—
+
+- (a) that begins on the following date:
+  - (i) the date on which the contract under which the lump sum payments are required is or was entered into; or
+  - (ii) the date on which the borrower is or was most recently required to pay a lump sum payment under that contract; and
+- (b) that ends on the date on which the borrower is required to make the lump sum payment.
+
+**Example**
+
+**Examples**
+
+**Example 1**
+
+On 1 November 2021, B enters into a consumer credit contract that requires them to make a lump sum payment of $5,200 on 1 November 2022. The lender under that contract, when estimating the relevant expenses in respect of that contract, must assume that B will contribute $100 each week.
+
+**Example 2**
+
+On 1 December 2021, D enters into a consumer credit contract that requires them to make a lump sum payment of $4,000 on 1 February 2022. D intends to sell their car to pay the loan, and so intends to rely wholly on means other than income to make the $4,000 payment. The contract is not a high-cost consumer credit contract. The lump sum payment is not a relevant expense (*see* regulation 4AE) and therefore does not need to be evenly spread.
+
+**Example 3**
+
+On 1 October 2022, E enters into a consumer credit contract that requires them to make 2 lump sum payments of $5,200 each, the first on 1 October 2023 and the second on 1 October 2024. E applies for further credit on 1 April 2023. The lender under the new April 2023 contract must estimate the relevant expenses in respect of the existing October 2022 contract as follows.
+
+The first lump sum payment due on 1 October 2023 must be spread evenly between 1 October 2022 and 1 October 2023 (ie, the lender must assume that E has relevant expenses of $100 each week between 1 April 2023 and 1 October 2023 in respect of the first lump sum payment).
+
+The second lump sum payment due on 1 October 2024 may be spread evenly—
+
+- between 1 October 2022 and 1 October 2024 (ie, the lender may assume that E has relevant expenses of $50 each week between 1 April 2023 and 1 October 2024 in respect of the second lump sum payment); or
+- between 1 October 2023 and 1 October 2024 (ie, the lender may assume that E has relevant expenses of $100 each week between 1 October 2023 and 1 October 2024 in respect of the second lump sum payment).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AL: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+
+</details>
+
+<a id="LMS627680"></a>
+
+#### 4AM Lenders must adjust initial estimate of borrower’s likely relevant expenses
+
+(1) This regulation is the second stage of an estimate of likely relevant expenses under [regulation 4AF(2)(a)(ii)](#LMS627660).
+
+(2) The lender must, to the extent that the initial estimate was based on asking the borrower about relevant expenses under [regulation 4AK(2)(a)(i)](#LMS627675), or if there is a significant risk that the initial estimate materially underestimates relevant expenses, do 1 or more of the following for the affected expenses:
+
+- (a) verify the amount of the expense with reliable evidence, which may include all or any of the following:
+  - (i) recent transaction records, for a period of at least 90 days, from a bank account from which those expenses have been paid:
+  - (ii) a copy of a contract or invoice:
+  - (iii) any other reliable evidence:
+- (b) for benchmarkable expenses, use the higher of the initial estimate and the benchmark:
+- (c) if neither of the steps in paragraphs (a) and (b) is reasonably practicable, adjust the expense by estimating a reasonable cost for the expense.
+
+(3) The lender must consider whether the relevant expenses are at a level that would be below a reasonable minimum cost of living for a person in similar circumstances to those of the borrower and, if so, increase the amount of the expense to a reasonable minimum cost.
+
+(4) *See* [regulation 4AN](#LMS627747) for benchmarkable expenses.
+
+(5) The lender must estimate the likely relevant expenses after taking into account the results of complying with the obligations in [regulations 4AK](#LMS627675) and [4AL](#LMS627678) and this regulation and other reasonable inquiries required by [section 9C(3)(a)(ii)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AM: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+
+</details>
+
+<a id="LMS627747"></a>
+
+#### 4AN Benchmarkable expenses
+
+(1) An expense is a **benchmarkable expense** if it, individually or as a group of expenses, is an expense for which the lender may use statistical information about household expenditure, including utilities, food and groceries, and transport expenses (including fuel, warrant of fitness, vehicle registration, vehicle repairs, and vehicle maintenance).
+
+(2) Statistical information can be used only if it meets the following requirements:
+
+- (a) it must be based on statistical information about individual or household expenses that has been collected and analysed using a robust statistical methodology (for example, based on the Statistics New Zealand Household Economic Survey):
+- (b) it must be recent:
+- (c) it must be reasonable to use in the circumstances, including that there must be a low risk that the benchmark will be materially lower than the particular borrower’s likely relevant expenses.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AN: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+
+</details>
+
+<a id="LMS627755"></a>
+
+#### 4AO High-cost consumer credit contracts: presumption of substantial hardship
+
+(1) This regulation applies in the case of a high-cost consumer credit contract if the lender has reasonable evidence that the borrower has been in default in any payment under 1 or more consumer credit contracts in the preceding 90 days.
+
+(2) There is a presumption that a borrower will be unlikely to make payments under a high-cost consumer credit contract without suffering substantial hardship.
+
+(3) However, the lender may rebut the presumption by proving, on the balance of probabilities, that—
+
+- (a) the borrower has remedied the default in payment; or
+- (b) the borrower will be able to immediately remedy the default in payment, in addition to meeting their other relevant expenses.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AO: inserted, on 1 December 2021, by [regulation 4](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428122) of the Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020 (LI 2020/296).
+
+</details>
+
 ### Alternative publication requirements
 
 <a id="DLM277762"></a>
@@ -217,6 +901,70 @@ For the purposes of [sections 23(4)](../../../act/public/2003/52-credit-contract
 - (a) displaying the information at all of the creditor's places of business that are accessed by the public so that the information is reasonably visible (at all reasonable times) to persons entering those places of business; and
 - (b) advertising the information at least once in the daily newspapers published in all of the following areas in which the creditor carries on business: Whangarei, Auckland, Hamilton, Rotorua, Hawkes Bay, New Plymouth, Palmerston North, Wellington, Nelson, Christchurch, Dunedin, and Invercargill; and
 - (c) if the creditor has a website, posting the information on the creditor's website in a form that is publicly accessible (at all reasonable times).
+
+### Disclosure about dispute resolution and financial mentoring services
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2021, by [section 69(3)](../../../act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184343) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS626402"></a>
+
+#### 5A Disclosure about dispute resolution and financial mentoring services: hardship applications, arrears, credit declined, and complaints
+
+(1) This regulation is for the purposes of [section 26B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626452) of the Act.
+
+**When information needs to be provided**
+
+(2) The other types of complaints to which [section 26B(1)(c)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626452) of the Act applies are expressions of dissatisfaction that are received by a creditor from a debtor under a consumer credit contract—
+
+- (a) in respect of which the debtor explicitly or implicitly expects a response or a resolution; and
+- (b) that relate to the financial service of being a creditor under a credit contract in respect of which the creditor must be a member of an approved dispute resolution scheme under [section 48](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1585427) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008.
+
+(2A) The disclosure required by [section 26B(1)(c)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626452) of the Act must be made no later than 2 working days after a complaint is received or, if it is not practicable to do so, as soon as practicable after that time.
+
+(2B) However, the information need not be given if the complaint is earlier resolved to the complainant’s satisfaction.
+
+(3) The information required under [section 26B(2)(a)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626452) of the Act must be disclosed at the time when a payment reminder is provided by a creditor under a consumer credit contract—
+
+- (a) in respect of a payment that is overdue for more than 10 working days; or
+- (b) if the credit limit under the contract has been exceeded for more than 10 working days.
+
+(4) The information required under [section 26B(2)(c)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626452) must be disclosed at the time when the creditor advises the person that their application for a high-cost consumer credit contract has been declined.
+
+**What information must be provided**
+
+(5) The following information must be disclosed about dispute resolution schemes (unless the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) does not require the creditor to be a member of such a scheme):
+
+- (a) the name of the dispute resolution scheme of which the creditor is a member; and
+- (b) a statement to the effect that the complainant has access to a free, independent dispute resolution service, and that service may help to investigate or resolve the complaint (if it is not resolved to the complainant’s satisfaction using the creditor’s internal complaints process); and
+- (c) the scheme’s contact details to make a complaint.
+
+(6) The following information must be disclosed about financial mentoring services:
+
+- (a) a statement to the effect that, if the person has concerns about their finances, they can get free and confidential advice from an independent service; and
+- (b) the name of a building financial capability service funded by the Ministry of Social Development that provides such a service; and
+- (c) the contact details of that service.
+
+(7) A creditor that is required to disclose information under [section 26B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626452) of the Act must ensure that any information that they disclose under that section—
+
+- (a) is disclosed in a clear, concise, and intelligible manner; and
+- (b) is disclosed free of charge.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 1 December 2021, by [section 69(3)](../../../act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184343) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Regulation 5A(2): replaced, on 1 December 2021, by [regulation 6(1)](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS364061) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+- Regulation 5A(2A): inserted, on 1 December 2021, by [regulation 6(1)](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS364061) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+- Regulation 5A(2B): inserted, on 1 December 2021, by [regulation 6(1)](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS364061) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+- Regulation 5A(3): replaced, on 1 December 2021, by [regulation 6(1)](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS364061) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+- Regulation 5A(5): replaced, on 1 December 2021, by [regulation 6(2)](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS364061) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+- Regulation 5A(6): replaced, on 1 December 2021, by [regulation 6(2)](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS364061) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+- Regulation 5A(7): replaced, on 1 December 2021, by [regulation 6(2)](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS364061) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+
+</details>
 
 ### Assumptions
 
@@ -1122,6 +1870,18 @@ If a model disclosure statement is included as part of 1 or more documents, the 
 
 </details>
 
+<a id="LMS626627"></a>
+
+#### 18G Exemption from disclosure about financial mentoring services
+
+A consumer credit contract is exempt from the application of [section 26B(2)(a)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626452) of the Act if the debtor rectifies the default in payment, or the exceeding of the credit limit under the contract, within 10 working days.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18G: inserted, on 1 December 2021, by [regulation 8](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS380749) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+
+</details>
+
 <a id="LMS564045"></a>
 
 #### 18H Exemptions for insurance premium funding agreements
@@ -1207,6 +1967,8 @@ If a model disclosure statement is included as part of 1 or more documents, the 
 - (b) otherwise to manage the relevant contract and every guarantee; and
 - (c) to deal with every debtor and guarantor for those purposes accordingly.
 
+(2A) Condition AA is that that management contract, if it is entered into or varied after commencement of this subclause, requires the contract manager to comply with the Act as if the contract manager were also a creditor.
+
 (3) Condition B is that, no later than the disclosure deadline, the contract manager’s name, address, and other contact details are disclosed to every debtor and guarantor.
 
 (4) Condition C is that,—
@@ -1238,6 +2000,7 @@ If a model disclosure statement is included as part of 1 or more documents, the 
 <details><summary>Amendment history</summary>
 
 - Regulation 20: inserted, on 6 June 2015, by [regulation 4](../2015/82-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2015.md#DLM6457107) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2015 (LI 2015/82).
+- Regulation 20(2A): inserted, on 1 December 2021, by [regulation 9](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS354042) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
 
 </details>
 
@@ -1268,6 +2031,136 @@ If a model disclosure statement is included as part of 1 or more documents, the 
 <details><summary>Amendment history</summary>
 
 - Regulation 21: inserted, on 6 June 2015, by [regulation 4](../2015/82-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2015.md#DLM6457107) of the Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2015 (LI 2015/82).
+
+</details>
+
+### Other provisions about securitisation or covered bond arrangements or similar arrangements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2021, by [regulation 10](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS354051) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+
+</details>
+
+<a id="LMS626735"></a>
+
+#### 22 Application of section 59B of Act in certain circumstances
+
+**Circumstances in which section 59B(4) of Act applies**
+
+(1) Subclause (2) prescribes circumstances for the purpose of [section 59B(4)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626460) of the Act.
+
+(2) The circumstances are that—
+
+- (a) there is a contract, for the purposes of securitisation or covered bond arrangements or similar arrangements, between a creditor (**C**) and a person (a **contract manager**) that—
+  - (i) provides for the contract manager to collect all payments from every debtor and guarantor under 1 or more consumer credit contracts; and
+  - (ii) provides for the contract manager otherwise to manage those consumer credit contracts and every guarantee; and
+  - (iii) if the contract was entered into or varied after commencement of this regulation, requires the contract manager to comply with the Act as if the contract manager were also a creditor; and
+  - (iv) provides for the contract manager to deal with every debtor or guarantor for those purposes accordingly.
+
+**How section 59B of Act applies in those circumstances**
+
+(3) In the circumstances prescribed in subclause (2),—
+
+- (a) [section 59B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626460) of the Act does not apply to the directors and senior managers of C:
+- (b) [section 59B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626460) of the Act applies to the directors and senior managers of the contract manager as follows:
+  - (i) those directors and senior managers must exercise due diligence to ensure that the duties and obligations of a creditor under the Act are complied with:
+  - (ii) [section 59B(2)(a)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626460) of the Act applies as if the nature of the business to be taken into account were the contract manager’s business (for example, its size) and the nature of the consumer credit contracts that are subject to the securitisation, covered bond arrangements, or similar arrangements:
+- (c) the Act (including [section 116A](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626630)) applies to the directors and managers of the contract manager in respect of any breach of [section 59B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626460).
+
+**General provision**
+
+(4) Subclause (3)(b) and (c) applies regardless of whether the contract manager is a creditor under the relevant contract or whether the contract between C and the contract manager requires the contract manager to comply with the Act as if the contract manager were also a creditor.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22: inserted, on 1 December 2021, by [regulation 10](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS354051) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+
+</details>
+
+### Disclosure before debt collection starts
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2021, by [regulation 11](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS354054) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
+
+</details>
+
+<a id="LMS626741"></a>
+
+#### 23 Disclosure before debt collection starts
+
+(1) All of the following information is the information that must be disclosed under [section 132A](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626653) of the Act concerning the contract as is applicable:
+
+**Information about credit contract**
+
+- (a) the full name and contact details of the creditor at the date of the credit contract:
+- (b) the date of the credit contract:
+- (c) information that will help the debtor identify the credit contract (for example, the debtor’s purpose of the credit when the credit contract was entered into or the product type or name):
+
+**Statement about debt to be collected**
+
+- (d) a statement as required by subclause (3) or (4):
+
+**Information about debt collection**
+
+- (e) the full name and contact details of the debt collector:
+- (f) information about ways in which the debtor can make a complaint about the debt collector, including—
+  - (i) unless the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) does not require the creditor to be a member of a dispute resolution scheme, a statement to the effect that—
+    - (A) the debtor has access to a free, independent dispute resolution service; and
+    - (B) that service may help to investigate or resolve the complaint (if it is not resolved to the debtor’s satisfaction using the creditor’s internal complaints process); and
+    - (C) the name and contact details of the dispute resolution scheme of which the creditor is a member:
+  - (ii) the contact details of the Commerce Commission:
+
+**Other information**
+
+- (g) a statement of the debtor’s right under [section 55](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213108) of the Act, and advice as to how an application under that section may be made:
+- (h) a statement to the effect that, if the person has concerns about their finances, they can get free and confidential advice from an independent service:
+- (i) the name and contact details of a building financial capability service funded by the Ministry of Social Development that provides such a service.
+
+(2) The contact details referred to in subclause (1)(i) must be provided on the first page of the disclosure statement (or near the front if the statement has no pages).
+
+**Statement about debt to be collected**
+
+(3) If the contract is a consumer credit contract in connection with which continuing disclosure under [section 18](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212759) of the Act is required, the statement required by subclause (1)(d) must disclose—
+
+**Matters disclosed under section 19**
+
+- (a) the following information for the period (the **statement period**) starting with the closing date of the period covered by the last continuing disclosure statement under [section 19](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212760) of the Act and ending with the date on which the disclosure under [section 132A](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626653) of the Act is made:
+  - (i) the opening and closing dates of the statement period; and
+  - (ii) the opening and closing unpaid balances; and
+  - (iii) the date, amount, and a description of each advance during the statement period; and
+  - (iv) the date and amount of each interest charge debited to the debtor’s account during the statement period; and
+  - (v) the date and amount of each amount paid by the debtor to the creditor, or credited to the debtor, during the statement period; and
+  - (vi) the date, amount, and a description of each fee or charge debited to the debtor’s account during the statement period; and
+
+**Extra information**
+
+- (b) to the extent that the amounts referred to in paragraph (a) do not include any default fees yet to be debited, the total amount of those fees, and the total amount to be collected (as increased by those further fees), to the extent that those amounts are ascertainable at the time of disclosure; and
+- (c) the rates of any ongoing interest charges, credit fees, and default fees that will be charged under the contract, to the extent that they are ascertainable at the time of disclosure.
+
+**Example**
+
+**Example**
+
+Debt collection is about to start in June under a consumer credit contract. The last continuing disclosure statement was on 1 May.
+
+Section 132A disclosure is made on 1 June. The unpaid balance is now $100 (which must be disclosed under paragraph (a)(ii)). The unpaid balance includes default fees of $10 that the creditor debited on 25 May (which must be disclosed under paragraph (a)(vi)).
+
+The contract provides that, if debt collection starts, further default fees totalling $15 can be debited. Those fees are ascertainable. Those total default fees of $15 must be disclosed under paragraph (b), along with the total amount to be collected, which is $115 ($100 as increased by $15).
+
+The contract also provides that, if debt collection starts, charges of $1 per phone call, and default interest charges of y% of the unpaid balance, may be debited. It is not ascertainable how many telephone calls may be needed. The rate of $1 per telephone call and the rate of y% must be disclosed under paragraph (c).
+
+(4) If the contract is not a consumer credit contract in connection with which continuing disclosure under [section 18](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212759) of the Act is required, the statement required by subclause (1)(d) must disclose—
+
+- (a) the unpaid balance before any default fees relating to the debt collection are debited to the debtor under the contract; and
+- (b) the total amount of any default fees to be debited to the debtor under the contract, and the total amount to be collected (as increased by those further fees), to the extent that those amounts are ascertainable at the time of disclosure; and
+- (c) the rates of any ongoing interest charges, credit fees, and default fees that will be charged under the contract, to the extent that they are ascertainable at the time of disclosure; and
+- (d) if [section 21(1)(b)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212762) of the Act applies, information about the website at which the debtor can access information under that section.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23: inserted, on 1 December 2021, by [regulation 11](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS354054) of the Credit Contracts and Consumer Finance Amendment Regulations 2020 (LI 2020/205).
 
 </details>
 
@@ -1377,9 +2270,120 @@ A person (**C**) is exempt from the certification requirement under [section 131
 
 (2) To the extent of services that R provides under consumer credit contracts described in subclause (1), R is exempt from the certification requirement under [section 131B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS564343) of the Act.
 
+(3) To the extent of services that R provides under consumer credit contracts described in subclause (1), the directors and senior managers of R are exempt from the duty under [section 59B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626460) of the Act.
+
+(4) C is a creditor under those consumer credit contracts from the time when the relevant consumer credit contract is entered into.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 28: inserted, on 1 October 2021, by [regulation 7](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550336) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
+- Regulation 28(3): inserted, on 1 December 2021, by [regulation 8](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550337) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
+- Regulation 28(4): inserted, on 1 December 2021, by [regulation 8](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550337) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
+
+</details>
+
+### Annual returns
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2021, by [regulation 9](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550340) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
+
+</details>
+
+<a id="LMS627791"></a>
+
+#### 29 Requirements in relation to annual returns
+
+(1) This regulation prescribes requirements in relation to annual returns for the purposes of [section 116AAA](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626623) of the Act.
+
+(2) The date by which the annual return must be provided is 30 June in each year.
+
+(3) The 12-month period to which an annual return must relate is the preceding 1 April to 31 March.
+
+(4) An annual return must contain the following information:
+
+- (a) the number of high-cost consumer credit contracts and related consumer credit contracts entered into; and
+- (b) the number of other credit contracts entered into that are consumer credit contracts or contracts that the creditor has treated as consumer credit contracts; and
+- (c) the number of material changes (within the meaning of [section 9C(8)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act) to credit contracts that are consumer credit contracts or contracts that the creditor has treated as consumer credit contracts; and
+- (d) for each type of credit contract entered into, or material change to a credit contract, that is described in paragraphs (a) to (c),—
+  - (i) the total dollar amount to be advanced, or total credit limit, as applicable; and
+  - (ii) the number of times that the creditor has relied on each exception in these regulations (*see* [regulations 4AF(1)(b)](#LMS627660), [4AG](#LMS627662), and [4AH](#LMS627669)) from the requirements in either or both of [regulation 4AF](#LMS627660) (general rule: full income and expense estimates required in certain cases) and [4AI](#LMS627671) (general rule in other cases).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29: inserted, on 1 December 2021, by [regulation 9](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550340) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
+
+</details>
+
+<a id="LMS627859"></a>
+
+## Schedule 1AA Transitional, savings, and other related provisions
+
+[r 2A](#LMS627774)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 December 2021, by [regulation 10](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550341) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
+
+</details>
+
+<a id="LMS627907"></a>
+
+## Part 1 Provisions relating to Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 1 December 2021, by [regulation 10](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550341) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
+
+</details>
+
+<a id="LMS627906"></a>
+
+#### 1 Certain agreements where inquiries substantially completed before 1 December 2021
+
+(1) This clause applies if,—
+
+- (a) before 1 December 2021, a lender substantially completes reasonable inquiries into the matters referred to in [section 9C(3)(a) or (5)(a)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act (as the case may be) in relation to an agreement or insurance contract and is satisfied that it is likely that the test in those provisions is met (for example, that it is likely that the credit or finance provided under the agreement will meet the borrower’s requirement and objectives and that the borrower will make the payments under the agreement without suffering substantial hardship); and
+- (b) before 1 June 2022,—
+  - (i) the lender enters into the agreement or insurance contract, or makes the material change to the agreement, in relation to which the inquiries were made; or
+  - (ii) the lender offers, for the purpose of enabling the acquisition of identified land or residential premises or the construction or alteration of a building or structure on identified land, to enter into the agreement, or to make the material change to the agreement, in relation to which the inquiries were made; and
+- (c) if paragraph (b)(ii) applies, the lender eventually enters into that agreement, or makes that material change, for the same purpose (namely, in respect of the same identified land or residential premises).
+
+(2) [Regulations 4AA](#LMS626964), [4AB](#LMS626971), [4AF](#LMS627660), and [4AI](#LMS627671) do not apply to the lender unless the lender ceases to be satisfied (for example, because of a change in the borrower’s financial circumstances) that it is likely that the test in [section 9C(3)(a) or (5)(a)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the Act is met.
+
+(3) This clause does not limit the interpretation of the requirement in [section 9C(3)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) that reasonable inquiries must be made before entering into the agreement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 1 December 2021, by [regulation 10](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550341) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
+
+</details>
+
+<a id="LMS627909"></a>
+
+## Part 2 Provisions relating to Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 1 December 2021, by [regulation 10](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550341) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
+
+</details>
+
+<a id="LMS627908"></a>
+
+#### 2 First annual return due 30 June 2024
+
+(1) This clause prescribes requirements in relation to annual returns for the purposes of [section 116AAA](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS626623) of the Act.
+
+(2) The date by which the first annual return must be provided is 30 June 2024.
+
+(3) The 12-month period to which that first annual return must relate is 1 April 2023 to 31 March 2024.
+
+(4) Despite regulation 29, there are no requirements for annual returns for periods ending 31 March 2021 or 31 March 2022 or 31 March 2023.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 1 December 2021, by [regulation 10](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550341) of the Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021 (LI 2021/279).
 
 </details>
 
@@ -1466,29 +2470,33 @@ If disclosure involves an advance being made under the credit contract on a cert
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 12 August 2004.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Credit Contracts and Consumer Finance Regulations 2004 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Credit Contracts and Consumer Finance Regulations 2004 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
 [Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550315) (LI 2021/279)
 
 [Credit Contracts and Consumer Finance (Certification) Amendment Regulations 2021](../2021/88-credit-contracts-and-consumer-finance-certification-amendment-regulations-2021.md#LMS478769) (LI 2021/88)
+
+[Credit Contracts and Consumer Finance (Lender Inquiries into Suitability and Affordability) Amendment Regulations 2020](../2020/296-credit-contracts-and-consumer-finance-lender-inquiries-into-suitability-and.md#LMS428080) (LI 2020/296)
 
 [Credit Contracts and Consumer Finance Amendment Regulations 2020](../2020/205-credit-contracts-and-consumer-finance-amendment-regulations-2020.md#LMS353989) (LI 2020/205)
 
@@ -1498,7 +2506,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 [Credit Contracts and Consumer Finance (Exemptions for COVID-19) Amendment Regulations 2020](../2020/55-credit-contracts-and-consumer-finance-exemptions-for-covid-19-amendment.md#LMS330466) (LI 2020/55)
 
-Credit Contracts Legislation Amendment Act 2019 (2019 No 81): [section 69(4)](../../../act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184343)
+Credit Contracts Legislation Amendment Act 2019 (2019 No 81): [section 69](../../../act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184343)
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [section 35](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85597)
 
