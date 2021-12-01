@@ -9,9 +9,9 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2021-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2021-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 November 2021
+**Version as at:** 1 December 2021
 
 **Assent:** 13 October 2003
 
@@ -78,11 +78,15 @@ This Act is the Credit Contracts and Consumer Finance Act 2003.
 - (g) provides, in relation to credit contracts that include or involve a security interest,—
   - (i) rules that apply in relation to the creditor's rights to repossess consumer goods; and
   - (ii) corresponding rights for consumers and third parties that are affected by the exercise of the creditor's rights; and
-- (h) applies, as appropriate, the requirements, disclosure obligations, rules, and remedies specified in paragraphs (a) to (g) in relation to guarantors.
+- (h) applies, as appropriate, the requirements, disclosure obligations, rules, and remedies specified in paragraphs (a) to (g) in relation to guarantors; and
+- (i) requires creditors under consumer credit contracts and mobile traders to be certified; and
+- (j) provides for the disclosure of certain information about debt collection to debtors under credit contracts.
 
 <details><summary>Amendment history</summary>
 
 - Section 3: replaced, on 6 June 2015, by [section 4](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108902) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 3(3)(i): inserted, on 1 December 2021, by [section 4](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184174) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 3(3)(j): inserted, on 1 December 2021, by [section 4](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184174) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -100,7 +104,7 @@ In this Act,—
 - (d) [Part 4](#DLM213157) contains provisions relating to civil remedies, injunctions, offences, a defence, enforceable undertakings, pecuniary penalties, and certain provisions concerning the Commerce Commission:
 - (e) [Part 5](#DLM213506) contains provisions relating to the reopening of oppressive credit contracts, consumer leases, and buy-back transactions of land:
 - (ea) [Part 5A](#LMS502540) requires creditors under consumer credit contracts and mobile traders to be certified:
-- (f) [Part 6](#DLM213522) contains miscellaneous provisions, including provisions relating to contracting out, regulations, consequential amendments, and transitional arrangements.
+- (f) [Part 6](#DLM213522) contains miscellaneous provisions, including provisions relating to disclosure about debt collection, contracting out, regulations, consequential amendments, and transitional arrangements.
 
 <details><summary>Amendment history</summary>
 
@@ -109,6 +113,7 @@ In this Act,—
 - Section 4(ca): amended, on 13 January 2020, by [section 18](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207577) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 4(d): amended, on 1 June 2020, by [section 5(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184175) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 4(ea): inserted, on 1 October 2021, by [section 5(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184175) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 4(f): amended, on 1 December 2021, by [section 5(3)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184175) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -223,7 +228,7 @@ In this Act, unless the context otherwise requires,—
 
 **daily interest rate** means the rate determined by dividing the annual interest rate by 365
 
-**debt collection** has the meaning set out in section 132A
+**debt collection** has the meaning set out in [section 132A](#LMS626653)
 
 **debtor** means a person to whom credit has been provided, or may be provided, under a credit contract; and, if the rights of that person are transferred by assignment or by operation of law, includes the person for the time being entitled to those rights
 
@@ -313,7 +318,7 @@ In this Act, unless the context otherwise requires,—
 
 **payment**, in relation to a credit sale, includes a deposit or a trade-in allowance
 
-**payment reminder** has the meaning set out in section 132A
+**payment reminder** has the meaning set out in [section 132A](#LMS626653)
 
 **post-repossession notice** means a notice under [section 83V](#DLM6501383)
 
@@ -597,12 +602,23 @@ This Act binds the Crown.
 
 (1) In this Part, unless the context otherwise requires,—
 
+**advertising** means any form of communication—
+
+- (a) that is to be, or has been, distributed to a person; and
+- (b) that is reasonably likely to induce a person to inquire about or apply for an agreement; and
+- (c) that is authorised or instigated by, or on behalf of, the lender or an associated person of the lender, or prepared with the co-operation of any of those persons
+
 **agreement** means—
 
 - (a) a consumer credit contract:
 - (b) a buy-back transaction
 
 **borrower** means any person who has entered into, or is seeking to enter into, an agreement with a lender
+
+**distribute** includes—
+
+- (a) make available, publish, and circulate; and
+- (b) communicate by letter, newspaper, an Internet site, broadcasting, an audio or visual service, sound recording, television, film, video, or any form of electronic or other means of communication
 
 **finance** means finance provided under a buy-back transaction
 
@@ -634,7 +650,9 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 9B: inserted, on 6 June 2015, by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 9B(1) **advertising**: inserted, on 1 December 2021, by [section 9(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184201) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 9B(1) **agreement** paragraph (a): amended, on 13 January 2020, by [section 20(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207587) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 9B(1) **distribute**: inserted, on 1 December 2021, by [section 9(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184201) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 9B(1) **lender** paragraph (a): amended, on 13 January 2020, by [section 20(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS207587) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 9B(1) **relevant guarantee**: replaced, on 1 June 2020, by [section 9(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184201) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
@@ -664,7 +682,7 @@ This Act binds the Crown.
 
 (3) The lender responsibilities are that a lender must, in relation to an agreement with a borrower,—
 
-- (a) make reasonable inquiries, before entering into the agreement, so as to be satisfied that it is likely that—
+- (a) make reasonable inquiries, before entering into the agreement, and before making a material change referred to in subsection (8), so as to be satisfied that it is likely that—
   - (i) the credit or finance provided under the agreement will meet the borrower's requirements and objectives; and
   - (ii) the borrower will make the payments under the agreement without suffering substantial hardship; and
 - (b) assist the borrower to reach an informed decision as to whether or not to enter into the agreement and to be reasonably aware of the full implications of entering into the agreement, including by ensuring that—
@@ -673,6 +691,9 @@ This Act binds the Crown.
     - (B) is not, or is not likely to be, misleading, deceptive, or confusing to borrowers; and
   - (ii) the terms of the agreement are expressed in plain language in a clear, concise, and intelligible manner; and
   - (iii) any information provided by the lender to the borrower is not presented in a manner that is, or is likely to be, misleading, deceptive, or confusing; and
+  - (iv) reasonable steps are taken to offer to the borrower information about the agreement in another language (**language A**) if—
+    - (A) advertising that is wholly or significantly in language A is being, or within the preceding 6 months has been, distributed to the public or a section of the public; and
+    - (B) the steps are necessary to ensure that the borrower can reach an informed decision (for example, if the borrower may not have a good understanding of the language in which the lender is otherwise providing information to the borrower under this Act); and
 - (c) assist the borrower to reach informed decisions in all subsequent dealings in relation to the agreement, including by ensuring that—
   - (i) any variation to the agreement is expressed in plain language in a clear, concise, and intelligible manner; and
   - (ii) any information provided by the lender to the borrower after the agreement has been entered into is not presented in a manner that is, or is likely to be, misleading, deceptive, or confusing; and
@@ -695,6 +716,9 @@ This Act binds the Crown.
 - (b) assist the guarantor to reach an informed decision as to whether or not to give the guarantee and to be reasonably aware of the full implications of giving the guarantee, including by ensuring that—
   - (i) the terms of the guarantee are expressed in plain language in a clear, concise, and intelligible manner; and
   - (ii) any information provided by the lender to the guarantor is not presented in a manner that is or is likely to be misleading, deceptive, or confusing; and
+  - (iii) reasonable steps are taken to offer to the guarantor information about the guarantee in another language (**language A**) if—
+    - (A) advertising about the agreement that is wholly or significantly in language A is being, or within the preceding 6 months has been, distributed to the public or a section of the public; and
+    - (B) the steps are necessary to ensure that the guarantor can reach an informed decision (for example, if the guarantor may not have a good understanding of the language in which the lender is otherwise providing information to the guarantor under this Act); and
 - (c) treat the guarantor reasonably and in an ethical manner, including when breaches of a credit contract to which the guarantee applies have occurred or may occur or when other problems arise; and
 - (d) ensure, in the case of a guarantee that is to be treated as forming part of a credit contract for the purposes of [Part 5](#DLM213506) under [section 119](#DLM213509), that—
   - (i) the guarantee is not oppressive:
@@ -708,22 +732,62 @@ This Act binds the Crown.
   - (i) the insurance provided under the contract will meet the borrower's requirements and objectives; and
   - (ii) the borrower will make the payments under the contract without suffering substantial hardship; and
 - (b) assist the borrower to reach an informed decision as to whether or not to enter into the contract and to be reasonably aware of the full implications of entering into the contract, including by ensuring that—
-  - (i) any advertising distributed by the lender is not, or is not likely to be, misleading, deceptive, or confusing to borrowers; and
+  - (i) any advertising is not, or is not likely to be, misleading, deceptive, or confusing to borrowers; and
   - (ii) any information provided by the lender to the borrower is not presented in a manner that is, or is likely to be, misleading, deceptive, or confusing.
 
 (5A) In subsections (3)(a), (4)(a), and (5)(a), the requirement to make **reasonable inquiries** so as to be satisfied of a matter includes a requirement to comply with regulations made under [section 138(1)(abd)](#DLM213530).
 
 (6) Subsections (3)(b)(iii) and (c)(ii), (4)(b)(ii), and (5)(b)(ii) do not apply to information that is subject to [section 32(1)](#DLM212777).
 
-(7) For the purposes of the inquiries required under subsections (3)(a), (4)(a), and (5)(a), the lender may rely on information provided by the borrower or guarantor unless the lender has reasonable grounds to believe the information is not reliable.
+(7) *\[Repealed\]*
+
+(8) The **material changes** for the purposes of subsection (3)(a) are—
+
+- (a) the parties to the agreement agree to change the agreement by increasing a credit limit under the agreement:
+- (b) the lender exercises a power under the agreement to increase a credit limit under the agreement:
+- (c) the lender makes an additional advance that the lender did not take into account when previously satisfying itself as to the matters in subsection (3)(a).
 
 <details><summary>Amendment history</summary>
 
 - Section 9C: inserted, on 6 June 2015, by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 9C(2)(a): replaced, on 13 January 2020, by [section 21](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85590) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 9C(3)(a): amended, on 1 December 2021, by [section 10(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184203) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 9C(3)(b)(i): replaced, on 1 June 2020, by [section 10(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184203) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 9C(3)(b)(iv): inserted, on 1 December 2021, by [section 10(3)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184203) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 9C(3)(f): amended, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 9C(4)(b)(iii): inserted, on 1 December 2021, by [section 10(4)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184203) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 9C(5)(b)(i): amended, on 1 December 2021, by [section 10(5)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184203) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 9C(5A): inserted, on 1 June 2020, by [section 10(6)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184203) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 9C(7): repealed, on 1 December 2021, by [section 10(7)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184203) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 9C(8): inserted, on 1 December 2021, by [section 10(8)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184203) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS626450"></a>
+
+#### 9CA Records about inquiries made
+
+(1) The lender must keep records about the inquiries made by the lender under [section 9C](#DLM6501318) (including the results of those inquiries).
+
+(2) Those records must demonstrate how the lender has satisfied itself as to the matters in [section 9C(3)(a), (4)(a), and (5)(a)](#DLM6501318).
+
+(3) The lender must make those records available to the Commission, on request by the Commission.
+
+(4) The lender must make available to a person responsible for an approved dispute resolution scheme, on request by that person, the records that relate to an agreement or a relevant insurance contract that is the subject of a dispute under that scheme.
+
+(5) The lender must make available to a borrower, on request by that borrower and free of charge, the records about the inquiries made by the lender under [section 9C(3)(a) and (5)(a)](#DLM6501318) that relate to an agreement or a relevant insurance contract to which the borrower is a party.
+
+(6) The lender must make available to a guarantor, on request by that guarantor and free of charge, the records about the inquiries made by the lender under [section 9C(4)(a)](#DLM6501318) that relate to a relevant guarantee to which the guarantor is a party.
+
+(7) The lender must provide the records within 20 working days of the date on which the request is received by the lender or, in the case of records being provided to the Commission, within any longer period of time specified by the Commission.
+
+(8) The Commission does not need to use its powers under [section 98](../1986/5-commerce-act-1986.md#DLM89917) of the Commerce Act 1986 to make a request under subsection (3).
+
+(9) The lender must keep the records for a period of at least 7 years after the date on which the inquiry was made.
+
+<details><summary>Amendment history</summary>
+
+- Section 9CA: inserted, on 1 December 2021, by [section 11](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184205) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -1524,6 +1588,35 @@ Consumer Credit Code (Appendix to Consumer Credit (Queensland) Act 1994) s 33(1)
 
 </details>
 
+<a id="LMS626452"></a>
+
+#### 26B Disclosure about dispute resolution schemes and financial mentoring services: hardship applications, arrears, credit declined, and complaints
+
+(1) Information about the creditor’s dispute resolution scheme must be disclosed as follows:
+
+- (a) by a creditor in every notice required under [section 57A(1)(a)](#DLM6502097) (obligations of creditor in relation to hardship applications):
+- (b) by the creditor to the debtor, when the creditor receives a written complaint in relation to any enforcement action under [Part 3A](#DLM6501334):
+- (c) by the creditor to the debtor, when the creditor receives any other type of complaint described in the regulations.
+
+(2) Information about financial mentoring services must be disclosed as follows:
+
+- (a) by a creditor, to a debtor who has made a default in payment or has caused the credit limit under the contract to be exceeded:
+- (b) by a creditor in every notice required under [section 57A(1)(a)](#DLM6502097) (obligations of creditor in relation to hardship applications):
+- (c) by a creditor who declines an application for a high-cost consumer credit contract, to the applicant.
+
+(3) The disclosure must be made—
+
+- (a) in a prominent manner; and
+- (b) in accordance with regulations made under [section 138(1)(dba)](#DLM213530).
+
+(4) [Subpart 4](#DLM212776) does not apply to disclosure required under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 26B: inserted, on 1 December 2021, by [section 20](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS261375) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
 <a id="DLM212770"></a>
 
 ### Subpart 3 Debtor's right to cancel
@@ -1864,6 +1957,35 @@ A consumer credit contract must not provide for a credit fee or a default fee th
 <details><summary>Amendment history</summary>
 
 - Section 41: replaced, on 6 June 2015, by [section 29](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109033) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
+
+<a id="LMS626455"></a>
+
+#### 41A Records and reviews about how fees calculated
+
+(1) The creditor under a consumer credit contract must keep records about how the creditor calculated each credit fee and default fee for the purposes of [section 41](#DLM212789).
+
+(2) Those calculations must demonstrate that each credit fee and default fee is not unreasonable at the time at which the fee was calculated or reviewed.
+
+(3) A creditor must—
+
+- (a) review a credit fee or a default fee if the creditor knows, or ought reasonably to know, that there has been a change that is likely to materially affect the reasonableness of the fee (for example, a change in the creditor’s business or costs); and
+- (b) reduce the fee if the result of the review is that the fee is now unreasonable.
+
+(4) The creditor must make the records required by this section available to the Commission, on request by the Commission.
+
+(5) The creditor must make available to a dispute resolution scheme, on request by that scheme, the records that relate to a contract that is the subject of a dispute under that scheme.
+
+(6) The creditor must provide the records within 20 working days of the date on which the request is received by the creditor or, in the case of records being provided to the Commission, within any longer period of time specified by the Commission.
+
+(7) The Commission does not need to use its powers under [section 98](../1986/5-commerce-act-1986.md#DLM89917) of the Commerce Act 1986 to make a request under subsection (4).
+
+(8) The creditor must keep the records for a period of at least 7 years after the date on which the fee is calculated or reviewed.
+
+<details><summary>Amendment history</summary>
+
+- Section 41A: inserted, on 1 December 2021, by [section 24](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184219) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -2264,7 +2386,7 @@ In addition, C is liable in other ways, for example, to a pecuniary penalty, sta
 
 #### 45J Default fees
 
-(1) This section applies, for the purposes of [sections 41](#DLM212789), 41A, and [44A](#DLM6502067) and this subpart, in respect of a high-cost consumer credit contract.
+(1) This section applies, for the purposes of [sections 41](#DLM212789), [41A](#LMS626455), and [44A](#DLM6502067) and this subpart, in respect of a high-cost consumer credit contract.
 
 (2) Subsection (3) applies if—
 
@@ -2617,7 +2739,7 @@ A consumer credit insurance contract financed under a consumer credit contract i
 
 (1) On receipt of an application by a debtor under [section 55](#DLM213108), the creditor must do the following:
 
-- (a) within 5 working days after receiving the application, acknowledge receipt of the application by giving a written notice to the debtor:
+- (a) within 5 working days after receiving the application, acknowledge receipt of the application by giving a written notice to the debtor (*see* [section 26B(1)(a) and (2)(b)](#LMS626452)):
 - (b) within 10 working days after receiving the application, request any further information from the debtor (but only if that further information is necessary to decide the application) by giving a written notice to the debtor:
 - (c) within 20 working days after receiving the application,—
   - (i) in compliance with the lender responsibility principles (*see* [section 9C](#DLM6501318)), decide whether to agree to change the consumer credit contract in accordance with the application; and
@@ -2641,6 +2763,7 @@ A consumer credit insurance contract financed under a consumer credit contract i
 <details><summary>Amendment history</summary>
 
 - Section 57A: inserted, on 6 June 2015, by [section 39](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109052) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 57A(1)(a): amended, on 1 December 2021, by [section 26](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS266985) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -2706,6 +2829,45 @@ A consumer credit insurance contract financed under a consumer credit contract i
 <details><summary>Amendment history</summary>
 
 - Section 59A: inserted, on 6 June 2015, by [section 41](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109055) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+
+</details>
+
+<a id="LMS626461"></a>
+
+### Subpart 9 Duty of directors and senior managers of creditors under consumer credit contracts
+
+<details><summary>Amendment history</summary>
+
+- Subpart 9: inserted, on 1 December 2021, by [section 27](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184233) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS626460"></a>
+
+#### 59B Duty of directors and senior managers of creditors
+
+(1) Every director and senior manager of a creditor under a consumer credit contract must exercise due diligence to ensure that the creditor complies with its duties and obligations under this Act.
+
+(2) For the purposes of subsection (1), the director or senior manager must exercise the care, diligence, and skill that a reasonable director or senior manager (as the case may be) would exercise in the same circumstances, taking into account (without limitation)—
+
+- (a) the nature of the business (for example,—
+  - (i) its size:
+  - (ii) the nature of the credit provided); and
+- (b) the position of the director or senior manager and the nature of the responsibilities undertaken by the director or senior manager.
+
+(3) In this section, **due diligence** includes taking reasonable steps to ensure that the creditor—
+
+- (a) requires its employees and agents to follow procedures, or has implemented automated procedures, that are designed to ensure compliance with this Act and the regulations; and
+- (b) has in place methods for systematically identifying deficiencies in the effectiveness of the procedures for compliance; and
+- (c) promptly remedies any deficiencies discovered.
+
+(4) In any circumstances prescribed under [section 138(1)(da)](#DLM213530) (being circumstances that relate to securitisation or covered bond arrangements or similar arrangements), this section applies as stated in the regulations.
+
+2015 No 70 [s 44](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976912)
+
+<details><summary>Amendment history</summary>
+
+- Section 59B: inserted, on 1 December 2021, by [section 27](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184233) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -4379,7 +4541,7 @@ This subpart does not limit the jurisdiction of a dispute resolution scheme in r
 - (b) [sections 17 to 24](#DLM212757), [32 to 40](#DLM212777), and [70](#DLM213140):
 - (c) [subpart 6A](#LMS347749) of Part 2 (provisions relating to debtors under high-cost consumer credit contracts):
 - (d) [section 131B](#LMS564343) (when person needs to be certified):
-- (e) section 132A (disclosure about debt collection).
+- (e) [section 132A](#LMS626653) (disclosure about debt collection).
 
 (1AA) In the case of a breach of [section 131B](#LMS564343) (when person needs to be certified), references in this Part to—
 
@@ -4988,7 +5150,7 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 (1) Every creditor, lessor, or transferee who is subject to a disclosure section commits an offence if—
 
 - (a) both of the following apply:
-  - (i) a paragraph in [Schedule 1](#DLM213543), [2](#DLM213546), or [3](#DLM213547) or [section 19(1)](#DLM212760) requires information to be contained in the disclosure statement that is to be given or sent for the purposes of the disclosure section; and
+  - (i) a paragraph in [Schedule 1](#DLM213543), [2](#DLM213546), or [3](#DLM213547) or [section 19(1)](#DLM212760) requires, or regulations prescribing information that must be disclosed under [section 132A](#LMS626653) require, information to be contained in the disclosure statement that is to be given or sent for the purposes of the disclosure section; and
   - (ii) the creditor, lessor, or transferee breaches the disclosure section by failing to include any information in the disclosure statement for the purposes of that paragraph; or
 - (b) the creditor, lessor, or transferee breaches the disclosure section by failing to give or send to the debtor, guarantor, lessee, or occupier a copy of the relevant terms within the time for giving or sending the copy of those terms that is specified in that section.
 
@@ -5005,6 +5167,8 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 - (a) a paragraph in regulations prescribed under this Act requires particular information to be contained in the information made publicly available:
 - (b) the creditor breaches [section 9K(6)(a)](#DLM6501329) by failing to make any information publicly available for the purposes of that paragraph.
 
+(4C) Every person commits an offence if the person is subject to a disclosure requirement under [section 26B](#LMS626452) and the person breaches the requirement.
+
 (5) Every creditor who is subject to [Part 3A](#DLM6501334) commits an offence if both of the following apply:
 
 - (a) a paragraph in [Schedule 3A](#DLM6504236) requires information to be contained in the repossession warning notice that is to be served for the purposes of [section 83G](#DLM6501345); and
@@ -5013,6 +5177,8 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 (6) Every creditor or creditor's agent who is subject to [Part 3A](#DLM6501334) commits an offence if the creditor or creditor's agent breaches [section 83O(1)](#DLM6501364) by failing to produce a document or information referred to in a paragraph of that subsection.
 
 (7) Subsections (5) and (6) do not apply to a complete failure to serve a repossession warning notice on a debtor in accordance with [section 83G](#DLM6501345) or a complete failure to comply with [section 83O(1)](#DLM6501364) (but such a breach is an offence under [section 103](#DLM213185)).
+
+(7A) Every person commits an offence if the person is subject to [section 116AAA](#LMS626623) (requirement for annual return) and the person breaches the requirement.
 
 (8) A person who commits an offence under this section is liable on conviction,—
 
@@ -5025,7 +5191,7 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 
 (11) In this section,—
 
-**disclosure section** means any of [sections 17](#DLM212757), [18](#DLM212759), [25](#DLM212768), [64](#DLM213132), [70](#DLM213140), and [72](#DLM213143)
+**disclosure section** means any of [sections 17](#DLM212757), [18](#DLM212759), [25](#DLM212768), [64](#DLM213132), [70](#DLM213140), [72](#DLM213143), and [132A](#LMS626653)
 
 **relevant terms** means, in relation to—
 
@@ -5038,8 +5204,12 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 <details><summary>Amendment history</summary>
 
 - Section 102A: inserted, on 6 June 2015, by [section 68](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109169) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 102A(1)(a)(i): amended, on 1 December 2021, by [section 39(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184250) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 102A(4A): inserted, on 13 January 2020, by [section 32](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85594) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 102A(4B): inserted, on 13 January 2020, by [section 32](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85594) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Section 102A(4C): inserted, on 1 December 2021, by [section 39(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184250) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 102A(7A): inserted, on 1 December 2021, by [section 39(3)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184250) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 102A(11) **disclosure section**: replaced, on 1 December 2021, by [section 39(4)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184250) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -5047,7 +5217,7 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 
 #### 103 Other offences
 
-(1) Every creditor, lender, creditor's agent, lessor, transferee, or buy-back promoter who breaches any of the provisions of sections [9J](#DLM6501328), [9K](#DLM6501329), [17 to 74](#DLM212757) (except [sections 41](#DLM212789) and 41A, [subpart 6A](#LMS347749) of Part 2, and section 59B), [76 to 82](#DLM213149), [83E](#DLM6501341), [83F](#DLM6501343), [83G](#DLM6501345), [83O](#DLM6501364), [83P](#DLM6501365), [83S](#DLM6501368), [83T](#DLM6501369), and [83ZN](#DLM6501408) commits an offence and is liable on conviction,—
+(1) Every creditor, lender, creditor's agent, lessor, transferee, or buy-back promoter who breaches any of the provisions of sections [9J](#DLM6501328), [9K](#DLM6501329), [17 to 74](#DLM212757) (except [sections 41](#DLM212789) and [41A](#LMS626455), [subpart 6A](#LMS347749) of Part 2, and [section 59B](#LMS626460)), [76 to 82](#DLM213149), [83E](#DLM6501341), [83F](#DLM6501343), [83G](#DLM6501345), [83O](#DLM6501364), [83P](#DLM6501365), [83S](#DLM6501368), [83T](#DLM6501369), [83ZN](#DLM6501408), and [132A](#LMS626653) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $200,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $600,000.
@@ -5066,7 +5236,7 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 
 (5) Conduct that constitutes an offence under [section 102A](#DLM6503373) does not constitute an offence under this section.
 
-(6) Every person commits an offence if, with respect to a document required by or for the purposes of section 116AAA or [Part 5A](#LMS502540), the person makes, or authorises the making of, a statement in the document that is false or misleading in a material particular if the person knows it to be false or misleading, and is liable on conviction,—
+(6) Every person commits an offence if, with respect to a document required by or for the purposes of [section 116AAA](#LMS626623) or [Part 5A](#LMS502540), the person makes, or authorises the making of, a statement in the document that is false or misleading in a material particular if the person knows it to be false or misleading, and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $200,000; and
 - (b) in the case of a body corporate, to a fine not exceeding $600,000.
@@ -5074,6 +5244,7 @@ If the notice requirements under [section 83G](#DLM6501345) or [83V](#DLM6501383
 <details><summary>Amendment history</summary>
 
 - Section 103: replaced, on 6 June 2015, by [section 68](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109169) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 103(1): amended, on 1 December 2021, by [section 40(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184251) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 103(1): amended, on 1 May 2020, by [section 40(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184251) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Section 103(1): amended, on 13 January 2020, by [section 33(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85595) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 103(1): amended, on 13 January 2020, by [section 33(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85595) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
@@ -5287,11 +5458,11 @@ The court must, in determining whether the breach is due to a reasonable mistake
 
 - (a) has contravened any of the following provisions:
   - (i) [section 9C(1)](#DLM6501318) (lender responsibility principles), except to the extent that that provision relates to section 9C(3)(f):
-  - (ii) section 9CA (failure to keep records about reasonable inquiries and provide records on request):
+  - (ii) [section 9CA](#LMS626450) (failure to keep records about reasonable inquiries and provide records on request):
   - (iii) [section 41](#DLM212789) (unreasonable credit fee or default fee):
-  - (iv) section 41A (duties in respect of records and reviews about how fees calculated):
+  - (iv) [section 41A](#LMS626455) (duties in respect of records and reviews about how fees calculated):
   - (v) [subpart 6A](#LMS347749) of Part 2 (provisions relating to debtors under high-cost consumer credit contracts):
-  - (vi) section 59B(1) (duty of directors and senior managers of creditors):
+  - (vi) [section 59B(1)](#LMS626460) (duty of directors and senior managers of creditors):
   - (vii) [section 131B](#LMS564343) (when person needs to be certified):
   - (viii) [section 131D](#LMS502515) (prohibitions on holding out that person is certified):
   - (ix) [section 131R](#LMS502536) (duty to notify changes):
@@ -5603,6 +5774,64 @@ Proceedings brought under this Act are in addition to any proceedings brought un
 <details><summary>Amendment history</summary>
 
 - Section 116(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="LMS626623"></a>
+
+#### 116AAA Requirement for annual return
+
+(1) Every creditor under a consumer credit contract must provide an annual return to the Commission in the prescribed manner.
+
+(2) The prescribed manner may include a requirement to provide statistical information in relation to the creditor’s business (including its loan book).
+
+(3) The annual return must be provided before the prescribed date and relate to the prescribed 12-month period.
+
+(4) Nothing in this section requires the creditor to provide—
+
+- (a) information about an identifiable individual; or
+- (b) information that is neither in the possession or control of the creditor nor reasonably ascertainable from information that is in the possession or control of the creditor.
+
+<details><summary>Amendment history</summary>
+
+- Section 116AAA: inserted, on 1 December 2021, by [section 47](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS258241) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS626631"></a>
+
+### Subpart 8 Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Subpart 8: inserted, on 1 December 2021, by [section 48](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184268) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
+<a id="LMS626630"></a>
+
+#### 116A Directors and senior managers may also be liable for statutory damages or compensation
+
+(1) This section applies if, in a proceeding under [subpart 2](#DLM213164) or [3](#DLM213170), the court is satisfied that there has been—
+
+- (a) a breach of any provision of this Act in respect of which the debtor is entitled to recover from the creditor an amount of statutory damages under [section 88](#DLM213165); or
+- (b) a breach referred to in [section 93](#DLM213172).
+
+(2) If the court is satisfied that a director or senior manager has breached [section 59B](#LMS626460) in respect of the matter, the court may order that the director or manager is liable to pay statutory damages under [section 90](#DLM213167) in respect of the matter or to pay an amount under [section 94](#DLM213173) (as the case may be).
+
+(3) *See* [section 106](#DLM213190), which provides a defence to a claim for statutory damages under [section 88](#DLM213165).
+
+(4) *See* also [section 107A(1)(a)(vi)](#LMS301454) (civil pecuniary penalties).
+
+(5) The liability of the director or manager is a joint and several liability with that of the creditor or any other person against whom an order under [section 90](#DLM213167) or [94](#DLM213173) is made.
+
+(6) If this section applies, a director or senior manager may apply to the court under [section 91](#DLM213168) and the court must take directors and senior managers into account under [section 92(e)](#DLM213169).
+
+2013 No 69 [s 534](../2013/69-financial-markets-conduct-act-2013.md#DLM4702285)
+
+<details><summary>Amendment history</summary>
+
+- Section 116A: inserted, on 1 December 2021, by [section 48](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184268) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
 
@@ -6283,6 +6512,72 @@ A person may appeal to the District Court against a decision of the Commission u
 
 1981 No 27 s 42
 
+<a id="LMS626653"></a>
+
+#### 132A Disclosure about debt collection
+
+**Application**
+
+(1) This section applies to any credit contract under which—
+
+- (a) the debtor is a natural person; and
+- (b) when the contract was entered into, the credit was to be used, or was intended to be used, wholly or predominantly for personal, domestic, or household purposes; and
+- (c) debt collection is, or is to be, carried out in the course of a business.
+
+**Duty to make disclosure**
+
+(2) Before debt collection starts, the debt collector must ensure that disclosure of all the information set out in the regulations that applies to the contract is made to every debtor under the contract.
+
+(3) A person who becomes a debt collector after debt collection has started must also make the disclosure required by subsection (2) within 10 working days of the day on which the person becomes a debt collector.
+
+(4) In this section, unless the context otherwise requires,—
+
+**debt collection** means an act to recover (or attempt to recover) any money that is owing by a debtor under a credit contract as a result of the debtor’s breach of the contract
+
+**debt collector**, in respect of a contract, means a creditor or any other person engaging in debt collection in respect of the contract.
+
+**Exceptions**
+
+(5) However, this section does not apply—
+
+- (a) if the act to recover (or attempt to recover) money is either of the following:
+  - (i) a payment reminder provided by the creditor who made the advance under the credit contract:
+  - (ii) a payment reminder provided by a person to whom the rights of a creditor have been transferred by assignment or operation of law (the **assignee**), if the assignment did not occur for the purpose of the assignee undertaking debt collection:
+- (b) if the creditor has complied with [section 119](../2007/91-property-law-act-2007.md#DLM969290) of the Property Law Act 2007 (notice must be given to current mortgagor of mortgaged land of exercise of powers, etc):
+- (c) if the creditor has served a repossession warning notice in accordance with [section 83G](#DLM6501345):
+- (d) if the action is in respect of a repossession of goods that are at risk (*see* [section 83E(2)](#DLM6501341)).
+
+(6) In this section, unless the context otherwise requires,—
+
+**payment reminder**—
+
+- (a) means a communication that—
+  - (i) is made within 6 months of a default in payment; and
+  - (ii) only requests a payment that is overdue; but
+- (b) excludes—
+  - (i) a notice demanding payment of any amount in addition to the overdue payments (for example, a notice demanding that the unpaid balance be repaid in full):
+  - (ii) in-person visits to the debtor, the debtor’s residence, or the debtor’s place of work:
+  - (iii) communications with any person other than the debtor (other than incidental communications in the course of attempting to contact the debtor):
+  - (iv) requesting the debtor to consent to deductions from wages (under [section 5](../1983/143-wages-protection-act-1983.md#DLM74833) of the Wages Protection Act 1983), from a benefit (as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018), or from a student allowance established by regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+  - (v) filing enforcement proceedings or lodging a claim with the Disputes Tribunal
+
+**payment that is overdue**—
+
+- (a) includes default fees and default interest charges in respect of an overdue amount:
+- (b) does not include an amount payable under an acceleration clause (being an express or implied term in a credit contract which provides that, if there is a default, any amounts become payable (or may be called up as becoming payable) earlier than would be the case if there had not been a default).
+
+**How it works**
+
+(7) [Subpart 4](#DLM212776) of Part 2 applies with necessary modifications.
+
+(8) The rules in [sections 11(1A) and (1B)](#DLM212749), [12 to 14](#DLM212750), [15(1)(ca)](#DLM212753), and [16](#DLM212754) apply with necessary modifications for the purposes of subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 132A: inserted, on 1 December 2021, by [section 51](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184312) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
+
 <a id="DLM213524"></a>
 
 #### 133 Changes, deferrals, or postponements under credit contracts and consumer leases
@@ -6497,13 +6792,13 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
 - (d) prescribing any class of change to a matter to which [section 23(5)](#DLM212765) applies:
 - (da) in the case of circumstances that relate to securitisation or covered bond arrangements or similar arrangements,—
   - (i) prescribing circumstances for the purposes of [section 26A(3)](#DLM6502038) and how [Part 3A](#DLM6501334) applies in those circumstances (which may include treating a contract manager as if they were a creditor for all or any purposes of Part 3A):
-  - (ii) prescribing circumstances for the purposes of section 59B(4) and how section 59B applies in those circumstances (which may include requiring the directors and senior managers of a contract manager to exercise due diligence to ensure that a creditor complies with its duties under this Act):
+  - (ii) prescribing circumstances for the purposes of [section 59B(4)](#LMS626460) and how section 59B applies in those circumstances (which may include requiring the directors and senior managers of a contract manager to exercise due diligence to ensure that a creditor complies with its duties under this Act):
   - (iii) prescribing modifications to other provisions that relate to the application, effect, or enforcement of those provisions:
 - (db) prescribing matters for the purposes of [section 32(1)(ba)](#DLM212777), including prescribing—
   - (i) 1 or more forms:
   - (ii) when a form must be used:
   - (iii) information or warnings that must be included in the form that are in addition to the key information set out in [Schedule 1](#DLM213543) or other information required by this Act:
-- (dba) prescribing for the purposes of section 26B (disclosure about dispute resolution scheme and financial mentoring services),—
+- (dba) prescribing for the purposes of [section 26B](#LMS626452) (disclosure about dispute resolution scheme and financial mentoring services),—
   - (i) when information needs to be provided:
   - (ii) what information needs to be provided:
   - (iii) the manner in which that information needs to be provided:
@@ -6531,8 +6826,8 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
 - (i) prescribing the procedure for determining the maximum amount payable by a lessee on the termination of a consumer lease before the end of its term:
 - (j) prescribing the form of the certificate that must be given under [section 73](#DLM213144):
 - (ja) prescribing consumer goods or documents for the purposes of [section 83ZN(1)(c)](#DLM6501408):
-- (jb) prescribing requirements in relation to annual returns for the purposes of section 116AAA, including the date by which the return must be provided and the 12-month period to which it must relate (by reference to annual dates):
-- (jc) prescribing information that must be disclosed under section 132A (disclosure about debt collection):
+- (jb) prescribing requirements in relation to annual returns for the purposes of [section 116AAA](#LMS626623), including the date by which the return must be provided and the 12-month period to which it must relate (by reference to annual dates):
+- (jc) prescribing information that must be disclosed under [section 132A](#LMS626653) (disclosure about debt collection):
 - (jd) prescribing, for the purposes of any provision of this Act that requires a thing to be done in a prescribed manner (or for the purposes of any other regulations empowered to prescribe the manner in which something must be done), the manner in which the thing must be done, including prescribing—
   - (i) by whom, when, where, and how the thing must be done:
   - (ii) the form that must be used in connection with doing the thing:
@@ -7056,7 +7351,7 @@ C starts debt collection on or after commencement. Section 132A will apply to th
 
 (1) The amendments to the principal Act in the 2019 Act apply to new agreements.
 
-(2) Section 41A(3) of the principal Act (as inserted by [section 24](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184219) of the 2019 Act) applies to new agreements regardless of whether the change occurred before, on, or after commencement.
+(2) [Section 41A(3)](#LMS626455) of the principal Act (as inserted by [section 24](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184219) of the 2019 Act) applies to new agreements regardless of whether the change occurred before, on, or after commencement.
 
 <details><summary>Amendment history</summary>
 
