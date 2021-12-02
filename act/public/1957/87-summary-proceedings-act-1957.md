@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2021-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2021-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2021
+**Version as at:** 2 December 2021
 
 **Assent:** 24 October 1957
 
@@ -106,6 +106,7 @@ Title
 - (fa) [section 165B](../1992/122-electricity-act-1992.md#DLM2864910) of the Electricity Act 1992; or
 - (fb) [section 40D](../1986/121-fair-trading-act-1986.md#DLM6156683) of the Fair Trading Act 1986; or
 - (g) [section 139](../1998/110-land-transport-act-1998.md#DLM435155) of the Land Transport Act 1998; or
+- (ga) [section 104D](../1991/70-crown-minerals-act-1991.md#LMS624884) of the Crown Minerals Act 1991; or
 - (h) [section 260A](../1996/88-fisheries-act-1996.md#DLM399320) of the Fisheries Act 1996; or
 - (ha) [section 105C](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6503532) of the Credit Contracts and Consumer Finance Act 2003; or
 - (hb) [section 400](../2018/4-customs-and-excise-act-2018.md#DLM7039878) of the Customs and Excise Act 2018; or
@@ -166,6 +167,7 @@ Title
 - Section 2(1) **infringement notice** paragraph (fa): replaced, on 1 April 2010, by [section 43](../2006/70-electricity-amendment-act-2006.md#DLM396293) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) **infringement notice** paragraph (fb): replaced, on 17 June 2014, by [section 30](../2013/143-fair-trading-amendment-act-2013.md#DLM4777839) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 2(1) **infringement notice** paragraph (g): replaced, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 2(1) **infringement notice** paragraph (ga): inserted, on 2 December 2021, by [section 29](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508750) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Section 2(1) **infringement notice** paragraph (h): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) **infringement notice** paragraph (ha): inserted, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 2(1) **infringement notice** paragraph (hb): inserted, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
@@ -7950,6 +7952,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53): [section 29](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508750)
 
 COVID-19 Public Health Response Amendment Act 2021 (2021 No 48): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md)
 
