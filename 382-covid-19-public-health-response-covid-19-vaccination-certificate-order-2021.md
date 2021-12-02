@@ -10,7 +10,15 @@ gazetted: "2021-11-26"
 
 # COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/382-covid-19-public-health-response-covid-19-vaccination-certificate-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/382-covid-19-public-health-response-covid-19-vaccination-certificate-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/382-covid-19-public-health-response-covid-19-vaccination-certificate-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/382/en/2021-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/382-covid-19-public-health-response-covid-19-vaccination-certificate-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/382-covid-19-public-health-response-covid-19-vaccination-certificate-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/382-covid-19-public-health-response-covid-19-vaccination-certificate-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/382/en/2021-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 2 December 2021
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Health.
 
 This order is made by the Minister for COVID-19 Response under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -178,8 +186,14 @@ A person is eligible to apply for a CVC if the person—
 (2) A CVC must show the following information:
 
 - (a) the person’s name and date of birth, but no other personal information; and
-- (b) its date of issue; and
+- (b) *\[Revoked\]*
 - (c) its expiry date.
+
+<details><summary>Amendment history</summary>
+
+- Clause 10(2)(b): revoked, at 11.58 pm on 2 December 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/411-covid-19-public-health-response-covid-19-vaccination-certificate-amendment.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Amendment Order 2021 (SL 2021/411).
+
+</details>
 
 <a id="LMS607063"></a>
 
@@ -196,40 +210,26 @@ Dated at Wellington this 26th day of November 2021.
 
 Hon Chris Hipkins,<br>Minister for COVID-19 Response.
 
-<a id="LMS607067"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force at 11.59 pm on 28 November 2021, provides for the issue of COVID-19 vaccination certificates (**CVCs**).
-
-A CVC may be issued to a person who is vaccinated against COVID-19, or to a person who has been granted a COVID-19 vaccination exemption under this order or any other order (for example, under [clause 9B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Order 2021). A CVC may be used by a person as evidence when proof of vaccination status is required, for example, to enter certain areas, places, or premises, or to receive certain services. The form and content of a CVC are decided by the Director-General of Health (the **Director-General**).
-
-*[Clause 5](#LMS607054)* sets out who is eligible to apply for a CVC.
-
-*[Clause 6](#LMS607057)* provides for the Director-General to grant a COVID-19 vaccination exemption for a period of no more than 6 months to a person who satisfies the COVID-19 vaccination exemption criteria specified by the Director-General in a notice published in the *Gazette*. The process for the application and issue of a COVID-19 vaccination exemption is the same as that for certain affected workers under the [COVID-19 Public Health Response (Vaccinations) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md). An application must be made on behalf of the person by a medical practitioner or nurse practitioner, who must certify that they have reasonable grounds for believing that the person meets the COVID-19 specified vaccination exemption criteria.
-
-*[Clause 7](#LMS607059)* sets out how to apply for a CVC.
-
-*[Clause 8](#LMS607060)* provides for the issue of a CVC using an automated electronic system.
-
-*[Clause 9](#LMS607061)* provides for the issue of a CVC by the Director-General.
-
-*[Clause 10](#LMS607062)* provides for the form and content of a CVC.
-
-*[Clause 11](#LMS607063)* provides that a person must not—
-
-- use another person’s CVC:
-- use a CVC that is forged or altered, or that has been fraudulently obtained:
-- facilitate the use of their CVC by another person.
-
-An individual who intentionally does any of those things commits an offence for the purposes of [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 (the **Act**), and on conviction is liable to imprisonment for a term not exceeding 6 months or a fine not exceeding $12,000 (a person who is not an individual is liable on conviction to a fine not exceeding $15,000).
-
-This order must be approved by a resolution of the House of Representatives before the expiry of the period described in [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act. If this does not happen, the order is revoked on the expiry of that period.
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 26 November 2021.
 
-This order is administered by the Ministry of Health.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/411-covid-19-public-health-response-covid-19-vaccination-certificate-amendment.md) (SL 2021/411)
