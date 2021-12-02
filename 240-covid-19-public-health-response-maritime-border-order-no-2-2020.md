@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/240/en/2021-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/240/en/2021-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2021
+**Version as at:** 2 December 2021
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -496,7 +496,7 @@ The master of any ship intending to arrive in New Zealand must, before the ship 
 
 - (a) no person on board the ship is otherwise required by a COVID-19 order to be isolated or quarantined on their arrival in New Zealand; and
 - (b) no person on board the ship came into contact with any person who was not part of the voyage, unless the contact was approved in advance (with or without conditions) by the Director-General; and
-- (c) the alert level status for the port or place of the ship’s last departure from a port or place in New Zealand, at the time of departure, was alert level 1.
+- (c) the port or place of the ship’s last departure from a port or place in New Zealand, at the time of departure, was at alert level 1, or at Green or Orange under the COVID-19 Protection Framework.
 
 (5) A person who arrives in New Zealand on board a ship may not disembark the ship except in accordance with this order.
 
@@ -514,6 +514,7 @@ The master of any ship intending to arrive in New Zealand must, before the ship 
 - Clause 17(3): amended, at 11.59 pm on 13 November 2021, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/365-covid-19-public-health-response-isolation-and-quarantine-and-maritime-border.md) of the COVID-19 Public Health Response (Isolation and Quarantine and Maritime Border) Amendment Order 2021 (SL 2021/365).
 - Clause 17(4): amended, at 11.59 pm on 13 November 2021, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/365-covid-19-public-health-response-isolation-and-quarantine-and-maritime-border.md) of the COVID-19 Public Health Response (Isolation and Quarantine and Maritime Border) Amendment Order 2021 (SL 2021/365).
 - Clause 17(4A): inserted, at 11.59 pm on 21 June 2021, by [clause 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
+- Clause 17(4A)(c): replaced, at 11.59 pm on 2 December 2021, by [clause 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Order 2021 (SL 2021/386).
 
 </details>
 
@@ -1050,6 +1051,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Protection Framework) Order 2021 (SL 2021/386): Part 5 [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md)
 
 COVID-19 Public Health Response (Isolation and Quarantine and Maritime Border) Amendment Order 2021 (SL 2021/365): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/365-covid-19-public-health-response-isolation-and-quarantine-and-maritime-border.md)
 
