@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2021-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2021
+**Version as at:** 2 December 2021
 
 **Assent:** 5 April 2012
 
@@ -6824,7 +6824,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  | [127](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451327) | Applications for warrants under [sections 124 to 126](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451324) | All (except [subpart 6](#DLM2136860)) |
 |  | [146](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451354) | High Court may declare the nature, extent, and value of any person's interest in property specified in a foreign forfeiture order | All (except [subpart 6](#DLM2136860)) |
 | [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) | [99B](../1991/70-crown-minerals-act-1991.md#DLM5237039) | Enforcement officer authorised by Minister may inspect place or structure (other than dwellinghouse or marae) to determine whether permit, [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535), or regulations made under that Act being complied with. | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
-|  | [99C](../1991/70-crown-minerals-act-1991.md#DLM5237040) | Constable or enforcement officer authorised by Minister may obtain and execute search warrant to enter and search place or vehicle for evidence of offence against [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) or regulations made under that Act. | All (except [sections 118](#DLM2136813) and [119](#DLM2136815) in the case of an enforcement officer) |
+|  | [99C](../1991/70-crown-minerals-act-1991.md#DLM5237040) | Constable or enforcement officer authorised by Minister may obtain and execute search warrant to enter and search place, structure, vehicle, or ship for evidence of offence against [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) or regulations made under that Act. | All (except [sections 118](#DLM2136813) and [119](#DLM2136815) in the case of an enforcement officer) |
 | [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) | [191(1)(f)](../2018/4-customs-and-excise-act-2018.md#DLM7039450) | Customs officer may board and search craft if officer has reasonable cause to suspect craft is involved in offence against [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) or is transporting dutiable, uncustomed, prohibited, or forfeited goods | [Subparts 1](#DLM2136771), [2](#DLM4355336), and [4 to 10](#DLM2136801) (except that [sections 125(4)](#DLM2136824), [131(5)(f)](#DLM2136838), and [133](#DLM2136839) and [subparts 6](#DLM2136860) and [8](#DLM2136883) do not apply to forfeited goods) |
 |  | [210(3)(a)](../2018/4-customs-and-excise-act-2018.md#DLM7039472) | Customs officer or constable may search person if officer or constable has reasonable cause to suspect that certain items are hidden on or about that person | [Subparts 1](#DLM2136771), [2](#DLM4355336), and [4 to 10](#DLM2136801) (except that [sections 125(4)](#DLM2136824), [131(5)(f)](#DLM2136838), and [133](#DLM2136839) and [subparts 6](#DLM2136860) and [8](#DLM2136883) do not apply to forfeited goods) |
 |  | [210(3)(b)](../2018/4-customs-and-excise-act-2018.md#DLM7039472) | Customs officer or constable may search person if officer or constable has reasonable cause to suspect that dangerous items posing threat to safety are on or about that person | [Subparts 1](#DLM2136771), [2](#DLM4355336), and [4 to 10](#DLM2136801) (except that [sections 125(4)](#DLM2136824), [131(5)(f)](#DLM2136838), and [133](#DLM2136839) and [subparts 6](#DLM2136860) and [8](#DLM2136883) do not apply to forfeited goods) |
@@ -7002,6 +7002,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 2 December 2021, by [section 29](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508750) of the Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53).
 - Schedule: amended, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Schedule: amended, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Schedule: amended (with effect on 18 March 2019), on 23 March 2020, by [section 276](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296229) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -7054,6 +7055,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53): [section 29](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508750)
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): Part 2 [subpart 1](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479422)
 
