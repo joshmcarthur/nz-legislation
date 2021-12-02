@@ -10,9 +10,9 @@ gazetted: "2020-08-27"
 
 # COVID-19 Public Health Response (Required Testing) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2021-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2021-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2021
+**Version as at:** 2 December 2021
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -189,13 +189,14 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 #### 6 Application of order
 
-(1) [Part 1A](#LMS573226) applies to the alert level 3 area (as defined in [clause 12A](#LMS573219)).
+(1) [Part 1A](#LMS573226) applies to the affected area (as defined in [clause 12A](#LMS573219)).
 
 (2) The rest of this order applies to the whole of New Zealand.
 
 <details><summary>Amendment history</summary>
 
 - Clause 6: replaced, at 11.59 pm on 17 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/316-covid-19-public-health-response-required-testing-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 4) 2021 (LI 2021/316).
+- Clause 6(1): amended, at 11.59 pm on 2 December 2021, by [clause 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Order 2021 (SL 2021/386).
 
 </details>
 
@@ -390,11 +391,12 @@ For the purposes of facilitating compliance with this order, a relevant PCBU—
 
 <a id="LMS573226"></a>
 
-## Part 1A Testing requirements that apply to affected education services in alert level 3 area
+## Part 1A Testing requirements that apply to affected education services in affected area
 
 <details><summary>Amendment history</summary>
 
 - Part 1A: inserted, at 11.59 pm on 17 October 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/316-covid-19-public-health-response-required-testing-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 4) 2021 (LI 2021/316).
+- Part 1A heading: amended, at 11.59 pm on 2 December 2021, by [clause 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Order 2021 (SL 2021/386).
 
 </details>
 
@@ -404,6 +406,8 @@ For the purposes of facilitating compliance with this order, a relevant PCBU—
 
 In this Part, unless the context otherwise requires,—
 
+**affected area** means the area that is for the time being described in [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) of Schedule 8 of the COVID-19 Public Health Response (Protection Framework) Order 2021
+
 **affected education service** means—
 
 - (a) a licensed early childhood service:
@@ -411,8 +415,6 @@ In this Part, unless the context otherwise requires,—
 - (c) a hostel
 
 **affected person** means a person described in [clause 12B](#LMS573220)
-
-**alert level 3 area** means the area that is for the time being described as such in [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) 2021
 
 **home-based education and care service** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
 
@@ -425,7 +427,9 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Clause 12A: inserted, at 11.59 pm on 17 October 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/316-covid-19-public-health-response-required-testing-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 4) 2021 (LI 2021/316).
+- Clause 12A **affected area**: inserted, at 11.59 pm on 2 December 2021, by [clause 113(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Order 2021 (SL 2021/386).
 - Clause 12A **affected education service** paragraph (a): replaced, at 11.59 pm on 7 November 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
+- Clause 12A **alert level 3 area**: revoked, at 11.59 pm on 2 December 2021, by [clause 113(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Order 2021 (SL 2021/386).
 - Clause 12A **early childhood service**: revoked, at 11.59 pm on 7 November 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
 - Clause 12A **licensed early childhood service**: inserted, at 11.59 pm on 7 November 2021, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
 - Clause 12A **vaccinated**: revoked, on 26 November 2021, by [section 18](../../../act/public/2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603438) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
@@ -436,7 +440,7 @@ In this Part, unless the context otherwise requires,—
 
 #### 12B Application of this Part
 
-This Part applies to the following persons in the alert level 3 area:
+This Part applies to the following persons in the affected area:
 
 - (a) every employee of an affected education service:
 - (b) every person who performs work or provides a service at an affected education service, including a volunteer or an unpaid worker, who may have contact with children or students in the course of performing the work or providing the service:
@@ -445,6 +449,7 @@ This Part applies to the following persons in the alert level 3 area:
 <details><summary>Amendment history</summary>
 
 - Clause 12B: inserted, at 11.59 pm on 17 October 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/316-covid-19-public-health-response-required-testing-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 4) 2021 (LI 2021/316).
+- Clause 12B: amended, at 11.59 pm on 2 December 2021, by [clause 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Order 2021 (SL 2021/386).
 
 </details>
 
@@ -748,6 +753,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Protection Framework) Order 2021 (SL 2021/386): Part 5 [subpart 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md)
 
 COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51): [section 18](../../../act/public/2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603438)
 
