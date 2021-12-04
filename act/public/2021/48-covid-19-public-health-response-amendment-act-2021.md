@@ -9,11 +9,19 @@ assent: "2021-11-19"
 
 # COVID-19 Public Health Response Amendment Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/48/en/2021-11-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/48/en/2021-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 December 2021
 
 **Assent:** 19 November 2021
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Health.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -49,6 +57,12 @@ This Act is the COVID-19 Public Health Response Amendment Act 2021.
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Section 2(1): sections 5(3), 7, 13, and 22 (to the extent specified) brought into force, on 4 December 2021, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/392-covid-19-public-health-response-amendment-act-2021-commencement-order-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 Commencement Order 2021 (SL 2021/392).
+
+</details>
+
 <a id="LMS552381"></a>
 
 ## Part 1 Amendments to principal Act
@@ -71,7 +85,7 @@ OIC SL 2021/392 2021-12-04
 
 Section 5(3), parts of sections 7, 13, and 22 (see s 2(1)(a), (b), (c) and (e)).
 
-OIC
+OIC SL 2022/18 2022-02-17
 
 [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md)
 
@@ -200,7 +214,7 @@ Replace [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 > |  |  |  |
 > | --- | --- | --- |
 > | **Legislation Act 2019 requirements for secondary legislation referred to in subsection (6)(a)** |  |  |
-> | **Publication** | The maker must publish it in accordance with the Legislation (Publication) Regulations 2021, unless it is published by PCO | LA19 [ss 69](../2019/58-legislation-act-2019.md#DLM7298353), [73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+> | **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228), unless it is published by PCO | LA19 [ss 69](../2019/58-legislation-act-2019.md#DLM7298353), [73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
 > | **Presentation** | The Minister must present it to the House of Representatives, unless it is excluded by [section 114(2)](../2019/58-legislation-act-2019.md#DLM7298429) of the Legislation Act 2019 | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
 > | **Disallowance** | It may be disallowed by the House of Representatives, unless it is excluded by [section 115](../2019/58-legislation-act-2019.md#DLM7298431) of the Legislation Act 2019 | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 > | *This note is not part of the Act.* |  |  |
@@ -909,20 +923,22 @@ In [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/seconda
 
 In [clause 9(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md), replace “Ministry of Business, Innovation, and Employment” with “responsible agency”.
 
-**Legislative history**
+**Notes**
 
-2021-09-21 Introduction (Bill 68–1)
+### 1 General
 
-2021-09-29 First reading and referral to Health Committee
+This is a consolidation of the COVID-19 Public Health Response Amendment Act 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2021-11-11 Reported from Health Committee (Bill 68–2)
+### 2 Legal status
 
-2021-11-16 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2021-11-17 Committee of the whole House
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2021-11-18 Third reading
+### 3 Editorial and format changes
 
-2021-11-19 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry of Health.
+### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response Amendment Act 2021 Commencement Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/392-covid-19-public-health-response-amendment-act-2021-commencement-order-2021.md) (SL 2021/392)
