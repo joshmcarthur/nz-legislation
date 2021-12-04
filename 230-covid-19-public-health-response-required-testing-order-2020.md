@@ -10,9 +10,9 @@ gazetted: "2020-08-27"
 
 # COVID-19 Public Health Response (Required Testing) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2021-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2021-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 December 2021
+**Version as at:** 4 December 2021
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -610,12 +610,31 @@ If an affected person chooses to undergo recurring saliva testing for COVID-19 a
 
 #### 15 Infringement offences
 
-A breach of [clause 7](#LMS400344), [10](#LMS400347), [11](#LMS400348), [12C](#LMS573222), [12D](#LMS573224), [13](#LMS533783), or [14](#LMS533784) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
+(1) A breach of [clause 7](#LMS400344), [10](#LMS400347), [11](#LMS400348), [12C](#LMS573222), [12D](#LMS573224), [13](#LMS533783), or [14](#LMS533784) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
+
+(2) An infringement offence against—
+
+- (a) [clause 7](#LMS400344), [10](#LMS400347), [12C](#LMS573222), [12D](#LMS573224), or [13](#LMS533783) is a high risk offence:
+- (b) [clause 11](#LMS400348) is a medium risk offence:
+- (c) [clause 14](#LMS533784) is a low risk offence.
+
+(3) The penalties for the offences are set out in [regulation 5(2) and (3)](../2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021 for these classes of offence.
+
+(4) In this clause,—
+
+**high risk offence** means the high risk class of infringement offence prescribed by [regulation 5(1)](../2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021
+
+**low risk offence** means the low risk class of infringement offence prescribed by [regulation 5(1)](../2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021
+
+**medium risk offence** means the medium risk class of infringement offence prescribed by [regulation 5(1)](../2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021.
 
 <details><summary>Amendment history</summary>
 
 - Clause 15: inserted, at 11.59 pm on 11 August 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
-- Clause 15: amended, at 11.59 pm on 17 October 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/316-covid-19-public-health-response-required-testing-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 4) 2021 (LI 2021/316).
+- Clause 15(1): amended, at 11.59 pm on 17 October 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/316-covid-19-public-health-response-required-testing-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 4) 2021 (LI 2021/316).
+- Clause 15(2): inserted, on 4 December 2021, by [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md) of the COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387).
+- Clause 15(3): inserted, on 4 December 2021, by [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md) of the COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387).
+- Clause 15(4): inserted, on 4 December 2021, by [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md) of the COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387).
 
 </details>
 
@@ -753,6 +772,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387): [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md)
 
 COVID-19 Public Health Response (Protection Framework) Order 2021 (SL 2021/386): Part 5 [subpart 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md)
 
