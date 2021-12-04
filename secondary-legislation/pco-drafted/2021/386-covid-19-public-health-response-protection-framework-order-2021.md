@@ -10,7 +10,15 @@ gazetted: "2021-11-30"
 
 # COVID-19 Public Health Response (Protection Framework) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/2021-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/2021-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 December 2021
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Health.
 
 This order is made by the Minister for COVID-19 Response under [sections 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) and [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -74,7 +82,7 @@ LI 2021/263 [cl 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 5 Interpretation
 
-In this order, unless the context otherwise requires,—
+(1) In this order, unless the context otherwise requires,—
 
 **1-metre physical distancing rule** means the rule in [clause 7](#LMS603682)
 
@@ -134,7 +142,7 @@ In this order, unless the context otherwise requires,—
 
 **category 2 permitted movement** has the meaning given by [clause 88(2)](#LMS591836)
 
-**certified playgroup** means a playgroup for which a current certificate is held under the Education (Playgroups) Regulations 2008
+**certified playgroup** means a playgroup for which a current certificate is held under the [Education (Playgroups) Regulations 2008](../2008/205-education-playgroups-regulations-2008.md#DLM1396400)
 
 **class 4 venue** has the same meaning as in [section 4(1)](../../../act/public/2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003
 
@@ -242,6 +250,8 @@ Examples of close-proximity businesses and services are massage services and hai
 - (b) treatment or social rehabilitation provided under the [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); and
 - (c) disability support services within the meaning of [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
+**high risk infringement offence** means the high risk class of infringement offence prescribed by [regulation 5(1)](393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021
+
 **high-risk person** means a person who—
 
 - (a) has been diagnosed as having COVID-19; or
@@ -271,9 +281,13 @@ Examples of close-proximity businesses and services are massage services and hai
 
 **limited purpose gathering** has the meaning given by [clause 49](#LMS586971)
 
+**low risk infringement offence** means the low risk class of infringement offence prescribed by [regulation 5(1)](393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021
+
 **managers of a private school** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
 
 **Maritime Border Order** means the [COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md)
+
+**medium risk infringement offence** means the medium risk class of infringement offence prescribed by [regulation 5(1)](393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021
 
 **non-CVC rules** has the meaning given by [clause 25](#LMS600748)
 
@@ -412,7 +426,18 @@ Examples of close-proximity businesses and services are massage services and hai
 - (a) means premises where work is being carried out, or is customarily carried out, for a business or service; and
 - (b) includes premises where a worker goes, or is likely to be, while at work.
 
+(2) *See* [regulation 5(2) and (3)](393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021 for the penalties for the classes of infringement offences.
+
 LI 2021/263 [cls 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(1) **high risk infringement offence**: inserted, on 4 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+- Clause 5(1) **low risk infringement offence**: inserted, on 4 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+- Clause 5(1) **medium risk infringement offence**: inserted, on 4 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+- Clause 5(2): inserted, on 4 December 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS595019"></a>
 
@@ -654,9 +679,15 @@ LI 2021/263 [cl 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) In addition, subclause (1)(b) and (d) does not apply to a copy of a QR code that is displayed on a menu or at a table in a workplace.
 
-(4) A breach of any of subclause (1)(a) to (d) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(4) A breach of any of subclause (1)(a) to (d) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 LI 2021/263 [cl 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 19(4): amended, on 4 December 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS592071"></a>
 
@@ -676,9 +707,15 @@ LI 2021/263 [cl 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) In addition, subclause (1)(b) and (d) does not apply in relation to a vehicle that has 5 or fewer seats (including the driver’s seat).
 
-(4) A breach of any of subclause (1)(a) to (d) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(4) A breach of any of subclause (1)(a) to (d) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 LI 2021/263 [cl 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 20(4): amended, on 4 December 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS571997"></a>
 
@@ -700,9 +737,15 @@ LI 2021/263 [cl 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) a supermarket; or
 - (c) a petrol station (including any business operating out of the petrol station).
 
-(4) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(4) A breach of subclause (1) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 LI 2021/263 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 21(4): amended, on 4 December 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS594071"></a>
 
@@ -739,7 +782,13 @@ LI 2021/263 [cls 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (a) an entertainer performing at those premises; and
 - (b) complying with the 2-metre physical distancing rule.
 
-(3) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(3) A breach of subclause (1) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 23(3): amended, on 4 December 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS594292"></a>
 
@@ -786,7 +835,13 @@ LI 2021/263 [cls 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (a) indicating whether the premises are operating under CVC or non-CVC rules; and
 - (b) if operating under CVC rules, indicating that a person may enter the premises only if the person is CVC compliant.
 
-(2) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(2) A breach of subclause (1) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 26(2): amended, on 4 December 2021, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS582376"></a>
 
@@ -803,7 +858,13 @@ LI 2021/263 [cls 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (b) are subject to [clause 31(2)(a) and (b), and (3)](#LMS579542); and
 - (c) do not apply to designated premises.
 
-(3) A breach of subclause (1)(a) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(3) A breach of subclause (1)(a) is a high risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 27(3): amended, on 4 December 2021, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 ### CVC requirements relating to individuals
 
@@ -832,7 +893,13 @@ LI 2021/263 [cls 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (b) does not apply to a person to whom [clause 31(2)(a) and (b) or (3)](#LMS579542) applies; and
 - (c) does not apply to designated premises.
 
-(4) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(4) A breach of subclause (1) is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 29(4): amended, on 4 December 2021, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS599644"></a>
 
@@ -928,7 +995,13 @@ LI 2021/263 [cl 22(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 (1) A person must comply with the 1-metre physical distancing rule in the premises or circumstances specified in an active COVID-19 response schedule for the purposes of this clause.
 
-(2) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(2) A breach of subclause (1) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 35(2): amended, on 4 December 2021, by [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS603702"></a>
 
@@ -936,7 +1009,13 @@ LI 2021/263 [cl 22(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 (1) A person must comply with the 2-metre physical distancing rule in the premises or circumstances specified in an active COVID-19 response schedule for the purposes of this clause.
 
-(2) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(2) A breach of subclause (1) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 36(2): amended, on 4 December 2021, by [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS570786"></a>
 
@@ -947,9 +1026,15 @@ LI 2021/263 [cl 22(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 - (a) remain at least 1 metre away from any other worker at the workplace; and
 - (b) remain at least 2 metres away from any other person.
 
-(2) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(2) A breach of subclause (1) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 LI 2021/263 [cls 15(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [22(3)(a), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [34(3)(a), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 37(2): amended, on 4 December 2021, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS574501"></a>
 
@@ -1047,7 +1132,13 @@ LI 2021/263 [cls 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (5) A worker at the gathering must comply with the face covering rule.
 
-(6) A breach of subclause (2) or (5) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(6) A breach of subclause (2) is a low risk infringement offence, and a breach of subclause (5) is a medium risk infringement offence, for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 43(6): replaced, on 4 December 2021, by [clause 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS602522"></a>
 
@@ -1075,9 +1166,15 @@ LI 2021/263 [cls 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (7) A worker at the gathering must comply with the face covering rule.
 
-(8) A breach of subclause (2), (5), or (7) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(8) A breach of subclause (2) is a low risk infringement offence, and a breach of subclause (5) or (7) is a medium risk infringement offence, for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 (9) In this clause, **fixed number** means the number of people specified in an active COVID-19 response schedule for the purposes of subclause (4)(a).
+
+<details><summary>Amendment history</summary>
+
+- Clause 44(8): replaced, on 4 December 2021, by [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS587003"></a>
 
@@ -1102,7 +1199,13 @@ LI 2021/263 [cls 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (7) A worker at the gathering must comply with the face covering rule.
 
-(8) A breach of subclause (2), (5), or (7) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(8) A breach of subclause (2) is a low risk infringement offence, and a breach of subclause (5) or (7) is a medium risk infringement offence, for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 45(8): replaced, on 4 December 2021, by [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS594139"></a>
 
@@ -1132,13 +1235,19 @@ LI 2021/263 [cls 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (7) A worker at the gathering must comply with the face covering rule.
 
-(8) A breach of subclause (2), (5), or (7) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(8) A breach of subclause (2) is a low risk infringement offence, and a breach of subclause (5) or (7) is a medium risk infringement offence, for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 (9) In this clause,—
 
 **fixed number** means the number specified in an active COVID-19 response schedule for the purposes of subclause (4)(a) or (b)
 
 **specified physical distancing rule** means the physical distancing rule specified in an active COVID-19 response schedule for the purposes of subclause (4)(a).
+
+<details><summary>Amendment history</summary>
+
+- Clause 46(8): replaced, on 4 December 2021, by [clause 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 ### Other types of permitted gatherings
 
@@ -1166,13 +1275,19 @@ LI 2021/263 [cls 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (5) A worker at the gathering must comply with the face covering rule.
 
-(6) A breach of subclause (3) or (5) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(6) A breach of subclause (3) is a high risk infringement offence, and a breach of subclause (5) is a medium risk infringement offence, for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 (7) In this clause,—
 
 **fixed number** means the number specified in an active COVID-19 response schedule for the purposes of subclause (2)(a) or (b)
 
 **specified physical distancing rule** means the physical distancing rule specified in an active COVID-19 response schedule for the purposes of subclause (2)(a).
+
+<details><summary>Amendment history</summary>
+
+- Clause 47(6): replaced, on 4 December 2021, by [clause 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS587011"></a>
 
@@ -1196,9 +1311,15 @@ LI 2021/263 [cls 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (5) A worker at the gathering must comply with the face covering rule.
 
-(6) A breach of subclause (3) or (5) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(6) A breach of subclause (3) is a high risk infringement offence, and a breach of subclause (5) is a medium risk infringement offence, for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 (7) In this clause, **fixed number** means the number of people specified in an active COVID-19 response schedule for the purposes of subclause (2)(a) or (c).
+
+<details><summary>Amendment history</summary>
+
+- Clause 48(6): replaced, on 4 December 2021, by [clause 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS586971"></a>
 
@@ -1229,7 +1350,7 @@ LI 2021/263 [cls 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (5) The requirement in subclause (2)(a) does not apply to a gathering organised by a venue business (*see* instead [clause 22](#LMS594071)).
 
-(6) A breach of subclause (4) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(6) A breach of subclause (4) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 (7) In this clause,—
 
@@ -1238,6 +1359,12 @@ LI 2021/263 [cls 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 **specified number of workers** means the number specified in an active COVID-19 response schedule for the purposes of subclause (3)(d).
 
 LI 2021/263 [cls 31(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 49(6): amended, on 4 December 2021, by [clause 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS566763"></a>
 
@@ -1259,11 +1386,17 @@ LI 2021/263 [cls 31(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 (4) A worker at the gathering must comply with the face covering rule.
 
-(5) A breach of subclause (4) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(5) A breach of subclause (4) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 (6) In this clause, **fixed number** means the number specified in an active COVID-19 response schedule for the purposes of subclause (2)(b).
 
 LI 2021/263 [cls 31(3)(ca)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [32A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 50(5): amended, on 4 December 2021, by [clause 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS601594"></a>
 
@@ -1298,7 +1431,13 @@ LI 2021/263 [cls 31(3)(ca)](https://github.com/joshmcarthur/nz-legislation/blob/
 - (a) scans the QR code for the event; or
 - (b) provides a contact record in accordance with the organiser’s alternative contact record systems and processes.
 
-(6) A breach of subclause (2) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(6) A breach of subclause (2) is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 52(6): amended, on 4 December 2021, by [clause 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS602299"></a>
 
@@ -1324,13 +1463,19 @@ LI 2021/263 [cls 31(3)(ca)](https://github.com/joshmcarthur/nz-legislation/blob/
 - (a) scans the QR code for the event; or
 - (b) provides a contact record in accordance with the organiser’s alternative contact record systems and processes.
 
-(8) A breach of subclause (2) or (5) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(8) A breach of subclause (2) is a low risk infringement offence, and a breach of subclause (5) is a medium risk infringement offence, for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 (9) In this clause,—
 
 **fixed number** means the number specified in an active COVID-19 response schedule for the purposes of subclause (4)(a)
 
 **specified physical distancing rule** means the physical distancing rule specified in an active COVID-19 response schedule for the purposes of subclause (4)(b).
+
+<details><summary>Amendment history</summary>
+
+- Clause 53(8): replaced, on 4 December 2021, by [clause 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS601605"></a>
 
@@ -1352,13 +1497,19 @@ LI 2021/263 [cls 31(3)(ca)](https://github.com/joshmcarthur/nz-legislation/blob/
 - (a) scans the QR code for the workplace; or
 - (b) provides a contact record in accordance with the organiser’s alternative contact record systems and processes.
 
-(6) A breach of subclause (3) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(6) A breach of subclause (3) is a high risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 (7) In this clause,—
 
 **fixed number** means the number specified in an active COVID-19 response schedule for the purposes of subclause (2)(a)
 
 **specified physical distancing rule** means the physical distancing rule specified in an active COVID-19 response schedule for the purposes of subclause (2)(b).
+
+<details><summary>Amendment history</summary>
+
+- Clause 54(6): amended, on 4 December 2021, by [clause 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS596267"></a>
 
@@ -1465,11 +1616,17 @@ LI 2021/263 [cl 30(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/gu
   - (iv) enable workers to work, or to continue to work, remotely from their homes or places of residence:
 - (b) preparing the premises for reopening (and to meet public health guidance).
 
-(3) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(3) A breach of subclause (1) is a high risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 (4) To avoid doubt, this clause does not apply to any premises referred to in [section 12(2)(c) or (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 LI 2021/263 [cl 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 63(3): amended, on 4 December 2021, by [clause 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS591822"></a>
 
@@ -1488,11 +1645,17 @@ LI 2021/263 [cl 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (3) To avoid doubt, this clause does not apply to any premises referred to in [section 12(2)(c) or (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
-(4) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(4) A breach of subclause (1) is a high risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 (5) In this clause, **permitted business or service** means a business or service of a kind that is permitted by an active COVID-19 response schedule to open (through the specification of [clause 65](#LMS591823), [66](#LMS591824), or [67](#LMS594361)).
 
 LI 2021/263 [cls 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [30(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [42(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 64(4): amended, on 4 December 2021, by [clause 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS591823"></a>
 
@@ -1568,9 +1731,15 @@ LI 2021/237 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - (a) there is at least a 1-metre separation between customers and clients seated at adjacent tables; and
 - (b) the requirements of subclauses (1) and (4) are met.
 
-(6) A breach of subclause (1) or (4) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(6) A breach of subclause (1) or (4) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 LI 2021/263 [cl 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) item 20
+
+<details><summary>Amendment history</summary>
+
+- Clause 69(6): amended, on 4 December 2021, by [clause 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS568282"></a>
 
@@ -1588,9 +1757,15 @@ LI 2021/237 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 (1) A worker delivering goods to premises must comply with the face covering rule for any part of the delivery during which they are on the property of the premises.
 
-(2) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(2) A breach of subclause (1) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 LI 2021/263 [cls 23(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [39(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 71(2): amended, on 4 December 2021, by [clause 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS567508"></a>
 
@@ -1605,9 +1780,15 @@ LI 2021/263 [cls 23(7)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 - (a) air transport:
 - (b) any public transport service that supplies all passengers with a confirmation of their guaranteed seat on booking (including Cook Strait ferries and inter-regional buses).
 
-(4) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(4) A breach of subclause (1) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 LI 2021/263 [cl 22(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) item 19
+
+<details><summary>Amendment history</summary>
+
+- Clause 72(4): amended, on 4 December 2021, by [clause 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS594166"></a>
 
@@ -1641,7 +1822,13 @@ LI 2021/263 [cl 22(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/
   - (ii) an area that is described in an active COVID-19 response schedule for the purposes of this subparagraph (**location B**); or
 - (b) to and from location A, if the vehicle passes through location B.
 
-(7) A breach of subclause (4)(a) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(7) A breach of subclause (4)(a) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 73(7): amended, on 4 December 2021, by [clause 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 ### Education
 
@@ -1656,7 +1843,7 @@ LI 2021/263 [cl 22(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/
 - (c) a visitor; or
 - (d) a person specified in an active COVID-19 response schedule for the purposes of this paragraph.
 
-(2) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(2) A breach of subclause (1) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 (3) In this clause, **visitor**—
 
@@ -1664,6 +1851,12 @@ LI 2021/263 [cl 22(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/
 - (b) includes a person participating in inter-school activities, or attending activities at (or connected with) the education entity.
 
 LI 2021/263 [cls 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [22A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [23(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 74(2): amended, on 4 December 2021, by [clause 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS603848"></a>
 
@@ -1731,7 +1924,13 @@ A tertiary education provider must have systems and processes in place to ensure
 
 (2) The business or service may open only if its premises are indoors and have a fixed location.
 
-(3) A breach of subclause (2) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(3) A breach of subclause (2) is a high risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 80(3): amended, on 4 December 2021, by [clause 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 ### Gyms, sports, and other exercise
 
@@ -1749,9 +1948,15 @@ A tertiary education provider must have systems and processes in place to ensure
 
 (2) The person in control of the outdoor sports facility must close all indoor parts of the facility to customers and clients.
 
-(3) A breach of subclause (2) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(3) A breach of subclause (2) is a high risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 LI 2021/263 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 81(3): amended, on 4 December 2021, by [clause 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 ### Venue businesses
 
@@ -1831,11 +2036,17 @@ LI 2021/237 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - (a) remain at their current home or place of residence; and
 - (b) if their home or place of residence is mobile, keep that home or place of residence in the same general location.
 
-(2) In this clause, **permitted movement** means movement of a kind that is permitted by an active COVID-19 response schedule to be made (through the specification of clause [87](#LMS591835) or [88](#LMS591836)).
+(2) In this clause, **permitted movement** means movement of a kind that is permitted by an active COVID-19 response schedule to be made (through the specification of [clause 87](#LMS591835) or [88](#LMS591836)).
 
-(3) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(3) A breach of subclause (1) is a high risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 LI 2021/263 [cl 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 86(3): amended, on 4 December 2021, by [clause 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS591835"></a>
 
@@ -1976,7 +2187,7 @@ LI 2021/263 [cl 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 - (27) to assist a fellow resident to carry out movement permitted under this clause or [clause 88](#LMS591836) (as applicable) or to accompany a fellow resident carrying out such movement, but only to the extent permitted for that fellow resident under this clause or [clause 88](#LMS591836) (as applicable).
 
-(3) In this clause, **applicable physical distancing rule** means a physical distancing rule that a person must comply with as required by an active COVID-19 response schedule (through the specification of clause [34](#LMS602961), [35](#LMS571475), [36](#LMS603702), or [37](#LMS570786) or any other COVID-19 provision).
+(3) In this clause, **applicable physical distancing rule** means a physical distancing rule that a person must comply with as required by an active COVID-19 response schedule (through the specification of [clause 34](#LMS602961), [35](#LMS571475), [36](#LMS603702), or [37](#LMS570786) or any other COVID-19 provision).
 
 LI 2021/237 [cl 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md); LI 2021/263 [cl 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
 
@@ -2067,11 +2278,17 @@ LI 2021/263 [cl 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
   - (i) the person’s property is divided by the boundary; and
   - (ii) the person is accessing a part of that property.
 
-(3) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(3) A breach of subclause (1) is a high risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 (4) In this clause, **permitted travel** means travel of a kind that is permitted by an active COVID-19 response schedule (through the specification of [clause 91](#LMS579284), [92](#LMS599286), or [93](#LMS599290)).
 
 LI 2021/263 [cl 17(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 89(3): amended, on 4 December 2021, by [clause 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS604361"></a>
 
@@ -2086,9 +2303,15 @@ LI 2021/263 [cl 17(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/
   - (i) the person’s property is divided by the boundary; and
   - (ii) the person is accessing a part of that property.
 
-(3) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(3) A breach of subclause (1) is a high risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 (4) In this clause, **permitted travel** means travel of a kind that is permitted by an active COVID-19 response schedule (through the specification of [clause 91](#LMS579284), [92](#LMS599286), [93](#LMS599290), or [94](#LMS604116)).
+
+<details><summary>Amendment history</summary>
+
+- Clause 90(3): amended, on 4 December 2021, by [clause 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 ### Cross-boundary travel: CVC or alternative
 
@@ -2190,7 +2413,7 @@ LI 2021/263 [cl 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) a person under the age of 12 years; or
 - (b) a person who has travelled into the other area under item 11 or 12 of [Schedule 3](#LMS568229) and is then travelling out of the area to return to their home or place of residence.
 
-(4) A breach of subclause (2) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(4) A breach of subclause (2) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 (5) In this clause, [clause 97](#LMS599292), and [clause 98](#LMS566747),—
 
@@ -2207,6 +2430,12 @@ LI 2021/263 [cl 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) in the *Gazette*.
 
 LI 2021/263 [cl 19C(1), (2), (3), (5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 96(4): amended, on 4 December 2021, by [clause 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS599292"></a>
 
@@ -2229,9 +2458,15 @@ LI 2021/263 [cl 19C(1), (2), (3), (5), (6)](https://github.com/joshmcarthur/nz-l
 - (a) a person under the age of 12 years; or
 - (b) a person who has travelled into the other area under item 11 or 12 of [Schedule 3](#LMS568229) and is then travelling out of the area to return to their home or place of residence.
 
-(4) A breach of subclause (2) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(4) A breach of subclause (2) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 LI 2021/263 [cl 19C(1), (2), (3), (4), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 97(4): amended, on 4 December 2021, by [clause 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS566747"></a>
 
@@ -2251,9 +2486,15 @@ LI 2021/263 [cl 19C(1), (2), (3), (4), (6)](https://github.com/joshmcarthur/nz-l
 
 (3) However, this clause does not apply to a person under the age of 12 years.
 
-(4) A breach of subclause (2) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(4) A breach of subclause (2) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 LI 2021/263 [cl 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 98(4): amended, on 4 December 2021, by [clause 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 ### Cross-boundary travel: Other requirements
 
@@ -2582,7 +2823,7 @@ LI 2021/263 Schedule 1 [cl 3](https://github.com/joshmcarthur/nz-legislation/blo
 (1) Until the close of 31 December 2021, the following provisions of the former order continue to apply in relation to all registered schools in Auckland:
 
 - (a) [clause 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) (to the extent it relates to [clause 22A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)) and clause 22A; and
-- (b) [clauses 23(1), (5A), (5B), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), and (10), and [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md):
+- (b) [clauses 23(1), (5A), (5B), (9), and (10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), and [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md):
 - (c) [clause 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) and item 16 of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md).
 
 (2) Despite [clause 107](#LMS574550) of this order, the provisions listed in subclause (1) apply—
@@ -2602,7 +2843,7 @@ LI 2021/263 Schedule 1 [cl 3](https://github.com/joshmcarthur/nz-legislation/blo
 
 (5) In this clause,—
 
-**Auckland** means the area described in Part 1 of Schedule 3 of the former order
+**Auckland** means the area described in Part 1 of [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) of the former order
 
 **former order** means the [COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md).
 
@@ -2941,6 +3182,7 @@ The area is the whole of New Zealand, except the area described in Part 1 of [Sc
 | [cl 29](#LMS582372) | Person must produce CVC when requested at regulated premises that are CVC-only |  |
 | [cl 30](#LMS599644) | Person must produce valid CVC |  |
 |  | *Access must not be denied on vaccination grounds* |  |
+| [cl 31](#LMS579542) | Person must not be denied access to certain premises on vaccination grounds |  |
 | [cl 32](#LMS582363) | Person must not be denied access to goods or services from certain premises on vaccination grounds |  |
 | [cl 33](#LMS591898) | Business or service in control of premises must allow people access to designated premises |  |
 |  | *Physical distancing and capacity limits* |  |
@@ -2955,6 +3197,12 @@ The area is the whole of New Zealand, except the area described in Part 1 of [Sc
 |  | *Other requirements* |  |
 | [cl 71](#LMS574495) | Worker delivering goods must wear face covering |  |
 | [cl 83](#LMS566864) | In-home services must have systems and processes to keep contact records of workers |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 Part 2: amended, on 4 December 2021, by [clause 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
 
 <a id="LMS603764"></a>
 
@@ -3176,7 +3424,7 @@ In this schedule, a clause reference in a table is a reference to a clause in [P
 
 #### 4 Relationship with other COVID-19 response schedules
 
-(1) If there is an inconsistency between this schedule and Schedule [5](#LMS566881) or [6](#LMS570864), this schedule prevails.
+(1) If there is an inconsistency between this schedule and [Schedule 5](#LMS566881) or [6](#LMS570864), this schedule prevails.
 
 (2) If there is an inconsistency between this schedule and any other COVID-19 response schedule, the other schedule prevails.
 
@@ -3272,154 +3520,32 @@ In this schedule, a clause reference in a table is a reference to a clause in [P
 
 #### 5 Relationship with other COVID-19 response schedules
 
-If there is an inconsistency between this schedule and Schedule [5](#LMS566881), [6](#LMS570864), or [7](#LMS602390), this schedule prevails.
+If there is an inconsistency between this schedule and [Schedule 5](#LMS566881), [6](#LMS570864), or [7](#LMS602390), this schedule prevails.
 
 Dated at Wellington this 30th day of November 2021.
 
 Hon Chris Hipkins,<br>Minister for COVID-19 Response.
 
-<a id="LMS563529"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order is the COVID-19 Public Health Response (Protection Framework) Order 2021. It comes into force at 11.59 pm on 2 December 2021.
-
-#### Overview
-
-This order—
-
-- establishes the COVID-19 Protection Framework for New Zealand; and
-- replaces the current COVID-19 Alert Level system.
-
-The Protection Framework represents the next phase in the Government’s response to managing COVID-19 in the community. It uses a 3-level approach, commonly known as the traffic light system. The 3 levels are Green, Orange, and Red, with restrictions increasing as an area moves from Green up to Red.
-
-#### How to read this order
-
-**Structure of this order**
-
-###
-
-This order redesigns the approach of the previous orders used to give effect to the Government’s domestic response to COVID-19.
-
-The key change is that a wider range of public health measures (**COVID-19 provisions**) have been included in this order from the outset, including those that were used under the Alert Level system. However, unlike provisions in previous orders, the COVID-19 provisions in this order will only have legal effect if they are made active by being specified in a relevant schedule (a **COVID-19 response schedule**) (*see [clause 17](#LMS566705)*).
-
-**COVID-19 provisions**
-
-The COVID-19 provisions are set out in *[Part 2](#LMS566872)* of this order. They relate both to public health measures that have previously been used (such as face covering requirements) and those that are new to the Protection Framework (such as COVID-19 vaccination certificate (**CVC**) requirements) (*see* “**Types of COVID-19 provisions**” below for more detail).
-
-Many of the COVID-19 provisions are currently not specified in a COVID-19 response schedule and will have no legal effect on the commencement of this order. However, they are included in *[Part 2](#LMS566872)* because they have previously formed part of the legislative response to domestic outbreaks of COVID-19. Those provisions are retained in the Protection Framework in case they are required again.
-
-**COVID-19 response schedules**
-
-The current COVID-19 response schedules are as follows:
-
-- *[Schedule 5](#LMS566881)*, which sets out the COVID-19 provisions that apply at Green:
-- *[Schedule 6](#LMS570864)*, which sets out the COVID-19 provisions that apply at Orange:
-- *[Schedule 7](#LMS602390)*, which sets out the COVID-19 provisions that apply at Red:
-- *[Schedule 8](#LMS566889)*, which establishes the cross-boundary rules that currently apply.
-
-New COVID-19 response schedules may be added over time, as needed, to provide a tailored response to a particular situation. For example, a localised lockdown schedule may be required if there is a rapid growth in cases in an area.
-
-Each COVID-19 response schedule is structured in the same way, as follows:
-
-- *Part 1* describes the area (if any) to which that schedule applies:
-- *Part 2* lists the COVID-19 provisions that apply to that area:
-- where relevant, *Part 3* specifies the COVID-19 provisions that apply as a result of a business or service choosing to operate with or without COVID-19 vaccination certificates (the **CVC rules** and **non-CVC rules**).
-
-In some cases, a schedule may specify modifications to a particular COVID-19 provision. Those modifications apply only to the area described in *Part 1* of that schedule.
-
-To help readers interpret the COVID-19 response schedules, *[Schedule 4](#LMS605288)* contains maps showing the boundaries of each region and each territorial authority district in New Zealand.
-
-#### Types of COVID-19 provisions
-
-**What’s the same?**
-
-Many of the COVID-19 provisions are substantially the same as the equivalent requirements under the Alert Level system. These include requirements relating to the following:
-
-- QR codes and contact records (*see [subpart 1](#LMS571993) of Part 2*):
-- face coverings (*see [subpart 2](#LMS570503) of Part 2*):
-- physical distancing (*see [subpart 4](#LMS570504) of Part 2*):
-- limited purpose gatherings (previously, “controlled gatherings”) and limited outdoor gatherings (*see [subpart 5](#LMS567638) of Part 2*):
-- restrictions on access to certain businesses or services (*see [subpart 7](#LMS596267) of Part 2*):
-- restrictions on when certain businesses or services may open (*see [subpart 8](#LMS596269) of Part 2*):
-- restrictions on how certain businesses or services may operate (*see [subpart 9](#LMS570537) of Part 2*):
-- restrictions on movement, including stay-at-home orders and cross-boundary travel rules (*see [subpart 10](#LMS566708) of Part 2*).
-
-In addition,—
-
-- the cross-boundary travel rules for Auckland are, at this stage, essentially the same as those that were in force under the Alert Level system (*see* *[Schedule 8](#LMS566889)*); and
-- in relation to registered schools,—
-  - schools in what was the Auckland part of the alert level 3 area will continue to operate under the previous alert level 3 requirements until the end of 2021 (*see* *[Schedule 1](#LMS566976)*); and
-  - schools in the rest of New Zealand will continue to operate under the previous alert level 2 requirements until the end of 2021 (*see* *[Schedule 1](#LMS566976)*).
-
-The public health measures that apply to other education entities, including licensed early childhood services and tertiary education providers, are as specified in the relevant COVID-19 response schedule.
-
-**What’s new?**
-
-The Protection Framework contains new requirements relating to the following:
-
-- COVID-19 vaccination certificates, or CVCs (*see [subpart 3](#LMS570513) of Part 2*):
-- capacity limits (*see [subpart 4](#LMS570504) of Part 2*):
-- gatherings and events (*see [subparts 5](#LMS567638) and [6](#LMS601594) of Part 2*).
-
-#### CVC requirements
-
-**Overview**
-
-The Protection Framework establishes new requirements that relate to the use of CVCs to regulate access to businesses or services (including events that they organise) and to gatherings.
-
-Certain businesses or services (**regulated businesses or services**) must choose between operating either with or without CVCs. These businesses or services are regulated because their operations present a higher risk of COVID-19 transmission. If they choose to operate without CVCs, restrictions will apply. In some cases, they may have to close their premises to customers and clients.
-
-By contrast, businesses or services that operate from certain premises (**designated premises**) are prohibited from operating with CVC restrictions. These include supermarkets, health services, and most public transport services (*see [clause 10](#LMS607377)*). Such businesses or services must not deny a person entry to the premises or access to services on vaccination grounds (*see clauses [31](#LMS579542) and [32](#LMS582363)*).
-
-**Regulated businesses or services**
-
-*[Clauses 25](#LMS600748) to [27](#LMS582376)* set out the rules relating to regulated businesses or services. In summary,—
-
-- a business or service is a regulated business or service if it is specified as such by [clause 25](#LMS600748) (*see* the item relating to [clause 25](#LMS600748) in the relevant COVID-19 response schedule):
-- a regulated business or service must choose to operate under either CVC rules or non-CVC rules (*see [clause 25](#LMS600748)*), and must communicate that choice at the main entrance of the premises (*see [clause 26](#LMS595885)*):
-- if a regulated business or service chooses to operate under CVC rules, it must—
-  - have systems and processes in place to check that each person at the premises is carrying a CVC (*see [clause 27(1)(a)](#LMS582376)*); and
-  - have systems and processes in place to verify, so far as is reasonably practicable, in relation to a reasonable number of people, that those CVCs are valid and have been issued to the person in question (*see [clause 27(1)(b)](#LMS582376)*); and
-  - comply with any other requirements specified as part of the CVC rules for that type of business or service (*see* Part 3 of the relevant COVID-19 response schedule):
-- if a regulated business or service chooses to operate under non-CVC rules, the restrictions specified as part of the non-CVC rules for that type of business or service apply (*see* Part 3 of the relevant COVID-19 response schedule):
-- a regulated business or service may alternate between operating under CVC rules and non-CVC rules at its premises, but must comply with certain requirements when alternating between the two (*see [clause 25(2)](#LMS600748)*).
-
-If a regulated business or service displays a sign indicating that it is operating under CVC rules, a person who enters the premises must produce their CVC on request (*see clauses [29](#LMS582372) and [30](#LMS599644)*).
-
-Certain exceptions apply to the general rules described above.
-
-**Exception for children who are younger than 12 years and 3 months**
-
-The CVC requirements generally do not apply to a child who is younger than 12 years and 3 months (*see [clause 6(1)](#LMS595019)*, which sets out when a person is CVC compliant). Children under 12 are currently ineligible to receive a COVID-19 vaccination.
-
-Under this order, there is a 3-month grace period (starting from the child’s 12th birthday) set aside for the child to obtain a CVC. From the age of 12 years and 3 months, the child will be required to produce their CVC on request as described above.
-
-In addition, a business or service satisfies any requirement to ensure that a child on the premises is CVC compliant if the business or service reasonably considers that the child is under the age of 12 years and 3 months (*see [clause 6(2)](#LMS595019)*).
-
-**Gatherings and events**
-
-The Protection Framework establishes new types of permitted gatherings and events that rely on the use of CVCs. *Clauses [43](#LMS587010) to [46](#LMS594139)* set out new types of CVC-compliant gatherings, and *clauses [52](#LMS601595) and [53](#LMS602299)* set out corresponding types of CVC-compliant events.
-
-The CVC compliant gatherings and events that are permitted at Green, Orange, and Red are those specified in the relevant COVID-19 response schedule.
-
-Gatherings and events that do not use CVCs will have stricter requirements imposed than those that do (for example, the event may be subject to capacity limits).
-
-#### Other provisions carried forward by this order
-
-Other provisions carried forward by this order include—
-
-- *[clause 101](#LMS607301)* (person must not change principal home or place of residence following Director-General notice restricting travel for that purpose), which substantially carries forward [clause 16A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) of the COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) 2021, except that *[clause 101](#LMS607301)* requires the Director-General to publish a notice in accordance with *[clause 101(4)](#LMS607301)*, and that notice is revoked after 48 hours; and
-- *[clauses 102](#LMS591833) to [103](#LMS599185)*, which carry forward the existing exemptions from the Alert Level system (including the exemption for assisting in, or responding to, an emergency).
-
-#### Approval by resolution required
-
-This order must be approved by resolution of the House of Representatives before the expiry of the period described in [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020. If this does not happen, the order is revoked on the expiry of that period.
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 30 November 2021.
 
-This order is administered by the Ministry of Health.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the COVID-19 Public Health Response (Protection Framework) Order 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Protection Framework) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) (SL 2021/388)
