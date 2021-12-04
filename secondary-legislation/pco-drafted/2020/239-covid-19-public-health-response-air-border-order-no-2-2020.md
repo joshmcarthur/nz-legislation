@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Air Border) Order (No 2) 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/239/en/2021-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/239/en/2021-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2021
+**Version as at:** 4 December 2021
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -408,7 +408,7 @@ Nothing in this order limits or affects the immunities of any foreign military a
   - (i) the dose of the COVID-19 vaccine, if only 1 dose of the vaccine is required to be satisfy the vaccination requirement; or
   - (ii) each dose of the COVID-19 vaccine, if 2 or more doses of the vaccine are required to satisfy the vaccination requirement.
 
-(4) A failure to comply with this clause is an infringement offence (*see* [section 26(3) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act).
+(4) *\[Revoked\]*
 
 (5) In this clause,—
 
@@ -441,6 +441,7 @@ Nothing in this order limits or affects the immunities of any foreign military a
 
 - Clause 7E: inserted, at 11.59 pm on 31 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/327-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-11-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 11) 2021 (LI 2021/327).
 - Clause 7E(2A): inserted, at 11.59 pm on 18 November 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/373-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-13-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 13) 2021 (SL 2021/373).
+- Clause 7E(4): revoked, on 4 December 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md) of the COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387).
 - Clause 7E(5): amended, at 11.59 pm on 7 November 2021, by [clause 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/345-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-12-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 12) 2021 (SL 2021/345).
 - Clause 7E(5) **exempt person**: amended, at 11.59 pm on 7 November 2021, by [clause 6(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/345-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-12-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 12) 2021 (SL 2021/345).
 
@@ -535,7 +536,7 @@ An air carrier must not cause an aircraft to arrive in New Zealand unless it has
 - (a) to the greatest extent practicable, maintain physical distancing from all other persons (other than fellow travellers); and
 - (b) wear personal protective equipment as directed by a medical officer of health or a health protection officer.
 
-(4A) A failure to comply with subclause (2A) or (2B) is an infringement offence (*see* [section 26(3) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act).
+(4A) *\[Revoked\]*
 
 (4AA) For the purposes of subclause (2B), a person whose journey to New Zealand is a multi-leg journey is taken to have begun their journey—
 
@@ -582,8 +583,7 @@ An air carrier must not cause an aircraft to arrive in New Zealand unless it has
 - Clause 8(3A): inserted, at 11.59 pm on 20 December 2020, by [clause 6(2)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437622) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 8(3A): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Clause 8(4): amended, at 11.59 pm on 4 October 2020, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
-- Clause 8(4A): inserted, on 3 November 2020, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/280-covid-19-public-health-response-air-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2020 (LI 2020/280).
-- Clause 8(4A): amended, at 11.59 pm on 15 January 2021, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/1-covid-19-public-health-response-air-border-order-no-2-amendment-order-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2021 (LI 2021/1).
+- Clause 8(4A): revoked, on 4 December 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md) of the COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387).
 - Clause 8(4AA): inserted, at 11.59 pm on 18 April 2021, by [clause 9(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
 - Clause 8(4B): inserted, at 11.59 pm on 15 January 2021, by [clause 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/1-covid-19-public-health-response-air-border-order-no-2-amendment-order-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2021 (LI 2021/1).
 - Clause 8(5): replaced, at 11.59 pm on 15 January 2021, by [clause 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/1-covid-19-public-health-response-air-border-order-no-2-amendment-order-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2021 (LI 2021/1).
@@ -647,9 +647,7 @@ An air carrier must not cause an aircraft to arrive in New Zealand unless it has
   - (ii) evidence to establish that, on boarding the aircraft, they met all other applicable conditions to an exemption from the requirement to comply with [clause 8(3)](#LMS403374) that is granted under [clause 26](#LMS439193); and
 - (b) answer any questions put to them by a relevant official to establish whether they are a QFT person.
 
-**Infringement offences**
-
-(5) A failure to comply with subclause (1AAA), (1), (2), or (4) is an infringement offence (*see* [section 26(3) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act).
+(5) *\[Revoked\]*
 
 **Exclusion for diplomatic and consular officials, etc**
 
@@ -676,7 +674,8 @@ An air carrier must not cause an aircraft to arrive in New Zealand unless it has
 - Clause 8B(1AAA) heading: inserted, at 11.59 pm on 25 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/196-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-7-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 7) 2021 (LI 2021/196).
 - Clause 8B(1AAA): inserted, at 11.59 pm on 25 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/196-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-7-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 7) 2021 (LI 2021/196).
 - Clause 8B(4): replaced, at 11.59 pm on 25 July 2021, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/196-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-7-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 7) 2021 (LI 2021/196).
-- Clause 8B(5): amended, at 11.59 pm on 25 July 2021, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/196-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-7-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 7) 2021 (LI 2021/196).
+- Clause 8B(5) heading: revoked, on 4 December 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md) of the COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387).
+- Clause 8B(5): revoked, on 4 December 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md) of the COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387).
 - Clause 8B(5A) heading: inserted, at 11.59 pm on 26 July 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/197-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-8-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 8) 2021 (LI 2021/197).
 - Clause 8B(5A): inserted, at 11.59 pm on 26 July 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/197-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-8-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 8) 2021 (LI 2021/197).
 - Clause 8B(6) **relevant official** paragraph (d): inserted, at 11.59 pm on 25 July 2021, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/196-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-7-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 7) 2021 (LI 2021/196).
@@ -1445,6 +1444,44 @@ The Director-General may exempt any person or class of persons arriving in New Z
 - Clause 27B(2): revoked, at 11.59 pm on 18 April 2021, by [clause 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
 - Clause 27B(3): revoked, at 11.59 pm on 18 April 2021, by [clause 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
 - Clause 27B(4): revoked, at 11.59 pm on 18 April 2021, by [clause 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
+
+</details>
+
+<a id="LMS612947"></a>
+
+## Part 4 Infringement offences
+
+<details><summary>Amendment history</summary>
+
+- Part 4: inserted, on 4 December 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md) of the COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387).
+
+</details>
+
+<a id="LMS612946"></a>
+
+#### 28 Infringement offences
+
+(1) A breach of [clause 7E(2)(a) or (b)](#LMS584076), [8(2A) or (2B)](#LMS403374), or [8B(1AAA), (1), (2), or (4)](#LMS483926) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+(2) An infringement offence against—
+
+- (a) [clause 7E(2)(a)](#LMS584076) or [8B(1AAA)](#LMS483926) is a high risk offence:
+- (b) [clause 8(2A) or (2B)(a)](#LMS403374) or [8B(1) or (2)](#LMS483926) is a medium risk offence:
+- (c) [clause 7E(2)(b)](#LMS584076), [8(2B)(b)](#LMS403374) or [8B(4)](#LMS483926) is a low risk offence.
+
+(3) The penalties for the offences are set out in [regulation 5(2) and (3)](../2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021 for those classes of offence.
+
+(4) In this clause,—
+
+**high risk offence** means the high risk class of infringement offence prescribed by [regulation 5(1)](../2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021
+
+**low risk offence** means the low risk class of infringement offence prescribed by [regulation 5(1)](../2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021
+
+**medium risk offence** means the medium risk class of infringement offence prescribed by [regulation 5(1)](../2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021.
+
+<details><summary>Amendment history</summary>
+
+- Clause 28: inserted, on 4 December 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md) of the COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387).
 
 </details>
 
@@ -2268,6 +2305,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md)
 
 [COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 14) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/383-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-14-2021.md) (SL 2021/383)
 
