@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/240/en/2021-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/240/en/2021-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 December 2021
+**Version as at:** 4 December 2021
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -647,9 +647,15 @@ LI 2020/134 [cl 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
   - (iv) following the directions of an enforcement officer; and
 - (b) may do so only to undertake an essential task and may not undertake any other tasks or activities while disembarked.
 
-(3) A breach of subclause (2)(a) or (b) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(3) *\[Revoked\]*
 
 LI 2020/134 [cl 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 21(3): revoked, on 4 December 2021, by [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md) of the COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387).
+
+</details>
 
 ### Testing and medical examination
 
@@ -749,7 +755,7 @@ LI 2020/134 [cl 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (4B) However, an enforcement officer may exempt the port company from the requirement specified in subclause (4A).
 
-(5) A breach of subclause (2), (4), or (4A) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(5) *\[Revoked\]*
 
 (6) In this clause, **prescribed isolation or quarantine signage** means isolation or quarantine signage—
 
@@ -765,7 +771,7 @@ LI 2020/134 [cl 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - Clause 24(4): replaced, at 11.59 pm on 23 December 2020, by [clause 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
 - Clause 24(4A): replaced, at 11.59 pm on 21 June 2021, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
 - Clause 24(4B): replaced, at 11.59 pm on 21 June 2021, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
-- Clause 24(5): amended, at 11.59 pm on 23 December 2020, by [clause 13(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
+- Clause 24(5): revoked, on 4 December 2021, by [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md) of the COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387).
 - Clause 24(6): inserted, at 11.59 pm on 23 December 2020, by [clause 13(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
 
 </details>
@@ -896,13 +902,49 @@ LI 2020/134 [cl 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) in accordance with directions of the chief executive of the Ministry of Business, Innovation, and Employment, given on advice from a medical officer of health or a health protection officer; and
 - (b) as quickly and directly as is reasonably practicable.
 
-(2) A breach of subclause (1)(a) or (b) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(2) *\[Revoked\]*
 
 LI 2020/134 [cl 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md), [17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md), [18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md)
 
 <details><summary>Amendment history</summary>
 
 - Clause 29(1): amended, at 11.59 pm on 23 December 2020, by [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
+- Clause 29(2): revoked, on 4 December 2021, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md) of the COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387).
+
+</details>
+
+<a id="LMS612646"></a>
+
+## Part 4A Infringement offences
+
+<details><summary>Amendment history</summary>
+
+- Part 4A: inserted, on 4 December 2021, by [clause 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md) of the COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387).
+
+</details>
+
+<a id="LMS612645"></a>
+
+#### 29A Infringement offences
+
+(1) A breach of [clause 21(2)(a) or (b)](#LMS403568), [24(2), (4), or (4A)](#LMS403574), or [29(1)(a) or (b)](#LMS403582) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+(2) An infringement offence against—
+
+- (a) [clause 21(2)(a) or (b)](#LMS403568), [24(2)](#LMS403574), or [29(1)(a) or (b)](#LMS403582) is a high risk offence:
+- (b) [clause 24(4) or (4A)](#LMS403574) is a medium risk offence.
+
+(3) The penalties for the offences are set out in [regulation 5(2) and (3)](../2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021 for those classes of offence.
+
+(4) In this clause,—
+
+**high risk offence** means the high risk class of infringement offence prescribed by [regulation 5(1)](../2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021
+
+**medium risk offence** means the medium risk class of infringement offence prescribed by [regulation 5(1)](../2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021.
+
+<details><summary>Amendment history</summary>
+
+- Clause 29A: inserted, on 4 December 2021, by [clause 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md) of the COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387).
 
 </details>
 
@@ -1051,6 +1093,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387): [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md)
 
 COVID-19 Public Health Response (Protection Framework) Order 2021 (SL 2021/386): Part 5 [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md)
 
