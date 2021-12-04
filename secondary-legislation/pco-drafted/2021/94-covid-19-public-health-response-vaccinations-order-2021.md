@@ -10,9 +10,9 @@ gazetted: "2021-04-28"
 
 # COVID-19 Public Health Response (Vaccinations) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2021-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2021-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2021
+**Version as at:** 4 December 2021
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -722,14 +722,29 @@ cl 12A(4)(a)(ii)(D) and (E) are revoked; see cl 12A(9)
 
 <a id="LMS487902"></a>
 
-#### 13 Infringement offence
+#### 13 Infringement offences
 
-A breach of [clause 7](#LMS487894), [8](#LMS487895), [10](#LMS487898), [11](#LMS522632), [11A](#LMS580570), or [12(4)](#LMS522636) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
+(1) A breach of [clause 7](#LMS487894), [8](#LMS487895), [10](#LMS487898), [11](#LMS522632), or [11A](#LMS580570) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
+
+(2) An infringement offence against—
+
+- (a) [clause 7](#LMS487894) or [8](#LMS487895) is a high risk offence:
+- (b) [clause 10(1), (2), (2A), (3), or (4)](#LMS487898) is a medium risk offence:
+- (c) [clause 10(5)](#LMS487898), [11](#LMS522632), or [11A](#LMS580570) is a low risk offence.
+
+(3) The penalties for the offences are set out in [regulation 5(2) and (3)](393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021 for those classes of offence.
+
+(4) In this clause,—
+
+**high risk offence** means the high risk class of infringement offence prescribed by [regulation 5(1)](393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021
+
+**low risk offence** means the low risk class of infringement offence prescribed by [regulation 5(1)](393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021
+
+**medium risk offence** means the medium risk class of infringement offence prescribed by [regulation 5(1)](393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021.
 
 <details><summary>Amendment history</summary>
 
-- Clause 13: amended, at 11.59 pm on 25 October 2021, by [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
-- Clause 13: amended, at 11.59 pm on 14 July 2021, by [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
+- Clause 13: replaced, on 4 December 2021, by [clause 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md) of the COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387).
 
 </details>
 
@@ -1224,6 +1239,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387): [clause 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md)
 
 [COVID-19 Public Health Response (Vaccinations) Amendment Order (No 6) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/385-covid-19-public-health-response-vaccinations-amendment-order-no-6-2021.md) (SL 2021/385)
 
