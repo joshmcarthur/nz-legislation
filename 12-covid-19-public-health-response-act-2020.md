@@ -9,9 +9,9 @@ assent: "2020-05-13"
 
 # COVID-19 Public Health Response Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/12/en/2021-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/12/en/2021-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2021
+**Version as at:** 4 December 2021
 
 **Assent:** 13 May 2020
 
@@ -60,17 +60,17 @@ This Act comes into force on Royal assent.
 
 (6) However, subsections (1) and (2) apply even if the copy is not yet published.
 
-2022-01-01
+2022-07-01
 
 [COVID-19 Public Health Response Act 2020](#LMS344121)
 
-See section 3(2)(b) — on 15 April 2021 Parliament agreed to motion that relevant period under section 3(2)(b) is the period ending on 31 December 2021. (so 1 January 2022 is expiry of relevant period). https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20210415\_20210415\_20 Note. see also section 3(3) — if not repealed sooner, it is repealed on 13 May 2023). NOTE: If date of repeal of this Act changes from 1 January 2022, update the amends-notes under section 145 of the Residential Tenancies Act 1986 (PCO 7840) and clause 18, Schedule 1AA of the Employment Relations Act 2000 (PCO 3432).
+See section 3(2)(b) — on 8 December 2021 Parliament agreed to motion that relevant period under section 3(2)(b) is the period ending on 30 June 2022. (so 1 July 2022 is expiry of relevant period). https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211208\_20211209\_04 Note. see also section 3(3) — if not repealed sooner, it is repealed on 13 May 2023). NOTE: If date of repeal of this Act changes from 1 July 2022, update the amends-notes under section 145 of the Residential Tenancies Act 1986 (PCO 7840), clause 18, Schedule 1AA of the Employment Relations Act 2000 (PCO 3432), and regulation 9 of the COVID-19 Public Health Response (Vaccination Assessment Tool) Regulations 2021 (PCO 24360).
 
-2022-01-01
+2022-07-01
 
 [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
 
-See sections 36–39. The amendments made to the Civil Defence Act are repealed on the repeal of this COVID-19 Public Health Response Act 2020. Parliament agreed to extend that Act on 15/4/2021 to the period ending on 31 December 2021. (1 January 2022 is expiry of relevant period) https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20210415\_20210415\_20
+See sections 36–39. The amendments made to the Civil Defence Act are repealed on the repeal of this COVID-19 Public Health Response Act 2020. Parliament agreed to extend that Act on 8/12/2021 to the period ending on 30 June 2022. (1 July 2022 is expiry of relevant period) https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211208\_20211209\_04
 
 **Example**
 
@@ -154,6 +154,8 @@ The purpose of this Act is to support a public health response to COVID-19 that�
 - (d) in relation to any function or power, a person authorised to perform that function or power under [section 18](#LMS344191) or a person in a class of persons authorised to perform that function or power under section 18
 
 **exempt person** means a person who has been granted a COVID-19 vaccination exemption
+
+**infringement fee**, in relation to an infringement offence, means the infringement fee for the offence specified in [section 26(4)(a)](#LMS344200) or prescribed by regulations
 
 **infringement offence** means an infringement offence against [section 26(3)](#LMS344200)
 
@@ -239,6 +241,7 @@ The purpose of this Act is to support a public health response to COVID-19 that�
 - Section 5(1) **COVID-19 vaccination exemption**: inserted, on 26 November 2021, by [section 4(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 - Section 5(1) **document**: inserted, on 26 November 2021, by [section 4(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 - Section 5(1) **exempt person**: inserted, on 26 November 2021, by [section 4(1)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 5(1) **infringement fee**: inserted, on 4 December 2021, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 5(1) **managed isolation or quarantine facility** or **MIQF**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 5(1) **MBIE**: repealed, on 20 November 2021, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 5(1) **Minister**: replaced, on 26 November 2021, by [section 4(4)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603405) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
@@ -406,7 +409,7 @@ The Director-General may make a COVID-19 order in accordance with the following 
   - (iv) providing for the form and content of COVID-19 vaccination certificates to be determined by the Director-General:
   - (v) specifying the period for which COVID-19 vaccination certificates are valid, or the conditions under which COVID-19 vaccination certificates may expire.
 
-(2) *\[Not in force\]*
+(2) An order made by the Minister may specify which breaches of an order made by the Minister or the Director-General are infringement offences for the purposes of [section 26(3)](#LMS344200), and may specify that a breach of an order is a particular class of infringement offence (with the corresponding penalties) for the purposes of regulations made under [section 33(1)(b)](#LMS344209).
 
 (3) For the purposes of this section and [section 12](#LMS344178), **things** includes animals, goods, businesses, records, equipment, and supplies.
 
@@ -449,6 +452,7 @@ The Director-General may make a COVID-19 order in accordance with the following 
 - Section 11(1)(i): inserted, on 26 November 2021, by [section 6(3)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603407) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 - Section 11(1)(j): inserted, on 26 November 2021, by [section 6(3)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603407) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 - Section 11(1)(k): inserted, on 26 November 2021, by [section 6(3)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603407) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
+- Section 11(2): inserted, on 4 December 2021, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Section 11(5): amended, on 26 November 2021, by [section 6(4)](../2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603407) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 
 </details>
@@ -1202,151 +1206,277 @@ Order approved by Parliament on 16/11/2021 and ED entry closed off. See https://
 
 [COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 22 December 2021 is expiry of 60 day period after order made on 22 October 2021.
+Order approved by Parliament on 15/12/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211215\_20211215\_16
 
 2021-12-22
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 9) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/326-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 22 December 2021 is expiry of 60 day period after order made on 22 October 2021.
+Order revoked pursuant to SL 2021/386 and ED entry closed off.
 
 2021-12-23
 
 [COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 11) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/327-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-11-2021.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 23 December 2021 is expiry of 60 day period after order made on 23 October 2021.
+Order approved by Parliament on 15/12/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211215\_20211215\_16
 
 2021-12-25
 
 [COVID-19 Public Health Response (Required Testing) Amendment Order (No 5) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/328-covid-19-public-health-response-required-testing-amendment-order-no-5-2021.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 25 December 2021 is expiry of 60 day period after order made on 25 October 2021.
+Order approved by Parliament on 15/12/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211215\_20211215\_16
 
 2021-12-27
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 10) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/332-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 27 December 2021 is expiry of 60 day period after order made on 27 October 2021.
+Order revoked pursuant to SL 2021/386 and ED entry closed off.
 
 2021-12-28
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 11) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/340-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 28 December 2021 is expiry of 60 day period after order made on 28 October 2021.
+Order revoked pursuant to SL 2021/386 and ED entry closed off.
 
 2022-01-02
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 12) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/344-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 2 January 2022 is expiry of 60 day period after order made on 2 November 2021.
+Order revoked pursuant to SL 2021/386 and ED entry closed off.
 
 2022-01-03
 
 [COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 12) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/345-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-12-2021.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 3 January 2022 is expiry of 60 day period after order made on 3 November 2021.
+Order approved by Parliament on 15/12/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211215\_20211215\_16
 
 2022-01-05
 
 [COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 4) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/357-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-4.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 5 January 2022 is expiry of 60 day period after order made on 5 November 2021.
+Order approved by Parliament on 15/12/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211215\_20211215\_16
 
 2022-01-05
 
 [COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 5 January 2022 is expiry of 60 day period after order made on 5 November 2021.
+Order approved by Parliament on 15/12/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211215\_20211215\_16
 
 2022-01-09
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 13) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/361-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 9 January 2022 is expiry of 60 day period after order made on 9 November 2021.
+Order revoked pursuant to SL 2021/386 and ED entry closed off.
 
 2022-01-11
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 14) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/364-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 11 January 2022 is expiry of 60 day period after order made on 11 November 2021.
+Order revoked pursuant to SL 2021/386 and ED entry closed off.
 
 2022-01-12
 
 [COVID-19 Public Health Response (Isolation and Quarantine and Maritime Border) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/365-covid-19-public-health-response-isolation-and-quarantine-and-maritime-border.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 12 January 2022 is expiry of 60 day period after order made on 12 November 2021.
+Order approved by Parliament on 15/12/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211215\_20211215\_16
 
 2022-01-12
 
 [COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/366-covid-19-public-health-response-vaccinations-amendment-order-no-4-2021.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 12 January 2022 is expiry of 60 day period after order made on 12 November 2021.
+Order approved by Parliament on 15/12/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211215\_20211215\_16
 
 2022-01-16
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 15) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/367-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 16 January 2022 is expiry of 60 day period after order made on 16 November 2021.
+Order revoked pursuant to SL 2021/386 and ED entry closed off.
 
 2022-01-17
 
 [COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 13) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/373-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-13-2021.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 17 January 2022 is expiry of 60 day period after order made on 17 November 2021.
+Order approved by Parliament on 15/12/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211215\_20211215\_16
 
-2022-01-26
+2022-02-17
 
 [COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/382-covid-19-public-health-response-covid-19-vaccination-certificate-order-2021.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 26 January 2022 is expiry of 60 day period after order made on 26 November 2021.
+Order approved by Parliament on 16/02/2022 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20220216\_20220216\_24
 
-2022-01-28
+2022-02-17
 
 [COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 14) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/383-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-14-2021.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 28 January 2022 is expiry of 60 day period after order made on 28 November 2021.
+Order approved by Parliament on 16/02/2022 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20220216\_20220216\_24
 
-2022-01-29
+2022-02-17
 
 [COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 29 January 2022 is expiry of 60 day period after order made on 29 November 2021.
+Order approved by Parliament on 16/02/2022 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20220216\_20220216\_24
 
-2022-01-30
+2022-02-17
 
 [COVID-19 Public Health Response (Vaccinations) Amendment Order (No 6) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/385-covid-19-public-health-response-vaccinations-amendment-order-no-6-2021.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 30 January 2022 is expiry of 60 day period after order made on 30 November 2021.
+Order approved by Parliament on 16/02/2022 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20220216\_20220216\_24
 
-2022-01-30
+2022-02-17
 
 [COVID-19 Public Health Response (Protection Framework) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 30 January 2022 is expiry of 60 day period after order made on 30 November 2021.
+Order approved by Parliament on 16/02/2022 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20220216\_20220216\_24
 
-2022-01-31
+2022-02-17
 
 [COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 31 January 2022 is expiry of 60 day period after order made on 1 December 2021.
+Order approved by Parliament on 16/02/2022 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20220216\_20220216\_24
 
-2022-01-31
+2022-02-17
 
 [COVID-19 Public Health Response (Protection Framework) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 31 January 2022 is expiry of 60 day period after order made on 1 December 2021.
+Order approved by Parliament on 16/02/2022 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20220216\_20220216\_24
 
-2022-01-31
+2022-02-17
 
 [COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 5) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/389-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-5.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 31 January 2022 is expiry of 60 day period after order made on 1 December 2021.
+Order approved by Parliament on 16/02/2022 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20220216\_20220216\_24
 
-2022-02-01
+2022-02-17
 
 [COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/411-covid-19-public-health-response-covid-19-vaccination-certificate-amendment.md)
 
-s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 1 February 2022 is expiry of 60 day period after order made on 2 December 2021.
+Order approved by Parliament on 16/02/2022 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20220216\_20220216\_24
+
+2022-02-18
+
+[COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 3) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/412-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-3.md)
+
+Order approved by Parliament on 16/02/2022 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20220216\_20220216\_24
+
+2022-03-03
+
+[COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 3 March 2022 is expiry of period of 10 sitting days after order made on 10 December 2021.
+
+2022-03-03
+
+[COVID-19 Public Health Response (Specified Work Vaccinations) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/415-covid-19-public-health-response-specified-work-vaccinations-order-2021.md)
+
+s 16(1): section 11AB order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 3 March 2022 is expiry of period of 10 sitting days after order made on 13 December 2021.
+
+2022-03-04
+
+[COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 4 March 2022 is expiry of period of 10 sitting days after order made on 14 December 2021.
+
+2022-03-09
+
+[COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 9 March 2022 is expiry of period of 10 sitting days after order made on 21 December 2021.
+
+2022-03-09
+
+[COVID-19 Public Health Response (Air Border) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 9 March 2022 is expiry of period of 10 sitting days after order made on 21 December 2021.
+
+2022-03-09
+
+[COVID-19 Public Health Response (Isolation and Quarantine and Other Matters) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/428-covid-19-public-health-response-isolation-and-quarantine-and-other-matters.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 9 March 2022 is expiry of period of 10 sitting days after order made on 21 December 2021.
+
+2022-03-09
+
+[COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/429-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 9 March 2022 is expiry of period of 10 sitting days after order made on 21 December 2021.
+
+2022-03-09
+
+[COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/431-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 9 March 2022 is expiry of period of 10 sitting days after order made on 21 December 2021.
+
+2022-03-09
+
+[COVID-19 Public Health Response (Specified Work Vaccinations) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/439-covid-19-public-health-response-specified-work-vaccinations-amendment-order-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 9 March 2022 is expiry of period of 10 sitting days after order made on 22 December 2021.
+
+2022-03-16
+
+[COVID-19 Public Health Response (Protection Framework) Amendment Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/1-covid-19-public-health-response-protection-framework-amendment-order-2022.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 16 March 2022 is expiry of 60 day period after order made on 14 January 2022.
+
+2022-03-16
+
+[COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 16 March 2022 is expiry of 60 day period after order made on 14 January 2022.
+
+2022-03-22
+
+[COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/3-covid-19-public-health-response-protection-framework-amendment-order-no-2-2022.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 22 March 2022 is expiry of 60 day period after order made on 20 January 2022.
+
+2022-03-23
+
+[COVID-19 Public Health Response (Vaccinations) Amendment Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 23 March 2022 is expiry of 60 day period after order made on 21 January 2022.
+
+2022-03-25
+
+[COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/5-covid-19-public-health-response-protection-framework-amendment-order-no-3-2022.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 25 March 2022 is expiry of 60 day period after order made on 23 January 2022.
+
+2022-04-03
+
+[COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/5-covid-19-public-health-response-protection-framework-amendment-order-no-3-2022.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 3 April 2022 is expiry of 60 day period after order made on 1 February 2022.
+
+2022-04-03
+
+[COVID–19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 Amendment Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/8-covid-19-public-health-response-protection-framework-and-other-matters.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 3 April 2022 is expiry of 60 day period after order made on 1 February 2022.
+
+2022-04-14
+
+[COVID-19 Public Health Response (Specified Work Vaccinations) Amendment Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/14-covid-19-public-health-response-specified-work-vaccinations-amendment-order-2022.md)
+
+s 16(1): section 11AB order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 14 April 2022 is expiry of 60 day period after order made on 12 February 2022.
+
+2022-04-16
+
+[COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/15-covid-19-public-health-response-vaccinations-amendment-order-no-2-2022.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 16 April 2022 is expiry of 60 day period after order made on 14 February 2022.
+
+2022-04-17
+
+[COVID-19 Public Health Response (Isolation and Quarantine and Maritime Border) Amendment Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/16-covid-19-public-health-response-isolation-and-quarantine-and-maritime-border.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 17 April 2022 is expiry of 60 day period after order made on 15 February 2022.
+
+2022-04-18
+
+[COVID-19 Public Health Response (Requirements for Close Contacts) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/19-covid-19-public-health-response-requirements-for-close-contacts-order-2022.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 18 April 2022 is expiry of 60 day period after order made on 16 February 2022.
 
 **Example**
 
@@ -1729,11 +1859,19 @@ A direction under this subpart may be given verbally or in writing.
 - (a) does anything specified as an infringement offence in this Act or a COVID-19 order; or
 - (b) breaches a rule made under [section 32Q](#LMS600944).
 
-(4) *\[Not in force\]*
+(4) A person who commits an infringement offence is liable to—
+
+- (a) an infringement fee of,—
+  - (i) for an individual, $4,000 or any lesser or equal amount prescribed by regulations made under [section 33](#LMS344209); or
+  - (ii) for any other person, $12,000 or any lesser or equal amount prescribed by the regulations; or
+- (b) a fine imposed by a court not exceeding,—
+  - (i) for an individual, $12,000 or any lesser or equal amount prescribed by the regulations; or
+  - (ii) for any other person, $15,000 or any lesser or equal amount prescribed by the regulations.
 
 <details><summary>Amendment history</summary>
 
 - Section 26: replaced, on 20 November 2021, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 26(4): inserted, on 4 December 2021, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
@@ -2181,7 +2319,7 @@ The chief executive may at any time—
 
 - (a) prohibiting or restricting (with or without conditions) the things (including alcohol, goods, and other items) that can be brought into, sent out of, or removed from an MIQF:
 - (b) restricting or prohibiting (with or without conditions) specified behaviour of persons within, or going to or from, an MIQF:
-- (c) *\[Not in force\]*
+- (c) specifying that a breach of a rule is a particular class of infringement offence (with the corresponding penalties) for the purposes of regulations made under [section 33(1)(b)](#LMS344209).
 
 (2) The chief executive must be satisfied that the rules do not limit or are a justified limit on the rights and freedoms in the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791).
 
@@ -2200,6 +2338,7 @@ The chief executive may at any time—
 <details><summary>Amendment history</summary>
 
 - Section 32Q: inserted, on 20 November 2021, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Section 32Q(1)(c): inserted, on 4 December 2021, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
 </details>
 
