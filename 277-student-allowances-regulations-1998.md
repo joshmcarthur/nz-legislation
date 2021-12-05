@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2021-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 5 December 2021
 
 Michael Hardie Boys, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 21st day of September 1998
 
 Present:<br>The Right Hon Jenny Shipley presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Social Development.
 
@@ -51,6 +51,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 **accommodation supplement** means an accommodation supplement under [sections 65](../../../act/public/2018/32-social-security-act-2018.md#DLM6783242), [66](../../../act/public/2018/32-social-security-act-2018.md#DLM6783244), and [67](../../../act/public/2018/32-social-security-act-2018.md#DLM6783256) of the Social Security Act 2018
 
 **the Act** means the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674)
+
+**Afghan emergency resettlement visa** means a permanent resident visa of a kind described in the immigration instructions S4.35 (Afghan Emergency Resettlement Category)
 
 **appeal** means an appeal under [clause 5](../../../act/public/2020/38-education-and-training-act-2020.md#LMS202235) of Schedule 10 of the Act
 
@@ -303,7 +305,7 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 (1A) In this regulation, **immigration instructions** has the same meaning as in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009, and a reference in subclause (1) to a specified immigration instruction (the **specified immigration instruction**)—
 
 - (a) is a reference to the specified immigration instruction—
-  - (i) as at 21 September 2020; and
+  - (i) as at 21 September 2020 (for the Christchurch response visa) or 5 December 2021 (for the Afghan emergency resettlement visa); and
   - (ii) as published by the chief executive of the department responsible for the administration of that Act; and
 - (b) includes a reference to any later immigration instruction that, with or without modification, replaces, or that corresponds to, the specified immigration instruction.
 
@@ -317,6 +319,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **accommodation supplement**: inserted, on 1 July 2015, by [regulation 4(1)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486033) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 - Regulation 2(1) **accommodation supplement**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 2(1) **the Act**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 2(1) **Afghan emergency resettlement visa**: inserted, on 5 December 2021, by [regulation 4(1)](../2021/396-student-allowances-amendment-regulations-no-2-2021.md#LMS598826) of the Student Allowances Amendment Regulations (No 2) 2021 (SL 2021/396).
 - Regulation 2(1) **appeal**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 2(1) **applicant**: inserted, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(6)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 2(1) **Authority**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -422,6 +425,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **tertiary provider**: amended, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Regulation 2(1) **weekly parental income**: added, on 7 October 2004, by [regulation 3(5)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 2(1A): inserted, on 21 September 2020, by [regulation 4(4)](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370868) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
+- Regulation 2(1A)(a)(i): amended, on 5 December 2021, by [regulation 4(2)](../2021/396-student-allowances-amendment-regulations-no-2-2021.md#LMS598826) of the Student Allowances Amendment Regulations (No 2) 2021 (SL 2021/396).
 - Regulation 2(2): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -742,6 +746,7 @@ SR 1991/295 rr 34, 36
   - (i) is a New Zealand citizen; or
   - (ii) satisfies the chief executive that he or she is ordinarily resident in New Zealand, has lived in New Zealand for at least 3 years, and has been entitled under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) to reside indefinitely in New Zealand for at least 3 years; or
   - (iii) satisfies the chief executive that he or she is recognised under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) as a refugee or a protected person and is entitled under the Immigration Act 2009 to reside indefinitely in New Zealand; or
+  - (iiia) satisfies the chief executive that the student is a person who holds a residence class visa that is an Afghan emergency resettlement visa under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); or
   - (iv) satisfies the chief executive that he or she is entitled under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) to reside indefinitely in New Zealand and was sponsored into New Zealand by a family member who, at the time of the student's entry into New Zealand,—
     - (A) was recognised under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) as a refugee or protected person; and
     - (B) held a residence permit issued under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or a residence class visa issued under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); or
@@ -782,6 +787,7 @@ SR 1991/295 rr 9, 22(3)
 - Regulation 12(1)(a)(ii): amended, on 1 September 2013, by [regulation 5(1)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499210) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
 - Regulation 12(1)(a)(iii): amended, on 1 September 2013, by [regulation 5(2)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499210) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
 - Regulation 12(1)(a)(iii): amended, immediately after 2 am on 29 November 2010, by [regulation 5(1)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184408) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+- Regulation 12(1)(a)(iiia): inserted, on 5 December 2021, by [regulation 5](../2021/396-student-allowances-amendment-regulations-no-2-2021.md#LMS598827) of the Student Allowances Amendment Regulations (No 2) 2021 (SL 2021/396).
 - Regulation 12(1)(a)(iv): added, immediately after 2 am on 29 November 2010, by [regulation 5(2)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184408) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 12(1)(a)(iv)(A): amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 6](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946728) of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 12(1)(a)(v): inserted, on 21 September 2020, by [regulation 5](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370869) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
@@ -2154,7 +2160,7 @@ SR 1991/295 r 52
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 24 September 1998.
 
@@ -2257,21 +2263,25 @@ Michael Webster,<br>for Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 9 August 2012.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Student Allowances Regulations 1998 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Student Allowances Regulations 1998 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Student Allowances Amendment Regulations (No 2) 2021](../2021/396-student-allowances-amendment-regulations-no-2-2021.md#LMS598818) (SL 2021/396)
 
 [Student Allowances Amendment Regulations 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) (LI 2021/19)
 
