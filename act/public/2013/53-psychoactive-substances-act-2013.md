@@ -9,9 +9,9 @@ assent: "2013-07-17"
 
 # Psychoactive Substances Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/53-psychoactive-substances-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/53/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/53-psychoactive-substances-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/53/en/2021-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 7 December 2021
 
 **Assent:** 17 July 2013
 
@@ -271,9 +271,9 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 8 **approved laboratory**: inserted, on 8 December 2020, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 8 **approved laboratory**: inserted, on 7 December 2021 (immediately after being repealed by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63)), by [section 15](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS577120) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
 - Section 8 **Customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
-- Section 8 **drug and substance checking service provider**: inserted, on 8 December 2020, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 8 **drug and substance checking service provider**: inserted, on 7 December 2021 (immediately after being repealed by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63)), by [section 15](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS577120) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
 - Section 8 **importation** and **importer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
@@ -1411,7 +1411,7 @@ A local approved products policy may include policies on 1 or more of the follow
 
 <details><summary>Amendment history</summary>
 
-- Section 70(2A): inserted, on 8 December 2020, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 70(2A): inserted, on 7 December 2021 (immediately after being repealed by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63)), by [section 16](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS577121) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
 
 </details>
 
@@ -1423,16 +1423,16 @@ A local approved products policy may include policies on 1 or more of the follow
 
 (2) Subsection (1) does not apply to a person who holds a licence in respect of the psychoactive substance.
 
-(2A) Subsection (1) also does not apply to a drug and substance checking service provider if the provider has possession of the psychoactive substance in the course of performing the provider’s functions.
+(2A) Subsection (1) also does not apply to a drug and substance checking service provider if the service provider has possession of the psychoactive substance in the course of performing the service provider’s functions.
 
-(2B) Subsection (2A) is subject to the service provider’s terms and conditions of appointment.
+(2B) Subsection (2A) is subject to the conditions of the service provider’s licence.
 
 (3) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $500.
 
 <details><summary>Amendment history</summary>
 
-- Section 71(2A): inserted, on 8 December 2020, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
-- Section 71(2B): inserted, on 8 December 2020, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 71(2A): inserted, on 7 December 2021 (immediately after being repealed by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63)), by [section 17](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS577122) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+- Section 71(2B): inserted, on 7 December 2021 (immediately after being repealed by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63)), by [section 17](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS577122) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
 
 </details>
 
@@ -2787,9 +2787,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Drug and Substance Checking Legislation Act 2021 (2021 No 50): [sections 15–17](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS577120)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
-Drug and Substance Checking Legislation Act 2020 (2020 No 63): Part 2 [subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md)
+Drug and Substance Checking Legislation Act 2020 (2020 No 63): Part 2 [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md)
 
 Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081)
 
