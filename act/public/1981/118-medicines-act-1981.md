@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2021-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 7 December 2021
 
 **Assent:** 23 October 1981
 
@@ -4133,7 +4133,18 @@ Medicines Act 1968 s 103(1), (2), (5) (UK)
 
 (3) So long as a person is authorised by a licence under the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100) to manufacture, pack, or sell by wholesale or retail, any controlled drug that is a medicine, that person shall be deemed to be licensed under this Act to manufacture, pack, or sell by wholesale or retail, as the case may require, that medicine, and, if that person is so authorised to procure, receive, store, use or otherwise have in his possession any such controlled drug, that person shall, for the purposes of [section 43](#DLM55462), be deemed to have a reasonable excuse for such procurement, receipt, storage, use, or other possession, as the case may require.
 
+(3A) A drug and substance checking service provider under the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100) does not commit an offence against this Act or its regulations if the service provider breaches this Act or the regulations in the course of performing the service provider’s functions.
+
+(3B) Subsection (3A) is subject to the conditions of the service provider’s licence.
+
 (4) Except as provided in subsections (1) and (2), this Act shall be read subject to the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100) and, in the event of any inconsistency between the provisions of that Act and the provisions of this Act, or between the provisions of any regulations made under that Act and the provisions of any regulations made under this Act, the provisions of that Act and of the regulations made under that Act shall prevail.
+
+<details><summary>Amendment history</summary>
+
+- Section 109(3A): inserted, on 7 December 2021, by [section 19](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS577123) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+- Section 109(3B): inserted, on 7 December 2021, by [section 19](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS577123) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
 
 <a id="DLM56588"></a>
 
@@ -4602,6 +4613,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Drug and Substance Checking Legislation Act 2021 (2021 No 50): [section 19](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS577123)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
