@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2021-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 7 December 2021
 
 **Assent:** 10 October 1975
 
@@ -87,7 +87,20 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 
 **designated prescriber** has the same meaning as it has in [section 2(1)](../1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981
 
-**drug and substance checking service provider** or **service provider** means a person appointed as a drug and substance checking service provider under [section 35DA](#LMS437503)
+**drug and substance checking service provider** or **service provider** means an individual or entity licensed as a drug and substance checking service provider under clause 4 of Schedule 6
+
+**drug information body** means an agency, an association, or a body that gathers and analyses information about the use or prevalence (or both) of controlled drugs and psychoactive substances in New Zealand
+
+**drug or substance**, in relation to a drug and substance checking service provider, includes a sample of a drug or substance
+
+**entity**, in relation to a drug and substance checking service provider, includes—
+
+- (a) a body corporate:
+- (b) a corporation sole:
+- (c) in the case of a trust that has—
+  - (i) only 1 trustee, the trustee acting in their capacity as trustee:
+  - (ii) more than 1 trustee, the trustees acting jointly in their capacity as trustees:
+- (d) an unincorporated body (including a partnership)
 
 **Medical Officer of Health** means a Medical Officer of Health within the meaning of the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839); and includes the officers referred to in [section 22](../1956/65-health-act-1956.md#DLM306574) of that Act
 
@@ -145,6 +158,11 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 - (a) is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing and whose scope of practice permits the performance of registered nurse functions; and
 - (b) holds a current practising certificate
 
+**responsible person**, in relation to an entity that is, or is applying to be, a drug and substance checking service provider, means—
+
+- (a) a director, partner, or trustee of the entity; or
+- (b) if the entity does not have directors, partners, or trustees, a person who acts in relation to the entity in the same or a similar fashion as a director, partner, or trustee would were the entity a company, partnership, or trust
+
 **standing order** has the same meaning as it has in [section 2(1)](../1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981
 
 **supply** includes distribute, give, and sell
@@ -153,7 +171,13 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 
 **veterinarian** means a veterinarian or a specialist within the meaning of [section 4](../2005/126-veterinarians-act-2005.md#DLM363866) of the Veterinarians Act 2005
 
-**Vienna Convention** means the United Nations Convention Against Illicit Traffic in Narcotic Drugs and Psychotropic Substances adopted in Vienna on 19 December 1988.
+**Vienna Convention** means the United Nations Convention Against Illicit Traffic in Narcotic Drugs and Psychotropic Substances adopted in Vienna on 19 December 1988
+
+**worker**, in relation to a service provider, means a person who carries out work in any capacity for the service provider, including work as—
+
+- (a) an employee; or
+- (b) a contractor or subcontractor; or
+- (c) a volunteer (being a person who carries out work on a voluntary basis, whether or not the person receives out-of-pocket expenses).
 
 (1A) Any reference in this Act to an **amount, level, or quantity at and over which a controlled drug is presumed to be for supply** is a reference to the amount, level, or quantity specified in [Schedule 5](#DLM436784).
 
@@ -186,7 +210,11 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 - Section 2(1) **controlled drug analogue** paragraph (d): inserted, on 18 December 2018, by [section 4(2)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518714) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Section 2(1) **dentist**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **designated prescriber**: inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 2(1) **drug and substance checking service provider** or **service provider**: inserted, on 8 December 2020, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 2(1) **drug and substance checking service provider** or **service provider**: inserted, on 7 December 2021, by [section 4](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493299) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+- Section 2(1) **drug and substance checking service provider** or **service provider**: repealed, on 7 December 2021, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 2(1) **drug information body**: inserted, on 7 December 2021, by [section 4](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493299) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+- Section 2(1) **drug or substance**: inserted, on 7 December 2021, by [section 4](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493299) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+- Section 2(1) **entity**: inserted, on 7 December 2021, by [section 4](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493299) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
 - Section 2(1) **medical practitioner**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **midwife**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **non-psychoactive THC analogue**: inserted, on 18 December 2018, by [section 4(1)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518714) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
@@ -198,10 +226,12 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 - Section 2(1) **precursor substance**: inserted, on 12 May 1998, by [section 2](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425317) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 - Section 2(1) **precursor substance**: amended, on 22 June 2005, by [section 3(1)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356230) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 2(1) **prohibited plant** paragraph (e): replaced, on 13 January 1988, by section 2(2) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
-- Section 2(1) **psychoactive substance**: inserted, on 8 December 2020, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 2(1) **psychoactive substance**: inserted, on 7 December 2021, by [section 4](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493299) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+- Section 2(1) **psychoactive substance**: repealed, on 7 December 2021, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 - Section 2(1) **registered health professional**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **registered midwife**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **registered nurse**: inserted, on 31 January 2018, by [section 4(1)](../2016/80-misuse-of-drugs-amendment-act-2016.md#DLM6984408) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
+- Section 2(1) **responsible person**: inserted, on 7 December 2021, by [section 4](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493299) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
 - Section 2(1) **standing order**: inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(1) **temporary class drug**: inserted, on 13 August 2019, by [section 4(3)](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167560) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
 - Section 2(1) **temporary class drug**: repealed, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
@@ -209,6 +239,7 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 - Section 2(1) **veterinarian**: inserted, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 - Section 2(1) **veterinary surgeon**: repealed, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 - Section 2(1) **Vienna Convention**: inserted, on 12 May 1998, by [section 2](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425317) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
+- Section 2(1) **worker**: inserted, on 7 December 2021, by [section 4](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493299) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
 - Section 2(1A): inserted, on 22 June 2005, by [section 3(2)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356230) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 2(1B): inserted, on 18 December 2018, by [section 4(3)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518714) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Section 2(5): inserted, on 13 January 1988, by section 2(3) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
@@ -242,6 +273,18 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 <details><summary>Amendment history</summary>
 
 - Section 2A: inserted, on 18 December 2018, by [section 5](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#LMS69328) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
+
+</details>
+
+<a id="LMS622586"></a>
+
+#### 2AA Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS623116) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2AA: inserted, on 7 December 2021, by [section 5](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493301) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
 
 </details>
 
@@ -385,6 +428,12 @@ The classification of a drug under this Act is based on the risk of harm the dru
 - (b) no motion to approve the Order in Council is agreed to within 1 year of its date of making.
 
 (5) An order under subsection (1) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+2023-02-21
+
+[Misuse of Drugs (Classification and Presumption of Supply) Order 2022](../../../secondary-legislation/pco-drafted/2022/35-misuse-of-drugs-classification-and-presumption-of-supply-order-2022.md#LMS643097)
+
+see section 4A(4)(b)
 
 **Example**
 
@@ -730,7 +779,7 @@ For the purposes of this Act, the functions of the Minister include the provisio
 
 #### 6 Dealing with controlled drugs
 
-(1) Except as provided in [section 8](#DLM436242), [35DC](#LMS437507), or [35DD](#LMS437508), or pursuant to a licence under this Act, or as otherwise permitted by regulations made under this Act, no person shall—
+(1) Except as provided in [section 8](#DLM436242) or [35DD](#LMS622966), or pursuant to a licence under this Act, or as otherwise permitted by regulations made under this Act, no person shall—
 
 - (a) import into or export from New Zealand any controlled drug; or
 - (b) produce or manufacture any controlled drug; or
@@ -772,7 +821,7 @@ the Judge or court shall impose a sentence of imprisonment (within the meaning o
 
 <details><summary>Amendment history</summary>
 
-- Section 6(1): amended, on 8 December 2020, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 6(1): amended, on 7 December 2021 (immediately after being amended by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020), by [section 6](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493302) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
 - Section 6(1)(a): replaced, on 31 January 2018, by [section 5](../2016/80-misuse-of-drugs-amendment-act-2016.md#DLM6984414) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
 - Section 6(2): replaced, on 16 October 1978, by [section 3(1)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23077) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
 - Section 6(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -793,7 +842,7 @@ the Judge or court shall impose a sentence of imprisonment (within the meaning o
 
 #### 7 Possession and use of controlled drugs
 
-(1) Except as provided in [section 8](#DLM436242), [35DC](#LMS437507), or [35DD](#LMS437508), or pursuant to a licence under this Act, or as otherwise permitted by regulations made under this Act, no person shall—
+(1) Except as provided in [section 8](#DLM436242) or 35DD, or pursuant to a licence under this Act, or as otherwise permitted by regulations made under this Act, no person shall—
 
 - (a) procure or have in his possession, or consume, smoke, or otherwise use, any controlled drug; or
 - (b) supply or administer, or offer to supply or administer, any Class C controlled drug to any other person, or otherwise deal in any such controlled drug.
@@ -822,7 +871,7 @@ provided that, where any person is convicted of an offence against subsection (1
 
 <details><summary>Amendment history</summary>
 
-- Section 7(1): amended, on 8 December 2020, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 7(1): amended, on 7 December 2021(immediately after being amended by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020), by [section 7](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493303) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
 - Section 7(2) proviso: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 7(2) proviso: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 7(3A): inserted, on 18 December 2018, by [section 6(1)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518719) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
@@ -990,7 +1039,9 @@ provided that, where any person is convicted of an offence against subsection (1
 
 (1) Every person commits an offence against this Act who knowingly permits any premises or any vessel, aircraft, hovercraft, motor vehicle, or other mode of conveyance to be used for the purpose of the commission of an offence against this Act.
 
-(1A) It is not an offence against subsection (1) for a person to permit any premises to be used by a drug and substance checking service provider for the purpose of performing the functions specified in [section 35DB](#LMS437505) knowing that the service provider will be providing services to individuals who may be committing offences against this Act.
+(1A) It is not an offence against subsection (1) for a person to permit any premises or mode of conveyance to be used by a drug and substance checking service provider for the purpose of performing the functions specified in [section 35DB](#LMS622963) knowing that the service provider will be providing services to individuals who may be committing offences against this Act.
+
+(1A) *\[Repealed\]*
 
 (2) Every person who commits an offence against this section is liable on conviction to imprisonment for a term—
 
@@ -1006,7 +1057,8 @@ provided that, where any person is convicted of an offence against subsection (1
 
 - Section 12 heading: amended, on 16 October 1978, by[section 6](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23083) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
 - Section 12(1): amended, on 16 October 1978, by[section 6](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23083) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
-- Section 12(1A): inserted, on 8 December 2020, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 12(1A): inserted, on 7 December 2021, by [section 8](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493304) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+- Section 12(1A): repealed, on 7 December 2021, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 - Section 12(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 12(3): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -1400,7 +1452,15 @@ with the intention that the equipment, material, or substance is to be used in, 
 
 (6) Without prejudice to his liability under any other provision of this Act, every person commits an offence against this Act who contravenes or fails to comply with any condition of a licence granted to him under this Act.
 
+(7) This section does not apply in relation to licences for drug and substance checking service providers.
+
 1965 No 45 s 8; SR 1966/82 r 4(8); SR 1973/100 r 3
+
+<details><summary>Amendment history</summary>
+
+- Section 14(7): inserted, on 7 December 2021, by [section 9](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493305) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
 
 <a id="DLM436423"></a>
 
@@ -1949,13 +2009,13 @@ It shall be a defence to a charge relating to the possession of any controlled d
 
 #### 30 Burden of proof
 
-In any proceedings against any person in respect of any offence against this Act or against any regulations made under this Act in which it is proved that he had in his possession any controlled drug, or did any act in relation to a controlled drug which would have amounted to that offence if such act were not done pursuant to [section 8](#DLM436242), [35DC](#LMS437507), or [35DD](#LMS437508) or to a licence under this Act or as otherwise permitted by regulations under this Act, the burden of proving that he had such controlled drug in his possession, or did such act, pursuant to the said section 8, 35DC, or 35DD or to any such licence or as so permitted shall lie on him.
+In any proceedings against any person in respect of any offence against this Act or against any regulations made under this Act in which it is proved that he had in his possession any controlled drug, or did any act in relation to a controlled drug which would have amounted to that offence if such act were not done pursuant to [section 8](#DLM436242) or to a licence under this Act or as otherwise permitted by regulations under this Act, the burden of proving that he had such controlled drug in his possession, or did such act, pursuant to the said [section 8](#DLM436242) or to any such licence or as so permitted shall lie on him.
 
 1965 No 45 s 17
 
 <details><summary>Amendment history</summary>
 
-- Section 30: amended, on 8 December 2020, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 30: amended, on 7 December 2021, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 - Section 30: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -2209,7 +2269,395 @@ is sufficient evidence of that fact.
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 8 December 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Heading: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622962"></a>
+
+#### 35DA Licensing of drug and substance checking service providers
+
+The Director-General of Health may license drug and substance checking service providers under [Schedule 6](#LMS622961).
+
+<details><summary>Amendment history</summary>
+
+- Section 35DA: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622963"></a>
+
+#### 35DB Functions of service provider
+
+(1) The functions of a service provider are to do 1 or more of the following:
+
+- (a) provide accurate and appropriate information and harm reduction advice to help individuals make informed decisions about drug and substance use:
+- (b) test any drug or substance (which may be a controlled drug or psychoactive substance) that an individual presents for checking to ascertain the composition and likely identity of the drug or substance:
+- (c) advise the individual who presented a drug or substance for checking of the outcome of the testing:
+- (d) return a drug or substance to the individual who presented it for checking:
+- (e) dispose of any sample of a drug or substance used in testing:
+- (f) dispose of, or arrange for the disposal of, any drug or substance surrendered by any individual for disposal:
+- (g) arrange for a sample of a drug or substance (including one that has been surrendered for disposal) to be tested by an approved laboratory:
+- (h) train, or arrange for the training of, the service provider’s workers to perform the functions specified in paragraphs (a) to (g) (including by using, for training purposes, drugs or substances that have been surrendered for disposal).
+
+(2) A service provider must perform the functions referred to in subsection (1) in accordance with the conditions of their licence.
+
+<details><summary>Amendment history</summary>
+
+- Section 35DB: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622965"></a>
+
+#### 35DC Possession or supply of controlled drug for purpose of performing functions
+
+(1) A service provider’s licence entitles them to do 1 or more of the following for the purpose of performing the provider’s functions:
+
+- (a) possess a controlled drug for as long as is reasonably necessary to perform the provider’s functions:
+- (b) return a controlled drug to the individual who submitted it for checking:
+- (c) send a controlled drug to an approved laboratory for testing.
+
+(2) Subsection (1) is subject to the conditions of the service provider’s licence.
+
+(3) In this section and [section 35DD](#LMS622966), **controlled drug** includes a sample of a controlled drug.
+
+<details><summary>Amendment history</summary>
+
+- Section 35DC: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622966"></a>
+
+#### 35DD Supplying or surrendering controlled drug to service provider
+
+An individual may do 1 or both of the following:
+
+- (a) supply a controlled drug to a service provider for the purpose of checking:
+- (b) surrender a controlled drug to a service provider for the purpose of disposal.
+
+<details><summary>Amendment history</summary>
+
+- Section 35DD: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+### Drug and substance checking: general licence conditions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622968"></a>
+
+#### 35DDA General licence conditions set out in sections 35DDB to 35DDK
+
+[Sections 35DDB to 35DDK](#LMS622969) set out conditions that apply to every service provider’s licence.
+
+<details><summary>Amendment history</summary>
+
+- Section 35DDA: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622969"></a>
+
+#### 35DDB Service provider must display copy of licence
+
+A service provider must clearly display a copy of their licence when, and at the site where, the service provider is performing any of the functions specified in [section 35DB(1)(a) to (d)](#LMS622963).
+
+<details><summary>Amendment history</summary>
+
+- Section 35DDB: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622970"></a>
+
+#### 35DDC Service provider must not perform functions in residential premises
+
+A service provider must not perform any of their functions in a residential premises (as defined in [section 2(1)](../1986/120-residential-tenancies-act-1986.md#DLM94283) of the Residential Tenancies Act 1986).
+
+<details><summary>Amendment history</summary>
+
+- Section 35DDC: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622971"></a>
+
+#### 35DDD Service provider must not charge individuals for drug checking services
+
+A service provider must not charge any fee to an individual for testing or disposing of a drug or substance for that individual.
+
+<details><summary>Amendment history</summary>
+
+- Section 35DDD: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622978"></a>
+
+#### 35DDE Service provider must not require or collect, etc, certain information
+
+(1) This section applies in relation to an individual who does 1 or both of the following:
+
+- (a) presents a drug or substance to a service provider for checking:
+- (b) surrenders a drug or substance to a service provider for disposal.
+
+(2) The service provider must not—
+
+- (a) require the individual to disclose demographic information (such as their age, sex, ethnicity, or cultural background) as a condition of providing service to the individual; or
+- (b) collect, maintain, use, or disclose any personal information about the individual.
+
+(3) However, subsection (2)(b) does not prevent a service provider from collecting, maintaining, using, or disclosing personal information about the individual in the course of providing other health services to the individual.
+
+(4) In this section,—
+
+**collect** has the meaning given by [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020
+
+**other health services** means health services as defined in [section 2(1)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333589) of the Health and Disability Commissioner Act 1994 other than services carried out in the performance of any function specified in [section 35DB](#LMS622963)
+
+**personal information** has the meaning given by [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 35DDE: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622979"></a>
+
+#### 35DDF Service provider must provide accurate and appropriate harm reduction advice with test results
+
+(1) A service provider must ensure that, when an individual who presents a drug or substance for checking is advised of the outcome of the testing, the individual is given accurate and appropriate advice in accordance with this section.
+
+(2) The advice must be about the following harms and how they may be reduced or avoided:
+
+- (a) if the test indicates the likely identity of the drug or substance, the harms associated with that drug or substance:
+- (b) if the test does not indicate the likely identity of the drug or substance but the service provider considers that, in the circumstances, they are able to form a view on its likely identity,—
+  - (i) the harms associated with that drug or substance; and
+  - (ii) the harms associated with taking a drug or substance of an unknown identity:
+- (c) in any other case where the test does not indicate the likely identity of the drug or substance, the harms associated with taking a drug or substance of an unknown identity.
+
+(3) The service provider does not breach subsection (2) if, despite reasonable efforts being made to give the advice, the individual refuses to receive it.
+
+(4) *See* [clause 6](#LMS622946) of Schedule 6 (which relates to what the Director-General of Health must have regard to when deciding whether advice of the kind required by this section is accurate and appropriate).
+
+<details><summary>Amendment history</summary>
+
+- Section 35DDF: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622980"></a>
+
+#### 35DDG Service provider must store controlled drugs or psychoactive substances securely
+
+A service provider must securely store all controlled drugs or psychoactive substances in their possession.
+
+<details><summary>Amendment history</summary>
+
+- Section 35DDG: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622981"></a>
+
+#### 35DDH Service provider must report loss or removal of controlled drug or psychoactive substance
+
+(1) This section applies if a controlled drug or psychoactive substance in a service provider’s possession is lost or removed from their possession without the service provider’s authority.
+
+(2) After the service provider becomes aware of the loss or removal, they must report the loss or removal—
+
+- (a) immediately to a member of the Police; and
+- (b) as soon as is reasonably practicable to the Director-General of Health (but, in any case, before the end of the following month).
+
+<details><summary>Amendment history</summary>
+
+- Section 35DDH: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622982"></a>
+
+#### 35DDI Service provider must report data
+
+A service provider must report all test results that they provide to individuals, and the number of individuals advised of test results, to—
+
+- (a) the Director-General of Health; and
+- (b) a drug information body specified in regulations made under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 35DDI: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622984"></a>
+
+#### 35DDJ Service provider must keep records
+
+(1) A service provider must keep a record of—
+
+- (a) the number of tests carried out by the service provider; and
+- (b) the number of individuals advised of test results by the service provider; and
+- (c) for each drug or substance that the service provider tests and returns to the individual who submitted it for checking,—
+  - (i) the purported identity (if known) of the drug or substance; and
+  - (ii) the test result; and
+- (d) for each drug or substance that the service provider has in their possession for the purpose of disposal or arranging testing by an approved laboratory, the information specified in subsection (2); and
+- (e) for each drug or substance that the service provider has in their possession for the purpose of training, the information specified in subsection (3).
+
+(2) The information required by subsection (1)(d) is—
+
+- (a) the purported identity (if known) of the drug or substance; and
+- (b) if the drug or substance has been tested by the service provider, the test result; and
+- (c) the weight of the drug or substance; and
+- (d) whichever of the following applies:
+  - (i) if the drug or substance is disposed of by the service provider, how and when it was disposed of:
+  - (ii) if the drug or substance is provided to another person for disposal, when, how, and to whom it was provided:
+  - (iii) if the drug or substance is provided to an approved laboratory for testing, when, how, and to which laboratory it was provided.
+
+(3) The information required by subsection (1)(e) is—
+
+- (a) the identity of the drug or substance as indicated by testing performed by the service provider or an approved laboratory; and
+- (b) the weight of the drug or substance; and
+- (c) if the drug or substance is destroyed while being used for training, how and when that occurred.
+
+(4) The service provider must retain each record for the period prescribed by regulations made under this Act.
+
+(5) In this section, **purported identity** means the identity under which the drug or substance is sold or supplied to the individual who presents it to the service provider (as reported to the service provider by that individual).
+
+<details><summary>Amendment history</summary>
+
+- Section 35DDJ: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622986"></a>
+
+#### 35DDK Service provider must facilitate monitoring
+
+(1) A service provider must,—
+
+- (a) if requested in writing by the Director-General of Health, provide the Director-General with any information that the Director-General reasonably requires to monitor the service provider’s compliance with this Act, its regulations, or their licence conditions; and
+- (b) allow an authorised person to access any site where the service provider is performing any of the functions specified in [section 35DB](#LMS622963).
+
+(2) An authorised person who accesses a site under subsection (1)(b)—
+
+- (a) must do so only for the purpose of monitoring the service provider’s compliance with this Act, its regulations, or their licence conditions; and
+- (b) must, if requested by the service provider, show the service provider written evidence of the person’s authorisation from the Director-General of Health; and
+- (c) must make all reasonable efforts to avoid disrupting the service provider in their performance of any of the functions specified in [section 35DB](#LMS622963); and
+- (d) must not be present in a part of the site where an individual is presenting a drug or substance for checking or being advised of the results of testing of the drug or substance (unless the individual gives their express permission for the authorised person to be present); and
+- (e) must not make a visual or audio recording of—
+  - (i) the site; or
+  - (ii) any individual who presents a drug or substance to the service provider for checking or is advised of the results of testing of the drug or substance; or
+  - (iii) any individual who surrenders a drug or substance to the service provider for disposal.
+
+(3) In this section, **authorised person** means a person who, for the purpose of monitoring service providers’ compliance with this Act, its regulations, and their licence conditions, is authorised by the Director-General of Health to access sites where service providers perform any of the functions specified in [section 35DB](#LMS622963).
+
+<details><summary>Amendment history</summary>
+
+- Section 35DDK: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+### Drug and substance checking: offences and other matters
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622988"></a>
+
+#### 35DE Offence relating to breach of conditions of licence
+
+(1) A service provider must not breach any conditions of their licence.
+
+(2) A service provider commits an offence and is liable on conviction to a fine not exceeding $5,000 if the service provider, without reasonable excuse, contravenes subsection (1).
+
+(3) However, this section does not apply to a contravention of the condition set out in [section 35DDF](#LMS622979) (service provider must provide accurate and appropriate harm reduction advice with test results).
+
+<details><summary>Amendment history</summary>
+
+- Section 35DE: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622989"></a>
+
+#### 35DF Offence to provide checking services, etc, without being licensed
+
+(1) A person must not carry out any of the functions specified in [section 35DB(1)(b) to (e)](#LMS622963) without being licensed as a service provider under [section 35DA](#LMS622962).
+
+(2) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person, without reasonable excuse, contravenes subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 35DF: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622990"></a>
+
+#### 35DG Liability of responsible persons, etc, if service provider is entity
+
+(1) This section applies (instead of [section 17](#DLM436425)) if a service provider that is an entity commits an offence against this Act.
+
+(2) Every responsible person and person concerned in the management of the entity commits the same offence if it is proved—
+
+- (a) that the act that constituted the offence took place with the authority, permission, or consent of the responsible person or person concerned in the management of the entity; or
+- (b) that the responsible person or person concerned in the management of the entity knew, or could reasonably be expected to have known, that the offence was to be or was being committed and failed to take all reasonable steps to prevent or stop it.
+
+(3) A responsible person or person concerned in the management of the entity may be convicted of the offence even if the entity is not convicted of the offence.
+
+(4) This section applies to a person concerned in the management of an entity despite [section 35DH](#LMS622991).
+
+<details><summary>Amendment history</summary>
+
+- Section 35DG: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622991"></a>
+
+#### 35DH Protections from liabilities of service provider
+
+(1) A worker of a service provider is not liable for anything they do or fail to do in the course of the performance or intended performance of the service provider’s functions, unless it is shown that they acted in bad faith or without reasonable care.
+
+(2) A worker of a service provider is not liable for any liability of the service provider.
+
+<details><summary>Amendment history</summary>
+
+- Section 35DH: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622992"></a>
+
+#### 35DI Use of service and test result not admissible in civil or criminal proceedings
+
+The following is not admissible as evidence in civil or criminal proceedings against an individual who presents a drug or substance for checking by a service provider:
+
+- (a) evidence that the individual presented a drug or substance to the service provider or in any other way used services of the service provider that relate to the functions specified in [section 35DB](#LMS622963):
+- (b) the result of a test carried out by the service provider in relation to the drug or substance.
+
+<details><summary>Amendment history</summary>
+
+- Section 35DI: inserted, on 7 December 2021, by [section 10](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493321) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+### Drug and substance checking
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 7 December 2021, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 
 </details>
 
@@ -2217,159 +2665,109 @@ is sufficient evidence of that fact.
 
 #### 35DA Drug and substance checking service providers
 
-(1) The Director-General of Health may, by notice,—
-
-- (a) appoint drug and substance checking service providers to perform the functions specified in [section 35DB](#LMS437505); and
-- (b) specify reasonable terms and conditions that an appointment is subject to.
-
-(2) The Ministry of Health must publish on its Internet site a list of service providers appointed under subsection (1) and the terms and conditions to which a service provider’s appointment is subject.
-
-(3) A notice under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 35DA: inserted, on 8 December 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
-- Section 35DA(1): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 35DA(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 35DA: repealed, on 7 December 2021, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS437505"></a>
 
 #### 35DB Functions of service provider
 
-(1) The functions of a service provider are to—
-
-- (a) provide information and harm reduction advice to help individuals make informed decisions about drug and psychoactive substance use:
-- (b) test any drug or substance (which may be a controlled drug or psychoactive substance) that an individual presents for checking to ascertain the composition and likely identity of the drug or substance:
-- (c) advise the individual who presented a drug or substance for checking of the outcome of the testing:
-- (d) return a drug or substance to the individual who presented it for checking:
-- (e) dispose of any sample of a controlled drug or substance used in testing:
-- (f) dispose of, or arrange for the disposal of, any drug or substance surrendered by any individual for disposal:
-- (g) arrange for a sample of a drug or substance to be tested by an approved laboratory.
-
-(2) A service provider must perform the functions referred to in subsection (1)(e) and (f) in accordance with the terms and conditions of their appointment.
-
-(3) In this section and [sections 35DG](#LMS437511) and [35DI](#LMS437514), **drug or substance** includes a sample of a drug or substance.
-
 <details><summary>Amendment history</summary>
 
-- Section 35DB: inserted, on 8 December 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 35DB: repealed, on 7 December 2021, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS437507"></a>
 
 #### 35DC Possession or supply of controlled drug for purpose of performing functions
 
-(1) A service provider may, for the purpose of performing the provider’s functions,—
-
-- (a) possess a controlled drug:
-- (b) return a controlled drug to the individual who submitted it for checking:
-- (c) send a controlled drug to an approved laboratory for testing.
-
-(2) Subsection (1) is subject to the service provider’s terms and conditions of appointment.
-
-(3) In this section and [section 35DD](#LMS437508), **controlled drug** includes a sample of a controlled drug.
-
 <details><summary>Amendment history</summary>
 
-- Section 35DC: inserted, on 8 December 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 35DC: repealed, on 7 December 2021, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS437508"></a>
 
 #### 35DD Supplying or surrendering controlled drug to service provider
 
-An individual may—
-
-- (a) supply a controlled drug to a service provider for the purpose of checking:
-- (b) surrender a controlled drug to a service provider for the purpose of disposal.
-
 <details><summary>Amendment history</summary>
 
-- Section 35DD: inserted, on 8 December 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 35DD: repealed, on 7 December 2021, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS437509"></a>
 
 #### 35DE Offence relating to breach of terms or conditions of appointment
 
-(1) A person appointed as a service provider must not breach any terms or conditions of their appointment.
-
-(2) A person commits an offence and is liable on conviction to a fine not exceeding $5,000 if the person, without reasonable excuse, contravenes subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 35DE: inserted, on 8 December 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 35DE: repealed, on 7 December 2021, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS437510"></a>
 
 #### 35DF Offence to provide checking services, etc, without being appointed under section 35DA
 
-(1) A person must not carry out any of the functions specified in [section 35DB(1)(b) to (e)](#LMS437505) without being appointed as a service provider under [section 35DA](#LMS437503).
-
-(2) A person commits an offence and is liable on conviction to a fine not exceeding $5,000 if the person, without reasonable excuse, contravenes subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 35DF: inserted, on 8 December 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 35DF: repealed, on 7 December 2021, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS437511"></a>
 
 #### 35DG Service providers not to collect, etc, personal information
 
-A service provider must not collect, maintain, use, or disclose any personal information relating to an individual from whom the service provider receives any drug or substance for checking or disposal.
-
 <details><summary>Amendment history</summary>
 
-- Section 35DG: inserted, on 8 December 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 35DG: repealed, on 7 December 2021, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS437513"></a>
 
 #### 35DH Protections from liabilities of service provider
 
-(1) An employee or a volunteer of a service provider is not liable for anything they do or fail to do in the course of the performance or intended performance of the service provider’s functions, unless it is shown that they acted in bad faith or without reasonable care.
-
-(2) An employee or a volunteer of a service provider is not liable for any liability of the service provider.
-
-(3) In this section, **volunteer** means a person who is acting on a voluntary basis (whether or not the person receives out-of-pocket expenses).
-
 <details><summary>Amendment history</summary>
 
-- Section 35DH: inserted, on 8 December 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 35DH: repealed, on 7 December 2021, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS437514"></a>
 
 #### 35DI Test result not admissible in criminal proceedings
 
-The result of a test carried out by a service provider in relation to any drug or substance is not admissible as evidence in any criminal proceedings against the individual from whom the drug or substance was received.
-
 <details><summary>Amendment history</summary>
 
-- Section 35DI: inserted, on 8 December 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 35DI: repealed, on 7 December 2021, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 
 </details>
+
+*\[Repealed\]*
 
 ### Review of certain provisions
 
@@ -2543,6 +2941,53 @@ The result of a test carried out by a service provider in relation to any drug o
 
 </details>
 
+<a id="LMS623100"></a>
+
+#### 37B Regulations relating to drug and substance checking service providers
+
+(1) Without limiting [section 37](#DLM436563), the Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for 1 or more of the following purposes:
+
+- (a) prescribing any particulars, information, documents, or other material that must be included in or with an application for a licence to be a drug and substance checking service provider (a **licence**):
+- (b) prescribing the form of licences:
+- (c) prescribing conditions of licences:
+- (d) providing for the renewal of licences:
+- (e) specifying a drug information body for the purposes of [section 35DDI](#LMS622982):
+- (f) prescribing the period for which service providers must retain the records required by [section 35DDJ](#LMS622984).
+
+(2) Regulations made under subsection (1)(c) may (without limitation) prescribe conditions that specify—
+
+- (a) how the service provider must comply with any of the conditions imposed by [sections 35DDA to 35DDK](#LMS622968); or
+- (b) other requirements that relate to any of those conditions.
+
+(3) Regulations made under subsection (1)(d) may (without limitation)—
+
+- (a) provide for a licence to continue in effect (despite [clause 8](#LMS622949) of Schedule 6) if an application to renew the licence is made within a specified period:
+- (b) prescribe any particulars, information, documents, or other material that must be included in or with an application to renew a licence:
+- (c) provide for the Director-General of Health to—
+  - (i) require particulars, information, documents, or other material to be included in or with an application to renew a licence:
+  - (ii) refuse to process an application if a required particular, piece of information, document, or piece of other material is not included in or with an application:
+  - (iii) require further particulars, information, documents, or other material to be provided before deciding whether to renew a licence:
+- (d) prescribe criteria for the renewal of licences:
+- (e) provide for the review of decisions relating to applications for the renewal of licences.
+
+(4) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 37B: inserted, on 7 December 2021, by [section 11](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS535100) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
 <a id="DLM436570"></a>
 
 #### 38 Effect on Poisons Act 1960
@@ -2579,6 +3024,121 @@ The following Orders in Council are hereby revoked, namely:
 #### 41 Application to Niue
 
 *Amendment(s) incorporated in the [Act(s)](../1966/38-niue-act-1966.md#DLM377700)*.
+
+<a id="LMS623116"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2AA](#LMS622586)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 7 December 2021, by [section 12](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493323) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS623115"></a>
+
+## Part 1 Provisions relating to Drug and Substance Checking Legislation Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 7 December 2021, by [section 12](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493323) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS623109"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**existing service provider** means a drug and substance checking service provider who—
+
+- (a) was appointed under old section 35DA; and
+- (b) still held the appointment immediately before old section 35DA was repealed
+
+**old section 35DA** means section 35DA as it was immediately before its repeal
+
+**repeal**, in relation to old section 35DA, means its repeal by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 7 December 2021, by [section 12](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493323) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+### Issue of licences under clause 4 of Schedule 6
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 December 2021, by [section 12](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493323) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS623111"></a>
+
+#### 2 When Director-General of Health may issue licences under clause 4 of Schedule 6
+
+The Director-General of Health may not issue a licence under [clause 4](#LMS622943) of Schedule 6 until regulations made under [section 37B](#LMS623100) come into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 7 December 2021, by [section 12](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493323) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+### Continuation of current appointments
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 December 2021, by [section 12](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493323) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS623113"></a>
+
+#### 3 Appointments of existing service providers continued
+
+(1) An existing service provider must be treated as still holding an appointment under old section 35DA for the period that—
+
+- (a) starts immediately after the repeal of old section 35DA (regardless of whether that is on or before the commencement of the [Drug and Substance Checking Legislation Act 2021](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493278)); and
+- (b) ends under [clause 4](#LMS623114) of this schedule.
+
+(2) For the purposes of subclause (1),—
+
+- (a) this Act and the [Psychoactive Substances Act 2013](../2013/53-psychoactive-substances-act-2013.md#DLM5042900), as they were immediately before their amendment by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of Part 1 and [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of Part 2 of the Drug and Substance Checking Legislation Act 2020, continue to apply in relation to the existing service provider; and
+- (b) the terms and conditions of the existing service provider’s appointment are the same as those that applied immediately before that amendment.
+
+(3) [Section 109(3A)](../1981/118-medicines-act-1981.md#DLM56587) of the Medicines Act 1981 applies to the existing service provider as if they held a licence issued under [clause 4](#LMS622943) of Schedule 6 (and the terms and conditions of their appointment were the conditions of their licence).
+
+(4) Subclause (1)—
+
+- (a) applies despite any limit imposed on the duration of the appointment by the Director-General of Health before this clause comes into force; but
+- (b) does not limit the Director-General’s authority to revoke the appointment after this clause comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 7 December 2021, by [section 12](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493323) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS623114"></a>
+
+#### 4 When continued appointments end
+
+(1) An existing service provider’s appointment ends if they do not apply for a licence to be issued under [clause 4](#LMS622943) of Schedule 6 within 1 month after regulations made under [section 37B](#LMS623100) come into force.
+
+(2) If an existing service provider applies for a licence before the deadline under subclause (1), their appointment ends when—
+
+- (a) the Director-General of Health issues the existing service provider a licence under [clause 4](#LMS622943) of Schedule 6; or
+- (b) the Director-General of Health decides not to issue the existing service provider a licence under that clause and their right of review under [clause 11](#LMS622954) of Schedule 6 is exhausted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 7 December 2021, by [section 12](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493323) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
 
 <a id="DLM436576"></a>
 
@@ -3923,6 +4483,388 @@ The controlled drugs listed in the first column are presumed to be for supply at
 
 Any controlled drug not specified in [clause 1](#DLM1269151) is presumed to be for supply at and over the level of 56 grams.
 
+<a id="LMS622961"></a>
+
+## Schedule 6 Licensing of drug and substance checking service providers
+
+[s 35DA](#LMS622962)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: inserted, on 7 December 2021, by [section 13](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS534946) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+### Issuing of licences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 December 2021, by [section 13](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS534946) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622936"></a>
+
+#### 1 Application for licence
+
+(1) An individual or entity may apply to the Director-General of Health for a licence to be a drug and substance checking service provider.
+
+(2) An application must—
+
+- (a) be in a form or manner approved by the Director-General of Health or prescribed by regulations made under this Act; and
+- (b) include or be accompanied by particulars, information, documents, or other material required by the Director-General or prescribed by regulations made under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 1: inserted, on 7 December 2021, by [section 13](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS534946) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622937"></a>
+
+#### 2 Director-General of Health may refuse to process application for licence
+
+(1) The Director-General of Health may refuse to process an application for a licence if the application does not comply with [clause 1](#LMS622936).
+
+(2) If the Director-General of Health refuses to process an application, the Director-General must give the applicant written notice of the refusal and the reasons for it.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 2: inserted, on 7 December 2021, by [section 13](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS534946) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622938"></a>
+
+#### 3 Director-General of Health may request further information, etc
+
+(1) The Director-General of Health may request an applicant for a licence to supply further particulars, information, documents, or other material before deciding whether to issue the licence.
+
+(2) An application for a licence lapses if the further particulars, information, documents, or other material requested is not supplied within—
+
+- (a) 30 days after the date of the request; or
+- (b) any further time that the Director-General of Health may allow by written notice to the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 3: inserted, on 7 December 2021, by [section 13](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS534946) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622943"></a>
+
+#### 4 Decision on licence application
+
+(1) The Director-General of Health may issue a licence if satisfied that—
+
+- (a) the applicant is suitable; and
+- (b) the applicant’s proposed service model (including the proposed methods for testing drugs and substances) will enable the applicant to carry out their functions as a service provider to an appropriate standard; and
+- (c) the applicant will ensure that those functions are carried out to an appropriate standard; and
+- (d) the applicant will ensure that all of their workers who perform those functions are appropriately trained; and
+- (e) the applicant will ensure that all controlled drugs or psychoactive substances in the applicant’s possession are stored securely; and
+- (f) the information and harm reduction advice that the applicant proposes to provide to help individuals make informed decisions about drug and substance use is accurate and appropriate (having regard to the principles set out in [clause 6](#LMS622946)); and
+- (g) the applicant has given proper consideration to their obligations under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) (including how they will comply with the information privacy principles set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of that Act).
+
+(2) The Director-General of Health must not issue a licence without the Minister’s approval if any relevant person, or an entity of which any relevant person was a responsible person at the time of the conviction or revocation,—
+
+- (a) has been convicted of an offence against this Act or its regulations; or
+- (b) has had a licence under this Act revoked for failing to comply with a licence condition or a requirement of this Act or its regulations.
+
+(3) The Minister must not give their approval unless the Minister is satisfied that the applicant is suitable.
+
+(4) The Director-General of Health must decline an application if the Director-General is not satisfied of any of the matters listed in subclause (1).
+
+(5) If the Director-General of Health decides to decline an application, the Director-General must give the applicant written notice of the decision and the reasons for it.
+
+(6) In this clause,—
+
+**relevant person** means,—
+
+- (a) if the applicant is an individual, that individual:
+- (b) if the applicant is an entity, that entity and every responsible person
+
+**suitable**, in relation to an applicant, has the meaning given by [clause 5](#LMS622945).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 4: inserted, on 7 December 2021, by [section 13](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS534946) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622945"></a>
+
+#### 5 Deciding whether applicant is suitable
+
+(1) For the purposes of [clauses 4](#LMS622943) and [9](#LMS622951), an applicant is **suitable** if the Director-General of Health or the Minister (as the case may be) is satisfied that—
+
+- (a) the applicant will comply with this Act, its regulations, and the applicant’s licence conditions; and
+- (b) there is no other reason why the applicant would not be suitable.
+
+(2) The Director-General of Health or the Minister must have regard to the following when deciding whether subclause (1)(a) is met:
+
+- (a) whether the applicant (and, if the applicant is an entity, any responsible person) has been convicted of—
+  - (i) an offence against this Act, the [Psychoactive Substances Act 2013](../2013/53-psychoactive-substances-act-2013.md#DLM5042900), or the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789) (or any regulations made under any of those Acts); or
+  - (ii) a crime involving dishonesty (as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961); and
+- (b) whether there has been a serious or repeated failure by the applicant (and, if the applicant is an entity, any responsible person) to comply with any requirement of this Act or its regulations; and
+- (c) if the applicant or any responsible person has been convicted of an offence of a kind referred to in paragraph (a) or has been responsible for non-compliance of the kind referred to in paragraph (b),—
+  - (i) the nature, seriousness, and circumstances of the offending or non-compliance; and
+  - (ii) the relevance of the offending or non-compliance to the functions of service providers; and
+  - (iii) the time that has elapsed since the offending or non-compliance; and
+- (d) whether there are other grounds for considering that the applicant may fail to comply with any requirement of this Act, its regulations, or the applicant’s licence conditions.
+
+(3) The Director-General of Health or the Minister must have regard to the following when deciding whether subclause (1)(a) and (b) is met:
+
+- (a) any evidence provided by the applicant about their suitability; and
+- (b) any other matter that the Director-General or the Minister considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 5: inserted, on 7 December 2021, by [section 13](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS534946) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622946"></a>
+
+#### 6 Deciding whether information and harm reduction advice is accurate and appropriate
+
+For the purposes of [clauses 4](#LMS622943) and [9](#LMS622951), the Director-General of Health must have regard to the following principles when deciding whether information or harm reduction advice that has been given, or is proposed to be given, is accurate and appropriate:
+
+- (a) the information or advice should be based on the best information available at the time to the service provider:
+- (b) the information or advice should not consist solely of advice not to consume a drug or substance:
+- (c) the information or advice should not be of a kind that a reasonable person in the position of the individual receiving it would regard as stigmatising or expressing a moral judgement about them or their actions:
+- (d) the information or advice should be tailored as far as is reasonably practicable to the individual who is receiving it and their circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 6: inserted, on 7 December 2021, by [section 13](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS534946) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622947"></a>
+
+#### 7 Director-General of Health may impose, amend, and revoke conditions
+
+(1) The Director-General of Health may, by written notice to a service provider,—
+
+- (a) impose conditions on the service provider’s licence when issuing it:
+- (b) amend or revoke conditions, or impose new conditions, on the service provider’s licence after it has been issued.
+
+(2) The Director-General of Health may impose, amend, or revoke a condition only if the Director-General considers it is necessary or desirable after having regard to the functions of service providers and the criteria for issuing a licence under [clause 4](#LMS622943).
+
+(3) The Director-General of Health may amend or revoke a condition, or impose a new condition, under subclause (1)(b) only if—
+
+- (a) the Director-General has also—
+  - (i) given the service provider at least 21 days’ written notice of the proposed amendment, revocation, or new condition and the reasons for it; and
+  - (ii) had regard to the submissions (if any) made by the service provider about the proposed amendment, revocation, or new condition; or
+- (b) the service provider has requested or agreed to the amendment, revocation, or new condition.
+
+(4) The Director-General of Health must give a service provider written reasons for imposing a condition under subclause (1)(a) if the service provider asks the Director-General to do so.
+
+(5) A condition imposed under this clause—
+
+- (a) is in addition to the conditions imposed by [sections 35DDA to 35DDK](#LMS622968); and
+- (b) may specify—
+  - (i) how the service provider must comply with any of those conditions; or
+  - (ii) other requirements that relate to any of those conditions.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 7: inserted, on 7 December 2021, by [section 13](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS534946) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+### Duration of licences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 December 2021, by [section 13](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS534946) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622949"></a>
+
+#### 8 Duration of licence
+
+(1) A service provider’s licence remains in force until the close of the third anniversary of the date on which it was issued, unless—
+
+- (a) the Director-General of Health specifies a shorter period for the licence; or
+- (b) the licence is cancelled under [clause 9](#LMS622951); or
+- (c) the service provider surrenders the licence under [clause 10](#LMS622952).
+
+(2) The Director-General of Health must give the service provider written reasons for specifying a shorter licence period under subclause (1)(a).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 8: inserted, on 7 December 2021, by [section 13](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS534946) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+### Suspension, cancellation, or surrender of licences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 December 2021, by [section 13](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS534946) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622951"></a>
+
+#### 9 Director-General of Health may suspend or cancel licence
+
+(1) The Director-General of Health may suspend or cancel a service provider’s licence if, at any time after the licence has been issued, the Director-General is satisfied of 1 or more of the following:
+
+- (a) that the information provided in or with the service provider’s licence application was materially false or misleading:
+- (b) that the service provider has breached 1 or more conditions of their licence:
+- (c) that the service provider is no longer suitable (as defined in [clause 5](#LMS622945), which applies as if the service provider were an applicant).
+
+(2) The Director-General of Health must have regard to the principles set out in [clause 6](#LMS622946) when deciding whether a service provider has breached the condition set out in [section 35DDF](#LMS622979) (service provider must provide accurate and appropriate harm reduction advice with test results).
+
+(3) The Director-General of Health may suspend a service provider’s licence, for a period of time that is reasonable in the circumstances, to enable the Director-General to consider whether to cancel the licence.
+
+(4) The Director-General of Health may cancel a service provider’s licence only after—
+
+- (a) giving the service provider a reasonable opportunity to be heard; and
+- (b) considering any evidence provided by the service provider; and
+- (c) considering submissions made by the service provider.
+
+(5) If the Director-General of Health decides to suspend or cancel a service provider’s licence, the Director-General must give the service provider written notice of the decision and the reasons for it.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 9: inserted, on 7 December 2021, by [section 13](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS534946) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622952"></a>
+
+#### 10 Surrender of licence by service provider
+
+(1) A service provider must surrender their licence by giving written notice to the Director-General of Health if the service provider no longer performs any of the functions of a service provider.
+
+(2) The service provider must give the notice within 30 days after ceasing to perform the functions of a service provider.
+
+(3) A service provider may surrender their licence by giving written notice to the Director-General of Health at any other time.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 10: inserted, on 7 December 2021, by [section 13](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS534946) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+### Review of decisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 December 2021, by [section 13](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS534946) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622954"></a>
+
+#### 11 Application for review of decision
+
+(1) An individual or entity may apply for a review of the Director-General of Health’s decision to—
+
+- (a) decline to issue a licence to the individual or entity under [clause 4](#LMS622943); or
+- (b) impose, amend, or revoke a condition on the licence of the individual or entity under [clause 7](#LMS622947); or
+- (c) suspend or cancel the licence of the individual or entity under [clause 9](#LMS622951).
+
+(2) The individual or entity must apply to the Director-General of Health before the close of the 14th day after the day on which they receive written notice of the decision.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 11: inserted, on 7 December 2021, by [section 13](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS534946) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622956"></a>
+
+#### 12 Decision on application for review
+
+(1) After receiving the application for review under [clause 11](#LMS622954), the Director-General of Health must appoint a person to conduct the review (the **reviewer**).
+
+(2) The reviewer may be an employee of the Ministry of Health but must not have had any previous involvement in the case.
+
+(3) If, after conducting the review, the reviewer—
+
+- (a) considers the decision well founded, the reviewer must recommend that the decision be confirmed:
+- (b) does not consider the decision well founded, the reviewer must recommend that the decision be reconsidered.
+
+(4) After considering the reviewer’s recommendation, the Director-General of Health must—
+
+- (a) confirm the decision or make a new decision; and
+- (b) give the applicant written notice of the confirmed or new decision and the reasons for it.
+
+(5) The notice has effect as soon as it is given to the applicant.
+
+(6) The Director-General of Health must make a decision under this clause before the close of the 60th day after the day on which the Director-General receives the application for review.
+
+(7) However, the Director-General of Health may extend that period for as long as is reasonably necessary if the applicant fails to provide, within a reasonable time, information reasonably required by the reviewer to carry out the review or by the Director-General to make the decision.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 12: inserted, on 7 December 2021, by [section 13](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS534946) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622957"></a>
+
+#### 13 What service provider may do while decision to suspend or cancel licence is under review
+
+(1) This clause applies to the period that—
+
+- (a) starts when a service provider whose licence has been suspended or cancelled under [clause 9](#LMS622951) applies for a review of the decision to suspend or cancel the licence in accordance with [clause 11](#LMS622954); and
+- (b) ends when the Director-General of Health gives written notice of the Director-General’s confirmed or new decision under [clause 12(4)(b)](#LMS622956).
+
+(2) Despite the suspension or cancellation of the service provider’s licence, the service provider may perform—
+
+- (a) the functions of a service provider that are specified in [section 35DB(1)(e) to (g)](#LMS622963) (which relate to disposing of, or arranging for the testing of, drugs or substances); and
+- (b) any other function of a service provider with the Director-General of Health’s approval.
+
+(3) The Director-General of Health may, by written notice to the service provider, impose additional conditions on the service provider’s licence that the Director-General considers necessary or desirable after having regard to the reasons for the original decision to suspend or cancel the licence.
+
+(4) The Director-General of Health must give a service provider written reasons for imposing an additional condition if the service provider asks the Director-General to do so.
+
+(5) An additional condition ceases to have effect when the Director-General of Health gives written notice of the confirmed or new decision.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 13: inserted, on 7 December 2021, by [section 13](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS534946) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+### Other matters
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 December 2021, by [section 13](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS534946) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622959"></a>
+
+#### 14 Licence is not transferable
+
+A licence issued to a service provider is not transferable to another individual or entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 14: inserted, on 7 December 2021, by [section 13](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS534946) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
+<a id="LMS622960"></a>
+
+#### 15 Director-General of Health must ensure that list of service providers is published
+
+The Director-General of Health must ensure that an up-to-date list of service providers is published on an Internet site that is maintained by or on behalf of the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 15: inserted, on 7 December 2021, by [section 13](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS534946) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+
+</details>
+
 **Misuse of Drugs Amendment Act 1978**
 
 1978-10-16
@@ -4865,11 +5807,13 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Drug and Substance Checking Legislation Act 2021 (2021 No 50): [Part 1](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS493324)
+
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 79](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS516171)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
-Drug and Substance Checking Legislation Act 2020 (2020 No 63): Part 1 [subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md)
+Drug and Substance Checking Legislation Act 2020 (2020 No 63): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
