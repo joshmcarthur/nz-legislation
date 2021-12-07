@@ -10,9 +10,9 @@ gazetted: "1977-03-09"
 
 # Misuse of Drugs Regulations 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2021-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 7 December 2021
 
 Denis Blundell, Governor-General
 
@@ -22,9 +22,9 @@ At the Government House at Wellington this 8th day of March 1977
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Health.
 
@@ -941,8 +941,11 @@ provided that in cases of emergency a controlled drug may be supplied without th
   - pholcodine linctus, strong:
 - (c) *\[Revoked\]*
 - (d) any controlled drug for the time being named or described in [Part 5](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436749) of Schedule 3 of the Act:
-- (e) a preparation of pseudoephedrine as described in paragraph (b) of the definition of partially exempted drug.
+- (e) a preparation of pseudoephedrine as described in paragraph (b) of the definition of partially exempted drug:
+- (f) a controlled drug that is in the possession of a drug and substance checking service provider if the service provider has possession of the controlled drug in the course of performing the service provider’s functions.
 - (f) *\[Revoked\]*
+
+(4AAA) Subclause (4)(f) is subject to the conditions of the service provider’s licence.
 
 (4A) This regulation does not apply in respect of the possession of a product by a person who holds a licence to operate a pharmacy under the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789) if the product—
 
@@ -970,7 +973,9 @@ provided that a room shall be deemed to be attended—
 - Regulation 28(4)(c): revoked, on 11 October 2001, by regulation 11 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 - Regulation 28(4)(d): inserted, on 19 May 1978, by regulation 3(1) of the Misuse of Drugs Regulations 1977, Amendment No 2 (SR 1978/142).
 - Regulation 28(4)(e): inserted, on 15 October 2004, by regulation 7 of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
+- Regulation 28(4)(f): inserted, on 7 December 2021, by [section 21(1)](../../../act/public/2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS533264) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
 - Regulation 28(4)(f): revoked, on 18 December 2018, by [section 12(5)](../../../act/public/2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518730) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
+- Regulation 28(4AAA): inserted, on 7 December 2021, by [section 21(2)](../../../act/public/2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS533264) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
 - Regulation 28(4A): inserted, on 7 September 2017, by [regulation 7(2)](../2017/198-misuse-of-drugs-amendment-regulations-2017.md#DLM7371414) of the Misuse of Drugs Amendment Regulations 2017 (LI 2017/198).
 - Regulation 28(6): revoked, on 19 May 1978, by regulation 3(2) of the Misuse of Drugs Regulations 1977, Amendment No 2 (SR 1978/142).
 
@@ -1732,25 +1737,29 @@ Signature:
 
 P G Millen,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 10 March 1977.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Misuse of Drugs Regulations 1977 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Misuse of Drugs Regulations 1977 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Drug and Substance Checking Legislation Act 2021 (2021 No 50): [section 21](../../../act/public/2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS533264)
 
 Misuse of Drugs (Medicinal Cannabis) Regulations 2019 (LI 2019/321): [regulations 87–89](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285401)
 
