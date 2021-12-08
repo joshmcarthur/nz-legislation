@@ -9,11 +9,25 @@ assent: "2020-12-07"
 
 # Drug and Substance Checking Legislation Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/63/en/2020-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/63/en/2021-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 December 2021
 
 **Assent:** 7 December 2020
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Drug and Substance Checking Legislation Act 2020: repealed, on 8 December 2021, by [section 3](#LMS430932).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -315,10 +329,22 @@ Repeal [section 70(2A)](../2013/53-psychoactive-substances-act-2013.md#DLM504309
 
 Repeal [section 71(2A) and (2B)](../2013/53-psychoactive-substances-act-2013.md#DLM5043097).
 
-**Legislative history**
+**Notes**
 
-2020-12-01 Introduction (Bill 4–1), first reading, second reading, committee of the whole House, third reading
+### 1 General
 
-2020-12-07 Royal assent
+This is a consolidation of the Drug and Substance Checking Legislation Act 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-This Act is administered by the Ministry of Health.
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Drug and Substance Checking Legislation Act 2020 (2020 No 63): [section 3](#LMS430932)
