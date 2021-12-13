@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2021-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2021
+**Version as at:** 13 December 2021
 
 **Assent:** 25 October 1956
 
@@ -222,6 +222,18 @@ An Act to consolidate and amend the law relating to public health
 
 </details>
 
+<a id="LMS629880"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS630088) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 13 December 2021, by [section 4](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#DLM7033741) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+</details>
+
 <a id="DLM306472"></a>
 
 #### 3 Power of Governor-General in Council to amend Schedules
@@ -229,7 +241,7 @@ An Act to consolidate and amend the law relating to public health
 (1) The Governor-General may from time to time, by Order in Council,—
 
 - (a) add to or omit from any of the lists of notifiable infectious diseases, infectious diseases, and notifiable diseases set out in [Schedules 1](#DLM308729) and [2](#DLM308746) the name or description of any disease; or
-- (b) add to or omit from the list of offensive trades set out in [Schedule 3](#DLM308754), or the list of chemical works set out in [Schedule 4](#DLM308761), or the list of noxious or offensive gases set out in [Schedule 5](#DLM308763), the name or description of any trade, business, manufacture, undertaking, works, gas, or fumes,—
+- (b) add to or omit from the list of offensive trades set out in [Schedule 3](#DLM308754)—
 
 or otherwise amend any such list, and every such Order in Council shall have effect according to its tenor.
 
@@ -249,6 +261,7 @@ or otherwise amend any such list, and every such Order in Council shall have eff
 
 <details><summary>Amendment history</summary>
 
+- Section 3(1)(b): amended, on 13 December 2021, by [section 7](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#DLM7033759) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
 - Section 3(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -839,7 +852,7 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 - (e) any member of the New Zealand Defence Force, for the purposes of administering the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) or the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972):
 - (f) any constable, for the purposes of exercising or performing any of that person's powers, duties, or functions:
 - (g) any employee of the Ministry of Health, for the purposes of—
-  - (i) administering this Act or the Hospitals Act 1957; or
+  - (i) administering this Act; or
   - (ii) compiling statistics for health purposes:
 - (h) any employee of the Ministry of Agriculture and Forestry authorised by the chief executive of that Ministry to receive the information, for the purposes of administering the Meat Act 1981 or the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501):
 - (i) any employee of the New Zealand Transport Agency, for statistical or research purposes in relation to road safety or the environment:
@@ -865,6 +878,7 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 - Section 22C(2)(d): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 22C(2)(d): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 22C(2)(f): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 22C(2)(g)(i): amended, on 13 December 2021, by [section 8](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#DLM7033760) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
 - Section 22C(2)(h): replaced, on 1 November 1999, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Section 22C(2)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 22C(2)(j): replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
@@ -3457,7 +3471,7 @@ A person commits an offence and is liable on conviction to imprisonment for a te
 
 #### 74B Medical laboratories may be required to give notice of cases of disease during epidemic
 
-(1) Before the commencement of [section 8](#DLM306521), an epidemic management notice may provide for this Act to have effect as if [section 74AA](#DLM307228) (as to be inserted by that section) were already in force, but in relation only to the disease stated in the notice.
+(1) Before the commencement of [section 8](../2006/86-health-amendment-act-2006.md#DLM404634) of the Health Amendment Act 2006, an epidemic management notice may provide for this Act to have effect as if [section 74AA](#DLM307228) (as to be inserted by that section) were already in force, but in relation only to the disease stated in the notice.
 
 (2) Unless the notice provides that [section 74AA](#DLM307228) is to apply to medical laboratories in stated parts of New Zealand only, the section applies to medical laboratories throughout New Zealand.
 
@@ -3471,6 +3485,7 @@ A person commits an offence and is liable on conviction to imprisonment for a te
 <details><summary>Amendment history</summary>
 
 - Section 74B: inserted, on 19 December 2006, by [section 9](../2006/86-health-amendment-act-2006.md#DLM404636) of the Health Amendment Act 2006 (2006 No 86).
+- Section 74B(1): amended, on 13 December 2021, by [section 9](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#DLM7033761) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
 
 </details>
 
@@ -6961,6 +6976,268 @@ A person who is alleged to have committed an infringement offence may either—
 
 </details>
 
+<a id="LMS629882"></a>
+
+## Part 5A Fluoridation of drinking water
+
+<details><summary>Amendment history</summary>
+
+- Part 5A: inserted, on 13 December 2021, by [section 5](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#LMS479944) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+</details>
+
+<a id="LMS629885"></a>
+
+#### 116C Purpose
+
+The purpose of this Part is to—
+
+- (a) enable the Director-General to direct a local authority to add fluoride or not to add fluoride to drinking water supplied through its local authority supply; and
+- (b) require the local authority to comply with the direction.
+
+<details><summary>Amendment history</summary>
+
+- Section 116C: inserted, on 13 December 2021, by [section 5](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#LMS479944) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+</details>
+
+<a id="LMS629887"></a>
+
+#### 116D Interpretation
+
+In this Part,—
+
+**drinking water**—
+
+- (a) means water that is used for—
+  - (i) human consumption; or
+  - (ii) oral hygiene; or
+  - (iii) preparing food, drink, or other products for human consumption; or
+  - (iv) washing utensils that are used for eating and drinking, or for preparing, serving, or storing food or drink for human consumption; but
+- (b) does not include bottled water that is prepared or manufactured by a food business, and is regulated, under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802)
+
+**local authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
+**local authority supply** means the infrastructure and processes that—
+
+- (a) are used by a local government organisation to abstract, store, treat, transmit, or transport drinking water for supply to consumers; and
+- (b) are controlled by a local authority
+
+**local government organisation** means a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation that provides water services.
+
+<details><summary>Amendment history</summary>
+
+- Section 116D: inserted, on 13 December 2021, by [section 5](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#LMS479944) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+</details>
+
+<a id="LMS629889"></a>
+
+### Subpart 1 Direction relating to fluoridation of drinking water supply
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 13 December 2021, by [section 5](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#LMS479944) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+</details>
+
+<a id="LMS629891"></a>
+
+#### 116E Director-General may direct local authority to add or not to add fluoride to drinking water
+
+(1) The Director-General may direct a local authority to add or not to add fluoride to drinking water supplied through its local authority supply.
+
+(2) The Director-General must seek and consider advice from the Director of Public Health on the matters in subsection (3)(a) and (b)(i) before deciding whether to make a direction.
+
+(3) Before making a direction, the Director-General must consider—
+
+- (a) scientific evidence on the effectiveness of adding fluoride to drinking water in reducing the prevalence and severity of dental decay; and
+- (b) whether the benefits of adding fluoride to the drinking water outweigh the financial costs, taking into account—
+  - (i) the state or likely state of the oral health of a population group or community where the local authority supply is situated; and
+  - (ii) the number of people who are reasonably likely to receive drinking water from the local authority supply; and
+  - (iii) the likely financial cost and savings of adding fluoride to the drinking water, including any additional financial costs of ongoing management and monitoring.
+
+(4) For the purpose of subsection (3)(b)(i), the Director-General may take into account any evidence that the Director-General considers relevant.
+
+(5) As soon as practicable after making a direction, the Director-General must publish the direction and the reasons for the decision to make the direction on the Ministry of Health’s Internet site.
+
+<details><summary>Amendment history</summary>
+
+- Section 116E: inserted, on 13 December 2021, by [section 5](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#LMS479944) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+</details>
+
+<a id="LMS629893"></a>
+
+#### 116F Contents of direction
+
+(1) A direction must specify a date by which the local authority must comply with the direction, which must not be earlier than the date by which the Director-General considers it would be reasonably practicable for the local authority to comply.
+
+(2) A direction to add fluoride to drinking water must specify the level at which fluoride must be added.
+
+(3) A direction to add fluoride to drinking water may allow the local authority to supply, at 1 or more specified sites, water to which fluoride has not been added.
+
+<details><summary>Amendment history</summary>
+
+- Section 116F: inserted, on 13 December 2021, by [section 5](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#LMS479944) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+</details>
+
+<a id="LMS629907"></a>
+
+#### 116G Engagement with local authority
+
+(1) Before making a direction to add fluoride to drinking water, the Director-General must invite written comments from the relevant local authority on—
+
+- (a) the estimated financial cost of adding fluoride to the drinking water, including any additional costs of ongoing management and monitoring; and
+- (b) the date by which the local authority would be able to comply with a direction.
+
+(2) The Director-General must give the local authority at least 40 working days from the issuing of the invitation to provide its comments.
+
+(3) If the local authority provides comments within the specified time, the Director-General must—
+
+- (a) have regard to the comments; and
+- (b) if the Director-General decides to make a direction, summarise and respond to the comments in the reasons for the decision published under [section 116E(5)](#LMS629891).
+
+<details><summary>Amendment history</summary>
+
+- Section 116G: inserted, on 13 December 2021, by [section 5](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#LMS479944) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+</details>
+
+<a id="LMS629964"></a>
+
+#### 116H Local authority not required to consult
+
+A local authority that receives a direction under [section 116E](#LMS629891) or an invitation to comment under [section 116G](#LMS629907) is not required to consult on any matter related to the direction or invitation.
+
+<details><summary>Amendment history</summary>
+
+- Section 116H: inserted, on 13 December 2021, by [section 5](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#LMS479944) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+</details>
+
+<a id="LMS629969"></a>
+
+#### 116I Local authority must comply with direction
+
+(1) A local authority that receives a direction under [section 116E](#LMS629891) must comply with the direction. (*See* [Part 1](#LMS630098) of Schedule 1AA for the obligations of a local authority that does not receive a direction.)
+
+(2) If the direction requires fluoride to be added to drinking water, the local authority must take all practicable steps to ensure that the specified level of fluoride is present in the water immediately before it is available for consumption.
+
+(3) Subsection (2) does not apply to a site specified under [section 116F(3)](#LMS629893).
+
+<details><summary>Amendment history</summary>
+
+- Section 116I: inserted, on 13 December 2021, by [section 5](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#LMS479944) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+</details>
+
+<a id="LMS629971"></a>
+
+### Subpart 2 Offences
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 13 December 2021, by [section 5](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#LMS479944) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+</details>
+
+<a id="LMS630011"></a>
+
+#### 116J Offence to contravene or permit contravention of section 116I
+
+(1) A local authority that contravenes or permits the contravention of [section 116I](#LMS629969)—
+
+- (a) commits an offence; and
+- (b) is liable on conviction to a fine not exceeding $200,000; and
+- (c) if the offence is a continuing one, is liable to a further fine not exceeding $10,000 for every day or part of a day during which the offence continues.
+
+(2) The continued existence of any thing, or the intermittent repetition of any action, that constitutes an offence under this section is a continuing offence for the purposes of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 116J: inserted, on 13 December 2021, by [section 5](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#LMS479944) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+</details>
+
+<a id="LMS630023"></a>
+
+#### 116K Strict liability and defence to offence
+
+(1) In a prosecution for an offence against [section 116J](#LMS630011), it is not necessary to prove that the defendant intended to commit the offence.
+
+(2) It is a defence to a prosecution if the defendant proves—
+
+- (a) that the defendant did not intend to commit the offence; and
+- (b) that the defendant took all practicable steps to prevent the commission of the offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 116K: inserted, on 13 December 2021, by [section 5](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#LMS479944) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+</details>
+
+<a id="LMS630027"></a>
+
+#### 116L Time for filing charging document
+
+Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period for filing a charging document in respect of an offence against [section 116J](#LMS630011) ends on the date that is 3 years after the date on which the offence was committed.
+
+<details><summary>Amendment history</summary>
+
+- Section 116L: inserted, on 13 December 2021, by [section 5](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#LMS479944) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+</details>
+
+<a id="LMS630030"></a>
+
+#### 116M Additional penalty for certain offences for commercial gain
+
+(1) If a person is convicted of an offence against [section 116J](#LMS630011), the court may (in addition to any penalty it may impose under that section) impose an order under subsection (2) if satisfied that the offence was committed in the course of producing a commercial gain.
+
+(2) The court may order the person to pay an amount not exceeding—
+
+- (a) 3 times the value of any commercial gain resulting from the commission of the offence; or
+- (b) if the person is a body corporate, and the value of any gain cannot be readily ascertained, 10% of the turnover of the body corporate and all of its interconnected bodies corporate (if any).
+
+(3) For the purposes of subsection (1), the value of any gain (if readily ascertainable) must be assessed by the court, and any amount ordered to be paid under subsection (2)(a) or (b) is recoverable in the same manner as a fine.
+
+(4) In this section, **interconnected** and **turnover** have the same meanings as in [section 2](../1986/5-commerce-act-1986.md#DLM87631) of the Commerce Act 1986.
+
+<details><summary>Amendment history</summary>
+
+- Section 116M: inserted, on 13 December 2021, by [section 5](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#LMS479944) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+</details>
+
+<a id="LMS630044"></a>
+
+#### 116N Liability of principal for acts of agents
+
+(1) If an offence is committed against [section 116J](#LMS630011) by any person (**person A**) acting as the agent (including any contractor) or employee of another person (**person B**), person B is, without prejudice to the liability of person A, liable under that section in the same manner and to the same extent as if they personally committed the offence.
+
+(2) Despite subsection (1), if proceedings are brought under that subsection, it is a good defence if the defendant proves,—
+
+- (a) in the case of a natural person (including a partner in a firm), that—
+  - (i) they did not know, and could not reasonably be expected to have known, that the offence was to be or was being committed; or
+  - (ii) they took all practicable steps to prevent the commission of the offence; or
+- (b) in the case of a body corporate, that—
+  - (i) neither the directors nor any person concerned in the management of the body corporate knew, or could reasonably be expected to have known, that the offence was to be or was being committed; or
+  - (ii) the body corporate took all practicable steps to prevent the commission of the offence; and
+- (c) in all cases, that the defendant took all practicable steps to remedy any effects of the act or omission giving rise to the offence.
+
+(3) If any body corporate is convicted of an offence against [section 116J](#LMS630011), every director and every person concerned in the management of the body corporate is also guilty of that offence if it is proved—
+
+- (a) that the act that constituted the offence took place with their authority, permission, or consent; and
+- (b) that they knew, or could reasonably be expected to have known, that the offence was to be or was being committed and failed to take all practicable steps to prevent or stop it.
+
+<details><summary>Amendment history</summary>
+
+- Section 116N: inserted, on 13 December 2021, by [section 5](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#LMS479944) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+</details>
+
 <a id="DLM307993"></a>
 
 ## Part 6 Regulations
@@ -7925,6 +8202,63 @@ Except so far as may be expressly provided in this Act, nothing in this Act shal
 
 </details>
 
+<a id="LMS630088"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2A](#LMS629880)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 13 December 2021, by [section 6](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#DLM7033757) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+</details>
+
+<a id="LMS630098"></a>
+
+## Part 1 Provisions relating to Health (Fluoridation of Drinking Water) Amendment Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Part 1: inserted, on 13 December 2021, by [section 6](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#DLM7033757) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+</details>
+
+<a id="LMS630269"></a>
+
+#### 1 Local authority must continue to add fluoride to drinking water
+
+(1) This clause applies to a local authority that, before this clause commences, adds fluoride to drinking water supplied through its local authority supply.
+
+(2) The local authority must continue to add fluoride to the water unless directed not to by the Director-General.
+
+(3) A local authority that contravenes or permits the contravention of subclause (2) commits an offence and is liable to the same penalty as if it had contravened or permitted the contravention of [section 116I](#LMS629969).
+
+(4) [Subpart 2](#LMS629971) of Part 5A applies to an offence against subclause (3) as if it were an offence against [section 116J](#LMS630011).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 13 December 2021, by [section 6](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#DLM7033757) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+</details>
+
+<a id="LMS630289"></a>
+
+#### 2 Local authority may add fluoride to drinking water in absence of direction
+
+(1) This clause applies to a local authority that,—
+
+- (a) before this clause commences, does not add fluoride to drinking water supplied through its local authority supply; and
+- (b) has never received a direction to add fluoride or not to add fluoride to drinking water supplied through its local authority supply.
+
+(2) The local authority may, at its discretion, add fluoride to drinking water supplied through its local authority supply.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 13 December 2021, by [section 6](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#DLM7033757) of the Health (Fluoridation of Drinking Water) Amendment Act 2021 (2021 No 44).
+
+</details>
+
 <a id="DLM308729"></a>
 
 ## Schedule 1 Infectious diseases
@@ -8674,89 +9008,6 @@ see section 2
 
 (4) If the NCSP manager knows that a woman, before the commencement of this section, requested that all results that relate to her be removed from the NCSP register, the NCSP manager must take reasonable steps to deal with all information held by the NCSP relating to that woman in accordance with section 112H as if that woman had cancelled her enrolment in the NCSP under section 112G(1).
 
-**Health (Drinking Water) Amendment Act 2007**
-
-2007-10-17
-
-see section 2
-
-<a id="LMS17453"></a>
-
-#### 1 Title
-
-This Act is the [Health (Drinking Water) Amendment Act 2007](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969834).
-
-<a id="LMS17454"></a>
-
-#### 2 Commencement
-
-(1) Section 6 comes into force on 1 July 2013.
-
-(2) The rest of this Act comes into force on 1 July 2008.
-
-<a id="LMS17463"></a>
-
-## Part 1 Amendments to principal Act
-
-<a id="LMS17455"></a>
-
-#### 11 Existing drinking-water register continues
-
-Every person who is entered on the Ministry's register of community drinking-water suppliers in New Zealand immediately before the commencement of this section is deemed to be registered as a drinking-water supplier under section 69K of the principal Act (as inserted by section 7 of this Act).
-
-<a id="LMS17456"></a>
-
-#### 12 Existing register of recognised laboratories continues
-
-Every laboratory that is entered on the Ministry's register of recognised laboratories immediately before the commencement of this section is deemed to be registered as a recognised laboratory under section 69ZY(4) of the principal Act (as inserted by section 7 of this Act).
-
-<a id="LMS17457"></a>
-
-#### 13 Existing register of accredited drinking-water assessors continues
-
-Every person or agency who is entered on the Ministry's register of accredited drinking-water assessors immediately before the commencement of this section is deemed to be registered as an accredited drinking-water assessor under section 69ZX of the principal Act (as inserted by section 7 of this Act).
-
-<a id="LMS17461"></a>
-
-#### 14 Existing standards deemed to be issued
-
-(1) The *Drinking-water Standards for New Zealand 2005*, published in September 2005 by the Ministry of Health (the **2005 Standards**), are deemed to have been issued in accordance with Part 2A of the principal Act (as inserted by section 7 of this Act).
-
-(2) However,—
-
-- (a) subject to subparagraph (b) any guidelines referred to and incorporated in those standards do not impose any obligation on any person to comply with those guidelines; but
-- (b) those parts of the standards identified as guideline values for aesthetic determinands for avoiding adverse aesthetic effects in drinking water must be taken into account when assessing whether the requirements of section 69W of the principal Act (as inserted by section 7 of this Act) have been complied with.
-
-(3) Despite subsections (1) and (2), drinking-water suppliers may elect to comply with the *Drinking-Water Standards for New Zealand 2000*, published in 2000 (the **2000 Standards**) for all or any part of the specified period (as defined in subsection (6)).
-
-(4) A drinking water supplier may—
-
-- (a) make an election under subsection (3) only in the period before section 69S begins to apply to that supplier; and
-- (b) make an election by giving written notice of the election to the Director-General; and
-- (c) at any time revoke an election made under subsection (3), in which case this Part continues to apply as if the election had not been made.
-
-(5) During any period in which an election under subsection (3) applies,—
-
-- (a) subsection (2) applies in respect of the drinking-water supplier who made the election as if each reference to standards were a reference to the 2000 Standards:
-- (b) the other provisions of this Part apply as if the standards in force were the 2000 Standards.
-
-(6) In this section, **specified period** means a period beginning with the commencement of this section and ending on 31 December 2014.
-
-<a id="LMS17462"></a>
-
-#### 15 Annual report to Parliament on implementation issues
-
-(1) The Minister must, on or before 30 June in 2010, 2011, 2012, 2013, and 2014, report to Parliament on—
-
-- (a) progress in implementing the provisions of the Health (Drinking Water) Amendment Act 2007; and
-- (b) any problems or issues arising out of the provisions of that Act, the drinking-water standards, and the implementation or enforcement of those provisions and standards; and
-- (c) any problems or issues associated with the funding of changes required by those provisions and standards (whether identified in local authority plans or assessments or otherwise).
-
-(2) For the purposes of enabling the Minister to carry out his or her functions under this section, the Minister must appoint an advisory committee whose members collectively—
-
-- (a) have expertise in technical aspects of drinking-water supply and sanitary safety; and
-- (b) are representative of the organisations, groups, or sectors of the economy with a particular interest in the operation of the law relating to the supply of drinking water.
-
 **Human Tissue Act 2008**
 
 2008-04-18
@@ -8779,9 +9030,12 @@ This Act is the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1
 
 (3) The rest of this Act comes into force on a date to be appointed by the Governor-General by Order in Council.
 
+(4) An order under this section is secondary legislation (*see* Part 3 of the Legislation Act 2019 for publication requirements).
+
 <details><summary>Amendment history</summary>
 
 - Section 2(3): Human Tissue Act 2008 (except sections 1, 2, 87, 88, 89, and the heading above section 87) brought into force, on 1 November 2008, by the [Human Tissue Act 2008 Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/311-human-tissue-act-2008-commencement-order-2008.md#DLM1608000) (SR 2008/311).
+- Section 2(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -8824,6 +9078,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Health (Fluoridation of Drinking Water) Amendment Act 2021](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#DLM7033728) (2021 No 44)
 
 Water Services Act 2021 (2021 No 36): [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952)
 
