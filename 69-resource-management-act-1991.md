@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2021-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2021-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2021
+**Version as at:** 14 December 2021
 
 **Assent:** 22 July 1991
 
@@ -30340,6 +30340,8 @@ Where an esplanade strip is created for public recreational use, the instrument 
 
 Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008
 
+Ahuriri Hapū Claims Settlement Act 2021
+
 Heretaunga Tamatea Claims Settlement Act 2018
 
 Hineuru Claims Settlement Act 2016
@@ -30455,6 +30457,7 @@ Waitaha Claims Settlement Act 2013
 <details><summary>Amendment history</summary>
 
 - Schedule 11 Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008: inserted, on 4 June 2009, by [section 48](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375785) of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98).
+- Schedule 11 Ahuriri Hapū Claims Settlement Act 2021: inserted, on 14 December 2021, by [section 45(2)](../2021/54-ahuriri-hapu-claims-settlement-act-2021.md#LMS300462) of the Ahuriri Hapū Claims Settlement Act 2021 (2021 No 54).
 - Schedule 11 Heretaunga Tamatea Claims Settlement Act 2018: inserted, on 27 June 2018, by [section 34(2)](../2018/14-heretaunga-tamatea-claims-settlement-act-2018.md#DLM7317768) of the Heretaunga Tamatea Claims Settlement Act 2018 (2018 No 14).
 - Schedule 11 Hineuru Claims Settlement Act 2016: inserted, on 5 July 2016, by [section 46(2)](../2016/33-hineuru-claims-settlement-act-2016.md#DLM6491800) of the Hineuru Claims Settlement Act 2016 (2016 No 33).
 - Schedule 11 Iwi and Hapū of Te Rohe o Te Wairoa Claims Settlement Act 2018: inserted, on 14 September 2018, by [section 40(2)](../2018/28-iwi-and-hapu-of-te-rohe-o-te-wairoa-claims-settlement-act-2018.md#DLM7072488) of the Iwi and Hapū of Te Rohe o Te Wairoa Claims Settlement Act 2018 (2018 No 28).
@@ -31592,6 +31595,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Ahuriri Hapū Claims Settlement Act 2021 (2021 No 54): [section 45](../2021/54-ahuriri-hapu-claims-settlement-act-2021.md#LMS300462)
 
 Moriori Claims Settlement Act 2021 (2021 No 49): [section 40](../2021/49-moriori-claims-settlement-act-2021.md#LMS238218)
 
