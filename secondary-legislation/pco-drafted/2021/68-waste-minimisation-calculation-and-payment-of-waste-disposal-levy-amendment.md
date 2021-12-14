@@ -10,7 +10,9 @@ gazetted: "2021-04-15"
 
 # Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/68/en/2021-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/68-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/68/en/2021-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 December 2021
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 12th day of April 2021
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for the Environment.
 
 These regulations are made under [section 41](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154618) of the [Waste Minimisation Act 2008](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM999800)—
 
@@ -38,6 +46,12 @@ These regulations are the Waste Minimisation (Calculation and Payment of Waste D
 #### 2 Commencement
 
 These regulations come into force on 13 May 2021.
+
+<details><summary>Amendment history</summary>
+
+- Regulations: confirmed, on 14 December 2021, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/56-subordinate-legislation-confirmation-act-2021.md) of the Subordinate Legislation Confirmation Act 2021 (2021 No 56).
+
+</details>
 
 <a id="LMS474560"></a>
 
@@ -365,8 +379,26 @@ A copy of this regulatory impact statement can be found at—
 - https://www.mfe.govt.nz/sites/default/files/media/Legislation/RIS/regulatory-impact-statement-waste-disposal-levy.pdf
 - http://www.treasury.govt.nz/publications/informationreleases/ria
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 15 April 2021.
 
-These regulations are administered by the Ministry for the Environment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Amendment Regulations 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Subordinate Legislation Confirmation Act 2021 (2021 No 56): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/56-subordinate-legislation-confirmation-act-2021.md)
