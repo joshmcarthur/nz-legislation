@@ -9,11 +9,23 @@ assent: "2020-12-11"
 
 # Subordinate Legislation Confirmation Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/66-subordinate-legislation-confirmation-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/66-subordinate-legislation-confirmation-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/66-subordinate-legislation-confirmation-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/66/en/2020-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/66-subordinate-legislation-confirmation-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/66-subordinate-legislation-confirmation-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/66-subordinate-legislation-confirmation-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/66/en/2021-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 December 2021
 
 **Assent:** 11 December 2020
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+<details><summary>Amendment history</summary>
+
+- Subordinate Legislation Confirmation Act 2020: repealed, on 14 December 2021, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/56-subordinate-legislation-confirmation-act-2021.md) of the Subordinate Legislation Confirmation Act 2021 (2021 No 56).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -179,14 +191,22 @@ The following orders are confirmed:
 
 The Tariff (ANZSCEP) Amendment Order 2019 is confirmed.
 
-**Legislative history**
+**Notes**
 
-2020-06-29 Introduction (Bill 300–1)
+### 1 General
 
-2020-07-02 First reading and referral to Regulations Review Committee
+This is a consolidation of the Subordinate Legislation Confirmation Act 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2020-12-03 Reported from Regulations Review Committee (Bill 300–2)
+### 2 Legal status
 
-2020-12-08 Second reading, third reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2020-12-11 Royal assent
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Subordinate Legislation Confirmation Act 2021 (2021 No 56): [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/56-subordinate-legislation-confirmation-act-2021.md)
