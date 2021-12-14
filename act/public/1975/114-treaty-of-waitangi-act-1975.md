@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2021-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2021-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2021
+**Version as at:** 14 December 2021
 
 **Assent:** 10 October 1975
 
@@ -1474,6 +1474,8 @@ The Tribunal shall have a seal which shall be appended to all reports and recomm
 
 Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008, [section 13(3) and (4)](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375727)
 
+Ahuriri Hapū Claims Settlement Act 2021, [section 15(4) and (5)](../2021/54-ahuriri-hapu-claims-settlement-act-2021.md#LMS300391)
+
 Central North Island Forests Land Collective Settlement Act 2008, [section 7](../2008/99-central-north-island-forests-land-collective-settlement-act-2008.md#DLM1378482)
 
 Heretaunga Tamatea Claims Settlement Act 2018, [sections 15(4) and (5)](../2018/14-heretaunga-tamatea-claims-settlement-act-2018.md#DLM7317729), [90](../2018/14-heretaunga-tamatea-claims-settlement-act-2018.md#DLM7317919), and [93](../2018/14-heretaunga-tamatea-claims-settlement-act-2018.md#DLM7317926)
@@ -1600,6 +1602,7 @@ Waitaha Claims Settlement Act 2013, [section 12(4) and (5)](../2013/38-waitaha-c
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 14 December 2021, by [section 16(2)](../2021/54-ahuriri-hapu-claims-settlement-act-2021.md#LMS300393) of the Ahuriri Hapū Claims Settlement Act 2021 (2021 No 54).
 - Schedule 3: amended, on 26 November 2021, by [section 16(2)](../2021/49-moriori-claims-settlement-act-2021.md#LMS238154) of the Moriori Claims Settlement Act 2021 (2021 No 49).
 - Schedule 3: amended, on 13 April 2021, by [section 16(2)](../2021/11-ngati-hinerangi-claims-settlement-act-2021.md#LMS252224) of the Ngāti Hinerangi Claims Settlement Act 2021 (2021 No 11).
 - Schedule 3: amended, on 1 August 2019, by [section 16(2)](../2019/40-ngati-rangi-claims-settlement-act-2019.md#LMS48129) of the Ngāti Rangi Claims Settlement Act 2019 (2019 No 40).
@@ -1671,6 +1674,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Ahuriri Hapū Claims Settlement Act 2021 (2021 No 54): [section 16](../2021/54-ahuriri-hapu-claims-settlement-act-2021.md#LMS300393)
 
 Moriori Claims Settlement Act 2021 (2021 No 49): [section 16](../2021/49-moriori-claims-settlement-act-2021.md#LMS238154)
 
