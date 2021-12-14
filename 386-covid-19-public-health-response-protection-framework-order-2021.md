@@ -10,9 +10,9 @@ gazetted: "2021-11-30"
 
 # COVID-19 Public Health Response (Protection Framework) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/2021-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/2021-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2021
+**Version as at:** 14 December 2021
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -3647,11 +3647,21 @@ In this schedule, a clause reference in a table is a reference to a clause in [P
 
 - (a) to the area described in [clause 2](#LMS566883); and
 - (b) to any property if a part of it is in the area; and
-- (c) to any other place if necessary for the purpose of enforcing the requirements in a place referred to in paragraph (a) or (b).
+- (c) to any other place if necessary for the purpose of enforcing the requirements in a place referred to in paragraph (a) or (b); and
+- (d) to any other place if necessary for the purpose of the requirements that apply under a travel permission.
 
 (2) An indicative map of the area is set out in [clause 3](#LMS566884).
 
 (3) If there is an inconsistency between the description and the map, the description prevails.
+
+(4) In this clause, **travel permission** means travel of a kind that is permitted by this schedule (through the specification of any of [clauses 90A to 94](#LMS616835)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 1(1)(d): inserted, at 11.59 pm on 14 December 2021, by [clause 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
+- Schedule 8 clause 1(4): inserted, at 11.59 pm on 14 December 2021, by [clause 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
+
+</details>
 
 <a id="LMS566883"></a>
 
@@ -3691,21 +3701,56 @@ The area includes—
 
 ## Part 2 COVID-19 provisions that have effect
 
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 2: replaced, at 11.59 pm on 14 December 2021, by [clause 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
+
+</details>
+
 | **Clause** | **Brief description** | **Modification** |
 | --- | --- | --- |
 |  | *Cross-boundary travel: Overview* |  |
-| [cl 90](#LMS604361) | Person must not undertake cross-boundary travel unless permitted |  |
-|  | *Cross-boundary travel: Restrictive setting* |  |
-| [cl 93](#LMS599290) | Cross-boundary travel for specified purposes permitted but travel conditions may apply |  |
-| [cl 94](#LMS604116) | Cross-boundary travel through area permitted if person does not stop in area |  |
-|  | *Cross-boundary travel: Travel conditions* |  |
-| [cl 95](#LMS566746) | Person must carry evidence of purpose |  |
-| [cl 96](#LMS570844) | Person must carry evidence of negative COVID-19 test result |  |
-| [cl 97](#LMS599292) | Person must carry evidence of having had COVID-19 test (non-work activities) |  |
-| [cl 98](#LMS566747) | Person must carry evidence of having had COVID-19 test (work activities) |  |
-|  | *Cross-boundary travel: Other requirements* |  |
-| [cl 99](#LMS572008) | Business or service must minimise cross-boundary travel undertaken by workers |  |
-| [cl 100](#LMS566748) | Certain businesses or services must facilitate testing and medical examination for workers undertaking cross-boundary travel |  |
+| [cl 89](#LMS566707) | Person must not travel out of area unless undertaking permitted travel |  |
+|  | *Permitted travel* |  |
+| [cl 90A](#LMS616835) | Travel out of area permitted if person is CVC compliant |  |
+| [cl 90B](#LMS616869) | Travel out of area permitted if person has evidence of negative COVID-19 test result |  |
+| [cl 92A](#LMS616842) | Travel out of area for specified purposes permitted but travel conditions may apply (*see* [Part 2A](#LMS618492) of this schedule) | For the purposes of [clause 92A(1)(a)](#LMS616842), the specified purposes are set out in the second column of [Part 2A](#LMS618492) of this schedule.<br>For the purposes of [clause 92A(1)(c)](#LMS616842), the travel conditions that must be complied with by a person travelling for a specified purpose are set out in the third column of [Part 2A](#LMS618492) of this schedule. |
+| [cl 92B](#LMS616870) | Travel out of area permitted if person does not stop in that area |  |
+|  | *Travel conditions* |  |
+| [cl 98A](#LMS616858) | Person on public transport service on route out of area must carry CVC or evidence of negative COVID-19 test | [Clause 98A](#LMS616858) applies only to a person who is relying on [clause 90A](#LMS616835) or [90B](#LMS616869). |
+|  | *Other requirements* |  |
+| [cl 99](#LMS572008) | Business or service must minimise cross-boundary travel undertaken by workers | [Clause 99](#LMS572008) applies only to a business or service to the extent that workers of the business or service will undertake travel in reliance on [clause 92A](#LMS616842). |
+| [cl 100](#LMS566748) | Certain businesses or services must facilitate testing and medical examination for workers undertaking cross-boundary travel | [Clause 100](#LMS566748) applies only to a business or service—<br>- (a) that is referred to in item 1 of [Part 2A](#LMS618492) of this schedule; and<br>- (b) to the extent that workers of that business or service will undertake travel in reliance on [clause 92A](#LMS616842). |
+
+<a id="LMS618492"></a>
+
+## Part 2A Specified purposes
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 2A: inserted, at 11.59 pm on 14 December 2021, by [clause 24(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
+
+</details>
+
+| **Item** | **Specified purposes of travel** | **Travel conditions** |
+| --- | --- | --- |
+| *Working* |  |  |
+| 1 | Go to or carry out work for any of the following businesses or services and, if necessary, stay in no more than 1 place as temporary accommodation:<br>- (a) any category 1 business or service other than—<br>- (i) item 39 of [Schedule 2](#LMS568231) (retail greengrocers, butchers, or fishmongers):<br>- (ii) item 52 of [Schedule 2](#LMS568231) (specified in-home services):<br>- (b) any in-home service to the extent that the service is provided to a person (**A**) at A’s home or place of residence relating to the delivery, installation, or maintenance of goods that are necessary for A’s health or safety (for example, the maintenance of kitchen appliances):<br>- (c) the essential operations of—<br>- (i) the Golden Bay Cement manufacturing plant in Portland, Whangarei:<br>- (ii) New Zealand Steel | The person must comply with—<br>- (a) [clause 95](#LMS566746) (person must carry evidence of purpose); and<br>- (b) [clause 98](#LMS566747) (person must carry evidence of having had COVID-19 test (work activities)). |
+| 2 | Go to or carry out work for any of the following businesses or services and, if necessary, stay in no more than 1 place as temporary accommodation:<br>- (a) property relocation services for a person who is relocating their principal home or place of residence:<br>- (b) registered schools that students in years 9 to 13 are permitted to attend under a direction given by the chief executive of the Ministry of Education under [Schedule 25](../../../act/public/2020/38-education-and-training-act-2020.md#LMS339282) of the Education and Training Act 2020 | The person must comply with—<br>- (a) [clause 95](#LMS566746) (person must carry evidence of purpose); and<br>- (b) [clause 98](#LMS566747) (person must carry evidence of having had COVID-19 test (work activities)). |
+| 3 | Undertake necessary work under [clause 64(2)](#LMS591822) at premises of a business or service that are in the same or an adjacent area and, if necessary, stay in no more than 1 place as temporary accommodation | The person must comply with—<br>- (a) [clause 95](#LMS566746) (person must carry evidence of purpose); and<br>- (b) [clause 98](#LMS566747) (person must carry evidence of having had COVID-19 test (work activities)). |
+| 4 | If the person is a person referred to in [clauses 102 to 104](#LMS591833), go to or carry out work and, if necessary, stay in no more than 1 place as temporary accommodation | The person must comply with [clause 95](#LMS566746) (person must carry evidence of purpose). |
+| *Care of children and others* |  |  |
+| 5 | Provide urgent care for a child, or provide care or support to a person in a critical or terminal condition, if no other appropriate person is able to provide that care or support in the area in which it is needed |  |
+| *Education* |  |  |
+| 6 | If the person is a student in years 0 to 13 at a registered school, attend that registered school | The person must comply with [clause 95](#LMS566746) (person must carry evidence of purpose). |
+| *Emergencies* |  |  |
+| 7 | If necessary, preserve their own or any other person’s life or safety |  |
+| *Going home after isolation or quarantine (or arrival) in New Zealand* |  |  |
+| 8 | Go to the person’s principal home or place of residence (or intended principal home or place of residence) in New Zealand following—<br>- (a) the completion of their period of isolation or quarantine under the Isolation and Quarantine Order, the Maritime Border Order, or an order under [section 70](../../../act/public/1956/65-health-act-1956.md#DLM307083) of the Health Act 1956; or<br>- (b) if none of those orders apply to the person, their arrival in New Zealand | The person must comply with [clause 95](#LMS566746) (person must carry evidence of purpose). |
+| *Going home* |  |  |
+| 9 | Return to the person’s principal home or place of residence after travelling for any other specified purpose in this Part, if the person’s principal home or place of residence is outside the area | The person must comply with [clause 95](#LMS566746) (person must carry evidence of purpose). |
+| *Accompanying others* |  |  |
+| 10 | Accompany any person (**person B**) travelling for any other specified purpose in this Part, if it is reasonably necessary for them to accompany person B | The person must comply with the same travel conditions as person B. |
 
 <a id="LMS566888"></a>
 
