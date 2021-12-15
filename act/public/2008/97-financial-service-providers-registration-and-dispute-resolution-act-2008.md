@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2021-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 15 December 2021
 
 **Assent:** 29 September 2008
 
@@ -2931,6 +2931,7 @@ The enactment specified in [Schedule 1](#DLM1109607) is amended in the manner in
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 2: inserted, on 26 November 2019, by [section 95](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386620) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Schedule 1AA clause 2: ceased to apply, at the close of 16 December 2021, pursuant to [clause 3](../../../secondary-legislation/pco-drafted/2021/282-financial-service-providers-end-of-transitional-period-order-2021.md#LMS534213) of the Financial Service Providers (End of Transitional Period) Order 2021 (LI 2021/282).
 - Schedule 1AA clause 2(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -3056,6 +3057,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
+
+[Financial Service Providers (End of Transitional Period) Order 2021](../../../secondary-legislation/pco-drafted/2021/282-financial-service-providers-end-of-transitional-period-order-2021.md#LMS534208) (LI 2021/282)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
