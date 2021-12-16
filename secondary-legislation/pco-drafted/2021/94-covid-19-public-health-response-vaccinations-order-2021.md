@@ -10,9 +10,9 @@ gazetted: "2021-04-28"
 
 # COVID-19 Public Health Response (Vaccinations) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2021-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2021-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 December 2021
+**Version as at:** 16 December 2021
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -118,7 +118,7 @@ In this order, unless the context otherwise requires,—
 
 **COVID-19 vaccination record**, in relation to an affected person, means the record of COVID-19 vaccinations received by the person that is held on the register
 
-**COVID-19 vaccine** means a COVID-19 vaccine specified in the first column of the table in [Schedule 3](#LMS573022)
+**COVID-19 vaccine** means a COVID-19 vaccine specified in the second column of the table in [Schedule 3](#LMS573022)
 
 **crew** has the same meaning as in [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020
 
@@ -510,7 +510,7 @@ An affected person must not carry out certain work unless they are—
 
 #### 10 Duties of relevant PCBUs of affected persons belonging to groups specified in Parts 1 to 6 and item 8.1 of Part 8 of Schedule 2: vaccination records
 
-(1AAA) This clause also applies to a relevant PCBU who employs or engages an affected person who belongs to a group specified—
+(1AAA) This clause applies to a relevant PCBU who employs or engages an affected person who belongs to a group specified—
 
 - (a) in any of Parts 1 to 6 of the table in [Schedule 2](#LMS487909):
 - (b) in item 8.1 of Part 8 of [Schedule 2](#LMS487909).
@@ -551,6 +551,7 @@ An affected person must not carry out certain work unless they are—
 - Clause 10 heading: replaced, at 11.59 pm on 25 October 2021, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
 - Clause 10 heading: amended, at 11.59 pm on 1 December 2021, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
 - Clause 10(1AAA): replaced, at 11.59 pm on 1 December 2021, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
+- Clause 10(1AAA): amended, at 11.59 pm on 16 December 2021, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021 (SL 2021/419).
 - Clause 10(1): replaced, at 11.59 pm on 14 July 2021, by [clause 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
 - Clause 10(1)(a): replaced, at 11.59 pm on 1 December 2021, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
 - Clause 10(1)(b): replaced, at 11.59 pm on 17 October 2021, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
@@ -1170,8 +1171,8 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 | 9.1 | Workers over the age of 12 years who carry out work at or for an affected education service (including as a volunteer or an unpaid worker) and who— |
 | - (a) may have contact with children or students in the course of carrying out that work; or<br>- (b) will be present at the affected education service at a time when children or students are also present |  |
 | 9.2 | Providers of a home-based education and care service |
-|  | *Part 10: Groups in relation to settings where CVC required for persons to enter place or receive service* |
-| 10.1 | Workers of a food and drink business or service |
+|  | *Part 10: Groups in relation to settings where CVC may be required for persons to enter place or receive service* |
+| 10.1 | Workers at a food and drink business or service |
 | 10.2 | Workers who carry out work at gyms |
 | 10.3 | Workers who carry out work at permitted event, regardless of whether the work is carried out before people arrive at, or leave, the permitted event |
 | 10.4 | Workers at close-proximity business or service |
@@ -1185,6 +1186,8 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 - Schedule 2 Part 8: replaced, at 11.59 pm on 6 November 2021, by [clause 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
 - Schedule 2 Part 9: inserted, at 11.59 pm on 25 October 2021, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
 - Schedule 2 Part 10: inserted, on 3 December 2021, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/385-covid-19-public-health-response-vaccinations-amendment-order-no-6-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 6) 2021 (SL 2021/385).
+- Schedule 2 Part 10 heading: amended, at 11.59 pm on 16 December 2021, by [clause 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021 (SL 2021/419).
+- Schedule 2 Part 10: amended, at 11.59 pm on 16 December 2021, by [clause 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021 (SL 2021/419).
 
 </details>
 
@@ -1239,6 +1242,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021 (SL 2021/419): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md)
 
 COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387): [clause 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md)
 
