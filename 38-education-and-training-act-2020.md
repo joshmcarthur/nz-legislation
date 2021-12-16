@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2021-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2021-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 November 2021
+**Version as at:** 16 December 2021
 
 **Assent:** 31 July 2020
 
@@ -179,10 +179,13 @@ The purpose of this Act is to establish and regulate an education system that—
 
 #### 6 Statement of expectations
 
-(1) The Minister and the Minister for Māori Crown Relations: Te Arawhiti may, for the purposes of providing equitable outcomes for all students, jointly issue a statement that sets out expectations for agencies—
+(1) The Minister and the Minister for Māori Crown Relations: Te Arawhiti may, for the purposes of providing equitable outcomes for all students, jointly issue a statement that sets out expectations for the following agencies:
 
-- (a) serving the education system; and
-- (b) for which the Minister is responsible.
+- (a) the Ministry:
+- (b) TEC:
+- (c) NZQA:
+- (d) the Education Review Office:
+- (e) Education New Zealand.
 
 (2) The statement must specify what those agencies must do to give effect to public service objectives (set out in any enactment) that relate to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
 
@@ -194,6 +197,7 @@ The purpose of this Act is to establish and regulate an education system that—
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1): replaced, on 16 December 2021, by [section 4](../2021/58-education-and-training-amendment-act-2021.md#LMS485341) of the Education and Training Amendment Act 2021 (2021 No 58).
 - Section 6(5): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -245,7 +249,7 @@ The purpose of this Act is to establish and regulate an education system that—
 
 - (a) [section 4](#LMS170680), which states that the purpose of this Act includes establishing and regulating an education system that honours [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and supports Māori-Crown relationships; and
 - (b) [section 5(4)(c)(iii)](#LMS261289), which provides that any statement of national education and learning priorities issued by the Minister must be consistent with objectives for early childhood, primary, and secondary education and learning that include instilling in each child and young person an appreciation of the importance of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and te reo Māori; and
-- (c) [section 6](#LMS274511), which provides that the Minister and the Minister for Māori Crown Relations: Te Arawhiti may, for the purpose of providing equitable outcomes for all students, and after consulting with Māori, jointly issue and publish a statement that specifies what the agencies serving the education system, and for which the Minister is responsible, must do to give effect to public service objectives (set out in any enactment) that relate to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834); and
+- (c) [section 6](#LMS274511), which provides that the Minister and the Minister for Māori Crown Relations: Te Arawhiti may, for the purpose of providing equitable outcomes for all students, and after consulting with Māori, jointly issue and publish a statement that specifies what the Ministry, TEC, NZQA, the Education Review Office, and Education New Zealand must do to give effect to public service objectives (set out in any enactment) that relate to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834); and
 - (d) [section 127(1)(d)](#LMS274508), which provides that one of a board’s primary objectives in governing a school is to ensure that the school gives effect to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), including by—
   - (i) working to ensure that its plans, policies, and local curriculum reflect local tikanga Māori, mātauranga Māori, and te ao Māori; and
   - (ii) taking all reasonable steps to make instruction available in tikanga Māori and te reo Māori; and
@@ -267,6 +271,7 @@ The purpose of this Act is to establish and regulate an education system that—
 
 <details><summary>Amendment history</summary>
 
+- Section 9(1)(c): amended, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
 - Section 9(1)(g): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 9(2)(e): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 
@@ -2769,12 +2774,12 @@ The following persons must not use force, by way of correction or punishment, to
 
 #### 99 Limits on use of physical restraint at registered schools
 
-(1) A teacher or authorised staff member at a registered school must not physically restrain a student unless the conditions set out in subsection (2) are met.
+(1) A person holding a teaching position or an authorised staff member at a registered school must not physically restrain a student unless the conditions set out in subsection (2) are met.
 
 (2) The conditions are that—
 
 - (a) the physical restraint is necessary to prevent imminent harm to the student or another person; and
-- (b) the teacher or authorised staff member reasonably believes that there is no other option available in the circumstances to prevent the harm; and
+- (b) the person holding a teaching position or authorised staff member reasonably believes that there is no other option available in the circumstances to prevent the harm; and
 - (c) the physical restraint is reasonable and proportionate in the circumstances.
 
 (3) In subsection (2), **harm** means harm to the health, safety, or well-being of the student or another person, including any significant emotional distress suffered by the student or the other person.
@@ -2789,11 +2794,18 @@ The following persons must not use force, by way of correction or punishment, to
 
 1989 No 80 [s 139AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 99(1): amended, on 16 December 2021, by [section 5(1)](../2021/58-education-and-training-amendment-act-2021.md#LMS485342) of the Education and Training Amendment Act 2021 (2021 No 58).
+- Section 99(2)(b): amended, on 16 December 2021, by [section 5(2)](../2021/58-education-and-training-amendment-act-2021.md#LMS485342) of the Education and Training Amendment Act 2021 (2021 No 58).
+
+</details>
+
 <a id="LMS376536"></a>
 
 #### 100 Rules on use of physical restraint at registered schools
 
-(1) The Secretary must make rules prescribing the practice and procedure to be followed by employers, principals, teachers, and authorised staff members relating to the use of physical restraint at registered schools.
+(1) The Secretary must make rules prescribing the practice and procedure to be followed by employers, principals, persons holding a teaching position, and authorised staff members relating to the use of physical restraint at registered schools.
 
 (2) The rules must include—
 
@@ -2827,6 +2839,7 @@ The following persons must not use force, by way of correction or punishment, to
 
 <details><summary>Amendment history</summary>
 
+- Section 100(1): amended, on 16 December 2021, by [section 6](../2021/58-education-and-training-amendment-act-2021.md#LMS485343) of the Education and Training Amendment Act 2021 (2021 No 58).
 - Section 100(4): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -2857,9 +2870,15 @@ The following persons must not use force, by way of correction or punishment, to
   - (iv) parents:
   - (v) the disability community.
 
-(4) Employers, principals, teachers, and authorised staff members must have regard to the guidelines.
+(4) Employers, principals, persons holding a teaching position, and authorised staff members at registered schools must have regard to the guidelines.
 
 1989 No 80 [s 139AE](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 101(4): amended, on 16 December 2021, by [section 7](../2021/58-education-and-training-amendment-act-2021.md#LMS485344) of the Education and Training Amendment Act 2021 (2021 No 58).
+
+</details>
 
 <a id="LMS200419"></a>
 
@@ -4160,10 +4179,10 @@ A board, by resolution, may specify additional standards of conduct for its memb
 - (f) the issuing by the Secretary to the board of a performance notice requiring the board to carry out a specified action by a specified date:
 - (g) the appointment by the Minister of a board member (who may be the presiding board member) to the board for a specified period of time:
 - (h) the appointment by the Secretary, at the direction of the Minister, of a limited statutory manager:
-- (i) the dismissal of a board by the Minister and the appointment of a commissioner:
-- (j) the dismissal of a board by the Secretary and the appointment of a commissioner.
+- (i) the dissolution of a board by the Minister and the appointment of a commissioner:
+- (j) the dissolution of a board by the Secretary and the appointment of a commissioner in accordance with [section 181(3)](#LMS177776).
 
-(2) The Secretary or the Minister may use an intervention only if the Secretary has reasonable grounds for concern about the operation of the school or the welfare or educational performance of its students.
+(2) The Secretary may use an intervention described in subsection (1)(a) to (f) only if the Secretary has reasonable grounds for concern about the operation of the school or the welfare or educational performance of its students.
 
 (3) The Secretary or the Minister may use an intervention described in subsection (1)(g) to (i) in relation to a school only if the Secretary or the Minister has reasonable grounds to believe that there is a risk to the operation of the school or to the welfare or educational performance of its students.
 
@@ -4177,6 +4196,14 @@ A board, by resolution, may specify additional standards of conduct for its memb
 (6) The application of any one intervention does not preclude applying any other intervention, either concurrently or at any other time.
 
 1989 No 80 [s 78I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 171(1)(i): amended, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
+- Section 171(1)(j): replaced, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
+- Section 171(2): amended, on 16 December 2021, by [section 8](../2021/58-education-and-training-amendment-act-2021.md#LMS485345) of the Education and Training Amendment Act 2021 (2021 No 58).
+
+</details>
 
 <a id="LMS176270"></a>
 
@@ -9712,7 +9739,7 @@ TEC must—
 
 #### 430 NZQA continued
 
-(1) The body called the New Zealand Qualifications Authority (**NZQA**) in existence immediately before the commencement of this Act is continued.
+(1) The body called the New Zealand Qualifications Authority (**NZQA**) in existence immediately before the commencement of this subpart is continued.
 
 (2) NZQA is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
@@ -9721,6 +9748,12 @@ TEC must—
 (4) The members of NZQA are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
 1989 No 80 [s 256A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 430(1): amended, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
+
+</details>
 
 <a id="LMS172321"></a>
 
@@ -9760,7 +9793,7 @@ TEC must—
 - (d) to maintain the Qualifications Framework and Directory of Assessment Standards:
 - (e) to monitor, through the exercise of its powers under this Act, compliance by workforce development councils with the prescribed quality assurance requirements, and to address non-compliance:
 - (f) to monitor the quality and results of a workforce development council’s systems and procedures for its moderation activities:
-- (g) to make rules, not inconsistent with this Act, under any provision of this Part that empowers NZQA to make rules:
+- (g) to make rules, not inconsistent with this Act, under any provision of this subpart that empowers NZQA to make rules:
 - (h) to ensure there are mechanisms in place to guarantee that relevant schools and tertiary education providers that provide programmes or training schemes that, in the view of NZQA, require national consistency have assessment and moderation procedures that are fair, equitable, and consistent, and comply with the appropriate standards:
 - (i) to assist overseas governments, and agencies of those governments, by—
   - (i) conducting examinations and assessments:
@@ -9777,6 +9810,12 @@ TEC must—
 (3) NZQA must have regard to the tertiary education strategy when performing its functions under this Act or any other enactment.
 
 1989 No 80 [ss 159AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [246A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 433(1)(g): amended, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
+
+</details>
 
 <a id="LMS172271"></a>
 
@@ -9866,6 +9905,14 @@ NZQA has the power to carry out any research activities that it considers releva
 - (c) carry out national moderation of assessment of students.
 
 1989 No 80 [s 248B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+### Approval of programmes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
+
+</details>
 
 <a id="LMS172280"></a>
 
@@ -10026,7 +10073,13 @@ NZQA has the power to carry out any research activities that it considers releva
 
 1989 No 80 [s 250C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-### Training schemes and consents to assess against standards
+### Training schemes
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
+
+</details>
 
 <a id="LMS172290"></a>
 
@@ -11443,13 +11496,19 @@ Following any investigation by the Teaching Council under [section 506](#LMS1722
 
 #### 510 Education New Zealand continued
 
-(1) The body called Education New Zealand in existence before the commencement of this Act is continued.
+(1) The body called Education New Zealand in existence before the commencement of this subpart is continued.
 
 (2) Education New Zealand is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
 (3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to Education New Zealand except to the extent that this Act expressly provides otherwise.
 
 1989 No 80 [s 269](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 510(1): amended, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
+
+</details>
 
 <a id="LMS172420"></a>
 
@@ -14252,15 +14311,16 @@ The right of parents who have children in early childhood centres to enter the p
 
 (1) The Governor-General may, by Order in Council, make regulations—
 
-- (a) providing for the licensing of service providers to provide early childhood services of any kind, and the transfer of licences:
+- (a) prescribing matters relating to applications for approval to apply for a licence, including (without limitation)—
+  - (i) prescribing fees and charges payable for an application:
+  - (ii) specifying any conditions for approval that must be met:
+- (aa) providing for the licensing of service providers to provide early childhood services of any kind, including (without limitation) providing for the transfer of licences:
 - (b) regulating the management, operation, and control of licensed early childhood services of any kind, and imposing duties on service providers:
 - (c) declaring specified early childhood services, or early childhood services of 1 or more specified types or descriptions, to be early childhood education and care services for the purpose of [Part 2](#LMS171362):
 - (d) modifying the definition of teaching position in [section 10(1)](#LMS171311) for the purposes of applying it to Kura Kaupapa Māori or early childhood services or both:
-- (e) specifying licence application and licence application approval procedures, including—
-  - (i) any fees and charges for applications and their determination; and
-  - (ii) any conditions for approval that must be met.
+- (e) *\[Repealed\]*
 
-(2) The regulations may—
+(2) Without limiting subsection (1), the regulations may—
 
 - (a) prescribe, for the purposes of ensuring the health, comfort, care, education, and safety of children attending licensed early childhood services, minimum standards relating to—
   - (i) premises and facilities:
@@ -14326,6 +14386,10 @@ The right of parents who have children in early childhood centres to enter the p
 
 <details><summary>Amendment history</summary>
 
+- Section 636(1)(a): replaced, on 16 December 2021, by [section 9(1)](../2021/58-education-and-training-amendment-act-2021.md#LMS485346) of the Education and Training Amendment Act 2021 (2021 No 58).
+- Section 636(1)(aa): inserted, on 16 December 2021, by [section 9(1)](../2021/58-education-and-training-amendment-act-2021.md#LMS485346) of the Education and Training Amendment Act 2021 (2021 No 58).
+- Section 636(1)(e): repealed, on 16 December 2021, by [section 9(2)](../2021/58-education-and-training-amendment-act-2021.md#LMS485346) of the Education and Training Amendment Act 2021 (2021 No 58).
+- Section 636(2): amended, on 16 December 2021, by [section 9(3)](../2021/58-education-and-training-amendment-act-2021.md#LMS485346) of the Education and Training Amendment Act 2021 (2021 No 58).
 - Section 636(2)(c): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 636(4)(b): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 636(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -14411,12 +14475,12 @@ The right of parents who have children in early childhood centres to enter the p
 
 (1) The Governor-General may, by Order in Council, make regulations providing for the control, management, organisation, conduct, and administration of schools.
 
-(2) Regulations made under subsection (1) may—
+(2) Without limiting subsection (1), the regulations may—
 
 - (a) provide differently for different classes or descriptions of schools:
 - (b) give powers to, or impose duties on, boards or principals (or both):
 - (c) prescribe processes and procedures in respect of boards:
-- (d) provide for the development of enrolment schemes, including (without limitation) the extent to which boards may contribute to their design:
+- (d) provide for the development of enrolment schemes:
 - (e) provide for when schools must be open and closed for instruction:
 - (f) provide for the circumstances in which the Secretary may direct that a student be enrolled at a school.
 
@@ -14438,6 +14502,8 @@ The right of parents who have children in early childhood centres to enter the p
 
 <details><summary>Amendment history</summary>
 
+- Section 638(2): amended, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
+- Section 638(2)(d): amended, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
 - Section 638(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -14498,12 +14564,12 @@ The right of parents who have children in early childhood centres to enter the p
 
 (1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) specifying persons who are eligible and ineligible to be board members:
+- (a) *\[Repealed\]*
 - (b) prescribing the manner in which board members may be elected, co-opted, or appointed:
 - (c) prescribing a board member’s term of office and providing for vacancies in board membership:
 - (d) prescribing the manner in which returning officers are to be appointed for the purposes of an election of board members.
 
-(2) Regulations made under subsection (1) may—
+(2) Without limiting subsection (1), the regulations may—
 
 - (a) provide for persons who are forbidden to participate in 2 elections to choose the election in which they prefer to stand or vote, or both; and
 - (b) provide for persons who do not exercise their choice within the time or in the manner provided for to be restricted to standing or voting, or both, in only 1 election; and
@@ -14527,6 +14593,8 @@ The right of parents who have children in early childhood centres to enter the p
 
 <details><summary>Amendment history</summary>
 
+- Section 640(1)(a): repealed, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
+- Section 640(2): amended, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
 - Section 640(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -14860,10 +14928,7 @@ The right of parents who have children in early childhood centres to enter the p
 
 #### 649 Regulations relating to national student numbers
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for the following purposes:
-
-- (a) prescribing the assignment and use of national student numbers:
-- (b) identifying any agency or body as a specified user of national student numbers.
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations identifying any agency or body as a specified user of national student numbers.
 
 (2) Before making a recommendation under subsection (1), the Minister must consult the Privacy Commissioner.
 
@@ -14883,6 +14948,7 @@ The right of parents who have children in early childhood centres to enter the p
 
 <details><summary>Amendment history</summary>
 
+- Section 649(1): replaced, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
 - Section 649(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -15184,38 +15250,9 @@ A person who breaches an order that a Student Allowance Appeal Authority makes u
 
 #### 667 Consequential amendments to this Act
 
-(1) On 1 January 2023,—
+(1) *\[Repealed\]*
 
-- (a) in [section 72(2)](#LMS359042), delete “Schedule 20 and”:
-- (b) in [section 74(2)(b)](#LMS171422), delete “or clause 14 of Schedule 20,”:
-- (c) in [section 115](#LMS200429), delete “Schedule 21 and”:
-- (d) in [section 123](#LMS284390),—
-  - (i) replace “set out in the following schedules:” with “set out in Schedule 21.”:
-  - (ii) repeal paragraphs (a) and (b):
-- (e) in [section 190(6)](#LMS171678), replace “22” with “21”:
-- (f) in [section 196(3)](#LMS177833), delete “clauses 8(7) and 12 of Schedule 23 and”:
-- (g) in [section 198(6)](#LMS177834), delete “clauses 8(7) and 12 of Schedule 23 and”:
-- (h) in [section 204(9)](#LMS278599), delete “, clause 16 of Schedule 20,”:
-- (i) in [section 206(5)(b)](#LMS176302), replace “22” with “21”:
-- (j) in [section 659(1)](#LMS357081), replace “Despite anything in Schedule 21, a board” with “A board”:
-- (k) in [section 659(2)](#LMS357081), delete “required by clause 1 of Schedule 21 to be”:
-- (l) in [section 668](#LMS367713), replace “26” with “23”:
-- (m) in [section 669(4)](#LMS172572), replace “26” with “23”:
-- (n) in [Schedule 1](#LMS172609), clause 3(2), replace “26” with “23”:
-- (o) in [Schedule 6](#LMS176174), clause 15(7)(b), replace “22” with “21”:
-- (p) in the [Schedule 22](#LMS176171) heading, replace “22” with “21”:
-- (q) in the [Schedule 22](#LMS176171) heading, delete “123(a),”:
-- (r) in [Schedule 22](#LMS176171), clause 3(3)(a),—
-  - (i) delete “clause 3 of Schedule 23 or”:
-  - (ii) delete “clause 8 of Schedule 23 or”:
-- (s) in [Schedule 22](#LMS176171), clause 5(2), delete “and clauses 1, 3, 8, 12, and 13 of Schedule 23”:
-- (t) in [Schedule 23](#LMS176172), clause 3(9), replace “22” with “21”:
-- (u) in [Schedule 23](#LMS176172), clause 4(5), replace “22” with “21”:
-- (v) in [Schedule 23](#LMS176172), clause 15(1), replace “22” with “21”:
-- (w) in [Schedule 23](#LMS176172), clause 15(4), replace “22” with “21”:
-- (x) in the [Schedule 26](#LMS288443) heading, replace “26” with “23”.
-
-(2) On 1 January 2022, in [section 621](#LMS276266), delete “Schedule 24 and”.
+(2) *\[Repealed\]*
 
 (3) On 1 December 2020,—
 
@@ -15285,6 +15322,13 @@ Section 667(2)
 
 Section 667(3), (4), (5), (6), (7), (8), (9)
 
+<details><summary>Amendment history</summary>
+
+- Section 667(1): repealed, on 16 December 2021, by [section 10](../2021/58-education-and-training-amendment-act-2021.md#LMS485347) of the Education and Training Amendment Act 2021 (2021 No 58).
+- Section 667(2): repealed, on 16 December 2021, by [section 10](../2021/58-education-and-training-amendment-act-2021.md#LMS485347) of the Education and Training Amendment Act 2021 (2021 No 58).
+
+</details>
+
 <a id="LMS367713"></a>
 
 #### 668 Consequential amendments to other enactments
@@ -15316,12 +15360,12 @@ Part 3 of Schedule 26
 (1) The following provisions of this Act are repealed on 1 January 2023:
 
 - (a) [section 654(3)](#LMS357076) (which relates to [Schedule 25](#LMS339282)):
-- (b) [Schedule 20](#LMS176159) (which relates to enrolment schemes):
+- (b) *\[Repealed\]*
 - (c) [Schedule 21](#LMS176167) (which relates to when State schools must be open):
-- (d) [Schedule 23](#LMS176172) (which relates to electing and co-opting board members to boards of State schools, term of office of board members, and eligibility):
+- (d) *\[Repealed\]*
 - (e) [Schedule 25](#LMS339282) (which relates to directions in relation to COVID-19).
 
-(2) [Schedule 24](#LMS258110) (which relates to national student numbers) is repealed on 1 January 2022.
+(2) *\[Repealed\]*
 
 (3) The following are repealed:
 
@@ -15358,6 +15402,14 @@ Section 669(3)
 [Auckland Institute of Technology Disestablishment and Incorporation into Auckland University of Technology Order 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/333-auckland-institute-of-technology-disestablishment-and-incorporation-into.md) [Central Institute of Technology Disestablishment and Incorporation into Wellington Institute of Technology Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/78-central-institute-of-technology-disestablishment-and-incorporation-into.md) [Education Amendment Act 2015 Commencement Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/105-education-amendment-act-2015-commencement-order-2015.md) [Education Amendment Act 2015 Commencement Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/43-education-amendment-act-2015-commencement-order-2016.md) [Education (Date Members of Teaching Council Take Office) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/142-education-date-members-of-teaching-council-take-office-order-2019.md) [Education (Disestablishment of Auckland College of Education and Incorporation into University of Auckland) Order 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/222-education-disestablishment-of-auckland-college-of-education-and-incorporation.md) [Education (Disestablishment of Christchurch College of Education and Incorporation into University of Canterbury) Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/214-education-disestablishment-of-christchurch-college-of-education-and.md) [Education (Disestablishment of Dunedin College of Education and Incorporation into University of Otago) Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/215-education-disestablishment-of-dunedin-college-of-education-and-incorporation.md) [Education (Disestablishment of Telford Rural Polytechnic and Incorporation in Lincoln University) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/428-education-disestablishment-of-telford-rural-polytechnic-and-incorporation-in.md) [Education (Disestablishment of Wellington College of Education and Incorporation into Victoria University of Wellington) Order 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/407-education-disestablishment-of-wellington-college-of-education-and-incorporation.md) [Education (Extension of Application Period) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/128-education-extension-of-application-period-order-2018.md) [Wairarapa Community Polytechnic Disestablishment and Incorporation into Universal College of Learning Order 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/194-wairarapa-community-polytechnic-disestablishment-and-incorporation-into.md) [Wanganui Regional Community Polytechnic Disestablishment and Incorporation into Universal College of Learning Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/406-wanganui-regional-community-polytechnic-disestablishment-and-incorporation-into.md)
 
 Section 669(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 669(1)(b): repealed, on 16 December 2021, by [section 11(1)](../2021/58-education-and-training-amendment-act-2021.md#LMS485348) of the Education and Training Amendment Act 2021 (2021 No 58).
+- Section 669(1)(d): repealed, on 16 December 2021, by [section 11(1)](../2021/58-education-and-training-amendment-act-2021.md#LMS485348) of the Education and Training Amendment Act 2021 (2021 No 58).
+- Section 669(2): repealed, on 16 December 2021, by [section 11(2)](../2021/58-education-and-training-amendment-act-2021.md#LMS485348) of the Education and Training Amendment Act 2021 (2021 No 58).
+
+</details>
 
 <a id="LMS172609"></a>
 
@@ -15522,9 +15574,9 @@ refer to Schedule 1 clause 6(5) for revocation date (Doreen 25/2/2021)
 - (g) [section 78L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (action plans):
 - (h) [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (annual reports).
 
-(2) Despite any other provision of this Act, a provision in any of [sections 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [158](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [clauses 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of Schedule 6 of the 1989 Act, as the provision read immediately before the commencement of this clause, continues to apply until the date on which regulations under [section 638](#LMS171547) are made that deal with the matter addressed in the provision.
+(2) *\[Repealed\]*
 
-(3) Despite any other provision of this Act, a provision in any of [sections 238H(1) to (4) and (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [238I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [238J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and [238K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the 1989 Act, as the provision read immediately before the commencement of this clause, continues to apply until the date on which regulations under [section 648](#LMS348617) are made that deal with the matter addressed in the provision.
+(3) Despite any other provision of this Act, a provision in any of [sections 238H(1) to (4) and (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [238I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [238J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and [238K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the 1989 Act, as the provision read immediately before the commencement of this clause, continues to apply until the date on which regulations made under [section 648](#LMS348617) that deal with the matter addressed in the provision come into force.
 
 (4) The following instruments are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements):
 
@@ -15546,6 +15598,8 @@ refer to Schedule 1 clause 6(5) for revocation date (Doreen 25/2/2021)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 7(2): repealed, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
+- Schedule 1 clause 7(3): amended, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
 - Schedule 1 clause 7(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -16789,9 +16843,15 @@ Despite [section 420(1)](#LMS353053), the Minister may direct that funding be pr
 
 **compulsory student services fee** means a fee determined under [section 256(1)(b)](#LMS202221) or as defined in [section 360(6)](#LMS202453)
 
-**specified period** means the period beginning on 1 April 2020 and ending with the close of 31 December 2021.
+**specified period** means the period beginning on 1 April 2020 and ending with the close of 31 December 2022.
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 70
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 60(3) **specified period**: amended, on 16 December 2021, by [section 12](../2021/58-education-and-training-amendment-act-2021.md#LMS485350) of the Education and Training Amendment Act 2021 (2021 No 58).
+
+</details>
 
 <a id="LMS302313"></a>
 
@@ -17509,6 +17569,36 @@ If the management of an early childhood service that is not an early childhood e
 
 [ss 25](#LMS257113), [104](#LMS200424)
 
+### Preliminary
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 16 December 2021, by [section 13](../2021/58-education-and-training-amendment-act-2021.md#LMS485354) of the Education and Training Amendment Act 2021 (2021 No 58).
+
+</details>
+
+<a id="LMS630635"></a>
+
+#### 1AAA Application of certain provisions
+
+(1) The Police vetting requirements in [clauses 1](#LMS171346), [2](#LMS171348), [9](#LMS177701), and [10](#LMS177703) apply in respect of a person who, in the course of their work for the service provider or school, does not fall within the definition of a children’s worker in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of the Children’s Act 2014 and, as a result, is not required to be safety checked under [Part 3](../2014/40-vulnerable-children-act-2014.md#DLM6157401) of that Act.
+
+(2) To avoid doubt, nothing in this schedule limits [Part 3](../2014/40-vulnerable-children-act-2014.md#DLM6157401) of the Children’s Act 2014 or regulations made under that Act in relation to the safety checking of children’s workers.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 1AAA: inserted, on 16 December 2021, by [section 13](../2021/58-education-and-training-amendment-act-2021.md#LMS485354) of the Education and Training Amendment Act 2021 (2021 No 58).
+
+</details>
+
+### Police vetting in respect of licensed early childhood services
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 16 December 2021, by [section 13](../2021/58-education-and-training-amendment-act-2021.md#LMS485354) of the Education and Training Amendment Act 2021 (2021 No 58).
+
+</details>
+
 <a id="LMS171346"></a>
 
 #### 1 Police vetting of non-teaching and unregistered employees at licensed early childhood services
@@ -17599,7 +17689,7 @@ The service provider of a licensed home-based education and care service that ap
 
 (1) The service provider of a licensed early childhood service must obtain a further Police vet of every person—
 
-- (a) on whom a Police vet has already been obtained under this schedule by that service provider; and
+- (a) on whom a Police vet has already been obtained under [clause 1](#LMS171346), [2](#LMS171348), or [5](#LMS171353) by that service provider; and
 - (b) who still works at the service or lives in the home.
 
 (2) A further Police vet required under subclause (1) must be obtained on or about every third anniversary of any Police vet that has been previously conducted on the person.
@@ -17607,6 +17697,12 @@ The service provider of a licensed home-based education and care service that ap
 (3) The requirement for a further Police vet under this clause does not apply to a person on whom a Police vet under [clause 1](#LMS171346) or [2](#LMS171348) would not be required if the person were about to be appointed to a position at the licensed early childhood service or to work at the service at the time that the further Police vet would otherwise be required.
 
 1989 No 80 [s 319FE](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 8(1)(a): amended, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
+
+</details>
 
 ### Police vetting in respect of primary and secondary schools
 
@@ -17656,9 +17752,9 @@ The board of a State school and the managers of a private school must obtain a P
 
 <a id="LMS177706"></a>
 
-#### 13 Procedures relating to Police vets
+#### 13 Procedures relating to Police vets under clause 9 or 10
 
-The board of a State school or the managers of a private school that applies for a Police vet of a person—
+The board of a State school or the managers of a private school that applies for a Police vet of a person under [clause 9](#LMS177701) or [10](#LMS177703)—
 
 - (a) must ensure that strict confidentiality is observed for Police vets; and
 - (b) may not take adverse action in relation to a person who is the subject of a Police vet until—
@@ -17667,13 +17763,32 @@ The board of a State school or the managers of a private school that applies for
 
 1989 No 80 [s 78CD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 13 heading: amended, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
+- Schedule 4 clause 13: amended, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
+
+</details>
+
 ### Relationship with Children’s Act 2014
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
+
+</details>
 
 <a id="LMS324599"></a>
 
 #### 14 Relationship with Children’s Act 2014
 
-Nothing in this schedule limits or affects [Part 3](../2014/40-vulnerable-children-act-2014.md#DLM6157401) of the Children’s Act 2014 or regulations made under that Act in relation to the safety checking of children’s workers.
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 14: repealed, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS176168"></a>
 
@@ -23430,7 +23545,13 @@ Nothing in this schedule limits the academic freedom of—
 
 <a id="LMS288378"></a>
 
-### Part 1 Amendments to Acts that come into force on Royal assent
+### Part 1 Amendments to Acts that come into force on day after date of Royal assent
+
+<details><summary>Amendment history</summary>
+
+- Schedule 26 Part 1 heading: amended, on 16 December 2021, by [section 14](../2021/58-education-and-training-amendment-act-2021.md#LMS485356) of the Education and Training Amendment Act 2021 (2021 No 58).
+
+</details>
 
 <a id="LMS288183"></a>
 
@@ -26034,6 +26155,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Education and Training Amendment Act 2021](../2021/58-education-and-training-amendment-act-2021.md#LMS485331) (2021 No 58)
 
 [Education and Training (Teaching Council Fees, Levies, and Costs) Amendment Act 2021](../2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md#LMS532603) (2021 No 47)
 
