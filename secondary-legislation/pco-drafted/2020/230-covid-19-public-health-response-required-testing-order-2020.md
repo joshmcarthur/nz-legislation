@@ -10,9 +10,9 @@ gazetted: "2020-08-27"
 
 # COVID-19 Public Health Response (Required Testing) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2021-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2021-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 December 2021
+**Version as at:** 16 December 2021
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -313,14 +313,14 @@ For the purposes of facilitating compliance with this order, a relevant PCBU—
 
 - (a) must notify each affected person employed or engaged by the relevant PCBU of—
   - (i) the requirement to undergo testing and medical examination under [clause 7](#LMS400344); and
-  - (ia) the option of undergoing recurring saliva testing under [clause 13](#LMS533783) instead of undergoing testing and medical examination under [clause 7](#LMS400344); and
+  - (ia) *\[Revoked\]*
   - (ii) the testing period that applies to the affected person; and
 - (b) must not prevent the affected person from reporting for, and undergoing, testing and medical examination during their working hours, if testing and medical examination are available during those hours.
 
 <details><summary>Amendment history</summary>
 
 - Clause 10: replaced, at 11.59 pm on 25 November 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/284-covid-19-public-health-response-required-testing-amendment-order-no-3-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2020 (LI 2020/284).
-- Clause 10(a)(ia): inserted, at 11.59 pm on 11 August 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
+- Clause 10(a)(ia): revoked, at 11.59 pm on 16 December 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021 (SL 2021/419).
 
 </details>
 
@@ -532,7 +532,7 @@ This Part applies to the following persons in the affected area:
 
 <details><summary>Amendment history</summary>
 
-- Part 2: inserted, at 11.59 pm on 11 August 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
+- Part 2: revoked, at 11.59 pm on 16 December 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021 (SL 2021/419).
 
 </details>
 
@@ -540,61 +540,37 @@ This Part applies to the following persons in the affected area:
 
 #### 12F Application
 
-This Part applies to affected persons other than occasional workers.
-
 <details><summary>Amendment history</summary>
 
-- Clause 12F: inserted, at 11.59 pm on 8 November 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/328-covid-19-public-health-response-required-testing-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 5) 2021 (LI 2021/328).
+- Clause 12F: revoked, at 11.59 pm on 16 December 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021 (SL 2021/419).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS533783"></a>
 
 #### 13 Affected persons may choose recurring saliva testing for COVID-19
 
-(1) Despite anything in [Part 1](#LMS533722), an affected person may choose to undergo recurring saliva testing for COVID-19 as an alternative to undergoing testing and medical examination under [clause 7](#LMS400344).
-
-(2) If an affected person chooses to undergo recurring saliva testing for COVID-19,—
-
-- (a) the affected person must, at least twice within a period of 7 days,—
-  - (i) produce a sample of their saliva; and
-  - (ii) submit the sample to a testing centre that the Ministry of Health recognises as being able to test saliva samples for COVID-19:
-- (b) the interval between the production and submission of one saliva sample and the production and submission of the next saliva sample must be at least 2 days.
-
-**Example**
-
-**Example**
-
-If an affected person chooses to undergo recurring saliva testing for COVID-19 and produces and submits their first saliva sample to a designated testing place on 12 August, the second saliva sample must be produced and submitted no earlier than 14 August and no later than 18 August.
-
-(3) *\[Revoked\]*
-
 <details><summary>Amendment history</summary>
 
-- Clause 13: inserted, at 11.59 pm on 11 August 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
-- Clause 13(2)(a)(ii): replaced, at 11.59 pm on 8 November 2021, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/328-covid-19-public-health-response-required-testing-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 5) 2021 (LI 2021/328).
-- Clause 13(3): revoked, at 11.59 pm on 8 November 2021, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/328-covid-19-public-health-response-required-testing-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 5) 2021 (LI 2021/328).
+- Clause 13: revoked, at 11.59 pm on 16 December 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021 (SL 2021/419).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS533784"></a>
 
 #### 14 Duties of affected persons choosing to comply with clause 13
 
-(1) An affected person who chooses to undergo recurring saliva testing for COVID-19 under [clause 13](#LMS533783) must, as part of their duties under [clause 11(3)](#LMS400348), notify their relevant PCBU that they have chosen to comply with the requirements in clause 13 instead of the requirements in [clause 7](#LMS400344).
-
-(2) An affected person may choose to discontinue undergoing recurring saliva testing for COVID-19 if they have produced and submitted at least 2 consecutive saliva samples to a designated testing place in accordance with [clause 13(2)](#LMS533783).
-
-(3) If an affected person chooses to discontinue undergoing recurring saliva testing for COVID-19, the affected person must—
-
-- (a) comply with the requirements in [clause 7](#LMS400344); and
-- (b) notify their relevant PCBU as soon as practicable that they have chosen to comply with the requirements specified in [clause 7](#LMS400344) instead of the requirements specified in [clause 13](#LMS533783).
-
 <details><summary>Amendment history</summary>
 
-- Clause 14: inserted, at 11.59 pm on 11 August 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
+- Clause 14: revoked, at 11.59 pm on 16 December 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021 (SL 2021/419).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS533810"></a>
 
@@ -610,7 +586,7 @@ If an affected person chooses to undergo recurring saliva testing for COVID-19 a
 
 #### 15 Infringement offences
 
-(1) A breach of [clause 7](#LMS400344), [10](#LMS400347), [11](#LMS400348), [12C](#LMS573222), [12D](#LMS573224), [13](#LMS533783), or [14](#LMS533784) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
+(1) A breach of [clause 7](#LMS400344), [10](#LMS400347), [11](#LMS400348), [12C](#LMS573222), or [12D](#LMS573224) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020.
 
 (2) An infringement offence against—
 
@@ -631,6 +607,7 @@ If an affected person chooses to undergo recurring saliva testing for COVID-19 a
 <details><summary>Amendment history</summary>
 
 - Clause 15: inserted, at 11.59 pm on 11 August 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/202-covid-19-public-health-response-required-testing-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2021 (LI 2021/202).
+- Clause 15(1): amended, at 11.59 pm on 16 December 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021 (SL 2021/419).
 - Clause 15(1): amended, at 11.59 pm on 17 October 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/316-covid-19-public-health-response-required-testing-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 4) 2021 (LI 2021/316).
 - Clause 15(2): inserted, on 4 December 2021, by [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md) of the COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387).
 - Clause 15(3): inserted, on 4 December 2021, by [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md) of the COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387).
@@ -667,12 +644,11 @@ There are no transitional, savings, or related provisions relating to this order
 | *Part 1: Groups in relation to managed quarantine facilities* |  |  |  |
 | 1.1 | Workers (other than occasional workers) at managed quarantine facilities | Community testing centre, testing centre at quarantine facility, or other healthcare facility | Once in each day worked starting on 9 November 2021 |
 | 1.2 | Workers who transport to or from managed quarantine facility persons required to be in isolation or quarantine under COVID-19 order | Community testing centre, testing centre at quarantine facility, or other healthcare facility | Once every 7 days starting on 7 September 2020 |
-| 1.3 | Occasional workers at managed quarantine facilities | Community testing centre, testing centre at quarantine facility, or other healthcare facility | In the case of saliva testing, twice within 7 days of a day worked (each test being at least 2 days apart); in the case of other testing, once within 7 days of a day worked |
+| 1.3 | Occasional workers at managed quarantine facilities | Community testing centre, testing centre at quarantine facility, or other healthcare facility | Once within 7 days of a day worked |
 | *Part 2: Groups in relation to managed isolation facilities* |  |  |  |
-| 2.1 | Workers (other than occasional workers) at managed isolation facilities | Community testing centre, testing centre at quarantine facility, or other healthcare facility | Twice every 7 days (each test being at least 2 days apart) starting on 9 November 2021 |
+| 2.1 | Workers (other than occasional workers) at managed isolation facilities | Community testing centre, testing centre at isolation facility, or other healthcare facility | Twice every 7 days (each test being at least 2 days apart) starting on 9 November 2021 |
 | 2.2 | Workers who transport to or from managed isolation facility persons required to be in isolation or quarantine under COVID-19 order | Community testing centre, testing centre at isolation facility, or other healthcare facility | Once every 14 days starting on 7 September 2020 |
-| 2.3 | Health practitioners and health workers working at managed isolation facilities | Community testing centre, testing centre at isolation facility, or other healthcare facility | Once every 7 days starting on 8 June 2021 |
-| 2.4 | Occasional workers at managed isolation facilities | Community testing centre, testing centre at isolation facility, or other healthcare facility | In the case of saliva testing, twice within 7 days of a day worked (each test being at least 2 days apart); in the case of other testing, once within 7 days of a day worked |
+| 2.3 | Occasional workers at managed isolation facilities | Community testing centre, testing centre at isolation facility, or other healthcare facility | Once within 7 days of a day worked |
 | *Part 3: Groups in relation to affected airports* |  |  |  |
 | 3.1 | Persons (other than excluded airport persons) who spend more than 15 minutes in enclosed space on board affected aircraft | Community testing centre, testing centre at affected airport, or other healthcare facility | Once every 7 days starting on 25 November 2020 |
 | 3.2 | Airside government officials (other than excluded airport persons), including (without limitation) personnel from Immigration New Zealand, New Zealand Customs Service, Aviation Security Service, or Ministry for Primary Industries | Community testing centre, testing centre at affected airport, or other healthcare facility | Once every 14 days starting on 7 September 2020 |
@@ -710,11 +686,13 @@ There are no transitional, savings, or related provisions relating to this order
 
 - Schedule 2 item 1.1: replaced, at 11.59 pm on 8 November 2021, by [clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/328-covid-19-public-health-response-required-testing-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 5) 2021 (LI 2021/328).
 - Schedule 2 item 1.3: inserted, at 11.59 pm on 8 November 2021, by [clause 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/328-covid-19-public-health-response-required-testing-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 5) 2021 (LI 2021/328).
+- Schedule 2 item 1.3: amended, at 11.59 pm on 16 December 2021, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021 (SL 2021/419).
 - Schedule 2 item 2.1: replaced, at 11.59 pm on 8 November 2021, by [clause 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/328-covid-19-public-health-response-required-testing-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 5) 2021 (LI 2021/328).
-- Schedule 2 item 2.3: inserted, at 11.59 pm on 21 April 2021, by [clause 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/65-covid-19-public-health-response-required-testing-amendment-order-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order 2021 (LI 2021/65).
-- Schedule 2 item 2.3: amended, at 11.59 pm on 7 June 2021, by [clause 5(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/134-covid-19-public-health-response-required-testing-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2021 (LI 2021/134).
-- Schedule 2 item 2.3: amended, at 11.59 pm on 7 June 2021, by [clause 5(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/134-covid-19-public-health-response-required-testing-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2021 (LI 2021/134).
-- Schedule 2 item 2.4: inserted, at 11.59 pm on 8 November 2021, by [clause 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/328-covid-19-public-health-response-required-testing-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 5) 2021 (LI 2021/328).
+- Schedule 2 item 2.1: amended, at 11.59 pm on 16 December 2021, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021 (SL 2021/419).
+- Schedule 2 former item 2.3: revoked, at 11.59 pm on 16 December 2021, by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021 (SL 2021/419).
+- Schedule 2 item 2.3 (former item 2.4): inserted, at 11.59 pm on 8 November 2021, by [clause 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/328-covid-19-public-health-response-required-testing-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 5) 2021 (LI 2021/328).
+- Schedule 2 item 2.3 (former item 2.4): renumbered, at 11.59 pm on 16 December 2021, by [clause 7(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021 (SL 2021/419).
+- Schedule 2 item 2.3: amended, at 11.59 pm on 16 December 2021, by [clause 7(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021 (SL 2021/419).
 - Schedule 2 item 3.1: amended, at 11.59 pm on 18 April 2021, by [clause 42(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73).
 - Schedule 2 item 3.5: amended, at 11.59 pm on 21 April 2021, by [clause 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/65-covid-19-public-health-response-required-testing-amendment-order-2021.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order 2021 (LI 2021/65).
 - Schedule 2 item 3.10: amended, at 11.59 pm on 7 November 2021, by [clause 11(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/345-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-12-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 12) 2021 (SL 2021/345).
@@ -772,6 +750,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021 (SL 2021/419): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md)
 
 COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387): [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md)
 
