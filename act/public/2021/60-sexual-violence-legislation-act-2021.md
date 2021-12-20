@@ -9,7 +9,7 @@ assent: "2021-12-20"
 
 # Sexual Violence Legislation Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/60-sexual-violence-legislation-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/60-sexual-violence-legislation-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/60-sexual-violence-legislation-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/60/en/2021-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/60-sexual-violence-legislation-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/60-sexual-violence-legislation-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/60-sexual-violence-legislation-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/60/en/2021-12-20B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 20 December 2021
 
@@ -661,7 +661,7 @@ After [section 126](../2006/69-evidence-act-2006.md#DLM393965), insert:
 > (3) This section does not limit or affect—
 >
 > - (a) section 127 (delayed complaints or failure to complain in sexual cases):
-> - (b) any regulations made under section 201(m) (warning or informing jury about very young children’s evidence).
+> - (b) any regulations made under section 201(1)(m) (warning or informing jury about very young children’s evidence).
 >
 > 1961 No 43 s 128A; SR 2007/204 r 49
 
@@ -671,27 +671,27 @@ After [section 126](../2006/69-evidence-act-2006.md#DLM393965), insert:
 
 #### 22 Section 201 amended (Regulations)
 
-(1) In [section 201(a)](../2006/69-evidence-act-2006.md#DLM394532), after “the procedure to be followed”, insert “(*see also* section 201A)”.
+(1) In [section 201(1)(a)](../2006/69-evidence-act-2006.md#DLM394532), after “the procedure to be followed”, insert “(*see also* section 201A)”.
 
-(2) In [section 201(ga)](../2006/69-evidence-act-2006.md#DLM394532), before “the custody or return of video records”, insert “access to or the disclosure or sharing of video records, or”.
+(2) In [section 201(1)(ga)](../2006/69-evidence-act-2006.md#DLM394532), before “the custody or return of video records”, insert “access to or the disclosure or sharing of video records, or”.
 
-(3) In [section 201(ia)](../2006/69-evidence-act-2006.md#DLM394532), after “video records”, insert “or of transcripts of video records (including the destruction of copies or summaries of, or of extracts or parts of, video records or transcripts of video records)”.
+(3) In [section 201(1)(ia)](../2006/69-evidence-act-2006.md#DLM394532), after “video records”, insert “or of transcripts of video records (including the destruction of copies or summaries of, or of extracts or parts of, video records or transcripts of video records)”.
 
-(4) Repeal [section 201(ib)](../2006/69-evidence-act-2006.md#DLM394532).
+(4) Repeal [section 201(1)(ib)](../2006/69-evidence-act-2006.md#DLM394532).
 
 <a id="LMS486334"></a>
 
-#### 23 New section 201A inserted (Regulations made under section 201(a) may authorise Judge to make order restricting attendance by, or excluding, members of media at making, before trial, of video record of sexual case complainant’s or propensity witness’s evidence)
+#### 23 New section 201A inserted (Regulations made under section 201(1)(a) may authorise Judge to make order restricting attendance by, or excluding, members of media at making, before trial, of video record of sexual case complainant’s or propensity witness’s evidence)
 
 After [section 201](../2006/69-evidence-act-2006.md#DLM394532), insert:
 
-> #### 201A Regulations made under section 201(a) may authorise Judge to make order restricting attendance by, or excluding, members of media at making, before trial, of video record of sexual case complainant’s or propensity witness’s evidence
+> #### 201A Regulations made under section 201(1)(a) may authorise Judge to make order restricting attendance by, or excluding, members of media at making, before trial, of video record of sexual case complainant’s or propensity witness’s evidence
 >
-> (1) Regulations made under section 201(a) may authorise a Judge to make an order restricting attendance by, or excluding, any member of the media at any making, before trial, of a video record of a sexual case complainant’s or propensity witness’s evidence.
+> (1) Regulations made under section 201(1)(a) may authorise a Judge to make an order restricting attendance by, or excluding, any member of the media at any making, before trial, of a video record of a sexual case complainant’s or propensity witness’s evidence.
 >
 > (2) In this section, **member of the media** has the same meaning as in section 198(2) of the Criminal Procedure Act 2011.
 >
-> (3) This section does not limit the generality of section 201(a), and applies despite anything to the contrary in the Criminal Procedure Act 2011.
+> (3) This section does not limit the generality of section 201(1)(a), and applies despite anything to the contrary in the Criminal Procedure Act 2011.
 
 ### Transitional, savings, and related provisions
 
@@ -994,7 +994,7 @@ In [section 196(3)](../2011/81-criminal-procedure-act-2011.md#DLM3360338), repla
 > (4) Nothing in this Act limits the following:
 >
 > - (a) an order restricting attendance by, or excluding, members of the media at any making, before trial, of a video record of a sexual case complainant’s or propensity witness’s evidence:
-> - (b) regulations made under section 201(a) of the Evidence Act 2006 authorising a Judge to make an order of that kind.
+> - (b) regulations made under section 201(1)(a) of the Evidence Act 2006 authorising a Judge to make an order of that kind.
 
 ### Power to clear court
 
