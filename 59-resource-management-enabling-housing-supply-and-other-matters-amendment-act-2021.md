@@ -9,7 +9,7 @@ assent: "2021-12-20"
 
 # Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/59/en/2021-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/59/en/2021-12-20B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 20 December 2021
 
@@ -478,7 +478,7 @@ After [section 80C](../1991/69-resource-management-act-1991.md#DLM7236574), inse
 >     - (C) in the case of a tier 3 territorial authority to which regulations made under section 80K(1) apply, policy 5 of the NPS-UD; and
 > - (b) that may also amend or include the following provisions:
 >   - (i) provisions relating to financial contributions, if the specified territorial authority chooses to amend its district plan under section 77T:
->   - (ii) provisions to enable papakāinga housing in the district; and
+>   - (ii) provisions to enable papakāinga housing in the district:
 >   - (iii) related provisions, including objectives, policies, rules, standards, and zones, that support or are consequential on—
 >     - (A) the MDRS; or
 >     - (B) policies 3, 4, and 5 of the NPS-UD, as applicable.
@@ -1001,7 +1001,7 @@ In Schedule 1, after [clause 94](../1991/69-resource-management-act-1991.md#DLM7
 > (1) The Minister must decide—
 >
 > - (a) to accept or reject any or all of the recommendations referred to the Minister under clause 101(2)(a); and
-> - (b) for any recommendation that the Minister rejects, whether to adopt an alternative recommendation referred to the Minister under clause 101(2)(b).
+> - (b) for any recommendation that the Minister rejects, whether to accept an alternative recommendation referred to the Minister under clause 101(2)(b).
 >
 > (2) In making a decision under subclause (1), the Minister—
 >
@@ -1034,11 +1034,11 @@ In Schedule 1, after [clause 94](../1991/69-resource-management-act-1991.md#DLM7
 >
 > - (a) each recommendation referred to the Minister under clause 101(2)(a) that the Minister accepts; and
 > - (b) each recommendation referred to the Minister under clause 101(2)(a) that the Minister rejects and the reasons for doing so; and
-> - (c) any alternative recommendation referred to the Minister under clause 101(2)(b) that the Minister has adopted for a rejected recommendation.
+> - (c) any alternative recommendation referred to the Minister under clause 101(2)(b) that the Minister has accepted for a rejected recommendation.
 >
 > (3) Subclause (4) applies if the Minister has, in accordance with clause 105(4), accepted a recommendation but altered it.
 >
-> (4) The specified territorial authority must, when complying with subclause (2)(a),—
+> (4) The specified territorial authority must, when complying with subclause (2),—
 >
 > - (a) notify the recommendation as accepted; and
 > - (b) set out the alterations to the recommendation.
@@ -1047,7 +1047,7 @@ In Schedule 1, after [clause 94](../1991/69-resource-management-act-1991.md#DLM7
 >
 > (6) The specified territorial authority must also—
 >
-> - (a) make a copy of the public notice and the decisions under clause 101(1) publicly available—
+> - (a) make a copy of the public notice and the decisions under clause 105(1) publicly available—
 >   - (i) on an Internet site maintained by or on behalf of the territorial authority; and
 >   - (ii) in physical form at all of the territorial authority’s offices and all public libraries in its district; and
 > - (b) include with the notice a statement of the places where a copy of the decisions are available; and
@@ -1148,7 +1148,7 @@ In [Schedule 12](../1991/69-resource-management-act-1991.md#DLM242515),—
 >
 > **Policy 1**
 >
-> - (a) enable a variety of housing typologies with a mix of densities within the zone, including 3-storey attached and detached dwellings, and low-rise apartments:
+> - (a) enable a variety of housing types with a mix of densities within the zone, including 3-storey attached and detached dwellings, and low-rise apartments:
 >
 > **Policy 2**
 >
