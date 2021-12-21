@@ -10,7 +10,9 @@ gazetted: "2021-12-02"
 
 # COVID-19 Public Health Response (Infringement Offences) Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/393/en/2021-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/393/en/2021-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 December 2021
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 29th day of November 2021
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Health.
 
 These regulations are made under [section 33(1)(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md)—
 
@@ -87,6 +95,48 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 (2) The penalties for the assigned class of offence are set out in [regulation 5(2) and (3)](#LMS600713) for that class of offence.
 
+<a id="LMS624795"></a>
+
+#### 6A Infringement offences against section 17B of Act
+
+(1) An infringement offence against [section 17B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act (duty of a PCBU to keep and update records about the vaccination status of affected workers who carry out specified work) is a low risk offence.
+
+(2) The penalties for the offence are set out in [regulation 5(2) and (3)](#LMS600713) for that class of offence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6A: inserted, on 21 December 2021, by [regulation 4](425-covid-19-public-health-response-infringement-offences-amendment-regulations-2021.md#LMS620022) of the COVID-19 Public Health Response (Infringement Offences) Amendment Regulations 2021 (SL 2021/425).
+
+</details>
+
+<a id="LMS624803"></a>
+
+#### 6B Infringement offences against section 17C of Act
+
+(1) An infringement offence against [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act (duty of a PCBU not to allow an affected worker to carry out specified work unless satisfied they are vaccinated, exempt, or authorised, and to notify affected workers about vaccination requirements and not prevent them from being vaccinated during their normal working hours) is a high risk offence.
+
+(2) The penalties for the offence are set out in [regulation 5(2) and (3)](#LMS600713) for that class of offence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6B: inserted, on 21 December 2021, by [regulation 4](425-covid-19-public-health-response-infringement-offences-amendment-regulations-2021.md#LMS620022) of the COVID-19 Public Health Response (Infringement Offences) Amendment Regulations 2021 (SL 2021/425).
+
+</details>
+
+<a id="LMS624804"></a>
+
+#### 6C Infringement offences against section 17D(1) of Act
+
+(1) An infringement offence against [section 17D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act (duty of an affected worker not to carry out specified work unless vaccinated, exempt, or authorised) is a high risk offence.
+
+(2) The penalties for the offence are set out in [regulation 5(2) and (3)](#LMS600713) for that class of offence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6C: inserted, on 21 December 2021, by [regulation 4](425-covid-19-public-health-response-infringement-offences-amendment-regulations-2021.md#LMS620022) of the COVID-19 Public Health Response (Infringement Offences) Amendment Regulations 2021 (SL 2021/425).
+
+</details>
+
 <a id="LMS600715"></a>
 
 #### 7 Infringement offences against section 32P of Act
@@ -121,40 +171,26 @@ There are no transitional, savings, or related provisions in these regulations a
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS600721"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 4 December 2021, prescribe classes of infringement offences under the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) (the **Act**) and a graduated scale of related penalties.
-
-[Section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act provides that an infringement offence under the Act is—
-
-- a breach of the Act that is specified as an infringement offence in the Act; or
-- a breach of a COVID-19 order that is specified as an infringement offence in the order; or
-- a breach of a rule made under [section 32Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
-
-In the case of an infringement offence against a COVID-19 order or a rule made under [section 32Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md), the order or rule may specify that the offence belongs to a class of offence prescribed in these regulations and attracts the infringement fee prescribed in these regulations for that class.
-
-The following classes of infringement offence are prescribed:
-
-- low risk:
-- medium risk:
-- high risk.
-
-A low risk offence carries an infringement fee of $500 for an individual and $1,500 for any other person. The corresponding maximum fines for this class of offence are $1,500 and $4,500.
-
-A medium risk offence carries an infringement fee of $1,000 for an individual and $4,000 for any other person. The corresponding maximum fines for this class of offence are $4,000 and $12,000.
-
-A high risk offence carries an infringement fee of $4,000 for an individual and $12,000 for any other person. The corresponding maximum fines for this class of offence are $12,000 and $15,000.
-
-An infringement offence against [section 32P(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act by an individual (which relates to the requirement that a person remain in their room in the MIQF or other place of isolation or quarantine, and comply with the chief executive’s directions and conditions if allowed to leave their room) is classified as high risk offence.
-
-An infringement offence against [section 32T(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act by an individual (which relates to the requirement to provide and update contact information for the purpose of managed isolation facility charges) is classified as a low risk offence.
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 2 December 2021.
 
-These regulations are administered by the Ministry of Health.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Infringement Offences) Amendment Regulations 2021](425-covid-19-public-health-response-infringement-offences-amendment-regulations-2021.md#LMS620013) (SL 2021/425)
