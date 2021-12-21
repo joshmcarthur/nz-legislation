@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2021-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2021-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 November 2021
+**Version as at:** 21 December 2021
 
 **Assent:** 17 October 2011
 
@@ -4088,9 +4088,15 @@ For the purposes of this subpart, **publication** means publication in the conte
 
 (2) Subsection (1) does not apply to any hearing on the papers.
 
-(3) This section is subject to [sections 97](#DLM3360162), [197](#DLM3360340), and [199](#DLM3360343), and any other enactment.
+(3) This section is subject to [sections 97](#DLM3360162), [197](#DLM3360340), [199](#DLM3360343), and [199AA](#LMS628915), and any other enactment.
 
 1985 No 120 [s 138(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 196(3): amended, on 21 December 2021, by [section 44](../2021/60-sexual-violence-legislation-act-2021.md#LMS268340) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
 
 ### Power to clear court
 
@@ -4168,6 +4174,49 @@ For the purposes of this subpart, **publication** means publication in the conte
 - (e) conspiring with any person to commit any such offence.
 
 1961 No 43, [s 375A](../1961/43-crimes-act-1961.md#DLM331778)
+
+<a id="LMS628915"></a>
+
+#### 199AA Court may be cleared when victim impact statement read or otherwise presented to court in cases of sexual nature
+
+(1) In any case of a sexual nature, a court may, on an application made for the purpose by the prosecutor, make an order that no person may be present in the courtroom while the victim’s victim impact statement is read or otherwise presented to the court, except for the following:
+
+- (a) the Judge:
+- (b) the prosecutor:
+- (c) the defendant and any person who is for the time being acting as custodian of the defendant:
+- (d) any lawyer engaged in the proceedings:
+- (e) any officer of the court:
+- (f) the Police employee in charge of the case:
+- (g) any member of the media (as defined in [section 198(2)](#DLM3360341)):
+- (h) any person whose presence is requested by the victim:
+- (i) any person expressly permitted by the Judge to be present.
+
+(2) The order may be made only if the court is satisfied that the order is necessary to avoid causing the victim undue distress.
+
+(3) In deciding an application made under this section, the court must take into account, in addition to any other factors the court considers relevant, the following considerations:
+
+- (a) the interests of the victim, and any preferences the victim has on how the victim’s victim impact statement is read or otherwise presented to the court:
+- (b) whether those interests and preferences could be served and met by the statement being read or otherwise presented to the court in an alternative way:
+- (c) whether the statement is to be read to the court by the victim, or by a person nominated by the victim, under [section 22(1)(a) or (c)](../2002/39-victims-rights-act-2002.md#DLM157880) of the Victims’ Rights Act 2002.
+
+(4) Even if an order is made under subsection (1), the passing of sentence must take place in public; but, if the court is satisfied that exceptional circumstances exist, it may decline to state in public all or any of the facts, reasons, or other considerations that it has taken into account in determining the sentence.
+
+(5) In this section,—
+
+**case of a sexual nature** has the meaning in [section 199(3)](#DLM3360343)
+
+**read or otherwise presented to the court**, for a victim impact statement, means that all or any part of it is read or otherwise presented to the court under [section 22](../2002/39-victims-rights-act-2002.md#DLM157880) or [22A](../2002/39-victims-rights-act-2002.md#DLM6361324) of the Victims’ Rights Act 2002
+
+**victim impact statement** means a victim impact statement—
+
+- (a) as defined in [section 17AA](../2002/39-victims-rights-act-2002.md#DLM6361317) of the Victims’ Rights Act 2002; and
+- (b) submitted under [section 21](../2002/39-victims-rights-act-2002.md#DLM157879) of that Act to the judicial officer sentencing the offender.
+
+<details><summary>Amendment history</summary>
+
+- Section 199AA: inserted, on 21 December 2021, by [section 46](../2021/60-sexual-violence-legislation-act-2021.md#LMS268349) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
 
 ### Automatic suppression of previous convictions
 
@@ -8153,6 +8202,35 @@ A declaration containing the statement required by [section 82(1)(b)](#DLM336014
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 4: inserted, on 29 October 2019, by [section 48](../2018/50-courts-matters-act-2018.md#LMS43015) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="LMS628923"></a>
+
+## Part 3 Provision relating to Part 3 of Sexual Violence Legislation Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 21 December 2021, by [section 52](../2021/60-sexual-violence-legislation-act-2021.md#LMS268354) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS628922"></a>
+
+#### 5 Proceedings affected by Part
+
+(1) Amendments made by a provision of [Part 3](../2021/60-sexual-violence-legislation-act-2021.md#LMS268355) of the Sexual Violence Legislation Act 2021 (except for this clause) apply only to proceedings commenced on or after the commencement of that provision.
+
+(2) Proceedings commenced before that commencement, and not finally determined (including any rehearing, retrial, or appeal) before that commencement, continue as if those amendments had not been enacted.
+
+(3) However, the following provisions apply, after they (or, as the case requires, after the amendments made to them by that Part) come into force, to proceedings specified in subclause (2):
+
+- (a) [section 196(3)](#DLM3360338) (court proceedings generally open to public):
+- (b) [section 199AA](#LMS628915) (court may be cleared when victim impact statement read or otherwise presented to court in cases of sexual nature).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 21 December 2021, by [section 52](../2021/60-sexual-violence-legislation-act-2021.md#LMS268354) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
 </details>
 
@@ -17569,6 +17647,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Sexual Violence Legislation Act 2021 (2021 No 60): [Part 3](../2021/60-sexual-violence-legislation-act-2021.md#LMS268355)
 
 COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 6 [Part 2](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558249)
 
