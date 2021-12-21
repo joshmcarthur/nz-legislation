@@ -9,11 +9,19 @@ assent: "2021-12-13"
 
 # Rights for Victims of Insane Offenders Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/55-rights-for-victims-of-insane-offenders-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/55-rights-for-victims-of-insane-offenders-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/55-rights-for-victims-of-insane-offenders-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/55/en/2021-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/55-rights-for-victims-of-insane-offenders-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/55-rights-for-victims-of-insane-offenders-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/55-rights-for-victims-of-insane-offenders-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/55/en/2021-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 December 2021
 
 **Assent:** 13 December 2021
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -779,11 +787,13 @@ This Part amends the [Victims’ Rights Act 2002](../2002/39-victims-rights-act-
 
 #### 29 New section 5A inserted (Transitional, savings, and related provisions)
 
-After [section 5](../2002/39-victims-rights-act-2002.md#DLM157855), insert:
+*\[Repealed\]*
 
-> #### 5A Transitional, savings, and related provisions
->
-> The transitional, savings, and related provisions set out in Schedule 1AA have effect according to their terms.
+<details><summary>Amendment history</summary>
+
+- Section 29: repealed, on 21 December 2021, by [section 36](60-sexual-violence-legislation-act-2021.md#LMS615643) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
 
 <a id="LMS456133"></a>
 
@@ -888,6 +898,18 @@ Repeal [section 26](../2002/39-victims-rights-act-2002.md#DLM157887).
 
 Renumber [section 28](../2002/39-victims-rights-act-2002.md#DLM157890) as section 16B and reposition it, with the cross-heading above it, after [section 16A](../2002/39-victims-rights-act-2002.md#DLM1404700).
 
+<a id="LMS631864"></a>
+
+#### 42A Section 28BA amended (Victim’s preferences on presenting victim impact statement)
+
+In section 28BA(a) (as, or when, inserted by [section 31](60-sexual-violence-legislation-act-2021.md#LMS268330) of the Sexual Violence Legislation Act 2021), after “sentencing the offender”, insert “or making an order under section 24(1) or 25(1) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 in relation to a defendant who is acquitted on account of insanity”.
+
+<details><summary>Amendment history</summary>
+
+- Section 42A: inserted, on 21 December 2021, by [section 37](60-sexual-violence-legislation-act-2021.md#LMS615645) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
 <a id="LMS473996"></a>
 
 #### 43 New section 30A and cross-heading inserted
@@ -919,9 +941,18 @@ After [section 30](../2002/39-victims-rights-act-2002.md#DLM157895), insert:
 
 <a id="LMS479584"></a>
 
-#### 44 New Schedule 1AA inserted
+#### 44 Schedule 1AA amended
 
-Insert the Schedule 1AA set out in [Schedule 4](#LMS479858) of this Act as the first schedule to appear after the last section of the [Victims’ Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812).
+In [Schedule 1AA](../2002/39-victims-rights-act-2002.md#LMS631473),—
+
+- (a) insert the Part set out in [Schedule 4](#LMS479858) of this Act as the last Part; and
+- (b) make all necessary consequential amendments.
+
+<details><summary>Amendment history</summary>
+
+- Section 44: replaced, on 21 December 2021, by [section 38](60-sexual-violence-legislation-act-2021.md#LMS615647) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
 
 <a id="LMS475447"></a>
 
@@ -1090,17 +1121,21 @@ Amend the enactments specified in Part 3 of [Schedule 5](#LMS474877) as set out 
 
 <a id="LMS479858"></a>
 
-## Schedule 4 New Schedule 1AA inserted in Victims’ Rights Act 2002
+## Schedule 4 New Part 2 of Schedule 1AA inserted in Victims’ Rights Act 2002
 
 [s 44](#LMS479584)
 
-> ## Schedule 1AA Transitional, savings, and related provisions
+<details><summary>Amendment history</summary>
+
+- Schedule 4 heading: amended, on 21 December 2021, by [section 39(a)](60-sexual-violence-legislation-act-2021.md#LMS615648) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+> ## Schedule
 >
-> s 5A
+> ## Part 2 Provision relating to Rights for Victims of Insane Offenders Act 2021
 >
-> ## Part 1 Provision relating to Rights for Victims of Insane Offenders Act 2021
->
-> #### 1 Transitional provision
+> #### 2 Transitional provision
 >
 > (1) This clause applies to any matter initiated under section 17AA, 20, 21, 22, 22A, 26, or 28 before the commencement of this clause.
 >
@@ -1115,6 +1150,12 @@ Amend the enactments specified in Part 3 of [Schedule 5](#LMS474877) as set out 
 > - (e) application made:
 > - (f) agreement entered into:
 > - (g) requirement imposed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: amended, on 21 December 2021, by [sections 39(b)-(e)](60-sexual-violence-legislation-act-2021.md#LMS615648) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
 
 <a id="LMS474877"></a>
 
@@ -1153,9 +1194,12 @@ In section 17AA(1)(a)(i)(B), replace “section 20” with “section 17AAB”.
 
 In section 21(2), replace “section 20” with “section 17AAB”.
 
-In section 53, replace “the Schedule” with “Schedule 1”.
+<details><summary>Amendment history</summary>
 
-In the Schedule heading, after “Schedule” insert “1”.
+- Schedule 5 Part 2: amended, on 21 December 2021, by [section 40(a)](60-sexual-violence-legislation-act-2021.md#LMS615649) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Schedule 5 Part 2: amended, on 21 December 2021, by [section 40(b)](60-sexual-violence-legislation-act-2021.md#LMS615649) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
 
 <a id="LMS475257"></a>
 
@@ -1173,22 +1217,22 @@ In section 200(6), replace “section 28” with “section 16B”.
 
 In regulation 6(f)(i), replace “section 50” with “section 50A”.
 
-**Legislative history**
+**Notes**
 
-2019-04-04 Introduction (Bill 129–1)
+### 1 General
 
-2020-07-01 First reading and referral to Justice Committee
+This is a consolidation of the Rights for Victims of Insane Offenders Act 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2021-04-16 Reported from Justice Committee (Bill 129–2)
+### 2 Legal status
 
-2021-05-12 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2021-06-30 Discharge of order of the day for committee stage and referral to Justice Committee
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2021-11-19 Reported from Justice Committee (Bill 129–3)
+### 3 Editorial and format changes
 
-2021-12-08 Consideration of report, committee of the whole House, third reading
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-2021-12-13 Royal assent
+### 4 Amendments incorporated in this consolidation
 
-This Act is administered by the Ministry of Justice.
+Sexual Violence Legislation Act 2021 (2021 No 60): [sections 36–40](60-sexual-violence-legislation-act-2021.md#LMS615643)
