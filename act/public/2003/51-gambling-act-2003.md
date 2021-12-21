@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2021-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2021-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2021
+**Version as at:** 21 December 2021
 
 **Assent:** 18 September 2003
 
@@ -610,6 +610,37 @@ The purpose of this Act is to—
 - Section 4(2): repealed, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 4(2A): inserted, on 3 March 2015, by [section 5(19)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(2B): inserted, on 3 March 2015, by [section 5(19)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+
+</details>
+
+<a id="LMS631627"></a>
+
+#### 4A Modification of definition of remote interactive gambling during specified period due to effects of COVID-19
+
+(1) The purpose of this section is to enable any gambling operator that holds a class 3 operator’s licence that allows them to conduct a lottery to conduct that form of class 3 gambling by remote interactive gambling for a specified period due to the effects of COVID-19 on their ability to fund-raise.
+
+(2) This section applies during the period—
+
+- (a) beginning on the day on which this section comes into force; and
+- (b) ending on the close of 31 October 2024.
+
+(3) While this section applies, paragraph (b) of the definition of **remote interactive gambling** in [section 4(1)](#DLM207804) must be read as if “; or” and the following subparagraph were inserted after subparagraph (iv):
+
+- (“(v) class 3 gambling in the form of a lottery conducted by any gambling operator that holds a class 3 operator’s licence that allows them to conduct a lottery.”
+
+(4) This section is repealed on the close of 31 October 2024.
+
+(5) The repeal of this section does not otherwise affect the previous operation of the definition of remote interactive gambling (as amended by this section) or anything done under it.
+
+2024-11-01
+
+[Gambling Act 2003](#DLM207496)
+
+See Section 4A(4): Section 4A is repealed on the close of 31 October 2024.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 21 December 2021, by [section 4](../2021/61-gambling-reinstating-covid-19-modification-amendment-act-2021.md#LMS614282) of the Gambling (Reinstating COVID-19 Modification) Amendment Act 2021 (2021 No 61).
 
 </details>
 
@@ -8106,6 +8137,12 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
 
 (5) *\[Repealed\]*
 
+2023-07-01
+
+[Gambling (Problem Gambling Levy) Regulations 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/155-gambling-problem-gambling-levy-regulations-2022.md)
+
+This regulation deemed revoked on close of 30 June 2023 unless confirmed prior to that date
+
 **Example**
 
 |  |  |  |
@@ -10888,6 +10925,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Gambling (Reinstating COVID-19 Modification) Amendment Act 2021](../2021/61-gambling-reinstating-covid-19-modification-amendment-act-2021.md#LMS614273) (2021 No 61)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
