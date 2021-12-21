@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2021-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2021-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 December 2021
+**Version as at:** 21 December 2021
 
 **Assent:** 22 July 1991
 
@@ -256,6 +256,8 @@ but does not include the disposal of waste or other matter incidental to, or der
 
 **Environmental Protection Authority** or **EPA** means the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011
 
+**equivalent zone** means the zone in a district plan that is the nearest equivalent zone to the zone described in standard 8 (zone framework standard) of the national planning standards that would apply if those standards had been implemented
+
 **esplanade reserve** means a reserve within the meaning of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)—
 
 - (a) which is either—
@@ -353,6 +355,10 @@ but does not include any production land
 
 **infringed boundary**, in relation to a boundary activity, has the meaning given in [section 87AAB](#DLM7471355)
 
+**intensification planning instrument** or **IPI** has the meaning set out in [section 80E(1)](#LMS634001)
+
+**intensification streamlined planning process** or **ISPP** means the planning process set out in [subpart 5A](#LMS633995) of Part 5 and [Part 6](#LMS634232) of Schedule 1
+
 **interim enforcement order** means an order made under [section 320](#DLM238555)
 
 **internal waters** has the same meaning as in [section 4](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
@@ -391,6 +397,8 @@ but does not include any production land
 
 **land use consent** has the meaning set out in [section 87(a)](#DLM233848)
 
+**large lot residential zone** means a zone listed as a large lot residential zone and described in standard 8 (zone framework standard) of the national planning standards (within the meaning of [section 77F](#LMS633600)), or an equivalent zone
+
 **lawyer** has the meaning given to it by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
 **local authority** means a regional council or territorial authority
@@ -410,6 +418,8 @@ but does not include any production land
 **Maritime New Zealand** means the authority continued by [section 429](../1994/104-maritime-transport-act-1994.md#DLM338397) of the Maritime Transport Act 1994
 
 **master** in relation to any ship, has the same meaning as in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
+
+**medium density residential standards** or **MDRS** means the requirements, conditions, and permissions set out in [Schedule 3A](#LMS634505)
 
 **mineral** has the same meaning as in [section 2(1)](70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
@@ -434,11 +444,18 @@ and once so agreed and set or declared shall not be changed in accordance with [
 
 **national policy statement** means a statement issued under [section 52](#DLM233367)
 
+**National Policy Statement on Urban Development** or **NPS-UD** means the National Policy Statement on Urban Development 2020—
+
+- (a) that was approved by the Governor-General under [section 52(2)](#DLM233367) on 20 July 2020 and that came into effect on 20 August 2020; and
+- (b) as amended by [section 77S(1)](#LMS633989)
+
 **natural and physical resources** includes land, water, air, soil, minerals, and energy, all forms of plants and animals (whether native to New Zealand or introduced), and all structures
 
 **natural hazard** means any atmospheric or earth or water related occurrence (including earthquake, tsunami, erosion, volcanic and geothermal activity, landslip, subsidence, sedimentation, wind, drought, fire, or flooding) the action of which adversely affects or may adversely affect human life, property, or other aspects of the environment
 
 **network utility operator** has the meaning set out in [section 166](#DLM236206)
+
+**new residential zone** means an area proposed to become a relevant residential zone that is not shown in a district plan as a residential zone
 
 **New Zealand coastal policy statement** means a statement issued under [section 57](#DLM233379)
 
@@ -489,6 +506,12 @@ and once so agreed and set or declared shall not be changed in accordance with [
 
 **plan** has the meaning given in [section 43AA](#DLM2412743)
 
+**policy 3** means policy 3 in clause 2.2 of the NPS-UD, the text of which is set out in [Schedule 3B](#LMS635327)
+
+**policy 4** means policy 4 in clause 2.2 of the NPS-UD, the text of which is set out in [Schedule 3B](#LMS635327)
+
+**policy 5** means policy 5 in clause 2.2 of the NPS-UD, the text of which is set out in [Schedule 3B](#LMS635327)
+
 **policy statement** has the meaning given in [section 43AA](#DLM2412743)
 
 **prescribed** means prescribed by regulations made under this Act
@@ -536,6 +559,8 @@ and **production** has a corresponding meaning
 
 **public work** has the same meaning as in the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), and includes any existing or proposed public reserve within the meaning of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) and any national park purposes under the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962)
 
+**qualifying matter** means a matter referred to in [section 77I](#LMS633683) or [77O](#LMS633840)
+
 **raft** means any moored floating platform which is not self-propelled; and includes platforms that provide buoyancy support for the surfaces on which fish or marine vegetation are cultivated or for any cage or other device used to contain or restrain fish or marine vegetation; but does not include booms situated on lakes subject to artificial control which have been installed to ensure the safe operation of electricity generating facilities
 
 **region**, in relation to a regional council, means the region of the regional council as determined in accordance with the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
@@ -555,11 +580,27 @@ and **production** has a corresponding meaning
 
 **regulations** means regulations made under this Act
 
+**relevant residential zone**—
+
+- (a) means all residential zones; but
+- (b) does not include—
+  - (i) a large lot residential zone:
+  - (ii) an area predominantly urban in character that the 2018 census recorded as having a resident population of less than 5,000, unless a local authority intends the area to become part of an urban environment:
+  - (iii) an offshore island:
+  - (iv) to avoid doubt, a settlement zone
+
 **renewable energy** means energy produced from solar, wind, hydro, geothermal, biomass, tidal, wave, and ocean current sources
 
 **requiring authority** has the meaning set out in [section 166](#DLM236206)
 
 **reservation** has the same meaning as in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
+
+**residential unit**—
+
+- (a) means a building or part of a building that is used for a residential activity exclusively by 1 household; and
+- (b) includes sleeping, cooking, bathing, and toilet facilities
+
+**residential zone** means all residential zones listed and described in standard 8 (zone framework standard) of the national planning standard or an equivalent zone
 
 **resource consent** has the meaning set out in [section 87](#DLM233848); and includes all conditions to which the consent is subject
 
@@ -579,6 +620,8 @@ and **production** has a corresponding meaning
 
 **serve** means serve in accordance with [section 352](#DLM239099) or [section 353](#DLM239316)
 
+**settlement zone** means a zone listed as a settlement zone and described in standard 8 (zone framework standard) of the national planning standards (within the meaning of [section 77F](#LMS633600)), or an equivalent zone
+
 **ship** has the same meaning as in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
 **soil conservation** means avoiding, remedying, or mitigating soil erosion and maintaining the physical, chemical, and biological qualities of soil
@@ -586,6 +629,12 @@ and **production** has a corresponding meaning
 **space**, in relation to the coastal marine area, means any part of the foreshore, seabed, and coastal water, and the airspace above the water
 
 **special tribunal** means a special tribunal appointed under [section 202](#DLM236756) to hear an application for a water conservation order
+
+**specified territorial authority** means any of the following:
+
+- (a) every tier 1 territorial authority:
+- (b) a tier 2 territorial authority that is required by regulations made under [section 80I(1)](#LMS634099) to prepare and notify an IPI:
+- (c) a tier 3 territorial authority that is required by regulations made under [section 80K(1)](#LMS634106) to prepare and notify an IPI
 
 **State highway** has the same meaning as in [section 2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989
 
@@ -615,6 +664,38 @@ and **production** has a corresponding meaning
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
 **territorial sea** means the territorial sea of New Zealand as defined by [section 3](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
+
+**tier 1 territorial authority** means any of the following:
+
+- (a) Auckland Council:
+- (b) Christchurch City Council:
+- (c) Hamilton City Council:
+- (d) Hutt City Council:
+- (e) Kapiti Coast District Council:
+- (f) Porirua City Council:
+- (g) Selwyn District Council:
+- (h) Tauranga City Council:
+- (i) Upper Hutt City Council:
+- (j) Waikato District Council:
+- (k) Waimakariri District Council:
+- (l) Waipa District Council:
+- (m) Wellington City Council:
+- (n) Western Bay of Plenty District Council
+
+**tier 2 territorial authority** means any of the following:
+
+- (a) Dunedin City Council:
+- (b) Hastings District Council:
+- (c) Napier City Council:
+- (d) Nelson City Council:
+- (e) New Plymouth District Council:
+- (f) Palmerston North City Council:
+- (g) Queenstown–Lakes District Council:
+- (h) Rotorua District Council:
+- (i) Tasman District Council:
+- (j) Whangarei District Council
+
+**tier 3 territorial authority** means a territorial authority that has all or part of an urban environment within its district but is not a tier 1 or tier 2 territorial authority
 
 **tikanga Maori** means Maori customary values and practices
 
@@ -735,6 +816,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **enforcement officer**: replaced, on 1 July 2020, by [section 4(4)](../2020/30-resource-management-amendment-act-2020.md#LMS259104) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 2(1) **Environment Court** and **court**: inserted, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2(1) **Environmental Protection Authority** or **EPA**: replaced, on 1 July 2011, by [section 4](../2011/19-resource-management-amendment-act-2011.md#DLM3719706) of the Resource Management Amendment Act 2011 (2011 No 19).
+- Section 2(1) **equivalent zone**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 2(1) **esplanade reserve**: replaced, on 7 July 1993, by [section 2(11)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **esplanade strip**: inserted, on 7 July 1993, by [section 2(11)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **existing use certificate**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -762,12 +844,15 @@ and **production** has a corresponding meaning
 - Section 2(1) **infrastructure**: amended, on 19 April 2017, by section 4(2) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 2(1) **infrastructure** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 2(1) **infringed boundary**: inserted, on 18 October 2017, by [section 124(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669359) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 2(1) **intensification planning instrument** or **IPI**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+- Section 2(1) **intensification streamlined planning process** or **ISPP**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 2(1) **internal waters**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **iwi participation legislation**: inserted, on 19 April 2017, by [section 4(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669141) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 2(1) **joint management agreement**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 2(1) **kaitiakitanga**: replaced, on 17 December 1997, by [section 2(4)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 2(1) **lake**: amended, on 7 July 1993, by [section 2(12)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **land**: replaced, on 1 October 2009, by [section 4(11)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **large lot residential zone**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 2(1) **lawyer**: inserted, on 1 March 2017, by [section 4](../2016/68-resource-management-amendment-act-2016.md#DLM6944908) of the Resource Management Amendment Act 2016 (2016 No 68).
 - Section 2(1) **local board**: inserted, on 8 August 2014, by [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 2(1) **management plan**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -777,6 +862,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **marine incineration facility**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 2(1) **Maritime New Zealand**: replaced, on 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) **master**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
+- Section 2(1) **medium density residential standards** or **MDRS**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 2(1) **mineral**: replaced, on 7 July 1993, by [section 2(13)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **mining**: inserted, on 26 November 1997, by [section 4(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417074) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
 - Section 2(1) **Minister of Aquaculture**: inserted, on 1 October 2011, by [section 4(4)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959719) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
@@ -784,6 +870,8 @@ and **production** has a corresponding meaning
 - Section 2(1) **mouth**: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2(1) **national environmental standard**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 2(1) **national planning standard**: inserted, on 19 April 2017, by [section 4(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669141) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 2(1) **National Policy Statement on Urban Development** or **NPS-UD**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+- Section 2(1) **new residential zone**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 2(1) **non-complying activity**: replaced, on 1 August 2003, by [section 3(8)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 2(1) **non-complying activity**: amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **notice of decision**: inserted, on 1 August 2003, by [section 3(8)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -799,6 +887,9 @@ and **production** has a corresponding meaning
 - Section 2(1) **plan**: replaced, on 1 October 2009, by [section 4(13)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **planning document**: repealed, on 4 September 2013, by [section 4](../2013/63-resource-management-amendment-act-2013.md#DLM5463502) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 2(1) **Planning Tribunal** and **Tribunal**: repealed, on 17 December 1997, by [section 2(6)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 2(1) **policy 3**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+- Section 2(1) **policy 4**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+- Section 2(1) **policy 5**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 2(1) **policy statement**: replaced, on 1 October 2009, by [section 4(14)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **production land** paragraph (b): amended, on 17 December 1997, by [section 2(7)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 2(1) **prohibited activity**: replaced, on 1 August 2003, by [section 3(10)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
@@ -814,6 +905,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **public boundary**: inserted, on 18 October 2017, by [section 124(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669359) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 2(1) **public foreshore and seabed**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **public notice**: replaced, on 18 October 2017, by [section 124(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669359) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 2(1) **qualifying matter**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 2(1) **raft**: inserted, on 7 July 1993, by [section 2(15)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **recognised customary activity**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **region**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -823,8 +915,11 @@ and **production** has a corresponding meaning
 - Section 2(1) **regional policy statement**: replaced, on 1 October 2009, by [section 4(19)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **regional road**: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **regional rule**: replaced, on 1 October 2009, by [section 4(20)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **relevant residential zone**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 2(1) **renewable energy**: inserted, on 2 March 2004, by [section 4](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM237591) of the Resource Management (Energy and Climate Change) Amendment Act 2004 (2004 No 2).
 - Section 2(1) **reservation**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 2(1) **residential unit**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+- Section 2(1) **residential zone**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 2(1) **restricted coastal activity**: replaced, on 1 October 2009, by [section 4(21)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **restricted discretionary activity**: inserted, on 1 August 2003, by [section 3(13)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 2(1) **restricted discretionary activity**: amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -834,11 +929,13 @@ and **production** has a corresponding meaning
 - Section 2(1) **road**: amended, on 7 July 1993, by [section 2(17)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **rule**: replaced, on 1 October 2009, by [section 4(22)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **seaweed**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 2(1) **settlement zone**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 2(1) **ship**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 2(1) **soil conservation**: inserted, on 1 August 2003, by [section 3(14)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 2(1) **space**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **spat**: repealed, on 1 January 2005, by [section 4(1)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **spat catching**: repealed, on 1 January 2005, by [section 4(1)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 2(1) **specified territorial authority**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 2(2) **State highway**: amended, on 1 August 2008 , by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **structure**: amended, on 7 July 1993, by [section 2(18)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **submission**: replaced, on 1 October 2009, by [section 4(23)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -848,6 +945,9 @@ and **production** has a corresponding meaning
 - Section 2(1) **taking**: repealed, on 1 January 2005, by [section 4(1)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **territorial authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **territorial sea**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 2(1) **tier 1 territorial authority**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+- Section 2(1) **tier 2 territorial authority**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+- Section 2(1) **tier 3 territorial authority**: inserted, on 21 December 2021, by [section 4](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566093) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 2(1) **unit**: amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
 - Section 2(1) **unit plan**: replaced, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
 - Section 2(1) **unitary authority**: inserted, on 8 August 2014, by [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -3775,7 +3875,7 @@ In this Act, unless the context requires another meaning,—
 
 **change** means—
 
-- (a) a change proposed by a local authority to a policy statement or plan under [clause 2](#DLM240693) of Schedule 1; and
+- (a) a change proposed by a local authority to a policy statement or plan under [clause 2](#DLM240693) of Schedule 1, including an IPI notified in accordance with [section 80F(1) or (2)](#LMS634021); and
 - (b) a change proposed by any person to a policy statement or plan by a request under [clause 21](#DLM241515) of Schedule 1
 
 **district plan**—
@@ -3821,6 +3921,7 @@ In this Act, unless the context requires another meaning,—
 <details><summary>Amendment history</summary>
 
 - Section 43AA: inserted, on 1 October 2009, by [section 42](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218537) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 43AA **change**: replaced, on 21 December 2021, by [section 5](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566100) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 43AA **proposed policy statement**: amended, on 19 April 2017, by [section 25(a)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132618) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 43AA **proposed policy statement**: amended, on 19 April 2017, by [section 25(b)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132618) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
@@ -3850,8 +3951,10 @@ In this Act, unless the context requires another meaning,—
 
 (1) In this Act, unless the context otherwise requires, **proposed plan**—
 
-- (a) means a proposed plan, a variation to a proposed plan or change, or a change to a plan proposed by a local authority that has been notified under [clause 5](#DLM241213) of Schedule 1 or given limited notification under clause 5A of that schedule, but has not become operative in terms of [clause 20](#DLM241504) of that schedule; and
-- (b) includes a proposed plan or a change to a plan proposed by a person under [Part 2](#DLM241513) of Schedule 1 that has been adopted by the local authority under [clause 25(2)(a)](#DLM241526) of Schedule 1.
+- (a) means a proposed plan, a variation to a proposed plan or change, or a change to a plan proposed by a local authority that has been notified under [clause 5](#DLM241213) of Schedule 1 or given limited notification under [clause 5A](#DLM7238808) of that schedule, but has not become operative in terms of [clause 20](#DLM241504) of that schedule; and
+- (b) includes—
+  - (i) a proposed plan or a change to a plan proposed by a person under [Part 2](#DLM241513) of Schedule 1 that has been adopted by the local authority under [clause 25(2)(a)](#DLM241526) of Schedule 1:
+  - (ii) an IPI notified in accordance with [section 80F(1) or (2)](#LMS634021).
 
 (2) Subsection (1) is subject to [section 86B](#DLM2414465) and [clause 10(5)](#DLM241242) of Schedule 1.
 
@@ -3860,6 +3963,7 @@ In this Act, unless the context requires another meaning,—
 - Section 43AAC: inserted, on 1 October 2009, by [section 42](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218537) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 43AAC(1)(a): amended, on 19 April 2017, by [section 26(a)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132620) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 43AAC(1)(a): amended, on 19 April 2017, by [section 26(b)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132620) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 43AAC(1)(b): replaced, on 21 December 2021, by [section 6](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566101) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 
 </details>
 
@@ -4605,7 +4709,10 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 
 (1) The Minister may review, change, or revoke a national policy statement after using one of the processes referred to in [section 46A(1)](#DLM233349) in relation to the preparation of a national policy statement.
 
-(2) The Minister may, without using a process referred to in subsection (1), amend a national policy statement if the amendment is of minor effect or corrects a minor error.
+(2) The Minister may, without using a process referred to in subsection (1),—
+
+- (a) amend a national policy statement if the amendment is of minor effect or corrects a minor error:
+- (b) amend the NPS-UD in accordance with [section 77S(2)](#LMS633989).
 
 (3) A change, revocation, or amendment under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -4639,7 +4746,7 @@ A national direction may incorporate material by reference under [Schedule 1AA](
 <details><summary>Amendment history</summary>
 
 - Section 53(1): amended, on 10 August 2005, by [section 34](../2005/87-resource-management-amendment-act-2005.md#DLM359982) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 53(2): inserted, on 4 September 2013, by [section 11](../2013/63-resource-management-amendment-act-2013.md#DLM5463510) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 53(2): replaced, on 21 December 2021, by [section 7](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS611764) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 53(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -6326,6 +6433,430 @@ A local authority may make a rule specifying the activities for which the consen
 
 </details>
 
+<a id="LMS633543"></a>
+
+#### 77E Local authority may make rule about financial contributions
+
+(1) A local authority may make a rule requiring a financial contribution for any class of activity other than a prohibited activity.
+
+(2) A rule requiring a financial contribution must specify in the relevant plan or proposed plan—
+
+- (a) the purpose for which the financial contribution is required (which may include the purpose of ensuring positive effects on the environment to offset any adverse effect); and
+- (b) how the level of the financial contribution will be determined; and
+- (c) when the financial contribution will be required.
+
+(3) To avoid doubt, if a rule requiring a financial contribution is incorporated into a specified territorial authority’s district plan under [section 77G](#LMS633608), the rule does not have immediate legal effect under [section 86B](#DLM2414465) when an IPI incorporating the standard is notified.
+
+(4) In this section and [section 77T](#LMS633993), **financial contribution** has the same meaning as in [section 108(9)](#DLM234810).
+
+<details><summary>Amendment history</summary>
+
+- Section 77E: inserted, on 21 December 2021, by [section 8](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS614386) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+### Interpretation of sections 77F to 77T and Schedule 3A
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2021, by [section 9](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566131) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS633600"></a>
+
+#### 77F Interpretation
+
+In this section, [sections 77G to 77T](#LMS633608), and [Schedule 3A](#LMS634505),—
+
+**national planning standards** means the national planning standards published by the Ministry for the Environment in November 2019 and available on an Internet site maintained by that ministry
+
+**urban environment** means any area of land (regardless of size, and irrespective of territorial authority or statistical boundaries) that—
+
+- (a) is, or is intended by the specified territorial authority to be, predominantly urban in character; and
+- (b) is, or is intended by the specified territorial authority to be, part of a housing and labour market of at least 10,000 people
+
+**urban non-residential zone** means any zone in an urban environment that is not a residential zone.
+
+<details><summary>Amendment history</summary>
+
+- Section 77F: inserted, on 21 December 2021, by [section 9](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566131) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+### Intensification requirements in residential zones
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2021, by [section 9](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566131) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS633608"></a>
+
+#### 77G Duty of specified territorial authorities to incorporate MDRS and give effect to policy 3 or 5 in residential zones
+
+(1) Every relevant residential zone of a specified territorial authority must have the MDRS incorporated into that zone.
+
+(2) Every residential zone in an urban environment of a specified territorial authority must give effect to policy 3 or policy 5, as the case requires, in that zone.
+
+(3) When changing its district plan for the first time to incorporate the MDRS and to give effect to policy 3 or policy 5, as the case requires, and to meet its obligations in [section 80F](#LMS634021), a specified territorial authority must use an IPI and the ISPP.
+
+(4) In carrying out its functions under this section, a specified territorial authority may create new residential zones or amend existing residential zones.
+
+(5) A specified territorial authority—
+
+- (a) must include the objectives and policies set out in [clause 6](#LMS634569) of Schedule 3A:
+- (b) may include objectives and policies in addition to those set out in [clause 6](#LMS634569) of Schedule 3A, to—
+  - (i) provide for matters of discretion to support the MDRS; and
+  - (ii) link to the incorporated density standards to reflect how the territorial authority has chosen to modify the MDRS in accordance with [section 77H](#LMS633677).
+
+(6) A specified territorial authority may make the requirements set out in [Schedule 3A](#LMS634505) or policy 3 less enabling of development than provided for in that schedule or by policy 3, if authorised to do so under [section 77I](#LMS633683).
+
+(7) To avoid doubt, existing provisions in a district plan that allow the same or a greater level of development than the MDRS do not need to be amended or removed from the district plan.
+
+(8) The requirement in subsection (1) to incorporate the MDRS into a relevant residential zone applies irrespective of any inconsistent objective or policy in a regional policy statement.
+
+<details><summary>Amendment history</summary>
+
+- Section 77G: inserted, on 21 December 2021, by [section 9](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566131) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS633677"></a>
+
+#### 77H Requirements in Schedule 3A may be modified to enable greater development
+
+(1) In addition to giving effect to policy 3 or policy 5, a specified territorial authority may enable a greater level of development than provided for by the MDRS by—
+
+- (a) omitting 1 or more of the density standards set out in [Part 2](#LMS635302) of Schedule 3A:
+- (b) including rules that regulate the same effect as a density standard set out in [Part 2](#LMS635302) of Schedule 3A, but that are more lenient than provided for by the MDRS.
+
+(2) To avoid doubt, **more lenient** means the rule (including a requirement, condition, or permission) permits an activity that the MDRS would restrict.
+
+(3) A specified territorial authority is considered to have met its obligations under [section 77G(1)](#LMS633608) by acting in accordance with subsection (1) of this section.
+
+(4) A specified territorial authority may choose not to incorporate 1 or more density standards set out in [Part 2](#LMS635302) of Schedule 3A into its district plan, but, in that case, the authority may not (in its district plan) regulate the same effect as the density standard.
+
+(5) To avoid doubt, if a density standard is incorporated into a specified territorial authority’s district plan under subsection (1), the density standard does not have immediate legal effect under [section 86B](#DLM2414465) when an IPI incorporating the density standard is notified.
+
+<details><summary>Amendment history</summary>
+
+- Section 77H: inserted, on 21 December 2021, by [section 9](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566131) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS633683"></a>
+
+#### 77I Qualifying matters in applying medium density residential standards and policy 3 to relevant residential zones
+
+A specified territorial authority may make the MDRS and the relevant building height or density requirements under policy 3 less enabling of development in relation to an area within a relevant residential zone only to the extent necessary to accommodate 1 or more of the following qualifying matters that are present:
+
+- (a) a matter of national importance that decision makers are required to recognise and provide for under [section 6](#DLM231907):
+- (b) a matter required in order to give effect to a national policy statement (other than the NPS-UD) or the New Zealand Coastal Policy Statement 2010:
+- (c) a matter required to give effect to Te Ture Whaimana o Te Awa o Waikato—the Vision and Strategy for the Waikato River:
+- (d) a matter required to give effect to the [Hauraki Gulf Marine Park Act 2000](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM52557) or the [Waitakere Ranges Heritage Area Act 2008](../../local/2008/1-waitakere-ranges-heritage-area-act-2008.md#DLM1076033):
+- (e) a matter required for the purpose of ensuring the safe or efficient operation of nationally significant infrastructure:
+- (f) open space provided for public use, but only in relation to land that is open space:
+- (g) the need to give effect to a designation or heritage order, but only in relation to land that is subject to the designation or heritage order:
+- (h) a matter necessary to implement, or to ensure consistency with, iwi participation legislation:
+- (i) the requirement in the NPS-UD to provide sufficient business land suitable for low density uses to meet expected demand:
+- (j) any other matter that makes higher density, as provided for by the MDRS or policy 3, inappropriate in an area, but only if [section 77L](#LMS633827) is satisfied.
+
+<details><summary>Amendment history</summary>
+
+- Section 77I: inserted, on 21 December 2021, by [section 9](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566131) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS633711"></a>
+
+#### 77J Requirements in relation to evaluation report
+
+(1) This section applies if a territorial authority is amending its district plan (as provided for in [section 77G](#LMS633608)).
+
+(2) The evaluation report from the specified territorial authority referred to in [section 32](#DLM232582) must, in addition to the matters in that section, consider the matters in subsections (3) and (4).
+
+(3) The evaluation report must, in relation to the proposed amendment to accommodate a qualifying matter,—
+
+- (a) demonstrate why the territorial authority considers—
+  - (i) that the area is subject to a qualifying matter; and
+  - (ii) that the qualifying matter is incompatible with the level of development permitted by the MDRS (as specified in [Schedule 3A](#LMS634505)) or as provided for by policy 3 for that area; and
+- (b) assess the impact that limiting development capacity, building height, or density (as relevant) will have on the provision of development capacity; and
+- (c) assess the costs and broader impacts of imposing those limits.
+
+(4) The evaluation report must include, in relation to the provisions implementing the MDRS,—
+
+- (a) a description of how the provisions of the district plan allow the same or a greater level of development than the MDRS:
+- (b) a description of how modifications to the MDRS as applied to the relevant residential zones are limited to only those modifications necessary to accommodate qualifying matters and, in particular, how they apply to any spatial layers relating to overlays, precincts, specific controls, and development areas, including—
+  - (i) any operative district plan spatial layers; and
+  - (ii) any new spatial layers proposed for the district plan.
+
+(5) The requirements set out in subsection (3)(a) apply only in the area for which the territorial authority is proposing to make an allowance for a qualifying matter.
+
+(6) The evaluation report may for the purposes of subsection (4) describe any modifications to the requirements of [section 32](#DLM232582) necessary to achieve the development objectives of the MDRS.
+
+<details><summary>Amendment history</summary>
+
+- Section 77J: inserted, on 21 December 2021, by [section 9](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566131) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS633811"></a>
+
+#### 77K Alternative process for existing qualifying matters
+
+(1) A specified territorial authority may, when considering existing qualifying matters, instead of undertaking the evaluation process described in [section 77J](#LMS633711), do all the following things:
+
+- (a) identify by location (for example, by mapping) where an existing qualifying matter applies:
+- (b) specify the alternative density standards proposed for those areas identified under paragraph (a):
+- (c) identify in the report prepared under [section 32](#DLM232582) why the territorial authority considers that 1 or more existing qualifying matters apply to those areas identified under paragraph (a):
+- (d) describe in general terms for a typical site in those areas identified under paragraph (a) the level of development that would be prevented by accommodating the qualifying matter, in comparison with the level of development that would have been permitted by the MDRS and policy 3:
+- (e) notify the existing qualifying matters in the IPI.
+
+(2) To avoid doubt, existing qualifying matters included in the IPI—
+
+- (a) do not have immediate legal effect on notification of the IPI; but
+- (b) continue to have effect as part of the operative plan.
+
+(3) In this section, an **existing qualifying matter** is a qualifying matter referred to in [section 77I(a) to (i)](#LMS633683) that is operative in the relevant district plan when the IPI is notified.
+
+<details><summary>Amendment history</summary>
+
+- Section 77K: inserted, on 21 December 2021, by [section 9](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566131) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS633827"></a>
+
+#### 77L Further requirement about application of section 77I(j)
+
+A matter is not a qualifying matter under [section 77I(j)](#LMS633683) in relation to an area unless the evaluation report referred to in [section 32](#DLM232582) also—
+
+- (a) identifies the specific characteristic that makes the level of development provided by the MDRS (as specified in [Schedule 3A](#LMS634505) or as provided for by policy 3) inappropriate in the area; and
+- (b) justifies why that characteristic makes that level of development inappropriate in light of the national significance of urban development and the objectives of the NPS-UD; and
+- (c) includes a site-specific analysis that—
+  - (i) identifies the site to which the matter relates; and
+  - (ii) evaluates the specific characteristic on a site-specific basis to determine the geographic area where intensification needs to be compatible with the specific matter; and
+  - (iii) evaluates an appropriate range of options to achieve the greatest heights and densities permitted by the MDRS (as specified in [Schedule 3A](#LMS634505)) or as provided for by policy 3 while managing the specific characteristics.
+
+<details><summary>Amendment history</summary>
+
+- Section 77L: inserted, on 21 December 2021, by [section 9](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566131) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS633830"></a>
+
+#### 77M Effect of incorporation of MDRS in district plan on new applications for resource consents and on some existing designations
+
+(1) This section applies in relation to the consideration by a consent authority of an application made under [section 88](#DLM233858) for a resource consent (a **new application**)—
+
+- (a) for an activity to which the MDRS are proposed to apply in an area in a relevant residential zone; and
+- (b) that is lodged on or after the date on which a specified territorial authority notifies its IPI incorporating the MDRS in its district plan in accordance with [section 80F(1) or (2)](#LMS634021), as applicable.
+
+(2) The consent authority considering the new application must consider the plan or proposed plan and apply [section 104(1)(b)(vi)](#DLM234355) in the following way:
+
+- (a) the provisions of the district plan or any proposed district plan (other than the IPI) cease to have effect in relation to the consideration of the new application; and
+- (b) the objectives and policies set out in [clause 6](#LMS634569) of Schedule 3A and proposed in the IPI to be included in the district plan in accordance with [section 77G(5)(a)](#LMS633608) apply in determining that new application.
+
+(3) Subsection (2)(a) applies to the extent that the provisions referred to are inconsistent with the objectives and policies—
+
+- (a) set out in [clause 6](#LMS634569) of Schedule 3A; and
+- (b) proposed in the IPI to be included in the district plan in accordance with [section 77G(5)(a)](#LMS633608).
+
+(4) This section does not apply in relation to any area or site that—
+
+- (a) is a qualifying matter area (within the meaning of [section 86BA(7)](#LMS634183)); or
+- (b) is in a new residential zone notified in the IPI.
+
+(5) Subsection (6) applies if a designation for which the Minister of Education is the requiring authority—
+
+- (a) is included in the specified territorial authority’s district plan; and
+- (b) the designation applies to land that—
+  - (i) is in a relevant residential zone; or
+  - (ii) adjoins a relevant residential zone.
+
+(6) Works undertaken under a designation of the kind referred to in subsection (5) may rely on the provisions of the relevant residential zone that incorporate the density standards in [Part 2](#LMS635302) of Schedule 3A if those provisions are more lenient than conditions included in the designation.
+
+(7) Any objectives or policies of a regional policy statement or proposed regional policy statement do not apply to the consent authority’s consideration of the new application to the extent that they are inconsistent with the objectives and policies in [clause 6](#LMS634569) of Schedule 3A as notified in the IPI.
+
+(8) This section does not affect the operation of [subpart 7](#DLM7236858) of Part 5.
+
+(9) To avoid doubt, the MDRS are irrelevant to the consideration of a new application unless and until the MDRS are notified in the relevant IPI.
+
+<details><summary>Amendment history</summary>
+
+- Section 77M: inserted, on 21 December 2021, by [section 9](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566131) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+### Intensification requirements in non-residential zones
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2021, by [section 9](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566131) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS633838"></a>
+
+#### 77N Duty of specified territorial authorities to give effect to policy 3 or policy 5 in non-residential zones
+
+(1) When changing its district plan for the first time to give effect to policy 3 or policy 5, and to meet its obligations under [section 80F](#LMS634021), a specified territorial authority must use an IPI and the ISPP.
+
+(2) In carrying out its functions under subsection (1), the territorial authority must ensure that the provisions in its district plan for each urban non-residential zone within the authority’s urban environment give effect to the changes required by policy 3 or policy 5, as the case requires.
+
+(3) In carrying out its functions under subsection (1), a specified territorial authority—
+
+- (a) may create new urban non-residential zones or amend existing urban non-residential zones:
+- (b) may modify the requirements set out in policy 3 to be less enabling of development than provided for by policy 3, if authorised to do so under [section 77O](#LMS633840).
+
+<details><summary>Amendment history</summary>
+
+- Section 77N: inserted, on 21 December 2021, by [section 9](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566131) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS633840"></a>
+
+#### 77O Qualifying matters in application of intensification policies to urban non-residential areas
+
+A specified territorial authority may modify the requirements of policy 3 in an urban non-residential zone to be less enabling of development than provided in those policies only to the extent necessary to accommodate 1 or more of the following qualifying matters that are present:
+
+- (a) a matter of national importance that decision makers are required to recognise and provide for under [section 6](#DLM231907):
+- (b) a matter required in order to give effect to a national policy statement (other than the NPS-UD) or the New Zealand Coastal Policy Statement 2010:
+- (c) a matter required to give effect to Te Ture Whaimana o Te Awa o Waikato—the Vision and Strategy for the Waikato River:
+- (d) a matter required to give effect to the [Hauraki Gulf Marine Park Act 2000](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM52557) or the [Waitakere Ranges Heritage Area Act 2008](../../local/2008/1-waitakere-ranges-heritage-area-act-2008.md#DLM1076033):
+- (e) a matter required for the purpose of ensuring the safe or efficient operation of nationally significant infrastructure:
+- (f) open space provided for public use, but only in relation to land that is open space:
+- (g) the need to give effect to a designation or heritage order, but only in relation to land that is subject to the designation or heritage order:
+- (h) a matter necessary to implement, or to ensure consistency with, iwi participation legislation:
+- (i) the requirement in the NPS-UD to provide sufficient business land suitable for low density uses to meet expected demand:
+- (j) any other matter that makes higher density development as provided for by policy 3, as the case requires, inappropriate in an area, but only if [section 77R](#LMS633976) is satisfied.
+
+<details><summary>Amendment history</summary>
+
+- Section 77O: inserted, on 21 December 2021, by [section 9](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566131) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS633842"></a>
+
+#### 77P Requirements governing application of section 77O
+
+(1) This section applies if a specified territorial authority is amending its district plan (as required by [section 77N](#LMS633838)) and proposes to accommodate a qualifying matter.
+
+(2) The evaluation report from the specified territorial authority referred to in [section 32](#DLM232582) must, in addition to the matters in that section, consider the matters in subsection (3).
+
+(3) The evaluation report must, in relation to the proposed amendment to accommodate a qualifying matter,—
+
+- (a) in the area for which the territorial authority is proposing to make an allowance for a qualifying matter, demonstrate why the territorial authority considers—
+  - (i) that the area is subject to a qualifying matter; and
+  - (ii) that the qualifying matter is incompatible with the level of development provided for by policy 3 for that area; and
+- (b) assess the impact that limiting development capacity, building height, or density (as relevant) will have on the provision of development capacity; and
+- (c) assess the costs and broader impacts of imposing those limits.
+
+<details><summary>Amendment history</summary>
+
+- Section 77P: inserted, on 21 December 2021, by [section 9](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566131) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS633972"></a>
+
+#### 77Q Alternative process for existing qualifying matters
+
+(1) A specified territorial authority may, when considering existing qualifying matters, instead of undertaking the evaluation process described in [section 77P](#LMS633842), do all the following things:
+
+- (a) identify by location (for example, by mapping) where an existing qualifying matter applies:
+- (b) specify the alternative density standards proposed for the area or areas identified under paragraph (a):
+- (c) identify in the report prepared under [section 32](#DLM232582) why the territorial authority considers that 1 or more existing qualifying matters apply to the area or areas identified under paragraph (a):
+- (d) describe in general terms for typical sites in those areas identified under paragraph (a) the level of development that would be prevented by accommodating the qualifying matter, in comparison with the level of development that would have been enabled by policy 3:
+- (e) notify the existing qualifying matters in the IPI.
+
+(2) To avoid doubt, existing qualifying matters included in the IPI—
+
+- (a) do not have immediate legal effect on notification of the IPI; but
+- (b) continue to have effect as part of the operative plan.
+
+(3) In this section, an **existing qualifying matter** is a qualifying matter referred to in [section 77O(a) to (i)](#LMS633840) that is operative in the relevant district plan when the IPI is notified.
+
+<details><summary>Amendment history</summary>
+
+- Section 77Q: inserted, on 21 December 2021, by [section 9](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566131) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS633976"></a>
+
+#### 77R Further requirements about application of section 77O(j)
+
+A matter is not a qualifying matter under [section 77O(j)](#LMS633840) in relation to an area unless the evaluation report referred to in [section 32](#DLM232582) also—
+
+- (a) identifies the specific characteristic that makes the level of urban development required within the relevant paragraph of policy 3 inappropriate; and
+- (b) justifies why that characteristic makes that level of urban development inappropriate in light of the national significance of urban development and the objectives of the NPS-UD; and
+- (c) includes a site-specific analysis that—
+  - (i) identifies the site to which the matter relates; and
+  - (ii) evaluates the specific characteristic on a site-specific basis to determine the geographic area where intensification needs to be compatible with the specific matter; and
+  - (iii) evaluates an appropriate range of options to achieve the greatest heights and densities provided for by policy 3 while managing the specific characteristics.
+
+<details><summary>Amendment history</summary>
+
+- Section 77R: inserted, on 21 December 2021, by [section 9](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566131) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+### Amendment of NPS-UD
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2021, by [section 9](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566131) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS633989"></a>
+
+#### 77S Amendment of NPS-UD
+
+(1) Policy 3 in the NPS-UD is amended by,—
+
+- (a) in paragraph (c), after “building heights of”, inserting “at”; and
+- (b) replacing paragraph (d) with:
+  > - (“(d) within and adjacent to neighbourhood centre zones, local centre zones, and town centre zones (or equivalent), building heights and density of urban form commensurate with the level of commercial activity and community services.”
+
+(2) The Minister for the Environment, after consulting the Minister of Housing, may amend the NPS-UD to make any changes that the Minister for the Environment is satisfied are required as a result of the enactment of the [Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566031) to—
+
+- (a) remove an inconsistency or a potential inconsistency between the NPS-UD and that Act; or
+- (b) amend or replace the definition of planning decision in the NPS-UD; or
+- (c) otherwise clarify the interrelationship between the NPS-UD and that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 77S: inserted, on 21 December 2021, by [section 9](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566131) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+### Financial contributions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2021, by [section 9](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566131) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS633993"></a>
+
+#### 77T Review of financial contributions provisions
+
+Each specified territorial authority may, if it considers it appropriate to do so, include financial contributions provisions, or change its financial contributions provisions (as applicable) in the district plan, and, if it does so, may notify them in the IPI required to be notified in accordance with [section 80F](#LMS634021).
+
+<details><summary>Amendment history</summary>
+
+- Section 77T: inserted, on 21 December 2021, by [section 9](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566131) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
 ### Miscellaneous provisions
 
 <details><summary>Amendment history</summary>
@@ -6692,6 +7223,339 @@ Section 79AA repealed
 
 </details>
 
+<a id="LMS633995"></a>
+
+### Subpart 5A Intensification planning instruments and intensification streamlined planning process
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5A: inserted, on 21 December 2021, by [section 10](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566142) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS633997"></a>
+
+#### 80D What this subpart and Part 6 of Schedule 1 do
+
+This subpart and [Part 6](#LMS634232) of Schedule 1 provide a process for the preparation of an IPI by a specified territorial authority in order to achieve an expeditious planning process.
+
+<details><summary>Amendment history</summary>
+
+- Section 80D: inserted, on 21 December 2021, by [section 10](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566142) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+### Intensification planning instruments
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2021, by [section 10](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566142) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634001"></a>
+
+#### 80E Meaning of intensification planning instrument
+
+(1) In this Act, **intensification planning instrument** or **IPI** means a change to a district plan or a variation to a proposed district plan—
+
+- (a) that must—
+  - (i) incorporate the MDRS; and
+  - (ii) give effect to,—
+    - (A) in the case of a tier 1 territorial authority, policies 3 and 4 of the NPS-UD; or
+    - (B) in the case of a tier 2 territorial authority to which regulations made under [section 80I(1)](#LMS634099) apply, policy 5 of the NPS-UD; or
+    - (C) in the case of a tier 3 territorial authority to which regulations made under [section 80K(1)](#LMS634106) apply, policy 5 of the NPS-UD; and
+- (b) that may also amend or include the following provisions:
+  - (i) provisions relating to financial contributions, if the specified territorial authority chooses to amend its district plan under [section 77T](#LMS633993):
+  - (ii) provisions to enable papakāinga housing in the district:
+  - (iii) related provisions, including objectives, policies, rules, standards, and zones, that support or are consequential on—
+    - (A) the MDRS; or
+    - (B) policies 3, 4, and 5 of the NPS-UD, as applicable.
+
+(2) In subsection (1)(b)(iii), **related provisions** also includes provisions that relate to any of the following, without limitation:
+
+- (a) district-wide matters:
+- (b) earthworks:
+- (c) fencing:
+- (d) infrastructure:
+- (e) qualifying matters identified in accordance with [section 77I](#LMS633683) or [77O](#LMS633840):
+- (f) storm water management (including permeability and hydraulic neutrality):
+- (g) subdivision of land.
+
+<details><summary>Amendment history</summary>
+
+- Section 80E: inserted, on 21 December 2021, by [section 10](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566142) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634021"></a>
+
+#### 80F Specified territorial authority must notify IPI
+
+(1) The following territorial authorities must notify an IPI on or before 20 August 2022:
+
+- (a) every tier 1 territorial authority:
+- (b) a tier 2 territorial authority to which regulations made before 21 March 2022 under [section 80I(1)](#LMS634099) apply.
+
+(2) The following territorial authorities must notify an IPI on or before the date specified in the applicable regulations:
+
+- (a) a tier 2 territorial authority to which regulations made on or after 21 March 2022 under [section 80I(1)](#LMS634099) apply:
+- (b) a tier 3 territorial authority to which regulations made under [section 80K(1)](#LMS634106) apply.
+
+(3) A territorial authority to which subsection (1) or (2) applies must prepare the IPI—
+
+- (a) using the ISPP; and
+- (b) in accordance with—
+  - (i) [clause 95](#LMS634236) of Schedule 1; and
+  - (ii) any requirements specified by the Minister in a direction made under [section 80L](#LMS634132).
+
+<details><summary>Amendment history</summary>
+
+- Section 80F: inserted, on 21 December 2021, by [section 10](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566142) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634088"></a>
+
+#### 80G Limitations on IPIs and ISPP
+
+**IPIs**
+
+(1) A specified territorial authority must not do any of the following:
+
+- (a) notify more than 1 IPI:
+- (b) use the IPI for any purpose other than the uses specified in [section 80E](#LMS634001):
+- (c) withdraw the IPI.
+
+**ISPP**
+
+(2) A local authority must not use the ISPP except as permitted under [section 80F(3)](#LMS634021).
+
+<details><summary>Amendment history</summary>
+
+- Section 80G: inserted, on 21 December 2021, by [section 10](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566142) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634095"></a>
+
+#### 80H IPI must show how MDRS are incorporated
+
+(1) When a specified territorial authority notifies its IPI in accordance with [section 80F(1) or (2)](#LMS634021), it must show in the instrument, for the purposes of [sections 77M](#LMS633830), [86B](#DLM2414465), and [86BA](#LMS634183)—
+
+- (a) which provisions incorporate—
+  - (i) the density standards in [Part 2](#LMS635302) of Schedule 3A; and
+  - (ii) the objectives and policies in [clause 6](#LMS634569) of Schedule 3A; and
+- (b) which provisions in the operative district plan and any proposed plan are replaced by—
+  - (i) the density standards in [Part 2](#LMS635302) of Schedule 3A; and
+  - (ii) the objectives and policies in [clause 6](#LMS634569) of Schedule 3A.
+
+(2) The identification of a provision in an IPI as required in subsection (1)—
+
+- (a) does not form part of the IPI; and
+- (b) may be removed, without any further authority than this subsection, by the specified territorial authority once the IPI becomes operative.
+
+<details><summary>Amendment history</summary>
+
+- Section 80H: inserted, on 21 December 2021, by [section 10](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566142) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+### Tier 2 territorial authorities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2021, by [section 10](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566142) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634099"></a>
+
+#### 80I Regulations requiring tier 2 territorial authority to change district plan
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations requiring a tier 2 territorial authority to prepare and notify an IPI.
+
+(2) An Order in Council made under subsection (1) on or after 21 March 2022 must specify the date by which the tier 2 territorial authority must notify the IPI.
+
+(3) Before recommending the making of regulations under subsection (1), the Minister must—
+
+- (a) consult the Minister of Housing and the Minister for Māori Crown Relations—Te Arawhiti; and
+- (b) be satisfied that the district of the relevant tier 2 territorial authority is experiencing an acute housing need.
+
+(4) The Minister, in determining whether a district is experiencing an acute housing need,—
+
+- (a) must have regard to the median multiple in that district (that is, the median house price divided by the median gross annual household income); and
+- (b) may have regard to any other information indicating that there is an acute housing need in the district.
+
+(5) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 80I: inserted, on 21 December 2021, by [section 10](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566142) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+### Tier 3 territorial authorities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2021, by [section 10](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566142) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634104"></a>
+
+#### 80J Tier 3 territorial authority may request regulations requiring territorial authority to change district plan
+
+(1) A tier 3 territorial authority may request the Minister to recommend the making of regulations under [section 80K(1)](#LMS634106) requiring that territorial authority to prepare and notify an IPI.
+
+(2) The Minister may approve or decline the request.
+
+(3) Before approving or declining the request, the Minister must—
+
+- (a) consult the Minister of Housing and the Minister for Māori Crown Relations—Te Arawhiti; and
+- (b) determine whether the district of the relevant tier 3 territorial authority is experiencing an acute housing need.
+
+(4) The Minister, in determining whether a district is experiencing an acute housing need,—
+
+- (a) must have regard to the median multiple in that district (that is, the median house price divided by the median gross annual household income); and
+- (b) may have regard to any other information indicating that there is an acute housing need in the district.
+
+<details><summary>Amendment history</summary>
+
+- Section 80J: inserted, on 21 December 2021, by [section 10](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566142) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634106"></a>
+
+#### 80K Regulations requiring tier 3 territorial authority to change district plan
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations requiring a tier 3 territorial authority to prepare and notify an IPI.
+
+(2) An Order in Council made under subsection (1) must specify the date by which the tier 3 territorial authority must notify the IPI.
+
+(3) The Minister may recommend the making of regulations under subsection (1) only if—
+
+- (a) the Minister has received a request from a tier 3 territorial authority under [section 80J(1)](#LMS634104); and
+- (b) the Minister is satisfied that the requirements specified in [section 80J(3)](#LMS634104) have been met.
+
+(4) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 80K: inserted, on 21 December 2021, by [section 10](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566142) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+### Ministerial direction
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2021, by [section 10](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566142) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634132"></a>
+
+#### 80L Minister may make direction
+
+(1) The Minister may direct 1 or more specified territorial authorities in relation to the following requirements:
+
+- (a) the number of panel members that the specified territorial authority must appoint to an independent hearings panel established under [clause 96(1)(a)](#LMS634247) of Schedule 1:
+- (b) the level of experience and qualifications that a person must meet before the specified territorial authority may appoint that person to an independent hearings panel:
+- (c) 1 or more periods of time within which the specified territorial authority must complete 1 or more stages of the ISPP:
+- (d) matters on which the specified territorial authority must report to the Minister.
+
+(2) The direction may also include the Minister’s statement of expectations for the specified territorial authority.
+
+(3) In deciding the content of the direction, the Minister must have regard to [section 80D](#LMS633997).
+
+(4) A direction made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 80L: inserted, on 21 December 2021, by [section 10](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566142) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634139"></a>
+
+#### 80M Amendment of direction
+
+(1) The Minister may initiate an amendment of a direction made under [section 80L](#LMS634132).
+
+(2) A specified territorial authority may request in writing that the Minister amend a direction made under [section 80L](#LMS634132) that applies to that territorial authority, setting out the reasons for the request.
+
+(3) The Minister may amend the direction as the Minister thinks appropriate.
+
+(4) Unless an amendment made under this section has no more than a minor effect or is made to correct a technical error, [section 80L(1), (2), and (3)](#LMS634132) applies.
+
+(5) An amendment made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 80M: inserted, on 21 December 2021, by [section 10](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566142) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634172"></a>
+
+#### 80N Specified territorial authority must comply with direction
+
+(1) A specified territorial authority—
+
+- (a) must comply with the terms of a direction made under [section 80L](#LMS634132) (other than in respect of the Minister’s statement of expectations included in the direction); but
+- (b) must have regard to that statement.
+
+(2) The direction applies as from time to time amended in accordance with [section 80M](#LMS634139).
+
+<details><summary>Amendment history</summary>
+
+- Section 80N: inserted, on 21 December 2021, by [section 10](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566142) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
 <a id="DLM7236598"></a>
 
 ### Subpart 6 Miscellaneous matters
@@ -6967,9 +7831,9 @@ A plan or proposed plan must not include a rule that describes an activity as a 
 
 #### 86B When rules in proposed plans have legal effect
 
-(1) A rule in a proposed plan has legal effect only once a decision on submissions relating to the rule is made and publicly notified under [clause 10(4)](#DLM241242) of Schedule 1, except if—
+(1) A rule in a proposed plan has legal effect only once a decision on submissions relating to the rule is made and publicly notified under [clause 10(4)](#DLM241242), [102(1)](#LMS634444), or [106(1)](#LMS634496) of Schedule 1, as applicable, except if—
 
-- (a) subsection (3) applies; or
+- (a) subsection (3) or [section 86BA](#LMS634183) applies; or
 - (b) the Environment Court, in accordance with [section 86D](#DLM2414469), orders the rule to have legal effect from a different date (being the date specified in the court order); or
 - (c) the local authority concerned resolves that the rule has legal effect only once the proposed plan becomes operative in accordance with [clause 20](#DLM241504) of Schedule 1.
 
@@ -6992,7 +7856,7 @@ A plan or proposed plan must not include a rule that describes an activity as a 
 - (a) the local authority publicly notifies that the decision is rescinded; and
 - (b) the public notice includes a statement of the decision to which it relates and the date on which the recision was made.
 
-(5) For the purposes of subsection (3), **immediate legal effect** means legal effect on and from the date on which the proposed plan containing the rule is publicly notified under [clause 5](#DLM241213) of Schedule 1.
+(5) For the purposes of subsection (3) and [section 86BA](#LMS634183), **immediate legal effect** means legal effect on and from the date on which the proposed plan containing the rule is publicly notified under [clause 5](#DLM241213) of Schedule 1.
 
 (6) *\[Repealed\]*
 
@@ -7000,10 +7864,71 @@ A plan or proposed plan must not include a rule that describes an activity as a 
 
 - Section 86B: inserted, on 1 October 2009, by [section 68](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218596) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 86B heading: amended, on 19 April 2017, by [section 72(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669264) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 86B(1): amended, on 21 December 2021, by [section 11(1)](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS612312) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+- Section 86B(1)(a): amended, on 21 December 2021, by [section 11(2)](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS612312) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 86B(2)(a): amended, on 19 April 2017, by [section 72(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669264) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 86B(2)(b): amended, on 19 April 2017, by [section 72(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669264) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 86B(3)(e): replaced, on 1 October 2011, by [section 18(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959742) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 86B(5): amended, on 21 December 2021, by [section 11(3)](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS612312) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 86B(6): repealed, on 1 October 2011, by [section 18(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959742) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+
+</details>
+
+<a id="LMS634183"></a>
+
+#### 86BA Immediate legal effect of rules in IPI prepared using ISPP
+
+**Immediate legal effect: general**
+
+(1) A rule in a proposed plan has immediate legal effect if the rule meets all of the following criteria:
+
+- (a) the rule is in an IPI prepared using the ISPP:
+- (b) the rule authorises as a permitted activity a residential unit in a relevant residential zone in accordance with the density standards set out in [Part 2](#LMS635302) of Schedule 3A:
+- (c) the rule does not apply to either of the following areas:
+  - (i) a new residential zone:
+  - (ii) a qualifying matter area.
+
+(2) If a rule in a district plan (**rule A**) is inconsistent with a rule to which subsection (1) applies (**rule B**),—
+
+- (a) rule A ceases to have legal effect from the time at which rule B has immediate legal effect; and
+- (b) rule A is no longer to be treated as an operative provision of the district plan.
+
+**More lenient density standards**
+
+(3) Subsection (4) applies if a rule in a proposed plan—
+
+- (a) meets the criteria specified in subsection (1)(a) and (c); and
+- (b) would meet the criterion specified in subsection (1)(b) but for the fact that it includes a proposed density standard that—
+  - (i) regulates the same effect as a density standard set out in [Part 2](#LMS635302) of Schedule 3A; and
+  - (ii) is proposed, in accordance with [section 77H(1)(b)](#LMS633677), to be more lenient than provided for by the MDRS.
+
+(4) If this subsection applies,—
+
+- (a) the proposed density standard does not have immediate legal effect; but
+- (b) all other density standards referred to in subsection (1)(b) have immediate legal effect and subsection (2) applies to those standards as if they were rule B.
+
+**Omitted or additional density standards**
+
+(5) Subsection (6) applies if—
+
+- (a) the rule referred to in subsection (1)—
+  - (i) omits, in accordance with [section 77H(1)(a)](#LMS633677), a density standard set out in [Part 2](#LMS635302) of Schedule 3A; or
+  - (ii) includes an additional requirement, condition, or permission regulating an effect other than those set out in [Part 2](#LMS635302) of Schedule 3A; and
+- (b) the omitted density standard, or the additional requirement, condition, or permission, regulates the same effect as a rule (including a density standard, requirement, condition, or permission) in the operative plan (the **operative rule**).
+
+(6) If this subsection applies, the operative rule continues to have legal effect until the date on which the proposed plan becomes operative.
+
+**Interpretation**
+
+(7) In this section,
+
+**more lenient** has the same meaning as in [section 77H(2)](#LMS633677)
+
+**qualifying matter area** means an area in respect of which the specified territorial authority has proposed, in accordance with [section 77I](#LMS633683), that a qualifying matter apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 86BA: inserted, on 21 December 2021, by [section 12](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS612313) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 
 </details>
 
@@ -8970,7 +9895,7 @@ and any consent shall be issued by the relevant consent authority accordingly.
 
 #### 104 Consideration of applications
 
-(1) When considering an application for a resource consent and any submissions received, the consent authority must, subject to [Part 2](#DLM231904), have regard to–
+(1) When considering an application for a resource consent and any submissions received, the consent authority must, subject to [Part 2](#DLM231904) and [section 77M](#LMS633830), have regard to–
 
 - (a) any actual and potential effects on the environment of allowing the activity; and
 - (ab) any measure proposed or agreed to by the applicant for the purpose of ensuring positive effects on the environment to offset or compensate for any adverse effects on the environment that will or may result from allowing the activity; and
@@ -9023,6 +9948,7 @@ and any consent shall be issued by the relevant consent authority accordingly.
 <details><summary>Amendment history</summary>
 
 - Section 104: replaced, on 1 August 2003, by [section 44](../2003/23-resource-management-amendment-act-2003.md#DLM196317) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 104(1): amended, on 21 December 2021, by [section 13](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566151) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 104(1)(ab): inserted, on 18 October 2017, by [section 143](../2017/15-resource-legislation-amendment-act-2017.md#DLM6981201) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 104(1)(b): replaced, on 1 October 2009, by [section 83(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(2): amended, on 1 October 2009, by [section 83(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -18005,7 +18931,7 @@ shall be deemed to be a continuous area of land notwithstanding that part of it 
 
 #### 224 Restrictions upon deposit of survey plan
 
-No survey plan shall be deposited for the purposes of [section 11(1A)(b)(i)](#DLM231942) unless—
+No survey plan shall be deposited for the purposes of [section 11(1)(a)(i) or (iii)](#DLM231942) unless—
 
 - (a) *\[Repealed\]*
 - (b) where land shown on the survey plan will vest in the Crown or a territorial authority, there is endorsed on the survey plan or deposited with the Registrar-General of Land, written consent to the subdivision given by—
@@ -18023,6 +18949,7 @@ No survey plan shall be deposited for the purposes of [section 11(1A)(b)(i)](#DL
 
 <details><summary>Amendment history</summary>
 
+- Section 224: amended, on 21 December 2021, by [section 14](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566152) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Section 224: amended, on 1 October 2009, by [section 124(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218756) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 224(a): repealed, on 1 June 2002, by [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 - Section 224(b): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -27017,6 +27944,8 @@ whichever is the latest, decide under which of subclauses (2), (3), and (4), or 
 - (d) the request or part of the request would make the policy statement or plan inconsistent with [Part 5](#DLM233301); or
 - (e) in the case of a proposed change to a policy statement or plan, the policy statement or plan has been operative for less than 2 years.
 
+(4A) A specified territorial authority must not accept or adopt a request if it does not incorporate the MDRS as required by [section 80F(1) or (2)](#LMS634021).
+
 (5) The local authority shall notify the person who made the request, within 10 working days, of its decision under this clause, and the reasons for that decision, including the decision on notification.
 
 <details><summary>Amendment history</summary>
@@ -27030,6 +27959,7 @@ whichever is the latest, decide under which of subclauses (2), (3), and (4), or 
 - Schedule 1 clause 25(2AA): inserted, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Schedule 1 clause 25(2A): inserted, on 1 October 2009, by [section 149(17)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218792) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Schedule 1 clause 25(4)(b): replaced, on 1 October 2011, by [section 60](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959941) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Schedule 1 clause 25(4A): inserted, on 21 December 2021, by [section 15](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566155) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 - Schedule 1 clause 25(5): amended, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
@@ -28528,7 +29458,7 @@ An application to a Minister for a direction under [section 80C](#DLM7236574) to
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 heading: inserted, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Heading: inserted, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -28572,7 +29502,7 @@ An application to a Minister for a direction under [section 80C](#DLM7236574) to
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 heading: inserted, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Heading: inserted, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -28741,7 +29671,7 @@ An application to a Minister for a direction under [section 80C](#DLM7236574) to
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 heading: inserted, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Heading: inserted, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -28783,7 +29713,7 @@ An application to a Minister for a direction under [section 80C](#DLM7236574) to
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 heading: inserted, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Heading: inserted, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -28857,6 +29787,440 @@ An application to a Minister for a direction under [section 80C](#DLM7236574) to
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 94: inserted, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="LMS634232"></a>
+
+## Part 6 Intensification streamlined planning process
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 6: inserted, on 21 December 2021, by [section 16](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566178) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+### How specified territorial authority notifies intensification planning instrument
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2021, by [section 16](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566178) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634236"></a>
+
+#### 95 How specified territorial authority notifies intensification planning instrument
+
+**What specified territorial authority must do to notify intensification planning instrument**
+
+(1) A specified territorial authority must prepare, notify, and progress an IPI by following the relevant processes described in subclause (2).
+
+**Application of Part 1 of this schedule**
+
+(2) The following clauses of [Part 1](#DLM240690) of this schedule apply to the extent that they are relevant to a specified territorial authority:
+
+- (a) [clause 1A](#DLM7238574) (which requires a proposed policy statement or plan to be prepared in accordance with any applicable Mana Whakahono a Rohe):
+- (b) [clause 1B](#DLM7238575) (which relates to iwi participation legislation):
+- (c) [clause 2(1)](#DLM240693) (which requires a local authority to prepare a proposed policy statement or plan):
+- (d) [clause 3(1), (2), and (4)](#DLM240695) (which relates to consultation requirements):
+- (e) [clause 3B](#DLM241204) (which relates to consultation with iwi authorities):
+- (f) [clause 3C](#DLM241206) (which relates to previous consultation under other enactments):
+- (g) [clause 4A](#DLM7238802) (which requires a local authority to fulfil certain pre-notification requirements concerning iwi authorities):
+- (h) [clause 5(1)(a) and (b)(i), (1A), (1B), (2), and (3) to (6)](#DLM241213) (which requires a local authority to publicly notify a proposed policy statement or plan that it has decided to proceed with):
+- (i) [clause 6](#DLM241221) (which relates to who may make submissions on a publicly notified proposed policy statement or plan):
+- (j) [clause 7(1) and (2)](#DLM241223) (which requires a local authority to give public notice of certain matters relating to submissions):
+- (k) [clause 8(1) and (2)](#DLM241225) (which enables certain persons to make further submissions):
+- (l) [clause 8A](#DLM241227) (which relates to serving copies of further submissions made under [clause 8](#DLM241225)):
+- (m) [clause 8AA](#DLM241229) (which enables a local authority to arrange a meeting with a person who has made a submission on a proposed policy statement or plan for the purpose of clarifying or facilitating the resolution of any matter relating to the statement or plan):
+- (n) [clause 8B](#DLM241231) (which requires a local authority to hold a hearing into submissions on its proposed policy statement or plan):
+- (o) [clause 16(2)](#DLM241278) (which enables a local authority to correct minor errors in a proposed policy statement or plan):
+- (p) [clause 16A](#DLM241284) (which enables a local authority to initiate variations to a proposed policy statement or plan):
+- (q) [clause 17](#DLM241290) (which relates to when a local authority may approve a proposed policy statement or plan).
+
+(3) In the clauses referred to in subclause (2),—
+
+- (a) references to a **local authority** are to be read as references to a specified territorial authority; and
+- (b) references to a **proposed policy statement or plan** are to be read as references to an IPI.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 95: inserted, on 21 December 2021, by [section 16](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566178) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+### What specified territorial authority must do in respect of independent hearings panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2021, by [section 16](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566178) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634247"></a>
+
+#### 96 Specified territorial authority must establish independent hearings panel and delegate necessary functions
+
+(1) A specified territorial authority must—
+
+- (a) establish an independent hearings panel to—
+  - (i) conduct a hearing of submissions on the IPI once it has been notified by the specified territorial authority; and
+  - (ii) make recommendations, after the hearing of submissions is concluded, to the specified territorial authority; and
+- (b) appoint 1 member of the panel to be the chairperson of the panel.
+
+(2) Before establishing an independent hearings panel, the specified territorial authority must—
+
+- (a) consult tāngata whenua through relevant iwi authorities on whether it is appropriate to appoint a member of the panel with an understanding of tikanga Māori and of the perspectives of local iwi or hapū; and
+- (b) if tāngata whenua consider it appropriate, appoint at least 1 member of the panel with an understanding of tikanga Māori and the perspectives of local iwi or hapū, in consultation with relevant iwi authorities.
+
+(3) The specified territorial authority must delegate the necessary functions to the independent hearings panel.
+
+(4) In this clause, **necessary functions**—
+
+- (a) means the functions, powers, or duties that the independent hearings panel requires to carry out its role under subclause (1)(a); and
+- (b) includes the functions, powers, or duties that a local authority requires in order to hold a hearing under [clause 8B](#DLM241231); but
+- (c) does not include—
+  - (i) the approval of a proposed policy statement or plan under [clause 17](#DLM241290):
+  - (ii) this power of delegation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 96: inserted, on 21 December 2021, by [section 16](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566178) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634253"></a>
+
+#### 97 Specified territorial authority must submit intensification planning instrument documents to independent hearings panel
+
+A specified territorial authority must, as soon as is reasonably practicable, submit the following documents and information, as relevant, to the independent hearings panel that it has established under [clause 96(1)(a)](#LMS634247):
+
+- (a) the IPI that was publicly notified:
+- (b) any variation made to the IPI under [clause 16A](#DLM241284):
+- (c) the specified territorial authority’s evaluation report prepared under [section 32](#DLM232582):
+- (d) the submissions on the IPI received by the closing date for submissions:
+- (e) the specified territorial authority’s summary of the decisions requested by submitters:
+- (f) further submissions on the IPI received by the closing date for further submissions:
+- (g) submissions received after the closing date for submissions or further submissions:
+- (h) information about when the submissions described in paragraph (g) were received:
+- (i) the planning documents that are recognised by an iwi authority and lodged with the specified territorial authority:
+- (j) documentation relevant to any obligations arising under any relevant iwi participation legislation, joint management agreement, or Mana Whakahono a Rohe:
+- (k) any other relevant information.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 97: inserted, on 21 December 2021, by [section 16](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566178) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+### Powers of independent hearings panel and process for recommendations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2021, by [section 16](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566178) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634412"></a>
+
+#### 98 Powers of independent hearings panel
+
+(1) To the extent applicable, an independent hearings panel has the same duties and powers as a local authority under the following provisions:
+
+- (a) [section 39](#DLM233065) (which provides for how hearings are to be conducted), except section 39(2)(c) and (d):
+- (b) [section 39AA](#LMS350216) (which enables a hearing to be conducted using remote access facilities):
+- (c) [section 40](#DLM233077) (which provides for the persons who may be heard at a hearing):
+- (d) [section 41](#DLM233079) (which provides for the application of certain provisions of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130)):
+- (e) [section 41A](#DLM233082) (which relates to the control of hearings):
+- (f) [section 41B](#DLM233084) (which provides for the giving of directions as to the time for providing evidence in relation to a hearing):
+- (g) [section 41C](#DLM233086) (which sets out the directions and requests that may be given before or at a hearing), except section 41C(4):
+- (h) [section 41D](#DLM7471354) (which provides for submissions to be struck out before or at a hearing):
+- (i) [section 42](#DLM233089) (which provides for the protection of sensitive information).
+
+(2) If an independent hearings panel exercises a power under [section 41D](#DLM7471354),—
+
+- (a) a person whose submission is struck out has a right of objection under [section 357(2)](#DLM239342) as if the references in that subsection to an authority were references to an independent hearings panel; and
+- (b) [sections 357C](#DLM239360), [357D](#DLM239362), and [358](#DLM239364) apply to the independent hearings panel as the body to which an objection is made under [section 357(2)](#DLM239342).
+
+(3) An independent hearings panel may decide to accept or reject any late submission.
+
+(4) At a hearing, an independent hearings panel may—
+
+- (a) permit a party to question another party or a witness:
+- (b) prohibit cross-examination:
+- (c) permit cross-examination at the request of a party, but only if the panel is satisfied that it is in the interests of justice:
+- (d) regulate the conduct of any cross-examination.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 98: inserted, on 21 December 2021, by [section 16](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566178) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634414"></a>
+
+#### 99 Independent hearings panel must make recommendations to territorial authority on intensification planning instrument
+
+(1) An independent hearings panel must make recommendations to a specified territorial authority on the IPI.
+
+(2) The recommendations made by the independent hearings panel—
+
+- (a) must be related to a matter identified by the panel or any other person during the hearing; but
+- (b) are not limited to being within the scope of submissions made on the IPI.
+
+(3) An independent hearings panel, in formulating its recommendations, must be satisfied that, if the specified territorial authority were to accept the panel’s recommendations, [sections 85A](#DLM233840) and [85B(2)](#DLM233842) (which relate to the protection of protected customary rights) would be complied with.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 99: inserted, on 21 December 2021, by [section 16](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566178) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634416"></a>
+
+#### 100 How independent hearings panel must provide recommendations
+
+(1) The independent hearings panel must provide its recommendations to a specified territorial authority in 1 or more written reports.
+
+(2) Each report must—
+
+- (a) set out the panel’s recommendations on the provisions of the IPI covered by the report; and
+- (b) identify any recommendations that are outside the scope of the submissions made in respect of those provisions; and
+- (c) set out the panel’s recommendations on the matters raised in submissions made in respect of the provisions covered by the report; and
+- (d) state the panel’s reasons for accepting or rejecting submissions; and
+- (e) include a further evaluation of the IPI undertaken in accordance with [section 32AA](#DLM5602511) (requirements for undertaking and publishing further evaluations).
+
+(3) Each report may also include—
+
+- (a) matters relating to any alterations necessary to the IPI as a consequence of matters raised in submissions; and
+- (b) any other matter that the panel considers relevant to the IPI that arises from submissions or otherwise.
+
+(4) In stating the panel’s reasons for accepting or rejecting submissions in accordance with subclause (2)(d), each report may address the submissions by grouping them according to—
+
+- (a) the provisions of the IPI to which they relate; or
+- (b) the matters to which they relate.
+
+(5) To avoid doubt, a panel is not required to make recommendations in a report that deal with each submission individually.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 100: inserted, on 21 December 2021, by [section 16](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566178) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+### Decisions on independent panel’s recommendations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2021, by [section 16](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566178) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634421"></a>
+
+#### 101 Specified territorial authority to consider recommendations
+
+(1) The specified territorial authority—
+
+- (a) must decide whether to accept or reject each recommendation of the independent hearings panel; and
+- (b) may provide an alternative recommendation for any recommendation that the authority rejects.
+
+(2) The specified territorial authority must refer to the Minister—
+
+- (a) each rejected recommendation, together with the authority’s reasons for rejecting the recommendation; and
+- (b) any alternative recommendation that the authority has provided under subclause (1)(b).
+
+(3) The specified territorial authority must make decisions under subclause (1) in a manner that is consistent with any relevant iwi participation legislation, Mana Whakahono a Rohe, or joint management agreement.
+
+(4) When making decisions under subclause (1), the specified territorial authority—
+
+- (a) is not, subject to subclause (2), required to consult any person or consider submissions or other evidence from any person; and
+- (b) must not consider any submission or other evidence unless it was made available to the independent hearings panel before the panel made the recommendation that is the subject of the specified territorial authority’s decision; and
+- (c) may seek clarification from the independent hearings panel on a recommendation in order to assist the specified territorial authority to make a decision under subclause (1).
+
+(5) To avoid doubt, the specified territorial authority may accept recommendations of the independent hearings panel that are beyond the scope of the submissions made on the IPI.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 101: inserted, on 21 December 2021, by [section 16](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566178) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634444"></a>
+
+#### 102 Notification of specified territorial authority’s decisions
+
+(1) The specified territorial authority must publicly notify its decisions made under [clause 101(1)](#LMS634421) in a way that sets out the following information:
+
+- (a) each recommendation of the independent hearings panel that it accepts; and
+- (b) each recommendation of the independent hearings panel that it rejects and the reasons for doing so; and
+- (c) any alternative recommendation that it has provided for a rejected recommendation.
+
+(2) Subclause (3) applies if the specified territorial authority decides that it wishes to accept a recommendation but alter the recommendation in a way that has a minor effect or to correct a minor error.
+
+(3) The territorial authority may notify the recommendation as accepted, but only if, when complying with subclause (1)(a), it sets out the alterations to the recommendation.
+
+(4) A recommendation to which subclause (2) applies must, for all purposes, be treated as a recommendation of the independent hearings panel accepted by the territorial authority.
+
+(5) Not later than 5 working days after the specified territorial authority’s decisions under subclause (1) are publicly notified, the authority must serve the public notice on every person who made a submission on the IPI.
+
+(6) The specified territorial authority must also—
+
+- (a) make a copy of the public notice and the decisions under [clause 101(1)](#LMS634421) publicly available—
+  - (i) on an Internet site maintained by or on behalf of the territorial authority; and
+  - (ii) in physical form at all of the territorial authority’s offices and all public libraries in its district; and
+- (b) include with the notice a statement of the places where a copy of the decision is available; and
+- (c) send or provide, on request, a copy of the decision within 3 working days after the request is received.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 102: inserted, on 21 December 2021, by [section 16](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566178) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634473"></a>
+
+#### 103 What happens if specified territorial authority accepts all recommendations of independent hearings panel
+
+(1) This clause applies if the specified territorial authority decides to accept all the recommendations of the independent hearings panel.
+
+(2) On the notification under [clause 102(1)](#LMS634444) of the specified territorial authority’s decisions,—
+
+- (a) all the recommendations of the independent hearings panel are incorporated into the district plan that has been subject to the ISPP; and
+- (b) the plan (as altered by those recommendations)—
+  - (i) is deemed to have been approved by the territorial authority under [clause 17(1)](#DLM241290); and
+  - (ii) becomes operative in accordance with [clause 20](#DLM241504).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 103: inserted, on 21 December 2021, by [section 16](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566178) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634479"></a>
+
+#### 104 What happens if specified territorial authority accepts some, or none, of recommendations of independent hearings panel
+
+(1) [Clause 105](#LMS634481) applies if the specified territorial authority—
+
+- (a) decides to accept some, or none, of the recommendations of the independent hearings panel; and
+- (b) refers, under [clause 101(2)](#LMS634421), 1 or more recommendations to the Minister.
+
+(2) On the notification under [clause 102(1)](#LMS634444) of the specified territorial authority’s decisions,—
+
+- (a) all the recommendations of the independent hearings panel that were accepted by the specified territorial authority are incorporated into the district plan that has been subject to the ISPP; and
+- (b) the affected parts of the plan (as altered by those recommendations)—
+  - (i) are deemed to have been approved by the territorial authority under [clause 17(1)](#DLM241290); and
+  - (ii) become operative in accordance with [clause 20](#DLM241504).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 104: inserted, on 21 December 2021, by [section 16](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566178) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634481"></a>
+
+#### 105 Minister must decide on rejected and alternative recommendations
+
+(1) The Minister must decide—
+
+- (a) to accept or reject any or all of the recommendations referred to the Minister under [clause 101(2)(a)](#LMS634421); and
+- (b) for any recommendation that the Minister rejects, whether to accept an alternative recommendation referred to the Minister under [clause 101(2)(b)](#LMS634421).
+
+(2) In making a decision under subclause (1), the Minister—
+
+- (a) may take into account only those considerations that the independent hearings panel could have taken into account when making its recommendation; but
+- (b) may have regard to—
+  - (i) whether the specified territorial authority has complied with the procedural requirements, including time frames, required by the direction made under [section 80L](#LMS634132); and
+  - (ii) whether and, if so, how the independent hearings panel has had regard to that direction; and
+  - (iii) whether and, if so, how the specified territorial authority and the independent hearings panel have had regard to the statement of expectations (if any) included in that direction.
+
+(3) Once the Minister has made decisions under subclause (1), the Minister must, as soon as practicable, notify the specified territorial authority in writing of those decisions and the Minister’s reasons for making them.
+
+(4) Subclause (5) applies if the Minister decides that they wish to accept a recommendation but alter the recommendation in a way that has a minor effect or to correct a minor error.
+
+(5) The Minister may notify the recommendation to the specified territorial authority as accepted, but only if, when complying with subclause (3), the Minister sets out the alterations to the recommendation.
+
+(6) A recommendation to which subclause (4) applies must, for all purposes, be treated as an accepted recommendation.
+
+(7) On the notification under [clause 106(1)](#LMS634496) of the Minister’s decisions,—
+
+- (a) the recommendations of the independent hearings panel referred to the Minister under [clause 101(2)](#LMS634421) (as accepted or altered by the Minister’s decisions) are incorporated into the district plan that has been subject to the ISPP; and
+- (b) the plan (as altered by those recommendations)—
+  - (i) is deemed to have been approved by the territorial authority under [clause 17(1)](#DLM241290); and
+  - (ii) becomes operative in accordance with [clause 20](#DLM241504).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 105: inserted, on 21 December 2021, by [section 16](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566178) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634496"></a>
+
+#### 106 Notification of Minister’s decisions
+
+(1) Once the Minister has notified a specified territorial authority under [clause 105(3)](#LMS634481) of decisions made under clause 105(1), the specified territorial authority must publicly notify those decisions.
+
+(2) The specified territorial authority must publicly notify the Minister’s decisions made under [clause 105(1)](#LMS634481) in a way that sets out the following information:
+
+- (a) each recommendation referred to the Minister under [clause 101(2)(a)](#LMS634421) that the Minister accepts; and
+- (b) each recommendation referred to the Minister under [clause 101(2)(a)](#LMS634421) that the Minister rejects and the reasons for doing so; and
+- (c) any alternative recommendation referred to the Minister under [clause 101(2)(b)](#LMS634421) that the Minister has accepted for a rejected recommendation.
+
+(3) Subclause (4) applies if the Minister has, in accordance with [clause 105(4)](#LMS634481), accepted a recommendation but altered it.
+
+(4) The specified territorial authority must, when complying with subclause (2),—
+
+- (a) notify the recommendation as accepted; and
+- (b) set out the alterations to the recommendation.
+
+(5) Not later than 5 working days after the Minister’s decisions under [clause 105(1)](#LMS634481) are publicly notified, the specified territorial authority must serve the public notice on every person who made a submission on the IPI.
+
+(6) The specified territorial authority must also—
+
+- (a) make a copy of the public notice and the decisions under [clause 105(1)](#LMS634481) publicly available—
+  - (i) on an Internet site maintained by or on behalf of the territorial authority; and
+  - (ii) in physical form at all of the territorial authority’s offices and all public libraries in its district; and
+- (b) include with the notice a statement of the places where a copy of the decisions are available; and
+- (c) send or provide, on request, a copy of the decisions within 3 working days after the request is received.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 106: inserted, on 21 December 2021, by [section 16](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566178) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+### Appeals and judicial review
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2021, by [section 16](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566178) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634501"></a>
+
+#### 107 Scope of appeal rights
+
+There is no right of appeal under this Act against any decision or action of the Minister, a specified territorial authority, or any other person under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 107: inserted, on 21 December 2021, by [section 16](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566178) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634503"></a>
+
+#### 108 Judicial review
+
+Nothing in this Part limits or affects any right of judicial review a person may have in respect of any matter to which this Part applies.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 108: inserted, on 21 December 2021, by [section 16](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566178) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
 
 </details>
 
@@ -29149,6 +30513,408 @@ The quality of the water shall not be altered in those characteristics which hav
 #### 11 Class C Water (being water managed for cultural purposes)
 
 The quality of the water shall not be altered in those characteristics which have a direct bearing upon the specified cultural or spiritual values.
+
+<a id="LMS634505"></a>
+
+## Schedule 3A MDRS to be incorporated by specified territorial authorities
+
+[s 77G](#LMS633608)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634512"></a>
+
+## Part 1 General
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A Part 1: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634514"></a>
+
+#### 1 Interpretation
+
+(1) In this schedule, unless the context otherwise requires,—
+
+**construction** includes construction and conversion, and additions and alterations to an existing building
+
+**density standard** means a standard setting out requirements relating to building height, height in relation to boundary, building setbacks, building coverage, outdoor living space, outlook space, windows to streets, or landscaped area for the construction of a building
+
+**subdivision** means the subdivision of land, as defined in [section 218(1)](#DLM236787).
+
+(2) Terms used in this schedule that are defined in [section 77F](#LMS633600) have the same meaning in this schedule as they do in that section.
+
+(3) Terms used in this schedule that are defined in the national planning standards have the same meaning in this schedule as they do in those standards.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 1: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634516"></a>
+
+#### 2 Permitted activities
+
+(1) It is a permitted activity to construct or use a building if it complies with the density standards in the district plan (once incorporated as required by [section 77G](#LMS633608)).
+
+(2) There must be no other density standards included in a district plan additional to those set out in [Part 2](#LMS635302) of this schedule relating to a permitted activity for a residential unit or building.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 2: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634519"></a>
+
+#### 3 Subdivision as controlled activity
+
+Subdivision requirements must (subject to [section 106](#DLM234389)) provide for as a controlled activity the subdivision of land for the purpose of the construction and use of residential units in accordance with [clauses 2](#LMS634516) and [4](#LMS634522).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 3: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634522"></a>
+
+#### 4 Restricted discretionary activities
+
+A relevant residential zone must provide for as a restricted discretionary activity the construction and use of 1 or more residential units on a site if they do not comply with the building density standards in the district plan (once incorporated as required by [section 77G](#LMS633608)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 4: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634568"></a>
+
+#### 5 Certain notification requirements precluded
+
+(1) Public notification of an application for resource consent is precluded if the application is for the construction and use of 1, 2, or 3 residential units that do not comply with 1 or more of the density standards (except for the standard in [clause 10](#LMS635304)) in the district plan (once incorporated as required by [section 77G](#LMS633608)).
+
+(2) Public and limited notification of an application for resource consent is precluded if the application is for the construction and use of 4 or more residential units that comply with the density standards (except for the standard in [clause 10](#LMS635304)) in the district plan (once incorporated as required by [section 77G](#LMS633608)).
+
+(3) Public and limited notification of an application for a subdivision resource consent is precluded if the subdivision is associated with an application for the construction and use of residential units described in subclause (1) or (2).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 5: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS634569"></a>
+
+#### 6 Objectives and policies
+
+(1) A territorial authority must include the following objectives in its district plan:
+
+**Objective 1**
+
+- (a) a well-functioning urban environment that enables all people and communities to provide for their social, economic, and cultural wellbeing, and for their health and safety, now and into the future:
+
+**Objective 2**
+
+- (b) a relevant residential zone provides for a variety of housing types and sizes that respond to—
+  - (i) housing needs and demand; and
+  - (ii) the neighbourhood’s planned urban built character, including 3-storey buildings.
+
+(2) A territorial authority must include the following policies in its district plan:
+
+**Policy 1**
+
+- (a) enable a variety of housing types with a mix of densities within the zone, including 3-storey attached and detached dwellings, and low-rise apartments:
+
+**Policy 2**
+
+- (b) apply the MDRS across all relevant residential zones in the district plan except in circumstances where a qualifying matter is relevant (including matters of significance such as historic heritage and the relationship of Māori and their culture and traditions with their ancestral lands, water, sites, wāhi tapu, and other taonga):
+
+**Policy 3**
+
+- (c) encourage development to achieve attractive and safe streets and public open spaces, including by providing for passive surveillance:
+
+**Policy 4**
+
+- (d) enable housing to be designed to meet the day-to-day needs of residents:
+
+**Policy 5**
+
+- (e) provide for developments not meeting permitted activity status, while encouraging high-quality developments.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 6: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+### Subdivision requirements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS635284"></a>
+
+#### 7 General subdivision requirements
+
+Any subdivision provisions (including rules and standards) must be consistent with the level of development permitted under the other clauses of this schedule, and provide for subdivision applications as a controlled activity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 7: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS635286"></a>
+
+#### 8 Further rules about subdivision requirements
+
+Without limiting [clause 7](#LMS635284), there must be no minimum lot size, shape size, or other size-related subdivision requirements for the following:
+
+- (a) any allotment with an existing residential unit, if—
+  - (i) either the subdivision does not increase the degree of any non-compliance with the density standards in the district plan (once incorporated as required by [section 77G](#LMS633608)) or land use consent has been granted; and
+  - (ii) no vacant allotments are created:
+- (b) any allotment with no existing residential unit, where a subdivision application is accompanied by a land use application that will be determined concurrently if the applicant for the resource consent can demonstrate that—
+  - (i) it is practicable to construct on every allotment within the proposed subdivision, as a permitted activity, a residential unit; and
+  - (ii) each residential unit complies with the density standards in the district plan (once incorporated as required by [section 77G](#LMS633608)); and
+  - (iii) no vacant allotments are created.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 8: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS635296"></a>
+
+#### 9 Rules about common walls
+
+For the purposes of [clause 8(a)(i)](#LMS635286), if a subdivision is proposed between residential units that share a common wall, the requirements as to height in relation to boundary in the district plan (once incorporated as required in [section 77G](#LMS633608)) do not apply along the length of the common wall.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 9: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS635302"></a>
+
+## Part 2 Density standards
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A Part 2: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS635304"></a>
+
+#### 10 Number of residential units per site
+
+There must be no more than 3 residential units per site.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 10: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS635306"></a>
+
+#### 11 Building height
+
+Buildings must not exceed 11 metres in height, except that 50% of a building’s roof in elevation, measured vertically from the junction between wall and roof, may exceed this height by 1 metre, where the entire roof slopes 15° or more, as shown on the following diagram:
+
+![Building height](69-resource-management-act-1991/wstresmanupzong1v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 11: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS635309"></a>
+
+#### 12 Height in relation to boundary
+
+(1) Buildings must not project beyond a 60° recession plane measured from a point 4 metres vertically above ground level along all boundaries, as shown on the following diagram. Where the boundary forms part of a legal right of way, entrance strip, access site, or pedestrian access way, the height in relation to boundary applies from the farthest boundary of that legal right of way, entrance strip, access site, or pedestrian access way.
+
+![Height in relation to boundary](69-resource-management-act-1991/wstresmanupzong2v4.jpg)
+
+(2) This standard does not apply to—
+
+- (a) a boundary with a road:
+- (b) existing or proposed internal boundaries within a site:
+- (c) site boundaries where there is an existing common wall between 2 buildings on adjacent sites or where a common wall is proposed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 12: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS635314"></a>
+
+#### 13 Setbacks
+
+(1) Buildings must be set back from the relevant boundary by the minimum depth listed in the yards table below:
+
+|  |  |
+| --- | --- |
+| **Yard** | **Minimum depth** |
+| Front | 1.5 metres |
+| Side | 1 metre |
+| Rear | 1 metre (excluded on corner sites) |
+
+(2) This standard does not apply to site boundaries where there is an existing common wall between 2 buildings on adjacent sites or where a common wall is proposed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 13: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS635316"></a>
+
+#### 14 Building coverage
+
+The maximum building coverage must not exceed 50% of the net site area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 14: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS635318"></a>
+
+#### 15 Outdoor living space (per unit)
+
+(1) A residential unit at ground floor level must have an outdoor living space that is at least 20 square metres and that comprises ground floor, balcony, patio, or roof terrace space that,—
+
+- (a) where located at ground level, has no dimension less than 3 metres; and
+- (b) where provided in the form of a balcony, patio, or roof terrace, is at least 8 square metres and has a minimum dimension of 1.8 metres; and
+- (c) is accessible from the residential unit; and
+- (d) may be—
+  - (i) grouped cumulatively by area in 1 communally accessible location; or
+  - (ii) located directly adjacent to the unit; and
+- (e) is free of buildings, parking spaces, and servicing and manoeuvring areas.
+
+(2) A residential unit located above ground floor level must have an outdoor living space in the form of a balcony, patio, or roof terrace that—
+
+- (a) is at least 8 square metres and has a minimum dimension of 1.8 metres; and
+- (b) is accessible from the residential unit; and
+- (c) may be—
+  - (i) grouped cumulatively by area in 1 communally accessible location, in which case it may be located at ground level; or
+  - (ii) located directly adjacent to the unit.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 15: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS635320"></a>
+
+#### 16 Outlook space (per unit)
+
+(1) An outlook space must be provided for each residential unit as specified in this clause.
+
+(2) An outlook space must be provided from habitable room windows as shown in the diagram below:
+
+![Outlook space (per unit)](69-resource-management-act-1991/wstresmanupzong3v3.jpg)
+
+(3) The minimum dimensions for a required outlook space are as follows:
+
+- (a) a principal living room must have an outlook space with a minimum dimension of 4 metres in depth and 4 metres in width; and
+- (b) all other habitable rooms must have an outlook space with a minimum dimension of 1 metre in depth and 1 metre in width.
+
+(4) The width of the outlook space is measured from the centre point of the largest window on the building face to which it applies.
+
+(5) Outlook spaces may be over driveways and footpaths within the site or over a public street or other public open space.
+
+(6) Outlook spaces may overlap where they are on the same wall plane in the case of a multi-storey building.
+
+(7) Outlook spaces may be under or over a balcony.
+
+(8) Outlook spaces required from different rooms within the same building may overlap.
+
+(9) Outlook spaces must—
+
+- (a) be clear and unobstructed by buildings; and
+- (b) not extend over an outlook space or outdoor living space required by another dwelling.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 16: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS635323"></a>
+
+#### 17 Windows to street
+
+Any residential unit facing the street must have a minimum of 20% of the street-facing façade in glazing. This can be in the form of windows or doors.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 17: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS635325"></a>
+
+#### 18 Landscaped area
+
+(1) A residential unit at ground floor level must have a landscaped area of a minimum of 20% of a developed site with grass or plants, and can include the canopy of trees regardless of the ground treatment below them.
+
+(2) The landscaped area may be located on any part of the development site, and does not need to be associated with each residential unit.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A clause 18: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS635327"></a>
+
+## Schedule 3B Policies 3, 4, and 5 of National Policy Statement on Urban Development 2020 (as amended by section 77S(1) of the Act)
+
+[ss 2(1)](#DLM230272), [77S(1)](#LMS633989)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3B: inserted, on 21 December 2021, by [section 17](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566180) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+**Policy 3**: In relation to tier 1 urban environments, regional policy statements and district plans enable:
+
+- (a) in city centre zones, building heights and density of urban form to realise as much development capacity as possible, to maximise benefits of intensification; and
+- (b) in metropolitan centre zones, building heights and density of urban form to reflect demand for housing and business use in those locations, and in all cases building heights of at least 6 storeys; and
+- (c) building heights of at least 6 storeys within at least a walkable catchment of the following:
+  - (i) existing and planned rapid transit stops:
+  - (ii) the edge of city centre zones:
+  - (iii) the edge of metropolitan centre zones; and
+- (d) within and adjacent to neighbourhood centre zones, local centre zones, and town centre zones (or equivalent), building heights and density of urban form commensurate with the level of commercial activities and community services.
+
+**Policy 4**: Regional policy statements and district plans applying to tier 1 urban environments modify the relevant building height or density requirements under Policy 3 only to the extent necessary (as specified in subpart 6) to accommodate a qualifying matter in that area.
+
+**Policy 5**: Regional policy statements and district plans applying to tier 2 and 3 urban environments enable heights and density of urban form commensurate with the greater of:
+
+- (a) the level of accessibility by existing or planned active or public transport to a range of commercial activities and community services; or
+- (b) relative demand for housing and business use in that location.
 
 <a id="DLM242008"></a>
 
@@ -31069,6 +32835,161 @@ An amendment made by [section 24](../2020/30-resource-management-amendment-act-2
 
 </details>
 
+<a id="LMS635329"></a>
+
+## Part 5 Provisions relating to Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 Part 5: inserted, on 21 December 2021, by [section 18(a)](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566181) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS635331"></a>
+
+#### 32 Interpretation
+
+In this Part,—
+
+**Amendment Act** means the [Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566031)
+
+**commencement date** means the following:
+
+- (a) in the case of a tier 2 or tier 3 territorial authority, the date on which the applicable regulations made under [section 80I(1)](#LMS634099) or [80K(1)](#LMS634106), as the case may be, commence:
+- (b) in the case of all other specified territorial authorities, the day after the date on which the Amendment Act receives the Royal assent
+
+**tier 2 or tier 3 territorial authority** means the following:
+
+- (a) a tier 2 territorial authority required to prepare and notify an IPI by regulations made under [section 80I(1)](#LMS634099):
+- (b) a tier 3 territorial authority required to prepare and notify an IPI by regulations made under [section 80K(1)](#LMS634106).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 32: inserted, on 21 December 2021, by [section 18(a)](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566181) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS635352"></a>
+
+#### 33 Status of notified proposed district plan of specified territorial authority
+
+(1) This clause applies if a specified territorial authority has notified a proposed district plan before the commencement date and the proposed district plan is not operative at the commencement date.
+
+(2) The specified territorial authority—
+
+- (a) is not required to notify a plan change to its district plan to incorporate the MDRS into any relevant residential zone or to give effect to policies 3 and 4, or policy 5, as the case requires, of the NPS-UD; but
+- (b) must notify a single variation to its proposed district plan to incorporate the MDRS and give effect to policies 3 and 4, or policy 5, as the case requires, of the NPS-UD, by whichever of the following dates is applicable:
+  - (i) in the case of a tier 2 territorial authority required to notify an IPI by regulations made under [section 80I(1)](#LMS634099), on or before the date specified in those regulations, if those regulations are required by section 80I(2) to specify a notification date:
+  - (ii) in the case of a tier 3 territorial authority required to notify an IPI, on or before the date specified in regulations made under [section 80K(1)](#LMS634106):
+  - (iii) in the case of all other specified territorial authorities, on or before 20 August 2022.
+
+(3) The variation referred to in subclause (2)(b)—
+
+- (a) is the specified territorial authority’s IPI required to be notified in accordance with [section 80F](#LMS634021); and
+- (b) must use the ISPP to incorporate the MDRS and give effect to policy 3 or 5, as the case requires, of the NPS-UD; and
+- (c) must ensure that the specified territorial authority can carry out its functions under [sections 77G(1)](#LMS633608) and [77N(1)](#LMS633838); and
+- (d) may include—
+  - (i) any provision that is proposed to be included in a residential zone; and
+  - (ii) any other provision that is proposed to be included in a non-residential urban zone, where that zone is giving effect to the intensification policies in accordance with [section 77N](#LMS633838); and
+  - (iii) any changes consequential on, or necessary to give effect to, the variation.
+
+(4) A variation referred to in subsection (3)(a) must be treated as if it had been notified in accordance with [section 80F](#LMS634021), and the applicable provisions of this Act enacted by the Amendment Act apply to the variation accordingly.
+
+(5) To avoid doubt, [section 86B](#DLM2414465) applies to rules notified in the variation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 33: inserted, on 21 December 2021, by [section 18(a)](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566181) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS635357"></a>
+
+#### 34 Status of partly completed proposed plan changes modifying relevant residential zone
+
+(1) This clause applies to any plan change that is proposing or requesting changes to a relevant residential zone or a new residential zone if—
+
+- (a) the plan change has been notified by a specified territorial authority before the commencement date, but decisions on submissions on that plan change have not been notified in accordance with [clause 10](#DLM241242) of Schedule 1 before that date; and
+- (b) the plan change has not been withdrawn; and
+- (c) the MDRS is not already being incorporated through any proposed rules.
+
+(2) The specified territorial authority must notify a variation to the plan change at the same time that it notifies the IPI to incorporate the MDRS as required by [section 77G(3)](#LMS633608).
+
+(3) However, the variation does not merge with the specified territorial authority’s IPI but must be processed at the same time as the IPI, using the ISPP.
+
+(4) The variation must incorporate the MDRS into all areas within the scope of the plan change that are a relevant residential zone or a new residential zone.
+
+(5) The variation may only include those uses referred to in [section 80G(1)(b)](#LMS634088).
+
+(6) The variation may be declined or withdrawn only if it is no longer required for the plan change to meet the requirements of [section 77G(1)](#LMS633608).
+
+(7) The variation must use the ISPP to incorporate the MDRS.
+
+(8) For the avoidance of doubt,—
+
+- (a) [section 86B](#DLM2414465) does not apply to any rules notified in the variation:
+- (b) this clause applies only in relation to the district of a specified territorial authority.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 34: inserted, on 21 December 2021, by [section 18(a)](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566181) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS635394"></a>
+
+#### 35 Some private plan change requests may rely on IPI to incorporate MDRS
+
+(1) This clause applies to any plan change request to change a district plan—
+
+- (a) that is made to a specified territorial authority under [clause 21](#DLM241515) of Schedule 1 before the specified territorial authority has notified its IPI in accordance with [section 80F](#LMS634021); and
+- (b) to which [clause 34](#LMS635357) does not apply; and
+- (c) that requests the creation of a new residential zone that proposes to adopt all the zone provisions of a relevant residential zone but does not amend the provisions in the relevant residential zone.
+
+(2) Despite [clause 25(4A)](#DLM241526) of Schedule 1, a specified territorial authority may accept or adopt the request and incorporate the MDRS for the new residential zone through the IPI.
+
+(3) A specified territorial authority may decline the request under [clause 25(4)](#DLM241526) of Schedule 1 or apply the rest of clause 25 of that schedule, as the case requires.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 35: inserted, on 21 December 2021, by [section 18(a)](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566181) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS635432"></a>
+
+#### 36 Limits on appeals
+
+(1) To avoid doubt, [clause 107](#LMS634501) of Schedule 1 (which states that there is no right of appeal against decisions made under [Part 6](#LMS634232) of Schedule 1) only applies to—
+
+- (a) the variation to the proposed district plan notified in accordance with [clause 33(2)(b)](#DLM241557) and not the underlying proposed district plan:
+- (b) the variation to the plan change notified in accordance with [clause 34(2)](#DLM241559) and not the underlying plan change.
+
+(2) Subclause (1) does not affect any other right of appeal.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 36: inserted, on 21 December 2021, by [section 18(a)](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566181) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
+<a id="LMS635434"></a>
+
+#### 37 Plan change or private plan change notified before commencement
+
+(1) Subclause (2) applies to a plan change or private plan change that, before the commencement date,—
+
+- (a) was notified; and
+- (b) was the subject of a decision under [clause 10](#DLM241242) of Schedule 1 that was publicly notified.
+
+(2) If this subclause applies, the plan change or private plan change may proceed as if the Amendment Act had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 37: inserted, on 21 December 2021, by [section 18(a)](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566181) of the Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021 (2021 No 59).
+
+</details>
+
 **Resource Management Amendment Act 2003**
 
 2003-05-19
@@ -31595,6 +33516,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566031) (2021 No 59)
 
 Ahuriri Hapū Claims Settlement Act 2021 (2021 No 54): [section 45](../2021/54-ahuriri-hapu-claims-settlement-act-2021.md#LMS300462)
 
