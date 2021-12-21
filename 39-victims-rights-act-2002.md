@@ -9,17 +9,17 @@ assent: "2002-10-17"
 
 # Victims' Rights Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2021-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 21 December 2021
 
 **Assent:** 17 October 2002
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -54,6 +54,8 @@ In this Act, unless the context otherwise requires,—
 **accused** or **person accused of the offence**, in relation to a victim, means a person charged (whether as a principal or party or accessory after the fact or otherwise) with the commission of the offence that affected the victim
 
 **address**, in relation to a victim or representative, means the address to which notices may be sent by post or electronic means (including by fax or email) and received by the victim or representative
+
+**audio record** means a recording on any medium from which a sound track may be produced by any means
 
 **child** means a person under the age of 14 years
 
@@ -101,6 +103,13 @@ In this Act, unless the context otherwise requires,—
 
 **Secretary** means the Secretary for Justice
 
+**sexual case** means a criminal proceeding in which a person is charged with, or is waiting to be sentenced or otherwise dealt with for,—
+
+- (a) an offence against any of the provisions of [sections 128 to 142A](../1961/43-crimes-act-1961.md#DLM329051) or [section 144A](../1961/43-crimes-act-1961.md#DLM329264) of the Crimes Act 1961; or
+- (b) any other offence against the person of a sexual nature
+
+**sexual case complainant** means a complainant who is to give or is giving evidence in a sexual case
+
 **specified offence** has the meaning given in [section 29](#DLM157893)
 
 **support person**, in relation to a victim, means—
@@ -134,6 +143,8 @@ In this Act, unless the context otherwise requires,—
 
 **victim of a specified offence** means a victim of an offence that the Commissioner of Police determines, under [section 29A](#DLM6361327), is a specified offence
 
+**video record** means a recording on any medium from which a moving image may be produced by any means; and includes an accompanying sound track
+
 **young person** means a person of or over the age of 14 years but under 18 years.
 
 1987 No 173 s 2
@@ -141,6 +152,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 4 **address**: inserted, on 6 December 2014, by [section 4(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 **audio record**: inserted, on 21 December 2021, by [section 26](../2021/60-sexual-violence-legislation-act-2021.md#LMS268311) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 4 **child**: amended, on 1 July 2019, by [section 60(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158760) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 4 **domestic violence**: repealed, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 4 **facility**: inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
@@ -150,6 +162,8 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **offender** paragraph (b): replaced, on 6 December 2014, by [section 4(2)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 **representative**: inserted, on 6 December 2014, by [section 4(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 **Secretary**: inserted, on 6 December 2014, by [section 4(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 **sexual case**: inserted, on 21 December 2021, by [section 26](../2021/60-sexual-violence-legislation-act-2021.md#LMS268311) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 4 **sexual case complainant**: inserted, on 21 December 2021, by [section 26](../2021/60-sexual-violence-legislation-act-2021.md#LMS268311) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 4 **specified offence**: inserted, on 6 December 2014, by [section 4(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 **support person** paragraph (a): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 **support person** paragraph (ba): inserted, on 6 December 2014, by [section 4(3)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
@@ -160,6 +174,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **victim** paragraph (b)(iii): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 4 **victim** paragraph (b)(iv): inserted, on 6 December 2014, by [section 4(4)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 **victim of a specified offence**: inserted, on 6 December 2014, by [section 4(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 **video record**: inserted, on 21 December 2021, by [section 26](../2021/60-sexual-violence-legislation-act-2021.md#LMS268311) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 4 **young person**: replaced, on 1 July 2019, by [section 60(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158760) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 
 </details>
@@ -183,6 +198,18 @@ In this Act, unless the context otherwise requires,—
 - (b) that the interests of justice require that the person not be treated as a member of person A's immediate family for the purposes of this Act.
 
 (5) A person who is the subject of a direction given and not later revoked under this section must be treated in accordance with the direction.
+
+<a id="LMS631251"></a>
+
+#### 5A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS631473) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 21 December 2021, by [section 27](../2021/60-sexual-violence-legislation-act-2021.md#LMS268314) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
 
 <a id="DLM157856"></a>
 
@@ -494,7 +521,7 @@ The prosecutor must make all reasonable efforts to ensure, before information is
 
 #### 19 Form and verification of information ascertained
 
-(1) Information ascertained from a victim under [section 17](#DLM157874) must be put into writing or recorded in another way (for example, on audiotape or videotape), unless the victim objects to it being included in the victim impact statement.
+(1) Information ascertained from a victim under [section 17](#DLM157874) must be put into writing or recorded in another way (for example, as an audio record or video record), unless the victim objects to it being included in the victim impact statement.
 
 (2) Information recorded under subsection (1) may be verified—
 
@@ -514,6 +541,7 @@ The prosecutor must make all reasonable efforts to ensure, before information is
 
 <details><summary>Amendment history</summary>
 
+- Section 19(1): amended, on 21 December 2021, by [section 28](../2021/60-sexual-violence-legislation-act-2021.md#LMS268316) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 19(1): amended, on 6 December 2014, by [section 14(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942651) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 19(3)(a): replaced, on 6 December 2014, by [section 14(2)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942651) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 19(4)(a): replaced, on 6 December 2014, by [section 14(3)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942651) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
@@ -611,11 +639,18 @@ The prosecutor must make all reasonable efforts to ensure, before information is
 
 #### 22A Victim impact statement may be presented to court in some other manner
 
-The judicial officer sentencing the offender may, at the request of the prosecutor, agree that all or any part of a victim impact statement submitted under [section 21](#DLM157879) be presented to the court in any manner other than by reading it (for example, if the information ascertained from a victim is recorded on an audiotape, by playing that audiotape).
+(1) The judicial officer sentencing the offender may, at the request of the prosecutor, agree that all or any part of a victim impact statement submitted under [section 21](#DLM157879) be presented to the court in any manner other than by reading it in accordance with [section 22](#DLM157880).
+
+(2) For example, the manner in which all or any part of the statement may be presented to the court under this section may be any of the following:
+
+- (a) it can be read to the court by the victim while in the courtroom but unable to see the defendant or some other specified person:
+- (b) it can be read to the court by the victim from an appropriate place outside the courtroom, either in New Zealand or elsewhere:
+- (c) if it is an audio record, it can be presented by playing that record:
+- (d) if it is a video record, it can be presented by playing that record.
 
 <details><summary>Amendment history</summary>
 
-- Section 22A: inserted, on 6 December 2014, by [section 15](../2014/35-victims-rights-amendment-act-2014.md#DLM3942652) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 22A: replaced, on 21 December 2021, by [section 29](../2021/60-sexual-violence-legislation-act-2021.md#LMS268318) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
 </details>
 
@@ -731,6 +766,55 @@ A judicial officer must not take into account in sentencing the offender a part 
 <details><summary>Amendment history</summary>
 
 - Section 28(1): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="LMS631258"></a>
+
+## Part 2A Provisions relating to rights of victims who are sexual case complainants
+
+<details><summary>Amendment history</summary>
+
+- Part 2A: inserted, on 21 December 2021, by [section 30](../2021/60-sexual-violence-legislation-act-2021.md#LMS268324) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS631260"></a>
+
+#### 28A Sections 28BA and 28D apply only to individual victims who are sexual case complainants
+
+[Sections 28BA](#LMS631267) and [28D](#LMS631465) apply only to an individual victim who is a sexual case complainant (the **victim**).
+
+<details><summary>Amendment history</summary>
+
+- Section 28A: inserted, on 21 December 2021, by [section 30](../2021/60-sexual-violence-legislation-act-2021.md#LMS268324) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS631267"></a>
+
+#### 28BA Victim’s preferences on presenting victim impact statement
+
+If a victim impact statement of the victim as a sexual case complainant is to be, or has been, submitted under [section 21(1)](#DLM157879), the prosecutor must make all reasonable efforts to ensure that—
+
+- (a) the victim is informed about the ways in which the victim impact statement may, with the agreement of the judicial officer sentencing the offender, be read to the court, or presented to the court in some other manner, under [sections 22](#DLM157880) and [22A](#DLM6361324); and
+- (b) any preferences the victim has on that matter are ascertained and taken into account in the operation of those sections.
+
+<details><summary>Amendment history</summary>
+
+- Section 28BA: inserted, on 21 December 2021, by [section 30](../2021/60-sexual-violence-legislation-act-2021.md#LMS268324) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS631465"></a>
+
+#### 28D Court may be cleared when victim impact statement read or otherwise presented to court
+
+A court may, on an application made for the purpose by the prosecutor under [section 199AA](../2011/81-criminal-procedure-act-2011.md#LMS628915) of the Criminal Procedure Act 2011, make an order under that section that the courtroom be cleared while the victim’s victim impact statement is read or otherwise presented to the court.
+
+<details><summary>Amendment history</summary>
+
+- Section 28D: inserted, on 21 December 2021, by [section 30](../2021/60-sexual-violence-legislation-act-2021.md#LMS268324) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
 </details>
 
@@ -1656,13 +1740,19 @@ The Secretary may at any time amend the code in the manner provided in [sections
 
 #### 53 Amendments
 
-The Acts specified in the [Schedule](#DLM158565) are amended in the manner indicated in that schedule.
+The Acts specified in [Schedule 1](#DLM158565) are amended in the manner indicated in that schedule.
 
 2014-12-06
 
 [Victims’ Rights Amendment Act 2011](../2011/95-victims-rights-amendment-act-2011.md#DLM4059504)
 
 New item inserted into the Schedule by the 2014 amendment: Repeal sections 4 to 7
+
+<details><summary>Amendment history</summary>
+
+- Section 53: amended, on 21 December 2021, by [section 32](../2021/60-sexual-violence-legislation-act-2021.md#LMS268332) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
 
 ### Repeal
 
@@ -1672,11 +1762,61 @@ New item inserted into the Schedule by the 2014 amendment: Repeal sections 4 to 
 
 The Victims of Offences Act 1987 (1987 No 173) is repealed.
 
+<a id="LMS631473"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 5A](#LMS631251)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 21 December 2021, by [section 33](../2021/60-sexual-violence-legislation-act-2021.md#LMS268333) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS631479"></a>
+
+## Part 1 Provision relating to Part 2 of Sexual Violence Legislation Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 21 December 2021, by [section 33](../2021/60-sexual-violence-legislation-act-2021.md#LMS268333) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS631481"></a>
+
+#### 1 Proceedings affected by Part
+
+(1) Amendments made by a provision of [Part 2](../2021/60-sexual-violence-legislation-act-2021.md#LMS268336) of the Sexual Violence Legislation Act 2021 (except for this clause) apply only to proceedings commenced on or after the commencement of that provision.
+
+(2) Proceedings commenced before that commencement, and not finally determined (including any rehearing, retrial, or appeal) before that commencement, continue as if those amendments had not been enacted.
+
+(3) However, the following provisions apply, after they come into force, to proceedings specified in subclause (2):
+
+- (a) [section 22A](#DLM6361324) (victim impact statement may be presented to court in some other manner):
+- (b) [section 28A](#LMS631260) ([sections 28BA](#LMS631267) and [28D](#LMS631465) apply only to individual victims who are sexual case complainants) (as inserted by [section 30](../2021/60-sexual-violence-legislation-act-2021.md#LMS268324) of that Act):
+- (c) [section 28A](#LMS631260) (sections 28B to 28D apply only to individual victims, or all victims, who are sexual case complainants) (as inserted by [section 31](../2021/60-sexual-violence-legislation-act-2021.md#LMS268330) of that Act), but only to the extent that it relates to the application of [sections 28BA](#LMS631267) and [28D](#LMS631465):
+- (d) [section 28BA](#LMS631267) (victim’s preferences on presenting victim impact statement) (as inserted by [section 30](../2021/60-sexual-violence-legislation-act-2021.md#LMS268324) or [31](../2021/60-sexual-violence-legislation-act-2021.md#LMS268330) of that Act):
+- (e) [section 28D](#LMS631465) (court may be cleared when victim impact statement read or otherwise presented to court).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 21 December 2021, by [section 33](../2021/60-sexual-violence-legislation-act-2021.md#LMS268333) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
 <a id="DLM158565"></a>
 
-## Schedule Enactments amended
+## Schedule 1 Enactments amended
 
 [s 53](#DLM158562)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: replaced, on 21 December 2021, by [section 34](../2021/60-sexual-violence-legislation-act-2021.md#LMS268335) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
 
 <a id="DLM2429407"></a>
 
@@ -1732,21 +1872,25 @@ Repeal [sections 4 to 7](../2011/95-victims-rights-amendment-act-2011.md#DLM4059
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Victims' Rights Act 2002 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Victims' Rights Act 2002 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Sexual Violence Legislation Act 2021 (2021 No 60): [Part 2](../2021/60-sexual-violence-legislation-act-2021.md#LMS268336)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
