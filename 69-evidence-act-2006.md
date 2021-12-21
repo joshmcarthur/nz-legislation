@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Evidence Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2021-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 21 December 2021
 
 **Assent:** 4 December 2006
 
@@ -213,10 +213,17 @@ This Act binds the Crown.
 
 **self-incrimination** means the provision by a person of information that could reasonably lead to, or increase the likelihood of, the prosecution of that person for a criminal offence
 
-**sexual case** means a criminal proceeding in which a person is charged with, or is waiting to be sentenced or otherwise dealt with for,—
+**sexual case** means—
 
-- (a) an offence against any of the provisions of [sections 128 to 142A](../1961/43-crimes-act-1961.md#DLM329051) or [section 144A](../1961/43-crimes-act-1961.md#DLM329264) of the Crimes Act 1961; or
-- (b) any other offence against the person of a sexual nature
+- (a) a criminal proceeding in which a person is charged with, or is waiting to be sentenced or otherwise dealt with for,—
+  - (i) an offence against any of the provisions of [sections 128 to 142A](../1961/43-crimes-act-1961.md#DLM329051) or [section 144A](../1961/43-crimes-act-1961.md#DLM329264) of the Crimes Act 1961; or
+  - (ii) any other offence against a person of a sexual nature; and
+- (b) for the purpose of [sections 40(3)(b)](#DLM393629), [44 to 44A](#DLM393635), and [95(1)](#DLM393926) only, a civil proceeding that involves issues in dispute of a sexual nature
+
+**sexual reputation**, of a complainant, for the purposes of [section 44AA](#LMS630796),—
+
+- (a) means the way in which the complainant is regarded, by others, in sexual matters (including, without limitation, as having a particular sexual disposition or experience); but
+- (b) excludes any witness’s evidence that is derived from the witness’s personal sexual experience with, or personal knowledge of the sexual disposition of, the complainant (evidence of which is subject to [section 44](#DLM393635))
 
 **statement** means—
 
@@ -264,9 +271,23 @@ This amends note was missed in the amending Act section 55(4). I am including he
 - Section 4(1) **family violence offence**: inserted, on 3 December 2018, by [section 55(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113557) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 4(1) **lawyer**: amended, on 8 January 2017, by [section 4(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 4(1) **Police employee**: inserted, on 3 December 2018, by [section 55(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113557) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 4(1) **sexual case**: replaced, on 21 December 2021, by [section 4(2)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268253) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 4(1) **sexual reputation**: inserted, on 21 December 2021, by [section 4(4)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268253) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 4(1) **veracity**: inserted, on 8 January 2017, by [section 4(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 4(1) **violent case**: inserted, on 8 January 2017, by [section 4(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 4(3): repealed, on 1 July 2019, by [section 55(4)](../2018/47-family-violence-amendments-act-2018.md#LMS113557) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+
+</details>
+
+<a id="LMS630786"></a>
+
+#### 4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS630968) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 21 December 2021, by [section 5](../2021/60-sexual-violence-legislation-act-2021.md#LMS268255) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
 </details>
 
@@ -833,7 +854,13 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 
 (2) This subpart does not apply so far as a proceeding relates to bail or sentencing.
 
-(3) Subsection (2) is subject to [section 44](#DLM393635).
+(3) Subsection (2) is subject to [sections 44 to 44A](#DLM393635).
+
+<details><summary>Amendment history</summary>
+
+- Section 36(3): amended, on 21 December 2021, by [section 6](../2021/60-sexual-violence-legislation-act-2021.md#LMS268257) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
 
 ### Evidence of veracity
 
@@ -919,17 +946,25 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 
 - (a) means evidence that tends to show a person’s propensity to act in a particular way or to have a particular state of mind, being evidence of acts, omissions, events, or circumstances with which a person is alleged to have been involved; but
 - (b) does not include evidence of an act or omission that is—
-  - (i) 1 of the elements of the offence for which the person is being tried; or
-  - (ii) the cause of action in the proceeding in question.
+  - (i) one of the elements of the offence for which the person is being tried; or
+  - (ii) the cause of action in the civil proceeding in question.
 
 (2) A party may offer propensity evidence in a civil or criminal proceeding about any person.
 
 (3) However, propensity evidence about—
 
 - (a) a defendant in a criminal proceeding may be offered only in accordance with [section 41](#DLM393631) or [42](#DLM393632) or [43](#DLM393633), whichever section is applicable; and
-- (b) a complainant in a sexual case in relation to the complainant’s sexual experience may be offered only in accordance with [section 44](#DLM393635).
+- (b) a complainant in a sexual case in relation to the complainant’s sexual experience, sexual disposition, or sexual reputation may be offered only in accordance with [sections 44 to 44A](#DLM393635).
 
 (4) Evidence that is solely or mainly relevant to veracity is governed by the veracity rules set out in [section 37](#DLM393624) and, accordingly, this section does not apply to evidence of that kind.
+
+<details><summary>Amendment history</summary>
+
+- Section 40(1)(b)(i): amended, on 21 December 2021, by [section 7(1)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268259) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 40(1)(b)(ii): amended, on 21 December 2021, by [section 7(2)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268259) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 40(3)(b): replaced, on 21 December 2021, by [section 7(3)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268259) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
 
 <a id="DLM393631"></a>
 
@@ -986,56 +1021,97 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 
 <a id="DLM393635"></a>
 
-#### 44 Evidence of sexual experience of complainants in sexual cases
+#### 44 Evidence of sexual experience or sexual disposition of complainants in sexual cases
 
-(1) In a sexual case, no evidence can be given and no question can be put to a witness relating directly or indirectly to the sexual experience of the complainant with any person other than the defendant, except with the permission of the Judge.
+(1) In a sexual case, unless a Judge gives permission (on an application made under this subsection and in accordance with [section 44A](#DLM7088138)), no evidence can be given and no question can be put to a witness that relates directly or indirectly to—
 
-(1A) Subsection (1) is subject to the requirements in [section 44A](#DLM7088138).
+- (a) the sexual experience of the complainant with the defendant (except to establish 1 or both of the following:
+  - (i) the mere fact that the complainant has sexual experience with the defendant:
+  - (ii) an act or omission that is one of the elements of the offence for which the defendant is being tried, or that is the cause of action in the civil proceeding in question):
+- (b) the sexual experience of the complainant with any person other than the defendant:
+- (c) the sexual disposition of the complainant.
 
-(2) In a sexual case, no evidence can be given and no question can be put to a witness that relates directly or indirectly to the reputation of the complainant in sexual matters.
+(2) The Judge must not grant permission under subsection (1) to bring the evidence or ask the question unless satisfied that the evidence or question is of such direct relevance to facts in issue in the proceeding, or the issue of the appropriate sentence, that it would be contrary to the interests of justice to exclude it.
 
-(3) In an application for permission under subsection (1), the Judge must not grant permission unless satisfied that the evidence or question is of such direct relevance to facts in issue in the proceeding, or the issue of the appropriate sentence, that it would be contrary to the interests of justice to exclude it.
+(3) The permission of the Judge is not required to rebut or contradict evidence permitted to be given under this section.
 
-(4) The permission of the Judge is not required to rebut or contradict evidence given under subsection (1).
+(4) In a sexual case in which the defendant is charged as a party and cannot be convicted unless it is shown that another person committed a sexual offence against the complainant, subsection (1)(b) does not apply to any evidence given, or any question put, that relates directly or indirectly to the sexual experience of the complainant with that other person.
 
-(5) In a sexual case in which the defendant is charged as a party and cannot be convicted unless it is shown that another person committed a sexual offence against the complainant, subsection (1) does not apply to any evidence given, or any question put, that relates directly or indirectly to the sexual experience of the complainant with that other person.
+(5) This section does not authorise evidence to be given or any question to be put that could not be given or put apart from this section.
 
-(6) This section does not authorise evidence to be given or any question to be put that could not be given or put apart from this section.
+(6) In this section and [sections 40(3)(b)](#DLM393629), [44AA](#LMS630796), and [44A](#DLM7088138), **complainant**, in a civil proceeding that involves issues in dispute of a sexual nature, means the party, or a witness for the party, who seeks to establish a cause of action or, as the case requires, a defence in the civil proceeding.
 
 <details><summary>Amendment history</summary>
 
-- Section 44(1A): inserted, on 8 January 2017, by [section 14](../2016/44-evidence-amendment-act-2016.md#DLM6488736) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 44: replaced, on 21 December 2021, by [section 8](../2021/60-sexual-violence-legislation-act-2021.md#LMS268266) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS630796"></a>
+
+#### 44AA Evidence of sexual reputation of complainants in sexual cases
+
+(1) In a sexual case, no evidence can be given and no question can be put to a witness that relates directly or indirectly to the sexual reputation of the complainant.
+
+(2) However, in a sexual case that is a specified civil proceeding (as defined in subsection (3)), the Judge may give permission (on an application made under this subsection and in accordance with [section 44A](#DLM7088138)) for evidence to be given or a question to be put to a witness that relates directly or indirectly to the sexual reputation of the complainant.
+
+(3) A **specified civil proceeding**, in subsection (2), means a civil proceeding in which the complainant’s sexual reputation itself is directly relevant to—
+
+- (a) a cause of action in the civil proceeding; or
+- (b) a defence in the civil proceeding.
+
+(4) The Judge must not grant permission under subsection (2) to bring the evidence or ask the question unless satisfied that the evidence or question is of such direct relevance to facts in issue in the proceeding that it would be contrary to the interests of justice to exclude it.
+
+(5) However, evidence (of the sexual reputation of the complainant) permitted to be given under this section cannot be used—
+
+- (a) to support a claim of consent, or of reasonable belief in consent, to an act of a sexual nature; or
+- (b) to prove the accuracy or truth of that reputation.
+
+(6) The permission of the Judge is not required to rebut or contradict evidence permitted to be given under this section.
+
+(7) This section does not authorise evidence to be given or any question to be put that could not be given or put apart from this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 44AA: inserted, on 21 December 2021, by [section 8](../2021/60-sexual-violence-legislation-act-2021.md#LMS268266) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
 </details>
 
 <a id="DLM7088138"></a>
 
-#### 44A Application to offer evidence or ask question about sexual experience of complainant in sexual cases
+#### 44A Application to offer evidence or ask questions about sexual experience or sexual disposition or sexual reputation of complainants in sexual cases
 
-(1) An application under [section 44(1)](#DLM393635) must comply with subsections (2) to (5) (as relevant) unless—
+(1) An application made under [section 44(1)](#DLM393635) or [44AA(2)](#LMS630796) must comply with subsections (2) to (6) (as relevant) unless—
 
 - (a) every other party has waived those requirements; or
 - (b) the Judge dispenses with those requirements.
 
-(2) A party who proposes to offer evidence about the sexual experience of a complainant must make a written application and the application must include—
+(2) A party who proposes to offer evidence about the sexual experience or sexual disposition or sexual reputation of a complainant must make a written application to a Judge, which must include—
 
 - (a) the name of the person who will give the evidence; and
-- (b) the subject matter and scope of the evidence.
+- (b) the subject matter and scope of the evidence; and
+- (c) the reasons it is claimed that the evidence meets the test in [section 44(2)](#DLM393635) or [44AA(4)](#LMS630796).
 
-(3) A party who proposes to ask any question about the sexual experience of a complainant must make a written application and the application must include—
+(3) A party who proposes to ask any question about the sexual experience or sexual disposition or sexual reputation of a complainant must make a written application to a Judge, which must include—
 
 - (a) the name of the person who will be asked the question; and
 - (b) the question; and
-- (c) the scope of the questioning sought to flow from the initial question.
+- (c) the scope of the questioning sought to flow from the initial question; and
+- (d) the reasons it is claimed that the evidence meets the test in [section 44(2)](#DLM393635) or [44AA(4)](#LMS630796).
 
-(4) If any document is intended to be produced as evidence of the sexual experience of a complainant, the application required under subsection (2) must be accompanied by a copy of the document.
+(4) If any document is intended to be produced as evidence of the sexual experience or sexual disposition or sexual reputation of a complainant, the application required under subsection (2) must be accompanied by a copy of the document.
 
-(5) An application must be made and a copy of the application must be given to all other parties—
+(5) In a criminal proceeding, an application must be made, and a copy of the application must be given to all other parties,—
 
-- (a) as early as practicable before the case is to be tried so that all other parties are provided with a fair opportunity to respond to the evidence or question:
-- (b) unless a Judge otherwise permits under subsection (6), no later than when a case management memorandum (for a judge-alone trial) or a trial callover memorandum (for a jury trial) is filed under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
+- (a) as early as practicable before the trial so that all other parties are provided with a fair opportunity to respond to the evidence or question:
+- (b) unless a Judge otherwise permits under subsection (7), no later than when a case management memorandum (for a Judge-alone trial) or a trial callover memorandum (for a jury trial) is filed under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
-(6) The Judge may dispense with any of the requirements in subsections (2) to (5) if,—
+(6) In a civil proceeding, an application must be made, and a copy of the application must be given to all other parties,—
+
+- (a) as early as practicable before the evidence is to be offered or the question is to be asked so that all other parties are provided with a fair opportunity to respond to the evidence or question; and
+- (b) unless a Judge permits otherwise under subsection (7), no later than the close of pleadings date.
+
+(7) The Judge may dispense with any of the requirements in subsections (2) to (6) if,—
 
 - (a) having regard to the nature of the evidence or question proposed to be offered or asked, no party is substantially prejudiced by the failure to comply with a requirement; and
 - (b) compliance was not reasonably practicable in the circumstances; and
@@ -1043,7 +1119,7 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 
 <details><summary>Amendment history</summary>
 
-- Section 44A: inserted, on 8 January 2017, by [section 15](../2016/44-evidence-amendment-act-2016.md#DLM6488737) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 44A: replaced, on 21 December 2021, by [section 8](../2021/60-sexual-violence-legislation-act-2021.md#LMS268266) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 
 </details>
 
@@ -1908,15 +1984,24 @@ A person must either take an oath or make an affirmation before acting as an int
 
 #### 85 Unacceptable questions
 
-(1) In any proceeding, the Judge may disallow, or direct that a witness is not obliged to answer, any question that the Judge considers improper, unfair, misleading, needlessly repetitive, or expressed in language that is too complicated for the witness to understand.
+(1) In any proceeding, if the Judge considers a question, or the way in which it is asked, is improper, unfair, misleading, needlessly repetitive, or expressed in language that is too complicated for the witness to understand, the Judge must disallow the question or direct that the witness is not obliged to answer it.
 
 (2) Without limiting the matters that the Judge may take into account for the purposes of subsection (1), the Judge may have regard to—
 
-- (a) the age or maturity of the witness; and
+- (a) the age, maturity, or vulnerability of the witness; and
 - (b) any physical, intellectual, psychological, or psychiatric impairment of the witness; and
 - (c) the linguistic or cultural background or religious beliefs of the witness; and
 - (d) the nature of the proceeding; and
-- (e) in the case of a hypothetical question, whether the hypothesis has been or will be proved by other evidence in the proceeding.
+- (e) in the case of a hypothetical question, whether the hypothesis has been or will be proved by other evidence in the proceeding; and
+- (f) the nature of previous questions and any cumulative impact the questioning may have on the witness.
+
+<details><summary>Amendment history</summary>
+
+- Section 85(1): replaced, on 21 December 2021, by [section 9(1)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268268) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 85(2)(a): replaced, on 21 December 2021, by [section 9(2)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268268) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 85(2)(f): inserted, on 21 December 2021, by [section 9(3)](../2021/60-sexual-violence-legislation-act-2021.md#LMS268268) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
 
 <a id="DLM393917"></a>
 
@@ -2038,10 +2123,13 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 
 #### 95 Restrictions on cross-examination by parties in person
 
-(1) A defendant in a sexual case, or a defendant in or a party to criminal or civil proceedings concerning family violence or harassment, is not entitled to personally cross-examine—
+(1) A defendant in or a party to a sexual case, or a defendant in or a party to a criminal or civil proceeding concerning family violence or harassment, is not entitled to personally cross-examine—
 
-- (a) a complainant, or a party who has made allegations of family violence or harassment:
-- (b) a child (other than a complainant) who is a witness, unless the Judge gives permission.
+- (a) a complainant; or
+- (b) any other witness (for example, a propensity witness) who has made an allegation against that defendant or party (as applicable),—
+  - (i) in a criminal proceeding, of an offence of a sexual nature, or of an offence of family violence or harassment; or
+  - (ii) in a civil proceeding, of a sexual nature, or of family violence or harassment; or
+- (c) a child who is a witness of a kind not described in paragraph (a) or (b), unless the Judge gives permission.
 
 (2) In a civil or criminal proceeding, a Judge may, on the application of a witness, or a party calling a witness, or on the Judge’s own initiative, order that a party to the proceeding must not personally cross-examine the witness.
 
@@ -2060,10 +2148,10 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 - (b) the need to minimise the stress on the complainant or witness; and
 - (c) any other factor that is relevant to the just determination of the proceeding.
 
-(5) A defendant or party to a proceeding who, under this section, is precluded from personally cross-examining a witness may have his or her questions put to the witness by—
+(5) A defendant in or party to a proceeding who, under this section, is precluded from personally cross-examining a witness may have that defendant’s or party’s questions put to the witness by—
 
-- (a) a lawyer engaged by the defendant; or
-- (b) if the defendant is unrepresented and fails or refuses to engage a lawyer for the purpose within a reasonable time specified by the Judge, a person appointed by the Judge for the purpose.
+- (a) a lawyer engaged by the defendant or the party; or
+- (b) if the defendant or the party is unrepresented and fails or refuses to engage a lawyer for the purpose within a reasonable time specified by the Judge, a person appointed by the Judge for the purpose.
 
 (6) In respect of each such question, the Judge may—
 
@@ -2075,9 +2163,11 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 
 <details><summary>Amendment history</summary>
 
-- Section 95(1): replaced, on 8 January 2017, by [section 26](../2016/44-evidence-amendment-act-2016.md#DLM6488750) of the Evidence Amendment Act 2016 (2016 No 44).
-- Section 95(1): amended, on 3 December 2018, by [section 56](../2018/47-family-violence-amendments-act-2018.md#LMS113558) of the Family Violence (Amendments) Act 2018 (2018 No 47).
-- Section 95(1)(a): amended, on 3 December 2018, by [section 56](../2018/47-family-violence-amendments-act-2018.md#LMS113558) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 95(1): replaced, on 21 December 2021, by [section 10(1)](../2021/60-sexual-violence-legislation-act-2021.md#LMS313532) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 95(5): amended, on 21 December 2021, by [section 10(2)(a)](../2021/60-sexual-violence-legislation-act-2021.md#LMS313532) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 95(5): amended, on 21 December 2021, by [section 10(2)(b)](../2021/60-sexual-violence-legislation-act-2021.md#LMS313532) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 95(5)(a): amended, on 21 December 2021, by [section 10(3)](../2021/60-sexual-violence-legislation-act-2021.md#LMS313532) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+- Section 95(5)(b): amended, on 21 December 2021, by [section 10(3)](../2021/60-sexual-violence-legislation-act-2021.md#LMS313532) of the Sexual Violence Legislation Act 2021 (2021 No 60).
 - Section 95(7): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 
 </details>
@@ -4745,6 +4835,42 @@ The enactments specified in [Schedule 1](#DLM394553) are repealed.
 
 The enactments specified in [Schedule 2](#DLM394558) are amended in the manner set out in that schedule.
 
+<a id="LMS630968"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 4A](#LMS630786)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 21 December 2021, by [section 24](../2021/60-sexual-violence-legislation-act-2021.md#LMS268299) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS630969"></a>
+
+## Part 1 Provision relating to Part 1 of Sexual Violence Legislation Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 21 December 2021, by [section 24](../2021/60-sexual-violence-legislation-act-2021.md#LMS268299) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS630980"></a>
+
+#### 1 Proceedings affected by Part
+
+(1) Amendments made by a provision of [Part 1](../2021/60-sexual-violence-legislation-act-2021.md#LMS268300) of the Sexual Violence Legislation Act 2021 (except for this clause) apply only to proceedings commenced on or after the commencement of that provision.
+
+(2) Proceedings commenced before that commencement, and not finally determined (including any rehearing, retrial, or appeal) before that commencement, continue as if those amendments had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 21 December 2021, by [section 24](../2021/60-sexual-violence-legislation-act-2021.md#LMS268299) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
 <a id="DLM394553"></a>
 
 ## Schedule 1 Enactments repealed
@@ -5158,6 +5284,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Sexual Violence Legislation Act 2021 (2021 No 60): [Part 1](../2021/60-sexual-violence-legislation-act-2021.md#LMS268300)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
