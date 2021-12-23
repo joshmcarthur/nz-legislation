@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Isolation and Quarantine) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/241/en/2021-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/241/en/2021-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 December 2021
+**Version as at:** 23 December 2021
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -112,8 +112,6 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
 - (a) on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government; and
 - (b) in the *Gazette*
 
-**very high risk country** has the meaning given by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) 2020.
-
 (2) In this order, a reference to a person’s **arrival in New Zealand** is a reference to the person’s most recent arrival in New Zealand from—
 
 - (a) a country outside New Zealand; or
@@ -131,7 +129,7 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
 - Clause 4(1) **period of self-isolation**: inserted, at 11.59 pm on 4 October 2020, by [clause 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 4(1) **relevant worker**: inserted, at 11.59 pm on 4 October 2020, by [clause 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 4(1) **taking saliva**: inserted, at 11.59 pm on 24 September 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/264-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-2.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 2) 2021 (LI 2021/264).
-- Clause 4(1) **very high risk country**: inserted, at 11.59 pm on 1 December 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/389-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-5.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 5) 2021 (SL 2021/389).
+- Clause 4(1) **very high risk country**: revoked, at 11.59 pm on 23 December 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/429-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2021 (SL 2021/429).
 - Clause 4(2): replaced, at 11.59 pm on 20 December 2020, by [clause 9(3)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437675) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 
 </details>
@@ -208,13 +206,11 @@ A relevant person must report for, and undergo, medical examination and testing 
 
 (1) A person’s **period of isolation or quarantine** is—
 
-- (a) the period ending at the same time of day as, but on the 7th day after, their start time if the chief executive is satisfied that the person meets the low-risk indicators, as determined—
+- (a) the period ending at the same time of day as, but on the 10th day after, their start time if the chief executive is satisfied that the person meets the low-risk indicators, as determined—
   - (i) as close as is reasonably practicable to the end of that period; and
   - (ii) based on the advice of a suitably qualified health practitioner; or
-- (aa) if the person has been in a very high risk country other than Papua New Guinea within the 14 days immediately before their start time, the period ending at the same time of day as, but on the 14th day after, their start time if the chief executive is satisfied that the person meets the low-risk indicators, as determined—
-  - (i) as close as is reasonably practicable to the end of that period; and
-  - (ii) based on the advice of a suitably qualified health practitioner; or
-- (b) any longer period than the applicable period under paragraph (a) or (aa) needed to satisfy the chief executive, based on the advice of a suitably qualified health practitioner, that the person meets the low-risk indicators, but no longer than the period ending at the same time of day as, but on the 20th day after, their start time.
+- (aa) *\[Revoked\]*
+- (b) any longer period  needed to satisfy the chief executive, based on the advice of a suitably qualified health practitioner, that the person meets the low-risk indicators, but no longer than the period ending at the same time of day as, but on the 20th day after, their start time.
 
 **Start time**
 
@@ -239,10 +235,10 @@ A relevant person must report for, and undergo, medical examination and testing 
 
 <details><summary>Amendment history</summary>
 
+- Clause 10(1)(a): amended, at 11.59 pm on 23 December 2021, by [clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/429-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2021 (SL 2021/429).
 - Clause 10(1)(a): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
-- Clause 10(1)(a): amended, at 11.59 pm on 13 November 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/365-covid-19-public-health-response-isolation-and-quarantine-and-maritime-border.md) of the COVID-19 Public Health Response (Isolation and Quarantine and Maritime Border) Amendment Order 2021 (SL 2021/365).
-- Clause 10(1)(aa): inserted, at 11.59 pm on 1 December 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/389-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-5.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 5) 2021 (SL 2021/389).
-- Clause 10(1)(b): amended, at 11.59 pm on 1 December 2021, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/389-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-5.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 5) 2021 (SL 2021/389).
+- Clause 10(1)(aa): revoked at 11.59 pm on 23 December 2021, by [clause 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/429-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2021 (SL 2021/429).
+- Clause 10(1)(b): amended, at 11.59 pm on 23 December 2021, by [clause 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/429-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2021 (SL 2021/429).
 - Clause 10(1)(b): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Clause 10(1)(b): amended, at 11.59 pm on 13 November 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/365-covid-19-public-health-response-isolation-and-quarantine-and-maritime-border.md) of the COVID-19 Public Health Response (Isolation and Quarantine and Maritime Border) Amendment Order 2021 (SL 2021/365).
 - Clause 10(2)(a): amended, at 11.59 pm on 4 October 2020, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
@@ -1050,14 +1046,11 @@ In this Part, unless the context otherwise requires,—
 
 #### 15GM Application of this subpart
 
-(1) This subpart applies to a person to whom [clause 10(1)(a)](#LMS401711) applies starting immediately after their period of isolation or quarantine under [Part 1](#LMS401726) ends on the 7th day referred to in clause 10(1)(a).
-
-(2) This subpart also applies, immediately on and after they leave an MIQF, to a person who is granted a special authorisation under [clause 14](#LMS401723) on condition that they report for, and undergo, medical examination and testing for COVID-19 on day 9.
+This subpart applies to a person on and after they leave an MIQF if they are granted a special authorisation under [clause 14](#LMS401723) on condition that they report for, and undergo, medical examination and testing for COVID-19 on day 9.
 
 <details><summary>Amendment history</summary>
 
-- Clause 15GM: inserted, at 11.59 pm on 13 November 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/365-covid-19-public-health-response-isolation-and-quarantine-and-maritime-border.md) of the COVID-19 Public Health Response (Isolation and Quarantine and Maritime Border) Amendment Order 2021 (SL 2021/365).
-- Clause 15GM(1): replaced, at 11.59 pm on 1 December 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/389-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-5.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 5) 2021 (SL 2021/389).
+- Clause 15GM: replaced, at 11.59 pm on 23 December 2021, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/429-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2021 (SL 2021/429).
 
 </details>
 
@@ -1584,6 +1577,66 @@ The amendments to [clauses 10](#LMS401711) and [15GG](#LMS585047) of this order 
 
 </details>
 
+<a id="LMS625517"></a>
+
+## Part 4 Provisions relating to COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 4: inserted at 11.59 pm on 23 December 2021, by [clause 11(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/429-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2021 (SL 2021/429).
+
+</details>
+
+<a id="LMS625514"></a>
+
+#### 11 Persons undergoing period of isolation or quarantine under clause 10(1)(a) on commencement of Amendment Order
+
+(1) This clause applies to every person (**a person with an existing duty**)—
+
+- (a) who immediately before 11.59 pm on 23 December 2021 has an existing duty to be isolated or quarantined in accordance with [Part 1](#LMS401726) of this order; and
+- (b) to whom, immediately before 11.59 pm on 23 December 2021, [clause 10(1)(a)](#LMS401711) of this order applies.
+
+(2) The requirements in [Parts 1](#LMS401726) and [1C](#LMS596648) of this order that applied to persons with an existing duty immediately before 11.59 pm on 23 December 2021 continue to apply to them.
+
+(3) In this Part, **Amendment Order** means the [COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/429-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11: inserted, at 11.59 pm on 23 December 2021, by [clause 11(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/429-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2021 (SL 2021/429).
+
+</details>
+
+<a id="LMS625515"></a>
+
+#### 11A Persons undergoing period of isolation or quarantine under clause 10(1)(aa) on commencement of Amendment Order
+
+(1) This clause applies to every person (**a person with an existing duty arriving from a very high risk country**)—
+
+- (a) who immediately before 11.59 pm on 23 December 2021 has an existing duty to be isolated or quarantined in accordance with [Part 1](#LMS401726) of this order; and
+- (b) to whom, immediately before 11.59 pm on 23 December 2021, clause 10(1)(aa) of this order applies.
+
+(2) The amendments to [Part 1](#LMS401726) of this order made by the Amendment Order apply to persons with an existing duty arriving from very high risk countries.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11A: inserted, at 11.59 pm on 23 December 2021, by [clause 11(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/429-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2021 (SL 2021/429).
+
+</details>
+
+<a id="LMS625516"></a>
+
+#### 12 Persons in self-isolation under Part 1C on commencement of Amendment Order
+
+(1) This clause applies to every person (**person in self-isolation**) who immediately before 11.59 pm on 23 December 2021 was undergoing a period of self-isolation under [Part 1C](#LMS596648) of this order.
+
+(2) The requirements of [Parts 1](#LMS401726) and [1C](#LMS596648) of this order that applied to persons in self-isolation immediately before 11.59 pm on 23 December 2021 continue to apply.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: inserted, at 11.59 pm on 23 December 2021, by [clause 11(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/429-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2021 (SL 2021/429).
+
+</details>
+
 <a id="LMS439246"></a>
 
 ## Schedule 2 Key safety standards
@@ -2007,6 +2060,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2021 (SL 2021/429): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/429-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) (as amended by the [COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/431-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) (SL 2021/431))
 
 [COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 5) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/389-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-5.md) (SL 2021/389)
 
