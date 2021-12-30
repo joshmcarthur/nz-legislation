@@ -10,9 +10,9 @@ gazetted: "2021-11-30"
 
 # COVID-19 Public Health Response (Protection Framework) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/2021-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/2021-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2021
+**Version as at:** 30 December 2021
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -3631,9 +3631,15 @@ In this schedule, a clause reference in a table is a reference to a clause in [P
 
 <a id="LMS602390"></a>
 
-## Schedule 7 Red (Northland, Auckland, and specified areas in North Island)
+## Schedule 7 Red (Northland)
 
 [cl 17](#LMS566705)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 heading: amended, at 11.59 pm on 30 December 2021, by [clause 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
+
+</details>
 
 <a id="LMS602380"></a>
 
@@ -3655,26 +3661,19 @@ LI 2021/263 [cls 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 2 Description of area
 
-The area includes—
-
-- (a) the area within the boundaries of the Northland region as shown on LG-01-2019-Con-1; and
-- (b) the area within the boundaries of the Auckland region as shown on LGC-Ak-R1; and
-- (c) the area within the boundaries of the Rotorua district as shown on SO 58044; and
-- (d) the area within the boundaries of the Kawerau district as shown on SO 57977; and
-- (e) the area within the boundaries of the Whakatāne district as shown on SO 61545; and
-- (f) the area within the boundaries of the Ōpōtiki district as shown on SO 334312; and
-- (g) the area within the boundaries of the Gisborne district as shown on LG-028-2016-W-1; and
-- (h) the area within the boundaries of the Wairoa district as shown on SO 10547; and
-- (i) the area within the boundaries of the Taupō district as shown on LG-021-2019-W-1; and
-- (j) the area within the boundaries of the Ruapehu district as shown on SO 36054; and
-- (k) the area within the boundaries of the Whanganui district as shown on SO 36047; and
-- (l) the area within the boundaries of the Rangitikei district as shown on LG-038-2013-W-1.
+The area includes the area within the boundaries of the Northland region as shown on LG-01-2019-Con-1.
 
 **Example**
 
 **Guidance note**
 
 *See* the Government COVID-19 website (https://covid19.govt.nz/) for a detailed boundary map, or *see* [Schedule 4](#LMS605288) for indicative maps of the boundaries of each region and each territorial authority district in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 2: replaced, at 11.59 pm on 30 December 2021, by [clause 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
+
+</details>
 
 <a id="LMS602382"></a>
 
