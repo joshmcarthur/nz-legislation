@@ -10,7 +10,9 @@ gazetted: "2019-11-21"
 
 # Telecommunications (Regulated Fibre Service Providers) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/275-telecommunications-regulated-fibre-service-providers-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/275-telecommunications-regulated-fibre-service-providers-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/275-telecommunications-regulated-fibre-service-providers-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/275/en/2019-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/275-telecommunications-regulated-fibre-service-providers-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/275-telecommunications-regulated-fibre-service-providers-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/275-telecommunications-regulated-fibre-service-providers-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/275/en/2021-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 December 2021
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 18th day of November 2019
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [section 226](../../../act/public/2001/103-telecommunications-act-2001.md#LMS132050) of the [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md#DLM124960)—
 
@@ -52,6 +60,22 @@ In these regulations, unless the context otherwise requires, **Act** means the [
 #### 4 Transitional, savings, and related provisions
 
 The transitional, savings, and related provisions (if any) set out in [Schedule 1](#LMS185126) have effect according to their terms.
+
+<a id="LMS629058"></a>
+
+#### 4A Overview
+
+(1) These regulations prescribe persons who provide fibre fixed line access services as being subject to information disclosure regulation and price-quality regulation under the Act.
+
+(2) *See also* the [Telecommunications (Regulated Fibre Services) Regulations 2021](../2021/259-telecommunications-regulated-fibre-services-regulations-2021.md#LMS539648), which declare certain fibre fixed line access services to be anchor services or direct fibre access services, with the result that a regulated fibre service provider who is subject to price-quality regulation must provide those services under the Act (*see* [sections 198](../../../act/public/2001/103-telecommunications-act-2001.md#LMS132005) and [199](../../../act/public/2001/103-telecommunications-act-2001.md#LMS132006)).
+
+(3) This regulation is only a guide to the general scheme and effect of these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4A: inserted, on 31 December 2021, by [regulation 18](../2021/259-telecommunications-regulated-fibre-services-regulations-2021.md#LMS539699) of the Telecommunications (Regulated Fibre Services) Regulations 2021 (LI 2021/259).
+
+</details>
 
 <a id="LMS185120"></a>
 
@@ -91,22 +115,26 @@ There are no transitional, savings, or related provisions relating to these regu
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS185131"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations prescribe persons who provide fibre fixed line access services as being subject to information disclosure regulation and price-quality regulation under the [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md#DLM124960) (the **Act**). As a result of being prescribed in these regulations, the persons become regulated fibre service providers under the Act.
-
-These regulations (including *[regulation 5](#LMS185120)*, which identifies the providers who are subject to information disclosure regulation) come into force on 20 December 2019, except for *[regulation 6](#LMS185122)* (which identifies the provider that is subject to price-quality regulation). *Regulation 6* comes into force on 31 December 2021.
-
-As a result of being named in *[regulation 5](#LMS185120)*, providers Chorus Limited (**Chorus**), Enable Networks Limited, Northpower Fibre Limited, Northpower LFC2 Limited, and UltraFast Fibre Limited are subject to information disclosure regulation on and from 20 December 2019 in relation to all of the fibre fixed line access services they provide. [Subpart 4](../../../act/public/2001/103-telecommunications-act-2001.md#LMS131997) of Part 6 of the Act relates to information disclosure regulation. Under that subpart, the named providers are required to publicly disclose information in accordance with requirements determined by the Commerce Commission (*see* [section 187](../../../act/public/2001/103-telecommunications-act-2001.md#LMS131991) of the Act). The information is required to be publicly disclosed to enable scrutiny of the providers’ performance and profitability.
-
-As a result of being named in *[regulation 6](#LMS185122)*, Chorus is also subject to price-quality regulation on and from 31 December 2021 in relation to all of the fibre fixed line access services that Chorus provides. However, Chorus will not be subject to price-quality regulation in geographical areas where another regulated fibre service provider has installed a fibre network as part of the UFB initiative. [Subpart 5](../../../act/public/2001/103-telecommunications-act-2001.md#LMS132020) of Part 6 of the Act relates to price-quality regulation. Under that subpart, Chorus is required to apply the price-quality paths determined by the Commerce Commission. If anchor services, direct fibre access services, or unbundled fibre services are declared under the Act, Chorus will also be required to provide those services (*see* [sections 198](../../../act/public/2001/103-telecommunications-act-2001.md#LMS132005), [199](../../../act/public/2001/103-telecommunications-act-2001.md#LMS132006), and [200](../../../act/public/2001/103-telecommunications-act-2001.md#LMS132007) of the Act).
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 21 November 2019.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Telecommunications (Regulated Fibre Service Providers) Regulations 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Telecommunications (Regulated Fibre Services) Regulations 2021 (LI 2021/259): [regulation 18](../2021/259-telecommunications-regulated-fibre-services-regulations-2021.md#LMS539699)
