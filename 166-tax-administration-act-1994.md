@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2021-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2021-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 November 2021
+**Version as at:** 31 December 2021
 
 **Assent:** 20 December 1994
 
@@ -1189,8 +1189,6 @@ under the tax law
 - Section 3(1) **GST ratio**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **hearing authority**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(24)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **holder**: repealed, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(i)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 3(1) **information demand**: inserted, on 18 March 2019, by [section 5(28)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 3(1) **information requisition**: repealed, on 18 March 2019, by [section 5(29)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **implementation date**: repealed, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(i)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **income other than reportable income**: inserted, on 1 April 2019, by [section 5(25)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **income statement**: repealed, on 1 April 2019, by [section 5(26)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -1203,7 +1201,9 @@ under the tax law
 - Section 3(1) **inflation-indexed instrument**: inserted, on 30 June 2014, by [section 151(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) **inform**: inserted, on 2 June 2016, by [section 76(6)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **information**: inserted, on 1 July 2017, by [section 9(5)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) **information demand**: inserted, on 18 March 2019, by [section 5(28)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **information holder**: inserted, on 21 June 2005, by [section 120(3)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 3(1) **information requisition**: repealed, on 18 March 2019, by [section 5(29)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **initial late payment penalty**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(28)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **initial late payment penalty**: amended, on 19 December 2007, by [section 188(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 3(1) **Inland Revenue officer**: repealed, on 18 March 2019, by [section 5(30)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -8804,7 +8804,7 @@ A person that uses the AIM method as described in [section RC 5(5B)](../2007/97-
 - (a) chooses to pay under the close company option; and
 - (b) is linked to a tax agent to whom [section 37(4)](#DLM351161) and [section RA 13(2)(a)(i) and (4)](../2007/97-income-tax-act-2007.md#DLM1519757) of the Income Tax Act 2007 apply.
 
-(3C) Despite subsection (3), during the period of co-existence of 2 Inland Revenue software platforms, the employer may provide the return by the due date for the month that is specified in [schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249), part A, column H of the Income Tax Act 2007. The employer is liable to pay the amount calculated by the same date. This subsection expires and is repealed on 31 December 2021.
+(3C) *\[Repealed\]*
 
 (4) For an employer who chooses to pay under the small business option, the return must be provided no later than 31 May after the end of the relevant tax year. The employer is liable to pay the amount calculated by 31 May.
 
@@ -8820,7 +8820,7 @@ section 46C(3C) expires and is repealed on 31 December 2021.
 
 - Section 46C: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 46C(3B): inserted, on 29 March 2018 (with effect on 1 April 2016), by [section 314](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12375) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 46C(3C): inserted, on 29 March 2018 (with effect on 1 April 2016), by [section 314](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12375) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 46C(3C): repealed, on 31 December 2021, by section 46C(3C).
 
 </details>
 
@@ -26268,81 +26268,19 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 
 #### 227B Regulations providing for transitional exemptions and other matters
 
-(1) This section provides a regulation-making power for matters relating to the administration of this Act that—
-
-- (a) arise during the period of co-existence of 2 Inland Revenue software platforms; and
-- (b) affect the application of this Act in relation to 1 or more taxpayers; and
-- (c) make it necessary in order to achieve an orderly transition to the new software platform for amendments to be made to this Act consistent with the purposes of the Inland Revenue Acts.
-
-(2) The Governor-General may, by Order in Council on the recommendation of the Minister of Revenue, make regulations—
-
-- (a) providing transitional and savings provisions—
-  - (i) concerning the coming into force of provisions affecting the administration of this Act:
-  - (ii) that may be in addition to, or in place of, other provisions of this Act:
-- (b) prescribing how provisions of this Act must be applied or modified for the purpose set out in subsection (1):
-- (c) providing that, subject to conditions as may be set out in the regulations, during a specified transitional period,—
-  - (i) specified provisions of this Act, including definitions, do not apply, or apply with modifications or additions, or both:
-  - (ii) specified terms have the meaning given to them by the regulations:
-  - (iii) specified provisions repealed or amended in this Act are to continue to apply:
-- (d) specifying categories of persons who may be exempted from some or all of an obligation under this Act:
-- (e) providing for any other matters that may be required to achieve the purpose set out in subsection (1).
-
-(3) Regulations made under this section may not—
-
-- (a) cause a taxpayer’s liability to be more than the liability they would have under this Act if no regulations were made under this section:
-- (b) alter or affect the application of—
-  - (i) the care and management provisions in [sections 6](#DLM350134) and [6A](#DLM350137):
-  - (ii) the information provisions in [sections 16 to 17L](#DLM350182):
-  - (iii) the secrecy provisions in [Part 4](#DLM352408):
-  - (iv) a shortfall penalty under [sections 141 to 141K](#DLM356406):
-  - (v) a criminal penalty under [sections 143 to 148](#DLM356684):
-- (c) directly or indirectly remove or diminish the rights of a taxpayer under—
-  - (i) the disputes provisions in [Part 4A](#DLM353135):
-  - (ii) the provisions for determinations under [Part 5](#DLM353322):
-  - (iii) binding rulings under [Part 5A](#DLM353678):
-  - (iv) the objection and challenge provisions in [Parts 8](#DLM355624) and [8A](#DLM355922):
-  - (v) the provisions relating to remission, relief, and refunds in [Part 11](#DLM358317):
-- (d) have retrospective application.
-
-(4) Regulations made under this section must include a date on which the regulations are revoked, and that date must be no later than 3 years after the date on which they are made.
-
-(5) The Minister may recommend the making of regulations under this section only if satisfied that—
-
-- (a) the regulations—
-  - (i) are necessary to achieve the purpose set out in subsection (1); and
-  - (ii) are consistent with the purposes of the Inland Revenue Acts; and
-  - (iii) are the only legislative option that is practicable in the circumstances; and
-- (b) a consultative process has been undertaken that—
-  - (i) includes the distribution of draft regulations and an explanation of the way in which the regulations would meet the requirements of paragraph (a) to persons or organisations that represent taxpayers that it is reasonable to consult with for the purposes of this section; and
-  - (ii) provides a period of consultation of at least 4 weeks.
-
-(5B) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-(6) This section and any unexpired regulations made under this section expire and are repealed on 31 December 2021.
-
 2021-12-31
 
 [Tax Administration Act 1994](#DLM348342)
 
 This section and any unexpired regulations made under this section expire and are repealed on 31 December 2021.
 
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Section 227B: inserted, on 21 February 2017, by [section 129](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034434) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section 227B(3)(b)(ii): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 227B(5B): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 227B: repealed, on 31 December 2021, by section 227B(6).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS38232"></a>
 
@@ -29763,5 +29701,7 @@ Tax Administration Amendment Act (No 2) 1995 (1995 No 72)
 Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): [section 6(1)(b)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366838)
 
 Tax Administration Amendment Act 1995 (1995 No 24)
+
+Tax Administration Act 1994 (1994 No 166): [sections 46C(3C)](#DLM1264505), [227B(6)](#DLM7127274)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
