@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Charities Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 January 2022
 
 **Assent:** 20 April 2005
 
@@ -1244,10 +1244,10 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 
 (1) In [section 42C](#DLM6439439),—
 
-- (a) a charitable entity is **large** in respect of an accounting period if, in each of the 2 preceding accounting periods of the entity, the total operating expenditure of the entity and all entities it controls (if any) is $1 million or more:
+- (a) a charitable entity is **large** in respect of an accounting period if, in each of the 2 preceding accounting periods of the entity, the total operating expenditure of the entity and all entities it controls (if any) is $1.1 million or more:
 - (b) a charitable entity is of **medium size** in respect of an accounting period if—
   - (i) it is not large under paragraph (a); and
-  - (ii) in each of the 2 preceding accounting periods of the entity, the total operating expenditure of the entity and all entities it controls (if any) is $500,000 or more:
+  - (ii) in each of the 2 preceding accounting periods of the entity, the total operating expenditure of the entity and all entities it controls (if any) is $550,000 or more:
 - (c) **qualified auditor** has the same meaning as in [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013.
 
 (2) A financial reporting standard (within the meaning of the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802)), or a part of such a standard, that is expressed as applying for the purposes of subsection (1)(a) or (b) must be applied in determining whether that provision applies (for example, the standard may define operating expenditure or control).
@@ -1255,6 +1255,8 @@ If a collector who acts on behalf of a charitable entity is requesting funds, ca
 <details><summary>Amendment history</summary>
 
 - Section 42D: inserted, on 1 April 2015, by [section 5](../2014/63-charities-amendment-act-2014.md#DLM6187710) of the Charities Amendment Act 2014 (2014 No 63).
+- Section 42D(1)(a): amended, on 1 January 2022, by [regulation 7(1)](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549138) of the Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307).
+- Section 42D(1)(b)(ii): amended, on 1 January 2022, by [regulation 7(2)](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549138) of the Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307).
 
 </details>
 
@@ -2770,6 +2772,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
+
+Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307): [regulation 7](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549138)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
