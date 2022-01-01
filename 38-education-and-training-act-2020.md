@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2021-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2021
+**Version as at:** 1 January 2022
 
 **Assent:** 31 July 2020
 
@@ -16963,18 +16963,17 @@ Employment in the service of NZQA is Government service within the meaning of th
 
 #### 69 Transitional provision relating to export education levy
 
-(1) Despite anything in this Act or any other enactment, with respect to the period beginning on 1 January 2020 and ending with the close of 31 December 2021, an export education levy—
-
-- (a) is not payable; and
-- (b) may not be imposed.
-
-(2) If an export education levy is paid in respect of all or part of the period specified in subclause (1), it must be refunded.
-
-(3) This clause is repealed on 1 January 2022.
-
 2022-01-01
 
 [Education and Training Act 2020](#LMS170674)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 69: repealed, on 1 January 2022, by [clause 69(3)](#LMS357086).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS259719"></a>
 
@@ -26168,4 +26167,4 @@ Education (Name Change for NZIST) Order 2020 (LI 2020/260): [clause 4(1)](https:
 
 Public Service Act 2020 (2020 No 40): [section 135](40-public-service-act-2020.md#LMS176959)
 
-Education and Training Act 2020 (2020 No 38): [section 667(3)-(9)](#LMS272352)
+Education and Training Act 2020 (2020 No 38): [section 667(3)-(9)](#LMS272352), Schedule 1 [clause 69(3)](#LMS357086)
