@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 January 2022
 
 **Assent:** 28 September 1993
 
@@ -4763,8 +4763,8 @@ Every company or overseas company to which this section applies (**A**) must ens
 
 (3) In this section, the New Zealand business or the group's New Zealand business is **large** in respect of an accounting period if at least 1 of the following paragraphs applies (calculated as if that business were an entity):
 
-- (a) as at the balance date of each of the 2 preceding accounting periods, the total assets of the business exceed $20 million:
-- (b) in each of the 2 preceding accounting periods, the total revenue of the business exceeds $10 million.
+- (a) as at the balance date of each of the 2 preceding accounting periods, the total assets of the business exceed $22 million:
+- (b) in each of the 2 preceding accounting periods, the total revenue of the business exceeds $11 million.
 
 (4) A financial reporting standard (or a part of a standard) issued by the External Reporting Board that is expressed as applying for the purposes of subsection (3) must be applied in determining whether that provision applies.
 
@@ -4775,6 +4775,8 @@ Every company or overseas company to which this section applies (**A**) must ens
 <details><summary>Amendment history</summary>
 
 - Section 204: replaced, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 204(3)(a): amended, on 1 January 2022, by [regulation 9(1)](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549141) of the Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307).
+- Section 204(3)(b): amended, on 1 January 2022, by [regulation 9(2)](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549141) of the Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307).
 
 </details>
 
@@ -19550,6 +19552,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307): [regulation 9](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549141)
 
 Companies (Maximum Priority Amount) Order 2021 (LI 2021/256): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/256-companies-maximum-priority-amount-order-2021.md)
 
