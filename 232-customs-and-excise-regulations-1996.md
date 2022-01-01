@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2021-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2021
+**Version as at:** 1 January 2022
 
 Michael Hardie Boys, Governor General
 
@@ -22,9 +22,9 @@ At Wellington this 19th day of August 1996
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the New Zealand Customs Service.
 
@@ -1246,7 +1246,7 @@ In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,�
   - (ix) any other costs incurred after the completion of all processes performed by, or on behalf of, the principal manufacturer:
   - (x) the cost of processing goods in a place that is not in the territory of a party
 
-**Annex G** means Annex G of the ANZCERTA as set out in the document entitled *Annex G of the ANZCERTA (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017)
+**Annex G** means Annex G of the ANZCERTA as set out in the document entitled *Product Specific Rules for Australian goods—Annex G (2022)*, as certified on 9 November 2021 by the chief executive under [clause 4](../../../act/public/2019/58-legislation-act-2019.md#DLM7298546) of Schedule 2 of the Legislation Act 2019 and published by the chief executive on the Customs’ Internet site (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2022)
 
 **ANZCERTA** means the Australia New Zealand Closer Economic Relations Trade Agreement done at Canberra on 28 March 1983
 
@@ -1342,8 +1342,7 @@ In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,�
 - Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(xix): substituted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
 - Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(xx): substituted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
 - Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(xxi): added, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
-- Regulation 32 **Annex G**: replaced, on 1 January 2017, by [regulation 4](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031653) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
-- Regulation 32 **Annex G**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 32 **Annex G**: replaced, on 1 January 2022, by [regulation 4](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611062) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
 - Regulation 32 **ANZCERTA**: inserted, on 13 December 2007, by [regulation 4(4)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034937) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 - Regulation 32 **Customs Valuation Agreement**: revoked, on 13 December 2007, by [regulation 4(3)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034937) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 - Regulation 32 **goods wholly obtained or produced**: amended, on 30 April 2012, by [regulation 4(1)](../2012/77-customs-and-excise-rules-of-origin-for-australian-goodsanzcerta-article-3.md#DLM3921716) of the Customs and Excise (Rules of Origin for Australian Goods—ANZCERTA Article 3) Amendment Regulations 2012 (SR 2012/77).
@@ -1770,7 +1769,7 @@ provided that with respect to specific goods, the chief executive may determine 
 (1) Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) to be the produce or manufacture of Malaysia if the goods meet all applicable requirements set out in the following provisions of the Malaysia–New Zealand Free Trade Agreement done at Kuala Lumpur on 26 October 2009:
 
 - (a) Chapter 3; and
-- (b) the document entitled *Annex 2 Malaysia–New Zealand Product Specific Rules (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017); and
+- (b) the document entitled *Malaysia–New Zealand Product Specific Rules—Annex 2 (2022)*, as certified on 9 November 2021 by the chief executive under [clause 4](../../../act/public/2019/58-legislation-act-2019.md#DLM7298546) of Schedule 2 of the Legislation Act 2019 and published by the chief executive on the Customs’ Internet site (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2022); and
 - (c) *\[Revoked\]*
 - (d) *\[Revoked\]*
 - (e) Annex 3 (as amended with effect on and from 1 October 2020, done by an exchange of letters constituting an agreement between the Government of New Zealand and the Government of Malaysia to amend the Malaysia–New Zealand Free Trade Agreement).
@@ -1782,8 +1781,7 @@ provided that with respect to specific goods, the chief executive may determine 
 <details><summary>Amendment history</summary>
 
 - Regulation 41: substituted, on 1 August 2010, by [regulation 4](../2010/192-customs-and-excise-rules-of-origin-for-malaysia-free-trade-agreement-goods.md#DLM3055314) of the Customs and Excise (Rules of Origin for Malaysia Free Trade Agreement Goods) Amendment Regulations 2010 (SR 2010/192).
-- Regulation 41(1)(b): replaced, on 1 January 2017, by [regulation 6(1)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031658) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
-- Regulation 41(1)(b): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 41(1)(b): replaced, on 1 January 2022, by [regulation 5](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611064) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
 - Regulation 41(1)(c): revoked, on 1 January 2017, by [regulation 6(1)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031658) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 - Regulation 41(1)(d): revoked, on 1 January 2017, by [regulation 6(1)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031658) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 - Regulation 41(1)(e): replaced, on 1 October 2020, by [regulation 4](../2020/201-customs-and-excise-rules-of-origin-for-malaysia-free-trade-agreement-goods.md#LMS389018) of the Customs and Excise (Rules of Origin for Malaysia Free Trade Agreement Goods) Amendment Regulations 2020 (LI 2020/201).
@@ -2234,13 +2232,17 @@ as if the reference in [regulation 45(1)(b)](#DLM220776) to 50% were a reference
 
 #### 51A Originating goods
 
-(1) For the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), particular goods are treated as the produce or manufacture of Singapore if the goods satisfy all applicable requirements set out in Chapter 3 and Annex 3.1 of the Singapore CEP Agreement.
+(1) For the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767), particular goods are treated as the produce or manufacture of Singapore if the goods satisfy all applicable requirements set out in the following provisions of the Singapore CEP Agreement:
+
+- (a) Chapter 3; and
+- (b) the document entitled *ANZSCEP Product Specific Rules of Origin—Annex 3.1 (2022)*, as certified on 9 November 2021 by the chief executive under [clause 4](../../../act/public/2019/58-legislation-act-2019.md#DLM7298546) of Schedule 2 of the Legislation Act 2019 and published by the chief executive on the Customs’ Internet site (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2022).
 
 (2) In this regulation, **Singapore CEP Agreement** means the Agreement between Singapore and New Zealand on a Closer Economic Partnership done at Singapore on 14 November 2000 as amended by the Protocol to Amend the Agreement between Singapore and New Zealand on a Closer Economic Partnership done at Singapore on 17 May 2019.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 51A: replaced, on 1 January 2020, by [regulation 4](../2019/311-customs-and-excise-amendment-regulations-no-3-2019.md#LMS281026) of the Customs and Excise Amendment Regulations (No 3) 2019 (LI 2019/311).
+- Regulation 51A(1): replaced, on 1 January 2022, by [regulation 6](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611066) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
 
 </details>
 
@@ -2395,7 +2397,7 @@ In [regulations 51G to 51M](#DLM221149), unless the context otherwise requires,�
 
 - (a) are goods wholly obtained in New Zealand or Thailand; or
 - (b) are goods that—
-  - (i) satisfy the requirements of the document entitled *Annex 2 Thailand–New Zealand Goods containing non-originating materials (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017), as a result of processes performed entirely in New Zealand or Thailand, or both; and
+  - (i) satisfy the requirements of the document entitled *Thailand–New Zealand Goods containing non-originating materials—Annex 2 (2022)*, as certified on 9 November 2021 by the chief executive under [clause 4](../../../act/public/2019/58-legislation-act-2019.md#DLM7298546) of Schedule 2 of the Legislation Act 2019 and published by the chief executive on the Customs’ Internet site (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2022); and
   - (ii) did not enter the commerce of another country after export from Thailand and before import into New Zealand, unless the chief executive otherwise permits subject to conditions approved by the chief executive either generally or in a particular case.
 
 (2) Originating materials of New Zealand, used in the production of particular goods in Thailand, are deemed to originate in Thailand.
@@ -2410,8 +2412,7 @@ In [regulations 51G to 51M](#DLM221149), unless the context otherwise requires,�
 <details><summary>Amendment history</summary>
 
 - Regulation 51G: inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
-- Regulation 51G(1)(b)(i): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
-- Regulation 51G(1)(b)(i): amended, on 1 January 2017, by [regulation 7(1)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031660) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
+- Regulation 51G(1)(b)(i): replaced, on 1 January 2022, by [regulation 7](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611068) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
 - Regulation 51G(1)(b)(ii): substituted, on 18 January 2007, by [regulation 4](../2006/398-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2006.md#DLM424661) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2006 (SR 2006/398).
 - Regulation 51G(3): amended, on 1 January 2017, by [regulation 7(2)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031660) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 - Regulation 51G(3)(a): amended, on 1 January 2017, by [regulation 7(2)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031660) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
@@ -2678,7 +2679,7 @@ In [regulations 51N to 51Y](#DLM221168), unless the context otherwise requires,�
 - (a) are wholly obtained in the territory of a party; or
 - (b) are produced solely in the territory of 1 or more parties exclusively from materials that originate, or are by these regulations deemed to originate, from 1 or more of the parties; or
 - (c) are produced in the territory of 1 or more parties using non-originating materials if—
-  - (i) the non-originating materials satisfy the requirements of the document entitled *Annex II Specific rules of origin for Trans-Pacific Strategic Economic Partnership Agreement goods (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017) or any other requirement of these regulations; and
+  - (i) the non-originating materials satisfy the requirements of the document entitled *Specific rules of origin for Trans-Pacific Strategic Economic Partnership Agreement goods—Annex II (2022)*, as certified on 9 November 2021 by the chief executive under [clause 4](../../../act/public/2019/58-legislation-act-2019.md#DLM7298546) of Schedule 2 of the Legislation Act 2019 and published by the chief executive on Customs’ Internet site (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2022); and
   - (ii) the goods meet all other applicable provisions of these regulations.
 
 (2) Materials that originate from the territory of any of the parties and are used in the production of particular goods in the territory of any other party are deemed to originate in the territory of the other party.
@@ -2693,8 +2694,7 @@ In [regulations 51N to 51Y](#DLM221168), unless the context otherwise requires,�
 <details><summary>Amendment history</summary>
 
 - Regulation 51O: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
-- Regulation 51O(1)(c)(i): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
-- Regulation 51O(1)(c)(i): amended, on 1 January 2017, by [regulation 10(1)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031664) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
+- Regulation 51O(1)(c)(i): replaced, on 1 January 2022, by [regulation 8](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611070) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
 - Regulation 51O(3): amended, on 1 January 2017, by [regulation 10(2)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031664) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 - Regulation 51O(3)(a): amended, on 1 January 2017, by [regulation 10(2)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031664) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 - Regulation 51O(3)(a): amended, on 22 October 2009, by [regulation 9](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337522) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
@@ -2965,18 +2965,13 @@ Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988
 - (a) the goods—
   - (i) are goods wholly obtained or produced in New Zealand or China; or
   - (ii) are goods produced entirely in New Zealand or in China or in both countries exclusively from materials whose origin conforms with the provisions of [regulations 51ZB to 51ZL](#DLM1657832); or
-  - (iii) are goods produced entirely in New Zealand or in China or in both countries, using—
-    - (A) non-originating materials that conform to a change in tariff classification; or
-    - (B) a regional value content; or
-    - (C) a process requirement; or
-    - (D) a requirement specified in the document entitled *Annex 5 Product Specific Rules of Origin for Chinese Goods (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017); and
+  - (iii) are goods produced entirely in New Zealand or in China or in both countries using non-originating materials, provided that the goods satisfy the requirements of the document entitled *Product Specific Rules of Origin for Chinese goods—Annex 5 (2022)*, as certified on 9 November 2021 by the chief executive under [clause 4](../../../act/public/2019/58-legislation-act-2019.md#DLM7298546) of Schedule 2 of the Legislation Act 2019 and published by the chief executive on the Customs’ Internet site (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2022); and
 - (b) the goods meet the other applicable provisions of [regulations 51Z to 51ZL](#DLM1657810).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZA: inserted, on 1 October 2008, by [regulation 4](../2008/224-customs-and-excise-rules-of-origin-for-chinese-goods-amendment-regulations-2008.md#DLM1459807) of the Customs and Excise (Rules of Origin for Chinese Goods) Amendment Regulations 2008 (SR 2008/224).
-- Regulation 51ZA(a)(iii)(D): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
-- Regulation 51ZA(a)(iii)(D): amended, on 1 January 2017, by [regulation 14](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031669) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
+- Regulation 51ZA(a)(iii): replaced, on 1 January 2022, by [regulation 9](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611072) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
 
 </details>
 
@@ -3008,7 +3003,7 @@ For the purposes of [regulation 51ZA](#DLM1657831), the following goods must be 
 
 #### 51ZC Regional value content
 
-(1) Where the document referred to in [regulation 51ZA(a)(iii)(D)](#DLM1657831) refers to a regional value content the value of that content is calculated as follows:
+(1) Where the document referred to in [regulation 51ZA(a)(iii)](#DLM1657831) refers to a regional value content the value of that content is calculated as follows:
 
 ![formula](232-customs-and-excise-regulations-1996/customsr51zc.jpg)
 
@@ -3028,6 +3023,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZC: inserted, on 1 October 2008, by [regulation 4](../2008/224-customs-and-excise-rules-of-origin-for-chinese-goods-amendment-regulations-2008.md#DLM1459807) of the Customs and Excise (Rules of Origin for Chinese Goods) Amendment Regulations 2008 (SR 2008/224).
+- Regulation 51ZC(1): amended, on 1 January 2022, by [regulation 10](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611073) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
 - Regulation 51ZC(1): amended, on 1 January 2017, by [regulation 15](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031670) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 
 </details>
@@ -3105,13 +3101,14 @@ Containers and packing materials used for the transportation of goods must not b
 
 #### 51ZH Packaging materials and containers for retail sale
 
-(1) If goods are subject to a change in tariff classification (as set out in the document referred to in [regulation 51ZA(a)(iii)(D)](#DLM1657831)) and the packaging materials and containers in which the goods are packaged for retail sale are classified with the goods, the packaging materials and containers must not be taken into account when determining the origin of the goods.
+(1) If goods are subject to a change in tariff classification (as set out in the document referred to in [regulation 51ZA(a)(iii)](#DLM1657831)) and the packaging materials and containers in which the goods are packaged for retail sale are classified with the goods, the packaging materials and containers must not be taken into account when determining the origin of the goods.
 
 (2) Despite subclause (1), if the goods are subject to a regional value content requirement then the value of the packaging materials and containers used for retail sale must be taken into account as either originating materials or non-originating materials, as the case may be, when determining the origin of the goods.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZH: inserted, on 1 October 2008, by [regulation 4](../2008/224-customs-and-excise-rules-of-origin-for-chinese-goods-amendment-regulations-2008.md#DLM1459807) of the Customs and Excise (Rules of Origin for Chinese Goods) Amendment Regulations 2008 (SR 2008/224).
+- Regulation 51ZH(1): amended, on 1 January 2022, by [regulation 11](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611074) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
 - Regulation 51ZH(1): amended, on 1 January 2017, by [regulation 16](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031671) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 
 </details>
@@ -3120,7 +3117,7 @@ Containers and packing materials used for the transportation of goods must not b
 
 #### 51ZI Accessories, spare parts, and tools
 
-(1) If goods are subject to a change in tariff classification (as set out in the document referred to in [regulation 51ZA(a)(iii)(D)](#DLM1657831)) any accessories, spare parts, tools, or instructional and information materials presented with the goods on importation must not be taken into account when determining the origin of the goods if those accessories, spare parts, tools, or instructional and information materials are classified with, and not invoiced separately from, the goods.
+(1) If goods are subject to a change in tariff classification (as set out in the document referred to in [regulation 51ZA(a)(iii)](#DLM1657831)) any accessories, spare parts, tools, or instructional and information materials presented with the goods on importation must not be taken into account when determining the origin of the goods if those accessories, spare parts, tools, or instructional and information materials are classified with, and not invoiced separately from, the goods.
 
 (2) Despite subclause (1), if the goods are subject to a regional value content requirement, then the value of any accessories, spare parts, tools, or instructional and information materials must be taken into account as originating materials, or non-originating materials, as the case may be, in calculating the regional value content of the goods.
 
@@ -3129,6 +3126,7 @@ Containers and packing materials used for the transportation of goods must not b
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZI: inserted, on 1 October 2008, by [regulation 4](../2008/224-customs-and-excise-rules-of-origin-for-chinese-goods-amendment-regulations-2008.md#DLM1459807) of the Customs and Excise (Rules of Origin for Chinese Goods) Amendment Regulations 2008 (SR 2008/224).
+- Regulation 51ZI(1): amended, on 1 January 2022, by [regulation 12](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611075) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
 - Regulation 51ZI(1): amended, on 1 January 2017, by [regulation 17](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031672) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 - Regulation 51ZI(1): amended, on 1 January 2010, by [regulation 8(1)](../2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md#DLM2552311) of the Customs and Excise (Rules of Origin for AANZFTA Goods) Amendment Regulations 2009 (SR 2009/349).
 - Regulation 51ZI(3): amended, on 1 January 2010, by [regulation 8(2)](../2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md#DLM2552311) of the Customs and Excise (Rules of Origin for AANZFTA Goods) Amendment Regulations 2009 (SR 2009/349).
@@ -3188,7 +3186,7 @@ Containers and packing materials used for the transportation of goods must not b
 
 #### 51ZL De minimis
 
-Where goods do not meet the tariff classification change requirements specified in the document referred to in [regulation 51ZA(a)(iii)(D)](#DLM1657831), they must still be treated as originating goods if—
+Where goods do not meet the tariff classification change requirements specified in the document referred to in [regulation 51ZA(a)(iii)](#DLM1657831), they must still be treated as originating goods if—
 
 - (a) the value of all non-originating materials (including materials of undetermined origin) that do not meet the tariff classification change requirements does not exceed 10% of the FOB value of the given goods; and
 - (b) the goods meet all other requirements under [regulations 51ZA to 51ZL](#DLM1657831).
@@ -3196,6 +3194,7 @@ Where goods do not meet the tariff classification change requirements specified 
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZL: inserted, on 1 October 2008, by [regulation 4](../2008/224-customs-and-excise-rules-of-origin-for-chinese-goods-amendment-regulations-2008.md#DLM1459807) of the Customs and Excise (Rules of Origin for Chinese Goods) Amendment Regulations 2008 (SR 2008/224).
+- Regulation 51ZL: amended, on 1 January 2022, by [regulation 13](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611076) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
 - Regulation 51ZL: amended, on 1 January 2017, by [regulation 18](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031673) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 - Regulation 51ZL(a): amended, on 1 January 2010, by [regulation 10](../2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md#DLM2552313) of the Customs and Excise (Rules of Origin for AANZFTA Goods) Amendment Regulations 2009 (SR 2009/349).
 
@@ -3273,7 +3272,7 @@ In this regulation and in [regulations 51ZN to 51ZX](#DLM2683067), unless the co
 
 **producer** means a person who grows, mines, raises, harvests, fishes, traps, hunts, farms, captures, gathers, collects, breeds, extracts, manufactures, processes, or assembles goods
 
-**product specific rule** means a rule in the document entitled *Product Specific Rules of Origin for AANZFTA goods (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017), that specifies that goods used to produce goods have undergone a change in tariff classification or a specific manufacturing or processing operation, or that requires that goods satisfy a regional value content criterion, or that requires any combination of these requirements to be fulfilled
+**product specific rule** means a rule in the document entitled *Product Specific Rules of Origin for AANZFTA goods (2022)*, as certified on 9 November 2021 by the chief executive under [clause 4](../../../act/public/2019/58-legislation-act-2019.md#DLM7298602) of Schedule 2 of the Legislation Act 2019 and published by the chief executive on the Customs’ Internet site (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2022), that specifies that goods used to produce goods have undergone a change in tariff classification or a specific manufacturing or processing operation, or that requires that goods satisfy a regional value content criterion, or that requires any combination of these requirements to be fulfilled
 
 **production** means methods of obtaining goods, including, but not limited to, growing, mining, harvesting, farming, raising, breeding, extracting, gathering, collecting, capturing, fishing, trapping, hunting, manufacturing, producing, processing, or assembling goods.
 
@@ -3284,8 +3283,7 @@ In this regulation and in [regulations 51ZN to 51ZX](#DLM2683067), unless the co
 - Regulation 51ZM **CIF** or **CIF value**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 51ZM **FOB** or **FOB value**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 51ZM **HS Code**: repealed, on 1 January 2011, by [regulation 5](../2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md#DLM3369644) of the Customs and Excise (Rules of Origin for New Zealand–Hong Kong, China Closer Economic Partnership Agreement Goods) Amendment Regulations 2010 (SR 2010/430).
-- Regulation 51ZM **product specific rule**: replaced, on 1 January 2017, by [regulation 19](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031675) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
-- Regulation 51ZM **product specific rule**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 51ZM **product specific rule**: replaced, on 1 January 2022, by [regulation 14](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611081) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
 
 </details>
 
@@ -3530,7 +3528,7 @@ In this regulation and [regulation 51ZZ](#DLM3516513), unless the context otherw
 (1) Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) to be the produce or manufacture of Hong Kong, China if the goods meet all applicable requirements set out in the following provisions of the CEP Agreement:
 
 - (a) Chapter 4; and
-- (b) the document entitled *Annex 1 Product Specific Rules of Origin for Hong-Kong–China Goods (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017).
+- (b) the document entitled *Product Specific Rules of Origin for Hong-Kong-China Goods—Annex 1 (2022)*, as certified on 9 November 2021 by the chief executive under [clause 4](../../../act/public/2019/58-legislation-act-2019.md#DLM7298602) of Schedule 2 of the Legislation Act 2019 and published by the chief executive on the Customs’ Internet site (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2022).
 - (c) *\[Revoked\]*
 
 (2) However, goods that are classified within Chapter 61 or 62 of the Harmonised System are deemed for the purposes of the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) to be the produce or manufacture of Hong Kong, China only if—
@@ -3549,8 +3547,7 @@ In this regulation and [regulation 51ZZ](#DLM3516513), unless the context otherw
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZZ: inserted, on 1 January 2011, by [regulation 7](../2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md#DLM3369647) of the Customs and Excise (Rules of Origin for New Zealand–Hong Kong, China Closer Economic Partnership Agreement Goods) Amendment Regulations 2010 (SR 2010/430).
-- Regulation 51ZZ(1)(b): replaced, on 1 January 2017, by [regulation 22(1)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031682) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
-- Regulation 51ZZ(1)(b): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 51ZZ(1)(b): replaced, on 1 January 2022, by [regulation 15](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611083) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
 - Regulation 51ZZ(1)(c): revoked, on 1 January 2017, by [regulation 22(1)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031682) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 - Regulation 51ZZ(3): revoked, on 1 January 2017, by [regulation 22(2)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031682) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 - Regulation 51ZZ(4): revoked, on 1 January 2017, by [regulation 22(2)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031682) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
@@ -3589,14 +3586,13 @@ In [regulation 51ZZB](#DLM5774606), unless the context otherwise requires,—
 Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) to be the produce or manufacture of Chinese Taipei if the goods meet all applicable requirements set out in the following provisions of ANZTEC:
 
 - (a) Chapter 3 (which deals with rules of origin); and
-- (b) the document entitled *Product Specific Rules (PSR) Schedule Chinese–Taipei (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017).
+- (b) the document entitled *Product Specific Rules (PSR) Schedule Chinese–Taipei (2022)*, as certified on 9 November 2021 by the chief executive under [clause 4](../../../act/public/2019/58-legislation-act-2019.md#DLM7298602) of Schedule 2 of the Legislation Act 2019 and published by the chief executive on the Customs’ Internet site (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2022).
 - (c) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZZB: inserted, on 1 December 2013, by [regulation 4](../2013/451-customs-and-excise-rules-of-origin-for-anztec-goods-amendment-regulations-2013.md#DLM5717107) of the Customs and Excise (Rules of Origin for ANZTEC Goods) Amendment Regulations 2013 (SR 2013/451).
-- Regulation 51ZZB(b): replaced, on 1 January 2017, by [regulation 23](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031684) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
-- Regulation 51ZZB(b): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 51ZZB(b): replaced, on 1 January 2022, by [regulation 16](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611085) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
 - Regulation 51ZZB(c): revoked, on 1 January 2017, by [regulation 23](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031684) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 
 </details>
@@ -3634,13 +3630,12 @@ In this regulation and [regulation 51ZZD](#DLM6701310), unless the context other
 Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) to be the produce or manufacture of the Republic of Korea if the goods meet all applicable requirements set out in the following provisions of the Republic of Korea FTA:
 
 - (a) Chapter 3 (pages 3-1 to 3-15, which deals with rules of origin and origin procedures); and
-- (b) the document entitled *Annex 3A, Product Specific Rules Korea-New Zealand (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017).
+- (b) the document entitled *Product Specific Rules Korea–New Zealand—Annex 3-A (2022)*, as certified on 9 November 2021 by the chief executive under [clause 4](../../../act/public/2019/58-legislation-act-2019.md#DLM7298602) of Schedule 2 of the Legislation Act 2019 and published by the chief executive on the Customs’ Internet site (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2022).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZZD: inserted, on 20 December 2015, by [regulation 4](../2015/319-customs-and-excise-rules-of-origin-for-republic-of-korea-fta-goods-amendment.md#DLM6688507) of the Customs and Excise (Rules of Origin for Republic of Korea FTA Goods) Amendment Regulations 2015 (LI 2015/319).
-- Regulation 51ZZD(b): replaced, on 1 January 2017, by [regulation 25](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031689) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
-- Regulation 51ZZD(b): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 51ZZD(b): replaced, on 1 January 2022, by [regulation 17](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611087) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
 
 </details>
 
@@ -3676,10 +3671,14 @@ In [regulation 51ZZF](#LMS151061), unless the context otherwise requires,—
 
 - (a) Chapter 3: Rules of Origin and Origin Procedures:
 - (b) Chapter 4: Textile and Apparel Goods:
-- (c) Annex 3-D: Product-Specific Rules of Origin:
-- (d) Appendix 1 to Annex 3-D: Provisions Related to the Product-Specific Rules of Origin for Certain Vehicles and Parts of Vehicles:
-- (e) Annex 4-A: Textiles and Apparel Product-Specific Rules of Origin:
-- (f) Appendix 1 to Annex 4-A: Short Supply List of Products.
+- (c) the following documents, as certified on 9 November 2021 by the chief executive under [clause 4](../../../act/public/2019/58-legislation-act-2019.md#DLM7298602) of Schedule 2 of the Legislation Act 2019 and published by the chief executive on the Customs’ Internet site (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2022):
+  - (i) *CPTPP Annex 3-D—Product-specific rules of origin (2022)*; and
+  - (ii) *CPTPP Annex 3-D—Appendix 1: Provisions Related to the Product-Specific Rules of Origin for Certain Vehicles and Parts of Vehicles (2022)*; and
+  - (iii) *CPTPP Annex 4-A—Textiles and Apparel Product Specific Rules of Origin (2022)*; and
+  - (iv) *CPTPP Annex 4-A—Appendix 1: Short Supply List of Products (2022)*.
+- (d) *\[Revoked\]*
+- (e) *\[Revoked\]*
+- (f) *\[Revoked\]*
 
 (2) In the case of Chilean textiles exported to New Zealand under the CPTPP Agreement,—
 
@@ -3693,6 +3692,10 @@ In [regulation 51ZZF](#LMS151061), unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZZF: inserted, on 30 December 2018, by [regulation 4](../2018/233-customs-and-excise-rules-of-origin-for-cptpp-goods-amendment-regulations-2018.md#LMS118913) of the Customs and Excise (Rules of Origin for CPTPP Goods) Amendment Regulations 2018 (LI 2018/233).
+- Regulation 51ZZF(1)(c): replaced, on 1 January 2022, by [regulation 18](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611089) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
+- Regulation 51ZZF(1)(d): revoked, on 1 January 2022, by [regulation 18](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611089) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
+- Regulation 51ZZF(1)(e): revoked, on 1 January 2022, by [regulation 18](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611089) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
+- Regulation 51ZZF(1)(f): revoked, on 1 January 2022, by [regulation 18](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611089) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
 
 </details>
 
@@ -3729,11 +3732,52 @@ Particular goods are treated for the purposes of the Act and the [Tariff Act 198
 - (a) Chapter 3, Section A: Rules of Origin, Articles 1 to 14; and
 - (b) Chapter 3, Section B: Origin Procedures, Articles 15 to 25; and
 - (c) Annex 3-A: Declaration of Origin Requirements; and
-- (d) Annex 3-B: Schedule of Product Specific Rules.
+- (d) the document entitled *PACER Plus Schedule of Product Specific Rules—Annex 3-B (2022)*, as certified on 9 November 2021 by the chief executive under [clause 4](../../../act/public/2019/58-legislation-act-2019.md#DLM7298602) of Schedule 2 of the Legislation Act 2019 and published by the chief executive on the Customs’ Internet site (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2022).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZZH: inserted, on 13 December 2020, by [regulation 4](../2020/291-customs-and-excise-rules-of-origin-for-pacer-plus-goods-amendment-regulations.md#LMS425338) of the Customs and Excise (Rules of Origin for PACER Plus Goods) Amendment Regulations 2020 (LI 2020/291).
+- Regulation 51ZZH(d): replaced, on 1 January 2022, by [regulation 19](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611091) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
+
+</details>
+
+### Provisions relating to RCEP parties
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2022, by [regulation 4](../2021/404-customs-and-excise-rules-of-origin-for-rcep-goods-amendment-regulations-2021.md#LMS603522) of the Customs and Excise (Rules of Origin for RCEP Goods) Amendment Regulations 2021 (SL 2021/404).
+
+</details>
+
+<a id="LMS636295"></a>
+
+#### 51ZZI Interpretation
+
+In this regulation and [regulation 51ZZJ](#LMS636299), unless the context otherwise requires,—
+
+**RCEP** means the Regional Comprehensive Economic Partnership done at Hanoi, Vietnam, on 15 November 2020
+
+**RCEP party** means a country that is declared by Order in Council under [section 7A(1)(bc)](../../../act/public/1988/155-tariff-act-1988.md#DLM137084) of the Tariff Act 1988 to be a specified RCEP party for the purposes of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51ZZI: inserted, on 1 January 2022, by [regulation 4](../2021/404-customs-and-excise-rules-of-origin-for-rcep-goods-amendment-regulations-2021.md#LMS603522) of the Customs and Excise (Rules of Origin for RCEP Goods) Amendment Regulations 2021 (SL 2021/404).
+
+</details>
+
+<a id="LMS636299"></a>
+
+#### 51ZZJ Originating goods
+
+Particular goods are treated for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) as being the produce or manufacture of an RCEP party if the goods meet all applicable requirements set out in the following provisions of the RCEP:
+
+- (a) Chapter 3 (Rules of Origin); and
+- (b) Annex 3A (Product-Specific Rules); and
+- (c) Annex 3B (Minimum Information Requirements).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51ZZJ: inserted, on 1 January 2022, by [regulation 4](../2021/404-customs-and-excise-rules-of-origin-for-rcep-goods-amendment-regulations-2021.md#LMS603522) of the Customs and Excise (Rules of Origin for RCEP Goods) Amendment Regulations 2021 (SL 2021/404).
 
 </details>
 
@@ -6430,12 +6474,14 @@ Payment may be made at The Customhouse, 50 Anzac Avenue, Auckland or any other N
 
 </details>
 
-Goods classified in the following Tariff subheadings may be considered remanufactured goods, except for those designed principally for use in automotive goods of Tariff headings or subheadings 8702, 8703, 8704.21, 8704.31, 8704.32, 8706, and 8707:
+Goods classified in the following Tariff subheadings may be considered remanufactured goods, except for those designed principally for use in automotive goods of Tariff headings or subheadings 8702, 8703, 8704.21, 8704.31, 8704.32, 8704.41, 8704.51, 8704.52, 8706, and 8707:
 
-8408.10, 8408.20, 8408.90, 8409.10, 8409.91, 8409.99, 8412.21, 8412.29, 8412.39, 8412.90, 8413.30, 8413.50, 8413.60, 8413.91, 8414.30, 8414.80, 8414.90, 8483.10, 8483.30, 8483.40, 8483.50, 8483.60, 8483.90, 8503.00, 8511.40, 8511.50, 8526.10, 8537.10, 8542.31, 8542.32, 8542.33, and 8542.39.
+8408.10, 8408.20, 8408.90, 8409.10, 8409.91, 8409.99, 8412.21, 8412.29, 8412.39, 8412.90, 8413.30, 8413.50, 8413.60, 8413.91, 8414.30, 8414.70, 8414.80, 8414.90, 8483.10, 8483.30, 8483.40, 8483.50, 8483.60, 8483.90, 8503.00, 8511.40, 8511.50, 8526.10, 8537.10, 8542.31, 8542.32, 8542.33, and 8542.39.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 1 January 2022, by [regulation 20(a)](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611093) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
+- Schedule 4: amended, on 1 January 2022, by [regulation 20(b)](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611093) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
 - Schedule 4: amended, on 1 January 2007, by [regulation 6](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414441) of the Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333).
 
 </details>
@@ -6466,10 +6512,22 @@ Goods classified in the following Tariff subheadings may be considered remanufac
 
 Goods classified in the following Tariff subheadings are goods to which [regulation 51U](#DLM221230) applies:
 
-4014.90, 7015.40, 7019.90, 8207.19, 8409.99, 8412.80, 8414.59, 8414.80, 8414.90, 8415.81, 8415.90, 8421.21, 8421.99, 8422.30, 8422.40, 8423.82, 8423.89, 8423.90, 8424.30, 8424.90, 8437.90, 8441.10, 8443.91 and 8443.99, 8451.29, 8462.31, 8462.99, 8467.22, 8467.91, 8467.99, 8471.60, 8471.70, 8471.80, 8473.29, 8473.30, 8479.89, 8479.90, 8480.20, 8480.49, 8480.79, 8483.50, 8484.20, 8501.20, 8501.31, 8501.32, 8501.33, 8501.34, 8501.53, 8501.61, 8501.62, 8502.11, 8502.12, 8502.13, 8502.20, 8502.31, 8502.39, 8502.40, 8504.21, 8504.22, 8504.31, 8504.32, 8504.33, 8504.34, 8504.40, 8504.90, 8505.11, 8505.19, 8506.90, 8507.40, 8509.80 (floor polishers only), 8509.90, 8511.20, 8511.80, 8514.10, 8514.30, 8514.40, 8514.90, 8515.11, 8515.19, 8515.21, 8515.31, 8515.80, 8515.90, 8516.21, 8516.33, 8518.29, 8518.50, 8519.81 (magnetic tape recorders incorporating sound reproducing apparatus only), 8519.81 and 8519.89 (sound recording apparatus other than dictating machines, telephone answering machines, and other magnetic tape recorders incorporating sound reproducing apparatus only), 8522.10, 8522.90, 8523.21, 8517.61, 8525.50, and 8517.62 (transmission apparatus for radio-telephony, radio-telegraphy, radio-broadcasting or television broadcasting only), 8525.80 (television cameras only), 8526.10, 8526.91, 8526.92, 8531.90, 8535.29, 8535.40, 8536.41, 8536.49, 8539.29, 8539.32, 8539.39, 8539.41, 8539.49, 8539.90, 8540.72, 8540.79 (klystrons only), 8540.89, 8542.31, 8542.32, 8542.33, 8543.39, 8543.20, 8543.30, 8543.90, 8544.42 (only for other electrical conductors, for voltage not exceeding 80 V: fitted with connectors), 8545.20, 8546.10, 8548.10, 8714.93, 8714.96, 8803.30, 8905.20, 9001.10, 9001.50, 9006.59 (optical fibres, optical fibre bundles and cables only), 9008.50 (projectors other than slide projectors and microfilm, microfiche or other microform readers and excluding cinematographic), 9010.90, 9013.80, 9017.20, 9017.80, 9018.11, 9027.90, 9031.10, 9031.80, 9032.90, 9033.00, 9403.70, 9403.82, 9403.83, 9403.89, and 9405.50.
+4014.90, 7015.40, 7019.90, 8207.19, 8409.99, 8412.80, 8414.59, 8414.80, 8414.90, 8415.81, 8415.90, 8421.21, 8421.99, 8422.30, 8422.40, 8423.82, 8423.89, 8423.90, 8424.30, 8424.90, 8437.90, 8441.10, 8443.91 and 8443.99, 8451.29, 8462.32, 8462.33, 8462.51, 8462.61, 8462.62, 8462.63, 8462.69, 8462.90, 8467.22, 8467.91, 8467.99, 8471.60, 8471.70, 8471.80, 8473.29, 8473.30, 8479.83, 8479.89, 8479.90, 8480.20, 8480.49, 8480.79, 8483.50, 8484.20, 8485.30, 8501.20, 8501.31, 8501.32, 8501.33, 8501.34, 8501.53, 8501.61, 8501.62, 8501.71, 8501.72, 8501.80, 8502.11, 8502.12, 8502.13, 8502.20, 8502.31, 8502.39, 8502.40, 8504.21, 8504.22, 8504.31, 8504.32, 8504.33, 8504.34, 8504.40, 8504.90, 8505.11, 8505.19, 8506.90, 8507.80 (nickel iron accumulators only), 8509.80 (floor polishers only), 8509.90, 8511.20, 8511.80, 8514.11, 8514.19, 8514.31, 8514.32, 8514.39, 8514.40, 8514.90, 8515.11, 8515.19, 8515.21, 8515.31, 8515.80, 8515.90, 8516.21, 8516.33, 8518.29, 8518.50, 8519.81 (magnetic tape recorders incorporating sound reproducing apparatus only), 8519.81 and 8519.89 (sound recording apparatus other than dictating machines, telephone answering machines, and other magnetic tape recorders incorporating sound reproducing apparatus only), 8522.10, 8522.90, 8523.21, 8517.61, 8525.50, and 8517.62 (transmission apparatus for radio-telephony, radio-telegraphy, radio-broadcasting or television broadcasting only), 8525.81, 8525.82, 8525.83, and 8525.89 (television cameras only), 8526.10, 8526.91, 8526.92, 8531.90, 8535.29, 8535.40, 8536.41, 8536.49, 8539.29, 8539.32, 8539.39, 8539.41, 8539.49, 8539.51, 8539.90, 8540.71, 8540.79 (klystrons only), 8540.89, 8542.31, 8542.32, 8542.33, 8542.39, 8543.20, 8543.30, 8543.90, 8544.42 (only for other electrical conductors, for voltage not exceeding 80 V: fitted with connectors), 8545.20, 8546.10, 8549.11, 8549.12, 8549.13, 8549.14, 8549.19, 8714.93, 8714.96, 8807.30, 8905.20, 9001.10, 9001.50, 9006.59 (optical fibres, optical fibre bundles and cables only), 9008.50 (projectors other than slide projectors and microfilm, microfiche or other microform readers and excluding cinematographic), 9010.90, 9013.80, 9017.20, 9017.80, 9018.11, 9027.90, 9031.10, 9031.80, 9032.90, 9033.00, 9403.70, 9403.82, 9403.83, 9403.89, and 9405.50.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6: amended, on 1 January 2022, by [regulation 21(a)](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611094) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
+- Schedule 6: amended, on 1 January 2022, by [regulation 21(b)](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611094) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
+- Schedule 6: amended, on 1 January 2022, by [regulation 21(c)](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611094) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
+- Schedule 6: amended, on 1 January 2022, by [regulation 21(d)](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611094) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
+- Schedule 6: amended, on 1 January 2022, by [regulation 21(e)](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611094) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
+- Schedule 6: amended, on 1 January 2022, by [regulation 21(f)](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611094) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
+- Schedule 6: amended, on 1 January 2022, by [regulation 21(g)](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611094) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
+- Schedule 6: amended, on 1 January 2022, by [regulation 21(h)](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611094) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
+- Schedule 6: amended, on 1 January 2022, by [regulation 21(i)](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611094) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
+- Schedule 6: amended, on 1 January 2022, by [regulation 21(j)](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611094) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
+- Schedule 6: amended, on 1 January 2022, by [regulation 21(k)](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611094) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
+- Schedule 6: amended, on 1 January 2022, by [regulation 21(l)](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611094) of the Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021 (SL 2021/422).
 - Schedule 6: amended, on 1 January 2017, by [regulation 29(1)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031694) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 - Schedule 6: amended, on 1 January 2017, by [regulation 29(2)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031694) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 - Schedule 6: amended, on 1 January 2007, by [regulation 8](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414443) of the Customs and Excise (Tariff Changes) Amendment Regulations 2006 (SR 2006/333).
@@ -6514,7 +6572,7 @@ Goods classified in the following Tariff subheadings are goods to which [regulat
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 22 August 1996.
 
@@ -6656,21 +6714,27 @@ Michael Webster,<br>for Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 21 June 2012.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Customs and Excise Regulations 1996 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Customs and Excise Regulations 1996 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611052) (SL 2021/422)
+
+[Customs and Excise (Rules of Origin for RCEP Goods) Amendment Regulations 2021](../2021/404-customs-and-excise-rules-of-origin-for-rcep-goods-amendment-regulations-2021.md#LMS603509) (SL 2021/404)
 
 [Customs and Excise Amendment Regulations 2021](../2021/90-customs-and-excise-amendment-regulations-2021.md#LMS476409) (LI 2021/90)
 
