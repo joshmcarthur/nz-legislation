@@ -9,9 +9,9 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2021-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2021
+**Version as at:** 1 January 2022
 
 **Assent:** 13 October 2003
 
@@ -902,9 +902,9 @@ This Act binds the Crown.
 
 (3) The Code may specify different commencement dates for different provisions, but no date may be before the 28th day after the date on which the Code is published in accordance with subsection (4).
 
-(3A) Despite subsection (3), any Code that is published on or before 31 December 2021 may specify 1 or more commencement dates for different provisions of the Code that are before the 28th day after the date on which the Code is published.
+(3A) *\[Repealed\]*
 
-(3B) Subsection (3A) and this subsection are repealed on 1 January 2022.
+(3B) *\[Repealed\]*
 
 (4) The Code is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -932,8 +932,8 @@ Subsection (3A) and (3B) repealed on 1 January 2022
 - Section 9G: inserted, on 6 June 2015, by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 9G(2)(a): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 9G(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section 9G(3A): inserted, on 3 November 2021, by Schedule 4 [clause 29](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS569257) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
-- Section 9G(3B): inserted, on 3 November 2021, by Schedule 4 [clause 29](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS569257) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 9G(3A): repealed, on 1 January 2022, by section 9G(3B).
+- Section 9G(3B): repealed, on 1 January 2022, by section 9G(3B).
 - Section 9G(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -7950,8 +7950,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 4 [Part 3](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558184)
-
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): [section 35](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340987)
@@ -7998,4 +7996,4 @@ Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-
 
 Supreme Court Act 2003 (2003 No 53): [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
-Credit Contracts and Consumer Finance Act 2003 (2003 No 52): [section 9H(2B)](#DLM6501325)
+Credit Contracts and Consumer Finance Act 2003 (2003 No 52): [sections 9G(3B)](#DLM6501324), [9H(2B)](#DLM6501325)
