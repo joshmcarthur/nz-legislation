@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 January 2022
 
 **Assent:** 1 December 1982
 
@@ -1529,7 +1529,7 @@ In [sections 63 to 64A](#DLM60211), a registered society or branch is, in respec
 
 (1) This section applies to a registered society or branch that would, but for this section, be required to comply with [section 63](#DLM60211) unless the rules of the society or branch expressly provide that this section does not apply.
 
-(2) However, this section does not apply to a registered society or branch in respect of a financial year if, in each of the 2 preceding financial years, the total operating expenditure of the society or branch is $30 million or more.
+(2) However, this section does not apply to a registered society or branch in respect of a financial year if, in each of the 2 preceding financial years, the total operating expenditure of the society or branch is $33 million or more.
 
 (3) The members of a registered society or branch may, at a meeting of the society or branch held within 6 months from the start of a financial year, opt out of compliance with [section 63](#DLM60211) in relation to that financial year by way of a resolution of a majority of the members of the registered society or branch.
 
@@ -1540,6 +1540,7 @@ In [sections 63 to 64A](#DLM60211), a registered society or branch is, in respec
 <details><summary>Amendment history</summary>
 
 - Section 64: replaced, on 1 April 2014, by [section 69](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740422) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 64(2): amended, on 1 January 2022, by [regulation 11](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549144) of the Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307).
 
 </details>
 
@@ -5419,6 +5420,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307): [regulation 11](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549144)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
