@@ -10,9 +10,9 @@ gazetted: "2020-08-10"
 
 # COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/186/en/2021-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/186/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2021
+**Version as at:** 1 January 2022
 
 Patsy Reddy, Governor-General
 
@@ -71,10 +71,16 @@ These regulations come into force at 12.01 am on 11 August 2020.
 
 **excepted person** means—
 
-- (a) an exempt person as described in [section 32E(2)(a) to (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act or prescribed by [regulation 8](#LMS389349); and
+- (a) an exempt person as described in [section 32E(2)(a) to (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act; and
+- (aa) a person who is exempt from the charges under [regulation 8](#LMS389349) or [8A](#LMS625692); and
 - (b) any other person in respect of whom charges are not payable under these regulations
 
-**family member**, in relation to an excepted person, means a spouse, partner, guardian, or child of that person
+**family member**, of any person (**person A**), means another person who—
+
+- (a) has a biological or legal relationship with person A; or
+- (b) is a member of person A’s whānau or other culturally recognised family group
+
+**family travel group** means a group of persons who are a family travel group under [regulation 7B](#LMS625677)
 
 **fellow resident**, of any person (**person A**), means another person who is isolated or quarantined in the same room as person A
 
@@ -82,25 +88,31 @@ These regulations come into force at 12.01 am on 11 August 2020.
 
 **immigration instructions** has the same meaning as in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009
 
-**ordinarily resident in New Zealand** means present in New Zealand for 183 days or more in total in the preceding 12 months (counting presence in New Zealand for part of a day as presence for a whole day)
+**managed isolation allocation system** means a managed isolation allocation system operated by or on behalf of the New Zealand Government
 
-**partner** means a civil union partner or de facto partner
+**ordinarily resident in New Zealand** means present in New Zealand for 183 days or more in total in the preceding 12 months (counting presence in New Zealand for part of a day as presence for a whole day)
 
 **protected person** has the same meaning as in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009
 
 **refugee** has the same meaning as in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009
 
-**spouse** of a person means the person’s husband or wife
-
-**supporting agency**, in relation to an other critical worker, means the employer or other organisation who made the request under immigration instructions for approval in principle for the other critical worker and any spouse, partner, or child of the other critical worker to travel to New Zealand.
+**supporting agency**, in relation to an other critical worker, means the employer or other organisation who made the request under immigration instructions for approval in principle for the other critical worker and any family member of the other critical worker to travel to New Zealand.
 
 (2) In these regulations, a country or a territory is a **quarantine-free travel zone** if all persons, or any class of persons, travelling from that country or territory are exempt from the requirement (if any) under a COVID-19 order for persons to be isolated or quarantined on (or as soon as practicable after) arrival in New Zealand.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1) **chief executive**: replaced, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Regulation 3(1) **excepted person** paragraph (a): amended, on 1 January 2022, by [regulation 4(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+- Regulation 3(1) **excepted person** paragraph (aa): inserted, on 1 January 2022, by [regulation 4(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+- Regulation 3(1) **family member**: replaced, on 1 January 2022, by [regulation 4(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+- Regulation 3(1) **family travel group**: inserted, on 1 January 2022, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
 - Regulation 3(1) **immigration instructions**: inserted, on 1 January 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/324-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2020 (LI 2020/324).
+- Regulation 3(1) **managed isolation allocation system**: inserted, on 1 January 2022, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+- Regulation 3(1) **partner**: revoked, on 1 January 2022, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+- Regulation 3(1) **spouse**: revoked, on 1 January 2022, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
 - Regulation 3(1) **supporting agency**: inserted, on 1 January 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/324-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2020 (LI 2020/324).
+- Regulation 3(1) **supporting agency**: amended, on 1 January 2022, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
 - Regulation 3(2): inserted, on 25 March 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
 
 </details>
@@ -123,7 +135,7 @@ These regulations prescribe charges payable for MIQF costs.
 
 #### 6 Persons in respect of whom charges are payable
 
-(1) The charges are payable by or on behalf of the following persons unless they are an exempt person described in [section 32E(2)(a) to (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act or prescribed by [regulation 8](#LMS389349):
+(1) The charges are payable by or on behalf of the following persons unless they are an exempt person described in [section 32E(2)(a) to (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act or exempt under [regulation 8](#LMS389349) or [8A](#LMS625692):
 
 - (a) a specified person who has arrived in New Zealand from a place outside New Zealand and is required by or under a COVID-19 order to stay at an MIQF:
 - (b) a person who has elected to enter an MIQF.
@@ -145,6 +157,7 @@ These regulations prescribe charges payable for MIQF costs.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(1): amended, on 1 January 2022, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
 - Regulation 6(2)(b): amended, on 1 June 2021, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
 - Regulation 6(2)(c): replaced, on 25 March 2021, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
 - Regulation 6(2)(c): amended, on 25 May 2021, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/20-covid-19-public-health-response-validation-of-managed-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Validation of Managed Isolation and Quarantine Charges) Amendment Act 2021 (2021 No 20).
@@ -185,17 +198,25 @@ These regulations prescribe charges payable for MIQF costs.
 - (a) an adult in respect of whom charges are payable under this regulation; or
 - (b) if there is no adult of a kind described in paragraph (a), a child.
 
+(8AAA) If, under subclause (8), there are 2 or more adults, or 2 or more children, who might be the first person in a room,—
+
+- (a) if 1 or more of them would be charged under subclause (1)(b), the **first person** in the room is 1 of those who would be charged under subclause (1)(b); or
+- (b) if all of them would be charged under subclause (1)(a), the **first person** in the room is any 1 of them.
+
 (8A) However, the charge is the lesser amount specified in subclause (1), (2)(a), or (2)(b) (as applicable) for a person who—
 
-- (a) is a critical health worker referred to in [regulation 6(2)(d)(i)](#LMS389345) or their fellow resident who is their spouse, partner, or child; or
-- (b) is a fellow resident, and is the spouse, partner, guardian, or child of, a New Zealand citizen or residence class visa holder; or
+- (a) is a critical health worker referred to in [regulation 6(2)(d)(i)](#LMS389345) or their fellow resident who is a family member; or
+- (b) is a fellow resident, and is a family member of, a New Zealand citizen or residence class visa holder; or
 - (c) is a member of—
   - (i) the crew of a ship or an aircraft described in item 2, 4, 6, 7, or 8 of [Schedule 3](../2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md#DLM3148171) of the Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010:
   - (ii) the crew of a cargo ship within the meaning of [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020:
   - (iii) a positioning crew within the meaning of [regulation 4(1)](../2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md#DLM3148107) of the Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010; or
 - (d) has entered New Zealand as a member of a marine crew in accordance with immigration instructions.
 
-(9) This regulation does not apply in relation to an other critical worker referred to in [regulation 6(2)(d)(ii)](#LMS389345) or any spouse, partner, or child of that worker (for which [regulation 7A](#LMS440660) provides).
+(9) This regulation does not apply in relation to—
+
+- (a) an other critical worker referred to in [regulation 6(2)(d)(ii)](#LMS389345) or any family member of that worker (for which [regulation 7A](#LMS440660) provides); or
+- (b) a family travel group to whom [regulation 7B](#LMS625677) applies.
 
 <details><summary>Amendment history</summary>
 
@@ -212,19 +233,22 @@ These regulations prescribe charges payable for MIQF costs.
 - Regulation 7(4): amended, on 14 November 2021, by [regulation 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021 (SL 2021/350).
 - Regulation 7(8): amended, on 1 January 2021, by [regulation 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/324-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2020 (LI 2020/324).
 - Regulation 7(8)(a): amended, on 1 January 2021, by [regulation 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/324-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2020 (LI 2020/324).
+- Regulation 7(8AAA): inserted, on 1 January 2022, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
 - Regulation 7(8A): inserted, on 25 March 2021, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
-- Regulation 7(9): inserted, on 1 January 2021, by [regulation 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/324-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2020 (LI 2020/324).
+- Regulation 7(8A)(a): amended, on 1 January 2022, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+- Regulation 7(8A)(b): amended, on 1 January 2022, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+- Regulation 7(9): replaced, on 1 January 2022, by [regulation 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
 
 </details>
 
 <a id="LMS440660"></a>
 
-#### 7A Amount of charges: other critical worker and any spouse, partner, or child of other critical worker
+#### 7A Amount of charges: other critical worker and any family member of other critical worker
 
 (1) This regulation applies in relation to—
 
 - (a) an other critical worker referred to in [regulation 6(2)(d)(ii)](#LMS389345); and
-- (b) any spouse, partner, or child of that worker.
+- (b) any family member of that worker.
 
 (2) The charge for the first or only person in a room is $2,760.
 
@@ -237,9 +261,12 @@ These regulations prescribe charges payable for MIQF costs.
 
 (5) The chief executive may determine that a lesser charge is payable in respect of a person who stays in an MIQF for less than 7 days. The lesser charge must be calculated on a pro rata basis (rounded up to a number of whole days).
 
-(6) An other critical worker’s supporting agency is liable to pay any charges in respect of the other critical worker and any spouse, partner, or child of the other critical worker.
+(6) The following persons are liable to pay any charges in respect of an other critical worker and any family member of the other critical worker:
 
-(7) However, if the other critical worker does not have a supporting agency,—
+- (a) if the other critical worker has a supporting agency, the supporting agency:
+- (b) if the other critical worker is a Recognised Seasonal Employer worker under the immigration instructions, the other critical worker’s relevant industry body for the purposes of the immigration instructions.
+
+(7) However, if the other critical worker does not have a supporting agency or relevant industry body,—
 
 - (a) all adults in a room are jointly and severally liable for any charges in respect of themselves and their fellow residents; and
 - (b) a child’s guardians are jointly and severally liable for any charges payable in respect of a child who is staying in a room without an adult.
@@ -254,10 +281,69 @@ These regulations prescribe charges payable for MIQF costs.
 <details><summary>Amendment history</summary>
 
 - Regulation 7A: inserted, on 1 January 2021, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/324-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2020 (LI 2020/324).
+- Regulation 7A heading: amended, on 1 January 2022, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+- Regulation 7A(1)(b): amended, on 1 January 2022, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
 - Regulation 7A(2): amended, on 14 November 2021, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021 (SL 2021/350).
 - Regulation 7A(3)(a): amended, on 14 November 2021, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021 (SL 2021/350).
 - Regulation 7A(3)(b): amended, on 14 November 2021, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021 (SL 2021/350).
 - Regulation 7A(5): amended, on 14 November 2021, by [regulation 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021 (SL 2021/350).
+- Regulation 7A(6): replaced, on 1 January 2022, by [regulation 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+- Regulation 7A(7): amended, on 1 January 2022, by [regulation 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+
+</details>
+
+<a id="LMS625677"></a>
+
+#### 7B Amount of charges: family travel groups
+
+(1) This regulation applies in relation to a group (a **family travel group**) of no more than 12 persons all of whom—
+
+- (a) are family members of 1 or more other persons in the group; and
+- (b) are registered in the managed isolation allocation system as part of the same travel group.
+
+(2) The charge for the first person in a family travel group is —
+
+- (a) $2,760, if the person is a temporary entry class visa holder; or
+- (b) $1,610, in any other case.
+
+(3) The charge for each other person in the same family travel group is,—
+
+- (a) for an adult,—
+  - (i) $1,495, if the person is a temporary entry class visa holder; or
+  - (ii) $460, in any other case:
+- (b) for a child who is aged 3 years or older at the time they enter the MIQF,—
+  - (i) $805, if the person is a temporary entry class visa holder; or
+  - (ii) $230, in any other case.
+
+(4) However, the charge is the lesser amount specified in subclause (2) or (3)(a) or (b) (as applicable) for a person who—
+
+- (a) is a critical health worker referred to in [regulation 6(2)(d)(i)](#LMS389345); or
+- (b) is a member of the same family travel group as a critical health worker referred to in [regulation 6(2)(d)(i)](#LMS389345); or
+- (c) is a member of the same family travel group as a New Zealand citizen or residence class visa holder.
+
+(5) A charge is not payable in respect of a child in a family travel group who is aged under 3 years at the time they enter the MIQF.
+
+(6) The chief executive may determine that a lesser charge is payable in respect of a person who stays in an MIQF for less than 7 days. The lesser charge must be calculated on a pro rata basis (rounded up to a number of whole days).
+
+(7) All adults in the same family travel group are jointly and severally liable to pay any charges that apply in respect of themselves and all other members of that family travel group.
+
+(8) If a child is in a family travel group in which there are no adults, the child’s guardians are jointly and severally liable for the charges payable in respect of the child.
+
+(9) Charges are inclusive of GST.
+
+(10) In this regulation, the **first person** in a family travel group is—
+
+- (a) an adult in respect of whom charges are payable under this regulation; or
+- (b) if there is no adult of the kind described in paragraph (a), a child.
+
+(11) If, under subclause (10), there are 2 or more adults, or 2 or more children, who might be the first person in the family travel group,—
+
+- (a) if 1 or more of them would be charged under subclause (2)(b), the **first person** in the family travel group is 1 of those who would be charged under subclause (2)(b); or
+- (b) if all of them would be charged under subclause (2)(a), the **first person** in the family travel group is any 1 of them.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7B: inserted, on 1 January 2022, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
 
 </details>
 
@@ -271,24 +357,31 @@ In addition to the persons specified in [section 32E(2)(a) to (e)](https://githu
 
 - (a) a fellow resident of an excepted person who is a family member of that excepted person, unless—
   - (i) the fellow resident is a person described in [regulation 6(2)(d)](#LMS389345); or
-  - (ii) the excepted person is only an excepted person because they are under 3 years of age:
-- (b) a person who has entered New Zealand after, or as part of, a medical air transfer:
-- (c) a person who has travelled to New Zealand to receive medical treatment under the New Zealand Medical Treatment Scheme administered by the Ministry of Foreign Affairs and Trade:
+  - (ii) the excepted person is only an excepted person because—
+    - (A) they are under 3 years of age; or
+    - (B) they are a caregiver who is exempt under [regulation 8(g)](#LMS389349):
+- (aa) a person (**person A**) who is a member of the same family travel group as an excepted person, unless—
+  - (i) person A is a person described in [regulation 6(2)(d)](#LMS389345); or
+  - (ii) the excepted person is only an excepted person because—
+    - (A) they are under 3 years of age; or
+    - (B) they are a caregiver who is exempt under [regulation 8(g)](#LMS389349):
+- (b) a person who has entered New Zealand after, or as part of, a medical air transfer, medical referral, or medical evacuation:
+- (c) a person who has travelled to New Zealand to receive medical treatment under the New Zealand Medical Treatment Scheme or Samoa Health Partnership Programme (both administered by the Ministry of Foreign Affairs and Trade):
 - (d) a person who has returned to New Zealand after travelling for medical treatment under the High Cost Treatment Pool scheme administered by the Ministry of Health:
 - (e) a New Zealand citizen who is ordinarily resident in the Cook Islands, Niue, or Tokelau and who has entered New Zealand for medical treatment:
-- (f) a New Zealand citizen who is ordinarily resident in the Cook Islands, Niue, or Tokelau and who—
-  - (i) has travelled to New Zealand from another country for the purpose of returning to the Cook Islands, Niue, or Tokelau; and
-  - (ii) is visiting New Zealand for less than 90 days; and
-  - (iii) is returning to the Cook Islands, Niue, or Tokelau (as the case may be) for 180 days or more, or, within 180 days of that return, is travelling outside the Cook Islands, Niue, or Tokelau (as the case may be) only as follows:
-    - (A) travel directly from the Cook Islands, Niue, or Tokelau (as the case may be) to a quarantine-free travel zone; and
-    - (B) return directly to the Cook Islands, Niue, or Tokelau (as the case may be) from a quarantine-free travel zone:
-- (g) a caregiver who has elected to enter an MIQF to care for an excepted person:
+- (f) a New Zealand citizen who—
+  - (i) left the Cook Islands, Niue, Tokelau, or New Zealand (as the case may be) before 11 August 2020 and was, at the time they left, ordinarily resident in the Cook Islands, Niue, or Tokelau; and
+  - (ii) has travelled to New Zealand from another country for the purpose of returning to the Cook Islands, Niue, or Tokelau; and
+  - (iii) is visiting New Zealand for less than 180 days; and
+  - (iv) is returning to the Cook Islands, Niue, or Tokelau (as the case may be) and will remain in the Cook Islands, Niue, or Tokelau (as the case may be) until the 180th day after their arrival in New Zealand described in subparagraph (ii):
+- (g) a caregiver who has elected to enter an MIQF to care for a person who is required to stay at the MIQF:
 - (h) a person who has entered an MIQF after being rescued, or having performed a rescue, at sea:
-- (i) a person who has entered New Zealand for the purpose of attending the sentencing of the person convicted of carrying out the attacks on Christchurch mosques on 15 March 2019:
+- (i) *\[Revoked\]*
 - (j) a claimant, refugee, or protected person who is entering New Zealand for the first time as a claimant, refugee, or protected person:
 - (k) a person who is applying for a visa under immigration instructions relating to victims of family violence and who is entering New Zealand under that type of visa for the first time:
 - (l) a person who is entering New Zealand for the first time since becoming a returning offender (as defined in [section 7](../../../act/public/2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660060) of the Returning Offenders (Management and Information) Act 2015):
-- (m) a person who is entering New Zealand after being deported from Australia for the first time:
+- (m) a person who is entering New Zealand after being deported from a place outside New Zealand for the first time:
+- (ma) a person who is entering New Zealand after being extradited from a place outside New Zealand:
 - (n) a person described in [regulation 6(2)(b)(i) or (ii)](#LMS389345) who—
   - (i) within 180 days of arriving in New Zealand, travels outside New Zealand only as follows:
     - (A) travel directly from New Zealand to a quarantine-free travel zone; and
@@ -297,11 +390,52 @@ In addition to the persons specified in [section 32E(2)(a) to (e)](https://githu
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8(f)(iii): replaced, on 25 March 2021, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
-- Regulation 8(f)(iii): amended, on 1 June 2021, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
+- Regulation 8(a)(ii): replaced, on 1 January 2022, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+- Regulation 8(aa): inserted, on 1 January 2022, by [regulation 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+- Regulation 8(b): replaced, on 1 January 2022, by [regulation 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+- Regulation 8(c): replaced, on 1 January 2022, by [regulation 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+- Regulation 8(f): replaced, on 1 January 2022, by [regulation 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+- Regulation 8(g): replaced, on 1 January 2022, by [regulation 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+- Regulation 8(i): revoked, on 1 January 2022, by [regulation 9(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+- Regulation 8(m): amended, on 1 January 2022, by [regulation 9(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+- Regulation 8(ma): inserted, on 1 January 2022, by [regulation 9(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
 - Regulation 8(n): inserted, on 25 March 2021, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
 - Regulation 8(n)(i): amended, on 1 June 2021, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
 - Regulation 8(n)(ii): amended, on 1 June 2021, by [regulation 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021 (LI 2021/46).
+
+</details>
+
+<a id="LMS625692"></a>
+
+#### 8A Exemptions granted by Minister
+
+(1) The Minister may exempt, in whole or in part, a class of persons from the charges if the Minister is satisfied that—
+
+- (a) the persons in the class are entering New Zealand—
+  - (i) for the purpose of assisting with the response to an emergency (as defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002) or a similar kind of event of national significance; or
+  - (ii) as part of, or for the purpose of assisting with, an international humanitarian relief event; and
+- (b) the exemption (together with any conditions) is not inconsistent with the purpose of the Act; and
+- (c) the extent of the exemption is not broader than is reasonably necessary to address the matters giving rise to the exemption.
+
+(2) For the purposes of subclause (1)(a), a business or entertainment event is not an event of national significance.
+
+(3) The Minister may impose conditions on the exemption as they consider necessary.
+
+(4) An exemption granted under this regulation is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8A: inserted, on 1 January 2022, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
 
 </details>
 
@@ -366,10 +500,19 @@ In addition to the persons specified in [section 32E(2)(a) to (e)](https://githu
 
 (3) The Minister may impose conditions on the waiver as they consider necessary.
 
-(4) The waiver must—
+(4) A waiver granted under this clause is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
-- (a) be published on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government; and
-- (b) be notified in the *Gazette*.
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* |  |
+|  | • publish it on a publicly accessible Internet site maintained by, or on behalf of, the New Zealand Government |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -377,6 +520,7 @@ In addition to the persons specified in [section 32E(2)(a) to (e)](https://githu
 - Regulation 10A heading: amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Regulation 10A(2): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Regulation 10A(3): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Regulation 10A(4): replaced, on 1 January 2022, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
 
 </details>
 
@@ -390,12 +534,21 @@ In addition to the persons specified in [section 32E(2)(a) to (e)](https://githu
 
 (3) The Minister may impose conditions on the waiver as they consider necessary.
 
-(4) The waiver must—
-
-- (a) be published on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government; and
-- (b) be notified in the *Gazette*.
+(4) A waiver granted under this clause is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 (5) In subclause (1), **transit passenger** means a person who arrives in Australia from another country while in transit to New Zealand, not intending to enter or remain in Australia.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this regulation** |  |  |
+| **Publication** | The maker must: | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
+|  | • notify it in the *Gazette* |  |
+|  | • publish it on a publicly accessible Internet site maintained by, or on behalf of, the New Zealand Government |  |
+| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the secondary legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -403,6 +556,7 @@ In addition to the persons specified in [section 32E(2)(a) to (e)](https://githu
 - Regulation 10B heading: amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Regulation 10B(2): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Regulation 10B(3): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Regulation 10B(4): replaced, on 1 January 2022, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
 
 </details>
 
@@ -440,10 +594,12 @@ In addition to the persons specified in [section 32E(2)(a) to (e)](https://githu
 
 #### 11 When charges payable: general
 
-(1) On or after the date on which a liable person leaves an MIQF, the chief executive must issue the person with an invoice or a notice that states—
+(1) The chief executive must issue a liable person with an invoice or a notice that states—
 
 - (a) the amount of charges they are liable to pay; and
 - (b) the due date for the charges (which may be no later than 90 days after the date of issue).
+
+(1AAA) The chief executive may issue the invoice or notice at any time after the person enters an MIQF.
 
 (1A) The chief executive need not issue an invoice or a notice if the amount of charges the person is liable to pay is zero.
 
@@ -456,13 +612,15 @@ In addition to the persons specified in [section 32E(2)(a) to (e)](https://githu
 <details><summary>Amendment history</summary>
 
 - Regulation 11 heading: replaced, on 1 January 2021, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/324-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2020 (LI 2020/324).
+- Regulation 11(1): amended, on 1 January 2022, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+- Regulation 11(1AAA): inserted, on 1 January 2022, by [regulation 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
 - Regulation 11(1A): inserted, on 10 August 2021, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/203-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 2) 2021 (LI 2021/203).
 
 </details>
 
 <a id="LMS440677"></a>
 
-#### 11A When charges payable: other critical worker and any spouse, partner, or child of other critical worker
+#### 11A When charges payable: other critical worker and any family member of other critical worker
 
 (1) The chief executive must issue the liable person under [regulation 7A](#LMS440660) with an invoice or notice that states—
 
@@ -473,7 +631,7 @@ In addition to the persons specified in [section 32E(2)(a) to (e)](https://githu
 
 (2) The chief executive may—
 
-- (a) issue an invoice under subclause (1) before the date on which the other critical worker or any spouse, partner, or child of the other critical worker enters an MIQF; and
+- (a) issue an invoice under subclause (1) before the date on which the other critical worker or any family member of the other critical worker enters an MIQF; and
 - (b) specify that the charges must be paid on or before that date.
 
 (3) However, the chief executive may agree to defer the time for payment if the chief executive considers that a deferment is appropriate in the circumstances.
@@ -483,7 +641,9 @@ In addition to the persons specified in [section 32E(2)(a) to (e)](https://githu
 <details><summary>Amendment history</summary>
 
 - Regulation 11A: inserted, on 1 January 2021, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/324-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2020 (LI 2020/324).
+- Regulation 11A heading: amended, on 1 January 2022, by [regulation 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
 - Regulation 11A(1A): inserted, on 10 August 2021, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/203-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 2) 2021 (LI 2021/203).
+- Regulation 11A(2)(a): amended, on 1 January 2022, by [regulation 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
 
 </details>
 
@@ -661,6 +821,40 @@ If a person’s stay at an MIQF began before 14 November 2021, the person’s st
 
 </details>
 
+<a id="LMS625704"></a>
+
+## Part 5 Provisions relating to COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 5: inserted, on 1 January 2022, by [regulation 15(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+
+</details>
+
+<a id="LMS625702"></a>
+
+#### 10 Interpretation
+
+In this Part, **amendment regulations** means the [COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: inserted, on 1 January 2022, by [regulation 15(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+
+</details>
+
+<a id="LMS625703"></a>
+
+#### 11 Persons who entered MIQF before 1 January 2022
+
+The amendments made by the amendment regulations do not apply in respect of a person’s stay at an MIQF if that stay began before 12.01 am on 1 January 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11: inserted, on 1 January 2022, by [regulation 15(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) of the COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021 (SL 2021/394).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -686,6 +880,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 5) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/417-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) (SL 2021/417)
+
+[COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) (SL 2021/394)
 
 COVID-19 Public Health Response Amendment Act 2021 (2021 No 48): [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md)
 
