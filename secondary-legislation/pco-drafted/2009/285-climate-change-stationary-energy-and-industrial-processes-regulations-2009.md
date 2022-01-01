@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 January 2022
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -2645,26 +2645,28 @@ In this schedule—
 
 ### Table 10 Mining or purchasing natural gas
 
-|  |  |  |
-| --- | --- | --- |
 | **Class** | **Emissions factor** | **Unit** |
-| Cheal | 53.59 | tCO<sub>2</sub>e/TJ |
+| --- | --- | --- |
+| Cheal | 52.65 | tCO<sub>2</sub>e/TJ |
+| Cheal and Cardiff | 54.47 | tCO<sub>2</sub>e/TJ |
+| Copper Moki | 62.46 | tCO<sub>2</sub>e/TJ |
 | Kapuni | 53.40 | tCO<sub>2</sub>e/TJ |
-| Kapuni LTS | 85.34 | tCO<sub>2</sub>e/TJ |
-| Kowhai | 54.33 | tCO<sub>2</sub>e/TJ |
-| Kupe | 53.44 | tCO<sub>2</sub>e/TJ |
+| Kapuni LTS | 86.46 | tCO<sub>2</sub>e/TJ |
+| Kowhai | 54.28 | tCO<sub>2</sub>e/TJ |
+| Kupe | 53.38 | tCO<sub>2</sub>e/TJ |
 | Maari | 53.48 | tCO<sub>2</sub>e/TJ |
-| McKee | 54.44 | tCO<sub>2</sub>e/TJ |
-| Mangahewa | 54.34 | tCO<sub>2</sub>e/TJ |
-| Maui | 52.47 | tCO<sub>2</sub>e/TJ |
-| Ngatoro–Kaimiro | 63.08 | tCO<sub>2</sub>e/TJ |
-| Pohokura | 54.72 | tCO<sub>2</sub>e/TJ |
+| McKee | 54.36 | tCO<sub>2</sub>e/TJ |
+| Mangahewa | 54.36 | tCO<sub>2</sub>e/TJ |
+| Maui | 52.63 | tCO<sub>2</sub>e/TJ |
+| Ngatoro–Kaimiro | 63.99 | tCO<sub>2</sub>e/TJ |
+| Pohokura | 54.88 | tCO<sub>2</sub>e/TJ |
 | Radnor | 61.46 | tCO<sub>2</sub>e/TJ |
-| Rimū/Kauri | 52.03 | tCO<sub>2</sub>e/TJ |
-| Sidewinder | 53.10 | tCO<sub>2</sub>e/TJ |
-| Turangi | 54.25 | tCO<sub>2</sub>e/TJ |
+| Rimū/Kauri | 50.89 | tCO<sub>2</sub>e/TJ |
+| Sidewinder | 54.13 | tCO<sub>2</sub>e/TJ |
+| Supplejack | 49.46 | tCO<sub>2</sub>e/TJ |
+| Turangi | 55.61 | tCO<sub>2</sub>e/TJ |
 | Waihapa | 52.47 | tCO<sub>2</sub>e/TJ |
-| National average | 54.02 | tCO<sub>2</sub>e/TJ |
+| National average | 55.73 | tCO<sub>2</sub>e/TJ |
 
 <details><summary>Amendment history</summary>
 
@@ -2685,7 +2687,7 @@ In this schedule—
 - Schedule 2 table 7: replaced (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(3)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Schedule 2 table 7: amended, on 1 January 2019, by [regulation 7(1)](../2018/185-climate-change-emissions-trading-scheme-amendment-regulations-2018.md#LMS87478) of the Climate Change (Emissions Trading Scheme) Amendment Regulations 2018 (LI 2018/185).
 - Schedule 2 table 8A: inserted, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 11(7)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578719) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
-- Schedule 2 table 10: replaced, on 1 January 2020, by [regulation 4](../2019/237-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS255943) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2019 (LI 2019/237).
+- Schedule 2 table 10: replaced, on 1 January 2022, by [regulation 4](../2021/293-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS548372) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2021 (LI 2021/293).
 
 </details>
 
@@ -2873,11 +2875,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2021](../2021/293-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS548366) (LI 2021/293)
+
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 79](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473412)
 
 Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262)
-
-[Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2019](../2019/237-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#LMS255936) (LI 2019/237)
 
 Climate Change (Emissions Trading Scheme) Amendment Regulations 2018 (LI 2018/185): [Part 2](../2018/185-climate-change-emissions-trading-scheme-amendment-regulations-2018.md#LMS87480)
 
