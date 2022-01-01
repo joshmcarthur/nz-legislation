@@ -9,9 +9,9 @@ assent: "1988-11-29"
 
 # Tariff Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 January 2022
 
 **Assent:** 29 November 1988
 
@@ -85,6 +85,8 @@ An Act to consolidate and amend the law relating to the imposition of tariff dut
 
 **rate of duty** includes the term Free
 
+**RCEP** means the Regional Comprehensive Economic Partnership done at Hanoi, Vietnam, on 15 November 2020
+
 **ship** means any kind of vessel used in navigation, not propelled by oars only
 
 **shipment** includes loading into an aircraft; and **to ship** and cognate expressions have corresponding meanings
@@ -96,6 +98,8 @@ An Act to consolidate and amend the law relating to the imposition of tariff dut
 **specified CPTPP party** means a country that is for the time being declared by Order in Council under [section 7A(1)(baa)](#DLM137084) to be a specified CPTPP party for the purposes of this Act
 
 **specified PACER Plus party** means a country that is for the time being declared by Order in Council under [section 7A(1)(bb)](#DLM137084) to be a specified PACER Plus party for the purposes of this Act
+
+**specified RCEP party** means a country that is for the time being declared by Order in Council under [section 7A(1)(bc)](#DLM137084) to be a specified RCEP party for the purposes of this Act
 
 **specified TPA party** means a country that is for the time being declared by Order in Council under [section 7A(1)(b)](#DLM137084) to be a specified TPA party for the purposes of this Act
 
@@ -150,11 +154,13 @@ An Act to consolidate and amend the law relating to the imposition of tariff dut
 - Section 2(1) **preferential country**: inserted, on 1 January 2010, by [section 5(4)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) **Preferential Tariff**: amended, on 1 June 2000, by [section 3(2)(a)](../2000/15-tariff-zero-duty-removal-amendment-act-2000.md#DLM55834) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
 - Section 2(1) **prescribed**: amended, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 2(1) **RCEP**: inserted, on 1 January 2022, by [section 6](../2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md#LMS488294) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
 - Section 2(1) **Secretary**: repealed, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 - Section 2(1) **South Pacific Regional Trade and Economic Co-operation Agreement**: inserted, on 23 February 1995, by section 2 of the Tariff Amendment Act 1994 (1994 No 163).
 - Section 2(1) **specified AANZFTA party**: inserted, on 1 January 2010, by [section 5(4)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) **specified CPTPP party**: inserted, on 30 December 2018, by [section 79](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838396) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 2(1) **specified PACER Plus party**: inserted, on 13 December 2020, by [section 4](../2018/29-tariff-pacer-plus-amendment-act-2018.md#LMS18353) of the Tariff (PACER Plus) Amendment Act 2018 (2018 No 29).
+- Section 2(1) **specified RCEP party**: inserted, on 1 January 2022, by [section 6](../2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md#LMS488294) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
 - Section 2(1) **specified TPA party**: inserted, on 1 May 2006, by [section 5](../2006/4-tariff-trans-pacific-strategic-economic-partnership-amendment-act-2006.md#DLM370785) of the Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
 - Section 2(1) **specified TPA party**: amended, on 1 January 2010, by [section 5(3)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) **specified TPP party**: inserted, on 30 December 2018, by [section 79](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838396) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
@@ -298,6 +304,7 @@ Subject to this Act, the duty (if any) payable under the Normal Tariff shall be 
 - (baa) declare a country that is a party to the CPTPP to be a specified CPTPP party for the purposes of this Act:
 - (ba) declare a country that is a party to the TPP to be a specified TPP party for the purposes of this Act:
 - (bb) declare a country that is a party to the PACER Plus to be a specified PACER Plus party for the purposes of this Act:
+- (bc) declare a country that is a party to the RCEP to be a specified RCEP party for the purposes of this Act:
 - (c) declare a country to be, or not to be, a least developed country for the purposes of this Act:
 - (d) declare a country to be, or not to be, a less developed country for the purposes of this Act.
 
@@ -306,7 +313,7 @@ Subject to this Act, the duty (if any) payable under the Normal Tariff shall be 
 - (a) declare that, in relation to any specified Tariff items, any rate of duty or exemption from duty otherwise applicable to that country is not to apply to that country:
 - (b) modify, in whole or in part, the Tariff rates of duty applicable to goods from that country.
 
-(3) No modification under subsection (2)(b) relating to a specified TPA party, a specified CPTPP party, a specified TPP party, a specified PACER Plus party, or a specified AANZFTA party may have the effect of imposing on any goods a higher duty than that set out in respect of those goods in the Normal Tariff, unless the Governor-General is satisfied that the modification is—
+(3) No modification under subsection (2)(b) relating to a specified TPA party, a specified RCEP party, a specified CPTPP party, a specified TPP party, a specified PACER Plus party, or a specified AANZFTA party may have the effect of imposing on any goods a higher duty than that set out in respect of those goods in the Normal Tariff, unless the Governor-General is satisfied that the modification is—
 
 - (a) necessary or advisable in the public interest; and
 - (b) consistent with New Zealand's international obligations.
@@ -331,6 +338,8 @@ Subject to this Act, the duty (if any) payable under the Normal Tariff shall be 
 - Section 7A(1)(baa): inserted, on 30 December 2018, by [section 81(1)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838405) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 7A(1)(ba): inserted, on 30 December 2018, by [section 81(1)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838405) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 7A(1)(bb): inserted, on 13 December 2020, by [section 5(1)](../2018/29-tariff-pacer-plus-amendment-act-2018.md#LMS18354) of the Tariff (PACER Plus) Amendment Act 2018 (2018 No 29).
+- Section 7A(1)(bc): inserted, on 1 January 2022, by [section 7(1)](../2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md#LMS488295) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
+- Section 7A(3): amended, on 1 January 2022, by [section 7(2)](../2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md#LMS488295) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
 - Section 7A(3): amended, on 13 December 2020, by [section 5(2)](../2018/29-tariff-pacer-plus-amendment-act-2018.md#LMS18354) of the Tariff (PACER Plus) Amendment Act 2018 (2018 No 29).
 - Section 7A(3): amended, on 30 December 2018, by [section 81(2)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838405) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 7A(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -848,7 +857,8 @@ In this section and [sections 15B to 15H](#DLM137516), unless the context otherw
 - (d) the Malaysia FTA; or
 - (e) the Republic of Korea FTA; or
 - (f) the CPTPP; or
-- (g) the TPP
+- (g) the TPP; or
+- (h) the RCEP
 
 **industry**, in relation to any goods, means—
 
@@ -888,6 +898,7 @@ In this section and [sections 15B to 15H](#DLM137516), unless the context otherw
 - Section 15A **free trade agreement** paragraph (e): replaced, on 30 December 2018, by [section 82(1)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838406) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 15A **free trade agreement** paragraph (f): inserted, on 30 December 2018, by [section 82(1)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838406) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 15A **free trade agreement** paragraph (g): inserted, on 30 December 2018, by [section 82(1)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838406) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15A **free trade agreement** paragraph (h): inserted, on 1 January 2022, by [section 8](../2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md#LMS488297) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
 - Section 15A **Malaysia FTA**: inserted, on 1 August 2010, by [section 4(2)](../2010/45-tariff-malaysia-free-trade-agreement-amendment-act-2010.md#DLM2728920) of the Tariff (Malaysia Free Trade Agreement) Amendment Act 2010 (2010 No 45).
 - Section 15A **Republic of Korea FTA**: inserted, on 20 December 2015, by [section 4(2)](../2015/88-tariff-free-trade-agreement-between-new-zealand-and-the-republic-of-korea.md#DLM6485212) of the Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015 (2015 No 88).
 - Section 15A **Thai FTA**: inserted, on 1 October 2008, by [section 7(2)](../2008/49-tariff-amendment-act-2008.md#DLM1314226) of the Tariff Amendment Act 2008 (2008 No 49).
@@ -1086,7 +1097,7 @@ The Minister may extend a transitional safeguard or emergency action measure app
   - (ii) are causing, or threatening to cause, serious injury to an industry producing a like or directly competitive good; and
 - (b) there exist,—
   - (i) in relation to a provisional transitional safeguard measure to be applied under the Thai FTA, highly unusual and critical circumstances; or
-  - (ii) in relation to a provisional transitional safeguard measure to be applied under the China FTA, the AANZFTA, the Malaysia FTA, or the Republic of Korea FTA, critical circumstances; and
+  - (ii) in relation to a provisional transitional safeguard measure to be applied under the China FTA, the AANZFTA, the Malaysia FTA, the Republic of Korea FTA, or the RCEP, critical circumstances; and
 - (c) the delay in applying a transitional safeguard measure under [section 15F](#DLM137524) would cause serious injury to the industry which would be difficult to repair.
 
 (2) A provisional transitional safeguard measure applies on and from—
@@ -1122,6 +1133,7 @@ The Minister may extend a transitional safeguard or emergency action measure app
 - Section 15H: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
 - Section 15H(1)(a): amended, on 1 October 2008, by [section 11(1)](../2008/49-tariff-amendment-act-2008.md#DLM1314238) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15H(1)(b): substituted, on 1 October 2008, by [section 11(2)](../2008/49-tariff-amendment-act-2008.md#DLM1314238) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15H(1)(b)(ii): amended, on 1 January 2022, by [section 9](../2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md#LMS488298) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
 - Section 15H(1)(b)(ii): amended, on 20 December 2015, by [section 5](../2015/88-tariff-free-trade-agreement-between-new-zealand-and-the-republic-of-korea.md#DLM6485216) of the Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015 (2015 No 88).
 - Section 15H(1)(b)(ii): amended, on 1 August 2010, by [section 5](../2010/45-tariff-malaysia-free-trade-agreement-amendment-act-2010.md#DLM2728923) of the Tariff (Malaysia Free Trade Agreement) Amendment Act 2010 (2010 No 45).
 - Section 15H(4)(b): amended, on 1 October 2008, by [section 11(3)](../2008/49-tariff-amendment-act-2008.md#DLM1314238) of the Tariff Amendment Act 2008 (2008 No 49).
@@ -1332,6 +1344,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40): [Part 2](../2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md#LMS488299)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
