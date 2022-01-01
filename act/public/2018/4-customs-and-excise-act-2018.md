@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Customs and Excise Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 January 2022
 
 **Assent:** 29 March 2018
 
@@ -10365,14 +10365,19 @@ Subject to any limitation imposed by regulations, the chief executive may, witho
 (6) In this section, **free trade agreement** means—
 
 - (a) the Free Trade Agreement between the Government of New Zealand and the Government of the People’s Republic of China done at Beijing on 7 April 2008 (the **China FTA**); or
-- (b) the Agreement Establishing the ASEAN–Australia–New Zealand Free Trade Area done at Cha-am, Phetchaburi, Thailand on 27 February 2009 (**AANZFTA**).
+- (b) the Agreement Establishing the ASEAN–Australia–New Zealand Free Trade Area done at Cha-am, Phetchaburi, Thailand on 27 February 2009 (**AANZFTA**); or
+- (c) the Regional Comprehensive Economic Partnership done at Hanoi, Vietnam, on 15 November 2020 (the **RCEP**).
 
 (7) In this section, **party to a free trade agreement** means—
 
 - (a) in relation to the China FTA, the People’s Republic of China:
-- (b) in relation to AANZFTA, a specified AANZFTA party (*see* subsection (8)).
+- (b) in relation to AANZFTA, a specified AANZFTA party (*see* subsection (8)):
+- (c) in relation to the RCEP, a specified RCEP party (*see* subsection (8)).
 
-(8) The Governor-General may, by Order in Council, declare a country that is a party to AANZFTA to be a specified AANZFTA party for the purposes of this section.
+(8) For the purposes of this section, the Governor-General may, by Order in Council, declare—
+
+- (a) a country that is a party to AANZFTA to be a specified AANZFTA party:
+- (b) a country that is a party to the RCEP to be a specified RCEP party.
 
 (9) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -10390,6 +10395,9 @@ Subject to any limitation imposed by regulations, the chief executive may, witho
 
 <details><summary>Amendment history</summary>
 
+- Section 435(6)(c): inserted, on 1 January 2022, by [section 4(1)](../2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md#LMS488287) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
+- Section 435(7)(c): inserted, on 1 January 2022, by [section 4(2)](../2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md#LMS488287) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
+- Section 435(8): replaced, on 1 January 2022, by [section 4(3)](../2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md#LMS488287) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40).
 - Section 435(9): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -16401,6 +16409,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40): [Part 1](../2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md#LMS488288)
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
 
