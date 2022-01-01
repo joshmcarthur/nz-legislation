@@ -9,9 +9,9 @@ assent: "2013-12-03"
 
 # Financial Reporting Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 January 2022
 
 **Assent:** 3 December 2013
 
@@ -1598,8 +1598,8 @@ The purpose of this subpart is to—
 
 (1) For the purposes of an enactment that refers to this section, an entity (other than an overseas company or a subsidiary of an overseas company) is **large** in respect of an accounting period if at least 1 of the following paragraphs applies:
 
-- (a) as at the balance date of each of the 2 preceding accounting periods, the total assets of the entity and its subsidiaries (if any) exceed $60 million:
-- (b) in each of the 2 preceding accounting periods, the total revenue of the entity and its subsidiaries (if any) exceeds $30 million.
+- (a) as at the balance date of each of the 2 preceding accounting periods, the total assets of the entity and its subsidiaries (if any) exceed $66 million:
+- (b) in each of the 2 preceding accounting periods, the total revenue of the entity and its subsidiaries (if any) exceeds $33 million.
 
 **Example**
 
@@ -1609,14 +1609,14 @@ ABC Limited has an accounting period of 1 April 2014 to 31 March 2015.
 
 The balance dates of the 2 preceding periods are 31 March 2013 and 31 March 2014. As at 31 March 2013, ABC Limited and its subsidiaries had total assets of $50 million. As at 31 March 2014, those total assets were $55 million.
 
-During the period 1 April 2012 to 31 March 2013, ABC Limited and its subsidiaries had total revenue of $25 million. During the period 1 April 2013 to 31 March 2014, that total revenue was $35 million. Given that the $30 million threshold in paragraph (b) is crossed in only 1 of those preceding periods, paragraph (b) is not satisfied.
+During the period 1 April 2012 to 31 March 2013, ABC Limited and its subsidiaries had total revenue of $25 million. During the period 1 April 2013 to 31 March 2014, that total revenue was $35 million. Given that the $33 million threshold in paragraph (b) is crossed in only 1 of those preceding periods, paragraph (b) is not satisfied.
 
 ABC Limited is not a large company in relation to the accounting period of 1 April 2014 to 31 March 2015.
 
 (2) For the purposes of an enactment that refers to this section, an overseas company or a subsidiary of an overseas company is **large** in respect of an accounting period if at least 1 of the following paragraphs applies:
 
-- (a) as at the balance date of each of the 2 preceding accounting periods, the total assets of the entity and its subsidiaries (if any) exceed $20 million:
-- (b) in each of the 2 preceding accounting periods, the total revenue of the entity and its subsidiaries (if any) exceeds $10 million.
+- (a) as at the balance date of each of the 2 preceding accounting periods, the total assets of the entity and its subsidiaries (if any) exceed $22 million:
+- (b) in each of the 2 preceding accounting periods, the total revenue of the entity and its subsidiaries (if any) exceeds $11 million.
 
 (3) Despite subsections (1) and (2), an entity is not large in respect of an accounting period (**period A**) if—
 
@@ -1639,6 +1639,11 @@ ABC Limited is not a large company in relation to the accounting period of 1 Apr
 
 <details><summary>Amendment history</summary>
 
+- Section 45(1)(a): amended, on 1 January 2022, by [regulation 4(1)](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549134) of the Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307).
+- Section 45(1)(b): amended, on 1 January 2022, by [regulation 4(2)](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549134) of the Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307).
+- Section 45(1) example: amended, on 1 January 2022, by [regulation 4(3)](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549134) of the Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307).
+- Section 45(2)(a): amended, on 1 January 2022, by [regulation 4(4)](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549134) of the Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307).
+- Section 45(2)(b): amended, on 1 January 2022, by [regulation 4(5)](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549134) of the Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307).
 - Section 45(3): replaced, on 1 July 2015, by [section 10](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188324) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 
 </details>
@@ -1647,7 +1652,13 @@ ABC Limited is not a large company in relation to the accounting period of 1 Apr
 
 #### 46 Meaning of specified not-for-profit entity
 
-For the purposes of an enactment that refers to this section, an entity is a **specified not-for-profit entity** in respect of an accounting period if, in each of the 2 preceding accounting periods of the entity, the total operating payments of the entity are $125,000 or more.
+For the purposes of an enactment that refers to this section, an entity is a **specified not-for-profit entity** in respect of an accounting period if, in each of the 2 preceding accounting periods of the entity, the total operating payments of the entity are $140,000 or more.
+
+<details><summary>Amendment history</summary>
+
+- Section 46: amended, on 1 January 2022, by [regulation 5](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549135) of the Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307).
+
+</details>
 
 <a id="DLM5206503"></a>
 
@@ -2250,6 +2261,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021 (2021 No 39): [Part 3](../2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md#LMS479800)
+
+Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307): [regulations 4](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549134), [5](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549135)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 54](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS507302)
 
