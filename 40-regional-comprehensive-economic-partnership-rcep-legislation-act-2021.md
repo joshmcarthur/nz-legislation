@@ -9,11 +9,19 @@ assent: "2021-10-27"
 
 # Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/40/en/2021-10-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/40/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2022
 
 **Assent:** 27 October 2021
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Foreign Affairs and Trade.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -40,6 +48,12 @@ This Act is the Regional Comprehensive Economic Partnership (RCEP) Legislation A
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): this Act brought into force, on 1 January 2022, by [clause 2](../../../secondary-legislation/pco-drafted/2021/403-regional-comprehensive-economic-partnership-rcep-legislation-act-commencement.md#LMS568274) of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act Commencement Order 2021 (SL 2021/403).
+
+</details>
 
 <a id="LMS488288"></a>
 
@@ -152,20 +166,22 @@ In the notes to the Tariff, note 3, after the item relating to a country that is
 > | --- | --- |
 > | Country that is a specified RCEP party | RCEP |
 
-**Legislative history**
+**Notes**
 
-2021-05-04 Introduction (Bill 33–1)
+### 1 General
 
-2021-05-18 First reading and referral to Foreign Affairs, Defence and Trade Committee
+This is a consolidation of the Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2021-09-03 Reported from Foreign Affairs, Defence and Trade Committee
+### 2 Legal status
 
-2021-09-28 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2021-10-19 Committee of the whole House (Bill 33–2)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2021-10-21 Third reading
+### 3 Editorial and format changes
 
-2021-10-27 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+### 4 Amendments incorporated in this consolidation
+
+[Regional Comprehensive Economic Partnership (RCEP) Legislation Act Commencement Order 2021](../../../secondary-legislation/pco-drafted/2021/403-regional-comprehensive-economic-partnership-rcep-legislation-act-commencement.md#LMS568270) (SL 2021/403)
