@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Forestry Sector) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2021-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2021
+**Version as at:** 1 January 2022
 
 Anand Satyanand, Governor-General
 
@@ -78,12 +78,7 @@ These regulations apply on and after 1 January 2008.
 
 **FMA information** means information collected in accordance with [regulation 22B(1)(c)](#DLM3983424)
 
-**FMA participant**—
-
-- (a) means a post-1989 forest land participant who has 100 or more hectares of registered post-1989 forest land at any time during a mandatory emissions return period; but
-- (b) excludes any post-1989 forest land participant—
-  - (i) who had 100 or more hectares of registered post-1989 forest land before this definition came into force; but
-  - (ii) who otherwise has fewer than 100 hectares of registered post-1989 forest land from the date this definition comes into force until the end of the first commitment period
+**FMA participant**, in relation to a mandatory emissions return period, means a post-1989 forest land participant who has 100 or more hectares of registered post-1989 forest land at any time during that period
 
 **forest type**, in relation to a hectare of forest land, means the forest type determined under—
 
@@ -165,7 +160,7 @@ These regulations apply on and after 1 January 2008.
 - Regulation 4(1) **basal area**: inserted, on 1 October 2010, by [regulation 4(1)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048745) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
 - Regulation 4(1) **FMA**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(1) **FMA information**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
-- Regulation 4(1) **FMA participant**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 4(1) **FMA participant**: replaced, on 1 January 2022, by [regulation 13](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539394) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
 - Regulation 4(1) **forest type**: inserted, on 19 June 2011, by [regulation 4(4)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(1) **mandatory emissions return period**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(1) **mandatory emissions return period**: amended, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -822,9 +817,25 @@ where—
 
 *C* is the figure for carbon stock per hectare in the above ground residual wood and below ground roots from cleared trees from table 3 or 4 in [Schedule 6](#DLM1633733) for non-FMA participants, or the table required under [regulation 22E](#DLM3983428) for FMA participants, that reflects—<br>- (a) the forest type of the residual wood decaying on the sub-area; and<br>- (b) the age of the trees when cleared; and<br>- (c) where the forest type cleared was *Pinus radiata* and a table in [Schedule 6](#DLM1633733) is being used, the region in which the sub-area is located
 
-*T<sub>SC</sub>* is the number of years up to 10 since the trees were cleared and is equal to the difference between—<br>- (a) the year in which the end of the emissions return period falls (or, if the emissions return period ends on 31 December, the following year); and<br>- (b) the year that the trees were cleared (no matter when in that year the trees were cleared)
+*T<sub>SC</sub>* is the number of years up to 10 since the trees were cleared, meaning,—<br>- (a) when calculating CS<sub>opening</sub> under [regulation 20](#DLM1633731), the difference between—<br>- (i) the year in which the start of the emissions return period falls; and<br>- (ii) the year in which the trees were cleared before that:<br>- (b) when calculating CS<sub>closing</sub> under [regulation 20](#DLM1633731), the difference between—<br>- (i) the year in which the end of the emissions return period falls (or, if the emissions return period ends on 31 December, the following year); and<br>- (ii) the year in which the trees were cleared before that
 
 *T<sub>2</sub>* is the carbon stock of the sub-area from above ground residual wood and below ground roots from any cleared trees, in tonnes of carbon dioxide.
+
+**Example**
+
+**Example for T<sub>SC</sub>**
+
+Trees are cleared at any time during 2014. An emissions return is submitted for the period that starts on 1 January 2018 and ends on 31 December 2022. When calculating CS<sub>opening</sub>, T<sub>SC</sub> is 4 (2018 minus 2014). When calculating CS<sub>closing</sub>, T<sub>SC</sub> is 9 (2023 minus 2014).
+
+(3A) Subclause (3B) applies if—
+
+- (a) the sub-area is an area in which the trees were cleared in one year and then replanted and cleared in a later year or years; and
+- (b) the residual wood from each clearing is treated as decaying under [regulation 22(h)](#DLM1633702).
+
+(3B) In that case,—
+
+- (a) T<sub>2</sub> must be separately calculated under subclause (1)(a)(ii) for each clearing; and
+- (b) those amounts must be added together to give the final T<sub>2</sub>.
 
 (4) Application of the tables in [Schedule 6](#DLM1633733) or any participant-specific table required under [regulation 22E](#DLM3983428) is subject to the rules in [regulation 22](#DLM1633702).
 
@@ -839,8 +850,11 @@ where—
 - Regulation 21(3) formula item C: amended, on 1 September 2011, by [regulation 9(5)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733308) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 21(3) formula item C paragraph (c): amended, on 1 September 2011, by [regulation 9(6)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733308) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 21(3) formula item Y: revoked, on 1 January 2017, by [regulation 8(3)](../2016/216-climate-change-forestry-sector-amendment-regulations-2016.md#DLM6964839) of the Climate Change (Forestry Sector) Amendment Regulations 2016 (LI 2016/216).
-- Regulation 21(3) formula item Tsc: inserted, on 1 January 2017, by [regulation 8(3)](../2016/216-climate-change-forestry-sector-amendment-regulations-2016.md#DLM6964839) of the Climate Change (Forestry Sector) Amendment Regulations 2016 (LI 2016/216).
-- Regulation 21(4) : amended, on 1 September 2011, by [regulation 9(7)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733308) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 21(3) formula item T<sub>SC</sub>: replaced, on 1 January 2022, by [regulation 14(1)](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539375) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
+- Regulation 21(3) example: inserted, on 1 January 2022, by [regulation 14(2)](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539375) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
+- Regulation 21(3A): inserted, on 1 January 2022, by [regulation 14(3)](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539375) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
+- Regulation 21(3B): inserted, on 1 January 2022, by [regulation 14(3)](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539375) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
+- Regulation 21(4): amended, on 1 September 2011, by [regulation 9(7)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733308) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 
 </details>
 
@@ -904,7 +918,7 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
 - (g) if, under paragraph (f) or (fa),—
   - (i) the age of the trees is not a whole number, the age must be rounded to the nearest whole number:
   - (ii) the age of the trees includes 0.5 of a year, the number must be rounded up to the nearest whole number:
-- (h) if trees have been cleared but the land has not been deforested, the residual wood from above ground residual wood and below ground roots from the cleared trees is to be treated as decaying for a period of 10 years from the year of clearing:
+- (h) if trees have been cleared from land while it was post-1989 forest land, the residual wood from above ground residual wood and below ground roots from the cleared trees is to be treated as decaying for a period of 10 years from the year of clearing:
 - (i) if a hectare of forest land contains trees of both mixed species and mixed ages, the average age of the trees in that hectare—
   - (i) is that of the predominant forest species; and
   - (ii) is determined—
@@ -924,6 +938,7 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
 - Regulation 22(fa): inserted, on 1 October 2010, by [regulation 8(3)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048756) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
 - Regulation 22(fa): amended, on 1 January 2013, by [regulation 10](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918720) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
 - Regulation 22(g): amended, on 1 September 2011, by [regulation 10(4)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733409) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 22(h): amended, on 1 January 2022, by [regulation 15](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539376) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
 - Regulation 22(h): amended, on 1 September 2011, by [regulation 10(5)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733409) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 22(i): added, on 1 October 2010, by [regulation 8(4)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048756) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
 
@@ -1466,6 +1481,47 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
 
 </details>
 
+<a id="LMS635799"></a>
+
+#### 22LA Extension of deadline to apply for plots and collect FMA information
+
+(1) An FMA participant may apply to the EPA to extend the deadline of any requirement to do the following (the **requirement**) by a deadline within, or at the end of, a mandatory emissions return period:
+
+- (a) if applicable, to apply to the EPA for the allocation of permanent sample plots to be located on the FMA participant's registered post-1989 forest land:
+- (b) to collect FMA information from permanent sample plots located on the FMA participant's registered post-1989 forest land.
+
+(2) The FMA participant may apply for the extension only if, owing to circumstances beyond their control, they are unable to comply with the requirement by the deadline.
+
+(3) The application must—
+
+- (a) be made at the following time:
+  - (i) if the requirement arises from an addition to or a removal from the FMA participant’s registered post-1989 forest land, at the same time as any application or notification that relates to the addition or removal; or
+  - (ii) if subparagraph (i) does not apply or the FMA participant is unable to satisfy it, as soon as practicable after the circumstances requiring the extension become apparent, but before the end of the mandatory emissions return period; and
+- (b) describe the actions that the FMA participant has taken to attempt to comply with the requirement and state the reasons why the FMA participant has been unable to comply; and
+- (c) be accompanied by evidence that corroborates the information provided under paragraph (b).
+
+(4) If the EPA grants an extension, it must give a notice to the FMA participant that specifies a new deadline by which they must,—
+
+- (a) if applicable, apply for the permanent sample plots and establish them:
+- (b) collect the FMA information and submit it to the EPA.
+
+(5) The EPA must—
+
+- (a) allocate permanent sample plots—
+  - (i) if the FMA participant applies for them by the new deadline; and
+  - (ii) in all other respects, as required by these regulations:
+- (b) produce, and provide to the FMA participant, participant-specific tables—
+  - (i) if the FMA participant submits the FMA information by the new deadline; and
+  - (ii) in all other respects, as required by these regulations.
+
+(6) If the FMA information is collected and submitted by the new deadline, [regulation 22B](#DLM3983424) applies as if the information were collected in the mandatory emissions return period of the original deadline (so that new FMA information must still be collected in the mandatory emissions return period after that).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22LA: inserted, on 1 January 2022, by [regulation 16](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539396) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
+
+</details>
+
 <a id="DLM3983440"></a>
 
 #### 22M Cost recovery for assessment under section 121 of Act
@@ -1766,6 +1822,32 @@ In a clause in this Part, **as amended** means as amended on and from the commen
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 2: inserted, on 1 November 2021, by [regulation 12](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539372) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
+
+</details>
+
+<a id="LMS635802"></a>
+
+#### 3 Collection of information by post-1989 forest land participants
+
+On and from the commencement of this clause, information must be collected under [regulation 19](#DLM1633707) in accordance with these regulations as amended, even if it relates to a period before the commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 1 January 2022, by [regulation 17](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539379) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
+
+</details>
+
+<a id="LMS635805"></a>
+
+#### 4 Calculation of carbon stock changes by post-1989 forest land participants
+
+(1) This clause applies to an emissions return submitted on and from the commencement of this clause.
+
+(2) Any carbon stock change must be calculated under [regulation 20](#DLM1633731) in accordance with these regulations as amended, even if it relates to a period before the commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 1 January 2022, by [regulation 17](../2021/288-climate-change-forestry-sector-amendment-regulations-2021.md#LMS539379) of the Climate Change (Forestry Sector) Amendment Regulations 2021 (LI 2021/288).
 
 </details>
 
