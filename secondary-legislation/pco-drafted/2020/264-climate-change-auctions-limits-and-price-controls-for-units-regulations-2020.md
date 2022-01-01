@@ -10,9 +10,9 @@ gazetted: "2020-09-24"
 
 # Climate Change (Auctions, Limits, and Price Controls for Units) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/264/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/264/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 March 2021
+**Version as at:** 1 January 2022
 
 Patsy Reddy, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 21st day of September 2020
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for the Environment.
 
@@ -986,50 +986,54 @@ rr [14](#LMS376564), [15](#LMS376570)
 
 | **Column 1**<br>**Calendar year** | **Column 2**<br>**New Zealand units available by auction**<br> **(millions)** | **Column 3**<br>**Approved overseas units used**<br> **(millions)** | **Column 4**<br>**Overall limit on units**<br> **(millions)** |
 | --- | --- | --- | --- |
-| 2021 | 26.0 | 0.0 | 34.4 |
 | 2022 | 26.3 | 0.0 | 34.5 |
 | 2023 | 25.6 | 0.0 | 34.5 |
-| 2024 | 24.2 | 0.0 | 32.9 |
-| 2025 | 22.4 | 0.0 | 31.1 |
+| 2024 | 25.0 | 0.0 | 32.9 |
+| 2025 | 23.3 | 0.0 | 29.6 |
+| 2026 | 21.7 | 0.0 | 27.9 |
 
 <a id="LMS382581"></a>
 
 ##### Price control settings
 
-| **Column 1**<br>**Calendar year** | **Column 2**<br>**Minimum price below which units must not be sold by auction** <br> **($)** | **Column 3**<br>**Trigger price for sale of reserve amount of New Zealand units**<br> **($)** | **Column 4**<br>**Reserve amount of New Zealand units**<br> **(millions)** |
+| **Column 1**<br>**Calendar year** | **Column 2**<br>**Minimum price below which units must not be sold by auction**<br> **($)** | **Column 3**<br>**Trigger price for sale of reserve amount of New Zealand units**<br> **($)** | **Column 4**<br>**Reserve amount of New Zealand units**<br> **(millions)** |
 | --- | --- | --- | --- |
-| 2021 | 20.00 | 50.00 | 7.0 |
-| 2022 | 20.40 | 51.00 | 7.0 |
-| 2023 | 20.81 | 52.02 | 7.0 |
-| 2024 | 21.22 | 53.06 | 7.0 |
-| 2025 | 21.65 | 54.12 | 6.9 |
+| 2022 | 30.00 | 70.00 | 7.0 |
+| 2023 | 32.10 | 78.40 | 7.0 |
+| 2024 | 34.35 | 87.81 | 7.0 |
+| 2025 | 36.75 | 98.34 | 6.8 |
+| 2026 | 39.32 | 110.15 | 6.7 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: amended, on 15 March 2021, by [section 17](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438662) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+- Schedule 3: amended, on 1 January 2022, by [regulation 4](../2021/290-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS548488) of the Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2021 (LI 2021/290).
 
 </details>
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 24 September 2020.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Climate Change (Auctions, Limits, and Price Controls for Units) Regulations 2020 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Climate Change (Auctions, Limits, and Price Controls for Units) Regulations 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Auctions, Limits, and Price Controls for Units) Amendment Regulations 2021](../2021/290-climate-change-auctions-limits-and-price-controls-for-units-amendment.md#LMS548482) (LI 2021/290)
 
 Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4): [Part 2](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438663)
