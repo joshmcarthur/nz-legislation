@@ -10,9 +10,9 @@ gazetted: "2017-06-29"
 
 # Health and Safety at Work (Hazardous Substances) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2021-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2022-01-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 June 2021
+**Version as at:** 5 January 2022
 
 Patsy Reddy, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 26th day of June 2017
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -69,6 +69,11 @@ These regulations are the Health and Safety at Work (Hazardous Substances) Regul
 
 (1) In these regulations, unless the context otherwise requires,—
 
+**above ground stationary container** means a stationary container that is—
+
+- (a) fixed to or resting on the ground; or
+- (b) fixed or attached to a structure that is fixed to or resting on the ground
+
 **above ground stationary tank** means a stationary tank that is—
 
 - (a) fixed to or resting on the ground; or
@@ -92,9 +97,20 @@ These regulations are the Health and Safety at Work (Hazardous Substances) Regul
 
 **area of regular habitation** includes any dwelling, hospital, school, airport, commercial premises, office, or other area where people regularly congregate
 
+**AS 1940:2017** means the Australian Standard on The storage and handling of flammable and combustible liquids
+
 **AS 3780—2008 (2nd Edition) (R2009)** means the Australian standard on The Storage and Handling of Corrosive Substances (2008 2nd edition reissued incorporating Amendment No. 1 2009)
 
+**AS/NZS 4452:1997** means the Australian/New Zealand Standard on The storage and handling of toxic substances
+
 **Armed Forces** has the same meaning as in [section 2(1)](../../../act/public/1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
+
+**below ground stationary container**—
+
+- (a) means a stationary container that is situated below ground; and
+- (b) includes—
+  - (i) a stationary container over which the ground has been raised to provide cover for the container; and
+  - (ii) a stationary container covered by incombustible material other than the ground
 
 **certified handler** means a person who holds a compliance certificate that certifies that the person meets the competency requirements for certified handlers specified in [regulation 4.3](#DLM7309752)
 
@@ -372,6 +388,12 @@ These regulations are the Health and Safety at Work (Hazardous Substances) Regul
 
 **refrigerated liquefied gas** means a gas that when packaged is partially liquid because of its low temperature
 
+**retail shop** means—
+
+- (a) an area at premises where goods are displayed for sale to the general public or an end user; or
+- (b) an area behind a sales counter where goods are kept for the purpose of selling them to the general public or an end user; or
+- (c) an area where goods are received at the premises and stored before being displayed for sale or placed on the shelves behind the sales counter
+
 **SADT** or **self-accelerating decomposition temperature** has the same meaning as in the Hazardous Substances (Minimum Degrees of Hazard) Notice 2017
 
 **safe work instrument** means an instrument approved by the Minister for Workplace Relations and Safety under [section 227](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977229) of the Act
@@ -500,8 +522,13 @@ SR 2001/116 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **above ground stationary container**: inserted, on 5 January 2022, by [regulation 4](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576414) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 3(1) **AS 1940:2017**: inserted, on 5 January 2022, by [regulation 4](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576414) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 3(1) **AS/NZS 4452:1997**: inserted, on 5 January 2022, by [regulation 4](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576414) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 3(1) **below ground stationary container**: inserted, on 5 January 2022, by [regulation 4](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576414) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
 - Regulation 3(1) **handle** paragraph (b): amended, on 1 December 2017, by [regulation 5(1)](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491804) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
 - Regulation 3(1) **portable tank**: inserted, on 1 December 2017, by [regulation 5(2)](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491804) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
+- Regulation 3(1) **retail shop**: inserted, on 5 January 2022, by [regulation 4](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576414) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
 - Regulation 3(1) **transportable container** paragraph (a): amended, on 1 December 2017, by [regulation 5(3)](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491804) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
 - Regulation 3(1) **vulnerable facility** paragraph (c): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
@@ -643,7 +670,7 @@ where—
 - (a) sum only substances of the same subclass (for example, class 3.1A, 3.1B, and 3.1C substances); and
 - (b) include only those classes that trigger the requirement.
 
-(3) The threshold quantity-ratio sum for class 6 and 8 substances must include both classes unless the substances are incompatible as specified in [Schedule 15](#DLM7311301) and are stored separately.
+(3) The threshold quantity-ratio sum for class 6 and 8 substances must include both classes unless the substances are incompatible with each other as described in [Schedule 15](#DLM7311301) and are stored separately.
 
 (4) Unless otherwise specified, the quantity of an organic peroxide must be determined by mass.
 
@@ -655,6 +682,12 @@ where—
 (6) Where a quantity refers to a class 1 substance, that quantity must be a net explosive quantity (**NEQ**), where NEQ is the gross weight less the weight of any construction materials of the article in kilograms (kg).
 
 SR 2001/116 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(3): amended, on 5 January 2022, by [regulation 5](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576415) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 ### Relationship of regulations with safe work instruments
 
@@ -821,14 +854,30 @@ SR 2001/120 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 1.9 Ethanol dilutions
 
-These regulations do not apply to a substance that is an ethanol-water dilution intended for drinking—
+(1) These regulations do not apply to a substance that is an ethanol-water dilution intended for drinking—
 
 - (a) when the substance is stored in containers of a capacity of 5 L or less; or
 - (b) when the ethanol content of the substance is not more than 15% by volume.
 
+(2) Subclause (3) applies to any other ethanol-water dilution intended for drinking.
+
+(3) [Regulations 8.1](#DLM7309863) and [8.3](#DLM7309865) and [Parts 10](#DLM7309988), [11](#DLM7310069), and [17](#DLM7310760) do not apply to the ethanol-water dilution if it is contained and stored as follows:
+
+- (a) the substance is stored in containers at premises used for storing or handling (including processing) ethanol-water dilution intended for drinking; and
+- (b) the containers are constructed in accordance with the requirements of—
+  - (i) sections F4.1-F4.5 and F4.7 of Appendix F of AS 1940:2017; or
+  - (ii) a relevant safe work instrument; and
+- (c) the area at the premises where the substance is stored or handled (including processed)—
+  - (i) complies with—
+    - (A) section F8 of Appendix F of AS 1940:2017; or
+    - (B) a relevant safe work instrument; and
+  - (ii) is equipped with vapour detectors.
+
 <details><summary>Amendment history</summary>
 
-- Regulation 1.9(a): amended, on 1 December 2017, by [regulation 6](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491806) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
+- Regulation 1.9(1)(a): amended, on 1 December 2017, by [regulation 6](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491806) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
+- Regulation 1.9(2): inserted, on 5 January 2022, by [regulation 6](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576416) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 1.9(3): inserted, on 5 January 2022, by [regulation 6](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576416) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
 
 </details>
 
@@ -1383,13 +1432,22 @@ Model Work Health and Safety Regulations r 352 (Aust)
 
 (2) A compliance certificate as a certified handler must state the name, residential address, and work contact information (for example, a street address, email address, or telephone number) of the certified handler.
 
-(3) A compliance certificate as a certified handler remains valid for a period of 5 years from the date of issue.
+(3) A compliance certificate as a certified handler—
+
+- (a) comes into force on the date specified in the certificate; and
+- (b) expires after 5 years.
 
 (4) Before issuing a compliance certificate as a certified handler, a compliance certifier must be satisfied that the handler meets the competency requirements for certified handlers specified in [regulation 4.3](#DLM7309752).
 
 (5) Before renewing an existing compliance certificate as a certified handler, the compliance certifier must be satisfied that the handler continues to meet the competency requirements for certified handlers specified in [regulation 4.3](#DLM7309752).
 
 SR 2001/122 [r 4](../2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md#DLM43138)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4.2(3): replaced, on 5 January 2022, by [regulation 7](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576417) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7309752"></a>
 
@@ -1539,7 +1597,11 @@ SR 2001/123 [r 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (3) Despite subclause (1), in the case of LPG, propane, butane, or isobutane present or likely to be present in a quantity of 50 kg or more, the PCBU must ensure that—
 
 - (a) a fire extinguisher is present; or
-- (b) there is present a hydrant system incorporating a 20 mm diameter hose, fitted with a spray nozzle and of sufficient length to enable water to be directed to all sides of the system’s tank or tanks.
+- (b) there is present a hydrant system or hose reel incorporating a hose that—
+  - (i) is long enough to allow water to be directed to all parts of the place where those hazardous substances are present or likely to be present (including all sides of any container in which those hazardous substances are present or likely to be present); and
+  - (ii) either—
+    - (A) enables a water flow of at least 0.33 L/sec; or
+    - (B) has a nominal bore of at least 19 mm.
 
 (4) This regulation does not apply to an unattended dispensing station where there is stored E10, E85, petrol, aviation gasoline, racing gasoline, kerosene, or diesel fuel for self-service refuelling.
 
@@ -1552,6 +1614,12 @@ SR 2001/123 [r 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5.3(3)(b): replaced, on 5 January 2022, by [regulation 8](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576418) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7309763"></a>
 
@@ -3002,13 +3070,13 @@ SR 2001/116 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 8.7 Ethanol dilutions
 
-[Regulations 8.1](#DLM7309863) and [8.3](#DLM7309865) and [Part 10](#DLM7309988) do not apply to an ethanol-water dilution intended for drinking, if the ethanol content of the substance is more than 15% by volume, if the following requirements are met:
+<details><summary>Amendment history</summary>
 
-- (a) the substance is stored in containers of a capacity greater than 5 L at premises used for storing, processing, or handling alcohol intended for drinking:
-- (b) the area at the premises where the substance is stored is equipped with a drainage and drenching system and a vapour detector designed and constructed in accordance with—
-  - (i) Appendix G of AS 1940—2004—The storage and handling of flammable and combustible liquids; or
-  - (ii) a standard in a relevant safe work instrument:
-- (c) the containers are constructed of stainless steel or of another material specified in a relevant safe work instrument.
+- Regulation 8.7: revoked, on 5 January 2022, by [regulation 9](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576419) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM7309871"></a>
 
@@ -5237,7 +5305,7 @@ SR 2001/116 [r 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (4) The hazardous substance location complies with subclauses (2) and (3) if—
 
 - (a) the boundary of the controlled zone is at a distance from the substance of not less than the relevant distance specified in [table 7](#DLM7311240) or [8](#DLM7311242) in Schedule 9; or
-- (b) the location complies with a standard referred in to in a relevant safe work instrument as a method of meeting the requirements of subclauses (2) and (3).
+- (b) the location complies with a standard referred to in a relevant safe work instrument as a method of meeting the requirements of subclauses (2) and (3).
 
 (5) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -5245,6 +5313,12 @@ SR 2001/116 [r 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2001/116 [r 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10.28(4)(b): amended, on 5 January 2022, by [regulation 10](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576420) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310057"></a>
 
@@ -5263,10 +5337,7 @@ SR 2001/116 [r 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 10.30 Requirement to have secondary containment system for pooling substances
 
-(1) This regulation applies to a place within a workplace if—
-
-- (a) pooling substances that are class 3 or 4 substances in an aggregate quantity greater than the quantity specified in [table 9](#DLM7311244) in Schedule 9 are held, or are reasonably likely to be held, at the place at any time; and
-- (b) the place is not a port, or part of a port facility, that is used to store hazardous substances for 72 hours or less.
+(1) This regulation applies to a place within a workplace if pooling substances that are class 3 or 4 substances in an aggregate quantity greater than the quantity specified in [table 9](#DLM7311244) in Schedule 9 are present, or are reasonably likely to be present, at the place at any time.
 
 (2) The PCBU with management or control of the place must ensure that there is a system in place that, depending on the capacities of the container or containers in which the substances are held, complies with,—
 
@@ -5286,11 +5357,21 @@ SR 2001/116 [r 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) must not be taken into account in determining whether a place is required to have a secondary containment system; and
 - (b) is not required to be located in a secondary containment system.
 
-(6) This regulation does not apply to a place where there is stored—
+(6) This regulation does not apply to the following:
 
-- (a) E10, E85, petrol, aviation gasoline, or racing gasoline in total quantities of less than 1 000 L; or
-- (b) at a farm of not less than 4 ha, E10, E85, petrol, aviation gasoline, racing gasoline, kerosene, or diesel fuel in total quantities of less than 2 000 L and located so that any spillage will not endanger any building or flow into any stream, lake, or natural water; or
-- (c) E10, E85, petrol, aviation gasoline, racing gasoline, kerosene, or diesel fuel in total quantities of less than 2 000 L contained in a tank wagon or in secure containers, each individual container having a capacity of less than 250 L, located so that any spillage will not endanger any building or flow into any stream, lake, or natural water, and where the proposed or actual duration of the storage is for a continuous period of less than 14 days.
+- (a) a port, or part of a port facility, that is used to store hazardous substances for 72 hours or less:
+- (b) a place where E10, E85, petrol, aviation gasoline, or racing gasoline is present (or is reasonably likely to be present) in a total quantity of less than 1,000 L:
+- (c) a place where E10, E85, petrol, aviation gasoline, racing gasoline, kerosene, or diesel fuel is—
+  - (i) present (or is reasonably likely to be present) in total quantities of less than 2,000 L; and
+  - (ii) contained in—
+    - (A) a tank wagon; or
+    - (B) secure containers, each of which has a capacity of less than 250 L; and
+  - (iii) located so that any spillage will not endanger any building or flow into any stream, lake, or natural water; and
+  - (iv) present (or is reasonably likely to be present) for a continuous period of less than 14 days:
+- (d) a farm of 4 ha or more where E10, E85, petrol, aviation gasoline, racing gasoline, kerosene, or diesel fuel is—
+  - (i) present (or is reasonably likely to be present) in a total quantity of less than 2,000 L; and
+  - (ii) located so that any spillage will not endanger any building or flow into any stream, lake, or natural water:
+- (e) hazardous substances in a stationary container system (*see* [regulation 17.99](#DLM7311036)).
 
 (7) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -5299,7 +5380,8 @@ SR 2001/116 [r 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
-- Regulation 10.30(1)(a): replaced, on 1 December 2017, by [regulation 14](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491822) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
+- Regulation 10.30(1): replaced, on 5 January 2022, by [regulation 11(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576421) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 10.30(6): replaced, on 5 January 2022, by [regulation 11(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576421) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
 
 </details>
 
@@ -5518,8 +5600,6 @@ SR 2001/116 [r 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 In this Part, unless the context otherwise requires,—
 
-**AS 1940—2004** means the standard on The storage and handling of flammable and combustible liquids
-
 **AS/NZS 4114.1:2003** means the standard on Spray painting booths, designated spray painting areas and paint mixing rooms—Design, construction and testing
 
 **AS/NZS 3833:2007** means the standard on The storage and handling of mixed classes of dangerous goods, in packages and intermediate bulk containers
@@ -5530,14 +5610,7 @@ In this Part, unless the context otherwise requires,—
 
 **NZS 4541:2013** means the standard on Automatic fire sprinkler systems
 
-**retail shop**—
-
-- (a) means—
-  - (i) an area at premises where goods are displayed for sale to the general public or an end user; or
-  - (ii) an area behind a sales counter where goods are kept for the purpose of selling them to the general public or an end user; and
-- (b) includes an area where goods are received at the premises and stored before being displayed for sale or placed on the shelves behind the sales counter
-
-**retailer of agricultural chemicals** means a retail shop selling agricultural chemicals predominantly to commercial users
+**tank fill transfer point**, in relation to an above ground stationary tank, transportable container, or tank wagon to which the transfer point is connected, means the point (for example, a dispensing device at the end of connected pipework) at which the tank or container is filled
 
 **type 1 workroom** means a building or room—
 
@@ -5596,6 +5669,15 @@ In this Part, unless the context otherwise requires,—
 - (b) has a reinforced concrete roof with a fire-resistance rating of 240/240/240 minutes; and
 - (c) is part of a secondary containment system; and
 - (d) has a door with a fire-resistance rating of -/240/60 minutes unless the building is standalone, in which case a lesser rated door may be used.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11.1 **AS 1940—2004**: revoked, on 5 January 2022, by [regulation 12(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576427) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.1 **retail shop**: revoked, on 5 January 2022, by [regulation 12(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576427) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.1 **retailer of agricultural chemicals**: revoked, on 5 January 2022, by [regulation 12(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576427) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.1 **tank fill transfer point**: inserted, on 5 January 2022, by [regulation 12(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576427) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310101"></a>
 
@@ -5692,16 +5774,16 @@ A PCBU with management or control of work using a hazardous substance to which t
 
 <a id="DLM7310107"></a>
 
-#### 11.7 Duty of PCBU to separate above ground stationary tank, transportable container, tank wagon, and transfer point for class 2.1.1 liquefiable gas from protected places and public places
+#### 11.7 Duty of PCBU to separate above ground stationary tank, transportable container, tank wagon, and tank fill transfer point for class 2.1.1 liquefiable gas from protected places and public places
 
-(1) A PCBU with management or control of an above ground stationary tank, transportable container, or tank wagon that contains a class 2.1.1 liquefiable gas to which this subpart applies, and each transfer point connected to any of them, must ensure that the tank, container, or tank wagon is separated from—
+(1) A PCBU with management or control of an above ground stationary tank, transportable container, or tank wagon that contains a class 2.1.1 liquefiable gas to which this subpart applies must ensure that each of those things and any tank fill transfer point connected to any of them is separated from—
 
 - (a) a protected place by not less than the distance specified in column 2 of [table 3](#DLM7311281) in Schedule 12 opposite the capacity of the above ground stationary tank, transportable container, or tank wagon specified in column 1 of that table:
 - (b) a public place by not less than the distance specified in column 3 of [table 3](#DLM7311281) in Schedule 12 opposite the capacity of the above ground stationary tank, transportable container, or tank wagon specified in column 1 of that table.
 
 (2) Despite subclause (1), a tank fill zone need not be separated from a protected place by any more than 15 m.
 
-(3) Despite subclause (1), a PCBU with management or control of an above ground stationary tank, transportable container, or tank wagon that contains LPG, propane, butane, or isobutane, and each tank fill transfer point connected to them, must ensure that it is separated from—
+(3) Despite subclause (1), a PCBU with management or control of an above ground stationary tank, transportable container, or tank wagon that contains LPG, propane, butane, or isobutane must ensure that each of those things and any tank fill transfer point connected to any of them is separated from—
 
 - (a) a protected place by not less than the distance specified in column 2 of [table 4](#DLM7311283) in Schedule 12 opposite the capacity of the above ground stationary tank, transportable container, or tank wagon specified in column 1 of that table:
 - (b) a public place by not less than the distance specified in column 3 of [table 4](#DLM7311283) in Schedule 12 opposite the capacity of the above ground stationary tank, transportable container, or tank wagon specified in column 1 of that table.
@@ -5712,6 +5794,14 @@ A PCBU with management or control of work using a hazardous substance to which t
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11.7 heading: amended, on 5 January 2022, by [regulation 13(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576428) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.7(1): amended, on 5 January 2022, by [regulation 13(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576428) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.7(3): amended, on 5 January 2022, by [regulation 13(3)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576428) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310108"></a>
 
@@ -5785,7 +5875,7 @@ A PCBU with management or control of work using a hazardous substance to which t
   - (i) each package does not contain more than 20 L of the substance; and
   - (ii) the aggregate quantity of all packages of a class 3.1A, 3.1B, or 3.1C substance held in the storage cabinet does not exceed 250 L; and
   - (iii) the storage cabinet is—
-    - (A) constructed and installed in accordance with sections 4.9.2 and 4.9.5 of AS 1940—2004; or
+    - (A) constructed and installed in accordance with sections 4.9.2 and 4.9.5 of AS 1940:2017; or
     - (B) constructed, installed, independently tested, and certified in compliance with BS EN 14470-1:2004, for a storage cabinet that has a 60-minute or higher fire-resistance rating; or
 - (b) in accordance with a relevant safe work instrument.
 
@@ -5796,6 +5886,7 @@ A PCBU with management or control of work using a hazardous substance to which t
 
 <details><summary>Amendment history</summary>
 
+- Regulation 11.11(3)(a)(iii)(A): amended, on 5 January 2022, by [regulation 14](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576429) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
 - Regulation 11.11(3)(a)(iii)(A): amended, on 1 December 2017, by [regulation 18](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491830) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
 
 </details>
@@ -5866,9 +5957,9 @@ A PCBU with management or control of work using a hazardous substance to which t
 
 <a id="DLM7310115"></a>
 
-#### 11.15 Duty of PCBU to separate transfer point for class 3.1 substance from protected places
+#### 11.15 Duty of PCBU to separate tank fill transfer point for class 3.1 substance from protected places
 
-(1) A PCBU with management or control of a transfer point used to fill a tank wagon with a class 3.1 substance to which this subpart applies must ensure that the transfer point is separated from a protected place by—
+(1) A PCBU with management or control of a tank fill transfer point used to fill a tank wagon with a class 3.1 substance to which this subpart applies must ensure that the tank fill transfer point is separated from a protected place by—
 
 - (a) 10 m in relation to a class 3.1A, 3.1B, or 3.1C substance; or
 - (b) 5 m in relation to a class 3.1D substance.
@@ -5877,6 +5968,13 @@ A PCBU with management or control of work using a hazardous substance to which t
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 11.15 heading: amended, on 5 January 2022, by [regulation 15(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576430) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Section 11.15(1): amended, on 5 January 2022, by [regulation 15(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576430) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310116"></a>
 
@@ -5892,16 +5990,22 @@ A PCBU with management or control of work using a hazardous substance to which t
 - (a) a type 1 workroom; or
 - (b) a type 2 workroom; or
 - (c) a type 3 workroom; or
-- (d) a paint-mixing room that complies with AS/NZS 4114.1:2003.
+- (d) a paint mixing room that complies with AS/NZS 4114.1:2003.
 
 (3) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
+<details><summary>Amendment history</summary>
+
+- Section 11.16(2)(d): amended, on 5 January 2022, by [regulation 16](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576431) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
+
 <a id="DLM7310117"></a>
 
-#### 11.17 Duty to separate building holding package containing class 3.1 substance from protected place
+#### 11.17 Class 3.1 substance used or stored in package or container in building
 
 (1) This regulation applies to every type of building specified in [regulation 11.16(2)](#DLM7310116) in which a class 3.1A, 3.1B, or 3.1C substance to which this subpart applies is—
 
@@ -5910,10 +6014,10 @@ A PCBU with management or control of work using a hazardous substance to which t
 
 (2) A PCBU with management or control of the building must ensure that—
 
-- (a) if the building is a type 1 workroom or paint-mixing room that complies with AS/NZS 4114.1:2003, the building does not hold—
-  - (i) a class 3 substance in a container that is more than 20 L in capacity; and
+- (a) if the building is a paint mixing room that complies with AS/NZS 4114.1:2003, the building does not hold—
+  - (i) a class 3 substance in a container that is more than 20 L in capacity; or
   - (ii) an aggregate quantity of class 3 substances of more than 450 L; and
-- (b) if the building is a type 2 or type 3 workroom, the building does not hold more than—
+- (b) if the building is a type 1, type 2, or type 3 workroom, the building does not hold more than—
   - (i) for a class 3.1A or 3.1B substance, an aggregate quantity of 7 500 L (as calculated in accordance with subclause (3)); or
   - (ii) for a class 3.1C substance, 10 000 L; and
 - (c) the building is constructed so as to hold any quantity of a class 3.1A or 3.1B substance that exceeds 60 L, or a quantity of a class 3.1C substance that exceeds 100 L, as close as practicable to ground level.
@@ -5925,7 +6029,7 @@ A PCBU with management or control of work using a hazardous substance to which t
 - (a) for a class 3.1A or 3.1B substance, the distance specified in whichever of columns 2, 3, and 4 of [table 8](#DLM7311291) in Schedule 12 relates to that type of building opposite the aggregate quantity of the hazardous substance specified in column 1 of that table:
 - (b) for a class 3.1C substance, the distance specified in whichever of columns 2, 3, and 4 of [table 8](#DLM7311291) in Schedule 12 relates to that type of building opposite the aggregate quantity of the hazardous substance specified in column 1 of that table.
 
-(5) Despite subclauses (1) to (4), if the maximum quantity of class 3.1 substances used in any building at any one time does not exceed 60 L of classes 3.1A and 3.1B substances in aggregate, or 250 L of class 3.1C substances, the use of those hazardous substances other than in a type 1, type 2, or type 3 workroom is permitted if the PCBU ensures that the following conditions are complied with:
+(5) Despite subclauses (1) to (4), if the maximum quantity of class 3.1 substances used in any building at any one time does not exceed 60 L of classes 3.1A and 3.1B substances in aggregate, or 250 L of class 3.1C substances, the use of those hazardous substances other than in a type 1, type 2, or type 3 workroom, or in a paint mixing room that complies with AS/NZS 4114.1:2003, is permitted if the PCBU ensures that the following conditions are complied with:
 
 - (a) the building must be occupied by the same organisation that is storing the hazardous substances; and
 - (b) that part of the building in which the activity involving exposure of the hazardous substances to the atmosphere is being carried out must be constructed of fire-resistant materials to at least 6 m in all directions from any container in which hazardous substances are used; and
@@ -5936,6 +6040,16 @@ A PCBU with management or control of work using a hazardous substance to which t
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11.17 heading: replaced, on 5 January 2022, by [regulation 17(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576432) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.17(2)(a): amended, on 5 January 2022, by [regulation 17(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576432) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.17(2)(a)(i): amended, on 5 January 2022, by [regulation 17(3)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576432) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.17(2)(b): amended, on 5 January 2022, by [regulation 17(4)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576432) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.17(5): amended, on 5 January 2022, by [regulation 17(5)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576432) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310118"></a>
 
@@ -6027,14 +6141,14 @@ This subpart applies to a class 2.1.1, 2.1.2, or 3.1 substance that is present a
 
 #### 11.21 Duty to separate above ground stationary tank, transportable container, or tank wagon and tank fill transfer point for class 2.1.1 liquefiable gas from protected places and public places
 
-(1) A PCBU with management or control of an above ground stationary tank, transportable container, or a tank wagon that contains a class 2.1.1 liquefiable gas to which this subpart applies must ensure that each of those things and the tank fill transfer point connected to any or all of them is separated from—
+(1) A PCBU with management or control of an above ground stationary tank, transportable container, or tank wagon that contains a class 2.1.1 liquefiable gas to which this subpart applies must ensure that each of those things and any tank fill transfer point connected to any of them is separated from—
 
 - (a) a protected place by not less than the distance specified in column 2 of [table 3](#DLM7311281) in Schedule 12 opposite the capacity of the above ground stationary tank, transportable container, or tank wagon specified in column 1 of that table:
 - (b) a public place by not less than the distance specified in column 3 of [table 3](#DLM7311281) in Schedule 12 opposite the capacity of the above ground stationary tank, transportable container, or tank wagon specified in column 1 of that table.
 
 (2) However, a tank fill transfer point need not be separated from a protected place by any more than 15 m.
 
-(3) Despite subclause (1), a PCBU with management or control of an above ground stationary tank, transportable container, or tank wagon that contains LPG, propane, butane, or isobutane and each tank fill transfer point connected to any or all of them must ensure that any of those things is separated from—
+(3) Despite subclause (1), a PCBU with management or control of an above ground stationary tank, transportable container, or tank wagon that contains LPG, propane, butane, or isobutane must ensure that each of those things and any tank fill transfer point connected to any of them is separated from—
 
 - (a) a protected place by not less than the distance specified in column 2 of [table 4](#DLM7311283) in Schedule 12 opposite the capacity of the above ground stationary tank, transportable container, or tank wagon specified in column 1 of that table:
 - (b) a public place by not less than the distance specified in column 3 of [table 4](#DLM7311283) in Schedule 12 opposite the capacity of the above ground stationary tank, transportable container, or tank wagon specified in column 1 of that table.
@@ -6046,11 +6160,19 @@ This subpart applies to a class 2.1.1, 2.1.2, or 3.1 substance that is present a
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 11.21(1): amended, on 5 January 2022, by [regulation 18(1)(a)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576433) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.21(1): amended, on 5 January 2022, by [regulation 18(1)(b)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576433) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.21(3): amended, on 5 January 2022, by [regulation 18(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576433) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
+
 <a id="DLM7310123"></a>
 
 #### 11.22 Duty to separate cylinder filling stations for class 2.1.1A liquefiable gas from protected places or public places
 
-(1) A PCBU who installs or operates a cylinder filling station must ensure that the station is separated by at least—
+(1) A PCBU who installs or operates a cylinder filling station for class 2.1.1A liquefiable gas must ensure that the station is separated by at least—
 
 - (a) 15 m from any protected place or public place if the quantity of class 2.1.1A liquefiable gas stored in cylinders at the filling station is 1 000 kg or more:
 - (b) 8 m from any protected place or public place if the quantity of class 2.1.1A liquefiable gas stored in cylinders at the filling station is more than 100 kg but less than 1 000 kg:
@@ -6061,11 +6183,17 @@ This subpart applies to a class 2.1.1, 2.1.2, or 3.1 substance that is present a
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 11.22(1): amended. on 5 January 2022, by [regulation 19](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576434) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
+
 <a id="DLM7310124"></a>
 
 #### 11.23 Duty to separate building holding class 2.1.2 flammable aerosols and threaded or self-sealing gas cartridges of LPG from protected place
 
-(1) This regulation applies to a building that holds class 2.1.2 flammable aerosols and threaded or self-sealing gas cartridges of LPG of not more than 1 000 ml water capacity manufactured to EN 417:2012 or a design standard approved under [Part 13](#DLM7310233), the aggregate capacity of which exceeds 3 000 L.
+(1) This regulation applies to a building that holds class 2.1.2 flammable aerosols and threaded or self-sealing gas cartridges of LPG of not more than 1 000 ml water capacity manufactured to EN 417:2012 or a design standard approved under [Part 15](#DLM7310450), the aggregate capacity of which exceeds 3 000 L.
 
 (2) A PCBU with management or control of a building must ensure that the building is separated from a protected place by not less than 3 m unless a lesser separation distance is permitted under any of [regulations 11.24 to 11.27](#DLM7310125).
 
@@ -6073,6 +6201,12 @@ This subpart applies to a class 2.1.1, 2.1.2, or 3.1 substance that is present a
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11.23(1): amended, on 5 January 2022, by [regulation 20](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576435) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310125"></a>
 
@@ -6173,7 +6307,7 @@ A separation distance of less than 3 m is permitted under [regulation 11.23(2)](
 
 (2) A PCBU with management or control of an above ground stationary tank, transportable container, or tank wagon that has multiple compartments must ensure that the separation distance to a protected place or public place is based on the aggregate volume of the compartments and the lowest flash point substance stored in any of the compartments.
 
-(3) Despite subclause (1), a PCBU with management or control of an above ground stationary tank that is manufactured and design certified to the requirements of SwRI 93-01 may locate the tank at a distance of not less than 50% of the separation distances prescribed in subclause (1).
+(3) Despite subclause (1), a PCBU with management or control of an above ground stationary tank that is manufactured and design certified to the requirements of SwRI 95-03 may locate the tank at a distance of not less than 50% of the separation distances prescribed in subclause (1).
 
 (4) This regulation does not apply to a stationary tank that complies with [regulation 17.63(3)(b), (c), or (d)](#DLM7310991).
 
@@ -6181,6 +6315,12 @@ A separation distance of less than 3 m is permitted under [regulation 11.23(2)](
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11.28(3): amended, on 5 January 2022, by [regulation 21](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576436) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310132"></a>
 
@@ -6201,7 +6341,7 @@ A separation distance of less than 3 m is permitted under [regulation 11.23(2)](
   - (i) each package does not contain more than 20 L of the substance; and
   - (ii) the aggregate quantity of all packages of class 3.1A, 3.1B, or 3.1C substance does not exceed 250 L; and
   - (iii) the storage cabinet is—
-    - (A) constructed and installed in accordance with sections 4.9.2, 4.9.5, and 4.9.7 of AS 1940—2004; or
+    - (A) constructed and installed in accordance with sections 4.9.2, 4.9.5, and 4.9.7 of AS 1940:2017; or
     - (B) constructed, installed, independently tested, and certified in compliance with BS EN 14470-1:2004, for a storage cabinet that has a 60-minute or higher fire-resistance rating; or
 - (b) in accordance with a relevant safe work instrument.
 
@@ -6214,6 +6354,12 @@ A separation distance of less than 3 m is permitted under [regulation 11.23(2)](
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11.29(3)(a)(iii)(A): amended, on 5 January 2022, by [regulation 22](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576437) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310133"></a>
 
@@ -6272,21 +6418,28 @@ A separation distance of less than 3 m is permitted under [regulation 11.23(2)](
 
 <a id="DLM7310135"></a>
 
-#### 11.32 Storage of class 3.1 substances in retail stores
+#### 11.32 Storage of class 3.1 substances in retail shops
 
-(1) The separation distance from and within a building containing a retail store to which the public has access and at which a class 3.1 substance is held, may be zero if—
+(1) Despite this subpart, the separation distance from and within a building containing a retail shop to which the public has access and at which a class 3.1 substance is held, may be zero if—
 
 - (a) the substance is—
   - (i) available for retail sale; and
   - (ii) contained in closed packages of a capacity of not more than 10 L; and
 - (b) the quantities of the substance are not more than the quantities specified in [table 4](#DLM7311234) in Schedule 9.
 
-(2) This regulation does not apply to a class 3.1B or 3.1C flammable liquid.
+(2) *\[Revoked\]*
 
-(3) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
+(3) *\[Revoked\]*
 
-- (a) for an individual, to a fine not exceeding $10,000:
-- (b) for any other person, to a fine not exceeding $50,000.
+<details><summary>Amendment history</summary>
+
+- Regulation 11.32 heading: amended, on 5 January 2022, by [regulation 23(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576438) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.32(1): amended, on 5 January 2022, by [regulation 23(2)(a)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576438) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.32(1): amended, on 5 January 2022, by [regulation 23(2)(b)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576438) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.32(2): revoked, on 5 January 2022, by [regulation 23(3)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576438) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.32(3): revoked, on 5 January 2022, by [regulation 23(3)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576438) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310136"></a>
 
@@ -6294,7 +6447,7 @@ A separation distance of less than 3 m is permitted under [regulation 11.23(2)](
 
 (1) This regulation applies to a building—
 
-- (a) that is a retail shop or is a retailer of agricultural chemicals (as defined in [regulation 11.1](#DLM7310070)); and
+- (a) that is a retail shop; and
 - (b) to which the public has access; and
 - (c) in which flammable liquids of classes 3.1B and 3.1C that are available for retail sale are held; and
 - (d) that, if it is a standalone building, is separated from any protected place that is external to the building by—
@@ -6302,20 +6455,26 @@ A separation distance of less than 3 m is permitted under [regulation 11.23(2)](
   - (ii) a wall that has a fire-resistance rating of at least 240/240/240 minutes and maintains a minimum separation distance of 3 m (this distance being measured around the wall); and
 - (e) that, if it has a wall in common with another building, the common wall has a fire-resistance rating of at least 240/240/240 minutes and maintains a minimum separation distance of 3 m (this distance being measured around the wall).
 
-(2) The separation distance from and within the building may be zero if—
+(2) Despite this subpart, the separation distance from and within the building may be zero if—
 
 - (a) all containers of classes 3.1B and 3.1C flammable liquids are closed, except that paint may be opened briefly for tinting; and
 - (b) classes 3.1B and 3.1C products are separated from—
   - (i) class 2 substances by 1.5 m:
   - (ii) an aggregate quantity of aerosols exceeding 200 L by 1.5 m:
   - (iii) class 5 substances by 3 m; and
-- (c) the retail shop or retailer of agricultural chemicals complies with section 3.4 (General Requirements for Retail Storage) of AS/NZS 3833:2007; and
+- (c) the retail shop complies with section 3.4 (General Requirements for Retail Storage) of AS/NZS 3833:2007; and
 - (d) the quantities of classes 3.1B and 3.1C flammable liquids are not more than the quantities specified in [table 9](#DLM7311293) in Schedule 12.
 
-(3) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
+(3) *\[Revoked\]*
 
-- (a) for an individual, to a fine not exceeding $10,000:
-- (b) for any other person, to a fine not exceeding $50,000.
+<details><summary>Amendment history</summary>
+
+- Regulation 11.33(1)(a): replaced, on 5 January 2022, by [regulation 24(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576439) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.33(2): amended, on 5 January 2022, by [regulation 24(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576439) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.33(2)(c): amended, on 5 January 2022, by [regulation 24(3)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576439) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.33(3): revoked, on 5 January 2022, by [regulation 24(4)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576439) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310137"></a>
 
@@ -6332,9 +6491,9 @@ A separation distance of less than 3 m is permitted under [regulation 11.23(2)](
 
 <a id="DLM7310138"></a>
 
-#### 11.35 Duty to separate transfer point for class 3.1 substance from protected place
+#### 11.35 Duty to separate tank fill transfer point for class 3.1 substance from protected place
 
-(1) A PCBU with management or control of a transfer point used to fill a tank wagon with a class 3.1 substance to which this subpart applies must ensure that the transfer point is separated from a protected place by not less than—
+(1) A PCBU with management or control of a tank fill transfer point used to fill a tank wagon with a class 3.1 substance to which this subpart applies must ensure that the tank fill transfer point is separated from a protected place by not less than—
 
 - (a) 10 m in relation to a class 3.1A, 3.1B, or 3.1C substance; or
 - (b) 5 m in relation to a class 3.1D substance.
@@ -6343,6 +6502,13 @@ A separation distance of less than 3 m is permitted under [regulation 11.23(2)](
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11.35 heading: amended, on 5 January 2022, by [regulation 25(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576440) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.35(1): amended, on 5 January 2022, by [regulation 25(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576440) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310139"></a>
 
@@ -6367,7 +6533,7 @@ A separation distance of less than 3 m is permitted under [regulation 11.23(2)](
 
 <a id="DLM7310140"></a>
 
-#### 11.37 Separation of building holding package containing class 3.1 substance from protected place
+#### 11.37 Class 3.1 substance used or stored in package or container in building
 
 (1) This regulation applies to each type of building specified in [regulation 11.36(2)](#DLM7310139) in which a class 3.1A, 3.1B, or 3.1C substance to which this subpart applies is—
 
@@ -6376,10 +6542,10 @@ A separation distance of less than 3 m is permitted under [regulation 11.23(2)](
 
 (2) A PCBU with management or control of a building must ensure that,—
 
-- (a) if the building is a type 1 workroom or paint mixing room that complies with AS/NZS 4114.1:2003, the building does not hold—
-  - (i) a class 3 substance in a container that is more than 20 L in capacity; and
+- (a) if the building is a paint mixing room that complies with AS/NZS 4114.1:2003, the building does not hold—
+  - (i) a class 3 substance in a container that is more than 20 L in capacity; or
   - (ii) an aggregate quantity of class 3 substances of more than 450 L; and
-- (b) if the building is a type 2 or type 3 workroom, the building does not hold more than,—
+- (b) if the building is a type 1, type 2, or type 3 workroom, the building does not hold more than,—
   - (i) for class 3.1A and 3.1B substances, an aggregate quantity of 7 500 L; or
   - (ii) for a class 3.1C substance, an aggregate quantity of 10 000 L; and
 - (c) the building is constructed so as to hold any class 3.1A or 3.1B substance that exceeds 60 L in quantity, or a class 3.1C substance that exceeds 100 L in quantity, as close as practicable to ground level.
@@ -6391,7 +6557,7 @@ A separation distance of less than 3 m is permitted under [regulation 11.23(2)](
 - (a) for a class 3.1A or 3.1B substance, the distance specified in whichever of columns 2, 3, and 4 of [table 8](#DLM7311291) in Schedule 12 relates to that type of building opposite the aggregate in quantity of the hazardous substance specified in column 1 of that table; or
 - (b) for a class 3.1C substance, the distance specified in whichever of columns 2, 3, and 4 of [table 8](#DLM7311291) in Schedule 12 relates to that type of building opposite the aggregate quantity of the hazardous substance specified in column 1 of that table.
 
-(5) Despite subclauses (1) to (4), if the maximum quantity of class 3.1 substances used in any building at any one time does not exceed 60 L of classes 3.1A and 3.1B substances in aggregate, or 250 L of class 3.1C substances, the use of those hazardous substances other than in a type 1, type 2, or type 3 workroom is permitted if the PCBU ensures that the following conditions are complied with:
+(5) Despite subclauses (1) to (4), if the maximum quantity of class 3.1 substances used in any building at any one time does not exceed 60 L of classes 3.1A and 3.1B substances in aggregate, or 250 L of class 3.1C substances, the use of those hazardous substances other than in a type 1, type 2, or type 3 workroom, or in a paint mixing room that complies with AS/NZS 4114.1:2003, is permitted if the PCBU ensures that the following conditions are complied with:
 
 - (a) the building must be occupied by the same organisation that is storing the hazardous substances; and
 - (b) that part of the building in which the activity involving exposure of the hazardous substances to the atmosphere is being carried out must be constructed of fire-resistant materials to at least 6 m in all directions from any container in which hazardous substances are used; and
@@ -6402,6 +6568,16 @@ A separation distance of less than 3 m is permitted under [regulation 11.23(2)](
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11.37 heading: replaced, on 5 January 2022, by [regulation 26(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576441) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.37(2)(a): amended, on 5 January 2022, by [regulation 26(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576441) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.37(2)(a)(i): amended, on 5 January 2022, by [regulation 26(3)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576441) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.37(2)(b): amended, on 5 January 2022, by [regulation 26(4)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576441) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 11.37(5): amended, on 5 January 2022, by [regulation 26(5)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576441) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310141"></a>
 
@@ -6477,8 +6653,14 @@ is between any 2 successive capacities or quantities (an **intermediate capacity
 
 - (a) the quantity and location of the relevant hazardous substance, and any other hazardous substance located at the place at a workplace; and
 - (b) the capacity of any fire-fighting facilities at that place; and
-- (c) the fire-resistance rating of any structure (for example, walls, floors, ceilings, and doors) that contains the hazardous substance; and
+- (c) the fire-resistance rating of any structure (for example, a wall, floor, ceiling, or door) that contains the hazardous substance; and
 - (d) for a hazardous substance in an above ground stationary tank, whether the design and construction of the tank will protect the tank from fire.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11.40(2)(c): amended, on 5 January 2022, by [regulation 27](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576442) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310153"></a>
 
@@ -7655,7 +7837,7 @@ SR 2001/116 [r 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) For the purposes of [regulation 12.43(b)](#DLM7310226), if a class 5.2A, 5.2B, 5.2C, or 5.2D substance is required to be secured, the PCBU with management or control of the substance must ensure that it is secured in a container (but not packaging) that conforms to—
 
-- (a) the appropriate construction requirements for containers set out in section 3 of AS 2714—2008; or
+- (a) the appropriate construction requirements for containers set out in sections 2 and 4 of AS 2714—2008; or
 - (b) requirements, concerning containers in which such a substance must be secured, in a relevant safe work instrument.
 
 (2) If a class 5.2E or 5.2F substance is required to be secured, the PCBU with management or control of the substance must ensure that it is secured from access by persons who are not permitted by the PCBU to access the substance.
@@ -7670,6 +7852,12 @@ SR 2001/116 [r 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 **AS 2714—2008** means the Australian Standard on The storage and handling of organic peroxides.
 
 SR 2001/116 [r 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12.45(1)(a): amended, on 5 January 2022, by [regulation 28](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576443) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 ### Controls on transit depots where class 5.2 substances located
 
@@ -7735,8 +7923,6 @@ In this Part, unless the context otherwise requires,—
 
 **application plot** means the part of the application area where the substance is, or is intended to be, directly applied
 
-**AS/NZS 4452:1997** means the Australian/New Zealand Standard on The storage and handling of toxic substances
-
 **biocidal action**, in relation to a hazardous substance, means mortality, inhibited growth, or inhibited reproduction in an organism that the substance can cause
 
 **compatible**, in relation to a class 6 or 8 substance, means—
@@ -7770,6 +7956,12 @@ In this Part, unless the context otherwise requires,—
 **year** means a calendar year.
 
 SR 2001/117 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md), [52](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13.1 **AS/NZS 4452:1997**: revoked, on 5 January 2022, by [regulation 29](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576445) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 ### Exemption from Part 13
 
@@ -7953,7 +8145,7 @@ SR 2001/117 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) under the personal control of a certified handler; or
 - (b) appropriately secured from access by persons other than a certified handler or a person who may handle the substance under subclause (2).
 
-(2) However, a substance referred to in subclause (1) may be handled by a person who is not a certified handler—
+(2) Despite subclause (1)(a), the substance may be handled by a person who is not a certified handler—
 
 - (a) if a certified handler—
   - (i) is present at the place where the substance is being handled; and
@@ -7962,7 +8154,12 @@ SR 2001/117 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) in relation to an aerial application of the substance, if the person carrying out the application has a current aerial topdressing rating, aerial spraying rating, or aerial vertebrate toxic agent rating issued under Part 61 of the Civil Aviation Rules:
 - (c) if the person does not require a compliance certificate as a certified handler as provided in [regulation 4.4](#DLM7309753).
 
-(3) This regulation does not apply to a fumigant.
+(3) This regulation does not apply to—
+
+- (a) a fumigant; or
+- (b) a class 6 vertebrate toxic agent to which [regulation 13.19](#DLM7366722) applies, if—
+  - (i) the substance has been applied or laid as described in subclause (1) of that regulation; and
+  - (ii) the relevant PCBU has complied with that regulation in relation to the substance.
 
 (4) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -7970,6 +8167,13 @@ SR 2001/117 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) for any other person, to a fine not exceeding $30,000.
 
 SR 2001/117 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13.9(2): amended, on 5 January 2022, by [regulation 30(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576446) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 13.9(3): replaced, on 5 January 2022, by [regulation 30(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576446) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7366709"></a>
 
@@ -7993,19 +8197,27 @@ SR 2001/117 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) The certified handler requirements specified in [regulation 13.9](#DLM7366708) must be treated as having been complied with if,—
 
-- (a) for a substance being transported on land,—
+- (a) for a packaged substance being transported on land,—
   - (i) the substance is being transported by rail and the person who drives the train that is transporting the substance is fully trained in accordance with a safety system that is referred to in an approved safety case under the [Railways Act 2005](../../../act/public/2005/37-railways-act-2005.md#DLM341567); and
   - (ii) in any other situation, the person who drives, loads, and unloads the vehicle that is transporting the substance—
     - (A) for hire or reward, or in quantities exceeding those set out in Schedule 1 of the Land Transport Rule: Dangerous Goods 2005, has a current dangerous goods endorsement on his or her driver licence:
     - (B) in any other case, complies with the Land Transport Rule: Dangerous Goods 2005:
-- (b) for a substance being transported by sea, one of the following is complied with:
+- (b) for a packaged substance being transported by sea, one of the following is complied with:
   - (i) Part 24A of the Maritime Rules (carriage of cargoes—dangerous goods); or
   - (ii) the International Maritime Dangerous Goods Code:
-- (c) for a substance being transported by air,—
+- (c) for a packaged substance being transported by air,—
   - (i) pilots, aircrew, and airline ground personnel loading and handling the hazardous substance within an aerodrome comply with the Civil Aviation Rules:
   - (ii) pilots engaged in the aerial application of hazardous substances comply with the Civil Aviation Rules.
 
 (2) Subclause (1)(a) does not apply to a tank wagon or transportable container to which [Part 16](#DLM7310672) applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13.11(1)(a): amended, on 5 January 2022, by [regulation 31](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576447) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 13.11(1)(b): amended, on 5 January 2022, by [regulation 31](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576447) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 13.11(1)(c): amended, on 5 January 2022, by [regulation 31](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576447) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7366711"></a>
 
@@ -8192,7 +8404,7 @@ SR 2001/117 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) the substance has been retrieved from the place concerned; or
 - (c) the substance is no longer toxic.
 
-(7) [Regulation 13.9](#DLM7366708) does not apply to a substance after it has been applied or laid in accordance with this regulation.
+(7) *\[Revoked\]*
 
 (8) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -8200,6 +8412,12 @@ SR 2001/117 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) for any other person, to a fine not exceeding $30,000.
 
 SR 2001/117 [r 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13.19(7): revoked, on 5 January 2022, by [regulation 32](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576448) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7366723"></a>
 
@@ -8450,12 +8668,12 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 
 #### 13.29 Duty of PCBU relating to segregation of class 6 and 8 substances
 
-(1) Except where the mixing of a substance with another substance with which it is incompatible is intended, the PCBU with management or control of the place within a workplace where the substance is located must ensure that—
+(1) Except where the mixing of a substance with another substance with which it is incompatible is intended, the PCBU with management or control of the place within a workplace where a class 6 or 8 substance is located must ensure that—
 
 - (a) the substance is not in contact with any substance or material with which it is incompatible; and
 - (b) containers of incompatible substances are stored separately.
 
-(2) For the purposes of this regulation, substances or materials specified in [Schedule 15](#DLM7311301) are incompatible with class 6.1A, 6.1B, 6.1C, 8.2A, 8.2B, and 8.2C substances.
+(2) For the purposes of this regulation, the class 6 or 8 substances specified in the first column of [Schedule 15](#DLM7311301) are incompatible with the corresponding substances specified in the second column of that schedule.
 
 (3) Compliance with clause 1.9.2 of AS/NZS 4452:1997 for class 6 substances and clause 4.3.3 of AS 3780—2008 for class 8 substances is a means of complying with subclause (1).
 
@@ -8463,6 +8681,13 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13.29(1): amended, on 5 January 2022, by [regulation 33(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576449) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 13.29(2): replaced, on 5 January 2022, by [regulation 33(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576449) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 ### Secondary containment requirements for class 6 and 8 pooling substances
 
@@ -8472,7 +8697,7 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 
 (1) This regulation applies to a place within a workplace if—
 
-- (a) an aggregate quantity of class 6 or 8 substances greater than the quantity specified in [Schedule 16](#DLM7311303) is held, or is reasonably likely to be held, at the place at any time; and
+- (a) pooling substances that are class 6 or 8 substances in an aggregate quantity greater than that specified in [Schedule 16](#DLM7311303) are held, or are reasonably likely to be held, at the place at any time; and
 - (b) the place is not a port, or part of a port facility, that is used to store hazardous substances for 72 hours or less.
 
 (2) The PCBU with management or control of the place must ensure that the place has a secondary containment system that complies with [regulation 13.31](#DLM7366738), [13.32](#DLM7366739), [13.33](#DLM7366740), [17.100](#DLM7311037), or [17.101](#DLM7311038), depending on the capacities of the above ground container or containers in which the substances are held.
@@ -8496,7 +8721,7 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 
 <details><summary>Amendment history</summary>
 
-- Regulation 13.30(1)(a): replaced, on 1 December 2017, by [regulation 29(1)](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491852) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
+- Regulation 13.30(1)(a): replaced, on 5 January 2022, by [regulation 34](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576450) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
 - Regulation 13.30(1)(b): amended, on 1 December 2017, by [regulation 29(2)](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491852) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
 
 </details>
@@ -8724,7 +8949,7 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 
 #### 13.38 Compliance certificate required for hazardous substance location
 
-(1) A PCBU with management or control of a hazardous substance location where more than the following quantities of hazardous substance, in solid or liquid form in the following hazard classifications, are present must ensure that the location has a current compliance certificate that certifies compliance with the requirements specified in [regulation 13.34](#DLM7366742):
+(1) A PCBU with management or control of a hazardous substance location where more than the following quantities of hazardous substance, in solid or liquid form in the following hazard classifications, are present must ensure that the location has a current compliance certificate that certifies compliance with the requirements specified in [regulation 13.39](#DLM7366747):
 
 - (a) 50 kg or 50 L of class 6.1A:
 - (b) 250 kg or 250 L of class 6.1B:
@@ -8756,6 +8981,12 @@ WorkSafe may set restricted entry intervals for a pesticide to protect persons f
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13.38(1): amended, on 5 January 2022, by [regulation 35](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576451) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7366747"></a>
 
@@ -8804,11 +9035,18 @@ For the purposes of [regulations 13.41](#DLM7366750), [13.42](#DLM7366751), and 
 
 #### 13.41 Minimum separation between protected places and hazardous substance locations containing packaged class 6.1 substances
 
-(1) A PCBU with management or control of a hazardous substance location containing class 6.1A, 6.1B, or 6.1C substances in quantities exceeding the quantities specified in regulation 13.38 must ensure that the substances are separated from protected places in accordance with [table 1](#DLM7311306) or [2](#DLM7311308) in Schedule 17.
+(1) A PCBU with management or control of a hazardous substance location containing packaged class 6.1A, 6.1B, or 6.1C substances in quantities exceeding the quantities specified in regulation 13.38 must ensure that the substances are separated from protected places in accordance with [table 1](#DLM7311306) or [2](#DLM7311308) in Schedule 17.
 
-(2) However, in any retail store to which the public has access and that holds class 6.1B or 6.1C substances for retail sale, the relevant minimum separation distance from and within the building is zero, but only while all packages containing the substances remain closed.
+(1A) Subclause (1) is subject to subclauses (1B), (2), and (3).
 
-(3) If a class 6.1A, 6.1B, or 6.1C substance also has a class 2.1.1, 2.1.2, or 3.1 classification,—
+(1B) If the protected place is on-site and an integral part of the system of storage and handling of packaged class 6.1A, 6.1B, or 6.1C substances, the minimum separation distances are those determined by WorkSafe under [regulation 13.43A](#LMS637727) if—
+
+- (a) the PCBU takes alternative measures to control hazards and risk associated with the proximity of the class 6.1A, 6.1B, or 6.1C substances to the protected place; and
+- (b) those alternative control measures are taken in accordance with WorkSafe’s determination under that regulation.
+
+(2) In any retail shop to which the public has access and that holds packaged class 6.1B or 6.1C substances for retail sale, the relevant minimum separation distance from and within the building is zero, but only while all packages containing the substances remain closed.
+
+(3) If a packaged class 6.1A, 6.1B, or 6.1C substance also has a class 2.1.1, 2.1.2, or 3.1 classification,—
 
 - (a) this regulation does not apply to that substance; and
 - (b) the separation distances prescribed in [Part 11](#DLM7310069) apply.
@@ -8818,46 +9056,148 @@ For the purposes of [regulations 13.41](#DLM7366750), [13.42](#DLM7366751), and 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 13.41(1): amended, on 5 January 2022, by [regulation 36(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576452) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 13.41(1A): inserted, on 5 January 2022, by [regulation 36(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576452) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 13.41(1B): inserted, on 5 January 2022, by [regulation 36(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576452) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 13.41(2): amended, on 5 January 2022, by [regulation 36(3)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576452) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 13.41(3): amended, on 5 January 2022, by [regulation 36(4)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576452) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
+
 <a id="DLM7366751"></a>
 
 #### 13.42 Minimum separation between public places and hazardous substance locations containing packaged class 6.1 substances
 
-(1) A PCBU with management or control of a hazardous substance location containing class 6.1A, 6.1B, or 6.1C substances in quantities exceeding the maximum quantities specified in regulation 13.38 must ensure that the substances are separated from public places in accordance with [table 3](#DLM7311310) or [4](#DLM7311312) in Schedule 17.
+(1) A PCBU with management or control of a hazardous substance location containing packaged class 6.1A, 6.1B, or 6.1C substances in quantities exceeding the maximum quantities specified in [regulation 13.38](#DLM7366746) must ensure that the substances are separated from public places in accordance with [table 3](#DLM7311310) or [4](#DLM7311312) in Schedule 17.
 
-(2) However, in any retail store to which the public has access and that holds class 6.1B or 6.1C substances for retail sale, the relevant minimum separation distance from and within the building is zero, but only while all packages containing the substances remain closed.
+(1A) Subclause (1) is subject to subclauses (2) and (3).
 
-(3) If a class 6.1A, 6.1B, or 6.1C substance also has a class 2.1.1, 2.1.2, or 3.1 classification,—
+(2) In any retail shop to which the public has access and that holds class 6.1B or 6.1C substances for retail sale, the relevant minimum separation distance from and within the building is zero, but only while all packages containing the substances remain closed.
+
+(3) If a class 6.1A, 6.1B, or 6.1C substance also has a class 2.1.1, 2.1.2, 3.1A, 3.1B, or 3.1C classification,—
 
 - (a) this regulation does not apply to that substance; and
-- (b) the separation distances prescribed in Part 11 apply.
+- (b) the separation distances prescribed in [Part 11](#DLM7310069) apply.
 
 (4) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 13.42(1): amended, on 5 January 2022, by [regulation 37(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576453) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 13.42(1A): inserted, on 5 January 2022, by [regulation 37(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576453) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 13.42(2): amended, on 5 January 2022, by [regulation 37(3)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576453) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 13.42(3): amended, on 5 January 2022, by [regulation 37(4)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576453) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
+
 <a id="DLM7366752"></a>
 
-#### 13.43 Minimum separation between protected places and hazardous substance locations containing class 8.2A or 8.2B substances
+#### 13.43 Minimum separation between protected places and hazardous substance locations containing packaged class 8.2A or 8.2B substances
 
-(1) A PCBU with management or control of a hazardous substance location containing class 8.2A or 8.2B substances in quantities exceeding the maximum quantities specified in regulation 13.38 must ensure that the substances are separated from protected places in accordance with subclauses (2) and (3).
+(1) A PCBU with management or control of a hazardous substance location containing packaged class 8.2A or 8.2B substances in quantities exceeding the maximum quantities specified in regulation 13.38 must ensure that the substances are separated from protected places in accordance with this regulation.
 
-(2) If the location is a store where containers are opened,—
+(2) If the location is a store where packages containing the substances are opened,—
 
 - (a) the minimum separation distance for class 8.2A substances is 10 m from a protected place:
 - (b) the minimum separation distance for class 8.2B substances is 5 m from a protected place.
 
-(3) If the location is a store where containers remain closed,—
+(3) If the location is a store where packages containing the substances remain closed,—
 
 - (a) the minimum separation distance for class 8.2A substances is 5 m from a protected place:
 - (b) the minimum separation distance for class 8.2B substances is 3 m from a protected place.
 
-(4) However, in any retail store to which the public has access and that holds class 8.2A or 8.2B substances for retail sale, the relevant minimum separation distance from and within the building is zero, but only while all packages containing the substances remain closed.
+(3A) Subclause (1) is subject to subclauses (3B) and (4).
+
+(3B) If the protected place is on-site and an integral part of the system of storage and handling of packaged class 8.2A or 8.2B substances, the minimum separation distances are those determined by WorkSafe under [regulation 13.43A](#LMS637727), if—
+
+- (a) the PCBU takes alternative measures to control hazards and risk associated with the proximity of the packaged class 8.2A or 8.2B substances to the protected place; and
+- (b) those alternative control measures are taken in accordance with WorkSafe’s determination under that regulation.
+
+(4) In any retail shop to which the public has access and that holds packaged class 8.2A or 8.2B substances for retail sale, the relevant minimum separation distance from and within the building is zero, but only while all packages containing the substances remain closed.
 
 (5) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13.43 heading: amended, on 5 January 2022, by [regulation 38(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576454) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 13.43(1): amended, on 5 January 2022, by [regulation 38(2)(a)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576454) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 13.43(1): amended, on 5 January 2022, by [regulation 38(2)(b)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576454) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 13.43(2): amended, on 5 January 2022, by [regulation 38(3)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576454) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 13.43(3): amended, on 5 January 2022, by [regulation 38(3)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576454) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 13.43(3A): inserted, on 5 January 2022, by [regulation 38(4)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576454) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 13.43(3B): inserted, on 5 January 2022, by [regulation 38(4)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576454) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 13.43(4): amended, on 5 January 2022, by [regulation 38(5)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576454) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
+
+<a id="LMS637727"></a>
+
+#### 13.43A Reduction of separation distances required by regulations 13.41 and 13.43
+
+(1) This regulation applies to a PCBU who proposes to take alternative control measures so that reduced separation distances will apply under [regulation 13.41(1B)](#DLM7366750) or [13.43(3B)](#DLM7366752).
+
+(2) The PCBU must engage a compliance certifier who is authorised to certify compliance under [regulation 13.38](#DLM7366746) to provide a report on—
+
+- (a) the appropriateness of the proposed alternative controls; and
+- (b) the extent to which minimum separation distances may be reduced.
+
+(3) The compliance certifier must—
+
+- (a) inspect the site; and
+- (b) consider all relevant information provided by the PCBU; and
+- (c) prepare a report that gives the compliance certifier’s view on—
+  - (i) the location and operation of the protected place for the purposes of [regulation 13.41(1B)](#DLM7366750) or [13.43(3B)](#DLM7366752) (as applicable); and
+  - (ii) the appropriateness of the proposed alternative controls; and
+  - (iii) the extent to which minimum separation distances may be reduced; and
+- (d) give the report to the PCBU.
+
+(4) On receiving the report, the PCBU may apply to WorkSafe to determine, for the purposes of [regulation 13.41(1B)](#DLM7366750) or [13.43(3B)](#DLM7366752) (as applicable),—
+
+- (a) whether the proposed alternative controls are appropriate; and
+- (b) if so, the reduced minimum separation distances that are to apply.
+
+(5) The PCBU’s application must—
+
+- (a) be in the form required by WorkSafe (if any); and
+- (b) be accompanied by a copy of the compliance certifier’s report.
+
+(6) WorkSafe must consider the application and, in doing so, must have regard to the following matters:
+
+- (a) the compliance certifier’s report:
+- (b) the nature and seriousness of hazards and risk associated with the hazardous substances at the workplace:
+- (c) in relation to workers at the workplace who may be affected by the hazards and risk,—
+  - (i) their number; and
+  - (ii) their work activities; and
+  - (iii) the information, training, and instruction about the hazards and risk that they have received:
+  - (iv) the distances between places where workers ordinarily carry out their work and the relevant substances involved in their work:
+- (d) the expected effectiveness of the controls to eliminate or minimise the risk associated with the reduced separation distances:
+- (e) the presence and effectiveness of any fire protection measures at the workplace, including the fire-resistance rating of any structure (for example, a wall, floor, ceiling, or door) that contains the hazardous substances:
+- (f) the presence and effectiveness of any other emergency equipment, facilities, and procedures at the workplace, including in relation to—
+  - (i) the containment of any spill of a hazardous substance; and
+  - (ii) the ability of workers and other persons to safely exit the workplace:
+- (g) any further matters specified in a relevant safe work instrument.
+
+(7) WorkSafe may—
+
+- (a) determine—
+  - (i) that the proposed alternative control measures are appropriate; and
+  - (ii) the reduced minimum separation distances that are to apply; and
+- (b) impose any conditions on the determination that WorkSafe considers appropriate; and
+- (c) give the PCBU written notification of the determination.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13.43A: inserted, on 5 January 2022, by [regulation 39](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576456) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7366753"></a>
 
@@ -10244,10 +10584,7 @@ SR 2004/43 [r 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) A PCBU who designs, manufactures, imports, or supplies a gas container for the packaging, transport, or storage of a gas under pressure that is not intended for use outside of New Zealand must ensure that the container is of a design that is adequate to withstand the maximum developed pressure for the gas container as specified in the standard that applies to the design at the reference temperature for the size and type of gas container specified in [table 1](#DLM7311331) in Schedule 20.
 
-(2) An application for alteration of a design to withstand maximum developed pressure must—
-
-- (a) be in the form required by WorkSafe (if any); and
-- (b) be accompanied by the fee (if any) prescribed in [Schedule 2](#DLM7311193).
+(2) *\[Revoked\]*
 
 (3) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -10255,6 +10592,41 @@ SR 2004/43 [r 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2004/43 [rr 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/43-hazardous-substances-compressed-gases-regulations-2004.md), [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/43-hazardous-substances-compressed-gases-regulations-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15.4(2): revoked on 5 January 2022, by [regulation 40](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576457) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
+
+<a id="LMS637864"></a>
+
+#### 15.4A Alteration of design of gas container
+
+(1) A PCBU to whom [regulation 15.4](#DLM7310581) applies may apply to WorkSafe for approval of an alteration of the design of a gas container for the purpose of complying with that regulation.
+
+(2) An application must—
+
+- (a) be in the form required by WorkSafe (if any); and
+- (b) be accompanied by the fee (if any) prescribed in [Schedule 2](#DLM7311193).
+
+(3) On receiving an application, WorkSafe may—
+
+- (a) approve the design alteration if satisfied that the proposed design complies with [regulation 15.4](#DLM7310581); or
+- (b) decline to approve the design alteration.
+
+(4) WorkSafe may impose any conditions it considers appropriate on its approval of a design alteration.
+
+(5) WorkSafe must—
+
+- (a) keep a record of all design alterations approved under this regulation; and
+- (b) ensure that the record of design alterations is published on an Internet site that is maintained by or on behalf of WorkSafe.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15.4A: inserted, on 5 January 2022, by [regulation 41](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576459) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310582"></a>
 
@@ -10490,7 +10862,7 @@ SR 2004/43 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) A PCBU who imports a cylinder or a batch of cylinders must obtain a compliance certificate for each cylinder.
 
-(2) An importer to whom subclause (1) applies must not supply cylinders unless the importer has first obtained the compliance certificate.
+(2) The PCBU must not supply cylinders unless the PCBU has first obtained the compliance certificate.
 
 (3) An application for a compliance certificate must contain the following information:
 
@@ -10501,6 +10873,11 @@ SR 2004/43 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (e) the water capacity of each cylinder:
 - (f) the standard to which the cylinders were designed:
 - (g) the record number of the design verification certificate relating to the cylinders.
+
+(3A) Subclause (3)(a) and (g) does not apply to an application for a compliance certificate that—
+
+- (a) relates to a low-pressure fire extinguisher; and
+- (b) includes a fire extinguisher registration number issued under [regulation 15.22](#DLM7310596).
 
 (4) A compliance certifier may issue a compliance certificate for the cylinders to which the application relates only if satisfied that—
 
@@ -10516,6 +10893,14 @@ SR 2004/43 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2004/43 [r 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/43-hazardous-substances-compressed-gases-regulations-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15.16(2): amended, on 5 January 2022, by [regulation 42(1)(a)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576460) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 15.16(2): amended, on 5 January 2022, by [regulation 42(1)(b)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576460) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 15.16(3A): inserted, on 5 January 2022, by [regulation 42(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576460) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 ### Pre-commissioning certificates
 
@@ -11636,7 +12021,7 @@ SR 2004/43 [r 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (e) any opening into a building or pit is not located—
   - (i) within 1 m measured horizontally from the cylinders holding 100 kg or less of LPG:
   - (ii) within 2 m measured horizontally from the cylinders holding more than 100 kg of LPG:
-- (f) any opening into a drain is not located with 1 m measured horizontally from the cylinders.
+- (f) any opening into a drain is not located within 1 m measured horizontally from the cylinders.
 
 (3) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -11647,6 +12032,12 @@ SR 2004/43 [r 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 - (a) for an individual, to a fine not exceeding $2,000:
 - (b) for any other person, to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15.71(2)(f): amended, on 5 January 2022, by [regulation 43](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576461) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310653"></a>
 
@@ -12404,12 +12795,12 @@ SR 2004/46 [r 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 16.22 Rear-end collision protection
 
-(1) A relevant PCBU must ensure that a road tank wagon is designed and constructed so that a static load uniformly distributed across the central 1.5 m of the rear of the road tank wagon at an elevation at least 500 mm and not more than 1 000 mm above the ground does not cause,—
+(1) A relevant PCBU must ensure that a road tank wagon is designed and constructed so that a static load that complies with subclause (2) and is uniformly distributed across the central 1.5 m of the rear of the road tank wagon at an elevation at least 500 mm and not more than 1 000 mm above the ground does not cause,—
 
 - (a) if the tank contains a liquid, the liquid to leak from the tank at a rate of more than 0.1 L per minute; or
 - (b) if the tank contains a gas, leakage of the gas that is identifiable by smell or sound, or that is visible by the appearance of bubbles when soapy water is applied to the surface of the tank.
 
-(2) For the purposes of subclause (1), the static load must not be more than twice the weight of the fully laden road tank wagon or 40 tonnes, whichever is the lesser.
+(2) For the purposes of subclause (1), the static load must be more than twice the weight of the fully laden road tank wagon or 40 tonnes, whichever is the lesser.
 
 (3) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -12417,6 +12808,13 @@ SR 2004/46 [r 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2004/46 [r 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/46-hazardous-substances-tank-wagons-and-transportable-containers-regulations-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16.22(1): amended, on 5 January 2022, by [regulation 44(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576462) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 16.22(2): amended, on 5 January 2022, by [regulation 44(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576462) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310725"></a>
 
@@ -12756,7 +13154,7 @@ SR 2004/46 [r 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 16.39 Filling tank wagons
 
-(1) This regulation applies to a tank wagon that carries a liquid.
+(1) This regulation applies to a tank wagon that carries a hazardous substance in the form of liquid.
 
 (2) A worker must ensure that a tank or a tank compartment is not filled to a level beyond the maximum filling level.
 
@@ -12764,11 +13162,17 @@ SR 2004/46 [r 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 2004/46 [r 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/46-hazardous-substances-tank-wagons-and-transportable-containers-regulations-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 16.39(1): amended, on 5 January 2022, by [regulation 45](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576463) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
+
 <a id="DLM7310746"></a>
 
 #### 16.40 Transfer of liquid or gas
 
-(1) A worker who transfers a liquid or gas to or from any tank wagon must—
+(1) A worker who transfers a hazardous substance in the form of liquid or gas to or from any tank wagon must—
 
 - (a) attend the tank wagon from the time the transfer of the hazardous substance commences and until it is completed unless the requirements of [regulation 16.41](#DLM7310747) are met; and
 - (b) ensure that, from the time the transfer of the hazardous substance commences until it is completed, the tank wagon does not move; and
@@ -12778,11 +13182,17 @@ SR 2004/46 [r 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 2004/46 [r 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/46-hazardous-substances-tank-wagons-and-transportable-containers-regulations-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 16.40(1): amended, on 5 January 2022, by [regulation 46](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576464) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
+
 <a id="DLM7310747"></a>
 
 #### 16.41 When tank wagon may be left unattended
 
-(1) A worker who operates a tank wagon that contains a liquid or a gas may leave that tank wagon unattended only if—
+(1) A worker who operates a tank wagon that contains a hazardous substance in the form of liquid or gas may leave that tank wagon unattended only if—
 
 - (a) it is located in a transit depot; or
 - (b) it is in a hazardous substance location that complies with the current location compliance certificate for the applicable hazard classification; or
@@ -12795,11 +13205,18 @@ SR 2004/46 [r 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (d) in any other location,—
   - (i) it is unattended for a period not exceeding 15 minutes; and
   - (ii) all of the valves on the tank wagon are closed; and
-  - (iii) the tank wagon is located at least 30 m way from any protected place.
+  - (iii) the tank wagon is located at least 30 m away from any protected place.
 
 (2) A worker who contravenes this regulation commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
 SR 2004/46 [r 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/46-hazardous-substances-tank-wagons-and-transportable-containers-regulations-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16.41(1): amended, on 5 January 2022, by [regulation 47(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576465) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 16.41(1)(d)(iii): amended, on 5 January 2022, by [regulation 47(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576465) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310748"></a>
 
@@ -12991,8 +13408,6 @@ In this Part, unless the context otherwise requires,—
 
 **AS 1692—2006 (4th Edition)** means the Australian standard on Tanks for flammable and combustible liquids
 
-**AS 1940—2004 (5th Edition) (R2006)** means the Australian standard on the Storage and handling of flammable and combustible liquids (2004 5th Edition reissued incorporating Amendment No 2 2006)
-
 **AS 2634—1983 (1st Edition)** means the Australian standard on Chemical plant equipment made from glass-fibre reinforced plastics (GRP) based on thermosetting resins
 
 **AS 2885.1—2012** means the Australian Standard on Pipelines—Gas and liquid petroleum—Design and construction
@@ -13053,7 +13468,7 @@ In this Part, unless the context otherwise requires,—
 
 **BS EN 14015:2004** means the British/European Standard Specification for the design and manufacture of site built, vertical, cylindrical, flat-bottomed, above ground, welded, steel tanks for the storage of liquids at ambient temperature and above
 
-**BS EN ISO 10467:2004** means the British/European/International Standard on Plastics piping systems for pressure and non-pressure drainage and sewerage—Glass-reinforced thermosetting plastics (GRP) systems based on unsaturated polyester (UP) resin
+**BS EN ISO 10497:2010** means the British/European/International Standard on Testing of valves—Fire type-testing requirements
 
 **change in service**, in relation to a stationary container system, means a change of use of the stationary container system to contain 1 or more hazardous substances—
 
@@ -13146,6 +13561,9 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 17.2 **API STD 650**: inserted, on 1 December 2017, by [regulation 44](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491881) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
+- Regulation 17.2 **AS 1940—2004 (5th Edition) (R2006)**: revoked on 5 January 2022, by [regulation 48(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576470) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 17.2 **BS EN ISO 10467:2004**: revoked on 5 January 2022, by [regulation 48(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576470) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 17.2 **BS EN ISO 10467:2010**: inserted on 5 January 2022, by [regulation 48(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576470) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
 
 </details>
 
@@ -13237,12 +13655,14 @@ The question whether a stationary container system complies with this Part is to
 
 - (a) is installed on foundations that will prevent subsidence of the ground that endangers safety; and
 - (b) if the volume of the stationary tank is more than 150 m³, is installed in accordance with the requirements of—
+  - (iaaa) API STD 650; or
   - (i) NZS/API 650:1998; or
   - (ii) requirements in a relevant safe work instrument.
 
 (3) A relevant PCBU must ensure that an above ground stationary tank used to store hazardous liquids is designed, constructed, and installed to—
 
 - (a) the seismic and wind loading requirements specified in—
+  - (iaaa) API STD 650; or
   - (i) NZS/API 650:1998; or
   - (ii) BS EN 14015:2004; or
   - (iii) AS/NZS 1170.2:2011 (R2016); or
@@ -13261,6 +13681,8 @@ The question whether a stationary container system complies with this Part is to
 <details><summary>Amendment history</summary>
 
 - Regulation 17.6(1)(aa): inserted, on 1 December 2017, by [regulation 45](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491883) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
+- Regulation 17.6(2)(b)(iaaa): inserted, on 5 January 2022, by [regulation 49(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576471) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 17.6(3)(a)(iaaa): inserted, on 5 January 2022, by [regulation 49(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576471) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
 
 </details>
 
@@ -13282,7 +13704,7 @@ The question whether a stationary container system complies with this Part is to
 
 (3) An above ground stationary tank used to store liquids with a flammable classification complies with subclause (1) if it is vented in accordance with—
 
-- (a) section 5.4 of AS 1940—2004 (5th Edition) (R2006); or
+- (a) section 5.4 of AS 1940:2017; or
 - (b) API 2000:2014 (7th Edition); or
 - (c) requirements in a relevant safe work instrument.
 
@@ -13294,6 +13716,12 @@ The question whether a stationary container system complies with this Part is to
 - (b) for any other person, to a fine not exceeding $50,000.
 
 *Gazette* 2004, pp 841-842, Schedule 8, cl 9
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17.7(3)(a): amended, on 5 January 2022, by [regulation 50](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576472) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310905"></a>
 
@@ -13310,7 +13738,7 @@ The question whether a stationary container system complies with this Part is to
   - (i) for a tank used to store hydrogen peroxide, it is vented in accordance with section 8.3.4(b) of AS 4326—2008 (2nd Edition); or
   - (ii) for a tank used to store liquids with a flammable or oxidising classification, it is vented in accordance with—
     - (A) API 2000:2014 (7th Edition); or
-    - (B) section 5.5 and Appendix I of AS 1940:2004 (5th Edition) (R2006); or
+    - (B) section 5.5 and Appendix I of AS 1940:2017; or
 - (b) if a tank described in paragraph (a) is vented in accordance with requirements in a relevant safe work instrument.
 
 (3) This regulation does not apply to an above ground stationary tank that is required to comply with the [Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999](../1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284451).
@@ -13321,6 +13749,12 @@ The question whether a stationary container system complies with this Part is to
 - (b) for any other person, to a fine not exceeding $50,000.
 
 *Gazette* 2004, p 842, Schedule 8, cl 10
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17.8(2)(a)(ii)(B): amended, on 5 January 2022, by [regulation 51](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576473) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 ### Lightning and stray current protection
 
@@ -13405,7 +13839,7 @@ The question whether a stationary container system complies with this Part is to
 
 (1) A relevant PCBU must ensure that an above ground stationary tank that is used to store class 2.1.1 low-pressure liquefied gases is designed, constructed, and installed in accordance with—
 
-- (a) section 7.3 and section 7.5 of AS/NZS 1596:2014; or
+- (a) sections 5.3 and 5.5 of AS/NZS 1596:2014; or
 - (b) requirements in a relevant safe work instrument.
 
 (2) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
@@ -13414,6 +13848,12 @@ The question whether a stationary container system complies with this Part is to
 - (b) for any other person, to a fine not exceeding $50,000.
 
 *Gazette* 2004, p 843, Schedule 8, cl 14
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17.13(1)(a): amended on 5 January 2022, by [regulation 52](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576474) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310914"></a>
 
@@ -13725,10 +14165,12 @@ Despite [regulation 17.18](#DLM7310921), an above ground stationary tank that co
 
 #### 17.28 Location of tank containing class 6 substance
 
-(1) A relevant PCBU must ensure that an above ground stationary tank that contains a class 6.1A, 6.1B, 6.1C, or 6.1D substance that does not have a flammable classification is separated from a protected place or public place—
+(1) A relevant PCBU must ensure that an above ground stationary tank that contains a class 6.1A, 6.1B, or 6.1C substance that does not have a flammable classification is separated from a protected place or public place—
 
-- (a) by at least the distance specified in the second, third, or fourth column of [table 2](#DLM7311308) or [4](#DLM7311312) in Schedule 17 that corresponds to the quantity of those hazardous substances in the tank specified in the first column of those tables; or
+- (a) in accordance with the requirements set out in section 5.8.2.1(b) and (c) of AS/NZS 4452:1997; or
 - (b) in accordance with separation requirements set out in a relevant safe work instrument.
+
+(1A) A relevant PCBU must ensure that an above ground stationary tank that contains a class 6.1D substance that does not have a flammable classification is separated from a protected place or public place in accordance with the separation requirements (if any) set out in a relevant safe work instrument.
 
 (2) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -13737,13 +14179,21 @@ Despite [regulation 17.18](#DLM7310921), an above ground stationary tank that co
 
 *Gazette* 2004, p 850, Schedule 8, cl 29
 
+<details><summary>Amendment history</summary>
+
+- Regulation 17.28(1): amended, on 5 January 2022, by [regulation 53(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576475) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 17.28(1)(a): replaced, on 5 January 2022, by [regulation 53(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576475) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 17.28(1A): inserted, on 5 January 2022, by [regulation 53(3)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576475) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
+
 <a id="DLM7310943"></a>
 
 #### 17.29 Location of tank containing class 8 substance
 
 (1) A relevant PCBU must ensure that an above ground stationary tank that contains a class 8 substance that does not have a flammable classification or an acutely toxic class 6.1A, 6.1B, or 6.1C substance is separated from a protected place or a public place in accordance with—
 
-- (a) the requirements specified in section 5.3.2.2(b) to (d) of AS 3780—2008 (2nd Edition) (R2009); or
+- (a) the requirements specified in sections 5.3.2.2(b) to (d) and 5.3.2.3 of AS 3780—2008 (2nd Edition) (R2009); or
 - (b) requirements in a relevant safe work instrument.
 
 (2) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
@@ -13752,6 +14202,12 @@ Despite [regulation 17.18](#DLM7310921), an above ground stationary tank that co
 - (b) for any other person, to a fine not exceeding $50,000.
 
 *Gazette* 2004, p 850, Schedule 8, cl 30
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17.29(1)(a): amended, on 5 January 2022, by [regulation 54](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576476) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310944"></a>
 
@@ -13809,7 +14265,7 @@ Despite [regulation 17.18](#DLM7310921), an above ground stationary tank that co
 
 (2) A below ground stationary tank complies with subclause (1) if,—
 
-- (a) for a tank constructed in accordance with AS 1692—2006 (4th Edition), it is vented in accordance with section 5.4 of AS 1940—2004 (5th Edition) (R2006); or
+- (a) for a tank constructed in accordance with AS 1692—2006 (4th Edition), it is vented in accordance with section 5.4 of AS 1940:2017; or
 - (b) it is vented in accordance with requirements in a relevant safe work instrument.
 
 (3) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
@@ -13818,6 +14274,12 @@ Despite [regulation 17.18](#DLM7310921), an above ground stationary tank that co
 - (b) for any other person, to a fine not exceeding $50,000.
 
 *Gazette* 2004, p 851, Schedule 8, cl 34
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17.32(2)(a): amended, on 5 January 2022, by [regulation 55](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576477) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 ### Liquid level indicator requirements
 
@@ -13981,7 +14443,7 @@ Despite [regulation 17.18](#DLM7310921), an above ground stationary tank that co
 
 (3) For the purposes of subclause (1)(c) and (d), the fire-fighting equipment and facilities must comply with—
 
-- (a) sections 11.3, 11.12, 11.13, 11.15, 11.16, and Appendix J of AS 1940—2004 (5th Edition) (R2006); or
+- (a) sections 11.3, 11.12, 11.13, 11.15, 11.16, and Appendix J of AS 1940:2017; or
 - (b) requirements in a relevant safe work instrument.
 
 (4) For the purposes of subclause (1)(b),—
@@ -14005,6 +14467,12 @@ Despite [regulation 17.18](#DLM7310921), an above ground stationary tank that co
 - (b) for any other person, to a fine not exceeding $50,000.
 
 *Gazette* 2004, pp 853-855, Schedule 8, cl 41
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17.40(3)(a): amended, on 5 January 2022, by [regulation 56](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576478) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310965"></a>
 
@@ -14034,7 +14502,7 @@ Despite [regulation 17.18](#DLM7310921), an above ground stationary tank that co
   - (i) annually for compliance with [regulation 17.40](#DLM7310961); or
   - (ii) in accordance with requirements in a relevant safe work instrument:
 - (b) equipment and facilities described in [regulation 17.40(1)(c) and (d)](#DLM7310961) must be tested—
-  - (i) in accordance with section 11.3.10 of AS 1940—2004 (5th Edition) (R2006); or
+  - (i) in accordance with section 11.3.10 of AS 1940:2017; or
   - (ii) in accordance with requirements in a relevant safe work instrument.
 
 (2) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
@@ -14043,6 +14511,12 @@ Despite [regulation 17.18](#DLM7310921), an above ground stationary tank that co
 - (b) for any other person, to a fine not exceeding $50,000.
 
 *Gazette* 2004, p 856, Schedule 8, cl 43
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17.42(1)(b)(i): amended, on 5 January 2022, by [regulation 57](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576479) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310967"></a>
 
@@ -14325,14 +14799,14 @@ Despite [regulation 17.18](#DLM7310921), an above ground stationary tank that co
 - (a) the tank size is no more than 1 000 L; and
 - (b) the fill point is clearly identified; and
 - (c) there is spill containment with a capacity of 15 L around the fill point; and
-- (d) the requirements of section 5.3.2(a) to (f) of AS 1940—2004 (5th Edition) (R2006) are complied with.
+- (d) the requirements of section 5.3.2(a) to (f) of AS 1940:2017 are complied with.
 
 (4) Despite subclause (2)(b), a stationary tank, located in a building, that is used to contain a class 3.1D substance may be directly filled using a connection that is both liquid tight and vapour tight and seals without spillage when disconnected (dry break coupling) if—
 
 - (a) the tank size is no more than 15 000 L; and
 - (b) the fill point is clearly identified; and
 - (c) there is a manual valve directly upstream of the coupling; and
-- (d) the requirements of sections 5.3.2(a) to (f), 5.3.3(a) to (c), and 5.3.4 of AS 1940—2004 (5th Edition) (R2006) are complied with.
+- (d) the requirements of sections 5.3.2(a) to (f), 5.3.3(e)(i) to (iii), and 5.3.4 of AS 1940:2017 are complied with.
 
 (5) A relevant PCBU must ensure that a stationary container system to which this regulation applies has a means of preventing the hazardous substance from draining from a stationary tank that is part of the stationary container system in the event that pipework that is part of the system fails.
 
@@ -14343,6 +14817,15 @@ Despite [regulation 17.18](#DLM7310921), an above ground stationary tank that co
 Anti-siphoning device, non-return valve or other valve.
 
 (6) The means of preventing the substance from draining under subclause (5) must be fitted as close as practicable to each stationary tank that is part of the system.
+
+(6A) Subclause (5) does not apply to a stationary container system that provides a class 3.1D substance as fuel to an internal combustion engine that is used for fire protection purposes if—
+
+- (a) the stationary container system—
+  - (i) does not have a service tank; and
+  - (ii) has a capacity of 1,500 L or less; and
+- (b) the stationary container system and the engine are separated from any protected place by—
+  - (i) a distance of at least 2 m; or
+  - (ii) an intervening wall with a minimum fire-resistance rating of 120/120/120 minutes.
 
 (7) This regulation does not apply to a stationary container system that—
 
@@ -14358,6 +14841,14 @@ Anti-siphoning device, non-return valve or other valve.
 - (b) for any other person, to a fine not exceeding $50,000.
 
 *Gazette* 2004, pp 859–860, Schedule 8, cl 56
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17.57(3)(d): amended, on 5 January 2022, by [regulation 58(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576480) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 17.57(4)(d): amended, on 5 January 2022, by [regulation 58(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576480) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 17.57(6A): inserted, on 5 January 2022, by [regulation 58(3)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576480) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7310986"></a>
 
@@ -14599,7 +15090,8 @@ Anti-siphoning device, non-return valve or other valve.
 
 - (a) be located—
   - (i) outside the building in which the stationary container system is located; or
-  - (ii) in a room or chamber that complies with [regulation 17.63(4)(a)](#DLM7310991); and
+  - (ii) inside the building if the tank complies with [regulation 17.63(6)](#DLM7310991); or
+  - (iii) in a room or chamber in the building that complies with [regulation 17.63(7)](#DLM7310991); and
 - (b) have a secondary containment system of sufficient capacity to retain the capacity of the tank.
 
 (5) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
@@ -14612,6 +15104,8 @@ Anti-siphoning device, non-return valve or other valve.
 <details><summary>Amendment history</summary>
 
 - Regulation 17.64(2): amended, on 1 December 2017, by [regulation 46](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491885) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
+- Regulation 17.64(4)(a)(ii): replaced, on 5 January 2022, by [regulation 59](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576481) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 17.64(4)(a)(iii): inserted, on 5 January 2022, by [regulation 59](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576481) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
 
 </details>
 
@@ -14809,7 +15303,7 @@ Anti-siphoning device, non-return valve or other valve.
 
 (1) A relevant PCBU must ensure that a transfer point that is used to fill a stationary tank with a class 3.1 substance is installed in accordance with—
 
-- (a) section 6.3.1(b) of AS 1940—2004 (5th Edition) (R2006); or
+- (a) section 6.3.1(b) of AS 1940:2017; or
 - (b) requirements in a relevant safe work instrument.
 
 (2) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
@@ -14818,6 +15312,12 @@ Anti-siphoning device, non-return valve or other valve.
 - (b) for any other person, to a fine not exceeding $50,000.
 
 *Gazette* 2004, p 869, Schedule 8, cl 74
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17.73(1)(a): amended, on 5 January 2022, by [regulation 60](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576482) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7311004"></a>
 
@@ -14837,14 +15337,15 @@ Anti-siphoning device, non-return valve or other valve.
 
 (3) If the pipework is used to transfer a class 3.1 substance, the relevant PCBU must ensure that the stop valves required by subclause (1)(a) and (c) comply with—
 
-- (a) section 6.3.3 of AS 1940—2004 (5th Edition) (R2006); or
+- (a) section 6.3.3 of AS 1940:2017; or
 - (b) requirements in a relevant safe work instrument.
 
 (4) If a fire safe stop valve is required under subclause (3), a stop valve is fire safe if it complies with—
 
-- (a) BS EN ISO 10467:2004; or
+- (a) BS EN ISO 10497:2010; or
 - (b) API 6FA:1999; or
 - (c) API 607:2016 (7th Edition); or
+- (ca) section 6.3.3 of AS 1940:2017; or
 - (d) requirements in a relevant safe work instrument.
 
 (5) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
@@ -14853,6 +15354,14 @@ Anti-siphoning device, non-return valve or other valve.
 - (b) for any other person, to a fine not exceeding $50,000.
 
 *Gazette* 2004, pp 869–870, Schedule 8, cl 75
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17.74(3)(a): amended, on 5 January 2022, by [regulation 61(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576483) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 17.74(4)(a): amended, on 5 January 2022, by [regulation 61(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576483) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 17.74(4)(ca): inserted, on 5 January 2022, by [regulation 61(3)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576483) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7311005"></a>
 
@@ -14875,7 +15384,7 @@ Anti-siphoning device, non-return valve or other valve.
 (3) If the tank contains a class 3.1 substance, the valve required by subclause (2)—
 
 - (a) must—
-  - (i) comply with section 6.3.3 of AS 1940—2004 (5th Edition) (R2006); and
+  - (i) comply with section 6.3.3 of AS 1940:2017; and
   - (ii) if the tank has a capacity more than 2 500 L,—
     - (A) be made of cast steel; and
     - (B) be fire safe; or
@@ -14883,9 +15392,10 @@ Anti-siphoning device, non-return valve or other valve.
 
 (4) For the purposes of subclause (3), a valve is fire safe if it complies with—
 
-- (a) BS EN ISO 10467:2004; or
+- (a) BS EN ISO 10497:2010; or
 - (b) API 6FA:1999; or
 - (c) API 607:2016 (7th edition); or
+- (ca) section 6.3.3 of AS 1940:2017; or
 - (d) requirements in a relevant safe work instrument.
 
 (5) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
@@ -14894,6 +15404,14 @@ Anti-siphoning device, non-return valve or other valve.
 - (b) for any other person, to a fine not exceeding $50,000.
 
 *Gazette* 2004, p 870, Schedule 8, cl 76
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17.75(3)(a)(i): amended, on 5 January 2022, by [regulation 62(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576484) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 17.75(4)(a): amended, on 5 January 2022, by [regulation 62(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576484) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 17.75(4)(ca): inserted, on 5 January 2022, by [regulation 62(3)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576484) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7311007"></a>
 
@@ -14997,10 +15515,10 @@ Anti-siphoning device, non-return valve or other valve.
 - (g) all fire-fighting equipment and facilities, including firewalls and vapour barriers; and
 - (h) every transfer point for a class 2.1.1 or class 3.1 substance.
 
-(2) A relevant PCBU must ensure that there is available for inspection, in relation to every stationary container system, records that describe how the system complies with—
+(2) A relevant PCBU must ensure that there is available for inspection, in relation to every stationary container system, records that describe how the system complies with this Part.
 
-- (a) this subpart; and
-- (b) the requirements for secondary containment in subpart 18.
+- (a) *\[Revoked\]*
+- (b) *\[Revoked\]*
 
 (3) A relevant PCBU must ensure that the plan specified in subclause (1) and the records specified in subclause (2) are updated when the stationary container system to which the plan and records relate is—
 
@@ -15024,6 +15542,9 @@ Anti-siphoning device, non-return valve or other valve.
 
 - Regulation 17.80(1)(a): replaced, on 1 December 2017, by [regulation 47(1)](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491887) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
 - Regulation 17.80(1)(c): amended, on 1 December 2017, by [regulation 47(2)](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491887) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
+- Regulation 17.80(2): amended, on 5 January 2022, by [regulation 63(a)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576485) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 17.80(2)(a): revoked, on 5 January 2022, by [regulation 63(b)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576485) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 17.80(2)(b): revoked, on 5 January 2022, by [regulation 63(b)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576485) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
 
 </details>
 
@@ -15331,7 +15852,7 @@ A compliance certificate issued under [subpart 17](#DLM7311025) for a stationary
     - (A) API 653:2014 (5th Edition); or
     - (B) NZS/BS 2654; or
     - (C) BS EN 14015:2004; or
-    - (D) table 9.1 in AS 1940—2004 (5th Edition) (R2006) for category 6 tanks; or
+    - (D) table 9.1 in AS 1940:2017 for category 6 tanks; or
     - (E) a relevant safe work instrument; or
   - (ii) for a place that has more than 1 above ground stationary tank used to store a hazardous liquid,—
     - (A) API 2610:2005 (2nd Edition) (R2010); or
@@ -15366,6 +15887,7 @@ A compliance certificate issued under [subpart 17](#DLM7311025) for a stationary
 <details><summary>Amendment history</summary>
 
 - Regulation 17.92(1)(ca): inserted, on 1 December 2017, by [regulation 50](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491894) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
+- Regulation 17.92(1)(a)(i)(D): amended, on 5 January 2022, by [regulation 64](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576487) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
 
 </details>
 
@@ -15471,12 +15993,10 @@ If more than 1 compliance certificate must be obtained under this Part in respec
 
 #### 17.99 Requirement to have secondary containment system for pooling substances
 
-(1) This regulation applies to a place within a workplace—
+(1) This regulation applies to a place within a workplace where—
 
-- (a) where—
-  - (i) 1 or more stationary container systems are located; and
-  - (ii) an aggregate quantity of a hazardous substance greater than the quantity specified in [table 9](#DLM7311244) in Schedule 9, [table 5](#DLM7311255) in Schedule 10, [table 7](#DLM7311272) in Schedule 11, or the table in [Schedule 16](#DLM7311303) for that substance is present or likely to be present; and
-- (b) that is not a port, or part of a port facility, that is used to store hazardous substances for 72 hours or less.
+- (a) 1 or more stationary container systems are located; and
+- (b) pooling substances in an aggregate quantity greater than the relevant quantities specified in [table 9](#DLM7311244) in Schedule 9, [table 5](#DLM7311255) in Schedule 10, [table 7](#DLM7311272) in Schedule 11, or the table in [Schedule 16](#DLM7311303) are present, or are reasonably likely to be present, at any time.
 
 (2) A relevant PCBU must ensure that the place has a secondary containment system.
 
@@ -15491,26 +16011,32 @@ If more than 1 compliance certificate must be obtained under this Part in respec
 
 (5) For the purposes of this regulation and [regulations 17.100](#DLM7311037) and [17.101](#DLM7311038), the quantity of any hazardous substance contained in pipework of the stationary container system is not to be taken into account in determining whether a place is required to have a secondary containment system.
 
-(6) This regulation does not apply to a place where there is stored—
+(6) This regulation does not apply to the following:
 
-- (a) petrol, aviation gasoline, racing gasoline, kerosene, E10, or E85 in total quantities of less than 1 000 L; or
-- (b) at a farm of not less than 4 ha, petrol, aviation gasoline, racing gasoline, kerosene, E10, or E85 in total quantities of less than 2 500 L that is located so that any spillage will not endanger any building or flow into any stream, lake, or natural water; or
-- (c) petrol, aviation gasoline, racing gasoline, kerosene, E10, or E85 that is—
-  - (i) in total quantities of less than 2 000 L; and
+- (a) a port, or part of a port facility, that is used to store hazardous substances for 72 hours or less:
+- (b) a place where E10, E85, petrol, aviation gasoline, or racing gasoline is present (or is reasonably likely to be present) in a total quantity of less than 1,000 L:
+- (c) a place where E10, E85, petrol, aviation gasoline, racing gasoline, kerosene, or diesel fuel is—
+  - (i) present (or is reasonably likely to be present) in total quantities of less than 2,000 L; and
   - (ii) contained in—
     - (A) a tank wagon; or
     - (B) secure containers, each of which has a capacity of less than 250 L; and
   - (iii) located so that any spillage will not endanger any building or flow into any stream, lake, or natural water; and
-  - (iv) stored or proposed to be stored for a continuous period of less than 14 days; or
-- (d) at a farm of not less than 4 ha, diesel that is—
-  - (i) in quantities of less than 2 500 L; and
-  - (ii) used in farm work; and
-  - (iii) located so that any spillage will not endanger any building or flow into any stream, lake, or natural water.
+  - (iv) present (or is reasonably likely to be present) for a continuous period of less than 14 days:
+- (d) a farm of 4 ha or more where E10, E85, petrol, aviation gasoline, racing gasoline, kerosene, or diesel fuel is—
+  - (i) present (or is reasonably likely to be present) in a total quantity of less than 2,500 L; and
+  - (ii) located so that any spillage will not endanger any building or flow into any stream, lake, or natural water.
 
 (7) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17.99(1): replaced, on 5 January 2022, by [regulation 65(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576488) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Regulation 17.99(6): replaced, on 5 January 2022, by [regulation 65(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576488) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7311037"></a>
 
@@ -15545,17 +16071,18 @@ If more than 1 compliance certificate must be obtained under this Part in respec
 
 (1) If pooling substances held in a place within a workplace are in 1 or more below ground stationary containers, a relevant PCBU must ensure that the secondary containment system for the stationary container system has a capacity at least equal to the total pooling potential.
 
-(2) In subclause (1), **below ground stationary container**—
-
-- (a) means a container that is situated below ground; and
-- (b) includes—
-  - (i) a container below ground, the level of which has been raised to provide cover for the container; and
-  - (ii) a container covered by other incombustible material instead of ground.
+(2) *\[Revoked\]*
 
 (3) A PCBU who contravenes this regulation commits an offence and is liable on conviction,—
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17.101(2): revoked, on 5 January 2022, by [regulation 66](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576489) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7311040"></a>
 
@@ -16200,7 +16727,13 @@ SR 2001/120 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM7311109"></a>
 
-## Part
+## Part 1 Provisions relating to these regulations as made
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 heading: inserted, on 5 January 2022, by [regulation 67(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 ### Preliminary
 
@@ -16208,7 +16741,7 @@ SR 2001/120 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 1 Interpretation
 
-In this schedule,—
+In this Part,—
 
 **2004 Transfer Notice** means the Hazardous Substances (Dangerous Goods and Scheduled Toxic Substances) Transfer Notice 2004 issued by the Environmental Risk Management Authority under [section 160A](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385402) of the HSNO Act as amended and in force on 30 June 2006
 
@@ -16222,6 +16755,7 @@ In this schedule,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 1: amended, on 5 January 2022, by [regulation 67(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
 - Schedule 1 clause 1 **2004 Transfer Notice**: amended, on 1 December 2017, by [regulation 54](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491583) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
 - Schedule 1 clause 1 **2006 Transfer Notice**: inserted, on 1 December 2017, by [regulation 54](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491583) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017 (LI 2017/285).
 
@@ -16341,29 +16875,61 @@ A test certificate for an outdoor pyrotechnic display that uses class 1 category
 
 <a id="DLM7311133"></a>
 
-#### 11 Previously approved installations of class 2.1.1 liquefiable gas cylinders and above ground tanks
+#### 11 Separation of previously licensed class 2.1.1 liquefiable gas cylinders and above ground stationary tanks from protected places and public places
 
-(1) This clause applies to cylinders or above ground tanks, containing a class 2.1.1 liquefiable gas, that complied with clause 35 of Schedule 10 of the 2004 Transfer Notice immediately before the commencement date.
+(1) This clause applies to cylinders and above ground stationary tanks (including any tank fill transfer points connected to any of those above ground stationary tanks) containing a class 2.1.1 liquefiable gas that, immediately before the commencement date, were—
 
-(2) The cylinders or above ground tanks must, on and after the commencement date, be treated as meeting the separation distance requirements of [regulation 11.6](#DLM7310106) or [11.7](#DLM7310107) (for cylinders or above ground tanks not located at a hazardous substance location) or [regulation 11.20](#DLM7310121) or [11.21](#DLM7310122) (for cylinders or above ground tanks located at a hazardous substance location) if—
+- (a) located in accordance with a licence granted under section 9 of the Dangerous Goods Act 1974; and
+- (b) in use in accordance with that licence.
 
-- (a) their separation distances exceed 50% of the separation distances required under [subpart 1](#DLM7310103) or [2](#DLM7310118) of Part 11; and
-- (b) there are intervening walls that comply with subclause (4).
+(2) The cylinders or above ground stationary tanks must, on and after the commencement date, be treated as meeting the separation distance requirements of [regulation 11.6](#DLM7310106) or [11.7](#DLM7310107) (for cylinders or above ground stationary tanks not located at a hazardous substance location) or [regulation 11.20](#DLM7310121) or [11.21](#DLM7310122) (for cylinders or above ground stationary tanks located at a hazardous substance location) if—
 
-(3) The reduced separation distances referred to in subclause (2)(a) may be applied only to 1 side or 2 adjacent sides of the cylinder or above ground tank.
+- (a) in the case of cylinders, the cylinder is separated from—
+  - (i) a protected place by not less than 50% of the distance specified in column 2 of [table 2](#DLM7311279) in Schedule 12 that corresponds with the relevant aggregate quantity of liquefiable gas, in all of the cylinders at the location, specified in column 1 of that table; and
+  - (ii) a public place by not less than 50% of the distance specified in column 3 of [table 2](#DLM7311279) in Schedule 12 that corresponds with the relevant aggregate quantity of liquefiable gas, in all of the cylinders at the location, specified in column 1 of that table; and
+- (b) in the case of above ground stationary tanks, the tank (and any connected tank fill transfer point) is separated from—
+  - (i) a protected place by not less than 50% of the distance specified in column 2 of [table 3](#DLM7311281) in Schedule 12 that corresponds with the relevant tank capacity specified in column 1 of that table; and
+  - (ii) a public place by not less than 50% of the distance specified in column 3 of [table 3](#DLM7311281) in Schedule 12 that corresponds with the relevant tank capacity specified in column 1 of that table; and
+- (c) there are intervening walls that comply with subclause (4).
 
-(4) For the purposes of subclause (2)(b),—
+(2A) Despite [regulations 11.7(3)](#DLM7310107) and [11.21(3)](#DLM7310122), subclause (2)(b) also applies to LPG, propane, butane, and isobutane.
+
+(3) The reduced separation distances referred to in subclause (2)(a) and (b) may be applied only to 1 side or 2 adjacent sides of the cylinder or above ground stationary tank (and any connected tank fill transfer point).
+
+(4) For the purposes of subclause (2)(c),—
 
 - (a) in the case of separation from a protected place, the intervening wall must—
-  - (i) have a minimum fire-resistance rating of 240/240/240 minutes for at least that length of the wall that separates the cylinder or tank and any connections, associated pipework, and operable fittings in a line of sight from the area being protected; and
-  - (ii) for the length of the wall that does not comply with subparagraph (i), be constructed of fire-resistant materials as a minimum standard; and
+  - (i) for at least that length of the wall that separates the cylinder or above ground tank and any connections, associated pipework, and operable fittings (including any tank fill transfer point connected to the above ground stationary tank) in a line of sight from the protected area—
+    - (A) have a minimum fire-resistance rating of 180/180/180 minutes; or
+    - (B) be constructed of reinforced concrete or solid filled concrete block, that is at least 140 mm thick; and
+  - (ii) for the remaining length of the wall,—
+    - (A) have the minimum fire-resistance rating required by subparagraph (i); or
+    - (B) be constructed of fire-resistant materials; and
   - (iii) be vapour-tight; and
-  - (iv) be more than 1.8 metres high or 0.6 metres above the top surface of the tank; and
+  - (iv) be more than 1.8 metres high or 0.6 metres above the top surface of the above ground stationary tank (and any connected tank fill transfer point); and
 - (b) in the case of separation from a public place, the intervening wall must—
   - (i) be constructed of fire-resistant materials; and
   - (ii) be vapour-tight; and
-  - (iii) be more than 1.8 metres high or 0.6 metres above the top surface of the tank; and
+  - (iii) be more than 1.8 metres high or 0.6 metres above the top surface of the above ground stationary tank (and any connected tank fill transfer point); and
 - (c) the distance measured in the horizontal plane around the end of each intervening wall by the most direct line to the protected place or public place (as the case may be) must at least meet the relevant requirements of [table 2](#DLM7311279) or [3](#DLM7311281) in Schedule 12.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11 heading: replaced, on 5 January 2022, by [regulation 67(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Schedule 1 clause 11(1): replaced, on 5 January 2022, by [regulation 67(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Schedule 1 clause 11(2): amended, on 5 January 2022, by [regulation 67(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Schedule 1 clause 11(2)(a): replaced, on 5 January 2022, by [regulation 67(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Schedule 1 clause 11(2)(b): replaced, on 5 January 2022, by [regulation 67(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Schedule 1 clause 11(2)(c): inserted, on 5 January 2022, by [regulation 67(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Schedule 1 clause 11(2A): inserted, on 5 January 2022, by [regulation 67(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Schedule 1 clause 11(3): amended, on 5 January 2022, by [regulation 67(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Schedule 1 clause 11(4): amended, on 5 January 2022, by [regulation 67(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Schedule 1 clause 11(4)(a)(i): replaced, on 5 January 2022, by [regulation 67(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Schedule 1 clause 11(4)(a)(ii): replaced, on 5 January 2022, by [regulation 67(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Schedule 1 clause 11(4)(a)(iv): amended, on 5 January 2022, by [regulation 67(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+- Schedule 1 clause 11(4)(b)(iii): amended, on 5 January 2022, by [regulation 67(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7311134"></a>
 
@@ -16817,6 +17383,21 @@ A variation or waiver granted under clause 42(1) or 42(3) (as the case may be) o
 
 (2) Any conditions added to the approval or deemed approval under the transfer notice must be treated as conditions added under [regulation 17.53](#DLM7310980).
 
+<a id="LMS638469"></a>
+
+#### 38A Previously installed stationary container systems used in horticulture or viticulture
+
+[Regulation 17.57](#DLM7310985) does not apply to a stationary container system that is described in regulation 17.57(1) that was installed before the commencement date, if that stationary container system—
+
+- (a) has a capacity of less than 600 L for a class 3.1D substance; and
+- (b) supplies an internal combustion engine used for horticultural or viticultural purposes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 38A: inserted, on 5 January 2022, by [regulation 67(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
+
 <a id="DLM7311171"></a>
 
 #### 39 Burners previously not permitted for use
@@ -17142,6 +17723,85 @@ An approval of a lesser capacity of a secondary containment system for above gro
 
 </details>
 
+<a id="LMS638475"></a>
+
+## Part 2 Provisions relating to Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 5 January 2022, by [regulation 67(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
+
+<a id="LMS638472"></a>
+
+#### 52 Interpretation
+
+In this Part, **commencement date** means 5 January 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 52: inserted, on 5 January 2022, by [regulation 67(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
+
+<a id="LMS638473"></a>
+
+#### 53 Separation distances for above ground stationary tanks containing class 2.1.1 liquefiable gas installed before 2 September 2010
+
+(1) This clause applies to above ground stationary tanks (and any tank fill transfer points connected to any of those above ground stationary tanks) containing a class 2.1.1 liquefiable gas that were installed before 2 September 2010.
+
+(2) An above ground stationary tank (and any connected tank fill transfer point) must, on and after the commencement date, be treated as meeting the separation distance requirements of [regulation 11.7](#DLM7310107) or [11.21](#DLM7310122) (as applicable) if the tank (and any connected tank fill transfer point) is separated from—
+
+- (a) a protected place by not less than the distance specified in column 2 of [table 3](#DLM7311281) in Schedule 12 that corresponds with the relevant tank capacity specified in column 1 of that table:
+- (b) a public place by not less than the distance specified in column 3 of [table 3](#DLM7311281) in Schedule 12 that corresponds with the relevant tank capacity specified in column 1 of that table.
+
+(3) However, a tank fill transfer point that is connected to an above ground stationary tank is not required to be separated from a protected place by more than 15 m.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 53: inserted, on 5 January 2022, by [regulation 67(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
+
+<a id="LMS638474"></a>
+
+#### 54 Separation distances for cylinder filling stations containing class 2.1.1A liquefiable gas installed before 1 April 2004
+
+(1) This clause applies to a cylinder filling station for class 2.1.1A liquefiable gas if—
+
+- (a) less than 1,000 kg of the gas is stored in cylinders at the filling station; and
+- (b) immediately before 1 April 2004, the filling station was—
+  - (i) licensed under section 9 of the Dangerous Goods Act 1974; and
+  - (ii) in use in accordance with that licence.
+
+(2) The cylinder filling station must, on and after the commencement date, be treated as meeting the separation distance requirements of [regulation 11.22(1)(b) or (c)](#DLM7310123) (as applicable) if—
+
+- (a) its separation distances exceed 50% of the separation distances required by the applicable provision; and
+- (b) there are intervening walls that comply with subclause (4).
+
+(3) The reduced separation distances referred to in subclause (2)(a) may be applied only to 1 side or 2 adjacent sides of the cylinder filling station.
+
+(4) For the purposes of subclause (2)(b),—
+
+- (a) in the case of separation from a protected place, the intervening wall must—
+  - (i) either—
+    - (A) have a minimum fire-resistance rating of 180/180/180 minutes for at least that length of the wall that separates the cylinder filling station in a line of sight from the area being protected; or
+    - (B) be constructed of reinforced concrete or solid filled concrete block, that is at least 140 mm thick; and
+  - (ii) be vapour-tight; and
+  - (iii) be more than 1.8 metres high or 0.6 metres above the top surface of the cylinder filling station; and
+- (b) in the case of separation from a public place, the intervening wall must—
+  - (i) be constructed of fire-resistant materials; and
+  - (ii) be vapour-tight; and
+  - (iii) be more than 1.8 metres high or 0.6 metres above the top surface of the cylinder filling station; and
+- (c) the distance measured on the horizontal plane around the end of each intervening wall by the most direct line to the protected place or public place (as the case may be) must at least meet the separation distance requirements of [regulation 11.22](#DLM7310123).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 54: inserted, on 5 January 2022, by [regulation 67(1)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
+
 <a id="DLM7311193"></a>
 
 ## Schedule 2 Hazardous substances compliance fees
@@ -17158,7 +17818,7 @@ An approval of a lesser capacity of a secondary containment system for above gro
 | [7.11](#DLM7309857) | Application for replacement controlled substance licence document | 57.50 |
 | [8.2](#DLM7309864) | Application for extension of renewal period for compliance certificate for hazardous substance location (classes 1 to 5) | 525 |
 | [11.40](#DLM7310152) | Application for exemption from separation distance or other matter in subpart 1 or 2 of Part 11 | 870 |
-| [15.4](#DLM7310581) | Application for alteration of design to withstand maximum developed pressure | 870 |
+| [15.4A](#LMS637864) | Application for alteration of design to withstand maximum developed pressure | 870 |
 | [15.18](#DLM7310593) | Application for exemption from requirement to obtain design verification certificate, compliance certificate for imported cylinder, or pre-commissioning certificate | 259 |
 | [15.39](#DLM7310615) | Application for exemption from requirement to obtain compliance certificate for imported or manufactured cylinder fittings | 259 |
 | [15.52](#DLM7310632) | Application for authorisation as test station | 369 |
@@ -17173,6 +17833,12 @@ An approval of a lesser capacity of a secondary containment system for above gro
 | [17.103](#DLM7311041) | Application to increase aggregate capacity of stationary tanks within secondary containment system | 870 |
 | [17.104](#DLM7311042) | Application to increase aggregate capacity of group of stationary tanks within intermediate secondary containment system | 870 |
 | Schedule 1, [clause 43](#DLM7311177) | Approval of compliance plan for stationary container system | 870 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 table: amended, on 5 January 2022, by [regulation 67(2)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7311195"></a>
 
@@ -17548,9 +18214,16 @@ SR 2001/116 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/gui
 | 1.4G | UN0431 | Articles, pyrotechnic (for technical purposes). Articles that contain pyrotechnic substances and are used for technical purposes such as heat generation, gas generation, theatrical effects. |
 | 1.4S | UN0105 | Fuse, safety. Article that consists of a core of fine grained black powder (typically 65% potassium nitrate, 24% sulphur, and 11% carbon), 5 g/m surrounded by a flexible woven fabric with 1 or more protective outer coverings (bitumen, plastic, or yarn and wax). In some cases, sodium nitrate may be substituted for potassium nitrate. |
 | 1.4S | UN0131 | Lighters, fuse. Articles of various designs actuated by friction, percussion, or electricity and used to ignite safety fuse. |
-| 1.4S | UN0349 | Articles, explosive, not otherwise specified |
 | 1.4S | UN0337 | Firework. Display pyrotechnics designed for entertainment and not covered by the [Hazardous Substances (Fireworks) Regulations 2001](../2001/121-hazardous-substances-fireworks-regulations-2001.md#DLM42470): bouquets, coloured fires and lights, crackers, fountains, gerbs, lances, maroons, mines, port fires, rockets, roman candles, saxons, scintilettes, serpents, squibs (with or without reports), tourbillions, wheels, and other manufactured fireworks. |
+| 1.4S | UN0349 | Articles, explosive, not otherwise specified. |
+| 1.4S | UN0432 | Articles, pyrotechnic for technical purposes. Articles that contain pyrotechnic substances and are used for technical purposes such as heat generation, gas generation, theatrical effects, and the like. |
 | 1.5D | UN0332 | Blasting explosives, Type E. Substances consisting of water as an essential ingredient and high proportions of ammonium nitrate or other oxidisers, some or all of which are in solution. The other constituents may include vitro-derivatives such as trinitrotoluene, hydrocarbons, or aluminium powder. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 table 1: amended, on 5 January 2022, by [regulation 67(3)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7311206"></a>
 
@@ -17614,7 +18287,35 @@ SR 2001/116 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 The unmarked cells in the following table identify the categories of class 1 substances (shown by the letters at top and left of the table) that must be segregated as required by [regulation 9.17](#DLM7309931). The marked cells relax the requirement to the extent specified in the keys below.
 
-![Matters relevant to class 1 substances](131-health-and-safety-at-work-hazardous-substances-regulations-2017/healthsch8table1g1v3.jpg)
+|  | **A** | **B** | **C** | **D** | **E** | **F** | **G** | **H** | **J** | **K** | **L** | **N** | **S** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A | ✓ |  |  |  |  |  |  |  |  |  |  |  |  |
+| B |  | ✓ | ① | ① | ① | ① | ① |  |  |  |  |  | ✓ |
+| C |  | ① | ✓ | ✓ | ✓ | ② | ③ |  |  |  |  | ✓ | ✓ |
+| D |  | ① | ✓ | ✓ | ✓ | ② | ③ |  |  |  |  | ✓ | ✓ |
+| E |  | ① | ✓ | ✓ | ✓ | ② | ③ |  |  |  |  | ✓ | ✓ |
+| F |  | ① | ② | ② | ② | ✓ | ② |  |  |  |  |  | ✓ |
+| G |  | ② | ③ | ③ | ③ | ② | ✓ | ④ |  |  |  |  | ✓ |
+| H |  |  |  |  |  |  | ④ | ✓ |  |  |  |  | ✓ |
+| J |  |  |  |  |  |  |  |  | ✓ |  |  |  | ✓ |
+| K |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| L |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| N |  |  | ✓ | ✓ | ✓ |  |  |  |  |  |  | ✓ | ✓ |
+| S |  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |  |  | ✓ | ✓ |
+
+| **Key** |  |
+| --- | --- |
+| ✓ | The 2 categories indicated by a cell so marked may be stored and transported together without the segregation required by [regulation 9.17](#DLM7309931). |
+| ① | The 2 categories indicated by a cell so marked may be stored together without the segregation required by [regulation 9.17](#DLM7309931), provided the category B explosive articles are held in a manner (achieved through containment, internal barricading, or separation distance, or any combination of them) that will prevent their accidental initiation propagating to explosive substances of the other category. |
+| ② | The 2 categories indicated by a cell so marked may be stored together without the segregation required by [regulation 9.17](#DLM7309931), provided the category F explosive substances are held in such a manner (achieved through a combination of containment, internal barricading, and separation distance) that will substantially reduce the risk of their accidental initiation propagating to explosive substances of the other category. |
+| ③ | The 2 categories indicated by a cell so marked may be stored together without the segregation required by [regulation 9.17](#DLM7309931), provided the category G pyrotechnic articles are held in a manner (achieved through meeting the relevant packaging requirements in [regulations 2.12](#DLM7309741) and [2.13](#DLM7309742)) that will prevent their release of loose pyrotechnic substances. |
+| ④ | The 2 categories indicated by a cell so marked may be stored without the segregation required by [regulation 9.17](#DLM7309931), provided they are separated from each other by a wall with a fire resistance rating of 120/120/120 minutes. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 table 1: replaced, on 5 January 2022, by [regulation 67(4)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7311215"></a>
 
@@ -18426,19 +19127,31 @@ SR 2001/117 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <a id="DLM7311301"></a>
 
-## Schedule 15 Incompatible substances and materials
+## Schedule 15 Incompatible substances
 
 [rr 10](#DLM7309687), [13.1](#DLM7310234), [13.29](#DLM7366735)
 
-| **Hazard classification** | **Incompatible substances and materials** |
+<details><summary>Amendment history</summary>
+
+- Schedule 15 heading: amended, on 5 January 2022, by [regulation 67(5)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
+
+| **Hazard classification** | **Incompatible substances** |
 | --- | --- |
 | 6.1A, 6.1B, 6.1C | All class 1 substances<br>All class 5 substances |
 |  |  |
-| 6.1A, 6.1B, 6.1C (toxic cyanides) | All class 1 substances<br>All class 5 substances<br>All class 8.2 substances corrosive acids |
+| 6.1A, 6.1B, 6.1C (toxic cyanides) | All class 1 substances<br>All class 5 substances<br>All class 8.2 substances (corrosive acids) |
 |  |  |
-| 8.2A and 8.2B corrosive acids | All class 1 substances<br>Class 4.3A, 4.3B, 4.3C substances<br>All class 5 substances<br>Class 6.1A, 6.1B, 6.1C substances toxic cyanides<br>Class 8.2A and 8.2B substances corrosive alkalis |
+| 8.2A and 8.2B (corrosive acids) | All class 1 substances<br>Class 4.3A, 4.3B, 4.3C substances<br>All class 5 substances<br>Class 6.1A, 6.1B, 6.1C substances (toxic cyanides)<br>Class 8.2A and 8.2B substances (corrosive alkalis) |
 |  |  |
-| 8.2A and 8.2B corrosive alkali | All class 1 substances<br>Class 4.3A, 4.3B, 4.3C substances<br>All class 5 substances<br>Class 8.2A and 8.2B substances corrosive acids |
+| 8.2A and 8.2B (corrosive alkalis) | All class 1 substances<br>Class 4.3A, 4.3B, 4.3C substances<br>All class 5 substances<br>Class 8.2A and 8.2B substances (corrosive acids) |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 15 table: amended, on 5 January 2022, by [regulation 67(5)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7311303"></a>
 
@@ -18476,13 +19189,19 @@ SR 2001/117 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/gui
 | --- | --- | --- | --- |
 | \>50 ≤ 250 | 10 | N/A | N/A |
 | \>250 ≤ 1 000 | 10 | 6 | N/A |
-| \>1 000 ≤ 10 000 | 16 | 10 | 10 |
-| \>10 000 ≤ 20 000 | 18 | 12 | 12 |
-| \>20 000 ≤ 50 000 | 20 | 16 | 16 |
-| \>50 000 ≤ 100 000 | 30 | 20 | 20 |
-| \>100 000 ≤ 200 000 | 40 | 30 | 30 |
-| \>200 000 ≤ 500 000 | 50 | 35 | 35 |
+| \>1 000 ≤ 10 000 | 16 | 10 | 6 |
+| \>10 000 ≤ 20 000 | 18 | 12 | 8 |
+| \>20 000 ≤ 50 000 | 20 | 16 | 10 |
+| \>50 000 ≤ 100 000 | 30 | 20 | 16 |
+| \>100 000 ≤ 200 000 | 40 | 30 | 20 |
+| \>200 000 ≤ 500 000 | 50 | 35 | 30 |
 | \>500 000 | Risk assessment to be carried out to determine appropriate separation distance |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 17 table 1: amended, on 5 January 2022, by [regulation 67(6)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7311308"></a>
 
@@ -18494,13 +19213,19 @@ SR 2001/117 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/gui
 | --- | --- | --- | --- |
 | \>50 ≤ 250 | 5 | N/A | N/A |
 | \>250 ≤ 1 000 | 5 | 3 | N/A |
-| \>1 000 ≤ 10 000 | 8 | 5 | 5 |
-| \>10 000 ≤ 20 000 | 9 | 6 | 6 |
-| \>20 000 ≤ 50 000 | 10 | 8 | 8 |
-| \>50 000 ≤ 100 000 | 15 | 10 | 10 |
-| \>100 000 ≤ 200 000 | 20 | 15 | 15 |
-| \>200 000 ≤ 500 000 | 25 | 17.5 | 17.5 |
+| \>1 000 ≤ 10 000 | 8 | 5 | 3 |
+| \>10 000 ≤ 20 000 | 9 | 6 | 4 |
+| \>20 000 ≤ 50 000 | 10 | 8 | 5 |
+| \>50 000 ≤ 100 000 | 15 | 10 | 8 |
+| \>100 000 ≤ 200 000 | 20 | 15 | 10 |
+| \>200 000 ≤ 500 000 | 25 | 17.5 | 15 |
 | \>500 000 | Risk assessment to be carried out to determine appropriate separation distance |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 17 table 2: amended, on 5 January 2022, by [regulation 67(6)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7311310"></a>
 
@@ -18512,13 +19237,19 @@ SR 2001/117 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/gui
 | --- | --- | --- | --- |
 | \>50 ≤ 250 | 5 | N/A | N/A |
 | \>250 ≤ 1 000 | 5 | 3 | N/A |
-| \>1 000 ≤ 10 000 | 8 | 5 | 5 |
-| \>10 000 ≤ 20 000 | 9 | 6 | 6 |
-| \>20 000 ≤ 50 000 | 10 | 8 | 8 |
-| \>50 000 ≤ 100 000 | 15 | 10 | 10 |
-| \>100 000 ≤ 200 000 | 20 | 15 | 15 |
-| \>200 000 ≤ 500 000 | 25 | 17.5 | 17.5 |
+| \>1 000 ≤ 10 000 | 8 | 5 | 3 |
+| \>10 000 ≤ 20 000 | 9 | 6 | 4 |
+| \>20 000 ≤ 50 000 | 10 | 8 | 5 |
+| \>50 000 ≤ 100 000 | 15 | 10 | 8 |
+| \>100 000 ≤ 200 000 | 20 | 15 | 10 |
+| \>200 000 ≤ 500 000 | 25 | 17.5 | 15 |
 | \>500 000 | Risk assessment to be carried out to determine appropriate separation distance |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 17 table 3: amended, on 5 January 2022, by [regulation 67(6)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7311312"></a>
 
@@ -18526,17 +19257,23 @@ SR 2001/117 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 [rr 13.40](#DLM7366749), [13.42](#DLM7366751), [17.28](#DLM7310942)
 
-| **Quantity (kg or L)** | **Minimum distance from protected places (m)**<br>**Class 6.1A** | **Class 6.1B** | **Class 6.1C** |
+| **Quantity (kg or L)** | **Minimum distance from public places (m)**<br>**Class 6.1A** | **Class 6.1B** | **Class 6.1C** |
 | --- | --- | --- | --- |
 | \>50 ≤ 250 | 5 | N/A | N/A |
 | \>250 ≤ 1 000 | 5 | 3 | N/A |
 | \>1 000 ≤ 10 000 | 5 | 3 | 3 |
 | \>10 000 ≤ 20 000 | 5 | 3 | 3 |
-| \>20 000 ≤ 50 000 | 5 | 4 | 4 |
-| \>50 000 ≤ 100 000 | 7.5 | 5 | 5 |
-| \>100 000 ≤ 200 000 | 10 | 7.5 | 7.5 |
-| \>200 000 ≤ 500 000 | 12.5 | 8.75 | 8.75 |
+| \>20 000 ≤ 50 000 | 5 | 4 | 3 |
+| \>50 000 ≤ 100 000 | 7.5 | 5 | 4 |
+| \>100 000 ≤ 200 000 | 10 | 7.5 | 5 |
+| \>200 000 ≤ 500 000 | 12.5 | 8.75 | 7.5 |
 | \>500 000 | Risk assessment to be carried out to determine appropriate separation distance |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 17 table 4: amended, on 5 January 2022, by [regulation 67(6)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7311314"></a>
 
@@ -18917,18 +19654,24 @@ Despite [clauses 2](#DLM7311327) and [3](#DLM7311328), a compliance certifier mu
 
 [r 17.18](#DLM7310921)
 
-| **Column 1**<br>**Capacity of tank A (000 L)** | **Column 2**<br>**Distance (m) from tank containing class 3.1A, 3.1B, 3.1C, or 3.2 substances** | **Column 3**<br>**Distance (m) from tank containing class 3.1D substances** |
+| **Column 1**<br>**Capacity of tank A (L)** | **Column 2**<br>**Distance (m) from tank containing class 3.1A, 3.1B, 3.1C, or 3.2 substances** | **Column 3**<br>**Distance (m) from tank containing class 3.1D substances** |
 | --- | --- | --- |
-| less than 5 | 1 | 0.5 |
-| 50 | 1 | 1 |
-| 100 | 1.5 | 1 |
-| 250 | 3 | 2 |
-| 500 | 5 | 3 |
-| 1 000 | 8 | 5 |
-| 2 000 | 11 | 8 |
-| 4 000 | 13 | 9 |
-| 10 000 | 14 | 10 |
-| 40 000 or more | 20 | 14 |
+| Less than 5,000 | 1 | 0.5 |
+| 50,000 | 1 | 1 |
+| 100,000 | 1.5 | 1 |
+| 250,000 | 3 | 2 |
+| 500,000 | 5 | 3 |
+| 1,000,000 | 8 | 5 |
+| 2,000,000 | 11 | 8 |
+| 4,000,000 | 13 | 9 |
+| 10,000,000 | 14 | 10 |
+| 40,000,000 or more | 20 | 14 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 25 table 1: amended, on 5 January 2022, by [regulation 67(7)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7311348"></a>
 
@@ -18938,10 +19681,16 @@ Despite [clauses 2](#DLM7311327) and [3](#DLM7311328), a compliance certifier mu
 
 | **Column 1**<br>**Water capacity of tank (L)** | **Column 2**<br>**Distance (m)** |
 | --- | --- |
-| Less than 7.5 | 0 |
-| 7.5 to less than 50 | 3 |
-| 50 to less than 100 | 6 |
-| 100 and over | 9 |
+| Less than 7,500 | 0 |
+| 7,500 to less than 50,000 | 3 |
+| 50,000 to less than 100,000 | 6 |
+| 100,000 and over | 9 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 25 table 2: amended, on 5 January 2022, by [regulation 67(7)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7311350"></a>
 
@@ -18949,7 +19698,7 @@ Despite [clauses 2](#DLM7311327) and [3](#DLM7311328), a compliance certifier mu
 
 [r 17.40](#DLM7310961)
 
-| **Column 1**<br>**Water capacity (L) of tank A** | **Column 2**<br>**Distance (m) from other tank in cluster** |
+| **Column 1**<br>**Water capacity of tank A (L)** | **Column 2**<br>**Distance (m) from other tank in cluster** |
 | --- | --- |
 | Less than 500 | 2 |
 | 1 000 | 3 |
@@ -18959,6 +19708,12 @@ Despite [clauses 2](#DLM7311327) and [3](#DLM7311328), a compliance certifier mu
 | 50 000 | 10 |
 | 100 000 | 12 |
 | 200 000 or more | 14 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 25 table 3: amended, on 5 January 2022, by [regulation 67(7)](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576490) of the Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021 (SL 2021/372).
+
+</details>
 
 <a id="DLM7311352"></a>
 
@@ -19129,25 +19884,29 @@ SR 2001/120 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 29 June 2017.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Health and Safety at Work (Hazardous Substances) Regulations 2017 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Health and Safety at Work (Hazardous Substances) Regulations 2017 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Health and Safety at Work (Hazardous Substances) Amendment Regulations 2021](../2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md#LMS576398) (SL 2021/372)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
