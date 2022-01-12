@@ -10,9 +10,9 @@ gazetted: "2008-08-14"
 
 # Gas Governance (Compliance) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/253/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/253/en/2022-01-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 12 January 2022
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -22,9 +22,9 @@ At Wellington this 11th day of August 2008
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -1070,19 +1070,19 @@ If the Rulings Panel considers that the subject matter of a hearing involves a s
 
 #### 51 Offence to breach compliance orders
 
-Every participant commits an offence, and is liable on conviction to a fine not exceeding $20,000, that breaches a requirement or order made under [section 43X(1)](../../../act/public/1992/124-gas-act-1992.md#DLM285998) of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 51: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 51: revoked, on 12 January 2022, by [section 22](../../../act/public/2021/30-gas-information-disclosure-and-penalties-amendment-act-2021.md#LMS281574) of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
 
 </details>
 
+*\[Revoked\]*
+
 <a id="DLM1453000"></a>
 
-#### 52 Rulings Panel may order payment of civil pecuniary penalty up to $20,000
+#### 52 Rulings Panel may order payment of civil pecuniary penalty up to $200,000
 
-(1) [Section 43X(1)(e)](../../../act/public/1992/124-gas-act-1992.md#DLM285998) of the Act provides for an order for a civil pecuniary penalty of an amount not exceeding $20,000 in any case where a participant has breached any provision of gas governance regulations or any provision of the rules.
+(1) [Section 43X(1)(e)](../../../act/public/1992/124-gas-act-1992.md#DLM285998) of the Act provides for an order for a civil pecuniary penalty of an amount not exceeding $200,000 in any case where a participant has breached any provision of gas governance regulations or any provision of the rules.
 
 (2) When ordering payment of a civil pecuniary penalty, the Panel must—
 
@@ -1101,6 +1101,13 @@ Every participant commits an offence, and is liable on conviction to a fine not 
 - (h) the participant's actions on learning of the breach:
 - (i) any benefit that the participant obtained, or expected to obtain, as a result of the breach:
 - (j) any other matters that the Panel thinks relevant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52 heading: amended, on 12 January 2022, by [section 23(1)](../../../act/public/2021/30-gas-information-disclosure-and-penalties-amendment-act-2021.md#LMS281575) of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
+- Regulation 52(1): amended, on 12 January 2022, by [section 23(2)](../../../act/public/2021/30-gas-information-disclosure-and-penalties-amendment-act-2021.md#LMS281575) of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
+
+</details>
 
 <a id="DLM1453001"></a>
 
@@ -1575,25 +1582,29 @@ where—
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 14 August 2008.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Gas Governance (Compliance) Regulations 2008 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Gas Governance (Compliance) Regulations 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30): Part 2 [subpart 1](../../../act/public/2021/30-gas-information-disclosure-and-penalties-amendment-act-2021.md#LMS281576)
 
 Interest on Money Claims Act 2016 (2016 No 51): [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
@@ -1602,7 +1613,5 @@ Interest on Money Claims Act 2016 (2016 No 51): [section 29](../../../act/public
 [Gas Governance (Compliance) Amendment Regulations 2013](../2013/495-gas-governance-compliance-amendment-regulations-2013.md#DLM5795752) (SR 2013/495)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
-
-Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Gas Governance (Compliance) Amendment Regulations 2008](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706400) (SR 2008/427)
