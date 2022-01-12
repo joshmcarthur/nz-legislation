@@ -10,9 +10,9 @@ gazetted: "2008-11-06"
 
 # Gas Governance (Critical Contingency Management) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/426/en/2014-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/426/en/2022-01-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2014
+**Version as at:** 12 January 2022
 
 Anand Satyanand, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 4th day of November 2008
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-These regulations are administered by the Ministry of Business, Innovation and Employment.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [sections 43F](../../../act/public/1992/124-gas-act-1992.md#DLM285951), [43G](../../../act/public/1992/124-gas-act-1992.md#DLM285953), and [43S](../../../act/public/1992/124-gas-act-1992.md#DLM285986) of the Gas Act 1992, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Energy made in accordance with [sections 43J](../../../act/public/1992/124-gas-act-1992.md#DLM285966) to 43O of that Act, makes the following regulations.
+Pursuant to [sections 43F](../../../act/public/1992/124-gas-act-1992.md#DLM285951), [43G](../../../act/public/1992/124-gas-act-1992.md#DLM285953), and [43S](../../../act/public/1992/124-gas-act-1992.md#DLM285986) of the [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md#DLM285411), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Energy made in accordance with [sections 43J to 43O](../../../act/public/1992/124-gas-act-1992.md#DLM285966) of that Act, makes the following regulations.
 
 **Regulations**
 
@@ -92,7 +92,7 @@ In these regulations, unless the context otherwise requires,—
 
 **commencement date** means the date referred to in [regulation 2(2)](#DLM1681811)
 
-**Commission** means the Energy Commission to be established under [section 43ZZH](../../../act/public/1992/124-gas-act-1992.md#DLM286288) of the Act
+**Commission** means the Energy Commission to be established under section 43ZZH of the Act
 
 **communications plan** means the plan published by the critical contingency operator under [regulation 35](#DLM1681814)
 
@@ -429,6 +429,8 @@ A person is not required to comply with these regulations where that compliance 
 
 </details>
 
+*\[Revoked\]*
+
 <a id="DLM1681869"></a>
 
 #### 16 How and when development fee must be paid
@@ -438,6 +440,8 @@ A person is not required to comply with these regulations where that compliance 
 - Regulation 16: revoked, on 1 March 2014, by [regulation 11](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800509) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM1681871"></a>
 
@@ -1767,7 +1771,7 @@ The critical contingency operator must, as soon as is reasonably practicable aft
   - (ii) where necessary, revise curtailment of demand for gas (including, for example, by directing greater curtailment or rescinding earlier curtailment directions) in accordance with the curtailment arrangements and with these regulations; and
 - (da) in the event that a curtailment direction is or may be given in respect of curtailment band 1 or 2,—
   - (i) consult the electricity system operator on any need for a consumer installation with an electricity supply designation to use gas for the purpose set out in [regulation 46D(1)](#DLM5970634); and
-  - (ii) determine, having regard to the objectives set out in [clause 1](#DLM1683846) of Schedule 2, whether to allow a consumer installation with an electricity supply designation to use gas for the purpose set out in [regulation 46D(1)](#DLM5970634); and
+  - (ii) determine, having regard to the objectives set out in clause 1 of Schedule 2, whether to allow a consumer installation with an electricity supply designation to use gas for the purpose set out in [regulation 46D(1)](#DLM5970634); and
   - (iii) give notice of the determination under subparagraph (ii) via urgent notice to the electricity system operator and to consumers with an electricity supply designation; and
 - (db) in the event that the critical contingency operator considers that curtailment of curtailment bands 0 to 6 is insufficient to stabilise the pressure in the affected parts of the transmission system, instruct retailers to commence, in accordance with their curtailment plans (*see* [regulation 43(4)](#DLM1683378)), media appeals for domestic consumers to reduce their gas usage; and
 - (dc) if reconfiguration of part of the transmission system is feasible within the time frame of a critical contingency, and if the critical contingency operator considers that reconfiguration may contribute to achieving the purpose of these regulations,—
@@ -2096,7 +2100,7 @@ As soon as is reasonably practicable, but no later than 5 business days after ma
 
 - (a) prepare a proposed amendment to the critical contingency management plan that is consistent with the amendment identified in the performance report; and
 - (b) consult on the proposed amendment in accordance with [regulation 26](#DLM1681859), except if the transmission system owner and the critical contingency operator agree that the proposed amendment is immaterial; and
-- (c) submit the proposed amendment to the industry body for approval in accordance with [regulations 27](#DLM1681836) to 30.
+- (c) submit the proposed amendment to the industry body for approval in accordance with [regulations 27 to 30](#DLM1681836).
 
 (4) If the performance report identifies an amendment to the communications plan or information guide, the critical contingency operator must amend and publish a revised communications plan in accordance with [regulation 35](#DLM1681814) or a revised information guide in accordance with [regulation 37](#DLM1683430), as applicable.
 
@@ -2469,43 +2473,85 @@ where—
 
 ## Part 5 Miscellaneous provisions
 
+<a id="LMS637279"></a>
+
+#### 82A Consumer must not provide false or misleading information
+
+(1) A consumer must not provide information to the industry body in an application for a designation under [regulation 46E](#DLM5970636) that the consumer knows is false or misleading in any material particular.
+
+(2) A consumer must not provide information to the critical contingency operator under [regulation 40](#DLM1683387) that the consumer knows is false or misleading in any material particular.
+
+(3) This regulation does not apply to a domestic consumer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 82A: inserted, on 12 January 2022, by [regulation 4](../2021/368-gas-governance-critical-contingency-management-amendment-regulations-2021.md#LMS586156) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2021 (SL 2021/368).
+
+</details>
+
+<a id="LMS637281"></a>
+
+#### 82B Consumer must comply with directions
+
+(1) This regulation applies if—
+
+- (a) a consumer is given a direction under these regulations during a critical contingency; and
+- (b) a failure to comply with the direction would affect, or may affect, the operation of wholesale markets for gas (including security of supply).
+
+(2) The consumer must, as soon as possible, comply with the direction.
+
+(3) It is a defence to a proceeding under [subpart 5](../../../act/public/1992/124-gas-act-1992.md#LMS638027) of Part 4A of the Act for a breach of subclause (2) if the defendant proves that—
+
+- (a) the failure to comply was necessary to prevent or lessen a serious and imminent threat to the health and safety of any person; and
+- (b) the threat could not reasonably have been foreseen and mitigated by the defendant so that the conduct that constituted the failure could have been avoided.
+
+(4) This regulation does not apply to a domestic consumer or an industry participant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 82B: inserted, on 12 January 2022, by [regulation 4](../2021/368-gas-governance-critical-contingency-management-amendment-regulations-2021.md#LMS586156) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2021 (SL 2021/368).
+
+</details>
+
+<a id="LMS637283"></a>
+
+#### 82C High Court may order certain consumers to pay pecuniary penalty for breach of regulation 82A or 82B(2)
+
+(1) [Regulations 82A](#LMS637279) and [82B(2)](#LMS637281) are provisions for the purposes of [subpart 5](../../../act/public/1992/124-gas-act-1992.md#LMS638027) of Part 4A of the Act (which allows the High Court to impose a pecuniary penalty on a consumer (other than a domestic consumer or an industry participant) for a breach of those provisions).
+
+(2) The maximum pecuniary penalty that may be imposed under [subpart 5](../../../act/public/1992/124-gas-act-1992.md#LMS638027) of Part 4A of the Act for a breach of those provisions is $200,000.
+
+(3) *See* [section 43X](../../../act/public/1992/124-gas-act-1992.md#DLM285998) of the Act, which gives the Rulings Panel certain powers in relation to an industry participant that breaches [regulation 82A](#LMS637279).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 82C: inserted, on 12 January 2022, by [regulation 4](../2021/368-gas-governance-critical-contingency-management-amendment-regulations-2021.md#LMS586156) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2021 (SL 2021/368).
+
+</details>
+
 <a id="DLM5972633"></a>
 
 #### 82A Offence to provide false or misleading information
 
-A consumer commits an offence, and is liable on conviction to a fine not exceeding $20,000, if—
-
-- (a) the consumer provides information—
-  - (i) to the industry body in an application for a designation under [regulation 46E](#DLM5970636); or
-  - (ii) to the critical contingency operator under [regulation 40](#DLM1683387); and
-- (b) the consumer knows that the information it provides is false or misleading in any material particular.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 82A: inserted, on 1 March 2014, by [regulation 49](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800584) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 82A: revoked, on 12 January 2022, by [section 25](../../../act/public/2021/30-gas-information-disclosure-and-penalties-amendment-act-2021.md#LMS281578) of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM5972634"></a>
 
 #### 82B Offence to fail to comply with directions
 
-(1) A consumer other than an industry participant commits an offence, and is liable on conviction to a fine not exceeding $20,000, if—
-
-- (a) the consumer is given a direction under these regulations during a critical contingency; and
-- (b) the consumer fails to comply with the direction; and
-- (c) the failure to comply affects, or may affect, the operation of wholesale markets for gas (including security of supply).
-
-(2) It is a defence to a prosecution for an offence under this regulation if the defendant proves that—
-
-- (a) the failure to comply was necessary to prevent or lessen a serious and imminent threat to the health and safety of any person; and
-- (b) the threat could not reasonably have been foreseen and mitigated by the defendant so that the conduct that constituted the offence could have been avoided.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 82B: inserted, on 1 March 2014, by [regulation 49](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800584) of the Gas Governance (Critical Contingency Management) Amendment Regulations 2013 (SR 2013/496).
+- Regulation 82B: revoked, on 12 January 2022, by [section 25](../../../act/public/2021/30-gas-information-disclosure-and-penalties-amendment-act-2021.md#LMS281578) of the Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM1683393"></a>
 
@@ -2867,24 +2913,30 @@ Signature:
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 6 November 2008.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Gas Governance (Critical Contingency Management) Regulations 2008 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Gas Governance (Critical Contingency Management) Regulations 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Gas Governance (Critical Contingency Management) Amendment Regulations 2021](../2021/368-gas-governance-critical-contingency-management-amendment-regulations-2021.md#LMS586147) (SL 2021/368)
+
+Gas (Information Disclosure and Penalties) Amendment Act 2021 (2021 No 30): [section 25](../../../act/public/2021/30-gas-information-disclosure-and-penalties-amendment-act-2021.md#LMS281578)
 
 [Gas Governance (Critical Contingency Management) Amendment Regulations 2013](../2013/496-gas-governance-critical-contingency-management-amendment-regulations-2013.md#DLM5800235) (SR 2013/496)
