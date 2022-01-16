@@ -10,9 +10,9 @@ gazetted: "2021-11-30"
 
 # COVID-19 Public Health Response (Protection Framework) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/2021-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/2022-01-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 December 2021
+**Version as at:** 16 January 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -74,9 +74,15 @@ LI 2021/263 [cl 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (13) [Schedule 7](#LMS602390) is a COVID-19 response schedule specifying the COVID-19 provisions that have effect at Red.
 
-(14) [Schedule 8](#LMS566889) is a COVID-19 response schedule specifying the COVID-19 provisions that limit travel in and out of the extended Auckland area.
+(14) *\[Revoked\]*
 
 (15) This clause is intended as a guide only.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(14): revoked, at 11.59 pm on 16 January 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/1-covid-19-public-health-response-protection-framework-amendment-order-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2022 (SL 2022/1).
+
+</details>
 
 <a id="LMS573241"></a>
 
@@ -3813,67 +3819,57 @@ In this schedule, a clause reference in a table is a reference to a clause in [P
 
 [cl 17](#LMS566705)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 8: revoked, at 11.59 pm on 16 January 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/1-covid-19-public-health-response-protection-framework-amendment-order-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2022 (SL 2022/1).
+
+</details>
+
 <a id="LMS566885"></a>
 
 ## Part 1 Application
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 1: revoked, at 11.59 pm on 16 January 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/1-covid-19-public-health-response-protection-framework-amendment-order-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2022 (SL 2022/1).
+
+</details>
 
 <a id="LMS566882"></a>
 
 #### 1 Application
 
-(1) This schedule applies—
-
-- (a) to the area described in [clause 2](#LMS566883); and
-- (b) to any property if a part of it is in the area; and
-- (c) to any other place if necessary for the purpose of enforcing the requirements in a place referred to in paragraph (a) or (b); and
-- (d) to any other place if necessary for the purpose of the requirements that apply under a travel permission.
-
-(2) An indicative map of the area is set out in [clause 3](#LMS566884).
-
-(3) If there is an inconsistency between the description and the map, the description prevails.
-
-(4) In this clause, **travel permission** means travel of a kind that is permitted by this schedule (through the specification of any of [clauses 90A to 94](#LMS616835)).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 8 clause 1(1)(d): inserted, at 11.59 pm on 14 December 2021, by [clause 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
-- Schedule 8 clause 1(4): inserted, at 11.59 pm on 14 December 2021, by [clause 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
+- Schedule 8 clause 1: revoked, at 11.59 pm on 16 January 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/1-covid-19-public-health-response-protection-framework-amendment-order-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2022 (SL 2022/1).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS566883"></a>
 
 #### 2 Description of area
 
-The area includes—
+<details><summary>Amendment history</summary>
 
-- (a) the area within the boundaries of Auckland as shown on LGC-Ak-R1; and
-- (b) the area (bounded by the middle of the roads listed below)—
-  - (i) commencing on the mean high-water mark of the west coast of the North Island at the southernmost point of the south-west corner of the area described in paragraph (a) (the boundaries of Auckland); then
-  - (ii) proceeding in a generally south-easterly direction along the mean high-water mark (and across the mouth of the Waikato River) to the Kaawa Stream; then
-  - (iii) proceeding in a generally north-easterly direction along the north bank of the Kaawa Stream to the intersection with Port Waikato-Waikaretu Road; then
-  - (iv) proceeding south along Port Waikato-Waikaretu Road to the intersection with Baker Road; then
-  - (v) proceeding north-east along Baker Road to the intersection with Wairamarama-Onewhero Road; then
-  - (vi) proceeding south-east along Wairamarama-Onewhero Road to the intersection with Bothwell Loop Road; then
-  - (vii) proceeding north-east along Bothwell Loop Road to the intersection with Waikaretu Valley Road; then
-  - (viii) proceeding east along Waikaretu Valley Road to the intersection with Highway 22; then
-  - (ix) proceeding north-east along Highway 22 to the intersection with Glen Murray Road; then
-  - (x) proceeding south-east along Glen Murray Road to the intersection with Churchill Road; then
-  - (xi) proceeding north along Churchill Road until it crosses the Opuatia Stream; then
-  - (xii) proceeding in a generally north-easterly direction along the north bank of the Opuatia Stream to the Waikato River; then
-  - (xiii) proceeding in a generally northerly direction along the west bank of the Waikato River to the intersection with Mercer Ferry Road; then
-  - (xiv) proceeding north-east along Mercer Ferry Road to the intersection with Koheroa Road; then
-  - (xv) proceeding north-east along Koheroa Road to the intersection with Mangatawhiri Road; then
-  - (xvi) proceeding north-west along Mangatawhiri Road to the intersection with Lyons Road; then
-  - (xvii) proceeding north-east along Lyons Road to the intersection with Paparimu Road; then
-  - (xviii) proceeding north-west along Paparimu Road to the intersection with the area described in paragraph (a) (the boundaries of Auckland); then
-  - (xix) proceeding in a generally westerly direction along the southern boundary of the boundaries of Auckland to the point of commencement described in subparagraph (i).
+- Schedule 8 clause 2: revoked, at 11.59 pm on 16 January 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/1-covid-19-public-health-response-protection-framework-amendment-order-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2022 (SL 2022/1).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS566884"></a>
 
 #### 3 Map of area
 
-![Map of area](386-covid-19-public-health-response-protection-framework-order-2021/cov19auckg5v2.jpg)
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 3: revoked, at 11.59 pm on 16 January 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/1-covid-19-public-health-response-protection-framework-amendment-order-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2022 (SL 2022/1).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS594011"></a>
 
@@ -3881,24 +3877,11 @@ The area includes—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 8 Part 2: replaced, at 11.59 pm on 14 December 2021, by [clause 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
+- Schedule 8 Part 2: revoked, at 11.59 pm on 16 January 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/1-covid-19-public-health-response-protection-framework-amendment-order-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2022 (SL 2022/1).
 
 </details>
 
-| **Clause** | **Brief description** | **Modification** |
-| --- | --- | --- |
-|  | *Cross-boundary travel: Overview* |  |
-| [cl 89](#LMS566707) | Person must not travel out of area unless undertaking permitted travel |  |
-|  | *Permitted travel* |  |
-| [cl 90A](#LMS616835) | Travel out of area permitted if person is CVC compliant |  |
-| [cl 90B](#LMS616869) | Travel out of area permitted if person has evidence of negative COVID-19 test result |  |
-| [cl 92A](#LMS616842) | Travel out of area for specified purposes permitted but travel conditions may apply (*see* [Part 2A](#LMS618492) of this schedule) | For the purposes of [clause 92A(1)(a)](#LMS616842), the specified purposes are set out in the second column of [Part 2A](#LMS618492) of this schedule.<br>For the purposes of [clause 92A(1)(c)](#LMS616842), the travel conditions that must be complied with by a person travelling for a specified purpose are set out in the third column of [Part 2A](#LMS618492) of this schedule. |
-| [cl 92B](#LMS616870) | Travel out of area permitted if person does not stop in that area |  |
-|  | *Travel conditions* |  |
-| [cl 98A](#LMS616858) | Person on public transport service on route out of area must carry CVC or evidence of negative COVID-19 test | [Clause 98A](#LMS616858) applies only to a person who is relying on [clause 90A](#LMS616835) or [90B](#LMS616869). |
-|  | *Other requirements* |  |
-| [cl 99](#LMS572008) | Business or service must minimise cross-boundary travel undertaken by workers | [Clause 99](#LMS572008) applies only to a business or service to the extent that workers of the business or service will undertake travel in reliance on [clause 92A](#LMS616842). |
-| [cl 100](#LMS566748) | Certain businesses or services must facilitate testing and medical examination for workers undertaking cross-boundary travel | [Clause 100](#LMS566748) applies only to a business or service—<br>- (a) that is referred to in item 1 of [Part 2A](#LMS618492) of this schedule; and<br>- (b) to the extent that workers of that business or service will undertake travel in reliance on [clause 92A](#LMS616842). |
+*\[Revoked\]*
 
 <a id="LMS618492"></a>
 
@@ -3906,51 +3889,45 @@ The area includes—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 8 Part 2A: inserted, at 11.59 pm on 14 December 2021, by [clause 24(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
+- Schedule 8 Part 2A: revoked, at 11.59 pm on 16 January 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/1-covid-19-public-health-response-protection-framework-amendment-order-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2022 (SL 2022/1).
 
 </details>
 
-| **Item** | **Specified purposes of travel** | **Travel conditions** |
-| --- | --- | --- |
-| *Working* |  |  |
-| 1 | Go to or carry out work for any of the following businesses or services and, if necessary, stay in no more than 1 place as temporary accommodation:<br>- (a) any category 1 business or service other than—<br>- (i) item 39 of [Schedule 2](#LMS568231) (retail greengrocers, butchers, or fishmongers):<br>- (ii) item 52 of [Schedule 2](#LMS568231) (specified in-home services):<br>- (b) any in-home service to the extent that the service is provided to a person (**A**) at A’s home or place of residence relating to the delivery, installation, or maintenance of goods that are necessary for A’s health or safety (for example, the maintenance of kitchen appliances):<br>- (c) the essential operations of—<br>- (i) the Golden Bay Cement manufacturing plant in Portland, Whangarei:<br>- (ii) New Zealand Steel | The person must comply with—<br>- (a) [clause 95](#LMS566746) (person must carry evidence of purpose); and<br>- (b) [clause 98](#LMS566747) (person must carry evidence of having had COVID-19 test (work activities)). |
-| 2 | Go to or carry out work for any of the following businesses or services and, if necessary, stay in no more than 1 place as temporary accommodation:<br>- (a) property relocation services for a person who is relocating their principal home or place of residence:<br>- (b) registered schools that students in years 9 to 13 are permitted to attend under a direction given by the chief executive of the Ministry of Education under [Schedule 25](../../../act/public/2020/38-education-and-training-act-2020.md#LMS339282) of the Education and Training Act 2020 | The person must comply with—<br>- (a) [clause 95](#LMS566746) (person must carry evidence of purpose); and<br>- (b) [clause 98](#LMS566747) (person must carry evidence of having had COVID-19 test (work activities)). |
-| 3 | Undertake necessary work under [clause 64(2)](#LMS591822) at premises of a business or service that are in the same or an adjacent area and, if necessary, stay in no more than 1 place as temporary accommodation | The person must comply with—<br>- (a) [clause 95](#LMS566746) (person must carry evidence of purpose); and<br>- (b) [clause 98](#LMS566747) (person must carry evidence of having had COVID-19 test (work activities)). |
-| 4 | If the person is a person referred to in [clauses 102 to 104](#LMS591833), go to or carry out work and, if necessary, stay in no more than 1 place as temporary accommodation | The person must comply with [clause 95](#LMS566746) (person must carry evidence of purpose). |
-| *Care of children and others* |  |  |
-| 5 | Provide urgent care for a child, or provide care or support to a person in a critical or terminal condition, if no other appropriate person is able to provide that care or support in the area in which it is needed |  |
-| *Education* |  |  |
-| 6 | If the person is a child or student at an education entity, attend that education entity | The person must comply with [clause 95](#LMS566746) (person must carry evidence of purpose). |
-| *Emergencies* |  |  |
-| 7 | If necessary, preserve their own or any other person’s life or safety |  |
-| *Going home after isolation or quarantine (or arrival) in New Zealand* |  |  |
-| 8 | Go to the person’s principal home or place of residence (or intended principal home or place of residence) in New Zealand following—<br>- (a) the completion of their period of isolation or quarantine under the Isolation and Quarantine Order, the Maritime Border Order, or an order under [section 70](../../../act/public/1956/65-health-act-1956.md#DLM307083) of the Health Act 1956; or<br>- (b) if none of those orders apply to the person, their arrival in New Zealand | The person must comply with [clause 95](#LMS566746) (person must carry evidence of purpose). |
-| *Going home* |  |  |
-| 9 | Return to the person’s principal home or place of residence after travelling for any other specified purpose in this Part, if the person’s principal home or place of residence is outside the area | The person must comply with [clause 95](#LMS566746) (person must carry evidence of purpose). |
-| *Accompanying others* |  |  |
-| 10 | Accompany any person (**person B**) travelling for any other specified purpose in this Part, if it is reasonably necessary for them to accompany person B | The person must comply with the same travel conditions as person B. |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 8 Part 2A item 6: amended, at 11.59 pm on 23 December 2021, by [clause 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
-
-</details>
+*\[Revoked\]*
 
 <a id="LMS566888"></a>
 
 ## Part 3 Miscellaneous
 
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 3: revoked, at 11.59 pm on 16 January 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/1-covid-19-public-health-response-protection-framework-amendment-order-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2022 (SL 2022/1).
+
+</details>
+
 <a id="LMS594077"></a>
 
 #### 4 How to read clause references
 
-In this schedule, a clause reference in a table is a reference to a clause in [Part 2](#LMS566872) of this order.
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 4: revoked, at 11.59 pm on 16 January 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/1-covid-19-public-health-response-protection-framework-amendment-order-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2022 (SL 2022/1).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS594078"></a>
 
 #### 5 Relationship with other COVID-19 response schedules
 
-If there is an inconsistency between this schedule and [Schedule 5](#LMS566881), [6](#LMS570864), or [7](#LMS602390), this schedule prevails.
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 5: revoked, at 11.59 pm on 16 January 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/1-covid-19-public-health-response-protection-framework-amendment-order-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2022 (SL 2022/1).
+
+</details>
+
+*\[Revoked\]*
 
 Dated at Wellington this 30th day of November 2021.
 
@@ -3977,6 +3954,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Protection Framework) Amendment Order 2022 (SL 2022/1): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/1-covid-19-public-health-response-protection-framework-amendment-order-2022.md)
 
 [COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) (SL 2021/426)
 
