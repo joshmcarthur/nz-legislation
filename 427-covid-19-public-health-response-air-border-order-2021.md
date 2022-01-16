@@ -10,7 +10,15 @@ gazetted: "2021-12-21"
 
 # COVID-19 Public Health Response (Air Border) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/427/en/2021-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/427/en/2022-01-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 January 2022
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Health.
 
 This order is made by the Minister for COVID-19 Response under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -26,7 +34,13 @@ This order is the COVID-19 Public Health Response (Air Border) Order 2021.
 
 #### 2 Commencement
 
-This order comes into force at 11.59 pm on 16 January 2022.
+This order comes into force at 11.59 pm on 27 February 2022.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2: amended, at 11.58 pm on 16 January 2022, by [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+
+</details>
 
 <a id="LMS577678"></a>
 
@@ -42,7 +56,7 @@ In this order, unless the context otherwise requires,—
 
 **Act** means the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md)
 
-**aircrew member** means an international aircrew member or a New Zealand-based aircrew member
+**aircrew member** means an overseas-based aircrew member or a New Zealand-based aircrew member
 
 **airport**, in relation to an airport in New Zealand, means an aerodrome (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990)
 
@@ -121,14 +135,6 @@ In this order, unless the context otherwise requires,—
 
 **health protection officer** has the meaning given by [section 2(1)](../../../act/public/1956/65-health-act-1956.md#DLM305845) of the Health Act 1956
 
-**international aircrew member** means a person who—
-
-- (a) is not ordinarily resident in New Zealand; and
-- (b) arrives in New Zealand—
-  - (i) on an aircraft on which they are working as crew (as defined in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009); or
-  - (ii) for repositioning purposes (that is, for the purpose of connecting with another aircraft on which they are working as crew); and
-- (c) is scheduled to depart New Zealand as soon as is reasonably practicable after they arrive (and after they complete any stand-down time required by the Civil Aviation Authority or an equivalent international regulator for safety and well-being purposes)
-
 **Isolation and Quarantine Order** means the [COVID-19 Public Health Response (Isolation and Quarantine) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md)
 
 **key safety standards** means the key safety standards set out in [Schedule 15](#LMS619217)
@@ -156,6 +162,14 @@ In this order, unless the context otherwise requires,—
   - (iii) after completing training that they were directed by their employer to undertake and that the Civil Aviation Authority, or an equivalent international regulator, requires aircrew members to complete
 
 **New Zealand citizen** has the meaning given by [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009
+
+**overseas-based aircrew member** means a person who—
+
+- (a) is not ordinarily resident in New Zealand; and
+- (b) arrives in New Zealand—
+  - (i) on an aircraft on which they are working as crew (as defined in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009); or
+  - (ii) for repositioning purposes (that is, for the purpose of connecting with another aircraft on which they are working as crew); and
+- (c) is scheduled to depart New Zealand as soon as is reasonably practicable after they arrive (and after they complete any stand-down time required by the Civil Aviation Authority or an equivalent international regulator for safety and well-being purposes)
 
 **overseas-qualified health practitioner** means a person who is registered or licensed, in a country other than New Zealand, as a health professional equivalent to a medical practitioner
 
@@ -192,6 +206,14 @@ In this order, unless the context otherwise requires,—
 - (b) does not enter that country but remains, until they depart from that country, on the airside of—
   - (i) the airport at which they arrived in that country; and
   - (ii) any other airport through which they transit.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(1) **aircrew member**: amended, at 11.58 pm on 16 January 2022, by [clause 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+- Clause 4(1) **international aircrew member**: revoked, at 11.58 pm on 16 January 2022, by [clause 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+- Clause 4(1) **overseas-based aircrew member**: inserted, at 11.58 pm on 16 January 2022, by [clause 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+
+</details>
 
 <a id="LMS577682"></a>
 
@@ -238,7 +260,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS57
 (5) The following schedules are **COVID-19 border requirements schedules**, which apply generally as follows:
 
 - (a) [Schedule 4](#LMS614040) is for New Zealand-based aircrew members:
-- (b) [Schedule 5](#LMS617451) is for international aircrew members:
+- (b) [Schedule 5](#LMS617451) is for overseas-based aircrew members:
 - (c) [Schedule 6](#LMS614807) is for transit-only arrivals (persons who arrive in but do not enter New Zealand):
 - (d) [Schedule 7](#LMS621971) is for relevant workers (medical attendants and Police escorts):
 - (e) [Schedule 8](#LMS620769) is for arrivals from Antarctica:
@@ -246,9 +268,16 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS57
 - (g) [Schedule 10](#LMS620831) is for arrivals on aircraft turned back to New Zealand:
 - (h) [Schedules 11 to 14](#LMS586267) are for other persons (New Zealand citizens, relevant family members, and others).
 
-(6) Part 1 of each schedule defines the class of persons to whom the schedule applies and which COVID-19 provisions apply to them, which may depend on the countries they have been in during the fortnight before they travelled to New Zealand (and, for that purpose, groups of countries are set out in [Schedule 2](#LMS577934)).
+(6) Part 1 of each schedule defines the class of persons to whom the schedule applies and specifies which COVID-19 provisions apply to them, which may depend on the countries they have been in during the fortnight before they travelled to New Zealand (and, for that purpose, groups of countries are set out in [Schedule 2](#LMS577934)).
 
 (7) If a COVID-19 provision is not specified in any COVID-19 border requirements schedule, it has no effect.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7(5)(b): amended, at 11.58 pm on 16 January 2022, by [clause 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+- Clause 7(6): amended, at 11.58 pm on 16 January 2022, by [clause 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+
+</details>
 
 <a id="LMS614940"></a>
 
@@ -570,9 +599,15 @@ A person must not provide or produce, whether by way of the approved system or t
 
 <a id="LMS577849"></a>
 
-#### 34 Must provide self-isolation information at certain times at low risk of having or transmitting COVID-19
+#### 34 Must be considered at low risk of having or transmitting COVID-19
 
 A person must be at low risk of having or transmitting COVID-19, as determined by a health practitioner, a health protection officer, or a medical officer of health, on the person’s arrival in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Clause 34 heading: replaced, at 11.58 pm on 16 January 2022, by [clause 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+
+</details>
 
 <a id="LMS577881"></a>
 
@@ -716,7 +751,7 @@ A person must comply with the key safety standards—
 
 (2) If [clause 10](#LMS613931) (must enter managed isolation and quarantine under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of Isolation and Quarantine Order) already applies to the person, it continues to apply to them.
 
-(3) If the person arrives as an international aircrew member and enters New Zealand, [clause 10](#LMS613931) applies to them, until they depart from New Zealand, instead of whichever clause in [subpart 1](#LMS614940) would otherwise apply.
+(3) If the person arrives as an overseas-based aircrew member and enters New Zealand, [clause 10](#LMS613931) applies to them, until they depart from New Zealand, instead of whichever clause in [subpart 1](#LMS614940) would otherwise apply.
 
 (4) If the person arrives as a New Zealand-based aircrew member, a relevant worker, or a category A person, and enters New Zealand, [clause 9](#LMS577879) (must self-isolate under specified Part of Isolation and Quarantine Order and in qualifying place) applies to them, if they enter New Zealand,—
 
@@ -724,6 +759,12 @@ A person must comply with the key safety standards—
 - (b) as if the specified Part of the Isolation and Quarantine Order were [Part 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md).
 
 (5) In any other case, if the person enters New Zealand, [clause 48](#LMS622105) applies to them (must report for and undergo assessment and comply with decision of assessing officer).
+
+<details><summary>Amendment history</summary>
+
+- Clause 45(3): amended, at 11.58 pm on 16 January 2022, by [clause 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+
+</details>
 
 <a id="LMS620056"></a>
 
@@ -736,7 +777,7 @@ A person must comply with the key safety standards—
 
 (2) If [clause 10](#LMS613931) (must enter managed isolation and quarantine under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of Isolation and Quarantine Order) already applies to the person, it continues to apply to them.
 
-(3) If the person arrives as an international aircrew member and enters New Zealand, [clause 10](#LMS613931) applies to them until they depart from New Zealand.
+(3) If the person arrives as an overseas-based aircrew member and enters New Zealand, [clause 10](#LMS613931) applies to them until they depart from New Zealand.
 
 (4) If the person arrives as a New Zealand-based aircrew member or a relevant worker, and enters New Zealand, [clause 9](#LMS577879) (must self-isolate under specified Part of Isolation and Quarantine Order and in qualifying place) applies to them—
 
@@ -744,6 +785,12 @@ A person must comply with the key safety standards—
 - (b) as if the specified Part of the Isolation and Quarantine Order were [Part 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md).
 
 (5) In any other case, if the person enters New Zealand, [clause 48](#LMS622105) applies to them (must report for and undergo assessment and comply with decision of assessing officer).
+
+<details><summary>Amendment history</summary>
+
+- Clause 46(3): amended, at 11.58 pm on 16 January 2022, by [clause 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+
+</details>
 
 <a id="LMS622122"></a>
 
@@ -1023,11 +1070,11 @@ A carrier must not cause an aircraft to arrive in New Zealand unless the carrier
 - (n) Revocation and Replacement—Specification of COVID-19 Vaccines for the Purposes of the Vaccination Requirement in Clause 7E of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 11) (*Gazette* 2021-go5339):
 - (o) any other instrument made under the COVID-19 Public Health Response (Air Border) Order (No 2) 2020, including any exemption granted under that order to any person or class of persons.
 
-2022-01-16
+2022-02-27
 
 [COVID-19 Public Health Response (Air Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) [COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Notice 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/96-covid-19-public-health-response-exemption-and-conditions-for-quarantine-free.md)
 
-see clause 61(1)(a), (b); In force 11.59 pm on 16 January 2022
+Note: commencement clause has now been updated from 16 January to 27 February (clause 16 of SL 2022/2). Amends note updated to reflect new date (Doreen 17/1/22)
 
 <a id="LMS577932"></a>
 
@@ -1147,9 +1194,15 @@ This schedule applies to a New Zealand-based aircrew member who arrives in New Z
 
 <a id="LMS617451"></a>
 
-## Schedule 5 International aircrew members
+## Schedule 5 Overseas-based aircrew members
 
 [cl 7](#LMS613662)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 heading: replaced, at 11.58 pm on 16 January 2022, by [clause 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+
+</details>
 
 <a id="LMS617559"></a>
 
@@ -1159,23 +1212,50 @@ This schedule applies to a New Zealand-based aircrew member who arrives in New Z
 
 #### 1 Application of this schedule
 
-This schedule applies to an international aircrew member who arrives in New Zealand, whether or not they enter New Zealand.
+This schedule applies to an overseas-based aircrew member who arrives in New Zealand by air, whether or not they enter New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 1: amended, at 11.58 pm on 16 January 2022, by [clause 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+- Schedule 5 clause 1: amended, at 11.58 pm on 16 January 2022, by [clause 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+
+</details>
 
 <a id="LMS617624"></a>
 
-#### 2 Part 2 of this schedule applies to international aircrew members who have only been in group 1 countries
+#### 2 Part 2 of this schedule applies to overseas-based aircrew members who have only been in group 1 countries
 
-[Part 2](#LMS617601) of this schedule specifies the COVID-19 provisions that apply to an international aircrew member if, during the specified 14-day period, the only countries they have been in are group 1 countries.
+[Part 2](#LMS617601) of this schedule specifies the COVID-19 provisions that apply to an overseas-based aircrew member if, during the specified 14-day period, the only countries they have been in are group 1 countries.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 2 heading: amended, at 11.58 pm on 16 January 2022, by [clause 22(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+- Schedule 5 clause 2: amended, at 11.58 pm on 16 January 2022, by [clause 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+
+</details>
 
 <a id="LMS617625"></a>
 
-#### 3 Part 3 of this schedule applies to international aircrew members who have been in other countries
+#### 3 Part 3 of this schedule applies to overseas-based aircrew members who have been in other countries
 
-[Part 3](#LMS617602) of this schedule specifies the COVID-19 provisions that apply to an international aircrew member if, during the specified 14-day period, they have been in a country that is not a group 1 country.
+[Part 3](#LMS617602) of this schedule specifies the COVID-19 provisions that apply to an overseas-based aircrew member if, during the specified 14-day period, they have been in a country that is not a group 1 country.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 3 heading: amended, at 11.58 pm on 16 January 2022, by [clause 22(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+- Schedule 5 clause 3: amended, at 11.58 pm on 16 January 2022, by [clause 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+
+</details>
 
 <a id="LMS617601"></a>
 
-## Part 2 International aircrew members who have only been in group 1 countries
+## Part 2 Overseas-based aircrew members who have only been in group 1 countries
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 2 heading: amended, at 11.58 pm on 16 January 2022, by [clause 22(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+
+</details>
 
 | **Clause** | **Brief description** | **Modification** |
 | --- | --- | --- |
@@ -1204,7 +1284,13 @@ This schedule applies to an international aircrew member who arrives in New Zeal
 
 <a id="LMS617602"></a>
 
-## Part 3 International aircrew members who have been in other countries
+## Part 3 Overseas-based aircrew members who have been in other countries
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 3 heading: amended, at 11.58 pm on 16 January 2022, by [clause 22(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+
+</details>
 
 | **Clause** | **Brief description** | **Modification** |
 | --- | --- | --- |
@@ -1257,7 +1343,13 @@ This schedule applies to an international aircrew member who arrives in New Zeal
 (2) However, the person is not a **transit-only arrival** if either of the following applies to them:
 
 - (a) [Schedule 4](#LMS614040) (New Zealand-based aircrew members):
-- (b) [Schedule 5](#LMS617451) (international aircrew members).
+- (b) [Schedule 5](#LMS617451) (overseas-based aircrew members).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 1(2)(b): amended, at 11.58 pm on 16 January 2022, by [clause 23(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+
+</details>
 
 <a id="LMS615178"></a>
 
@@ -1639,7 +1731,7 @@ This schedule applies to a person if—
 (2) However, the person is not a **category A person** if any of the following applies to them:
 
 - (a) [Schedule 4](#LMS614040) (New Zealand-based aircrew members):
-- (b) [Schedule 5](#LMS617451) (international aircrew members):
+- (b) [Schedule 5](#LMS617451) (overseas-based aircrew members):
 - (c) [Schedule 6](#LMS614807) (transit-only arrivals):
 - (d) [Schedule 7](#LMS621971) (relevant workers):
 - (e) [Schedule 8](#LMS620769) (arrivals from Antarctica):
@@ -1647,6 +1739,12 @@ This schedule applies to a person if—
 - (g) [Schedule 10](#LMS620831) (arrivals on aircraft turned back to New Zealand).
 
 (3) For the purpose of this clause, a person has not been in a country if they were only a transit passenger in relation to that country.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 clause 1(2)(b): amended, at 11.58 pm on 16 January 2022, by [clause 23(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+
+</details>
 
 <a id="LMS614747"></a>
 
@@ -1741,7 +1839,7 @@ This schedule applies to a person if—
 (2) However, the person is not a **category B person** if any of the following applies to them:
 
 - (a) [Schedule 4](#LMS614040) (New Zealand-based aircrew members):
-- (b) [Schedule 5](#LMS617451) (international aircrew members):
+- (b) [Schedule 5](#LMS617451) (overseas-based aircrew members):
 - (c) [Schedule 6](#LMS614807) (transit-only arrivals):
 - (d) [Schedule 7](#LMS621971) (relevant workers):
 - (e) [Schedule 8](#LMS620769) (arrivals from Antarctica):
@@ -1749,6 +1847,12 @@ This schedule applies to a person if—
 - (g) [Schedule 10](#LMS620831) (arrivals on aircraft turned back to New Zealand).
 
 (3) For the purpose of this clause, a person has not been in a country if they were only a transit passenger in relation to that country.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 1(2)(b): amended, at 11.58 pm on 16 January 2022, by [clause 23(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+
+</details>
 
 <a id="LMS615185"></a>
 
@@ -1851,7 +1955,7 @@ This schedule applies to a person if—
 (2) However, the person is not a **category C person** if any of the following applies to them:
 
 - (a) [Schedule 4](#LMS614040) (New Zealand-based aircrew members):
-- (b) [Schedule 5](#LMS617451) (international aircrew members):
+- (b) [Schedule 5](#LMS617451) (overseas-based aircrew members):
 - (c) [Schedule 6](#LMS614807) (transit-only arrivals):
 - (d) [Schedule 7](#LMS621971) (relevant workers):
 - (e) [Schedule 8](#LMS620769) (arrivals from Antarctica):
@@ -1859,6 +1963,12 @@ This schedule applies to a person if—
 - (g) [Schedule 10](#LMS620831) (arrivals on aircraft turned back to New Zealand).
 
 (3) For the purpose of this clause, a person has not been in a country if they were only a transit passenger in relation to that country.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 13 clause 1(2)(b): amended, at 11.58 pm on 16 January 2022, by [clause 23(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+
+</details>
 
 <a id="LMS615188"></a>
 
@@ -2028,7 +2138,13 @@ In this schedule,—
 **lay-over country**,—
 
 - (a) in relation to a relevant worker or a New Zealand-based aircrew member, means any country outside New Zealand:
-- (b) in relation to an international aircrew member, means New Zealand.
+- (b) in relation to an overseas-based aircrew member, means New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 15 clause 1 **lay-over country** paragraph (b): amended, at 11.58 pm on 16 January 2022, by [clause 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+
+</details>
 
 <a id="LMS615665"></a>
 
@@ -2103,52 +2219,26 @@ Dated at Wellington this 21st day of December 2021.
 
 Hon Chris Hipkins,<br>Minister for COVID-19 Response.
 
-<a id="LMS577942"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This is the COVID-19 Public Health Response (Air Border) Order 2021 and comes into force at 11.59 pm on 16 January 2022. It replaces the [COVID-19 Public Health Response (Air Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) (the **existing order**).
-
-The purpose of this order (as set out in *[clause 3](#LMS577678)*) is to support a public health response to COVID-19 that furthers the purpose of the Act by imposing requirements and restrictions in relation to persons who arrive in New Zealand by air.
-
-*[Part 1](#LMS577893)* sets out the provisions (**COVID-19 provisions**) that may apply to a person who arrives in New Zealand by air.
-
-*See [clause 7](#LMS613662)* for a guide to that Part. *Clause 7* also provides that a COVID-19 provision applies to a person only if it is specified in one of the following schedules (**COVID-19 border requirements schedules**):
-
-- *[Schedule 4](#LMS614040)* for New Zealand-based aircrew members:
-- *[Schedule 5](#LMS617451)* for international aircrew members:
-- *[Schedule 6](#LMS614807)* for transit-only arrivals:
-- *[Schedule 7](#LMS621971)* for relevant workers:
-- *[Schedule 8](#LMS620769)* for arrivals from Antarctica:
-- *[Schedule 9](#LMS620827)* for ship crew members arriving to join ship:
-- *[Schedule 10](#LMS620831)* for arrivals on aircraft turned back to New Zealand:
-- *[Schedules 11 to 14](#LMS586267)* for other persons (New Zealand citizens, relevant family members, and others).
-
-*[Part 2](#LMS577907)* sets out provisions applying to carriers of aircraft. Those provisions include a requirement to not cause an aircraft to arrive in New Zealand unless the carrier has taken reasonable steps to ensure that each person on board satisfies the requirements of any COVID-19 provisions that apply to them (*[clause 56](#LMS590730)*).
-
-*[Part 3](#LMS577922)* enables the Minister for COVID-19 Response or the Director-General of Health to grant exemptions and enables the Director-General of Health to specify anything by notice that the order says may or must be specified by notice.
-
-*[Part 4](#LMS577924)* specifies provisions of the order that are infringement offences.
-
-*[Part 5](#LMS577927)* of this order revokes the existing order, the [COVID-19 Public Health Response (Exemptions and Conditions for Quarantine-free Travel) Notice 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/96-covid-19-public-health-response-exemption-and-conditions-for-quarantine-free.md), and other instruments made under the existing order.
-
-*[Schedule 1](#LMS577932)* contains transitional, savings, and related provisions.
-
-*[Schedule 2](#LMS577934)* specifies groups of countries.
-
-*[Schedule 3](#LMS577941)* sets out exemptions from COVID-19 provisions.
-
-*[Schedule 15](#LMS619217)* sets out key safety standards, which may be applied by a COVID-19 border requirements schedule—
-
-- to New Zealand-based aircrew members, and to New Zealand-based medical attendants or Police escorts, while they are outside New Zealand; or
-- to international aircrew members while they are in New Zealand.
-
-This order must be approved by a resolution of the House of Representatives before the end of the relevant period described in [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020. If that does not happen, the order is revoked at the end of that period.
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 21 December 2021.
 
-This order is administered by the Ministry of Health.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the COVID-19 Public Health Response (Air Border) Order 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md)
