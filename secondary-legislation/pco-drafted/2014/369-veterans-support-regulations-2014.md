@@ -10,9 +10,9 @@ gazetted: "2014-12-04"
 
 # Veterans' Support Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2021-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2022-01-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 October 2021
+**Version as at:** 20 January 2022
 
 Jerry Mateparae, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 1st day of December 2014
 
 Present:<br>The Right Hon John Key presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the New Zealand Defence Force.
 
@@ -1627,7 +1627,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | cardiac myxoma | 32/2017 | 33/2017 |
 | cardiomyopathy | 85/2015 | 86/2015 |
 | carotid artery disease | 54/2020 | 55/2020 |
-| carpal tunnel syndrome | 7/2013 | 8/2013 |
+| carpal tunnel syndrome | 93/2021 | 94/2021 |
 | central serous chorioretinopathy | 45/2018 | 46/2018 |
 | cerebral meningioma | 1/2018 | 2/2018 |
 | cerebrovascular accident | 65/2015 | 66/2015 |
@@ -1638,8 +1638,8 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | chloracne | 62/2020 | 63/2020 |
 | cholelithiasis | 51/2016 | 52/2016 |
 | chondromalacia patella | 1/2019 | 2/2019 |
-| chronic fatigue syndrome | 11/2014 | 12/2014 |
-| chronic gastritis and chronic gastropathy | 25/2013 | 26/2013 |
+| chronic fatigue syndrome | 105/2021 | 106/2021 |
+| chronic gastritis and chronic gastropathy | 101/2021 | 102/2021 |
 | chronic insomnia disorder | 37/2019 | 38/2019 |
 | chronic lymphocytic leukaemia/small lymphocytic lymphoma | 84/2014 | 85/2014 |
 | chronic multisymptom illness | 3/2020 | 4/2020 |
@@ -1669,7 +1669,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | dengue virus infection | 78/2020 | 79/2020 |
 | dental caries | 122/2015 | 123/2015 |
 | dental malocclusion | 19/2019 | 20/2019 |
-| dental pulp and apical disease | 3/2014 | 4/2014 |
+| dental pulp and periapical disease | 99/2021 | 100/2021 |
 | depressive disorder | 83/2015 | 84/2015 |
 | dermatomyositis | 9/2014 | 10/2014 |
 | diabetes mellitus | 48/2020 | 49/2020 |
@@ -1684,16 +1684,16 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | epilepsy | 75/2013 | 76/2013 |
 | epileptic seizure | 77/2013 | 78/2013 |
 | erectile dysfunction | 43/2013 | 44/2013 |
-| essential thrombocythaemia | 15/2013 | 16/2013 |
+| essential thrombocythaemia | 91/2021 | 92/2021 |
 | explosive blast injury | 25/2020 | 26/2020 |
 | external bruise | 5/2016 | 6/2016 |
 | external burn | 110/2015 | 111/2015 |
-| familial adenomatous polyposis | 39/2013 | 40/2013 |
+| familial adenomatous polyposis | 77/2021 | 78/2021 |
 | female sexual dysfunction | 95/2016 | 96/2016 |
 | femoroacetabular impingement syndrome | 42/2017 | 43/2017 |
 | fibromuscular dysplasia | 79/2016 | 80/2016 |
-| fibromyalgia | 13/2014 | 14/2014 |
-| fibrosing interstitial lung disease | 53/2013 | 54/2013 |
+| fibromyalgia | 107/2021 | 108/2021 |
+| fibrosing interstitial lung disease | 85/2021 | 86/2021 |
 | fracture | 94/2015 | 95/2015 |
 | frostbite | 11/2018 | 12/2018 |
 | ganglion | 71/2016 | 72/2016 |
@@ -1782,7 +1782,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | malignant neoplasm of the oesophagus | 120/2015 | 121/2015 |
 | malignant neoplasm of the oral cavity, oropharynx and hypopharynx | 65/2021 | 66/2021 |
 | malignant neoplasm of the ovary | 9/2018 | 10/2018 |
-| malignant neoplasm of the pancreas | 73/2013 | 74/2013 |
+| malignant neoplasm of the pancreas | 103/2021 | 104/2021 |
 | malignant neoplasm of the prostate | 53/2014 | 54/2014 |
 | malignant neoplasm of the renal pelvis and ureter | 92/2019 | 93/2019 |
 | malignant neoplasm of the salivary gland | 57/2015 | 58/2015 |
@@ -1809,7 +1809,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | multiple sclerosis | 11/2020 | 12/2020 |
 | myasthenia gravis | 75/2015 | 76/2015 |
 | myelodysplastic syndrome | 73/2015 | 74/2015 |
-| myeloma | 69/2012 | 70/2012 |
+| myeloma | 95/2021 | 96/2021 |
 | myopia, hypermetropia and astigmatism | 9/2016 | 10/2016 |
 | narcolepsy | 7/2014 | 8/2014 |
 | neoplasm of the pituitary gland | 53/2015 | 54/2015 |
@@ -1851,7 +1851,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | pleural plaque | 45/2014 | 46/2014 |
 | poisoning from plants or fungi | 49/2019 | 50/2019 |
 | polyarteritis nodosa | 33/2020 | 34/2020 |
-| polycythaemia vera | 11/2013 | 12/2013 |
+| polycythaemia vera | 87/2021 | 88/2021 |
 | polymyalgia rheumatica | 19/2016 | 20/2016 |
 | popliteal cyst | 31/2018 | 32/2018 |
 | popliteal entrapment syndrome | 54/2017 | 55/2017 |
@@ -1860,7 +1860,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | posterior tibialis tendinopathy | 45/2021 | 46/2021 |
 | posttraumatic stress disorder | 82/2014 | 83/2014 |
 | presbyopia | 22/2017 | 23/2017 |
-| primary myelofibrosis | 17/2013 | 18/2013 |
+| primary myelofibrosis | 89/2021 | 90/2021 |
 | psoriasis | 13/2021 | 14/2021 |
 | psoriatic arthritis | 15/2021 | 16/2021 |
 | pterygium | 116/2015 | 117/2015 |
@@ -1894,7 +1894,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | sleep apnoea | 41/2013 | 42/2013 |
 | smallpox | 89/2016 | 90/2016 |
 | soft tissue sarcoma | 5/2015 | 6/2015 |
-| solar keratosis | 73/2012 | 74/2012 |
+| solar keratosis | 79/2021 | 80/2021 |
 | somatic symptom disorder | 24/2014 | 25/2014 |
 | spasmodic torticollis | 63/2016 | 64/2016 |
 | spinal adhesive arachnoiditis | 74/2020 | 75/2020 |
@@ -1932,6 +1932,12 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | warts | 70/2014 | 71/2014 |
 | Wilson's disease | 33/2015 | 34/2015 |
 | Zika virus infection | 15/2018 | 16/2018 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 20 January 2022, by [regulation 4](../2021/437-veterans-support-amendment-regulations-no-6-2021.md#LMS614144) of the Veterans’ Support Amendment Regulations (No 6) 2021 (SL 2021/437).
+
+</details>
 
 <a id="DLM6316736"></a>
 
@@ -2075,6 +2081,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | Huntington's chorea |
 | hypersensitivity pneumonitis |
 | hyperthyroidism and thyrotoxicosis |
+| hypogonadism |
 | hypopituitarism |
 | hypothyroidism |
 | IgA nephropathy |
@@ -2119,6 +2126,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | malignant neoplasm of unknown primary site |
 | Marfan syndrome |
 | melioidosis |
+| mesenteric panniculitis |
 | mesothelioma |
 | methaemoglobinaemia |
 | microscopic polyangiitis |
@@ -2151,6 +2159,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | psoriasis |
 | pulmonary barotrauma |
 | pulmonary thromboembolism |
+| pure red cell aplasia |
 | rapidly progressive crescentic glomerulonephritis |
 | relapsing polychondritis |
 | renal artery atherosclerotic disease |
@@ -2179,6 +2188,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | systemic sclerosis |
 | tinnitus |
 | thromboangiitis obliterans |
+| transverse myelitis |
 | tuberculosis |
 | vascular dementia |
 | von Willebrand's disease |
@@ -2186,6 +2196,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2A: amended, on 20 January 2022, by [regulation 5](../2021/437-veterans-support-amendment-regulations-no-6-2021.md#LMS614145) of the Veterans’ Support Amendment Regulations (No 6) 2021 (SL 2021/437).
 - Schedule 2A: amended, on 14 October 2021, by [regulation 5(1)](../2021/260-veterans-support-amendment-regulations-no-5-2021.md#LMS542582) of the Veterans' Support Amendment Regulations (No 5) 2021 (LI 2021/260).
 - Schedule 2A: amended, on 14 October 2021, by [regulation 5(2)](../2021/260-veterans-support-amendment-regulations-no-5-2021.md#LMS542582) of the Veterans' Support Amendment Regulations (No 5) 2021 (LI 2021/260).
 - Schedule 2A: amended, on 5 August 2021, by [regulation 5](../2021/181-veterans-support-amendment-regulations-no-4-2021.md#LMS510606) of the Veterans' Support Amendment Regulations (No 4) 2021 (LI 2021/181).
@@ -2307,25 +2318,29 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 4 December 2014.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Veterans' Support Regulations 2014 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Veterans' Support Regulations 2014 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Veterans’ Support Amendment Regulations (No 6) 2021](../2021/437-veterans-support-amendment-regulations-no-6-2021.md#LMS614138) (SL 2021/437)
 
 [Veterans' Support Amendment Regulations (No 5) 2021](../2021/260-veterans-support-amendment-regulations-no-5-2021.md#LMS542574) (LI 2021/260)
 
