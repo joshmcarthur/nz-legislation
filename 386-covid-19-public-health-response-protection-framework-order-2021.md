@@ -10,9 +10,9 @@ gazetted: "2021-11-30"
 
 # COVID-19 Public Health Response (Protection Framework) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/2022-01-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/2022-01-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 January 2022
+**Version as at:** 20 January 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -3501,9 +3501,15 @@ If there is an inconsistency between this schedule and any other COVID-19 respon
 
 <a id="LMS570864"></a>
 
-## Schedule 6 Orange (rest of New Zealand)
+## Schedule 6 Orange (whole of New Zealand)
 
 [cl 17](#LMS566705)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 heading: amended, at 11.59 pm on 20 January 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/3-covid-19-public-health-response-protection-framework-amendment-order-no-2-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2022 (SL 2022/3).
+
+</details>
 
 <a id="LMS570860"></a>
 
@@ -3519,13 +3525,19 @@ This schedule applies to the area described in [clause 2](#LMS593993) of this sc
 
 #### 2 Description of area
 
-The area is the whole of New Zealand, except the area described in Part 1 of [Schedule 7](#LMS602390).
+The area is the whole of New Zealand.
 
 **Example**
 
 **Guidance note**
 
 *See* the Government COVID-19 website (https://covid19.govt.nz/) for a detailed boundary map, or *see* [Schedule 4](#LMS605288) for indicative maps of the boundaries of each region and each territorial authority district in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 2: amended, at 11.59 pm on 20 January 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/3-covid-19-public-health-response-protection-framework-amendment-order-no-2-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2022 (SL 2022/3).
+
+</details>
 
 <a id="LMS570863"></a>
 
@@ -3638,13 +3650,13 @@ In this schedule, a clause reference in a table is a reference to a clause in [P
 
 <a id="LMS602390"></a>
 
-## Schedule 7 Red (Northland)
+## Schedule 7 Red (not active)
 
 [cl 17](#LMS566705)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 heading: amended, at 11.59 pm on 30 December 2021, by [clause 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
+- Schedule 7 heading: amended, at 11.59 pm on 20 January 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/3-covid-19-public-health-response-protection-framework-amendment-order-no-2-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2022 (SL 2022/3).
 
 </details>
 
@@ -3652,23 +3664,29 @@ In this schedule, a clause reference in a table is a reference to a clause in [P
 
 ## Part 1 Application
 
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part 1: replaced, at 11.59 pm on 20 January 2022, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/3-covid-19-public-health-response-protection-framework-amendment-order-no-2-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2022 (SL 2022/3).
+
+</details>
+
 <a id="LMS602377"></a>
 
 #### 1 Application
 
-This schedule applies—
+This schedule currently does not apply to an area.
 
-- (a) to the area described in [clause 2](#LMS602378) of this schedule; and
-- (b) to any property if a part of it is in the area; and
-- (c) to any other place if necessary for the purpose of enforcing the requirements in a place referred to in paragraph (a) or (b).
+<details><summary>Amendment history</summary>
 
-LI 2021/263 [cls 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
+- Schedule 7 clause 1: replaced, at 11.59 pm on 20 January 2022, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/3-covid-19-public-health-response-protection-framework-amendment-order-no-2-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2022 (SL 2022/3).
+
+</details>
 
 <a id="LMS602378"></a>
 
 #### 2 Description of area
 
-The area includes the area within the boundaries of the Northland region as shown on LG-01-2019-Con-1.
+No area is specified.
 
 **Example**
 
@@ -3678,7 +3696,7 @@ The area includes the area within the boundaries of the Northland region as show
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 clause 2: replaced, at 11.59 pm on 30 December 2021, by [clause 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
+- Schedule 7 clause 2: replaced, at 11.59 pm on 20 January 2022, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/3-covid-19-public-health-response-protection-framework-amendment-order-no-2-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2022 (SL 2022/3).
 
 </details>
 
@@ -3954,6 +3972,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/3-covid-19-public-health-response-protection-framework-amendment-order-no-2-2022.md) (SL 2022/3)
 
 COVID-19 Public Health Response (Protection Framework) Amendment Order 2022 (SL 2022/1): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/1-covid-19-public-health-response-protection-framework-amendment-order-2022.md)
 
