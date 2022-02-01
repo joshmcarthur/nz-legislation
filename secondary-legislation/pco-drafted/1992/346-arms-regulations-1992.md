@@ -10,9 +10,9 @@ gazetted: "1992-12-10"
 
 # Arms Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2022-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 February 2022
 
 Catherine A Tizard, Governor-General
 
@@ -64,13 +64,20 @@ In these regulations, unless the context otherwise requires,—
 
 **defence armoury** means an armoury of the New Zealand Defence Force
 
-**Internet site** means an Internet site maintained by, or on behalf of, the Commissioner.
+**Internet site** means an Internet site maintained by, or on behalf of, the Commissioner
+
+**major firearm part** means—
+
+- (a) the action (frame, receiver, or upper receiver and lower receiver) of a firearm:
+- (b) the frame of a pistol:
+- (c) a calibre conversion component or kit of a pistol.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2: substituted, on 15 June 1998, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/155-arms-amendment-regulations-1998.md) of the Arms Amendment Regulations 1998 (SR 1998/155).
 - Regulation 2 **commissioned officer of Police**: inserted, on 17 January 2019, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 2 **Internet site**: inserted, on 17 January 2019, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 2 **major firearm part**: inserted, on 1 February 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 2 **reclassified MSSA**: revoked, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 
 </details>
@@ -123,7 +130,7 @@ The following wild animals and animal pests are prescribed for the purposes of [
 
 <a id="DLM169104"></a>
 
-#### 3 Application for dealer’s licence
+#### 3 Application for dealer’s licence: general requirements
 
 (1) An application for a dealer’s licence must be made—
 
@@ -133,7 +140,7 @@ The following wild animals and animal pests are prescribed for the purposes of [
 (1A) An application in writing in hard copy form must be—
 
 - (a) signed by the applicant; and
-- (b) delivered to the Police Station nearest to the place of business named in the application.
+- (b) delivered to an address specified in the application form.
 
 (2) The application shall state—
 
@@ -142,16 +149,42 @@ The following wild animals and animal pests are prescribed for the purposes of [
 - (c) the date of birth of the applicant; and
 - (d) the address and occupation of the applicant; and
 - (e) the number of the applicant’s firearms licence; and
-- (f) the address of the place at which the business is to be carried on; and
-- (g) if the applicant intends to manufacture firearms, the class or classes of firearms intended to be manufactured.
+- (f) the address of the place, or each place, at which the business is to be carried on; and
+- (g) in addition to the information required by [section 5A(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act,—
+  - (i) if the applicant intends to manufacture 1 or more classes of arms items, the class or classes of arms items intended to be manufactured; and
+  - (ii) whether the applicant intends to manufacture air pistol carbine conversion kits for sale, hire, lending, or other supply; and
+  - (iii) whether the applicant is intending to possess, sell, supply, or manufacture ammunition; and
+  - (iv) whether the applicant is applying as a senior manager of a body corporate for authorisation to carry on dealer activities on behalf of the body corporate.
 
-(3) Where the applicant wishes to carry on business at more than 1 address, the applicant shall apply for a separate licence in respect of each address.
+(3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 heading: replaced, on 1 February 2022, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 3(1): replaced, on 17 January 2019, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 3(1A): inserted, on 17 January 2019, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
-- Regulation 3(1A)(b): amended, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
+- Regulation 3(1A)(b): replaced, on 1 February 2022, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 3(2)(f): amended, on 1 February 2022, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 3(2)(g): replaced, on 1 February 2022, by [regulation 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 3(3): revoked, on 1 February 2022, by [regulation 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS642343"></a>
+
+#### 4 Application for dealer’s licence: other requirements
+
+An applicant for a dealer’s licence must, in addition to providing the information required by [section 5A(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act and [regulation 3(2)](#DLM169104), specify the following in their application:
+
+- (a) the name and firearms licence number of each employee who, in their capacity as an employee, will be handling or have access to any arms items or ammunition at the place of business where the applicant intends to carry on business as a licensed dealer; and
+- (b) if the applicant intends to operate from 2 or more places of business, the dealer’s licence number of the manager (or copy of the manager’s application for a dealer’s licence) of each place of business; and
+- (c) the names and contact details of 2 persons unrelated to the applicant who ordinarily reside in New Zealand of whom inquiries can be made as to whether the applicant is a fit and proper person to carry on dealer activities; and
+- (d) the name and contact details of the applicant’s next of kin; and
+- (e) any other information that may be required by a commissioned officer of Police.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4: inserted, on 1 February 2022, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
 
@@ -190,53 +223,95 @@ The following wild animals and animal pests are prescribed for the purposes of [
 
 (1A) An application in writing in hard copy form must be—
 
-- (a) signed by the applicant; and
-- (b) delivered to the Police Station nearest to the place at which the gun show is to be held.
+- (a) made using the form prescribed or approved by the Commissioner; and
+- (b) signed by the applicant; and
+- (c) delivered to an address specified in the application form.
 
 (2) The application shall state—
 
 - (a) the full name of the applicant; and
 - (b) the address of the place at which the gun show is to be conducted; and
-- (c) the period (not exceeding 5 days) over which the gun show is to be held.
+- (c) the period (not exceeding 5 days) over which the gun show is to be held; and
+- (d) in relation to the place at which the gun show is to be conducted, details of—
+  - (i) the security of that place; and
+  - (ii) the facilities available for the secure display of arms items and ammunition for sale; and
+  - (iii) the facilities available for the secure storage of arms items and ammunition when not displayed for sale.
 
 (3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6(1): replaced, on 17 January 2019, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
-- Regulation 6(1A): inserted, on 17 January 2019, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
-- Regulation 6(1A)(b): amended, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
+- Regulation 6(1A): replaced, on 1 February 2022, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 6(2)(d): inserted, on 1 February 2022, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 6(3): revoked, on 17 January 2019, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 
 </details>
 
 <a id="DLM169108"></a>
 
-#### 7 Records kept by licensed dealers
+#### 7 Records kept by licensed dealers: general requirements
 
-(1) This regulation applies to an item if it is a firearm, pistol, prohibited firearm, prohibited magazine, restricted airgun, or restricted weapon.
+(1) This regulation applies in respect of the following items:
+
+- (a) arms items (excluding parts that are not major firearm parts); and
+- (b) ammunition.
 
 (2) Every licensed dealer must record, in respect of every item to which this regulation applies received by the licensed dealer (including every item received for sale, repair, or modification),—
 
-- (a) particulars of the item (including its serial number, calibre, make, and model); and
+- (a) particulars of the item, which must include,—
+  - (i) for an arms item (other than a magazine or part), its—
+    - (A) make; and
+    - (B) model; and
+    - (C) action type; and
+    - (D) calibre or gauge; and
+    - (E) identification number; and
+    - (F) magazine capacity (for firearms with a non-detachable magazine):
+  - (ii) for a magazine, its type and capacity, and in the case of a prohibited magazine (whether detachable or non-detachable), its identification number:
+  - (iii) for a major firearms part, whether or not it is incorporated or integrated into a firearm, detail of its marking:
+  - (iv) for ammunition, its type and quantity; and
 - (b) the date the item was received; and
-- (c) the name and address of the person from whom the item is received, unless the item is a pistol, prohibited item, or restricted weapon and the item is immediately surrendered by the licensed dealer to a member of the Police; and
+- (c) the name and address of the person from whom the item is received, unless the item is an airgun or a firearm, pistol, pistol carbine conversion kit, prohibited item, or restricted weapon and the item is immediately surrendered by the licensed dealer to a member of the Police; and
 - (d) the number of the firearms licence of the person from whom the item is received, unless—
   - (i) the item is a pistol, prohibited item, or restricted weapon and the item is immediately surrendered by the licensed dealer to a member of the Police; or
   - (ii) the item is a restricted airgun received from a person of or over the age of 18 years.
 
 (3) Every licensed dealer must record, in respect of every item to which this regulation applies manufactured by the licensed dealer,—
 
-- (a) particulars of the item (including the serial number, calibre, make, and model); and
+- (a) particulars of the item, which must include,—
+  - (i) for an arms item (other than a magazine or part), its—
+    - (A) make; and
+    - (B) model; and
+    - (C) action type; and
+    - (D) calibre or gauge; and
+    - (E) identification number; and
+    - (F) magazine capacity (for firearms with a non-detachable magazine):
+  - (ii) for a magazine, its type and capacity, and in the case of a prohibited magazine (whether detachable or non-detachable), its identification number:
+  - (iii) for a major firearms part, whether or not it is incorporated or integrated into a firearm, detail of its marking; and
 - (b) the date on which the item's manufacture is completed.
 
 (4) Every licensed dealer must record, in respect of every item to which this regulation applies delivered by the licensed dealer,—
 
-- (a) particulars of the item (including the serial number, calibre, make, and model); and
+- (a) particulars of the item, which must include,—
+  - (i) for an arms item (other than a magazine or part), its—
+    - (A) make; and
+    - (B) model; and
+    - (C) action type; and
+    - (D) calibre or gauge; and
+    - (E) identification number; and
+    - (F) magazine capacity (for firearms with a non-detachable magazine):
+  - (ii) for a magazine, its type and capacity, and in the case of a prohibited magazine (whether detachable or non-detachable), its identification number:
+  - (iii) for a major firearms part, whether or not it is incorporated or integrated into a firearm at the time of delivery, detail of its marking:
+  - (iv) for ammunition, its type and quantity; and
 - (b) the date on which the item is delivered; and
 - (c) the name and address of the person to whom the item is delivered; and
 - (d) except in the case of a restricted airgun delivered to a person who is of or over the age of 18 years, the number of the firearms licence of the person to whom the item is delivered; and
-- (e) in the case of a pistol, prohibited firearm, prohibited magazine, or restricted weapon delivered to a person who requires a permit to possess it, the date and place of issue of the permit.
+- (e) in the case of a pistol, prohibited firearm, prohibited magazine, pistol carbine conversion kit, or restricted weapon delivered to a person who requires a permit to possess it, the date and place of issue of the permit.
+
+(4AAA) Subclauses (2)(a)(i)(E), (3)(a)(i)(E), and (4)(a)(i)(E) do not apply to an airgun unless the airgun is—
+
+- (a) a restricted airgun; and
+- (b) used other than in airsoft or paintball sports.
 
 (4A) On and after the date on which the [Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) comes into force, every licensed dealer must record, in respect of any prohibited item for which the dealer keeps other particulars under any of subclauses (2) to (4), that the item is a prohibited item.
 
@@ -245,16 +320,16 @@ The following wild animals and animal pests are prescribed for the purposes of [
 - (a) the person's name and address; and
 - (b) the number of the person's firearms licence.
 
-(6) The particulars stated in subclauses (2) to (5) must be recorded by the licensed dealer in the book required by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act to be kept by the licensed dealer at the place of business referred to in the licence.
+(6) This regulation—
 
-(7) If a licensed dealer keeps their book in hard copy form, it must be so kept as to disclose readily the particulars required to be recorded in it.
+- (a) does not apply to a licensed dealer who is the director or curator of a bona fide museum (*see* instead the requirements in [regulation 7A](#LMS642361)); and
+- (b) is subject to [regulations 7B(1)](#LMS642364), [7D(2)](#LMS642377), and [7E(2)](#LMS642378).
 
-(7A) The book may be kept as an electronic record if—
+(7) *\[Revoked\]*
 
-- (a) the integrity of the particulars and the other information that must be entered into that record is maintained in a manner that ensures that the information remains complete and unaltered; and
-- (b) the licensed dealer has in place and maintains the systems and processes necessary to enable the licensed dealer to access and provide to a member of the Police, on request, the particulars and other information entered into that record, at any time during the 10-year period specified in [section 12(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+(7A) *\[Revoked\]*
 
-(8) Each entry must be made at or immediately following the time of the transaction to which it relates.
+(8) *\[Revoked\]*
 
 (9) *\[Revoked\]*
 
@@ -263,40 +338,215 @@ The following wild animals and animal pests are prescribed for the purposes of [
 <details><summary>Amendment history</summary>
 
 - Regulation 7: replaced, on 11 December 2013, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
-- Regulation 7(1): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 7 heading: replaced, on 1 February 2022, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 7(1): replaced, on 1 February 2022, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 7(2)(a): replaced, on 1 February 2022, by [regulation 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 7(2)(c): replaced, on 21 June 2019, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 7(2)(c): amended, on 1 February 2022, by [regulation 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 7(2)(d): replaced, on 21 June 2019, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 7(3)(a): replaced, on 1 February 2022, by [regulation 8(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 7(4)(a): replaced, on 1 February 2022, by [regulation 8(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 7(4)(e): replaced, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 7(4)(e): amended, on 1 February 2022, by [regulation 8(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 7(4AAA): inserted, on 1 February 2022, by [regulation 8(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 7(4A): replaced, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Regulation 7(7): amended, on 17 January 2019, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
-- Regulation 7(7A): inserted, on 17 January 2019, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
-- Regulation 7(7A)(b): amended, on 24 June 2021, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
+- Regulation 7(6): replaced, on 1 February 2022, by [regulation 8(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 7(7): revoked, on 1 February 2022, by [regulation 8(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 7(7A): revoked, on 1 February 2022, by [regulation 8(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 7(8): revoked, on 1 February 2022, by [regulation 8(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 7(9): revoked, on 24 June 2021, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
 - Regulation 7(10): revoked, on 24 June 2021, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
-<a id="DLM169109"></a>
+<a id="LMS642361"></a>
 
-#### 8 Conditions relating to security precautions
+#### 7A Records kept by licensed dealers: directors and curators of museums
 
-Every dealer’s licence shall be subject to the following conditions:
+(1) This regulation applies to a licensed dealer who is the director or curator of a bona fide museum that has as part of its collection, whether on display or in storage, an arms item (other than a part that is not a major firearm part).
 
-- (a) the building in which the dealer’s place of business is located shall be, and be maintained, in a structurally sound condition:
-- (b) the doors that can give access to the dealer’s place of business, and their locks, bolts, hinges, and other fastenings, shall be strong and stout and shall be maintained in good condition:
-- (c) the windows, skylights, or other things intended to cover openings to the dealer’s place of business, and their locks, bolts, hinges, and other fastenings, shall be maintained in good condition:
-- (d) all such doors and all such windows, skylights, and other things shall be capable of being secured against unlawful entry:
-- (e) whenever the dealer’s place of business is left unattended or unoccupied, the dealer shall ensure that all reasonable steps are taken to secure the place of business from unlawful entry:
-- (f) the dealer shall ensure that all firearms (other than airguns and miniature replica cannon) at the dealer’s place of business, which are not in the physical possession of the dealer or of a member of the dealer’s staff or which are not being displayed to a customer under the immediate continuous personal supervision of the dealer or of a member of the dealer’s staff, are either—
-  - (i) dismantled, rendered inoperable, or immobilised (which includes securing them in a display cabinet or rack so that they cannot be readily removed), in a manner approved for the time being either generally or in the particular case by a member of the Police, so that none of them can be fired; or
-  - (ii) locked up in a steel box or a steel cabinet (being a box or cabinet secured to the building) or in a steel safe or in a steel and concrete strongroom, which such box, cabinet, safe, or strongroom shall be of sound construction and of a type approved for the time being either generally or in the particular case by a member of the Police:
-- (g) where vital parts are removed from a firearm for the purpose of complying with paragraph (f)(i), those parts shall be locked up in a box, cabinet, safe, or strongroom complying with paragraph (f)(ii) or in a secure place in premises separate from the premises in which the firearm is stored:
-- (h) all pistols (other than air pistols or miniature replica cannon) and prohibited items at the dealer’s place of business which are not in the physical possession of the dealer or of a member of the dealer’s staff or which are not being displayed to a customer under the immediate and continuous personal supervision of the dealer or a member of the dealer’s staff shall be locked up in a box, cabinet, safe, or strongroom complying with paragraph (f)(ii):
-- (i) all airguns at the dealer’s place of business which are not in the physical possession of the dealer or of a member of the dealer’s staff or which are not being displayed to a customer under the immediate and personal supervision of the dealer or a member of the dealer’s staff shall be secured in a manner so that they cannot be readily removed.
+(2) The licensed dealer must record, in respect of an arms item, the following information:
+
+- (a) if the item is a firearm, its—
+  - (i) make; and
+  - (ii) model; and
+  - (iii) action type; and
+  - (iv) calibre; and
+  - (v) identification number (if any); and
+  - (vi) magazine capacity (for a firearm with a non-detachable magazine):
+- (b) if the item is a magazine, its type and capacity and, in the case of a prohibited magazine (whether detachable or non-detachable), its identification number:
+- (c) if the item is a major firearm part, detail of its marking.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8(h): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 7A: inserted, on 1 February 2022, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS642364"></a>
+
+#### 7B Records kept by licensed dealers: additional requirements in relation to arms items sold by auction
+
+(1) A licensed dealer who possesses an arms item for the purposes of an auction must, when that item is sold by auction, record the information specified in subclause (2) in addition to the records required to be kept under [regulation 7](#DLM169108), but subclause (2)(c) to (f) applies instead of the requirements in regulation 7(4)(b) to (e).
+
+(2) The information referred to in subclause (1) is:
+
+- (a) the date and place of the auction; and
+- (b) the name of the auctioneer who conducted the auction; and
+- (c) the name and contact details of the purchaser; and
+- (d) the purchaser’s firearms licence number (unless the item is an airgun purchased by a person of or over the age of 18 years); and
+- (e) the number of the purchaser’s permit to possess if the item is a pistol, prohibited firearm, prohibited magazine, restricted weapon, or pistol carbine conversion kit; and
+- (f) the date and method of delivery of the item to the purchaser.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7B: inserted, on 1 February 2022, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS642375"></a>
+
+#### 7C Records kept by licensed dealers: additional requirements in relation to arms items hired to broadcaster or theatrical company, etc
+
+A licensed dealer who hires out any arms item for use by a broadcaster, or a bona fide theatre company or society, or a cinematic or television film production company, or a video recording production company must, in respect of the item, record the following information in addition to the records required to be kept under [regulation 7](#DLM169108):
+
+- (a) the name and contact details of the theatrical armourer supervising the use of the item; and
+- (b) the number of the theatrical armourer’s firearms licence and the relevant endorsements on the licence; and
+- (c) the address of the theatrical armourer’s usual place of business; and
+- (d) the principal physical address of the broadcaster, company, society, or production company using the item; and
+- (e) the duration and description of the production.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7C: inserted, on 1 February 2022, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS642377"></a>
+
+#### 7D Records kept by licensed dealers: requirements in relation to firearms and airguns supplied for shooting activities or hunting activities
+
+(1) This regulation applies if—
+
+- (a) a licensed dealer supplies a firearm or an airgun for use for—
+  - (i) a shooting activity (for example, for use at a shooting range); or
+  - (ii) a hunting activity in respect of which the licensed dealer provides commercial hunting guide services; and
+- (b) all of the following apply:
+  - (i) the firearm or airgun remains in the ownership of the licensed dealer for the duration of the activity:
+  - (ii) the firearm or airgun is returned to the possession of the licensed dealer at the end of the activity:
+  - (iii) the firearm or airgun is supplied with a quantity of ammunition or airgun projectiles as part of the cost of the activity, or the person to whom the firearm or airgun is supplied provides their own ammunition or projectiles.
+
+(2) A licensed dealer to whom this regulation applies must record the information specified in subclause (3) in addition to the records required to be kept under [regulation 7](#DLM169108), but subclause (3) applies instead of the requirements in regulation 7(4).
+
+(3) A licensed dealer must record the following information in respect of the shooting activity:
+
+- (a) the date and place of the shooting activity; and
+- (b) the name and contact details of all individuals participating in the shooting activity; and
+- (c) each participant’s firearms licence number or, if a participant does not have a firearms licence, the participant’s date of birth; and
+- (d) the firearms licence number of each person providing supervision to participants using firearms or airguns without a firearms licence.
+
+(4) In this regulation, **shooting activities**—
+
+- (a) means activities that are carried out using a firearm or an airgun for the purpose of shooting at inanimate targets (whether fixed or moving); but
+- (b) excludes—
+  - (i) paintball shooting; and
+  - (ii) airsoft shooting.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7D: inserted, on 1 February 2022, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS642378"></a>
+
+#### 7E Records kept by licensed dealers: requirements for airguns supplied for airsoft or paintball sports, etc
+
+(1) This regulation applies if a licensed dealer hires out airguns for a specified period (a **session**) for use in any of the following activities at a commercial sports venue (and the airguns are not taken outside of that venue):
+
+- (a) airsoft games:
+- (b) paintball games:
+- (c) military simulation activities.
+
+(2) A licensed dealer to whom this regulation applies must record the information specified in subclause (3) in addition to the records required to be kept under [regulation 7](#DLM169108), but subclause (3) applies instead of the requirements in regulation 7(4).
+
+(3) A licensed dealer must, for each session, record the following information:
+
+- (a) the names of the persons issued with airguns for the session; and
+- (b) the number of airguns issued at the beginning of the session; and
+- (c) the number of airguns returned at the end of the session.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7E: inserted, on 1 February 2022, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS642379"></a>
+
+#### 7F Records to be kept in book
+
+(1) The records referred to in [regulations 7 to 7E](#DLM169108) must be recorded by the licensed dealer in the book required by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act to be kept by the licensed dealer at the place of business referred to in their licence.
+
+(2) If a licensed dealer keeps their book in hard copy form, it must be kept in a way that readily discloses the particulars required to be recorded in it.
+
+(3) The book may be kept as an electronic record if—
+
+- (a) the integrity of the particulars and the other information that must be entered into that record is maintained in a manner that ensures that the information remains complete and unaltered; and
+- (b) the licensed dealer has in place and maintains the systems and processes necessary to enable the licensed dealer to access and provide to a member of the Police, on request, the particulars and other information entered into that record, at any time during the 10-year period specified in [section 12(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+
+(4) Each entry must be made at or immediately following the time of the transaction to which it relates.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7F: inserted, on 1 February 2022, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="DLM169109"></a>
+
+#### 8 Conditions of dealer’s licence: security of place of business
+
+A dealer’s licence is subject to the following conditions:
+
+- (a) the building in which the dealer’s place of business is located must be, and be maintained, in a structurally sound condition:
+- (b) the doors that can give access to the dealer’s place of business, and their locks, bolts, hinges, and other fastenings, must be strong and stout and must be maintained in good condition:
+- (c) the windows, skylights, or other things intended to cover openings to the dealer’s place of business, and their locks, bolts, hinges, and other fastenings, must be maintained in good condition:
+- (d) all such doors and all such windows, skylights, and other things must be capable of being secured against unlawful entry, in a manner approved for the time being either generally or in the particular case by a member of the Police:
+- (e) whenever the dealer’s place of business is left unattended or unoccupied, the dealer must ensure that all reasonable steps are taken to secure the place of business from unlawful entry.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: replaced, on 1 February 2022, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS642421"></a>
+
+#### 8A Conditions of dealer’s licence: security of firearms, etc, at licensed dealer’s place of business
+
+(1) A dealer’s licence is subject to the following conditions:
+
+- (a) the dealer must ensure that all firearms (other than miniature replica cannon) at the dealer’s place of business that are not in the physical possession of the dealer or an employee of the dealer or that are not being demonstrated to a customer or handled by a customer under the immediate continuous personal supervision of the dealer or of an employee of the dealer are—
+  - (i) dismantled, rendered inoperable, or immobilised (which includes securing them in a display cabinet or rack so that they cannot be readily removed), in a manner approved for the time being either generally or in the particular case by a member of the Police, so that none of them can be fired; or
+  - (ii) locked up in a steel box, steel cabinet, or steel safe, that is secured to the building, or in a steel and concrete strongroom or stout storeroom, and the box, cabinet, safe, or strongroom must be of sound construction and of a type approved for the time being either generally or in the particular case by a member of the Police:
+- (b) where vital parts are removed from a firearm for the purpose of complying with paragraph (a)(i), those parts must be locked up in a different box, cabinet, safe, or strongroom in the premises that complies with paragraph (a)(ii), or in a secure place in different premises:
+- (c) all pistols (other than air pistols), prohibited items, magazines, restricted weapons, pistol carbine conversion kits, and major firearm parts at the dealer’s place of business that are not in the physical possession of the dealer or an employee of the dealer or that are not being demonstrated to a customer or handled by a customer under the immediate continuous personal supervision of the dealer or an employee of the dealer must be locked up in a box, cabinet, safe, or strongroom that complies with paragraph (a)(ii):
+- (d) all airguns at the dealer’s place of business that are not in the physical possession of the dealer or an employee of the dealer or that are not being demonstrated to a customer or handled by a customer under the immediate and personal supervision of the dealer or an employee of the dealer must be secured in a manner so that they cannot be readily removed:
+- (e) all ammunition at the dealer’s place of business must be stored in storage facilities that are approved for the time being either generally or in the particular case by a member of the Police and,—
+  - (i) if the ammunition is not on display or being handled by a customer, be stored—
+    - (A) in an area not accessible to the public in a steel cabinet or container that is soundly constructed and secured to the building to prevent its removal; or
+    - (B) in a locked storeroom or strongroom:
+  - (ii) if the ammunition is on display, be stored in a locked container or a locked display case that is soundly constructed and secured to the building to prevent its removal and may be handled by a customer only under the immediate and continuous supervision of the dealer or an employee of the dealer.
+
+(2) If a director or curator of a bona fide museum keeps any firearms or ammunition that are on display to members of the public, the director or curator must ensure that they are not able to be handled by members of the public and that—
+
+- (a) the firearms are rendered inoperable; and
+- (b) the firearms and ammunition are adequately secured in a manner approved in each case by a member of the Police to prevent unlawful removal.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8A: inserted, on 1 February 2022, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
 
@@ -304,64 +554,322 @@ Every dealer’s licence shall be subject to the following conditions:
 
 #### 9 Power to grant exemptions in respect of security precautions
 
-(1) Any commissioned officer of Police may, by writing, exempt any dealer from compliance with any of the conditions set out in [regulation 7](#DLM169108) if that officer is satisfied that the security conditions being observed by that dealer are sufficient to prevent the unlawful removal of firearms from the dealer’s place of business.
+(1) Any commissioned officer of Police may, by writing, exempt any dealer from compliance with any of the conditions set out in [regulations 8](#DLM169109) and [8A](#LMS642421) if that officer is satisfied that the security conditions being observed by that dealer are sufficient to prevent the unlawful removal of firearms from the dealer’s place of business.
 
 (2) Any exemption under subclause (1) may at any time in like manner be revoked by any commissioned officer of Police.
 
 (3) Any exemption under subclause (1) may be limited to such days or times or both as are specified in it.
 
-### Importation of firearms, pistols, prohibited items, starting pistols, restricted airguns, and restricted weapons
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1): amended, on 1 February 2022, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS642425"></a>
+
+#### 9A Condition of dealer’s licence: notifications
+
+(1) A dealer’s licence is issued subject to the condition that the dealer must notify a member of the Police as soon as is reasonably practicable if—
+
+- (a) the dealer decides to discontinue carrying on business as a licensed dealer:
+- (b) the dealer is not able, or is no longer able, to comply with—
+  - (i) 1 or more conditions of their licence; or
+  - (ii) 1 or more conditions of an endorsement on their licence:
+- (c) the dealer intends to alter the premises at which they carry on business in a way that will affect the security of the premises:
+- (d) the manager at any of the dealer’s places of business is to change:
+- (e) an employee resigns from the dealer’s employment in any case where the employee’s firearms licence bears endorsements made under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or [30B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act authorising the employee to possess pistols, restricted weapons, prohibited firearms, or prohibited magazines in connection with their duties as an employee of the dealer.
+
+(2) When giving notice under subclause (1)(d), a dealer must also provide to the member of Police the following information:
+
+- (a) the address of the place of business; and
+- (b) the date from which the new manager will be managing the dealer’s activities at that place of business; and
+- (c) the name of the new manager.
+
+(3) A dealer’s licence is issued subject to the condition that a dealer must surrender their licence to a member of the Police on the date that they discontinue carrying on business as a licensed dealer.
 
 <details><summary>Amendment history</summary>
 
-- Heading: amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Heading: amended, on 11 December 2013, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Regulation 9A: inserted, on 1 February 2022, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS642555"></a>
+
+#### 9B Condition of dealer’s licence: inspection of certain arms items
+
+(1) A dealer’s licence is issued subject to the condition that the dealer who is in possession of a non-prohibited firearm, airgun, non-prohibited magazine, prohibited part, or air pistol carbine conversion kit (the **item**) by virtue of that licence must permit a member of the Police to—
+
+- (a) inspect the item and the place where it is kept; and
+- (b) for that purpose, enter at all reasonable times the premises where that place is situated.
+
+(2) A member of the Police who is exercising any power conferred by subclause (1) must—
+
+- (a) give at least 7 days’ notice of the proposed inspection under subclause (1); and
+- (b) identify themselves to the person in possession of the item; and
+- (c) tell the person in possession of the item that the power is being exercised under subclause (1); and
+- (d) if they are not in uniform, produce on initial entry, and, if requested, at any subsequent time, evidence that they are a member of the Police.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9B: inserted, on 1 February 2022, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS642556"></a>
+
+#### 9C Condition of dealer’s licence: transport of certain arms items or ammunition
+
+A dealer’s licence is issued subject to the condition that any arms item or ammunition that is in the possession of a dealer must, at all times, remain at the dealer’s place of business unless—
+
+- (a) the arms item or ammunition is being delivered to the address of a person who holds a firearms licence and is lawfully entitled to possess the item or ammunition; or
+- (b) the dealer is authorised by the conditions of their dealer’s licence to transport the arms item or ammunition to another place of business (for example, to another place of business of the dealer, a gun show, or to the place of business of an approved gunsmith); or
+- (c) the dealer is otherwise authorised in writing by a member of the Police to transport the arms item or ammunition to another place.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9C: inserted, on 1 February 2022, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS642557"></a>
+
+#### 9D Condition of dealer’s licence: testing of certain arms items
+
+A dealer’s licence is issued subject to the condition that the licensed dealer may, in the course of carrying on a dealer activity in respect of which their licence has been issued for any class of arms item, fire a prohibited firearm, pistol, or restricted weapon only if the firing of the firearm, pistol, or restricted weapon—
+
+- (a) is necessary for the purpose of testing—
+  - (i) the prohibited firearm, pistol, or restricted weapon; or
+  - (ii) any part of the prohibited firearm, pistol, or restricted weapon; or
+  - (iii) ammunition for the prohibited firearm, pistol, or restricted weapon; and
+- (b) is undertaken at a shooting range certified by the Commissioner subject to any conditions prescribed by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9D: inserted, on 1 February 2022, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS642558"></a>
+
+#### 9E Conditions of dealer’s licence: specific conditions prescribed by Commissioner
+
+(1) The Commissioner may prescribe conditions on a dealer’s licence according to the type of dealer activity that the licence authorises the dealer to carry on.
+
+(2) For a dealer’s licence that authorises the dealer to carry on the dealer activity described in [section 5(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, the conditions that the Commissioner may prescribe include conditions relating to—
+
+- (a) carrying on that activity at places additional to the place of business specified in the dealer’s licence:
+- (b) transporting arms items to approved shooting ranges for test firing or demonstration:
+- (c) using arms items at approved shooting ranges:
+- (d) supplying and using firearms for theatrical productions, which may relate to—
+  - (i) permitted theatrical activities:
+  - (ii) approval of additional places of business that are film sets or performance locations:
+  - (iii) on-site theatrical armourers:
+- (e) transporting firearms to hunting areas:
+- (f) the types and numbers of arms items supplied to clients:
+- (g) delivering arms items to purchasers.
+
+(3) For a dealer’s licence that authorises the dealer to carry on the dealer activity described in [section 5(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, the conditions that the Commissioner may prescribe include conditions relating to—
+
+- (a) the locations at which the business may be carried on:
+- (b) the locations at which auctions may take place:
+- (c) displaying arms items:
+- (d) transporting arms items:
+- (e) delivering arms items to purchasers.
+
+(4) For a dealer’s licence that authorises the dealer to carry on the dealer activity described in [section 5(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, the conditions that the Commissioner may prescribe include conditions relating to—
+
+- (a) the types of arms items approved for repair or modification:
+- (b) marking arms items:
+- (c) modifying firearms:
+- (d) modifying magazines:
+- (e) testing arms items:
+- (f) transporting arms items:
+- (g) delivering arms items to customers:
+- (h) notifications to Police.
+
+(5) For a dealer’s licence that authorises the dealer to carry on the dealer activity described in [section 5(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, the conditions that the Commissioner may prescribe include conditions relating to—
+
+- (a) the security of arms items and ammunition:
+- (b) displaying arms items and ammunition:
+- (c) lending and disposing of arms items and ammunition:
+- (d) transporting arms items.
+
+(6) For a dealer’s licence that authorises the dealer to carry on the dealer activity described in [section 5(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, the conditions that the Commissioner may prescribe include conditions relating to—
+
+- (a) the types of arms items approved for manufacture:
+- (b) marking arms items:
+- (c) modifying firearms:
+- (d) modifying magazines:
+- (e) testing arms items:
+- (f) transporting arms items:
+- (g) notifications to Police.
+
+(7) This regulation does not limit [regulation 28D(a)](#LMS176286).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9E: inserted, on 1 February 2022, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS642559"></a>
+
+#### 9F Amendment of dealer’s licence
+
+(1) A commissioned officer of Police may, at any time on the application of a licensed dealer, amend the dealer’s licence to change—
+
+- (a) the dealer activities that the dealer may carry on; or
+- (b) the arms items in relation to which the dealer may carry on dealer activities; or
+- (c) the place or places of business that the dealer is authorised to operate from.
+
+(2) A commissioned officer may amend a dealer’s licence under subclause (1) only if, having regard to the proposed amendments, the officer is satisfied—
+
+- (a) of the matters in [section 5B(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act; and
+- (b) that the dealer has been granted the necessary endorsements under [sections 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) and [30B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9F: inserted, on 1 February 2022, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+### Provisions relating to ammunition sellers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 February 2022, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS642561"></a>
+
+#### 9G Persons must notify intention to become ammunition seller
+
+(1) A person who intends to be an ammunition seller must notify the Police of that intention,—
+
+- (a) if they hold a firearms licence, at the time they intend to start selling ammunition:
+- (b) in any other case, at the time they apply for a firearms licence.
+
+(2) The notification must be in a form prescribed by the Commissioner that requires the following information:
+
+- (a) the person’s full name:
+- (b) the person’s firearms licence number (unless the person is, at the same time as giving the notification, applying for a firearms licence):
+- (c) the address of the person’s place of business:
+- (d) the types of ammunition the person intends to sell:
+- (e) the person’s arrangements to securely store the ammunition:
+- (f) the name of each of the person’s employees who will be handling the ammunition in their capacity as an employee and either the number of their firearms licence or their date of birth (for employees who do not hold a firearms licence):
+- (g) the arrangements that will be in place to ensure that any employee of the person who does not hold a firearms licence will possess ammunition only while performing their duties at their place of work under the supervision of another person who is the holder of a firearms licence:
+- (h) any other relevant information that the Commissioner requires.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9G: inserted, on 1 February 2022, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS642562"></a>
+
+#### 9H Secure storage of ammunition
+
+(1) An ammunition seller must store ammunition in accordance with this regulation.
+
+(2) If the ammunition is not on display on the seller’s premises, the ammunition must be stored—
+
+- (a) in an area not accessible to the public; and
+- (b) in a locked steel box, steel cabinet, or steel safe, that is secured to the building, or in a steel and concrete strongroom or stout storeroom.
+
+(3) If the ammunition is on display on the seller’s premises—
+
+- (a) in an area that is accessible to the public, the ammunition must be stored in a locked cabinet, locked container, or locked display case that must be soundly constructed and fixed to the building to prevent its removal:
+- (b) in a locked display case outside opening times, the premises must be secured against public access.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9H: inserted, on 1 February 2022, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS642563"></a>
+
+#### 9I Record kept by ammunition sellers
+
+In their book that records the details required by [section 22E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, an ammunition seller must also record—
+
+- (a) the quantity and type of ammunition the seller receives in the course of their business, and the date on which it is received; and
+- (b) the name and address of the supplier (which must include the overseas supplier, if the ammunition is imported); and
+- (c) the number of the supplier’s firearms licence, if the supplier is in New Zealand; and
+- (d) the date on which the seller delivers ammunition sold by the seller.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9I: inserted, on 1 February 2022, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+### Importation of firearms, etc
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 February 2022, by [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
 
 <a id="DLM169112"></a>
 
-#### 10 Applications for permits to import firearms, pistols, prohibited items, starting pistols, restricted airguns, restricted weapons, or parts
+#### 10 Application for permit to import firearms, etc
 
-(1) An application for a permit to import a firearm, prohibited item, pistol, starting pistol, restricted airgun, or restricted weapon, or any part of a firearm (other than a prohibited firearm), pistol, starting pistol, or restricted weapon into New Zealand must be made—
+(1) This regulation applies to the following items:
 
-- (a) in writing in hard copy form, in accordance with subclause (2); or
+- (a) a firearm (other than a prohibited firearm), pistol, restricted airgun, restricted weapon, blank-firing gun, or magazine:
+- (b) any part of a firearm (other than a prohibited firearm), pistol, restricted weapon, or blank-firing gun:
+- (c) non-prohibited ammunition (other than projectiles for airguns):
+- (d) a pistol carbine conversion kit:
+- (e) an air pistol carbine conversion kit:
+- (f) a prohibited item:
+- (g) prohibited ammunition that is authorised or permitted expressly by or pursuant to this Act to be possessed.
+
+(2) An application for a permit to bring the item, or cause it to be brought, into New Zealand must be made—
+
+- (a) in hard copy form; or
 - (b) electronically through an Internet site.
 
-(2) An application in writing in hard copy form must be—
+(3) An application in writing in hard copy form must be—
 
 - (a) signed by the applicant; and
-- (b) delivered to the Police Station nearest to—
-  - (i) the applicant’s place of business; or
-  - (ii) the applicant’s residence; or
-  - (iii) the place at which the item proposed to be imported is to be landed in New Zealand.
+- (b) delivered to an address indicated in the application form.
 
-(3) The application must state—
+(4) The application must state—
 
 - (a) the full name of the applicant; and
 - (b) the address and occupation of the applicant; and
-- (c) a description of—
-  - (i) the firearm, pistol, prohibited item, starting pistol, restricted airgun, or restricted weapon that is to be imported:
-  - (ii) the part of a firearm, pistol, prohibited item, starting pistol, or restricted weapon that is to be imported; and
+- (c) a description of the arms item, blank-firing gun, pistol carbine conversion kit, air pistol carbine conversion kit, or ammunition that is to be imported and—
+  - (i) if the item is a firearm, pistol, pistol carbine conversion kit, air pistol carbine conversion kit, restricted airgun, restricted weapon, or blank-firing gun, the make, model, action type, calibre, identification number (if known at time of application), and, in the case of a firearm with a non-detachable magazine, magazine capacity; and
+  - (ii) if the item is a magazine, the type and capacity, and, in the case of a prohibited magazine (whether detachable or non-detachable), its identification number; and
+  - (iii) if the item is a major firearm part, the make, model, and (if known at the time of application) identification number; and
+  - (iv) if the item is ammunition, the type; and
 - (d) in relation to each item described,—
   - (i) its country of origin; and
   - (ii) the quantity to be imported; and
   - (iii) the name of the manufacturer; and
-  - (iv) the place at which the item is to be landed in New Zealand; and
-- (e) if the application is for a permit to import a pistol, prohibited item, restricted airgun, or restricted weapon, or any part of a pistol, prohibited item, or restricted weapon, the special reasons why that item should be allowed into New Zealand.
+  - (iv) the place at which the item is expected to land in New Zealand; and
+- (e) if the application is for a permit to import a prohibited firearm, prohibited magazine, prohibited part, pistol, restricted airgun, restricted weapon, or part of a pistol or restricted weapon, or prohibited ammunition, the special reasons why that item should be allowed into New Zealand; and
+- (f) if the application is for a permit to import a non-prohibited firearm, non-prohibited magazine, or non-prohibited part, the reason why the applicant wants to import the item; and
+- (g) the number of the applicant’s firearms licence (except if the application relates to an import of a blank-firing gun, or an import of an air pistol carbine conversion kit or airgun by a person of or over the age of 18 years); and
+- (h) any other relevant information that the Commissioner reasonably requires.
 
-(4) In this regulation, **New Zealand** has the same meaning as in [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+(5) In this regulation,—
+
+**major firearm part** has the meaning given to it in regulation 2 and also includes—
+
+- (a) the frame of a blank-firing pistol; and
+- (b) the action or receiver of a blank-firing gun
+
+**New Zealand** has the same meaning as in [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 10: replaced, on 17 January 2019, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
-- Regulation 10 heading: amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Regulation 10(1): replaced, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Regulation 10(1): amended, on 21 June 2019, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
-- Regulation 10(2)(b): amended, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
-- Regulation 10(3)(c)(i): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Regulation 10(3)(c)(ii): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Regulation 10(3)(e): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 10: replaced, on 1 February 2022, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
 
@@ -381,26 +889,41 @@ Every dealer’s licence shall be subject to the following conditions:
 
 #### 12 Identification numbers
 
-(1) Every person who imports into New Zealand a firearm, pistol, prohibited firearm, restricted airgun, or restricted weapon (other than a firearm, pistol, prohibited firearm, restricted airgun, or restricted weapon that is an antique firearm) that does not bear a serial number must stamp or engrave, or cause to be stamped or engraved, in clear view on the frame of that firearm, pistol, prohibited firearm, restricted airgun, or restricted weapon, within 30 days after the day on which it is imported, a number by which that firearm, pistol, prohibited firearm, restricted airgun, or restricted weapon may be identified.
+(1) A person who imports into New Zealand a firearm, pistol, pistol carbine conversion kit, prohibited firearm, restricted airgun, blank-firing gun, restricted weapon, or major firearm part that does not bear an identification number must stamp or engrave, or cause to be stamped or engraved, in clear view on the frame or receiver, or upper and lower receiver, of that item, within 30 days after the day on which it is imported, a number by which that item may be identified.
 
-(1A) Every person who imports into New Zealand a prohibited magazine that does not bear a serial number must, within 30 days after the day on which it is imported, stamp or engrave, or cause to be stamped or engraved, in clear view on that magazine, a number by which the magazine may be identified.
+(2) A person who manufactures a firearm, pistol, pistol carbine conversion kit, prohibited firearm, restricted airgun, blank-firing gun, restricted weapon, or major firearm part must stamp, cast, or engrave an identification number on it at the time of its manufacture.
 
-(1B) Every person who manufactures or assembles a firearm, pistol, prohibited firearm, restricted airgun, or restricted weapon (other than a pistol, prohibited firearm, restricted airgun, or restricted weapon that is an antique firearm) must stamp or engrave identifying markings on it at the time of manufacture (if it does not already bear one).
+(3) A person who imports into New Zealand a prohibited magazine that does not bear an identification number must, within 30 days after the day on which it is imported, stamp or engrave, or cause to be stamped or engraved, in clear view on that magazine, a number by which the magazine may be identified.
 
-(2) Every person commits an offence and is liable on conviction to a fine not exceeding $400 who contravenes subclause (1) or (1A).
+(4) A dealer who receives a firearm, pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, restricted airgun, blank-firing gun, restricted weapon, or major firearm part that does not bear an identification number must, within 30 days after the day on which it is received, stamp or engrave or cause to be stamped or engraved in clear view (which must be on the frame or receiver, or upper receiver and lower receiver, of the item if it is a firearm, restricted airgun, pistol, pistol carbine conversion kit, air pistol carbine conversion kit, or restricted weapon) a number by which the item may be identified.
+
+(5) Subclauses (1), (2), and (4) do not apply to—
+
+- (a) a firearm, pistol, prohibited firearm, or restricted weapon that is an antique firearm; or
+- (b) a major firearm part that is an integrated part of a firearm and the firearm has an identification number; or
+- (c) a restricted airgun designed for use in airsoft or paintball sports.
+
+(6) A person who contravenes subclause (1) or (4) commits an offence and is liable on conviction to a fine not exceeding $400.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12(1): amended, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
-- Regulation 12(1): amended, on 21 June 2019, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
-- Regulation 12(1): amended, on 21 June 2019, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
-- Regulation 12(1): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Regulation 12(1): amended, on 11 December 2013, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
-- Regulation 12(1A): inserted, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Regulation 12(1A): amended, on 21 June 2019, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
-- Regulation 12(1B): inserted, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
-- Regulation 12(2): amended, on 21 June 2019, by [regulation 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
-- Regulation 12(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 12: replaced, on 1 February 2022, by [regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS642535"></a>
+
+#### 12A Power to grant exemptions in respect of identification numbers
+
+(1) A commissioned officer of Police may, by writing, exempt a dealer from compliance with any of the requirements set out in [regulation 12](#DLM169114) if the officer is satisfied that, in the circumstances, alternative means of uniquely identifying an arms item can be implemented, including (but not limited to) stamping or engraving the identification number on a non-visible area of the frame, receiver, upper receiver, or lower receiver or by causing a tag with the identification number to be firmly attached to the arms item.
+
+(2) An exemption under subclause (1) may at any time in the same way be revoked by a commissioned officer of Police.
+
+(3) An exemption under subclause (1) may be limited as specified in it.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12A: inserted, on 1 February 2022, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
 
@@ -410,12 +933,12 @@ Every dealer’s licence shall be subject to the following conditions:
 
 (1) This regulation applies to a person who imports one of the following items into New Zealand under a permit issued for the purposes of [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act:
 
-- (a) a firearm, pistol, prohibited magazine, starting pistol, restricted airgun, or restricted weapon; or
-- (b) a part of a firearm, pistol, prohibited magazine, starting pistol, or restricted weapon.
+- (a) a firearm, pistol, pistol carbine conversion kit, air pistol carbine conversion kit, restricted airgun, blank-firing gun, restricted weapon, or magazine, or ammunition; or
+- (b) a part of a firearm, pistol, blank-firing gun, or restricted weapon.
 
 (1A) Every person to whom this regulation applies must, within 30 days after the date on which the item is imported, notify the Police of the matters specified in subclause (2) by—
 
-- (a) delivering a notice in writing in hard copy form to the Police Station from which the permit was issued if the application for the permit to import the item was made in writing in hard copy form; or
+- (a) delivering a notice in writing in hard copy form approved by the Commissioner to the Police Station from which the permit was issued if the application for the permit to import the item was made in writing in hard copy form; or
 - (b) lodging a notice electronically through an Internet site if the application for the permit to import the item was made electronically through an Internet site.
 
 (2) The matters that must be notified are—
@@ -423,9 +946,9 @@ Every dealer’s licence shall be subject to the following conditions:
 - (a) the full name of the applicant; and
 - (b) the address and occupation of the applicant; and
 - (c) the quantity imported; and
-- (d) the description and country of origin of the item imported, including the serial number or identification number of the item; and
-- (e) the name of the manufacturer of the firearm, pistol, prohibited magazine, prohibited part, starting pistol, restricted airgun, or restricted weapon; and
-- (f) the place at which the firearm, pistol, prohibited magazine, prohibited part, starting pistol, restricted airgun, or restricted weapon was landed in New Zealand; and
+- (d) the description and country of origin of the item imported, including the identification number of the item; and
+- (e) the name of the manufacturer of the firearm, pistol, pistol carbine conversion kit, air pistol carbine conversion kit, restricted airgun, blank-firing gun, restricted weapon, magazine, prohibited part, or ammunition; and
+- (f) the place at which the firearm, pistol, pistol carbine conversion kit, air pistol carbine conversion kit, restricted airgun, blank-firing gun, restricted weapon, magazine, prohibited part, or ammunition was landed in New Zealand; and
 - (g) the date of importation; and
 - (h) the date on which and the place at which the permit under [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act was issued.
 
@@ -434,16 +957,16 @@ Every dealer’s licence shall be subject to the following conditions:
 <details><summary>Amendment history</summary>
 
 - Regulation 13(1): replaced, on 17 January 2019, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
-- Regulation 13(1)(a): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Regulation 13(1)(b): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 13(1)(a): replaced, on 1 February 2022, by [regulation 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 13(1)(b): replaced, on 1 February 2022, by [regulation 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 13(1A): inserted, on 17 January 2019, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 13(1A)(a): amended, on 1 February 2022, by [regulation 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 13(1A)(a): amended, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
 - Regulation 13(2): amended, on 17 January 2019, by [regulation 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 13(2)(d): replaced, on 17 January 2019, by [regulation 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
-- Regulation 13(2)(e): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Regulation 13(3)(e): amended, on 11 December 2013, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
-- Regulation 13(2)(f): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Regulation 13(2)(f): amended, on 11 December 2013, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Regulation 13(2)(d): amended, on 1 February 2022, by [regulation 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 13(2)(e): replaced, on 1 February 2022, by [regulation 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 13(2)(f): replaced, on 1 February 2022, by [regulation 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 13(3): amended, on 17 January 2019, by [regulation 13(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 13(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -469,26 +992,52 @@ Every applicant for a firearms licence shall, unless a commissioned officer of P
 
 <a id="DLM169118"></a>
 
-#### 15 Supply of particulars for firearms licence
+#### 15 Particulars required for application for firearms licence
 
-(1) *\[Revoked\]*
+(1) Every application for a firearms licence must state—
 
-(2) Every application for a firearms licence must state—
+- (a) the applicant’s full name; and
+- (b) the applicant’s date of birth; and
+- (c) the applicant’s place of birth; and
+- (d) the applicant’s address and occupation (or the educational body they are attending); and
+- (e) where the applicant works (or attends an educational body); and
+- (f) the name, address, and contact details of the following person, of whom inquiries can be made about whether the applicant is a fit and proper person to be in possession of a firearm:
+  - (i) the applicant’s spouse or partner; or
+  - (ii) in the absence of a spouse or partner, a near relative of the applicant who knows the applicant well (even if the relative resides overseas); and
+- (g) if the applicant is 16 or 17 years old, details of all their parents and legal guardians; and
+- (h) in the absence of a spouse, partner, or near relative who knows the applicant well, the name, address, and contact details of a close associate who knows them well; and
+- (i) the name, address, and contact details of any ex-spouse or ex-civil union or de facto partner who was the applicant’s spouse or civil union or de facto partner at any time during the 5 years immediately preceding the application, of whom inquiries can be made about whether the applicant is a fit and proper person to be in possession of a firearm; and
+- (j) the name, address, and contact details of a person (other than a person described in paragraph (f), (g), (h), or (i)) who knows the applicant well and resides in New Zealand, of whom inquiries can be made about whether the applicant is a fit and proper person to be in possession of a firearm; and
+- (k) if the applicant’s spouse, partner, near relative, or close associate is overseas, the name, address, and contact details of a further person, who resides in New Zealand and knows the applicant well, of whom inquiries can be made about whether the applicant is a fit and proper person to be in possession of a firearm; and
+- (l) a list of countries in which the applicant has stayed for a period of 14 days or more at any one time over the previous 5 years, and the total time stayed in each of those countries; and
+- (m) whether the applicant has been convicted of any offence in New Zealand or any other country; and
+- (n) whether the applicant has previously applied for a firearms licence in New Zealand or any other country and has been refused, or the applicant’s licence in New Zealand or any other country has been revoked; and
+- (o) any other relevant information that the Commissioner reasonably requires.
 
-- (a) the full name of the applicant; and
-- (b) the date of birth of the applicant; and
-- (c) the place of birth of the applicant; and
-- (d) the address and occupation of the applicant; and
-- (e) the place at which the applicant carries on his or her occupation; and
-- (f) the name and address of a near relative of the applicant; and
-- (g) the name and address of a person (not being a near relative of the applicant) of whom inquiries can be made about whether the applicant is a fit and proper person to be in possession of a firearm; and
-- (h) whether the applicant has been convicted of any offence, whether in New Zealand or any other country; and
-- (i) whether the applicant has previously made application to be issued with a firearms licence whether in New Zealand or any other country and has been refused.
+(2) Every application for a firearms licence must be accompanied by a criminal record check of the applicant for each country (other than New Zealand) in which they have stayed for over 6 months (not necessarily consecutively) in the previous 10 years (obtained at the applicant’s own cost).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 15(1): revoked, on 17 January 2019, by [regulation 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
-- Regulation 15(2): amended, on 17 January 2019, by [regulation 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 15: replaced, on 1 February 2022, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS642544"></a>
+
+#### 15A Fit and proper person criteria for firearm or airgun
+
+For the purposes of [section 24A(1)(n)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, a member of the Police may find a person is not a fit and proper person to be in possession of a firearm or an airgun if the member of the Police is satisfied—
+
+- (a) that—
+  - (i) the applicant spent time outside New Zealand in the previous 10 years; and
+  - (ii) the Police sought information about that period to inform a decision as to whether the applicant is a fit and proper person to possess a firearm or an airgun; but
+  - (iii) the Police have not received the information about that period from the applicant or been able to verify the information about that period provided by the applicant; or
+- (b) any person named by the applicant in compliance with [regulation 15(f), (g), (h), (i), (j), or (k)](#DLM169118) is unable or unwilling to provide sufficient information to enable the Police to be satisfied that the applicant is a fit and proper person to possess a firearm or an airgun; or
+- (c) the Police have not been able to contact or confirm the identity of any person named by the applicant in compliance with [regulation 15(f), (g), (h), (i), or (j)](#DLM169118) who resides overseas, or the person will not agree to an interview.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15A: inserted, on 1 February 2022, by [regulation 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
 
@@ -548,28 +1097,127 @@ Where the holder of a firearms licence in respect of a pistol, prohibited firear
 
 #### 19 Conditions relating to security precautions
 
-(1) Every firearms licence shall be subject to the following conditions:
+(1) Every firearms licence is subject to the following conditions:
 
-- (a) the holder shall not put a firearm in such a place that a young child has ready access to it:
-- (b) the holder, where he or she has both a firearm and ammunition for it in his or her possession, either—
-  - (i) shall take reasonable steps to ensure that the ammunition is not stored in such a way that a person who obtains access to the firearm also obtains access to the ammunition; or
-  - (ii) shall ensure that, where the ammunition is stored with the firearm, the firearm is not capable of being discharged:
-- (c) the holder shall take reasonable steps to ensure that any firearm in the holder’s possession is secured against theft:
-- (d) the holder shall, where he or she has possession of a firearm that is—
-  - (i) a flare pistol; or
-  - (ii) a humane killer; or
-  - (iii) a stock marking pistol,—
+- (a) the holder must not put a firearm in a place where a young child has ready access to it:
+- (b) the holder must take reasonable steps to ensure that any firearm in their possession is stored separately from any ammunition for the firearm so that a person who obtains access to the firearm cannot obtain access to the ammunition:
+- (c) the holder must take reasonable steps to ensure that any firearm in their possession is secured against theft:
+- (d) the holder must keep any firearm in their possession that is a flare pistol, humane killer, or stock marking pistol in a locked container except when they are using it or it is under their immediate and personal supervision.
 
-  keep it in a locked container, except where it is under the holder’s immediate and personal supervision.
-
-(2) On and after 1 July 1993 the reasonable steps required by subclause (1)(c) shall include—
+(2) The reasonable steps required by subclause (1)(c) are—
 
 - (a) keeping on the holder’s premises—
   - (i) a lockable cabinet, container, or receptacle of stout construction in which firearms may be stored; or
   - (ii) a lockable steel and concrete strongroom in which firearms may be stored; or
-  - (iii) a display cabinet or rack in which firearms may be immobilised and locked so that none of them may be fired; and
-- (b) keeping locked or immobilised and locked in the cabinet, container, receptacle, strongroom, display cabinet, or rack required by paragraph (a) every firearm which is on the holder’s premises and which is not under immediate and personal supervision of the holder or some other holder of a firearms licence; and
-- (c) ensuring that no firearm in the holder’s possession is left in a vehicle that is unattended.
+  - (iii) a lockable display cabinet or rack in which firearms are immobilised so that none of them may be fired; and
+- (b) securely fixing to the premises all locked cabinets, containers, racks, and receptacles in which firearms are stored; and
+- (c) keeping locked or immobilised and locked in the cabinet, container, receptacle, strongroom, display cabinet, or rack required by paragraph (a) every firearm that is on the holder’s premises and that is not under the immediate and personal supervision of the holder or some other holder of a firearms licence; and
+- (d) complying with guidance notices issued by the Commissioner under [section 87(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act (if any) that relate to the secure storage of firearms by licence holders.
+
+(3) The steps taken under subclause (2) must be approved by a member of the Police following an inspection carried out—
+
+- (a) at the time the holder’s firearms licence is issued (or renewed); or
+- (b) during an inspection under [section 24B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act that includes an inspection of the holder’s steel and concrete strongrooms, storage boxes, cabinets, safes, racks, and similar items, and of the manner in which they are locked and secured on and to the premises.
+
+(4) In addition to the condition in subclause (1)(b) relating to ammunition, ammunition must be stored—
+
+- (a) in its own secure storage container (such as a cash box or an ammunition box that is in secure storage or in a stout locked cupboard) that has—
+  - (i) a locking mechanism that has a key or combination number that is different from the key or combination number for the person’s container for firearms; or
+  - (ii) a padlock that has a key or combination number that is different from the key or combination number for the person’s container for firearms; or
+- (b) in a lock box in a gun safe cabinet that has a different key from the key for the gun safe cabinet, and the key for the gun safe cabinet must be stored in a different place from the other key; or
+- (c) if the ammunition is bulky and difficult to store in a container, in a locked room or storage area on the licence holder’s premises that—
+  - (i) is of sufficiently robust construction to prevent the theft of the ammunition; and
+  - (ii) has been inspected and approved by a member of the Police.
+
+(5) Guidance issued by the Commissioner (other than a guidance notice under [section 87(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act) for the purpose of assisting people to comply with subclause (2)(a), (b), or (c) may be used for the purpose of establishing compliance with that provision if the guidance is—
+
+- (a) issued after consultation with persons or organisations, or representatives of organisations, that appear to the Commissioner to be affected or likely to be affected by that guidance; and
+- (b) publicly available free of charge on an Internet site maintained by or on behalf of the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19: replaced, on 1 February 2022, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS642548"></a>
+
+#### 19A Conditions relating to storage of firearms and ammunition in mobile homes
+
+(1) A firearms licence holder may only store their firearms and ammunition in a mobile home, campervan, or caravan unit while that vehicle or unit is being used as the person’s temporary or permanent home.
+
+(2) The conditions set out in [regulation 19(2) and (3)](#DLM169122) apply with the necessary modifications to firearms and ammunition stored in mobile homes, campervans, and caravan units.
+
+(3) The storage of firearms and ammunition in a mobile home, campervan, or caravan unit must be inspected and approved by a member of the Police.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19A: inserted, on 1 February 2022, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS642570"></a>
+
+#### 19B Conditions relating to storage of firearms in vehicles during transportation
+
+(1) Unless otherwise permitted by a member of the Police, if a firearms licence holder is transporting firearms or ammunition in a vehicle on a road or public access way,—
+
+- (a) firearms must be concealed from view from outside of the vehicle; and
+- (b) firearms must be made inoperable if readily possible by removing the bolt or another vital part (which should be kept on the licence holder’s person or stored out of sight separately from the firearms) or, if that is not possible (for example, because the firearm is a lever action or semi-automatic or single shot firearm), firearms must be fitted with a trigger lock or travel in a locked case or carry bag; and
+- (c) firearms must not be loaded with ammunition in the breech, barrel, chamber, or magazine; and
+- (d) ammunition must be concealed from view from outside of the vehicle; and
+- (e) ammunition must be stored separately from any firearms and be in a locked glovebox or similar storage area where practicable.
+
+(2) Subclause (1) does not apply to a firearms licence holder if—
+
+- (a) the holder is using a vehicle on a farm and undertaking farm-related activities, or is actively engaged in legally authorised hunting or wild animal pest control on farmland, public land, or land used for an agricultural, a horticultural, or a silviculture business on which they are permitted to use firearms; and
+- (b) the licence holder is in the vehicle with the firearms or in the immediate vicinity of the vehicle in which the firearms are located.
+
+(3) Any firearms or ammunition may be left unattended in a vehicle during a break in a journey for up to 60 minutes if—
+
+- (a) the licence holder remains in the immediate area or vicinity of the vehicle; and
+- (b) the firearms or ammunition are secured and out of sight; and
+- (c) if possible, vital parts of firearms remain in the licence holder’s possession; and
+- (d) the vehicle is locked, the windows are closed, and the keys remain in the holder’s possession.
+
+(4) If the vehicle is to be left unattended for more than 60 minutes, any firearms and ammunition must be removed from the vehicle to a more secure location or under the licence holder’s direct possession and control, unless the vehicle is a mobile home, campervan, or caravan unit with secure storage in accordance with [regulation 19A](#LMS642548).
+
+(5) If the vehicle is travelling on a passenger ferry in accordance with the conditions of carriage,—
+
+- (a) the vehicle may be left unattended for the duration of the journey, if drivers and passengers are required to leave the vehicle decks; and
+- (b) the vehicle must be locked, the windows must be closed, and the keys must not be left in the vehicle.
+
+(6) A motorcyclist carrying a firearm must—
+
+- (a) render the firearm incapable of operation by removing the bolt or other vital part and keeping the bolt or vital part on their person, or by affixing a trigger lock; and
+- (b) contain the firearm and anything removed from it within a locked case or carry bag.
+
+(7) In this regulation **road** and **vehicle** have the same meanings as in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19B: inserted, on 1 February 2022, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS642571"></a>
+
+#### 19C Conditions relating to carriage of firearms on public transport
+
+(1) Any firearms carried on public transport (where not excluded by the conditions of carriage) or in public places must be unloaded, rendered inoperable by removing the bolt or affixing a trigger lock, carried in a locked carrying case or bag, and remain with the holder at all times.
+
+(2) The requirement in subclause (1) relating to public places does not apply to a firearms licence holder—
+
+- (a) undertaking legally authorised wild animal or animal pest control services on public land; or
+- (b) undertaking legally authorised hunting or shooting activities on public land or on a shooting range that occupies any publicly-owned land.
+
+(3) If firearms are carried in a vehicle travelling on a passenger ferry, [regulation 19B(5)](#LMS642570) must be complied with.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19C: inserted, on 1 February 2022, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
 
 ### Exemption from general restriction on possession of firearms
 
@@ -610,7 +1258,7 @@ An application for an endorsement in respect of a pistol or restricted weapon un
 
 #### 20B Manner of applying for endorsement in respect of prohibited firearm or prohibited magazine
 
-An application for an endorsement in respect of a prohibited firearm under [section 30A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act must be made—
+An application for an endorsement in respect of a prohibited firearm or prohibited magazine under [section 30A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act must be made—
 
 - (a) in writing in hard copy form; or
 - (b) electronically through an Internet site.
@@ -619,6 +1267,7 @@ An application for an endorsement in respect of a prohibited firearm under [sect
 
 - Regulation 20B: inserted, on 17 January 2019, by [regulation 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 20B heading: amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 20B: amended, on 1 February 2022, by [regulation 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 20B: amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 
 </details>
@@ -630,6 +1279,20 @@ An application for an endorsement in respect of a prohibited firearm under [sect
 (1) For the purposes of [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, a visitor to New Zealand who wishes to use a pistol for competitive shooting on a pistol range in New Zealand is a class of person who may be permitted to obtain an endorsement permitting that person to have possession of a pistol in that person’s capacity as such a visitor.
 
 (2) The class of person specified in subclause (1) is in addition to the classes of persons specified in paragraphs (a) to (f) of [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+
+<a id="LMS642628"></a>
+
+#### 21A Condition of endorsements for employees of licensed dealers
+
+(1) An endorsement made under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or [30B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act authorising an employee of a licensed dealer to possess a pistol, pistol carbine conversion kit, restricted weapon, prohibited firearm, or prohibited magazine in connection with their duties as an employee of a licensed dealer is issued subject to the condition in subclause (2).
+
+(2) The condition is that the employee must notify a member of the Police when the employee resigns from, or otherwise leaves, the employment of the licensed dealer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21A: inserted, on 1 February 2022, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
 
 ### Conditions of endorsements in respect of pistols and restricted weapons
 
@@ -661,6 +1324,22 @@ that endorsement shall be subject to the condition that that person shall not un
 
 (3) The conditions imposed by subclauses (1) and (2) are in addition to any other conditions imposed by or under the Act or these regulations.
 
+<a id="LMS642641"></a>
+
+#### 22A Endorsement for theatrical armourer
+
+(1) If a firearms licence holder holds an endorsement under [section 30(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or [30B(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, the endorsement is subject to either or both of the conditions in subclauses (2) and (3) (as specified by the Police in the particular case).
+
+(2) The endorsement holder may act as an on-site theatrical armourer or assistant to a theatrical armourer, and supervise the use of any firearms, prohibited items, and restricted weapons (for which they have an endorsement) for the purposes of making a broadcast or a theatrical, cinematic, television film, or video production if a dealer has hired out those items in accordance with [section 5C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+
+(3) The licence holder may, as an approved employee or approved member of a broadcaster or a bona fide theatre company or society, or a cinematic or television film production company, or a video recording production company, possess pistols, restricted weapons, and prohibited items and use those items in commemorative or historical re-enactment events, but (unless permitted by subclause (2)) must not act as an on-site armourer for the purposes of [section 5C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or [7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22A: inserted, on 1 February 2022, by [regulation 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
 ### Endorsements in respect of pistols, military style semi-automatic firearms, and restricted weapons
 
 <details><summary>Amendment history</summary>
@@ -681,11 +1360,11 @@ that endorsement shall be subject to the condition that that person shall not un
 
 *\[Revoked\]*
 
-### Permits to possess pistols, prohibited firearms, prohibited magazines, and restricted weapons
+### Permits to possess pistols, pistol carbine conversion kits, prohibited firearms, prohibited magazines, and restricted weapons
 
 <details><summary>Amendment history</summary>
 
-- Heading: replaced, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Heading: replaced, on 1 February 2022, by [regulation 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
 
@@ -693,7 +1372,7 @@ that endorsement shall be subject to the condition that that person shall not un
 
 #### 23A Manner of applying for permit to possess
 
-(1) Every application for a permit to possess an item that is a pistol, prohibited firearm, prohibited magazine, or restricted weapon must be made—
+(1) Every application for a permit to possess an item that is a pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon must be made—
 
 - (a) in writing in hard copy form; or
 - (b) electronically through an Internet site.
@@ -718,13 +1397,14 @@ that endorsement shall be subject to the condition that that person shall not un
   - (iii) provided that application number to the person intending to hand over possession of the item; and
 - (b) after receiving the application number, the person intending to hand over possession of the item has agreed to complete the transaction through the Internet site by doing the following through that site:
   - (i) checking the information that the person intending to take possession of the item has provided under [regulation 24(1)(d) to (g)](#DLM169132) and confirming that it is correct; and
-  - (ii) providing a description of the item, including the make, model, calibre, and serial number or identification number (if it has one at that time) of the item; and
-  - (iii) confirming that they agree to provide through the Internet site the date of transfer of the item and the serial number or identification number of the item transferred (if that number has not already been provided under subparagraph (ii)) not later than 7 days after the date of the transfer.
+  - (ii) providing a description of the item, including the make, model, calibre, and identification number (if it has one at that time) of the item; and
+  - (iii) confirming that they agree to provide through the Internet site the date of transfer of the item and the identification number of the item transferred (if that number has not already been provided under subparagraph (ii)) not later than 7 days after the date of the transfer.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 23A: inserted, on 17 January 2019, by [regulation 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 23A heading: replaced, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 23A(1): amended, on 1 February 2022, by [regulation 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 23A(1): amended, on 21 June 2019, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
 - Regulation 23A(1): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 23A(1A): inserted, on 21 June 2019, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
@@ -733,42 +1413,53 @@ that endorsement shall be subject to the condition that that person shall not un
 - Regulation 23A(2): amended, on 21 June 2019, by [regulation 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
 - Regulation 23A(2): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 23A(2)(a)(i): amended, on 21 June 2019, by [regulation 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 23A(2)(b)(ii): amended, on 1 February 2022, by [regulation 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 23A(2)(b)(iii): amended, on 1 February 2022, by [regulation 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
 
 <a id="DLM169132"></a>
 
-#### 24 Application for permit to possess pistol, prohibited firearm, prohibited magazine, or restricted weapon
+#### 24 Application for permit to possess pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon
 
-(1) Every application for a permit to possess a pistol, prohibited firearm, prohibited magazine, or restricted weapon shall state—
+(1) Every application for a permit to possess a pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon shall state—
 
 - (a) the full name of the applicant; and
 - (b) the address of the applicant; and
 - (c) the number of the applicant’s firearms licence; and
-- (d) the general description of the pistol, prohibited firearm, prohibited magazine, or restricted weapon; and
-- (e) the location of the pistol, prohibited firearm, prohibited magazine, or restricted weapon; and
-- (f) the full name of the owner of the pistol, prohibited firearm, prohibited magazine, or restricted weapon; and
+- (d) the general description of the pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon; and
+- (e) the location of the pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon; and
+- (f) the full name of the owner of the pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon; and
 - (g) the number of the owner’s firearms licence; and
 - (h) the capacity referred to in [section 4A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or [29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act in respect of which the applicant’s firearms licence bears an endorsement (made under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or [30B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act); and
 - (i) the capacity referred to in [section 4A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or [29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act in respect of which the applicant applies to possess the pistol, prohibited firearm, prohibited magazine, or restricted weapon.
 
-(1A) In the case of an application for a permit to possess a prohibited firearm or prohibited magazine, the applicant must also provide evidence to satisfy the member of the Police considering the application that it is appropriate for the applicant to possess the prohibited firearm or prohibited magazine in the capacity stated under subclause (1)(i).
+(1A) In the case of an application for a permit to possess a prohibited firearm or prohibited magazine, the applicant must also provide evidence to satisfy the member of the Police considering the application that it is appropriate for the applicant to possess the prohibited firearm or prohibited magazine in the capacity stated under subclause (1)(i) in relation to [section 4A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
 
-(1B) In the case of an application for a permit to possess a pistol, prohibited firearm, prohibited magazine, or restricted weapon in the circumstances described in [regulation 23A(1B) or (1C)](#LMS153545), the application must also state the serial number or identification number of the pistol, prohibited firearm, prohibited magazine, or restricted weapon (if it has one).
+(1AA) In the case of an application for a permit to possess a pistol carbine conversion kit, the applicant must provide evidence of the pistol that the pistol carbine conversion kit is to be associated with.
+
+(1B) In the case of an application for a permit to possess a pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon in the circumstances described in [regulation 23A(1B)](#LMS153545), the application must also state the identification number of the pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon (if it has one).
 
 (2) Nothing in subclause (1) or subclause (1B) or in [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act shall apply in respect of any pistol that is an antique firearm or any restricted weapon that is an antique firearm.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 24 heading: replaced, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 24 heading: amended, on 1 February 2022, by [regulation 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 24(1): amended, on 1 February 2022, by [regulation 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 24(1): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 24(1)(d): amended, on 1 February 2022, by [regulation 27(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 24(1)(d): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 24(1)(e): amended, on 1 February 2022, by [regulation 27(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 24(1)(e): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 24(1)(f): amended, on 1 February 2022, by [regulation 27(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 24(1)(f): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 24(1)(h): inserted, on 21 June 2019, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
 - Regulation 24(1)(i): inserted, on 21 June 2019, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
 - Regulation 24(1A): inserted, on 21 June 2019, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
-- Regulation 24(1B): inserted, on 21 June 2019, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 24(1A): amended, on 1 February 2022, by [regulation 27(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 24(1AA): inserted, on 1 February 2022, by [regulation 27(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 24(1B): replaced, on 1 February 2022, by [regulation 27(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 24(2): amended, on 21 June 2019, by [regulation 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
 
 </details>
@@ -777,11 +1468,12 @@ that endorsement shall be subject to the condition that that person shall not un
 
 #### 25 Place of delivery of application in hard copy form
 
-An application for a permit to possess a pistol, prohibited firearm, prohibited magazine, or restricted weapon that is in writing in hard copy form must be delivered to a member of the Police.
+An application for a permit to possess a pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon that is in writing in hard copy form must be delivered to a member of the Police.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 25: replaced, on 21 June 2019, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 25: amended, on 1 February 2022, by [regulation 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
 
@@ -791,22 +1483,22 @@ An application for a permit to possess a pistol, prohibited firearm, prohibited 
 
 (1) This regulation applies when a person—
 
-- (a) applies in writing in hard copy form for a permit to possess a pistol, prohibited firearm, prohibited magazine, or restricted weapon; and
+- (a) applies in writing in hard copy form for a permit to possess a pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon; and
 - (b) is issued with the permit; and
-- (c) takes possession of that pistol, prohibited firearm, prohibited magazine, or restricted weapon under the permit from another person.
+- (c) takes possession of that pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon under the permit from another person.
 
-(1A) The person taking possession of the pistol, prohibited firearm, prohibited magazine, or restricted weapon must deliver the permit to the person handing over possession of that item.
+(1A) The person taking possession of the pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon must deliver the permit to the person handing over possession of that item.
 
-(2) The person handing over possession of the pistol, prohibited firearm, prohibited magazine, or restricted weapon—
+(2) The person handing over possession of the pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon—
 
 - (a) shall forthwith write on the permit—
-  - (i) a description of the pistol, prohibited firearm, prohibited magazine, or restricted weapon, including the make, model, calibre, and serial number or identification number; and
-  - (ii) the date of delivery of the pistol, prohibited firearm, prohibited magazine, or restricted weapon; and
+  - (i) a description of the pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon, including the make, model, calibre, and identification number; and
+  - (ii) the date of delivery of the pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon; and
   - (iii) his or her signature; and
   - (iv) the number of his or her firearms licence; and
-- (b) shall then return the permit to the person obtaining possession of the pistol, prohibited firearm, prohibited magazine, or restricted weapon.
+- (b) shall then return the permit to the person obtaining possession of the pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon.
 
-(3) The person obtaining possession of the pistol, prohibited firearm, prohibited magazine, or restricted weapon must immediately—
+(3) The person obtaining possession of the pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon must immediately—
 
 - (a) return the permit to a member of the Police; and
 - (b) produce the pistol, prohibited firearm, prohibited magazine, or restricted weapon to a member of the Police for inspection.
@@ -816,16 +1508,25 @@ An application for a permit to possess a pistol, prohibited firearm, prohibited 
 - Regulation 26 heading: amended, on 21 June 2019, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
 - Regulation 26 heading: amended, on 17 January 2019, by [regulation 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 26(1): replaced, on 17 January 2019, by [regulation 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 26(1)(a): amended, on 1 February 2022, by [regulation 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26(1)(a): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 26(1)(c): amended, on 1 February 2022, by [regulation 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26(1)(c): amended, on 21 June 2019, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
 - Regulation 26(1)(c): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 26(1A): inserted, on 17 January 2019, by [regulation 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 26(1A): amended, on 1 February 2022, by [regulation 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26(1A): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 26(2): amended, on 1 February 2022, by [regulation 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26(2): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 26(2)(a)(i): amended, on 1 February 2022, by [regulation 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 26(2)(a)(i): amended, on 1 February 2022, by [regulation 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26(2)(a)(i): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 26(2)(a)(ii): amended, on 1 February 2022, by [regulation 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26(2)(a)(ii): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 26(2)(b): amended, on 1 February 2022, by [regulation 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26(2)(b): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 26(3): replaced, on 21 June 2019, by [regulation 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 26(3): amended, on 1 February 2022, by [regulation 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
 
@@ -835,19 +1536,19 @@ An application for a permit to possess a pistol, prohibited firearm, prohibited 
 
 (1) This regulation applies when—
 
-- (a) the parties to an intended transfer of possession of a pistol, prohibited firearm, prohibited magazine, or restricted weapon have completed the process set out in [regulation 23A(2)](#LMS153545); and
+- (a) the parties to an intended transfer of possession of a pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon have completed the process set out in [regulation 23A(2)](#LMS153545); and
 - (b) the person intending to take possession of the item is issued with a permit to possess that item and takes possession of it under the permit.
 
-(2) The person handing over possession of the pistol, prohibited firearm, prohibited magazine, or restricted weapon must notify the Police, through the Internet site, of the date of the transfer and the serial number or identification number of the item transferred (if that number has not already been provided under [regulation 23(2)(b)(ii)](#DLM169130)) not later than 7 days after the date of the transfer.
+(2) The person handing over possession of the pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon must notify the Police, through the Internet site, of the date of the transfer and the identification number of the item transferred (if that number has not already been provided under [regulation 23(2)(b)(ii)](#DLM169130)) not later than 7 days after the date of the transfer.
 
 (3) The person taking possession of the item must—
 
 - (a) notify the Police, through the Internet site, of the date on which the person took possession of the item, not later than 7 days after taking possession; and
 - (b) present it to the Police for inspection.
 
-(4) The item must be presented by displaying it to a member of the Police by means of a video telecommunications (or other) system recognised by the Police, in a manner that enables the member of the Police to determine whether it is the same as the item described in the person’s application for a permit to possess and verify the serial number or identification number provided to the Police by the person handing over possession.
+(4) The item must be presented by displaying it to a member of the Police by means of a video telecommunications (or other) system recognised by the Police, in a manner that enables the member of the Police to determine whether it is the same as the item described in the person’s application for a permit to possess and verify the identification number provided to the Police by the person handing over possession.
 
-(5) However, if the member of the Police is unable to confirm to their satisfaction that the pistol, prohibited firearm, prohibited magazine, or restricted weapon that they are inspecting is the same as the item described, or unable to verify the serial number or identification number to their satisfaction,—
+(5) However, if the member of the Police is unable to confirm to their satisfaction that the pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon that they are inspecting is the same as the item described, or unable to verify the identification number to their satisfaction,—
 
 - (a) the member of the Police may require the person to present the item for inspection at a specified Police station within 7 days; and
 - (b) the person obtaining possession must comply with that requirement.
@@ -856,12 +1557,18 @@ An application for a permit to possess a pistol, prohibited firearm, prohibited 
 
 - Regulation 26A: inserted, on 17 January 2019, by [regulation 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 26A heading: amended, on 21 June 2019, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 26A(1)(a): amended, on 1 February 2022, by [regulation 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26A(1)(a): amended, on 21 June 2019, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
 - Regulation 26A(1)(a): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 26A(1)(b): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 26A(2): amended, on 1 February 2022, by [regulation 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 26A(2): amended, on 1 February 2022, by [regulation 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26A(2): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 26A(3)(a): amended, on 21 June 2019, by [regulation 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 26A(4): amended, on 1 February 2022, by [regulation 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26A(4): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 26A(5): amended, on 1 February 2022, by [regulation 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 26A(5): amended, on 1 February 2022, by [regulation 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26A(5): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 26A(5)(a): amended, on 21 June 2019, by [regulation 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
 
@@ -873,20 +1580,22 @@ An application for a permit to possess a pistol, prohibited firearm, prohibited 
 
 (1) This regulation applies to an applicant who—
 
-- (a) applies in writing in hard copy form for a permit to possess an item that is a pistol, prohibited firearm, prohibited magazine, or restricted weapon and that—
+- (a) applies in writing in hard copy form for a permit to possess an item that is a pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon and that—
   - (i) is already in the applicant’s possession under a different endorsement or in reliance on [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of Schedule 1 of the Act; or
   - (ii) was possessed by the applicant before 12 April 2019, but after 11 April 2019 and on or before 20 December 2020 was surrendered to a member of the Police; and
 - (b) is issued with a permit.
 
 (2) The applicant must immediately,—
 
-- (a) if no serial number or identification number of the item was provided under [regulation 24(1B)](#DLM169132), write on the permit the serial number or identification number of the item and return the permit to a member of the Police; and
+- (a) if no identification number of the item was stated under [regulation 24(1B)](#DLM169132), write on the permit the identification number of the item and return the permit to a member of the Police; and
 - (b) if directed to do so by a member of the Police, present the item to a member of the Police for inspection.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 26B: inserted, on 21 June 2019, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 26B(1)(a): amended, on 1 February 2022, by [regulation 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26B(1)(a)(ii): replaced, on 29 November 2019, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/288-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-no-2-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations (No 2) 2019 (LI 2019/288).
+- Regulation 26B(2)(a): replaced, on 1 February 2022, by [regulation 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
 
@@ -896,22 +1605,22 @@ An application for a permit to possess a pistol, prohibited firearm, prohibited 
 
 (1) This regulation applies to an applicant who—
 
-- (a) applies electronically, through an Internet site, for a permit to possess an item that is a pistol, prohibited firearm, prohibited magazine, or restricted weapon and that—
+- (a) applies electronically, through an Internet site, for a permit to possess an item that is a pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon and that—
   - (i) is already in the applicant’s possession under a different endorsement or in reliance on [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of Schedule 1 of the Act; or
   - (ii) was possessed by the applicant before 12 April 2019, but after 11 April 2019 and on or before 20 December 2020 was delivered to a member of the Police; and
 - (b) is issued with a permit.
 
 (2) The applicant must,—
 
-- (a) if no serial number or identification number of the item was provided under [regulation 24(1B)](#DLM169132), notify the Police, through the Internet site, of the serial number or identification number of the item, not later than 7 days after the issue of the permit to possess it; and
+- (a) if no identification number of the item was stated under [regulation 24(1B)](#DLM169132), notify the Police, through the Internet site, of the identification number of the item, not later than 7 days after the issue of the permit to possess it; and
 - (b) present the item to a member of the Police for inspection in the manner described in subclause (3).
 
 (3) The item must be presented by displaying it to a member of the Police by means of a video telecommunications (or other) system recognised by the Police, in a manner that enables the member of the Police to—
 
 - (a) determine whether it is the same as the item described in the applicant’s application for a permit to possess; and
-- (b) verify the serial number or identification number of the item.
+- (b) verify the identification number of the item.
 
-(4) However, if a member of the Police is unable to confirm to their satisfaction that the item that they are inspecting is the same as the item described, or is unable to verify to their satisfaction the serial number or identification number of the item,—
+(4) However, if a member of the Police is unable to confirm to their satisfaction that the item that they are inspecting is the same as the item described, or is unable to verify to their satisfaction the identification number of the item,—
 
 - (a) the member of the Police may require the applicant to present, within 7 days, the item for inspection at a specified Police station; and
 - (b) the applicant must comply with that requirement.
@@ -919,7 +1628,11 @@ An application for a permit to possess a pistol, prohibited firearm, prohibited 
 <details><summary>Amendment history</summary>
 
 - Regulation 26C: inserted, on 21 June 2019, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 26C(1)(a): amended, on 1 February 2022, by [regulation 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 26C(1)(a)(ii): replaced, on 29 November 2019, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/288-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-no-2-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations (No 2) 2019 (LI 2019/288).
+- Regulation 26C(2)(a): replaced, on 1 February 2022, by [regulation 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 26C(3)(b): replaced, on 1 February 2022, by [regulation 32(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 26C(4): amended, on 1 February 2022, by [regulation 32(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
 
@@ -927,19 +1640,19 @@ An application for a permit to possess a pistol, prohibited firearm, prohibited 
 
 #### 27 Identification numbers
 
-(1) This regulation applies in respect of an item that is a pistol, prohibited firearm, prohibited magazine, or restricted weapon and that—
+(1) This regulation applies in respect of an item that is a pistol, pistol carbine conversion kit, prohibited firearm, prohibited magazine, or restricted weapon and that—
 
 - (a) is not an antique firearm; and
-- (b) does not bear a serial number.
+- (b) does not bear an identification number.
 
 (2) A person who is handing over possession of the item to a person who holds a permit to possess the item must, before handing over the item,—
 
-- (a) in the case of an item that is a pistol, prohibited firearm, or restricted weapon, stamp or engrave, or cause to be stamped or engraved, in clear view on the frame of the item, a number by which it may be identified:
+- (a) in the case of an item that is a pistol, pistol carbine conversion kit, prohibited firearm, or restricted weapon, stamp or engrave, or cause to be stamped or engraved, in clear view on the frame of the item, a number by which it may be identified:
 - (b) in the case of an item that is a prohibited magazine, stamp or engrave, or cause to be stamped or engraved, in clear view on the item, a number by which it may be identified.
 
 (3) A person who obtains a permit to possess an item in the circumstances set out in [regulation 23A(1B) or (1C)](#LMS153545) must, within 7 days of the issue of the permit,—
 
-- (a) in the case of an item that is a pistol, prohibited firearm, or restricted weapon, stamp or engrave, or cause to be stamped or engraved, in clear view on the frame of the item, a number by which it may be identified:
+- (a) in the case of an item that is a pistol, pistol carbine conversion kit, prohibited firearm, or restricted weapon, stamp or engrave, or cause to be stamped or engraved, in clear view on the frame of the item, a number by which it may be identified:
 - (b) in the case of an item that is a prohibited magazine, stamp or engrave, or cause to be stamped or engraved, in clear view on the item, a number by which it may be identified.
 
 (4) A person commits an offence and is liable on conviction to a fine not exceeding $400 who contravenes subclause (2) or (3).
@@ -947,6 +1660,10 @@ An application for a permit to possess a pistol, prohibited firearm, prohibited 
 <details><summary>Amendment history</summary>
 
 - Regulation 27: replaced, on 21 June 2019, by [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 27(1): amended, on 1 February 2022, by [regulation 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 27(1)(b): replaced, on 1 February 2022, by [regulation 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 27(2)(a): amended, on 1 February 2022, by [regulation 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 27(3)(a): amended, on 1 February 2022, by [regulation 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
 
@@ -966,7 +1683,7 @@ An application for a permit to possess a pistol, prohibited firearm, prohibited 
 
 (2) Where a pistol, prohibited firearm, prohibited magazine, or restricted weapon is kept in a steel box, steel cabinet, or steel safe in accordance with subclause (1)(c), ammunition for that firearm shall not be kept in that steel box, steel cabinet, or steel safe.
 
-(3) Where the governing body of a bona fide museum keeps a pistol, prohibited firearm, prohibited magazine, or restricted weapon in a room in accordance with subclause (1)(b), that governing body shall ensure, if the room is one to which members of the public have access, that the pistol, prohibited firearm, prohibited magazine, or restricted weapon is adequately secured, in a manner approved in each case by a member of the Police, to prevent unlawful removal.
+(3) Where the director or curator of a bona fide museum keeps a pistol, prohibited firearm, prohibited magazine, or restricted weapon in a room in accordance with subclause (1)(b), the director or curator must ensure, if the room is one to which members of the public have access, that the pistol, prohibited firearm, prohibited magazine, or restricted weapon is adequately secured, in a manner approved in each case by a member of the Police, to prevent unlawful removal.
 
 (4) The Commissioner may, by writing, exempt any person from compliance with any of the provisions of subclauses (1) to (3) where the Commissioner is satisfied that the precautions being taken by that person are sufficient to prevent unlawful removal of the pistol, prohibited firearm, prohibited magazine, or restricted weapon; and any such exemption may in like manner be revoked.
 
@@ -977,6 +1694,8 @@ An application for a permit to possess a pistol, prohibited firearm, prohibited 
 - Regulation 28(1): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 28(1)(c): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 28(2): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 28(3): amended, on 1 February 2022, by [regulation 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 28(3): amended, on 1 February 2022, by [regulation 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 - Regulation 28(3): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 28(4): amended, on 21 June 2019, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
 - Regulation 28(5): amended, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
@@ -989,7 +1708,7 @@ An application for a permit to possess a pistol, prohibited firearm, prohibited 
 
 (1) This regulation applies in respect of a vital part of a prohibited firearm that,—
 
-- (a) in accordance with [section 33A(1)(c)(ii)(A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, is removed by the holder of a firearms licence who is an exempt person described in [section 4A(1)(b), (c), (d), or (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act (the **exempt person**); and
+- (a) in accordance with [section 33A(1)(c)(ii)(A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, is removed by the holder of a firearms licence who is an exempt person described in [section 4A(1)(b), (c), or (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act (the **exempt person**); and
 - (b) in accordance with [section 33A(1)(c)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, must be kept at a separate address from the prohibited firearm.
 
 (2) To ensure the secure storage of the vital part, a member of the Police may approve a commercial storage facility as a separate address at which the vital part must be kept.
@@ -1001,6 +1720,7 @@ An application for a permit to possess a pistol, prohibited firearm, prohibited 
 <details><summary>Amendment history</summary>
 
 - Regulation 28AAA: inserted, on 21 June 2019, by [regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 28AAA(1)(a): amended, on 1 February 2022, by [regulation 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
 
@@ -1040,11 +1760,12 @@ The Commissioner may prescribe or approve forms (including electronic forms) of 
 
 #### 28C Commissioner may direct who may issue licences, etc, and grant endorsements
 
-The Commissioner may direct that only certain members of the Police may issue permits or licences or grant endorsements under the Act.
+The Commissioner may direct that only certain members of the Police may issue permits or licences or grant endorsements or issue improvement notices or temporary suspension notices under the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 28C: inserted, on 17 January 2019, by [regulation 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 28C: amended, on 1 February 2022, by [regulation 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
 
@@ -1064,13 +1785,15 @@ The Commissioner may prescribe conditions on—
 
 - (a) a dealer’s licence:
 - (b) a firearms licence:
-- (c) a permit issued under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act:
+- (c) a permit issued under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [18AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), or [18AAB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act:
 - (d) an endorsement made under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or [30B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act:
-- (e) a permit issued under [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or [35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+- (e) a permit issued under [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [35AAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), or [35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 28D: replaced, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
+- Regulation 28D(c): amended, on 1 February 2022, by [regulation 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 28D(e): amended, on 1 February 2022, by [regulation 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
 
@@ -1205,7 +1928,7 @@ The amount of compensation payable in respect of a prohibited item under these r
   - (iii) the name and contact details of the person who delivered the item; and
   - (iv) the name and contact details of the owner of the item, if the person who delivered the item was not the owner of the item; and
   - (v) the number of the owner’s firearm licence, if a licence is required in respect of the item; and
-  - (vi) the particulars of the item (including, in the case of a firearm, the firearm’s serial number, calibre, make, and model); and
+  - (vi) the particulars of the item (including, in the case of a firearm, the firearm’s identification number, calibre, make, and model); and
   - (vii) the bank account details of the owner of the item; and
   - (viii) any other information, including photographs, that the Commissioner may require to be recorded for the purposes of determining an application for compensation; and
 - (b) be satisfied as to the identity of the person who delivered the item and record the evidence relied on to establish the person’s identity.
@@ -1213,7 +1936,7 @@ The amount of compensation payable in respect of a prohibited item under these r
 (3) If a person who delivers a prohibited item to an approved licensed dealer advises the dealer that an application for compensation is not intended to be made in respect of the item, the dealer must record, in the manner directed by the Commissioner,—
 
 - (a) the date the item was delivered; and
-- (b) the particulars of the item (including, in the case of a firearm, the firearm’s serial number, calibre, make, and model).
+- (b) the particulars of the item (including, in the case of a firearm, the firearm’s identification number, calibre, make, and model).
 
 (4) Subclauses (2) and (3) override [regulation 7(2)](#DLM169108).
 
@@ -1228,6 +1951,8 @@ The amount of compensation payable in respect of a prohibited item under these r
 <details><summary>Amendment history</summary>
 
 - Regulation 28J: inserted, on 21 June 2019, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 28J(2)(a)(vi): amended, on 1 February 2022, by [regulation 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 28J(3)(b): amended, on 1 February 2022, by [regulation 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
 
@@ -1884,13 +2609,19 @@ As per Michelle’s discussion with Cassie on 3/12/19, (3) is to be treated as r
   - (ii) the Institute of Environmental Science and Research Limited; and
 - (b) researching the chemical makeup of certain types of prohibited ammunition.
 
-(3) Subclauses (1) and (2) apply despite [section 43AA(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+(3) Subclauses (1) and (2) apply despite [section 50CA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
 
 (4) A person to whom subclause (1) or (2) applies and who possesses prohibited ammunition must, as soon as is reasonably practicable, notify a member of the Police of any prohibited ammunition that the person—
 
 - (a) possesses as at the commencement of the [Arms (Prohibited Ammunition) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/137-arms-prohibited-ammunition-order-2019.md) (the **Order**); and
 - (b) takes possession of after the commencement of the Order; and
 - (c) disposes of after the commencement of the Order.
+
+(4A) If a person required to notify a member of the Police under subclause (4) does not wish to dispose of the ammunition,—
+
+- (a) the person must apply to the Police for approval to continue to possess the ammunition as a bona fide collector of ammunition, director or curator of a bona fide museum, or researcher for the New Zealand Defence Force or Institute of Environmental Science and Research Ltd; and
+- (b) when applying for approval, the person must hold a firearms licence and be able to demonstrate that they can securely store the prohibited ammunition in a manner approved by a member of the Police; and
+- (c) the person must not use the ammunition, unless authorised by an approval issued on an application under paragraph (a).
 
 (5) In this regulation, **small arms** means—
 
@@ -1900,6 +2631,8 @@ As per Michelle’s discussion with Cassie on 3/12/19, (3) is to be treated as r
 <details><summary>Amendment history</summary>
 
 - Regulation 28Y: inserted, on 21 June 2019, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 28Y(3): amended, on 1 February 2022, by [regulation 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+- Regulation 28Y(4A): inserted, on 1 February 2022, by [regulation 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
 
@@ -1907,25 +2640,13 @@ As per Michelle’s discussion with Cassie on 3/12/19, (3) is to be treated as r
 
 #### 28Z Temporary amnesty for persons possessing prohibited ammunition
 
-(1) This regulation applies to a person who, before the commencement of the [Arms (Prohibited Ammunition) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/137-arms-prohibited-ammunition-order-2019.md), possessed prohibited ammunition.
-
-(2) The person does not commit an offence under [section 43AA(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act for the continued possession of the prohibited ammunition if the person—
-
-- (a) notifies a member of the Police that the person is in possession of prohibited ammunition; and
-- (b) complies with any direction from a member of the Police relating to the delivery of the ammunition to a member of the Police.
-
-(3) Subclause (2)—
-
-- (a) ceases to have effect on 30 September 2019; and
-- (b) is subject to the following conditions:
-  - (i) the person in possession of the prohibited ammunition must not use the ammunition; and
-  - (ii) the person in possession of the prohibited ammunition must at all times keep the ammunition in secure storage on the person’s premises.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 28Z: inserted, on 21 June 2019, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 28Z: revoked, on 1 February 2022, by [regulation 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
+
+*\[Revoked\]*
 
 ### Compensation for specified items and specified parts
 
@@ -2114,6 +2835,18 @@ see r 28ZD(9)
 
 ### Miscellaneous provisions
 
+<a id="LMS643307"></a>
+
+#### 29 Inspection of firearms under section 24B of Act
+
+When a member of the Police carries out an inspection under [section 24B(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act of a licence holder’s firearms, they may also record the quantity and type of each firearm.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29: inserted, on 1 February 2022, by [regulation 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
 <a id="DLM169138"></a>
 
 #### 29 Inspection of pistols, military style semi-automatic firearms, and restricted weapons
@@ -2128,17 +2861,50 @@ see r 28ZD(9)
 
 <a id="LMS153663"></a>
 
-#### 29A Endorsement on mail order for sale of firearm or ammunition
+#### 29A Endorsement on mail order or Internet sale of arms item or ammunition
 
-A person who wishes to apply for a member of the Police to endorse a written order for a firearm or ammunition for the purposes of [section 43A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act may submit the order—
+(1) A person who wishes to apply for a member of the Police to sign a written hard copy purchase order or approve an electronic purchase order for a mail order or Internet sale of an arms item or ammunition for the purposes of [section 43A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act may submit the order—
 
-- (a) by delivering it in hard copy form to a Police Station; or
+- (a) by delivering it personally in hard copy form to a Police Station; or
 - (b) electronically through an Internet site.
+
+(2) The written order signed by the Police must be sent by Police directly to the seller.
+
+(3) However, [section 43A(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act does not apply to a non-prohibited part (other than the action of a firearm) that is transferred between dealers.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 29A: inserted, on 17 January 2019, by [regulation 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
-- Regulation 29A(a): amended, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
+- Regulation 29A: replaced, on 1 February 2022, by [regulation 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS643311"></a>
+
+#### 29B Provisions relating to surrender of firearms
+
+(1) If a firearm, airgun, pistol, pistol carbine conversion kit, prohibited item, or restricted weapon is surrendered by a dealer under [section 59A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, the Police, after establishing that there is no lawful owner of the item and that it has not been involved in a crime, may return the item to the dealer if appropriate in the circumstances.
+
+(2) The return of any item is subject to any conditions imposed by a member of the Police by notice in writing and agreed to by the dealer.
+
+(3) In the case of a prohibited firearm, pistol, pistol carbine conversion kit, or restricted weapon, the return of an item is also subject to the condition that the dealer holds the necessary permit to possess the item and is subject to any conditions of that permit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29B: inserted, on 1 February 2022, by [regulation 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
+
+</details>
+
+<a id="LMS643314"></a>
+
+#### 29C Purchaser must notify Police if item not delivered
+
+(1) If the holder of a firearms licence or dealer’s licence places a purchase order for a firearm, pistol, prohibited magazine, prohibited part, or restricted weapon and that item is not delivered to the holder within a reasonable time, the holder must, as soon as they have established that the item has not been delivered or has gone missing, notify a member of the Police of the occurrence.
+
+(2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $500.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29C: inserted, on 1 February 2022, by [regulation 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) of the Arms Amendment Regulations 2021 (SL 2021/434).
 
 </details>
 
@@ -3075,6 +3841,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Arms Amendment Regulations 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/434-arms-amendment-regulations-2021.md) (SL 2021/434)
 
 [Arms (Extension of Licences and Endorsements) Amendment Regulations 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/303-arms-extension-of-licences-and-endorsements-amendment-regulations-2021.md) (LI 2021/303)
 
