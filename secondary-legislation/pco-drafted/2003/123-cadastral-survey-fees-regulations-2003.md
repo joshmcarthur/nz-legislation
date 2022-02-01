@@ -10,9 +10,9 @@ gazetted: "2003-05-29"
 
 # Cadastral Survey (Fees) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/123/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/123/en/2022-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 1 February 2022
 
 Silvia Cartwright, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 26th day of May 2003
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by Land Information New Zealand.
 
-Pursuant to [section 48](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142499) of the Cadastral Survey Act 2002, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 48](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142499) of the [Cadastral Survey Act 2002](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM141994), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -62,11 +62,23 @@ These regulations come into force on 1 July 2003.
 
 </details>
 
+<a id="LMS639622"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS639751) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 1 February 2022, by [regulation 4](../2021/276-cadastral-survey-fees-amendment-regulations-2021.md#LMS548073) of the Cadastral Survey (Fees) Amendment Regulations 2021 (LI 2021/276).
+
+</details>
+
 <a id="DLM191840"></a>
 
 #### 4 Fees
 
-(1) The fees specified in the [Schedule](#DLM191846) are payable for—
+(1) The fees specified in [Schedule 2](#DLM191846) are payable for—
 
 - (a) determining under [section 9(a)](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142453) of the Act whether cadastral survey datasets and cadastral surveys comply with standards set under [section 49](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142600) of the Act; and
 - (aa) integrating new cadastral surveys into the cadastre under [section 9(d)](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142453) of the Act; and
@@ -81,10 +93,14 @@ These regulations come into force on 1 July 2003.
 
 (4) If there is no credit arrangement, a fee in respect of a requested matter is payable before the request is met.
 
+(5) The fees specified in [Schedule 2](#DLM191846) include components of both operational processing costs and costs of provision and maintenance of associated facilities, including electronic facilities.
+
 <details><summary>Amendment history</summary>
 
+- Regulation 4(1): amended, on 1 February 2022, by [regulation 5(1)](../2021/276-cadastral-survey-fees-amendment-regulations-2021.md#LMS548074) of the Cadastral Survey (Fees) Amendment Regulations 2021 (LI 2021/276).
 - Regulation 4(1)(aa): inserted, on 1 July 2010, by [regulation 5](../2010/109-cadastral-survey-fees-amendment-regulations-2010.md#DLM2931325) of the Cadastral Survey (Fees) Amendment Regulations 2010 (SR 2010/109).
 - Regulation 4(3)(a): replaced, on 1 January 2018, by [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Regulation 4(5): inserted, on 1 February 2022, by [regulation 5(2)](../2021/276-cadastral-survey-fees-amendment-regulations-2021.md#LMS548074) of the Cadastral Survey (Fees) Amendment Regulations 2021 (LI 2021/276).
 
 </details>
 
@@ -119,15 +135,50 @@ The fees prescribed or fixed by these regulations are inclusive of goods and ser
 
 The Cadastral Survey (Fees) Regulations 2002 (SR 2002/217) are revoked.
 
+<a id="LMS639751"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[r 3A](#LMS639622)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 1 February 2022, by [regulation 6](../2021/276-cadastral-survey-fees-amendment-regulations-2021.md#LMS548075) of the Cadastral Survey (Fees) Amendment Regulations 2021 (LI 2021/276).
+
+</details>
+
+<a id="LMS639750"></a>
+
+## Part 1 Provisions relating to Cadastral Survey (Fees) Amendment Regulations 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 1 February 2022, by [regulation 6](../2021/276-cadastral-survey-fees-amendment-regulations-2021.md#LMS548075) of the Cadastral Survey (Fees) Amendment Regulations 2021 (LI 2021/276).
+
+</details>
+
+<a id="LMS639749"></a>
+
+#### 1 Fee for cadastral survey dataset that places boundary mark and does not create parcel payable until 25 February 2022
+
+The fee payable under these regulations immediately before 1 February 2022 for a cadastral survey dataset that places a boundary mark and does not create a parcel continues to be payable until 25 February 2022 as if the [Cadastral Survey (Fees) Amendment Regulations 2021](../2021/276-cadastral-survey-fees-amendment-regulations-2021.md#LMS548066) had not been made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 1 February 2022, by [regulation 6](../2021/276-cadastral-survey-fees-amendment-regulations-2021.md#LMS548075) of the Cadastral Survey (Fees) Amendment Regulations 2021 (LI 2021/276).
+
+</details>
+
 <a id="DLM191846"></a>
 
-## Schedule Fees
+## Schedule 2 Fees
 
 [r 4](#DLM191840)
 
 <details><summary>Amendment history</summary>
 
-- Schedule: substituted, on 1 July 2011, by [regulation 4](../2011/184-cadastral-survey-fees-amendment-regulations-2011.md#DLM3721705) of the Cadastral Survey (Fees) Amendment Regulations 2011 (SR 2011/184).
+- Schedule 2: replaced, on 1 February 2022, by [regulation 7](../2021/276-cadastral-survey-fees-amendment-regulations-2021.md#LMS548076) of the Cadastral Survey (Fees) Amendment Regulations 2021 (LI 2021/276).
+- Schedule 2 schedule number: inserted, on 1 February 2022, by [regulation 7](../2021/276-cadastral-survey-fees-amendment-regulations-2021.md#LMS548076) of the Cadastral Survey (Fees) Amendment Regulations 2021 (LI 2021/276).
 
 </details>
 
@@ -137,16 +188,16 @@ The Cadastral Survey (Fees) Regulations 2002 (SR 2002/217) are revoked.
 
 | **For determining compliance with standards and for integration into cadastre under section 9(a) and (d) of Act** |  | **Fee ($)** |
 | --- | --- | --- |
-| 1 | Cadastral survey dataset with survey information (including for a unit title development) that creates 1 or more parcels | 492 |
-| 2 | Cadastral survey dataset without survey information (other than for a unit title development) that creates 1 or more parcels | 223 |
-| 3 | Cadastral survey dataset without survey information for a unit title development that creates 1 or more parcels | 197 |
-| 4 | Cadastral survey dataset for a cross-lease | 156 |
-| 5 | Cadastral survey dataset that places a boundary mark and does not create a parcel | 72 |
-| 6 | Cadastral survey dataset of survey information that does not place a boundary mark or create a parcel | No fee |
-| 7 | Each parcel that is—<br>- (a) a primary parcel (other than a balance or residue parcel); or<br>- (b) a parcel for a lease that is not defined by permanent structure boundaries | 82 |
-| 8 | Each parcel that is—<br>- (a) a non-primary parcel (other than a parcel for a lease); and<br>- (b) not defined by permanent structure boundaries | 36 |
-| 9 | Each parcel that is—<br>- (a) a non-primary parcel (other than a parcel for a cross-lease); and<br>- (b) defined by permanent structure boundaries | 51 |
-| 10 | Cadastral survey dataset that is resubmitted after being requisitioned | 119 |
+| 1 | Cadastral survey dataset with survey information (including for a unit title development) that creates 1 or more parcels | 850 |
+| 2 | Cadastral survey dataset without survey information (other than for a unit title development) that creates 1 or more parcels | 550 |
+| 3 | Cadastral survey dataset without survey information for a unit title development | 310 |
+| 4 | Cadastral survey dataset for a cross-lease | 230 |
+| 5 | Cadastral survey dataset for a simple boundary reinstatement survey | 105 |
+| 6 | Cadastral survey dataset for a complex boundary reinstatement survey | 850 |
+| 7 | Cadastral survey dataset of survey information that does not place a boundary mark or create a parcel | No fee |
+| 8 | Each parcel that is—<br>- (a) a primary parcel (other than a balance or residue parcel); or<br>- (b) a parcel for a lease that is not defined by permanent structure boundaries | 100 |
+| 9 | Each non-primary parcel (other than a parcel for a lease) not defined by permanent structure boundaries | 60 |
+| 10 | Each non-primary parcel (other than a parcel for a cross-lease) defined by permanent structure boundaries | 75 |
 
 <a id="DLM3075216"></a>
 
@@ -155,36 +206,36 @@ The Cadastral Survey (Fees) Regulations 2002 (SR 2002/217) are revoked.
 |  |  |
 | --- | --- |
 |  | **Fee ($)** |
-| For subsequent auditing (under [section 7(1)(j)](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142449) of the Act) of compliance with standards set under [section 49](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142600) of the Act after an initial audit has found non-compliance | 130 per hour or part of an hour |
+| For subsequent auditing (under section 7(1)(j) of the Act) of compliance with standards set under section 49 of the Act after an initial audit has found non-compliance | 161 per hour or part of an hour |
 
 Martin Bell,<br>Acting for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 29 May 2003.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Cadastral Survey (Fees) Regulations 2003 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Cadastral Survey (Fees) Regulations 2003 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Cadastral Survey (Fees) Amendment Regulations 2021](../2021/276-cadastral-survey-fees-amendment-regulations-2021.md#LMS548066) (LI 2021/276)
 
 Interest on Money Claims Act 2016 (2016 No 51): [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
-[Cadastral Survey (Fees) Amendment Regulations 2011](../2011/184-cadastral-survey-fees-amendment-regulations-2011.md#DLM3721711) (SR 2011/184)
-
 [Cadastral Survey (Fees) Amendment Regulations 2010](../2010/109-cadastral-survey-fees-amendment-regulations-2010.md#DLM2931314) (SR 2010/109)
-
-[Cadastral Survey (Fees) Amendment Regulations 2007](../2007/218-cadastral-survey-fees-amendment-regulations-2007.md#DLM444551) (SR 2007/218)
 
 [Cadastral Survey (Fees) Amendment Regulations 2004](../2004/159-cadastral-survey-fees-amendment-regulations-2004.md#DLM264022) (SR 2004/159)
