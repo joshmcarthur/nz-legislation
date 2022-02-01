@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Unique Emissions Factors) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/286/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/286/en/2022-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 1 February 2022
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -22,13 +22,13 @@ At Wellington this 28th day of September 2009
 
 Present:<br>His Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for the Environment.
 
-Pursuant to [sections 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740) and [164](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662741) of the Climate Change Response Act 2002, His Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Climate Change Issues, makes the following regulations.
+Pursuant to [sections 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740) and [164](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662741) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583), His Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Climate Change Issues, makes the following regulations.
 
 **Regulations**
 
@@ -232,7 +232,7 @@ These regulations come into force on 1 January 2010.
   - (iii) relates to importing or purchasing coal, the class must relate to—
     - (A) coal from a particular coalfield or a subset of coal from a particular coalfield; or
     - (B) coal that is combusted in particular equipment:
-  - (iv) relates to purchasing natural gas, the class must be a class or subset of a class of natural gas listed in [regulation 4(d)](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2391635) of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009 or a subset of natural gas mined at a field listed in [Table 10](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2390353) of Schedule 2 of those regulations, that is combusted in particular equipment:
+  - (iv) relates to purchasing natural gas, the class must be a class or subset of a class of natural gas listed in [regulation 4(d)](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2391635) of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009 or a subset of natural gas mined at a field listed in [Table 10](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#LMS4241) of Schedule 2 of those regulations, that is combusted in particular equipment:
   - (v) relates to using geothermal fluid, the class must relate to a particular plant or process that uses geothermal fluid (or geothermal steam from geothermal fluid):
   - (vi) relates to combusting used oil, waste oil, used tyres, or waste, the class must,—
     - (A) if the unique emissions factor is calculated in accordance with [regulation 20](#DLM2378494), be a class or subset of a class in [Table 7](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2390359) of Schedule 2 of the Climate Change (Stationary Energy and Industrial Processes) Regulations 2009; or
@@ -1069,7 +1069,7 @@ A waste participant who wishes to calculate a unique emissions factor that relat
 
 - (g) calculate a unique emissions factor for the facility in accordance with the following formula:
 
-  UEF = 1.19 × (1 − C)
+  UEF = 0.91 × (1 − C)
 
   where—
 
@@ -1116,6 +1116,7 @@ A waste participant who wishes to calculate a unique emissions factor that relat
 - Regulation 23C: inserted, on 1 January 2011, by [regulation 8](../2010/337-climate-change-unique-emissions-factors-amendment-regulations-2010.md#DLM3252822) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2010 (SR 2010/337).
 - Regulation 23C(1)(e): amended, on 1 January 2018, by [regulation 5(1)](../2017/249-climate-change-unique-emissions-factors-amendment-regulations-2017.md#DLM7400519) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2017 (LI 2017/249).
 - Regulation 23C(1)(g) formula: replaced, on 1 January 2016 (applying for the year commencing on that date and for each subsequent year), by [regulation 5(1)](../2015/219-climate-change-unique-emissions-factors-amendment-regulations-2015.md#DLM6586128) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2015 (LI 2015/219).
+- Regulation 23(1)(g) formula: amended, on 1 February 2022, by [regulation 4](../2021/284-climate-change-unique-emissions-factors-amendment-regulations-2021.md#LMS548305) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2021 (LI 2021/284).
 - Regulation 23C(2)(a): replaced, on 1 January 2018, by [regulation 5(2)](../2017/249-climate-change-unique-emissions-factors-amendment-regulations-2017.md#DLM7400519) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2017 (LI 2017/249).
 - Regulation 23C(2)(b)(i)(A): amended, on 1 January 2018, by [regulation 5(3)](../2017/249-climate-change-unique-emissions-factors-amendment-regulations-2017.md#DLM7400519) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2017 (LI 2017/249).
 - Regulation 23C(2)(b)(ii)(B): replaced, on 1 January 2016 (applying for the year commencing on that date and for each subsequent year), by [regulation 5(2)](../2015/219-climate-change-unique-emissions-factors-amendment-regulations-2015.md#DLM6586128) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2015 (LI 2015/219).
@@ -1545,25 +1546,29 @@ The EPA may, if he or she thinks fit, cancel a notice of recognition, and issue 
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 1 October 2009.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Climate Change (Unique Emissions Factors) Regulations 2009 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Climate Change (Unique Emissions Factors) Regulations 2009 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Climate Change (Unique Emissions Factors) Amendment Regulations 2021](../2021/284-climate-change-unique-emissions-factors-amendment-regulations-2021.md#LMS548299) (LI 2021/284)
 
 [Climate Change (Unique Emissions Factors) Amendment Regulations 2017](../2017/249-climate-change-unique-emissions-factors-amendment-regulations-2017.md#DLM7400510) (LI 2017/249)
 
