@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Real Estate Agents (Licensing) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/282/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/282-real-estate-agents-licensing-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/282/en/2022-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 1 February 2022
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -22,9 +22,9 @@ At Wellington this 28th day of September 2009
 
 Present:<br>His Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -223,12 +223,13 @@ An applicant who wishes to respond under [section 41](../../../act/public/2008/6
   - (i) version 3, or a later version, of the National Certificate in Real Estate (Branch Manager) (Level 5):
   - (ii) the Graduate Diploma in Business Studies (Real Estate) conferred by Massey University:
   - (iii) the New Zealand Certificate in Real Estate (Branch Manager) (Level 5):
+  - (iiia) the New Zealand Certificate in Real Estate (Level 5):
   - (iv) a qualification listed in [Schedule 3](#DLM2375767), together with the completion of an assessment, if any, that is required by the workforce development council to demonstrate sufficient knowledge of real estate agency work:
   - (v) a qualification listed under paragraph (c):
 - (c) in the case of a person applying to be licensed as an agent,—
   - (i) the National Diploma in Real Estate (Agent) (Level 5):
   - (ii) the Graduate Diploma in Business Studies (Real Estate) conferred by Massey University:
-  - (iii) the New Zealand Diploma in Business (Real Estate) (Level 6):
+  - (iii) the New Zealand Certificate in Real Estate (Level 6):
   - (iv) a qualification listed in Schedule 3, together with the completion of an assessment, if any, that is required by the workforce development council to demonstrate sufficient knowledge of real estate agency work.
 
 (2) The period within which a prescribed qualification must have been completed is,—
@@ -236,13 +237,18 @@ An applicant who wishes to respond under [section 41](../../../act/public/2008/6
 - (a) for a qualification listed in [Schedule 3](#DLM2375767), together with any required assessment, the 10 years preceding the application for the licence; and
 - (b) for any other qualification specified in subclause (1), the 3 years preceding the application for the licence.
 
+(3) However, the Registrar may accept a qualification listed in subclause (1) completed outside a period specified in subclause (2) as a prescribed qualification if satisfied that the applicant can demonstrate sufficient knowledge of real estate agency work.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 12: replaced, on 15 September 2017, by [regulation 4](../2017/221-real-estate-agents-licensing-amendment-regulations-2017.md#DLM7389926) of the Real Estate Agents (Licensing) Amendment Regulations 2017 (LI 2017/221).
 - Regulation 12(1)(a)(iii): amended, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Regulation 12(1)(b)(iiia): inserted, on 1 February 2022, by [regulation 4(1)](../2021/399-real-estate-agents-licensing-amendment-regulations-2021.md#LMS603949) of the Real Estate Agents (Licensing) Amendment Regulations 2021 (SL 2021/399).
 - Regulation 12(1)(b)(iv): amended, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Regulation 12(1)(c)(iii): replaced, on 1 February 2022, by [regulation 4(2)](../2021/399-real-estate-agents-licensing-amendment-regulations-2021.md#LMS603949) of the Real Estate Agents (Licensing) Amendment Regulations 2021 (SL 2021/399).
 - Regulation 12(1)(c)(iv): amended, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Original regulation 12(2): expired, on 1 January 2011, by [regulation 4(3)](#DLM2377628).
+- Regulation 12(3): inserted, on 1 February 2022, by [regulation 4(3)](../2021/399-real-estate-agents-licensing-amendment-regulations-2021.md#LMS603949) of the Real Estate Agents (Licensing) Amendment Regulations 2021 (SL 2021/399).
 
 </details>
 
@@ -1183,25 +1189,29 @@ Membership of the Royal Institution of Chartered Surveyors as a member or fellow
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 1 October 2009.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Real Estate Agents (Licensing) Regulations 2009 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Real Estate Agents (Licensing) Regulations 2009 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Real Estate Agents (Licensing) Amendment Regulations 2021](../2021/399-real-estate-agents-licensing-amendment-regulations-2021.md#LMS603943) (SL 2021/399)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
