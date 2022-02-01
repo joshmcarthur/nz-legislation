@@ -10,7 +10,9 @@ gazetted: "2018-10-11"
 
 # Land Transfer Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/193-land-transfer-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/193-land-transfer-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/193-land-transfer-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/193/en/2018-10-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/193-land-transfer-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/193-land-transfer-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/193-land-transfer-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/193/en/2022-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 February 2022
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 8th day of October 2018
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by Land Information New Zealand.
 
 These regulations are made under [section 227](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731445) of the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002) on the advice and with the consent of the Executive Council.
 
@@ -461,8 +469,8 @@ The prescribed periods for the purposes of certain provisions of the [Land Trans
 
 | **Provision of that Act** | **Period** |
 | --- | --- |
-| [s 11(4)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731119) | 20 working days after the date on which the notice is first published under that provision |
-| [s 17(5)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731127) | 6 months after the date on which the notice is given to the proprietor under that provision |
+| [s 11(4)](../../../act/public/1931/27-land-transfer-hawkes-bay-act-1931.md#DLM209824) | 20 working days after the date on which the notice is first published under that provision |
+| [s 17(5)](../../../act/public/1931/27-land-transfer-hawkes-bay-act-1931.md#DLM209845) | 6 months after the date on which the notice is given to the proprietor under that provision |
 
 <a id="LMS48759"></a>
 
@@ -536,7 +544,7 @@ Interest awarded as part of an amount of compensation is to be calculated in acc
 - (a) the person who requested or initiated the matter; or
 - (b) in any other case, the person to whom the matter relates.
 
-(4) In [Part 1](#LMS64873) of [Schedule 7](#LMS64871), **approved electronic facility** means—
+(4) In [Part 1](#LMS640099) of [Schedule 7](#LMS64871), **approved electronic facility** means—
 
 - (a) an electronic workspace facility; or
 - (b) another electronic facility approved by the Registrar that provides a copy of a record of title or an instrument without the need for any individual (whether the Registrar or someone acting for the Registrar) to be involved in providing it.
@@ -552,6 +560,14 @@ Interest awarded as part of an amount of compensation is to be calculated in acc
 
 - (a) calculated in accordance with [Schedule 2](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016; and
 - (b) for the period from the date on which the fee should have been paid to the date on which it is paid.
+
+(8) The fees specified in [Schedule 7](#LMS64871) include components of both operational processing costs and costs of provision and maintenance of associated facilities, including electronic facilities.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34(8): inserted, on 1 February 2022, by [regulation 4](../2021/275-land-transfer-amendment-regulations-2021.md#LMS547778) of the Land Transfer Amendment Regulations 2021 (LI 2021/275).
+
+</details>
 
 <a id="LMS48769"></a>
 
@@ -973,79 +989,87 @@ If a dispute in relation to an easement arises between parties who have a regist
 
 [r 34](#LMS48766)
 
-<a id="LMS64873"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 7: replaced, on 1 February 2022, by [regulation 5](../2021/275-land-transfer-amendment-regulations-2021.md#LMS547779) of the Land Transfer Amendment Regulations 2021 (LI 2021/275).
+
+</details>
+
+<a id="LMS640099"></a>
 
 ## Part 1 Search fees
 
-| **Matter for which fee is payable** | **Relevant provision of Act** | **Fee if using approved electronic facility ($)** | **Fee in other cases ($)** |
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part 1: replaced, on 1 February 2022, by [regulation 5](../2021/275-land-transfer-amendment-regulations-2021.md#LMS547779) of the Land Transfer Amendment Regulations 2021 (LI 2021/275).
+
+</details>
+
+| **Matter for which fee is payable** | **Relevant provision of Act** | **Fee if using approved electronic facility or other means determined under section 40(3) of Act ($)** | **Fee in other cases ($)** |
 | --- | --- | --- | --- |
-| For providing a copy of—<br>- a grant, certificate of title, or computer register; or<br>- a lease or licence registered or recorded in the register in accordance with the [Land Act 1948](../../../act/public/1948/64-land-act-1948.md#DLM250585); or<br>- a record of title showing only current information (other than the relevant plan or diagram); or<br>- a record of title showing only current information (including the relevant plan or diagram); or<br>- a record of title showing current and historical information (other than the relevant plan or diagram); or<br>- a record of title for the purposes of section 60 of the Act; or<br>- any other instrument (whether as detailed structured text or image, or both) | [s 40(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731158) | 5 | 15 |
-| For providing a copy of structured text of an instrument | [s 40(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731158) | No fee | 15 |
-| For certifying a copy of a record of title or an instrument | [s 40(2)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731158) | Not applicable | 11 |
+| For providing a copy of—<br>- a grant, certificate of title, or computer register; or<br>- a lease or licence registered or recorded in the register in accordance with the [Land Act 1948](../../../act/public/1948/64-land-act-1948.md#DLM250585); or<br>- a record of title showing only current information (other than the relevant plan or diagram); or<br>- a record of title showing only current information (including the relevant plan or diagram); or<br>- a record of title showing current and historical information (other than the relevant plan or diagram); or<br>- a record of title for the purposes of [section 60](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731192) of the Act; or<br>- any other instrument (whether as detailed structured text or image, or both) | [s 40(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731158) | 6 | 25 |
+| For providing a copy of structured text of an instrument | [s 40(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731158) | No fee | 25 |
+| For certifying a copy of a record of title or an instrument | [s 40(2)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731158) | Not applicable | 25 |
 
 <a id="LMS64875"></a>
 
 ## Part 2 Registration and other fees
 
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part 2: replaced, on 1 February 2022, by [regulation 5](../2021/275-land-transfer-amendment-regulations-2021.md#LMS547779) of the Land Transfer Amendment Regulations 2021 (LI 2021/275).
+
+</details>
+
 | **Matter for which fee is payable** | **Relevant provision** | **Fee if done by electronic workspace facility, or if notice is for application or matter done by such facility ($)** | **Fee in other cases ($)** |
 | --- | --- | --- | --- |
-| For receiving an instrument lodged for registration, notation, or deposit | [s 32(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731148), [34(3)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731150), or [212](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731415) of the Act | 72 | 72 |
-| For registering, noting, or depositing a lodged instrument | [s 22](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731135) of the Act | 8 | 104 |
-| For depositing a plan | [s 224](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731441) of the Act | 101 | 101 |
-| For creating a record of title | [s 12](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731121) of the Act | 135 | 135 |
+| For receiving, registering, noting, or depositing an instrument | [s 22](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731135), [32(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731148), [34(3)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731150), or [212](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731415) of the Act | 90 | 180 |
+| For depositing a plan | [s 224](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731441) of the Act | 150 | 150 |
+| For creating a record of title | [s 12](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731121) of the Act | 145 | 145 |
 | For approving a format or memorandum | [r 6](#LMS48721) | 80 | 80 |
-| For giving public notice if required for an application | [s 220](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731428) of the Act | 231 | 231 |
-| For each notice sent to a person if required for an application or other matter, other than to the applicant or person initiating the matter (including for sending a notice of the lodging of a caveat under the Act or a notice of the lodging of a claim under [section 42](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441723) of the Property (Relationships) Act 1976) | [s 221](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731430) of the Act | 5 | 5 |
-| For receiving a corrected or replacement version of an instrument that was rejected or retained for correction (requisitioned) | [s 37](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731153) of the Act | 13 | 88 |
+| For giving public notice if required for an application | [s 220](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731428) of the Act | 450 | 450 |
+| For each notice sent to a person if required for an application or other matter, other than to the applicant or person initiating the matter (including for sending a notice of the lodging of a caveat under the Act or a notice of the lodging of a claim under [section 42](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441723) of the Property (Relationships) Act 1976) | [s 221](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731430) of the Act | 6 | 6 |
+| For alterations to a record of title, including cancellations | [s 21](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731133) of the Act | 161/hour + any reasonable expenses | 161/hour + any reasonable expenses |
 
 <a id="LMS64878"></a>
 
 ## Part 3 Audit fees
 
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part 3: replaced, on 1 February 2022, by [regulation 5](../2021/275-land-transfer-amendment-regulations-2021.md#LMS547779) of the Land Transfer Amendment Regulations 2021 (LI 2021/275).
+
+</details>
+
 | **Matter for which fee is payable** | **Relevant provision of Act** | **Fee ($)** |
 | --- | --- | --- |
-| Examining evidence provided to the Registrar under [section 30(3)(a)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act if—<br>- (a) the evidence satisfies the requirement in [section 30(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act; and<br>- (b) the Registrar does not revoke the person's authority under [section 29(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731145) of the Act or require a statutory declaration under [section 30(3)(b)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act | [s 30](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) | No fee |
-| Examining evidence provided to the Registrar under [section 30(3)(a)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act if—<br>- (a) the evidence does not satisfy the requirement in [section 30(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act; and<br>- (b) the Registrar does not revoke the person's authority under [section 29(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731145) of the Act or require a statutory declaration under [section 30(3)(b)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act | [s 30](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) | 130/hour + any reasonable expenses |
-| Requiring a statutory declaration under [section 30(3)(b)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act | [s 30](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) | 130/hour |
-| Any other action relating to the audit of a certification for the purpose of exercising, or deciding whether to exercise, a power under [section 29](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731145) of the Act | [s 29](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731145) | 130/hour + any reasonable expenses |
+| Examining evidence provided to the Registrar under [section 30(3)(a)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act if—<br>- the evidence satisfies the requirement in [section 30(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act; and<br>- the Registrar does not revoke the person's authority under [section 29(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731145) of the Act or require a statutory declaration under [section 30(3)(b)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act | [s 30](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) | No fee |
+| Examining evidence provided to the Registrar under [section 30(3)(a)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act if—<br>- the evidence does not satisfy the requirement in [section 30(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act; and<br>- the Registrar does not revoke the person's authority under [section 29(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731145) of the Act or require a statutory declaration under [section 30(3)(b)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act | [s 30](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) | 161/hour + any reasonable expenses |
+| Requiring a statutory declaration under [section 30(3)(b)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) of the Act | [s 30](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731146) | 161/hour |
+| Any other action relating to the audit of a certification for the purpose of exercising, or deciding whether to exercise, a power under [section 29](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731145) of the Act | [s 29](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731145) | 161/hour + any reasonable expenses |
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS48806"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations replace the [Land Transfer Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md), which are revoked by the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002) (the **Act**). These regulations come into force on 12 November 2018.
-
-The regulations—
-
-- specify the information that must be contained in, and documents that must accompany, certain electronic or paper instruments that are lodged:
-- specify which electronic or paper instruments may be lodged only if they are certified, what must be certified, and who must certify them:
-- require the certifier of an electronic instrument to retain certain evidence for 10 years after the date on which the instrument is lodged for registration or notation:
-- specify the parties who are treated as having executed a certified electronic instrument:
-- specify the parties who must execute a paper instrument, and how they must execute it:
-- set out how a person may apply for various dealings:
-- set out the conditions and powers that are implied in a mortgage whose priority is postponed:
-- set out the rights and powers that are implied in various classes of registered easement:
-- allow a non-contact order under the [Victims' Orders Against Violent Offenders Act 2014](../../../act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5228047) to be included as evidence in an application for a withholding period (to preserve the safety of a person or their family):
-- specify the information that must be contained in, the documents that must accompany, and the periods that must be specified in certain notices given under the Act:
-- prescribe $10,000 as the maximum amount of a claim that must be made to the Registrar alone (instead of the Attorney-General and the Registrar), who may accept liability for its payment:
-- specify the fees payable for various matters:
-- provide for various other matters.
-
-**Regulatory impact assessment**
-
-Land Information New Zealand produced a regulatory impact assessment on 4 May 2017 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of the regulatory impact assessment can be found at—
-
-- https://www.linz.govt.nz/about-linz/publications/modernising-new-zealand’s-land-transfer-laws
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 11 October 2018.
 
-These regulations are administered by Land Information New Zealand.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Land Transfer Regulations 2018 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Land Transfer Amendment Regulations 2021](../2021/275-land-transfer-amendment-regulations-2021.md#LMS547772) (LI 2021/275)
