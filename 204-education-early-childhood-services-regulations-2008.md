@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Early Childhood Services) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2022-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 February 2022
 
 Anand Satyanand, Governor-General
 
@@ -197,13 +197,13 @@ In these regulations, unless the context otherwise requires,—
 (3) Every application for a licence must be accompanied by evidence satisfactory to the Secretary that—
 
 - (a) the service is likely to comply with the relevant provisions of [Part 2](#DLM1412603); and
-- (b) the individual who is the applicant and every other person described in [regulation 5(b)](#DLM1412558) (ie, every other person who comes within the definition of service provider) is a fit and proper person to be involved in the management of the service.
+- (b) the individual who is the applicant and every other person described in [regulation 5(1)(b)](#DLM1412558) (ie, every other person who comes within the definition of service provider) is a fit and proper person to be involved in the management of the service.
 
 <a id="DLM1412561"></a>
 
 #### 7 Applicant must make statutory declaration
 
-Every application must be accompanied by a declaration made by the applicant setting out, in the manner provided in the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552), in relation to the applicant and every other person described in [regulation 5(b)](#DLM1412558),—
+Every application must be accompanied by a declaration made by the applicant setting out, in the manner provided in the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552), in relation to the applicant and every other person described in [regulation 5(1)(b)](#DLM1412558),—
 
 - (a) any previous conviction for any offence involving harm to children, violence, or fraud:
 - (b) any history of health problems that may affect the service provider’s ability to comply with—
@@ -230,7 +230,7 @@ Every application must be accompanied by a declaration made by the applicant set
 
 #### 8 Fit and proper persons
 
-For the purpose of determining whether the individual who is the applicant and every other person described in [regulation 5(b)](#DLM1412558) is a fit and proper person to be involved in the management of the service provider, the Secretary may have regard, in relation to all those persons, to all or any of the following matters:
+For the purpose of determining whether the individual who is the applicant and every other person described in [regulation 5(1)(b)](#DLM1412558) is a fit and proper person to be involved in the management of the service provider, the Secretary may have regard, in relation to all those persons, to all or any of the following matters:
 
 - (a) any previous conviction for any offence involving harm to children, violence, or fraud:
 - (b) any history of health problems that may affect the service provider’s ability to comply with—
@@ -313,8 +313,8 @@ Every application for a licence to operate a home-based education and care servi
 (1) Subject to [regulations 12](#DLM1412568) and [15](#DLM1412573), the Secretary must grant a probationary licence for any early childhood service that is not a licensed early childhood service if, and only if, satisfied on reasonable grounds that—
 
 - (a) the service complies with the qualifications, ratios, and service-size standard set out in [regulation 44](#DLM1412611) and the premises and facilities standard set out in [regulation 45](#DLM1412618), and if the service is a centre, that the premises and facilities to be used are suitable for use as a centre; and
-- (b) having regard to the information provided by the applicant, the service is likely to comply with the curriculum standard set out in [regulation 43](#DLM1412610), the health and safety practices standard set out in [regulation 46](#DLM1412619), and the governance, management, and administration standard set out in [regulation 47](#DLM1412620); and
-- (c) the applicant and every other person described in [regulation 5(b)](#DLM1412558) is a fit and proper person to be involved in the management of the service provider; and
+- (b) having regard to the information provided by the applicant and any other information the Secretary considers relevant, the service is likely to comply with the curriculum standard set out in [regulation 43](#DLM1412610), the health and safety practices standard set out in [regulation 46](#DLM1412619), and the governance, management, and administration standard set out in [regulation 47](#DLM1412620); and
+- (c) the applicant and every other person described in [regulation 5(1)(b)](#DLM1412558) is a fit and proper person to be involved in the management of the service provider; and
 - (d) if [regulation 9](#DLM1412564) or [10](#DLM1412565) applies, the application complies with it.
 
 (2) If satisfied that the information contained in the application is complete, the Secretary must take all reasonably practicable steps to ensure that the decision to grant or refuse to grant a probationary licence in respect of the early childhood service is made within 30 working days.
@@ -326,6 +326,7 @@ Every application for a licence to operate a home-based education and care servi
 <details><summary>Amendment history</summary>
 
 - Regulation 11(1)(a): amended, on 1 February 2009, by [regulation 6(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808309) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Regulation 11(1)(b): amended, on 1 February 2022, by [regulation 7](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510067) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 - Regulation 11(1)(b): amended, on 1 February 2009, by [regulation 6(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808309) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 
 </details>
@@ -351,7 +352,7 @@ Subject to [regulation 14](#DLM1412571), the Secretary must grant a full licence
 - (b) the premises and facilities provided by the service provider—
   - (i) comply with the premises and facilities standard set out in [regulation 45](#DLM1412618); and
   - (ii) are suitable for use; and
-- (c) the applicant and every other person described in [regulation 5(b)](#DLM1412558) is a fit and proper person to be involved in the management of the service.
+- (c) the applicant and every other person described in [regulation 5(1)(b)](#DLM1412558) is a fit and proper person to be involved in the management of the service.
 
 <details><summary>Amendment history</summary>
 
@@ -842,7 +843,16 @@ Every licence must be—
 - (d) the service—
   - (i) has permanently ceased to operate; or
   - (ii) has ceased to be an early childhood service; or
-  - (iii) if applicable, has ceased to operate in the premises specified in the licence and has not been issued with a temporary relocation licence.
+  - (iii) if applicable, has ceased to operate in the premises specified in the licence and has not been issued with a temporary relocation licence; or
+- (e) the service provider for a licensed early childhood service—
+  - (i) has previously had a probationary or full licence reclassified as a provisional licence (unless the licence was reclassified on a ground listed in [regulation 15(1)(c) or (ca)](#DLM1412573) and the Secretary was not in that case satisfied that non-compliance with these regulations had occurred); and
+  - (ii) is currently not compliant with 1 or more of the following:
+    - (A) the curriculum standard: general set out in [regulation 43](#DLM1412610):
+    - (B) the qualifications, ratios, and service-size standard: general set out in [regulation 44](#DLM1412611):
+    - (C) the premises and facilities standard: general set out in [regulation 45](#DLM1412618):
+    - (D) the health and safety practices standard: general set out in [regulation 46](#DLM1412619):
+    - (E) the governance, management, and administration standard: general set out in [regulation 47](#DLM1412620); and
+  - (iii) is not likely to comply with those standards in the future.
 
 (2) The Secretary may not cancel a licence under subclause (1) unless—
 
@@ -857,6 +867,7 @@ Every licence must be—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 32(1)(e): inserted, on 1 February 2022, by [regulation 12](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510072) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 - Regulation 32(4): revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -869,16 +880,18 @@ Every licence must be—
 
 - (a) the service provider wants to make any alterations to the service that would affect the conditions of the licence; or
 - (b) the service provider wants to make any changes to the operation of the service that would make any matter specified in the licence incorrect; or
-- (c) there is a change in the identity of the service provider operating the licensed early childhood service.
+- (c) the service provider wants to make any change in the identity of the service provider operating the licensed early childhood service.
 
-(2) If subclause (1) applies, the Secretary must review the licence and, as seems appropriate, confirm it, suspend or cancel it, or amend any of the particulars specified in it.
+(2) If subclause (1) applies, the Secretary must review the licence and, as seems appropriate, confirm it, suspend or cancel it, amend any of the particulars specified in it, or decline to amend the licence.
 
 (3) The service provider who operates a licensed early childhood service must apply to the Secretary for an amendment to the licence if—
 
 - (a) the person named in the licence as the contact person ceases to represent the service provider in relation to the service; or
 - (b) the licensed service provider wants any new person to become the contact person.
 
-(4) If subclause (1)(c) applies, and the Secretary is satisfied that any proposed person is a fit and proper person (within the meaning of [regulation 8](#DLM1412562)) to hold a licence, the Secretary must review the licence and, as seems appropriate, confirm the licence, suspend or cancel it under these regulations, or amend any of the particulars specified in it.
+(4) If subclause (1)(c) applies, and the Secretary is satisfied that any proposed person is a fit and proper person (within the meaning of [regulation 8](#DLM1412562)) to hold a licence, the Secretary must review the licence and, as seems appropriate, confirm the licence, suspend or cancel it under these regulations, amend any of the particulars specified in it, or decline to amend the licence.
+
+(4A) In reviewing a licence under subclause (4), the Secretary may consider, to the extent relevant, any matter referred to in [regulations 11(1)](#DLM1412567) and [13](#DLM1412570).
 
 (5) A licence may not—
 
@@ -889,6 +902,10 @@ Every licence must be—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 33(1)(c): replaced, on 1 February 2022, by [regulation 13(1)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510073) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 33(2): amended, on 1 February 2022, by [regulation 13(2)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510073) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 33(4): amended, on 1 February 2022, by [regulation 13(3)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510073) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Regulation 33(4A): inserted, on 1 February 2022, by [regulation 13(4)](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510073) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
 - Regulation 33(5)(b): revoked, on 1 February 2009, by [regulation 15](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808318) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 - Regulation 33(5)(c): revoked, on 1 February 2009, by [regulation 15](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808318) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 
