@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Films, Videos, and Publications Classification Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2022-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 February 2022
 
 **Assent:** 26 August 1993
 
@@ -147,7 +147,7 @@ and **public exhibition** has a corresponding meaning
 
 **Information Unit** means the Information Unit established under [section 88](#DLM313869)
 
-**Inspector** means an Inspector of Publications holding office under subsection (1) or subsection (2) of [section 103](#DLM313889); and includes a constable
+**Inspector** means an Inspector of Publications holding office under [section 103(1) or (2)](#DLM313889), and includes a constable except for the purposes of [Part 7A](#LMS637526) (*see* section 103(3))
 
 **interim restriction order**,—
 
@@ -165,6 +165,8 @@ and **public exhibition** has a corresponding meaning
 **newspaper** means any periodical publication published (whether in New Zealand or elsewhere) at intervals not exceeding 40 days, or any copy of, or part of any copy of, any such publication; and includes every publication that at any time accompanies and is distributed along with any newspaper
 
 **objectionable** has the meaning given to it in [section 3](#DLM313407)
+
+**online content host** has the meaning given in [section 119A](#LMS637513) as qualified by [section 119B](#LMS637515)
 
 **package** includes anything in which goods may be cased, covered, enclosed, contained, or packed
 
@@ -192,7 +194,8 @@ whether self-contained or not
 - (a) any film, book, sound recording, picture, newspaper, photograph, photographic negative, photographic plate, or photographic slide:
 - (b) any print or writing:
 - (c) a paper or other thing that has printed or impressed upon it, or otherwise shown upon it, 1 or more (or a combination of 1 or more) images, representations, signs, statements, or words:
-- (d) a thing (including, but not limited to, a disc, or an electronic or computer file) on which is recorded or stored information that, by the use of a computer or other electronic device, is capable of being reproduced or shown as 1 or more (or a combination of 1 or more) images, representations, signs, statements, or words
+- (d) a thing (including, but not limited to, a disc, or an electronic or computer file) on which is recorded or stored information that, by the use of a computer or other electronic device, is capable of being reproduced or shown as 1 or more (or a combination of 1 or more) images, representations, signs, statements, sounds, or words
+- (e) a copy of images or sounds that have been livestreamed, but not the livestreaming itself of those images or sounds (**livestream** has the meaning given in [section 119A](#LMS637513))
 
 **rating** means the description of the audience for which a film is suitable (as determined in accordance with regulations made under this Act) assigned to a film under this Act
 
@@ -251,12 +254,15 @@ and **public supply** has a corresponding meaning
 - Section 2 **commercial video on-demand content**: inserted, on 10 August 2020, by [section 4(1)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294269) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 2 **film**: replaced, on 1 August 2021, by [section 4(2)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294269) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 2 **film poster**: replaced, on 1 August 2021, by [section 4(3)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294269) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
-- Section 2 **Inspector**: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 2 **Inspector**: replaced, on 1 February 2022, by [section 4(1)](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294564) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 2 **label**: amended, on 21 May 2005, by [section 3(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333258) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2 **newspaper**: substituted, on 27 April 1995, by [section 3](../1995/13-newspapers-and-printers-act-repeal-act-1995.md#DLM359360) of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
+- Section 2 **online content host**: inserted, on 1 February 2022, by [section 4(4)](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294564) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 2 **printed matter**: substituted, on 27 April 1995, by [section 4(1)](../1995/13-newspapers-and-printers-act-repeal-act-1995.md#DLM359363) of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
 - Section 2 **publication** paragraph (c): substituted, on 22 February 2005, by [section 3(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333258) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2 **publication** paragraph (d): added, on 22 February 2005, by [section 3(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333258) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 2 **publication** paragraph (d): amended, on 1 February 2022, by [section 4(2)](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294564) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+- Section 2 **publication** paragraph (e): inserted, on 1 February 2022, by [section 4(3)](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294564) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 2 **register**: amended, on 1 October 2012, by [section 4](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444207) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 2 **search warrant**: amended, on 22 February 2005, by [section 23(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333288) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2 **specified CVoD provider**: inserted, on 10 August 2020, by [section 4(1)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294269) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
@@ -400,6 +406,18 @@ In determining whether to classify a publication as a restricted publication in 
 
 - Section 4 heading: amended, on 22 February 2005, by [section 7(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333268) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 4(1): amended, on 22 February 2005, by [section 7(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333268) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+</details>
+
+<a id="LMS637415"></a>
+
+#### 4AA Application of Harmful Digital Communications Act 2015
+
+[Sections 23 to 25](../2015/63-harmful-digital-communications-act-2015.md#DLM6512504) of the Harmful Digital Communications Act 2015, which relate to the liability of an online content host for content posted by a user, do not apply to processes or proceedings under [Part 7A](#LMS637526) relating to online publications hosted by them.
+
+<details><summary>Amendment history</summary>
+
+- Section 4AA: inserted, on 1 February 2022, by [section 5](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS315498) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 
 </details>
 
@@ -639,7 +657,16 @@ the labelling body may, subject to subsection (3), submit that film to the Class
 - (a) the chief executive of the New Zealand Customs Service:
 - (ab) the Commissioner of Police:
 - (b) the Secretary:
+- (ba) subject to subsections (1A) and (1B), an online content host who or that has been issued with a take-down notice relating to an online publication:
 - (c) subject to subsection (2), any other person.
+
+(1A) A submission by an online content host under subsection (1)(ba) must be submitted within 20 working days after they receive the take-down notice.
+
+(1B) The Chief Censor may determine that an online publication submitted to the Classification Office under subsection (1)(ba) will not be examined or classified by the office if—
+
+- (a) the online publication has already been submitted to the Classification Office under this section; or
+- (b) the online publication has already been the subject of a classification decision; or
+- (c) the Chief Censor considers that the submitting of the online publication to the Classification Office is frivolous or vexatious.
 
 (2) A publication may be submitted to the Classification Office under subsection (1)(c) only with the leave of the Chief Censor given under [section 15](#DLM313441).
 
@@ -651,6 +678,9 @@ the labelling body may, subject to subsection (3), submit that film to the Class
 
 - Section 13(1)(a): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 13(1)(ab): inserted, on 22 February 2005, by [section 9](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333270) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 13(1)(ba): inserted, on 1 February 2022, by [section 6(1)](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS487717) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+- Section 13(1A): inserted, on 1 February 2022, by [section 6(2)](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS487717) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+- Section 13(1B): inserted, on 1 February 2022, by [section 6(2)](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS487717) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 13(3): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 
 </details>
@@ -659,7 +689,7 @@ the labelling body may, subject to subsection (3), submit that film to the Class
 
 #### 14 How to submit publications (officials)
 
-(1) A publication shall be submitted to the Classification Office under subsection (1)(a) or (b) of [section 13](#DLM313436) by lodging a notice of submission in the prescribed manner with the Classification Office.
+(1) A publication shall be submitted to the Classification Office under subsection (1)(a), (ab), or (b) of [section 13](#DLM313436) by lodging a notice of submission in the prescribed manner with the Classification Office.
 
 (2) Every notice of submission shall be in the form provided for that purpose by the Chief Censor.
 
@@ -669,6 +699,26 @@ the labelling body may, subject to subsection (3), submit that film to the Class
 - (b) a copy of the publication to which the notice relates.
 
 1963 No 22 s 14(4); 1987 No 85 s 19(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1): amended, on 1 February 2022, by [section 7](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS522631) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
+</details>
+
+<a id="LMS637439"></a>
+
+#### 14A How to submit publications (online content hosts)
+
+(1) An online content host who or that wishes to submit a publication to the Classification Office under [section 13(1)(ba)](#DLM313436) must lodge a notice of submission in the prescribed manner with the Classification Office.
+
+(2) A notice of submission must be in the form provided for that purpose by the Chief Censor and must be accompanied by the prescribed fee (if any).
+
+<details><summary>Amendment history</summary>
+
+- Section 14A: inserted, on 1 February 2022, by [section 8](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS522627) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
+</details>
 
 <a id="DLM313441"></a>
 
@@ -791,6 +841,120 @@ If any publication submitted under [section 12](#DLM313434) or [section 13](#DLM
 #### 22 No right to be heard
 
 It shall not be necessary for the Classification Office to hold any hearing, nor, subject to [section 20](#DLM313448), shall any person have the right to appear before, or to be heard by, or to make submissions to, the Classification Office in relation to any matter that is before that Office.
+
+### Interim classification assessments
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 February 2022, by [section 9](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294570) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
+</details>
+
+<a id="LMS637449"></a>
+
+#### 22A Interim classification assessments by Classification Office
+
+(1) This section applies to a publication submitted to the Classification Office for classification under [section 13](#DLM313436).
+
+(2) The Classification Office may make an interim classification assessment that the publication is likely to be objectionable.
+
+(3) The Classification Office may do so only if the Chief Censor believes that there is an urgent need to notify the public that the content of the publication is likely to be objectionable.
+
+(4) The following sections apply to the making of an interim assessment:
+
+- (a) [sections 14](#DLM313440), [14A](#LMS637439), [15](#DLM313441), [17 to 19](#DLM313443), [21](#DLM313450), and [22](#DLM313451); and
+- (b) [section 20](#DLM313448), as modified by subsection (5).
+
+(5) The Chief Censor may determine that submissions by the persons listed in [section 20(1)](#DLM313448) must be made in a manner and within a time that the Chief Censor specifies after taking into account what is reasonable in the circumstances, including the need for urgency in dealing with the matter.
+
+(6) The Classification Office may make an interim assessment on the basis of the information that is readily available to it if the Chief Censor considers it is reasonable in the circumstances, including the need for urgency in dealing with the matter.
+
+(7) The making of an interim assessment is not a relevant consideration for the purpose of, and does not affect, the later examination and classification of the same publication under [section 23](#DLM313453).
+
+<details><summary>Amendment history</summary>
+
+- Section 22A: inserted, on 1 February 2022, by [section 9](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294570) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
+</details>
+
+<a id="LMS637451"></a>
+
+#### 22B Notice, registration, and effect of interim classification assessments
+
+(1) The Classification Office must give written notice to the submitter that an interim classification assessment has been made.
+
+(2) The notice must contain the following:
+
+- (a) a description of the publication that was the subject of the interim assessment; and
+- (b) a summary of the reasons for the interim assessment.
+
+(3) An interim assessment must be registered under [section 39](#DLM313482), and that section applies as if the interim assessment were a classification decision, except that the following information must be entered in the register (instead of the information in [section 39(3)(a) to (c)](#DLM313482)):
+
+- (a) a statement that an interim assessment has been made of the publication and the date on which the assessment was made; and
+- (b) the date on which notice of the interim assessment was given under subsection (1) (if applicable); and
+- (c) the date of entry of the interim assessment in the register.
+
+(4) An interim assessment has effect for an interim period.
+
+(5) An **interim period** begins on the date an interim assessment is made and ends on the sooner of—
+
+- (a) 20 working days after the date of the interim assessment:
+- (b) the date on which a classification decision is made for the relevant publication.
+
+(6) This Act applies to a publication during an interim period as if it had been classified as being objectionable under [section 23](#DLM313453).
+
+(7) A person, on request and on payment of the applicable fee (if any) as determined by the Classification Office, is entitled to a copy of a notice given under this section.
+
+1993 No 94 [ss 38](#DLM313479), [39](#DLM313482)
+
+<details><summary>Amendment history</summary>
+
+- Section 22B: inserted, on 1 February 2022, by [section 9](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294570) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
+</details>
+
+<a id="LMS637454"></a>
+
+#### 22C No action to lie against officials
+
+The following people are immune from civil and criminal liability for actions done in good faith when carrying out or intending to carry out their official duties relating to interim classification assessments:
+
+- (a) the Chief Censor:
+- (b) the Deputy Chief Censor:
+- (c) a classification officer:
+- (d) a member of the staff of the Classification Office:
+- (e) a member of the staff of the Department of Internal Affairs:
+- (f) an Inspector.
+
+1993 No 94 [ss 119](#DLM314120), [137](#DLM314182)
+
+<details><summary>Amendment history</summary>
+
+- Section 22C: inserted, on 1 February 2022, by [section 9](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294570) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
+</details>
+
+<a id="LMS637461"></a>
+
+#### 22D No action to lie against service providers and online content hosts
+
+(1) A service provider or an online content host is immune from civil and criminal liability if they remove, or prevent access by the public in New Zealand to, an online publication that is the subject of an interim classification assessment.
+
+(2) In this section,—
+
+**online content host** has the meaning given in [section 119A](#LMS637513) as qualified by [section 119B](#LMS637515)
+
+**online publication** has the meaning given in [section 119A](#LMS637513)
+
+**service provider** has the meaning given in [section 122A](#DLM314129).
+
+1993 No 94 [ss 119](#DLM314120), [137](#DLM314182)
+
+<details><summary>Amendment history</summary>
+
+- Section 22D: inserted, on 1 February 2022, by [section 9](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294570) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
+</details>
 
 ### Examination and classification of publications
 
@@ -1161,6 +1325,7 @@ the Classification Office may include, as part of the terms of that order, such 
 (2) Every notice under subsection (1) shall specify—
 
 - (a) the reasons for the decision; and
+- (ab) the reasons an interim classification assessment was made under [section 22A](#LMS637449) (if applicable), including the reasons for the Chief Censor’s belief described in section 22A(3); and
 - (b) the classification given to the publication; and
 - (c) where, pursuant to [section 27](#DLM313459), the Classification Office has imposed conditions on the public display of the publication, or any advertising poster or film poster relating to the publication, or both, those conditions; and
 - (d) in the case of a film, the terms of any direction given to the labelling body or a specified CVoD provider under [section 36](#DLM313473) to issue a label in respect of that film:
@@ -1172,6 +1337,7 @@ the Classification Office may include, as part of the terms of that order, such 
 
 <details><summary>Amendment history</summary>
 
+- Section 38(2)(ab): inserted, on 1 February 2022, by [section 10](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294571) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 38(2)(d): substituted, on 21 May 2005, by [section 14](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333278) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 38(2)(d): amended, on 1 August 2021, by [section 16](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS343389) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 38(2)(e): added, on 21 May 2005, by [section 14](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333278) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
@@ -2621,13 +2787,14 @@ The Secretary shall arrange for there to be furnished to the Board such secretar
 
 (2) Notwithstanding subsection (1), the Secretary may from time to time appoint any suitable person to be an Inspector of Publications for the purposes of this Act.
 
-(3) Every constable shall be deemed to be an Inspector for the purposes of this Act.
+(3) Every constable shall be deemed to be an Inspector for the purposes of this Act except for the purposes of [Part 7A](#LMS637526).
 
 1983 No 130 s 67; 1987 No 85 s 66; 1990 No 58 s 10
 
 <details><summary>Amendment history</summary>
 
 - Section 103(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 103(3): amended, on 1 February 2022, by [section 11](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS314167) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 103(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -3026,6 +3193,254 @@ No action shall lie against any person for any act done in good faith in pursuan
 
 1963 No 22 s 25(6); 1987 No 85 s 57(7)
 
+<a id="LMS637526"></a>
+
+## Part 7A Take-down notices for objectionable online publications
+
+<details><summary>Amendment history</summary>
+
+- Part 7A: inserted, on 1 February 2022, by [section 12](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294596) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
+</details>
+
+<a id="LMS637513"></a>
+
+#### 119A Definitions for Part 7A
+
+(1) In this Part, [section 149(1)(ab)](#DLM314419), and any regulations made under section 149(1)(ab),—
+
+**livestream** means to transmit over the Internet or any other electronic medium images or sounds as they happen
+
+**online content host**, in relation to an online publication, means the person who or that has control over the part of the electronic retrieval system, such as an Internet site or an online application or similar, on which the publication is accessible
+
+**online publication** means—
+
+- (a) a publication under paragraph (d) of the definition of publication in [section 2](#DLM313301) that is accessible on an Internet site or an online application or similar; or
+- (b) a publication under paragraph (e) of the definition of publication in [section 2](#DLM313301) (a copy of content that was livestreamed) that is accessible on an Internet site or an online application or similar; or
+- (c) livestreamed content.
+
+(2) The definition of online publication in subsection (1) does not limit the definition of publication in [section 2](#DLM313301) for other purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 119A: inserted, on 1 February 2022, by [section 12](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294596) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
+</details>
+
+<a id="LMS637515"></a>
+
+#### 119B Application of Part and regulations
+
+This Part and any regulations made under [section 149(1)(ab)](#DLM314419) apply to—
+
+- (a) individuals in New Zealand (the **public**); and
+- (b) online content hosts that provide services to the public regardless of whether an online content host is resident or incorporated in New Zealand or outside New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 119B: inserted, on 1 February 2022, by [section 12](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294596) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
+</details>
+
+<a id="LMS637516"></a>
+
+#### 119C Issue of take-down notices
+
+(1) An Inspector may issue a take-down notice relating to a particular online publication to an online content host if—
+
+- (a) an interim classification assessment has been made under [section 22A](#LMS637449) that the online publication is likely to be objectionable; or
+- (b) the online publication has been classified as objectionable under [section 23](#DLM313453); or
+- (c) the Inspector believes, on reasonable grounds, that the online publication is objectionable.
+
+(2) Before issuing a take-down notice, an Inspector may, but is not required to, request that the online content host remove, or prevent access by the public to, the online publication.
+
+(3) A take-down notice issued under subsection (1)(a) has effect for the interim period referred to in [section 22B(5)](#LMS637451) for the relevant interim assessment unless subsection (4) applies.
+
+(4) A take-down notice issued under subsection (1)(a) has permanent effect if a classification decision is made that the online publication is objectionable on and from the date of that decision.
+
+(5) A take-down notice issued under subsection (1)(b) or (c) has permanent effect on and from the date it is issued.
+
+(6) In each case the Inspector must notify the Chief Censor that a take-down notice has been issued.
+
+(7) *See* [section 119J](#LMS637524) for review of a take-down notice.
+
+1993 No 94 [s 108(1)](#DLM313895)
+
+<details><summary>Amendment history</summary>
+
+- Section 119C: inserted, on 1 February 2022, by [section 12](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294596) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
+</details>
+
+<a id="LMS637518"></a>
+
+#### 119D Contents of take-down notices
+
+(1) A take-down notice must—
+
+- (a) contain a description of the relevant online publication; and
+- (b) identify the URL or other unique identifier of the online publication; and
+- (c) require the online content host to remove, or prevent access by the public to, the online publication as soon as is reasonably practicable after receipt of the notice and no later than the time and date specified in the notice (the **required period**); and
+- (d) inform the online content host of the right of review under [section 119J](#LMS637524); and
+- (e) contain other information required by regulations made under [section 149(1)(ab)](#DLM314419) (if any).
+
+(2) When deciding on the length of the required period in a particular case, an Inspector must consider what period is likely to be reasonably practicable for the online content host to comply with the notice.
+
+(3) A take-down notice may also require an online content host to preserve a copy of the relevant online publication for the purpose of an investigation or proceedings.
+
+(4) A take-down notice may contain other information that an Inspector considers is useful or appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 119D: inserted, on 1 February 2022, by [section 12](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294596) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
+</details>
+
+<a id="LMS637519"></a>
+
+#### 119E Online content host must comply with take-down notice
+
+(1) An online content host who or that receives a take-down notice must remove, or prevent access by the public to, all copies of the online publication that is the subject of the notice to or over which it has access or control as soon as is reasonably practicable after receipt of the notice but no later than the end of the required period.
+
+(2) If a take-down notice requires an online content host to preserve a copy of the relevant online publication for the purposes of an investigation or proceedings, they must preserve a copy, hold it securely, and provide it to an Inspector on request.
+
+(3) An online content host may also preserve a copy of the online publication if they intend to lodge or have lodged—
+
+- (a) a submission under [section 13(1)(ba)](#DLM313436) for a classification decision for the relevant online publication:
+- (b) an application for a review under [Part 4](#DLM313494) against the classification decision for the relevant online publication:
+- (c) a notice of appeal related to that application for review.
+
+(4) If subsection (3) applies, the online content host may preserve a copy of the online publication for as long as it is needed to complete the relevant process but must hold it securely.
+
+(5) A take-down notice continues to have effect, even if the publication that is the subject of the notice is received by the Classification Office under [section 13](#DLM313436) for a classification decision,—
+
+- (a) until the classification decision is made; and
+- (b) until, if the publication is classified as objectionable, the completion of any review and related appeal.
+
+(6) If an online publication is confirmed as objectionable after the processes listed in subsection (5) have been completed or are no longer available, the relevant take-down notice then has permanent effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 119E: inserted, on 1 February 2022, by [section 12](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294596) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
+</details>
+
+<a id="LMS637520"></a>
+
+#### 119F No action to lie against officials
+
+The following people are immune from civil and criminal liability for actions done in good faith when carrying out or intending to carry out their official duties relating to take-down notices:
+
+- (a) the Chief Censor:
+- (b) the Deputy Chief Censor:
+- (c) a classification officer:
+- (d) a member of the staff of the Classification Office:
+- (e) a member of the staff of the Department of Internal Affairs:
+- (f) an Inspector.
+
+1993 No 94 [ss 119](#DLM314120), [137](#DLM314182)
+
+<details><summary>Amendment history</summary>
+
+- Section 119F: inserted, on 1 February 2022, by [section 12](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294596) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
+</details>
+
+<a id="LMS637521"></a>
+
+#### 119G No action to lie against online content host
+
+An online content host is immune from criminal or civil liability—
+
+- (a) if they remove or prevent access by the public to an online publication that is the subject of a take-down notice:
+- (b) if they preserve a copy of an online publication for any of the reasons listed in [section 119E(3)](#LMS637519) and hold it securely.
+
+<details><summary>Amendment history</summary>
+
+- Section 119G: inserted, on 1 February 2022, by [section 12](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294596) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
+</details>
+
+<a id="LMS637522"></a>
+
+#### 119H Enforcement of take-down notices
+
+(1) An Inspector may take enforcement proceedings in the District Court if an online content host fails or refuses to comply with a take-down notice within the required period.
+
+(2) In proceedings under this section, the court—
+
+- (a) must not examine or make a determination about the issuing or merits of a take-down notice:
+- (b) may determine whether the online content host had a reasonable justification for failing or refusing to comply with the notice within the required period or for any further delay after that period:
+- (c) may permit the Inspector, by order of the court, to obtain discovery and administer interrogatories:
+- (d) may order a remedy or costs under [section 119I](#LMS637523).
+
+<details><summary>Amendment history</summary>
+
+- Section 119H: inserted, on 1 February 2022, by [section 12](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294596) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
+</details>
+
+<a id="LMS637523"></a>
+
+#### 119I Remedies and costs
+
+(1) In proceedings under [section 119H](#LMS637522), the court may—
+
+- (a) order that the online content host comply with the take-down notice by a date specified in the order:
+- (b) order the online content host to pay a pecuniary penalty to the Crown:
+- (c) award costs as the court thinks fit:
+- (d) order interest to be paid in accordance with the court’s rules.
+
+(2) A pecuniary penalty is payable in an amount that the court determines is appropriate, taking into account all relevant matters, and, in particular,—
+
+- (a) the nature and extent of the failure or refusal to comply with the notice; and
+- (b) the circumstances in which the failure or refusal to comply occurred (including whether this was intentional, inadvertent, or caused by negligence).
+
+(3) The standard of proof for the matters in subsection (2) is the balance of probabilities.
+
+(4) The amount of a pecuniary penalty must not exceed $200,000.
+
+(5) Only 1 pecuniary penalty is payable in relation to the same take-down notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 119I: inserted, on 1 February 2022, by [section 12](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294596) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
+</details>
+
+<a id="LMS637524"></a>
+
+#### 119J Review of take-down notices
+
+(1) A take-down notice may be reviewed under this Act only as part of a review under [Part 4](#DLM313494) of the classification decision relating to the relevant online publication.
+
+(2) *See* [section 13(1)(ba)](#DLM313436), which allows an online content host to submit an online publication to the Classification Office for a classification decision.
+
+(3) *See also* [section 119E(5)](#LMS637519) for the effect of a take-down notice pending a classification decision being made and the completion of a review and any related appeal.
+
+<details><summary>Amendment history</summary>
+
+- Section 119J: inserted, on 1 February 2022, by [section 12](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294596) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
+</details>
+
+<a id="LMS637525"></a>
+
+#### 119K Reporting
+
+(1) The Secretary must—
+
+- (a) make publicly available a list of all take-down notices issued that have been complied with; and
+- (b) publish the number of take-down notices issued and the number that were complied with each year in the annual report of the Department of Internal Affairs relating to that year.
+
+(2) The Secretary must, in the list referred to in subsection (1)(a), in each case, include the reasons for issuing the take-down notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 119K: inserted, on 1 February 2022, by [section 12](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294596) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
+</details>
+
 <a id="DLM314121"></a>
 
 ## Part 8 Offences
@@ -3402,7 +3817,7 @@ Nothing in [section 123](#DLM314143) or [section 124](#DLM314148) applies to the
 
 (2A) A person can have an electronic publication in that person's possession for the purposes of subsection (1) even though that person's actual or potential physical custody or control of the publication is not, or does not include, that person intentionally or knowingly using a computer or other electronic device to save the publication (or a copy of it).
 
-(2B) **Electronic publication**, in subsection (2A), means a thing that is a publication under paragraph (d) of the definition of publication in [section 2](#DLM313301).
+(2B) **Electronic publication**, in subsection (2A), means a thing that is a publication under paragraph (d) or (e) of the definition of publication in [section 2](#DLM313301).
 
 (2C) Subsection (2A) is for the avoidance of doubt, and does not limit subsection (1).
 
@@ -3447,6 +3862,7 @@ Nothing in [section 123](#DLM314143) or [section 124](#DLM314148) applies to the
 - Section 131(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 131(2A): inserted, on 7 May 2015, by [section 5(3)](../2015/42-films-videos-and-publications-classification-objectionable-publications.md#DLM5219220) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
 - Section 131(2B): inserted, on 7 May 2015, by [section 5(3)](../2015/42-films-videos-and-publications-classification-objectionable-publications.md#DLM5219220) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
+- Section 131(2B): amended, on 1 February 2022, by [section 13](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS399404) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 131(2C): inserted, on 7 May 2015, by [section 5(3)](../2015/42-films-videos-and-publications-classification-objectionable-publications.md#DLM5219220) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
 - Section 131(4)(h): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 131(4)(j): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
@@ -3546,6 +3962,53 @@ A person may be convicted of exhibiting an objectionable publication if what is 
 <details><summary>Amendment history</summary>
 
 - Section 132B: inserted, on 7 May 2015, by [section 7](../2015/42-films-videos-and-publications-classification-objectionable-publications.md#DLM5219223) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
+
+</details>
+
+### Offence to livestream objectionable content or share objectionable livestreamed content
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 February 2022, by [section 14](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294598) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
+
+</details>
+
+<a id="LMS637684"></a>
+
+#### 132C Offence to livestream objectionable content or share objectionable livestreamed content
+
+(1) A person commits an offence if—
+
+- (a) they livestream content knowing or having reasonable cause to believe that it is objectionable; or
+- (b) they share content, or information about how to access content, as it is being livestreamed—
+  - (i) knowing or having reasonable cause to believe that the content is objectionable; and
+  - (ii) with the intent of promoting or encouraging criminal acts or acts of terrorism.
+
+(2) A person who commits an offence under subsection (1) is liable on conviction,—
+
+- (a) in the case of an individual, to imprisonment for a term not exceeding 14 years:
+- (b) in the case of a body corporate, to a fine not exceeding $200,000.
+
+(3) A person does not commit an offence under this section by reason only that they are—
+
+- (a) the service provider who or that provided access to the Internet or other electronic medium on which the content was livestreamed to the person who livestreamed the content; or
+- (b) the online content host who or that has control over the part of the electronic retrieval system, such as an Internet site or an online application or similar, on which the content was livestreamed.
+
+(4) In this section,—
+
+**livestream** has the meaning given in [section 119A](#LMS637513)
+
+**objectionable** has the meaning given in [section 3](#DLM313407) (as if the livestreamed content were a publication)
+
+**online content host** has the meaning given in [section 119A](#LMS637513) as qualified by [section 119B](#LMS637515)
+
+**service provider** has the meaning given in [section 122A](#DLM314129).
+
+1993 No 94 [s 124](#DLM314148)
+
+<details><summary>Amendment history</summary>
+
+- Section 132C: inserted, on 1 February 2022, by [section 14](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294598) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 
 </details>
 
@@ -3943,6 +4406,7 @@ Any fee charged under [section 15(6)](#DLM313441) or [section 38(3)](#DLM313479)
 (1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing the forms of applications, warrants, and other documents required under this Act:
+- (ab) prescribing information to be included in a take-down notice under [section 119D](#LMS637518):
 - (b) prescribing the matters in respect of which fees are payable under this Act; prescribing the amounts of the fees or the method by which they are to be assessed; and prescribing the persons to whom the fees are to be paid:
 - (c) exempting or providing for the exemption of any person or class of persons from liability to pay any fees payable under this Act:
 - (d) authorising the waiver, refund, or remission, in such circumstances as in accordance with the regulations the Secretary or the Chief Censor or the Board thinks fit, of the whole or any part of any fees payable under this Act:
@@ -4013,6 +4477,7 @@ Any fee charged under [section 15(6)](#DLM313441) or [section 38(3)](#DLM313479)
 
 <details><summary>Amendment history</summary>
 
+- Section 149(1)(ab): inserted, on 1 February 2022, by [section 15](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294599) of the Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021 (2021 No 43).
 - Section 149(1)(f)(iii): inserted, on 10 August 2020, by [section 22(1)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS343634) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 149(1)(ha): inserted, on 22 February 2005, by [section 35](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333734) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 149(1)(i)(i): amended, on 1 October 2012, by [section 23(1)(a)](../2012/62-films-videos-and-publications-classification-amendment-act-2012.md#DLM4444235) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
@@ -4221,7 +4686,7 @@ Outstanding amounts of fees or levy payable to the Classification Office under t
 <details><summary>Amendment history</summary>
 
 - Section 150A: inserted, on 10 August 2020, by [section 8](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294283) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
-- Section 150A(6): replaced, on 28 October 2021, by section 3 of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 150A(6): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -5218,6 +5683,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294549) (2021 No 43)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 11](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS525844)
 
