@@ -10,9 +10,9 @@ gazetted: "2021-11-30"
 
 # COVID-19 Public Health Response (Protection Framework) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/2022-01-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/2022-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 January 2022
+**Version as at:** 3 February 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -226,6 +226,10 @@ Examples of close-proximity businesses and services are massage services and hai
 - (c) a tertiary education provider:
 - (d) a school hostel
 
+**education outside the classroom service** means a service involving curriculum-related activities that is provided to students of a registered school in premises other than designated education and care premises
+
+**EOTC provider** means a person (other than an education entity) that works with a registered school to provide an education outside the classroom service to students
+
 **event**—
 
 - (a) means an activity organised by a business or service—
@@ -239,7 +243,7 @@ Examples of close-proximity businesses and services are massage services and hai
 
 **extended bubble arrangement** means an agreement by all of the residents (who are aged 18 years or over and have full capacity) of 2 or more homes or places of residence within the same area to comply with the applicable COVID-19 provisions as if they were 1 home or place of residence for the purpose of keeping connections with family or whānau, enabling caregiving, or supporting persons living alone or otherwise isolated
 
-**face covering** means a covering of any type that covers the nose and mouth of a person
+**face covering** has the meaning given by [clause 11(2)](#LMS603679)
 
 **face covering rule** means the rule in [clause 11](#LMS603679)
 
@@ -308,6 +312,12 @@ Examples of close-proximity businesses and services are massage services and hai
 **managers of a private school** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
 
 **Maritime Border Order** means the [COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md)
+
+**medical-grade face covering** means a covering that meets or exceeds any of the following standards (*see* subclause (3)):
+
+- (a) Type IIR of BS EN 14683:2019 Medical face masks. Requirements and test methods:
+- (b) Level 2 of ASTM F2100-21 Standard Specification for Performance of Materials Used in Medical Face Masks:
+- (c) AS 4381:2015 Single-use face masks for use in health care
 
 **medium risk infringement offence** means the medium risk class of infringement offence prescribed by [regulation 5(1)](393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021
 
@@ -406,6 +416,8 @@ Examples of close-proximity businesses and services are massage services and hai
 
 **specified composite class** means a class in which more than half of the students are in years 1 to 3
 
+**specified EOTC event** means an event permitted under [clause 54A](#LMS639736)
+
 **specified in-home service** has the meaning given by item 52 of [Schedule 2](#LMS568231)
 
 **specified KiwiRail service** means any of the following services of KiwiRail Holdings Limited:
@@ -443,6 +455,11 @@ Examples of close-proximity businesses and services are massage services and hai
 - (b) holds a COVID-19 vaccination exemption or COVID-19 vaccination authorisation; or
 - (c) has been vaccinated (within the meaning of the Act) or otherwise vaccinated against COVID-19
 
+**vaccine-mandate work** means any work that is—
+
+- (a) certain work, as defined in [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Order 2021; or
+- (b) specified work, as defined in [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/415-covid-19-public-health-response-specified-work-vaccinations-order-2021.md) of the COVID-19 Public Health Response (Specified Work Vaccinations) Order 2021 and not excluding the work described in clause 7(2) of that order
+
 **Vaccinations Order** means the [COVID-19 Public Health Response (Vaccinations) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md)
 
 **valid CVC** means a CVC that has not expired
@@ -462,6 +479,14 @@ Examples of close-proximity businesses and services are massage services and hai
 
 (2) *See* [regulation 5(2) and (3)](393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021 for the penalties for the classes of infringement offences.
 
+(3) Copies of the standards incorporated by reference in the definition of **medical-grade face covering** are—
+
+- (a) available for inspection, free of charge, at the head office of the Ministry of Health and at other places that the Director-General determines are appropriate; and
+- (b) available for purchase from—
+  - (i) Standards New Zealand, in the case of BS EN 14683:2019:
+  - (ii) ASTM International, in the case of ASTM F2100-21:
+  - (iii) Standards Australia, in the case of AS 4381:2015.
+
 LI 2021/263 [cls 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
 
 <details><summary>Amendment history</summary>
@@ -470,18 +495,25 @@ LI 2021/263 [cls 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - Clause 5(1) **close-proximity business or service** paragraph (c): replaced, at 11.59 pm on 12 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
 - Clause 5(1) **COVID-19 test**: inserted, at 11.59 pm on 12 December 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
 - Clause 5(1) **DOC visitor accommodation**: inserted, at 11.59 pm on 23 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
+- Clause 5(1) **education outside the classroom service**: inserted, at 11.59 pm on 3 February 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+- Clause 5(1) **EOTC provider**: inserted, at 11.59 pm on 3 February 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+- Clause 5(1) **face covering**: replaced, at 11.59 pm on 3 February 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
 - Clause 5(1) **food and drink business or service**: replaced, at 11.59 pm on 23 December 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Clause 5(1) **gym**: replaced, at 11.59 pm on 23 December 2021, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Clause 5(1) **high risk infringement offence**: inserted, on 4 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
 - Clause 5(1) **licensed early childhood service**: replaced, at 11.59 pm on 12 December 2021, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
 - Clause 5(1) **low risk infringement offence**: inserted, on 4 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+- Clause 5(1) **medical-grade face covering**: inserted, at 11.59 pm on 3 February 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
 - Clause 5(1) **medium risk infringement offence**: inserted, on 4 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
 - Clause 5(1) **MSD service premises**: inserted, at 11.59 pm on 23 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Clause 5(1) **public facility** paragraph (ba): inserted, at 11.59 pm on 23 December 2021, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Clause 5(1) **specified composite class**: inserted, at 11.59 pm on 23 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
+- Clause 5(1) **specified EOTC event**: inserted, at 11.59 pm on 3 February 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
 - Clause 5(1) **specified KiwiRail service**: inserted, at 11.59 pm on 23 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Clause 5(1) **travel condition**: revoked, at 11.59 pm on 12 December 2021, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
+- Clause 5(1) **vaccine-mandate work**: inserted, at 11.59 pm on 3 February 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
 - Clause 5(2): inserted, on 4 December 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+- Clause 5(3): inserted, at 11.59 pm on 3 February 2022, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
 
 </details>
 
@@ -584,7 +616,7 @@ In this order, **designated premises** means—
 
 #### 11 Meaning of face covering rule
 
-In this order, the **face covering rule** requires that a person must wear a face covering except—
+(1) In this order, the **face covering rule** requires that a person must wear a face covering except—
 
 - (a) if the person—
   - (i) is under the age of 12 years; or
@@ -598,7 +630,20 @@ In this order, the **face covering rule** requires that a person must wear a fac
 - (h) when in an emergency (*see* [clause 102](#LMS591833)); or
 - (i) when removal of, or not wearing, the face covering is otherwise required or authorised by law.
 
+(2) For the purposes of the face covering rule, **face covering** means—
+
+- (a) a face covering of the type specified in an active COVID-19 response schedule for the purposes of an applicable COVID-19 provision; or
+- (b) if no type is specified, a covering of any type that—
+  - (i) covers the nose and mouth of a person; and
+  - (ii) is secured to the person’s head by ear loops or a head loop.
+
 LI 2021/263 [cls 12(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 11(2): inserted, at 11.59 pm on 3 February 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+
+</details>
 
 <a id="LMS595020"></a>
 
@@ -863,9 +908,15 @@ LI 2021/263 [cls 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 (1) A business or service at which workers are required by an applicable COVID-19 provision to comply with the face covering rule must have systems and processes in place to—
 
 - (a) ensure, so as far as is reasonably practicable, that workers at the workplace comply with the face covering rule; and
-- (b) mitigate, so as far as is reasonably practicable, the risks of spreading COVID-19 that arise to the extent that workers are unable to wear a face covering in the circumstances described in [clause 11(a)(ii)](#LMS603679).
+- (b) mitigate, so as far as is reasonably practicable, the risks of spreading COVID-19 that arise to the extent that workers are unable to wear a face covering in the circumstances described in [clause 11(1)(a)(ii)](#LMS603679).
 
 (2) Subclause (1) does not apply to public transport operators.
+
+<details><summary>Amendment history</summary>
+
+- Clause 24(1)(b): amended, at 11.59 pm on 3 February 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+
+</details>
 
 <a id="LMS570513"></a>
 
@@ -884,13 +935,22 @@ LI 2021/263 [cls 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (2) If the premises of a regulated business or service alternate between operating under CVC rules and non-CVC rules, the business or service must have systems and processes in place (for example, regular cleaning of surfaces) to mitigate the risks of spreading COVID-19 that arise from alternating between those rules.
 
-(3) In this clause,—
+(2A) A regulated business or service that is an education outside the classroom service is not required to comply with this clause in a defined space within its premises if [clause 74A](#LMS639789) is an applicable COVID-19 provision in respect of the defined space.
+
+(3) In this order,—
 
 **CVC rules** means the COVID-19 provisions that apply to that business or service as specified in Part 3 of the active COVID-19 response schedule
 
 **non-CVC rules** means the COVID-19 provisions that apply to that business or service as specified in Part 3 of the active COVID-19 response schedule
 
 **regulated business or service** means a business or service of a kind specified in an active COVID-19 response schedule for the purpose of this clause.
+
+<details><summary>Amendment history</summary>
+
+- Clause 25(2A): inserted, at 11.59 pm on 3 February 2022, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+- Clause 25(3): amended, at 11.59 pm on 3 February 2022, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+
+</details>
 
 <a id="LMS595885"></a>
 
@@ -948,11 +1008,13 @@ LI 2021/263 [cls 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 (2) Subclause (1) does not apply to—
 
 - (a) an affected worker if those premises are their workplace; or
-- (b) a person to whom [clause 31(2)(a)](#LMS579542) applies.
+- (b) a person to whom [clause 31(2)(a)](#LMS579542) applies; or
+- (c) a student entering the premises for the purposes of participating in a specified EOTC event in a defined space within the premises.
 
 <details><summary>Amendment history</summary>
 
 - Clause 28(2): replaced, at 11.59 pm on 12 December 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
+- Clause 28(2)(c): inserted, at 11.59 pm on 3 February 2022, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
 
 </details>
 
@@ -1554,7 +1616,13 @@ LI 2021/263 [cls 31(3)(ca)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 (3) A person in control of premises must ensure that an event does not take place at the premises unless it is a permitted event.
 
-(4) In this clause, **permitted event** means an event of a kind permitted in an active COVID-19 response schedule (through the specification of [clause 52](#LMS601595), [53](#LMS602299), or [54](#LMS601605)).
+(4) In this clause, **permitted event** means an event of a kind permitted in an active COVID-19 response schedule (through the specification of [clause 52](#LMS601595), [53](#LMS602299), [54](#LMS601605), or [54A](#LMS639736)).
+
+<details><summary>Amendment history</summary>
+
+- Clause 51(4): amended, at 11.59 pm on 3 February 2022, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+
+</details>
 
 <a id="LMS601595"></a>
 
@@ -1650,6 +1718,41 @@ LI 2021/263 [cls 31(3)(ca)](https://github.com/joshmcarthur/nz-legislation/blob/
 <details><summary>Amendment history</summary>
 
 - Clause 54(6): amended, on 4 December 2021, by [clause 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+
+</details>
+
+<a id="LMS639736"></a>
+
+#### 54A Specified EOTC events permitted
+
+(1) An event that complies with the requirements in subclauses (2) to (6) is permitted.
+
+(2) The person in control of the defined space where the event is held must be an EOTC provider that, for the duration of the event, is providing an education outside the classroom service in the defined space.
+
+(3) A person (including any worker) must produce their CVC when requested (on or after entering the defined space where the event is held) by the EOTC provider unless the person is—
+
+- (a) under the age of 12 years and 3 months; or
+- (b) a student participating in the event.
+
+(4) The EOTC provider must have systems and processes in place to ensure, so far as is reasonably practicable, that—
+
+- (a) the defined space where the event is held is exclusively used for the purpose of education outside the classroom services for the duration of the event; and
+- (b) the only people at the event—
+  - (i) are students participating in the event; or
+  - (ii) are CVC compliant.
+
+(5) The EOTC provider must comply with [clauses 19](#LMS570533) and [21](#LMS571997).
+
+(6) The EOTC provider must have systems and processes in place to ensure, so far as is reasonably practicable, that each person who enters the premises—
+
+- (a) scans the QR code for the event; or
+- (b) provides a contact record in accordance with the EOTC provider’s alternative contact record systems and processes.
+
+(7) A breach of subclause (3) is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 54A: inserted, at 11.59 pm on 3 February 2022, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
 
 </details>
 
@@ -2031,7 +2134,7 @@ LI 2021/263 [cl 22(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/
 - (a) means a person who is not ordinarily at the education entity for the purposes of receiving or providing, or assisting in or supporting the receipt or provision of, education services; and
 - (b) includes a person participating in inter-school activities, or attending activities at (or connected with) the education entity.
 
-(4) In this clause, **face covering rule** has the same meaning as in [clause 11](#LMS603679), except clause 11(a)(i) does not apply.
+(4) In this clause, **face covering rule** has the same meaning as in [clause 11](#LMS603679), except clause 11(1)(a)(i) does not apply.
 
 LI 2021/263 [cls 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [22A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md), [23(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
 
@@ -2039,6 +2142,27 @@ LI 2021/263 [cls 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 - Clause 74(2): amended, on 4 December 2021, by [clause 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
 - Clause 74(4): inserted, at 11.59 pm on 23 December 2021, by [clause 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
+- Clause 74(4): amended, at 11.59 pm on 3 February 2022, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+
+</details>
+
+<a id="LMS639789"></a>
+
+#### 74A How CVC requirements apply to education outside the classroom services
+
+(1) This clause applies to an education outside the classroom service that is a regulated business or service.
+
+(2) The education outside the classroom service must, in a defined space where a specified EOTC event is held, operate in accordance with—
+
+- (a) all CVC rules; or
+- (b) all non-CVC rules; or
+- (c) [clause 54A](#LMS639736) (specified EOTC events permitted).
+
+(3) If an education outside the classroom service alternates between operating under any combination of the CVC rules, non-CVC rules, and [clause 54A](#LMS639736) in a defined space, the education outside the classroom service must have systems and processes in place (for example, regular cleaning of surfaces) to mitigate the risks of spreading COVID-19 that arise from alternating between those rules and that clause.
+
+<details><summary>Amendment history</summary>
+
+- Clause 74A: inserted, at 11.59 pm on 3 February 2022, by [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
 
 </details>
 
@@ -2952,15 +3076,22 @@ LI 2021/263 [cl 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
   - (iii) [clause 22](#LMS594071) (business or service must have systems and processes to ensure people entering workplace scan QR code or provide contact record):
   - (iv) [clause 31](#LMS579542) (person must not be denied access to certain premises on vaccination grounds):
   - (v) [clause 32](#LMS582363) (person must not be denied access to goods or services from certain premises on vaccination grounds):
-  - (vi) [clause 33](#LMS591898) (business or service in control of premises must allow people access to designated premises).
+  - (vi) [clause 33](#LMS591898) (business or service in control of premises must allow people access to designated premises):
+- (c) a person must comply with the face covering rule when they are carrying out vaccine-mandate work, if an applicable COVID-19 provision requires them to do so.
 
 LI 2021/263 [cl 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 103(2)(c): inserted, at 11.59 pm on 3 February 2022, by [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+
+</details>
 
 <a id="LMS591854"></a>
 
 #### 104 Other exemptions
 
-Nothing in this order applies—
+(1) Nothing in this order applies—
 
 - (a) to border services (including law enforcement activities related to border services) provided by Immigration New Zealand, the New Zealand Customs Service, Maritime New Zealand, or the Ministry for Primary Industries:
 - (b) to residential centres (including care and protection and youth justice residences), family homes, and group homes (including family group homes and community-based remand centres) that are approved or recognised for the time being by the chief executive of Oranga Tamariki—Ministry for Children as a place of care or treatment for the purposes of the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
@@ -2991,11 +3122,14 @@ Nothing in this order applies—
 - (s) to Ministers of the Crown and ministerial staff, in relation to Government business:
 - (t) to people who are enforcement officers carrying out their functions and exercising their powers under the Act.
 
+(2) However, subclause (1) does not exempt a person from complying with the face covering rule when they are carrying out vaccine-mandate work, if an applicable COVID-19 provision requires them to do so.
+
 LI 2021/263 [cl 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
 
 <details><summary>Amendment history</summary>
 
-- Clause 104(n): amended, at 11.59 pm on 23 December 2021, by [clause 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
+- Clause 104(1)(n): amended, at 11.59 pm on 23 December 2021, by [clause 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
+- Clause 104(2): inserted, at 11.59 pm on 3 February 2022, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
 
 </details>
 
@@ -3432,8 +3566,17 @@ No area is specified.
 | [cl 51](#LMS602217) | No event unless permitted |  |
 | [cl 52](#LMS601595) | Event permitted for CVC compliant people only |  |
 | [cl 54](#LMS601605) | Fixed capacity event permitted | - (1) For the purposes of [clause 54(2)(a)](#LMS601605), the fixed number is 100.<br>- (2) For the purposes of [clause 54(2)(b)](#LMS601605), the specified physical distancing rule is the 1-metre physical distancing rule. |
+| [cl 54A](#LMS639736) | Specified EOTC events permitted |  |
 |  | *Other requirements* |  |
+| [cl 74A](#LMS639789) | How CVC requirements apply to education outside the classroom services |  |
 | [cl 83](#LMS566864) | In-home services must have systems and processes to keep contact records of workers |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 2: amended, at 11.59 pm on 3 February 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+- Schedule 5 Part 2: amended, at 11.59 pm on 3 February 2022, by [clause 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+
+</details>
 
 <a id="LMS603748"></a>
 
@@ -3584,12 +3727,16 @@ No area is specified.
 |  | *Events* |  |
 | [cl 51](#LMS602217) | No event unless permitted |  |
 | [cl 52](#LMS601595) | Event permitted for CVC compliant people only |  |
+| [cl 54A](#LMS639736) | Specified EOTC events permitted |  |
 |  | *Other requirements* |  |
 | [cl 71](#LMS574495) | Worker delivering goods must wear face covering |  |
+| [cl 74A](#LMS639789) | How CVC requirements apply to education outside the classroom services |  |
 | [cl 83](#LMS566864) | In-home services must have systems and processes to keep contact records of workers |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6 Part 2: amended, at 11.59 pm on 3 February 2022, by [clause 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+- Schedule 6 Part 2: amended, at 11.59 pm on 3 February 2022, by [clause 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
 - Schedule 6 Part 2: amended, at 11.59 pm on 31 December 2021, by [clause 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Schedule 6 Part 2: amended, at 11.59 pm on 23 December 2021, by [clause 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Schedule 6 Part 2: amended, at 11.59 pm on 23 December 2021, by [clause 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
@@ -3724,7 +3871,7 @@ The area is the whole of New Zealand.
 | [cl 21](#LMS571997) | Workplaces must have alternative contact record systems and processes |  |
 | [cl 22](#LMS594071) | Business or service must have systems and processes to ensure people entering workplace scan QR code or provide contact record | [Clause 22](#LMS594071) applies only to—<br>- (a) close-proximity businesses or services:<br>- (b) courts and tribunals:<br>- (c) food and drink businesses or services:<br>- (d) gyms:<br>- (e) health services (including pharmacies):<br>- (f) public facilities:<br>- (g) specified social services. |
 |  | *Face coverings* |  |
-| [cl 23](#LMS602502) | Person must comply with face covering rule in specified premises or circumstances | For the purposes of [clause 23](#LMS602502), a person must comply with the face covering rule—<br>- (a) when on public transport services, except—<br>- (i) when on a ship that does not have an enclosed space for passengers; and<br>- (ii) when they are a passenger within their allocated carriage on a specified KiwiRail service:<br>- (b) when at arrival and departure points for public transport services:<br>- (c) when on school transport services:<br>- (c) *\[Revoked\]*<br>- (d) when at the premises of the following businesses or services, while they are on the parts of the premises that are open to the public:<br>- (i) retail businesses or services:<br>- (ii) public facilities (excluding swimming pools):<br>- (iii) pharmacies:<br>- (iv) veterinary services and animal health and welfare services:<br>- (e) when in an indoor public area of the following businesses or services:<br>- (i) a court or tribunal, except that a judicial officer may exercise discretion regarding the use of face coverings in the room where the hearing is held:<br>- (ii) a specified social service:<br>- (iii) a public area of premises operated by New Zealand Post Limited, including a customer service counter:<br>- (iv) premises operated by a central government agency, a local authority, or the New Zealand Police, except DOC visitor accommodation:<br>- (f) when on the premises of a health service other than a pharmacy, but only if the person is not a patient or worker of the health service:<br>- (g) when indoors at tertiary education premises, while they are—<br>- (i) on the parts of the premises that are open to the public; or<br>- (ii) attending formal teaching or learning activities:<br>- (h) when indoors at a licensed early childhood service, but only if the person is a visitor within the meaning of [clause 74(3)](#LMS574496):<br>- (i) if the person is a worker at a food and drink business or service, but only when they are working with customers or clients on the premises of the food and drink business or service:<br>- (j) if the person is a worker at a close-proximity business or service, but only when they are working with customers or clients on the premises of, or in the course of carrying out the activities of, the business or service, and only so far as is reasonably practicable:<br>- (k) if the person is a worker at a permitted gathering, but only when they are working with customers or clients at the permitted gathering. |
+| [cl 23](#LMS602502) | Person must comply with face covering rule in specified premises or circumstances | - (1) For the purposes of [clause 23](#LMS602502), a person must comply with the face covering rule—<br>- (a) when on public transport services,—<br>- (i) if they are aged 8 years or over or are a student who is in year 4 or above (and for that purpose **face covering rule** has the same meaning as in [clause 11](#LMS603679), except that clause 11(1)(a)(i) does not apply); and<br>- (ii) except—<br>- (A) when on a ship that does not have an enclosed space for passengers; and<br>- (B) when they are a passenger within their allocated carriage on a specified KiwiRail service:<br>- (b) when at arrival and departure points for public transport services:<br>- (c) when on school transport services, if they are aged 8 years or over or are a student who is in year 4 or above (and for that purpose **face covering rule** has the same meaning as in [clause 11](#LMS603679), except that clause 11(1)(a)(i) does not apply):<br>- (d) when at the premises of the following businesses or services, while they are on the parts of the premises that are open to the public:<br>- (i) retail businesses or services:<br>- (ii) public facilities (excluding swimming pools):<br>- (iii) pharmacies:<br>- (iv) veterinary services and animal health and welfare services:<br>- (e) when in an indoor public area of the following businesses or services:<br>- (i) a court or tribunal, except that a judicial officer may exercise discretion regarding the use of face coverings in the room where the hearing is held:<br>- (ii) a specified social service:<br>- (iii) a public area of premises operated by New Zealand Post Limited, including a customer service counter:<br>- (iv) premises operated by a central government agency, a local authority, or the New Zealand Police, except DOC visitor accommodation:<br>- (f) when on the premises of a health service other than a pharmacy, but only if the person is not a patient or worker of the health service:<br>- (g) when indoors at tertiary education premises, while they are—<br>- (i) on the parts of the premises that are open to the public; or<br>- (ii) attending formal teaching or learning activities:<br>- (h) when indoors at a licensed early childhood service, but only if the person is a visitor within the meaning of [clause 74(3)](#LMS574496):<br>- (ha) when at the premises of a food and drink business or service, unless the person is a worker at the business or service, in which case paragraph (i) applies:<br>- (i) if the person is a worker at a food and drink business or service, but only when they are working with customers or clients on the premises of the food and drink business or service:<br>- (ia) when at the premises of a close-proximity business or service, but only so far as is reasonably practicable, and unless the person is a worker at the business or service, in which case paragraph (j) applies:<br>- (j) if the person is a worker at a close-proximity business or service, but only when they are working with customers or clients on the premises of, or in the course of carrying out the activities of, the business or service, and only so far as is reasonably practicable:<br>- (ja) when at a permitted gathering, unless—<br>- (i) the person is a worker at the permitted gathering, in which case paragraph (k) applies; or<br>- (ii) the gathering is held at a private dwellinghouse; or<br>- (iii) the gathering is held in a defined space or premises of a workplace (other than a vehicle in use as part of a public transport service) being used exclusively for the gathering:<br>- (k) if the person is a worker at a permitted gathering, but only when they are working with customers or clients at the permitted gathering.<br>- (2) For the purposes of [clause 23](#LMS602502), when a person is carrying out vaccine-mandate work,—<br>- (a) they must comply with the face covering rule, but only so far as is reasonably practicable and only—<br>- (i) when working with members of the public, customers, or clients in the course of carrying out the vaccine-mandate work; or<br>- (ii) when on premises where the vaccine-mandate work is carried out, and only on the parts of the premises that are open to the public; and<br>- (b) the type of face covering they must wear for the purpose of the face covering rule (*see* [clause 11(2)](#LMS603679)) is a medical-grade face covering, unless this order expressly provides otherwise. |
 | [cl 24](#LMS594292) | Business or service must have systems and processes to ensure workers wear face coverings |  |
 |  | *CVC requirements relating to regulated businesses and services* |  |
 | [cl 25](#LMS600748) | Regulated business or service must comply with CVC rules or non-CVC rules (*see* [Part 3](#LMS603769) of this schedule) | For the purposes of [clause 25](#LMS600748), the regulated businesses or services are the following:<br>- (a) food and drink businesses or services:<br>- (b) close-proximity businesses and services:<br>- (c) gyms:<br>- (d) tertiary education providers. |
@@ -3745,17 +3892,25 @@ The area is the whole of New Zealand.
 |  | *Events* |  |
 | [cl 51](#LMS602217) | No event unless permitted |  |
 | [cl 53](#LMS602299) | Fixed capacity event permitted for CVC compliant people only | - (1) For the purposes of [clause 53(4)(a)](#LMS602299), the fixed number is 100.<br>- (2) For the purposes of [clause 53(4)(b)](#LMS602299), the specified physical distancing rule is the 1-metre physical distancing rule. |
+| [cl 54A](#LMS639736) | Specified EOTC events permitted |  |
 |  | *Other requirements* |  |
 | [cl 71](#LMS574495) | Worker delivering goods must wear face covering |  |
-| [cl 74](#LMS574496) | How face covering rule applies to education entities | - (1) For the purposes of [clause 74(1)(a) and (b)](#LMS574496), the education services are education services provided at a registered school to a student who—<br>- (a) is in year 4 to 13; and<br>- (b) is not in a specified composite class.<br>- (2) [Clause 74(1)(c)](#LMS574496) applies only to visitors to a registered school. |
+| [cl 74](#LMS574496) | How face covering rule applies to education entities | - (1) For the purposes of [clause 74(1)(a) and (b)](#LMS574496), the education services are education services provided at a registered school to a student who—<br>- (a) is in year 4 to 13; and<br>- (b) is not in a specified composite class.<br>- (2) [Clause 74(1)(c)](#LMS574496) applies only to visitors to a registered school.<br>- (3) For the purposes of [clause 74(1)(b)](#LMS574496), when a person described in that paragraph is carrying out vaccine-mandate work, the type of face covering they must wear for the purpose of the face covering rule (*see* [clause 11(2)](#LMS603679)) is a medical-grade face covering. |
+| [cl 74A](#LMS639789) | How CVC requirements apply to education outside the classroom services |  |
 | [cl 83](#LMS566864) | In-home services must have systems and processes to keep contact records of workers |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 Part 2: amended, at 11.59 pm on 31 December 2021, by [clause 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
+- Schedule 7 Part 2: amended, at 11.59 pm on 3 February 2022, by [clause 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+- Schedule 7 Part 2: amended, at 11.59 pm on 3 February 2022, by [clause 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+- Schedule 7 Part 2: amended, at 11.59 pm on 3 February 2022, by [clause 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+- Schedule 7 Part 2: amended, at 11.59 pm on 3 February 2022, by [clause 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+- Schedule 7 Part 2: amended, at 11.59 pm on 3 February 2022, by [clause 17(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+- Schedule 7 Part 2: amended, at 11.59 pm on 3 February 2022, by [clause 17(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+- Schedule 7 Part 2: amended, at 11.59 pm on 3 February 2022, by [clause 17(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+- Schedule 7 Part 2: amended, at 11.59 pm on 3 February 2022, by [clause 17(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+- Schedule 7 Part 2: amended, at 11.59 pm on 3 February 2022, by [clause 17(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
 - Schedule 7 Part 2: amended, at 11.59 pm on 31 December 2021, by [clause 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
-- Schedule 7 Part 2: amended, at 11.59 pm on 23 December 2021, by [clause 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
-- Schedule 7 Part 2: amended, at 11.59 pm on 23 December 2021, by [clause 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Schedule 7 Part 2: amended, at 11.59 pm on 23 December 2021, by [clause 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Schedule 7 Part 2: amended, at 11.59 pm on 23 December 2021, by [clause 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Schedule 7 Part 2: amended, at 11.59 pm on 23 December 2021, by [clause 30(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
@@ -3984,6 +4139,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) (as amended by [COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 Amendment Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/8-covid-19-public-health-response-protection-framework-and-other-matters.md) (SL 2022/8))
 
 [COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/5-covid-19-public-health-response-protection-framework-amendment-order-no-3-2022.md) (SL 2022/5)
 
