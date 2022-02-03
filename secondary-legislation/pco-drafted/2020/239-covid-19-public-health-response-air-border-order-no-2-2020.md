@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Air Border) Order (No 2) 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/239/en/2022-01-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/239/en/2022-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 January 2022
+**Version as at:** 3 February 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -676,7 +676,12 @@ An air carrier must not cause an aircraft to arrive in New Zealand unless it has
 
 **appropriate evidence** has the meaning given by [clause 7D](#LMS483906)
 
-**face covering** means a covering of any type that covers the nose and mouth of a person
+**face covering** means,—
+
+- (a) whenever the person is carrying out vaccine-mandate work, a medical-grade face covering (as those terms are defined in [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Order 2021); and
+- (b) in any other case, a covering of any type that—
+  - (i) covers the nose and mouth of a person; and
+  - (ii) is secured to the person’s head by ear loops or a head loop
 
 **relevant official** means any of the following persons:
 
@@ -695,6 +700,7 @@ An air carrier must not cause an aircraft to arrive in New Zealand unless it has
 - Clause 8B(5): revoked, on 4 December 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/387-covid-19-public-health-response-infringement-offences-amendment-order-2021.md) of the COVID-19 Public Health Response (Infringement Offences) Amendment Order 2021 (SL 2021/387).
 - Clause 8B(5A) heading: inserted, at 11.59 pm on 26 July 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/197-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-8-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 8) 2021 (LI 2021/197).
 - Clause 8B(5A): inserted, at 11.59 pm on 26 July 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/197-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-8-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 8) 2021 (LI 2021/197).
+- Clause 8B(6) **face covering**: replaced, at 11.59 pm on 3 February 2022, by [clause 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
 - Clause 8B(6) **relevant official** paragraph (d): inserted, at 11.59 pm on 25 July 2021, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/196-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-7-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 7) 2021 (LI 2021/196).
 
 </details>
@@ -2370,6 +2376,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6): [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md)
 
 COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md)
 
