@@ -10,9 +10,9 @@ gazetted: "2021-12-21"
 
 # COVID-19 Public Health Response (Air Border) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/427/en/2022-01-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/427/en/2022-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 January 2022
+**Version as at:** 3 February 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -542,7 +542,18 @@ A person must not exhibit any of the symptoms of COVID-19 that are specified by 
 - (a) [clause 37](#LMS577883) (must wear personal protective equipment as directed) also applies to them; and
 - (b) they are directed under that clause to wear personal protective equipment that would make a face covering redundant.
 
-(4) In this clause, **face covering** means a covering of any type that covers the nose and mouth of a person.
+(4) In this clause, **face covering** means,—
+
+- (a) for a person who is carrying out vaccine-mandate work, a medical-grade face covering (as those terms are defined in [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Order 2021); and
+- (b) in any other case, a covering of any type that—
+  - (i) covers the nose and mouth of a person; and
+  - (ii) is secured to the person’s head by ear loops or a head loop.
+
+<details><summary>Amendment history</summary>
+
+- Clause 28(4): replaced, at 11.59 pm on 3 February 2022, by [clause 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+
+</details>
 
 <a id="LMS577864"></a>
 
@@ -2240,5 +2251,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md)
 
 COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md)
