@@ -10,7 +10,15 @@ gazetted: "2022-02-01"
 
 # COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/6/en/2022-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/6/en/2022-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 February 2022
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Health.
 
 This order is made by the Minister for COVID-19 Response under [sections 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) and [15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -255,13 +263,13 @@ In [clause 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/second
 
 > |  |
 > | --- |
-> | - (ia) when at the premises of a close-proximity business or service, unless the person is a worker at the business or service, in which case paragraph (j) applies: |
+> | - (ia) when at the premises of a close-proximity business or service, but only so far as is reasonably practicable, and unless the person is a worker at the business or service, in which case paragraph (j) applies: |
 
 (5) In Schedule 7, [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md), item relating to clause 23, third column, after paragraph (j), insert:
 
 > |  |
 > | --- |
-> | - (ja) when at a permitted gathering, unless—<br>- (i) the person is a worker at the permitted gathering, in which case paragraph (k) applies; or<br>- (ii) the gathering is held at a private dwellinghouse; or<br>- (iii) the gathering is held in a defined space or premises of a workplace (other than a vehicle in use as part of a public transport service) that has been hired for the exclusive use of the gathering by a person (other than the person who manages or controls the defined space or premises): |
+> | - (ja) when at a permitted gathering, unless—<br>- (i) the person is a worker at the permitted gathering, in which case paragraph (k) applies; or<br>- (ii) the gathering is held at a private dwellinghouse; or<br>- (iii) the gathering is held in a defined space or premises of a workplace (other than a vehicle in use as part of a public transport service) being used exclusively for the gathering: |
 
 (6) In Schedule 7, [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md), item relating to clause 23, third column, insert as paragraph (2):
 
@@ -286,6 +294,13 @@ In [clause 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/second
 > |  |  |
 > | --- | --- |
 > | cl 74A | How CVC requirements apply to education outside the classroom services |
+
+<details><summary>Amendment history</summary>
+
+- Clause 17(4) new paragraph (ia): amended, at 11.58 pm on 3 February 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/8-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 Amendment Order 2022 (SL 2022/8).
+- Clause 17(5) new paragraph (ja)(iii): amended, at 11.58 pm on 3 February 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/8-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 Amendment Order 2022 (SL 2022/8).
+
+</details>
 
 <a id="LMS638353"></a>
 
@@ -426,4 +441,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 1 February 2022.
 
-This order is administered by the Ministry of Health.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 Amendment Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/8-covid-19-public-health-response-protection-framework-and-other-matters.md) (SL 2022/8)
