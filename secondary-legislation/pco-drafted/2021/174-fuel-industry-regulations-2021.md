@@ -10,7 +10,9 @@ gazetted: "2021-07-08"
 
 # Fuel Industry Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/174/en/2021-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/174/en/2022-02-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 11 February 2022
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 5th day of July 2021
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [sections 13](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS321489), [20](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS321500), [24](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS358265), and [47](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS334496) of the [Fuel Industry Act 2020](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS321424)—
 
@@ -53,9 +61,26 @@ In these regulations, unless the context otherwise requires,—
 
 **biofuel** has the same meaning as in [regulation 5(1)](../2011/352-engine-fuel-specifications-regulations-2011.md#DLM4044709) of the Engine Fuel Specifications Regulations 2011
 
+**co-ordination event** means the rationing of engine fuel withdrawals, by 2 or more fuel importers and of 1 or more engine fuel types, at a bulk storage facility or a port because engine fuel stocks are forecast to be below 3 days’ stock as at the time the next supply ship is due to arrive
+
 **diesel** has the same meaning as in [regulation 5(1)](../2011/352-engine-fuel-specifications-regulations-2011.md#DLM4044709) of the Engine Fuel Specifications Regulations 2011
 
+**discounting or loyalty programme** means a recurring or ongoing programme that provides retail customers with discounts off the standard retail price, or non-fuel related benefits provided by the fuel importer or another entity, or both
+
+**financial quarter** means the following periods:
+
+- (a) the period that begins on 1 April of a year and ends on the following 30 June:
+- (b) the period that begins on 1 July of a year and ends on the following 30 September:
+- (c) the period that begins on 1 October of a year and ends on the following 31 December:
+- (d) the period that begins on 1 January of a year and ends on the following 31 March
+
+**financial year** means the period beginning on 1 April of each year and ending on 31 March of the following year
+
+**fuel importer** means a fuel industry participant that imports fuel into New Zealand
+
 **heavy motor vehicle** has the same meaning as in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
+**infrastructure sharing agreement** means an agreement between 2 or more fuel importers under which a fuel importer has the right to draw engine fuel from a bulk storage facility owned or operated by another fuel importer
 
 **petrol** has the same meaning as in [regulation 5(1)](../2011/352-engine-fuel-specifications-regulations-2011.md#DLM4044709) of the Engine Fuel Specifications Regulations 2011
 
@@ -71,6 +96,29 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) that is designed to predominantly refuel heavy motor vehicles; and
 - (b) at which the majority of fuel sold is invoiced to the purchaser for later payment, rather than paid for at the time the fuel is collected.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **co-ordination event**: inserted, on 11 February 2022, by [regulation 4](432-fuel-industry-amendment-regulations-2021.md#LMS615558) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+- Regulation 3 **discounting or loyalty programme**: inserted, on 11 February 2022, by [regulation 4](432-fuel-industry-amendment-regulations-2021.md#LMS615558) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+- Regulation 3 **financial quarter**: inserted, on 11 February 2022, by [regulation 4](432-fuel-industry-amendment-regulations-2021.md#LMS615558) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+- Regulation 3 **financial year**: inserted, on 11 February 2022, by [regulation 4](432-fuel-industry-amendment-regulations-2021.md#LMS615558) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+- Regulation 3 **fuel importer**: inserted, on 11 February 2022, by [regulation 4](432-fuel-industry-amendment-regulations-2021.md#LMS615558) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+- Regulation 3 **infrastructure sharing agreement**: inserted, on 11 February 2022, by [regulation 4](432-fuel-industry-amendment-regulations-2021.md#LMS615558) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+
+</details>
+
+<a id="LMS644347"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS644357) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 11 February 2022, by [regulation 5](432-fuel-industry-amendment-regulations-2021.md#LMS615560) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+
+</details>
 
 <a id="LMS511731"></a>
 
@@ -373,56 +421,62 @@ Each party to a dispute must—
 - (a) pay their own costs and expenses in relation to the mediation; and
 - (b) pay on an equally shared basis the fees and expenses of the mediation.
 
+<a id="LMS644357"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[r 3A](#LMS644347)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 11 February 2022, by [regulation 7](432-fuel-industry-amendment-regulations-2021.md#LMS615576) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+
+</details>
+
+<a id="LMS644356"></a>
+
+## Part 1 Provision relating to Fuel Industry Amendment Regulations 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 11 February 2022, by [regulation 7](432-fuel-industry-amendment-regulations-2021.md#LMS615576) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+
+</details>
+
+<a id="LMS644355"></a>
+
+#### 1 First disclosure of fixed wholesale contracts
+
+By no later than 1 September 2022, a fuel importer must disclose to the Commission a copy of all fixed wholesale contracts that were in force on 11 August 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 11 February 2022, by [regulation 7](432-fuel-industry-amendment-regulations-2021.md#LMS615576) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS511752"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, most of which come into force on 11 August 2021, are made under the [Fuel Industry Act 2020](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS321424) (the **Act**).
-
-*[Part 1](#LMS511731)* relates to the terminal gate pricing regime, which requires wholesale suppliers—
-
-- to publicly post a price (a terminal gate price) for each specified engine fuel that it has the right to draw at a bulk storage facility; and
-- to supply resellers with the requested amount at its terminal gate price, unless the wholesale supplier has reasonable grounds to refuse to supply.
-
-The Part includes regulations—
-
-- prescribing engine fuels that are excluded from the definition of specified engine fuel for the purpose of the terminal gate pricing regime. They are premium grade petrol with a research octane number of 98.0 or higher, diesel that contains more than 1% biofuel by volume, and petrol that contains more than 1% biofuel by volume:
-- prescribing requirements relating to posting terminal gate prices:
-- prescribing requirements relating to requests by resellers for same-day supply:
-- prescribing terms and conditions for the purposes of [sections 11(3)](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS321485) and [12(1)(b)](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS321488) of the Act:
-- prescribing 5,000 litres to be the minimum purchase amount for each type of specified engine fuel for the purpose of [section 12(1)(a)](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS321488) of the Act:
-- prescribing 28 days to be the period over which demand may be forecast for the purpose of [section 12(1)(e)(ii)](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS321488) of the Act:
-- prescribing different minimum supply amounts and time periods for the purpose of [section 12(2)](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS321488) of the Act:
-- prescribing requirements relating to notices of refusal to supply.
-
-*[Part 2](#LMS511736)* relates to the requirements in the Act for fixed wholesale contractual terms, which apply to fixed wholesale contracts for any engine fuel.
-
-The Part includes regulations—
-
-- relating to the specification of a pricing method in fixed wholesale contracts for the purpose of [section 16(1)](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS324623) of the Act:
-- prescribing the circumstances in which a pricing method may be varied for the purpose of [section 16(2)](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS324623) of the Act:
-- prescribing 5 years to be the maximum duration after which a distributor may terminate a fixed wholesale contract:
-- prescribing 80% to be the maximum percentage for the purpose of [section 18](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS324640) of the Act.
-
-*[Part 3](#LMS511739)* prescribes requirements relating to the display of information at retail fuel sites about the price of engine fuels.
-
-*[Part 4](#LMS511749)* relates to mediation. [Section 46](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS325545) of the Act provides that certain disputes between a wholesale supplier and a reseller that arise under subpart 1 (which relates to terminal gate pricing) or 2 (which relates to fixed wholesale contractual terms) of [Part 2](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS321478) of the Act must be referred to mediation if the dispute is unable to be resolved by agreement between the parties. *[Part 4](#LMS511749)* prescribes mediation procedures and provides a method of calculation for how mediation costs must be split between the parties.
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact statement on 17 March 2021 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.mbie.govt.nz/business-and-employment/business/competition-regulation-and-policy/market-studies/market-study-into-retail-fuel/
-- https://treasury.govt.nz/publications/informationreleases/ris
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 8 July 2021.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Fuel Industry Regulations 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Fuel Industry Amendment Regulations 2021](432-fuel-industry-amendment-regulations-2021.md#LMS615540) (SL 2021/432)
