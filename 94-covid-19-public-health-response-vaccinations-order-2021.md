@@ -10,9 +10,9 @@ gazetted: "2021-04-28"
 
 # COVID-19 Public Health Response (Vaccinations) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2022-01-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2022-02-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 January 2022
+**Version as at:** 14 February 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -243,7 +243,7 @@ In this order, unless the context otherwise requires,—
 
 **tertiary education provider** has the same meaning as in [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Order 2021
 
-**vaccinated**, in relation to an affected person, means the person has received all of the doses of a COVID-19 vaccine or combination of COVID-19 vaccines specified in the first column of the table in [Schedule 3](#LMS573022) administered in accordance with the requirements specified for that vaccine or combination of vaccines in the second column of that table
+**vaccinated**, in relation to an affected person, means the person has received all of the doses of a COVID-19 vaccine or combination of COVID-19 vaccines specified in the second column of the table in [Schedule 3](#LMS573022) administered in accordance with the requirements specified for that vaccine or combination of vaccines in the third column of that table
 
 **vocational and disability support services** has the same meaning as in [section 5](../../../act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269117) of the Support Workers (Pay Equity) Settlements Act 2017
 
@@ -1177,12 +1177,12 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 <a id="LMS633609"></a>
 
-#### 15 Transitional provision for affected persons who belong to a group in Parts 1 to 7 of Schedule 2: booster dose
+#### 15 Transitional provision for affected persons who belong to a group in Parts 1 to 6 of Schedule 2: booster dose
 
 (1) Subclause (2) applies to an affected person who—
 
 - (a) is 18 years of age or older; and
-- (b) belongs to a group specified in Parts 1 to 7 of the table in [Schedule 2](#LMS487909); and
+- (b) belongs to a group specified in Parts 1 to 6 of the table in [Schedule 2](#LMS487909); and
 - (c) was vaccinated on or before the commencement of this clause; and
 - (d) has not received a booster dose.
 
@@ -1194,6 +1194,30 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 15: inserted, at 11.59 pm on 23 January 2022, by [clause 9(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
+- Schedule 1 clause 15 heading: amended, at 11.59 pm on 14 February 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/15-covid-19-public-health-response-vaccinations-amendment-order-no-2-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2022 (SL 2022/15).
+- Schedule 1 clause 15(1)(b): amended, at 11.59 pm on 14 February 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/15-covid-19-public-health-response-vaccinations-amendment-order-no-2-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2022 (SL 2022/15).
+
+</details>
+
+<a id="LMS645411"></a>
+
+#### 15A Transitional provision for affected persons who belong to a group in Part 7 of Schedule 2: booster dose
+
+(1) Subclause (2) applies to an affected person who—
+
+- (a) is 18 years of age or older; and
+- (b) belongs to a group specified in Part 7 of the table in [Schedule 2](#LMS487909); and
+- (c) was vaccinated on or before the commencement of this clause; and
+- (d) has not received a booster dose.
+
+(2) The affected person must be treated as a person who has received a booster dose (and may continue to carry out certain work) if,—
+
+- (a) before 25 February 2022, they receive a booster dose; or
+- (b) on or after 25 February 2022, they receive a booster dose before the close of the date that is 183 days after the date on which they were vaccinated.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15A: inserted, at 11.59 pm on 14 February 2022, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/15-covid-19-public-health-response-vaccinations-amendment-order-no-2-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2022 (SL 2022/15).
 
 </details>
 
@@ -1323,7 +1347,7 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 </details>
 
-| **Item** | **Doses of COVID-19 vaccine** | **Administrative requirements** |
+| **Item** | **Doses of COVID-19 vaccine** | **Administration requirements** |
 | --- | --- | --- |
 | 1 | 2 doses of Pfizer/BioNTech (Comirnaty, Tozinameran, BNT162b2) | Either—<br>- (a) both doses received before carrying out certain work; or<br>- (b) 1 dose received before carrying out certain work and the second dose received within 35 days of having the first dose |
 | 2 | 2 doses of AstraZeneca (Vaxzevria, AZD1222) | Either—<br>- (a) both doses received before carrying out certain work; or<br>- (b) 1 dose received before carrying out certain work and the second dose received within 35 days of having the first dose |
@@ -1379,6 +1403,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/15-covid-19-public-health-response-vaccinations-amendment-order-no-2-2022.md) (SL 2022/15)
 
 [COVID-19 Public Health Response (Vaccinations) Amendment Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) (SL 2022/4)
 
