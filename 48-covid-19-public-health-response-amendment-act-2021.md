@@ -9,9 +9,9 @@ assent: "2021-11-19"
 
 # COVID-19 Public Health Response Amendment Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/48/en/2021-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/48/en/2022-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 December 2021
+**Version as at:** 17 February 2022
 
 **Assent:** 19 November 2021
 
@@ -60,6 +60,7 @@ This Act is the COVID-19 Public Health Response Amendment Act 2021.
 <details><summary>Amendment history</summary>
 
 - Section 2(1): sections 5(3), 7, 13, and 22 (to the extent specified) brought into force, on 4 December 2021, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/392-covid-19-public-health-response-amendment-act-2021-commencement-order-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 Commencement Order 2021 (SL 2021/392).
+- Section 2(1)(d): section 18 brought into force, on 17 February 2022, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/18-covid-19-public-health-response-amendment-act-2021-commencement-order-2022.md) of the COVID-19 Public Health Response Amendment Act 2021 Commencement Order 2022 (SL 2022/18).
 
 </details>
 
@@ -89,7 +90,7 @@ OIC SL 2022/18 2022-02-17
 
 [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md)
 
-Section 18 (see s 2(1)).
+Section 18 (see s 2(1)(d)).
 
 <a id="LMS552308"></a>
 
@@ -940,5 +941,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response Amendment Act 2021 Commencement Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/18-covid-19-public-health-response-amendment-act-2021-commencement-order-2022.md) (SL 2022/18)
 
 [COVID-19 Public Health Response Amendment Act 2021 Commencement Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/392-covid-19-public-health-response-amendment-act-2021-commencement-order-2021.md) (SL 2021/392)
