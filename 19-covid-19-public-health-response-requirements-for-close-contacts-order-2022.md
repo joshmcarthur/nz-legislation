@@ -10,7 +10,15 @@ gazetted: "2022-02-16"
 
 # COVID-19 Public Health Response (Requirements for Close Contacts) Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/19-covid-19-public-health-response-requirements-for-close-contacts-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/19-covid-19-public-health-response-requirements-for-close-contacts-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/19-covid-19-public-health-response-requirements-for-close-contacts-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/19/en/2022-02-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/19-covid-19-public-health-response-requirements-for-close-contacts-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/19-covid-19-public-health-response-requirements-for-close-contacts-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/19-covid-19-public-health-response-requirements-for-close-contacts-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/19/en/2022-02-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 February 2022
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Health.
 
 This order is made by the Minister for COVID-19 Response under [sections 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) and [15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -50,7 +58,8 @@ The purpose of this order is to—
 **critical worker** means a close contact—
 
 - (a) identified in an authorisation letter from a registered business or service as a critical worker; or
-- (b) carrying out work for a health service exempted from the application of [clause 22](#LMS645154) by a Director-General notice
+- (b) carrying out work for a health service or an emergency service referred to in [clause 22(4)](#LMS645154); or
+- (c) identified in the [Schedule](#LMS646974) as a participant of an event listed in the Schedule
 
 **defined space**—
 
@@ -86,11 +95,13 @@ The purpose of this order is to—
 **permitted work** means—
 
 - (a) work in a bubble-of-one; or
-- (b) work by a critical worker for a registered business or service
+- (b) work by a critical worker for a registered business or service; or
+- (c) work by a critical worker for a health service or an emergency service referred to in [clause 22(4)](#LMS645154); or
+- (d) work by a critical worker that is undertaken in connection with an event listed in the [Schedule](#LMS646974) (where the critical worker is identified in the Schedule as a participant of the event)
 
 **permitted work travel** means travel to and from a close contact’s place of self-isolation to undertake permitted work or to collect rapid antigen tests from a distribution centre
 
-**place of self-isolation**, for a close contact, means the residence or other accommodation at which the close contact is self-isolating.
+**place of self-isolation**, for a close contact, means the residence or other accommodation at which the close contact is self-isolating
 
 **rapid antigen test** means a rapid antigen test authorised for use in New Zealand to test for COVID-19
 
@@ -102,6 +113,19 @@ The purpose of this order is to—
 - (b) an outdoor space is a **single outdoor space** if—
   - (i) there are walls (whether permanent or temporary) that substantially divide that space from other spaces; or
   - (ii) all people in that space are separated by at least 2 metres from other people who are outside that space.
+
+(3) For the purposes of paragraph (d) of the definition of **permitted work**, the work referred to in that paragraph includes a participant referred to in the [Schedule](#LMS646974) undertaking, facilitating, or otherwise being involved in any exercise, training, or practice in connection with the event listed in the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(1) **critical worker** paragraph (b): replaced, at 11.58 pm on 18 February 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/21-covid-19-public-health-response-requirements-for-close-contacts-amendment-order.md) of the COVID-19 Public Health Response (Requirements for Close Contacts) Amendment Order 2022 (SL 2022/21).
+- Clause 4(1) **critical worker** paragraph (c): inserted, at 11.58 pm on 18 February 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/21-covid-19-public-health-response-requirements-for-close-contacts-amendment-order.md) of the COVID-19 Public Health Response (Requirements for Close Contacts) Amendment Order 2022 (SL 2022/21).
+- Clause 4(1) **permitted work** paragraph (c): inserted, at 11.58 pm on 18 February 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/21-covid-19-public-health-response-requirements-for-close-contacts-amendment-order.md) of the COVID-19 Public Health Response (Requirements for Close Contacts) Amendment Order 2022 (SL 2022/21).
+- Clause 4(1) **permitted work** paragraph (d): inserted, at 11.58 pm on 18 February 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/21-covid-19-public-health-response-requirements-for-close-contacts-amendment-order.md) of the COVID-19 Public Health Response (Requirements for Close Contacts) Amendment Order 2022 (SL 2022/21).
+- Clause 4(1) **place of self-isolation**: amended, at 11.58 pm on 18 February 2022, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/21-covid-19-public-health-response-requirements-for-close-contacts-amendment-order.md) of the COVID-19 Public Health Response (Requirements for Close Contacts) Amendment Order 2022 (SL 2022/21).
+- Clause 4(3): inserted, at 11.58 pm on 18 February 2022, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/21-covid-19-public-health-response-requirements-for-close-contacts-amendment-order.md) of the COVID-19 Public Health Response (Requirements for Close Contacts) Amendment Order 2022 (SL 2022/21).
+
+</details>
 
 <a id="LMS644668"></a>
 
@@ -394,7 +418,9 @@ In this Part, unless the context otherwise requires,—
 (1) A critical worker must—
 
 - (a) take a rapid antigen test before leaving their place of self-isolation to undertake permitted work; and
-- (b) carry an authorisation letter from a registered business or service when undertaking permitted work or permitted work travel unless they are undertaking permitted work for a health service exempted from the application of [clause 22](#LMS645154); and
+- (b) carry an authorisation letter from a registered business or service when undertaking permitted work or permitted work travel unless they are undertaking permitted work—
+  - (i) for a health service or an emergency service referred to in [clause 22(4)](#LMS645154); or
+  - (ii) in connection with an event listed in the [Schedule](#LMS646974); and
 - (c) notify the result of any rapid antigen test taken by the critical worker—
   - (i) to their employer before leaving their place of self-isolation to undertake permitted work or permitted work travel; and
   - (ii) to the Ministry of Health in a manner required by a Director-General notice; and
@@ -408,9 +434,18 @@ In this Part, unless the context otherwise requires,—
 
 (3) A breach of subclause (1) is a high risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
+(4) If a critical worker (**A**) is identified in the [Schedule](#LMS646974) as a participant of an event listed in the Schedule, A’s **employer** for the purposes of subclause (1)(c)(i) is a person who is responsible for managing or supervising A’s permitted work.
+
+<details><summary>Amendment history</summary>
+
+- Clause 19(1)(b): replaced, at 11.58 pm on 18 February 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/21-covid-19-public-health-response-requirements-for-close-contacts-amendment-order.md) of the COVID-19 Public Health Response (Requirements for Close Contacts) Amendment Order 2022 (SL 2022/21).
+- Clause 19(4): inserted, at 11.58 pm on 18 February 2022, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/21-covid-19-public-health-response-requirements-for-close-contacts-amendment-order.md) of the COVID-19 Public Health Response (Requirements for Close Contacts) Amendment Order 2022 (SL 2022/21).
+
+</details>
+
 <a id="LMS645114"></a>
 
-#### 20 Duties of registered business or service in relation to critical workers
+#### 20 Duties of business or service in relation to critical workers
 
 (1) A registered business or service must have systems and processes in place to ensure, as far as is practicable, that—
 
@@ -419,7 +454,19 @@ In this Part, unless the context otherwise requires,—
 - (c) other workers in the same defined space as a critical worker also comply with any face covering requirements specified in a Director-General notice; and
 - (d) the critical worker has access to a defined space in which no other persons are present for the purpose of any breaks during which the critical worker is not wearing a face covering.
 
+(1A) Subclause (1) applies to a health service or an emergency service referred to in [clause 22(4)](#LMS645154) as if it were a registered business or service.
+
+(1B) Subclause (1) does not apply in relation to permitted work undertaken in connection with an event listed in the [Schedule](#LMS646974) by a critical worker who is identified in the Schedule as a participant of the event.
+
 (2) A breach of subclause (1) is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 20 heading: amended, at 11.58 pm on 18 February 2022, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/21-covid-19-public-health-response-requirements-for-close-contacts-amendment-order.md) of the COVID-19 Public Health Response (Requirements for Close Contacts) Amendment Order 2022 (SL 2022/21).
+- Clause 20(1A): inserted, at 11.58 pm on 18 February 2022, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/21-covid-19-public-health-response-requirements-for-close-contacts-amendment-order.md) of the COVID-19 Public Health Response (Requirements for Close Contacts) Amendment Order 2022 (SL 2022/21).
+- Clause 20(1B): inserted, at 11.58 pm on 18 February 2022, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/21-covid-19-public-health-response-requirements-for-close-contacts-amendment-order.md) of the COVID-19 Public Health Response (Requirements for Close Contacts) Amendment Order 2022 (SL 2022/21).
+
+</details>
 
 ### Critical services register and identification of critical workers
 
@@ -459,7 +506,7 @@ In this Part, unless the context otherwise requires,—
 - (a) the close contact carries out work for the business or service that cannot be carried out remotely; and
 - (b) the registered business or service has evidence that the close contact is vaccinated as defined in [clause 15(3)](#LMS645330).
 
-(2) A business or service that provides a close contact with an authorisation letter must—
+(2) A registered business or service that provides a close contact with an authorisation letter must—
 
 - (a) also provide the close contact with a copy of the business or service’s registration letter; and
 - (b) keep a copy of the authorisation letter; and
@@ -472,11 +519,21 @@ In this Part, unless the context otherwise requires,—
 - (a) a statement that the close contact is a critical worker; and
 - (b) an outline of the protocols the close contact will need to follow to mitigate the risk of transmission of COVID-19.
 
-(4) This clause does not apply to a health service or emergency service of a type specified in a Director-General notice.
+(4) This clause does not apply—
+
+- (a) to a health service or an emergency service of a type specified in a Director-General notice; or
+- (b) in relation to permitted work undertaken in connection with an event listed in the [Schedule](#LMS646974) by a critical worker who is identified in the Schedule as a participant of the event.
 
 (5) A breach of subclause (1) is a high risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 (6) A breach of subclause (2) is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 22(2): amended, at 11.58 pm on 18 February 2022, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/21-covid-19-public-health-response-requirements-for-close-contacts-amendment-order.md) of the COVID-19 Public Health Response (Requirements for Close Contacts) Amendment Order 2022 (SL 2022/21).
+- Clause 22(4): replaced, at 11.58 pm on 18 February 2022, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/21-covid-19-public-health-response-requirements-for-close-contacts-amendment-order.md) of the COVID-19 Public Health Response (Requirements for Close Contacts) Amendment Order 2022 (SL 2022/21).
+
+</details>
 
 <a id="LMS645903"></a>
 
@@ -505,8 +562,9 @@ In this Part, unless the context otherwise requires,—
 - (a) face covering requirements for the purposes of [clauses 16(1)(a)](#LMS644698), [19(1)(d)](#LMS645073), and [20(1)(c)](#LMS645114), including requirements relating to—
   - (i) the type of face covering a person must wear for the purposes of a clause of this order; and
   - (ii) when and where a person must wear a face covering for the purposes of a clause of this order; and
-  - (iii) a manner in which a person may travel to and from their place of self-isolation under [clause 12(3)(a)(ii)](#LMS644683) or [15(1)(a)(iii)](#LMS645330) if satisfied that the manner specified minimises, so far as practicable, the risk of exposure to other persons.
-- (b) specifying a health service to which [clause 22](#LMS645154) does not apply if the Director-General is satisfied the health service has alternative ways of appropriately identifying critical workers.
+  - (iii) *\[Revoked\]*
+- (b) specifying a manner in which a person may travel to and from their place of self-isolation under [clause 12(3)(a)(ii)](#LMS644683) or [15(1)(a)(iii)](#LMS645330) if satisfied that the manner specified minimises, so far as practicable, the risk of exposure to other persons; and
+- (c) specifying a health service or an emergency service to which [clause 22](#LMS645154) does not apply if the Director-General is satisfied the service has alternative ways of appropriately identifying critical workers.
 
 (2) A notice made under this clause is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons or things.
 
@@ -521,6 +579,14 @@ In this Part, unless the context otherwise requires,—
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the order.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Clause 24(1)(a)(iii): revoked, at 11.58 pm on 18 February 2022, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/21-covid-19-public-health-response-requirements-for-close-contacts-amendment-order.md) of the COVID-19 Public Health Response (Requirements for Close Contacts) Amendment Order 2022 (SL 2022/21).
+- Clause 24(1)(b): replaced, at 11.58 pm on 18 February 2022, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/21-covid-19-public-health-response-requirements-for-close-contacts-amendment-order.md) of the COVID-19 Public Health Response (Requirements for Close Contacts) Amendment Order 2022 (SL 2022/21).
+- Clause 24(1)(c): inserted, at 11.58 pm on 18 February 2022, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/21-covid-19-public-health-response-requirements-for-close-contacts-amendment-order.md) of the COVID-19 Public Health Response (Requirements for Close Contacts) Amendment Order 2022 (SL 2022/21).
+
+</details>
 
 ### Consequential amendment to COVID-19 Public Health Response (Isolation and Quarantine) Order 2020
 
@@ -544,108 +610,48 @@ After [clause 10(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 > - (c) the time and date on which the person became a close contact under the COVID-19 Public Health Response (Requirements for Close Contacts) Order 2022.
 
+<a id="LMS646974"></a>
+
+## Schedule Critical workers for specified events
+
+[cl 4](#LMS644667)
+
+<details><summary>Amendment history</summary>
+
+- Schedule: inserted, at 11.58 pm on 18 February 2022, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/21-covid-19-public-health-response-requirements-for-close-contacts-amendment-order.md) of the COVID-19 Public Health Response (Requirements for Close Contacts) Amendment Order 2022 (SL 2022/21).
+
+</details>
+
+| **Item** | **Event** | **Participants** |
+| --- | --- | --- |
+| 1 | International Cricket Council Women’s Cricket World Cup 2022 to be held in New Zealand from 4 March 2022 to 4 April 2022 | Players and staff of participating cricket teams<br>Match officials, event staff, host broadcast crew, venue and match set up staff, turf staff, and venue operations staff |
+| 2 | DHL Super Rugby Pacific 2022 Season | Players and staff of participating rugby teams<br>Game officials, event staff, host broadcast crew, venue and game set up staff, turf staff, and venue operations staff |
+| 3 | ANZ Test Series Blackcaps vs South Africa | Players and staff of participating cricket teams<br>Match officials, event staff, host broadcast crew, venue and match set up staff, turf staff, and venue operations staff |
+
 Dated at Wellington this 16th day of February 2022.
 
 Hon Chris Hipkins,<br>Minister for COVID-19 Response.
-
-<a id="LMS646157"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order is the COVID-19 Public Health Response (Requirements for Close Contacts) Order 2022. It comes into force at 11.59 pm on 18 February 2022.
-
-### Relationship of order to directions under section 70 of Health Act 1956
-
-This order applies to close contacts of confirmed or probable COVID-19 cases. The requirements in this order are intended to replace the self-isolation requirements under the direction relating to close contacts issued by the Director-General on 15 February 2022 under [section 70](../../../act/public/1956/65-health-act-1956.md#DLM307083) of the Health Act 1956.
-
-The definition of close contact for the purposes of this order does not include a confirmed or probable case of COVID-19 or a person who lives with a confirmed or probable case (who continue, at this time, to be governed by the directions for persons who are confirmed or probable cases issued by the Director-General under [section 70](../../../act/public/1956/65-health-act-1956.md#DLM307083) the Health Act 1956).
-
-### Purpose and preliminary provisions
-
-The purpose of this order is to—
-
-- limit the spread of COVID-19 by requiring self-isolation and testing of close contacts; and
-- mitigate the impact of the effects of the COVID-19 outbreak by allowing close contacts to continue working outside their places of self-isolation in specified circumstances.
-
-*[Clause 6](#LMS644724)* sets out the circumstances in which a person can be isolated or quarantined under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Order 2020 (the **Isolation and Quarantine Order**) if they would otherwise be required to self-isolate under this order. A close contact’s period of isolation or quarantine under the Isolation and Quarantine Order generally ends 7 days after the person became a close contact, and in any event ends no more than 14 days after the person became a close contact.
-
-### Part 1
-
-*[Part 1](#LMS644684)* sets out the requirements for the self-isolation of close contacts under this order. A person is a close contact for the purposes of this order if the person—
-
-- has been in a defined space at the same time as or immediately after a confirmed or probable case during that case’s infectious period; and
-- is at significant risk of having been exposed to COVID-19 as a result.
-
-The Director-General may—
-
-- specify criteria for determining whether a person is at significant risk of having been exposed to COVID-19; and
-- determine that a named person is a close contact if satisfied that a person is at significant risk of having been exposed to COVID-19.
-
-A person’s period of self-isolation generally ends 7 days after the person’s last potential exposure to COVID-19, as long as they receive a negative result from their final test for COVID-19 in self-isolation. Otherwise it can last no more than 14 days.
-
-Under *[clause 9](#LMS644681)*, a close contact must remain at the place of self-isolation, have the ability to contact government agencies, have access to a testing place for COVID-19, and not permit others to enter their place of self-isolation (except other people who live there and someone who needs to enter for certain specified reasons).
-
-Under *[clauses 10](#LMS644717) and [11](#LMS644718)*, a close contact must do the following as required by a notice made by the Director-General:
-
-- undergo medical examination and testing for COVID-19, and report the results:
-- comply with any requirements for monitoring that ensure that the person complies with the medical examination and testing requirements.
-
-Under *[clause 12](#LMS644683)*, there are limited situations where the person can leave their place of self-isolation, including—
-
-- for outdoor exercise in their neighbourhood; or
-- to visit a dying relative or the body of a relative; or
-- to undertake permitted work in accordance with [Part 2](#LMS644700).
-
-Permitted work is defined by *[clause 4](#LMS644667)* to include—
-
-- work by a close contact in a defined space in which there are no persons other than the close contact present (**work in a bubble-of-one**); and
-- work by a critical worker for a critical service.
-
-The requirements of *[Part 1](#LMS644684)* are similar to those provided for in *new Part 1D* of the [COVID-19 Public Health Response (Isolation and Quarantine) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) (as inserted by [clause 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/428-covid-19-public-health-response-isolation-and-quarantine-and-other-matters.md) of the COVID-19 Public Health Response (Isolation and Quarantine and Other Matters) Amendment Order 2021) which will come into force on 27 February 2022.
-
-### Part 2
-
-*[Part 2](#LMS644700)* provides for the circumstances in which a close contact may leave their place of self-isolation to undertake work.
-
-Under *[clause 15](#LMS645330)*, a close contact may leave their place of self-isolation to undertake work if—
-
-- they are vaccinated, asymptomatic, have had a negative rapid antigen test result, and travel to work in private transport or other manner specified in a Director-General notice; and
-- the work is permitted work.
-
-*[Subpart 1](#LMS644787) of Part 2* provides for additional duties for close contacts working in a bubble-of-one and businesses or services that have close contacts undertaking work in a bubble-of-one for them, including—
-
-- requirements for a person working in a bubble-of-one to comply with any face covering requirements specified in a Director-General notice and return to the close contact’s place of isolation as soon as practicable after developing any COVID-19 symptoms; and
-- requirements for a business or service to have systems and processes in place to ensure, as far as practicable, that no other person enters a defined space while a close contact is undertaking work in a bubble-of-one in the defined space.
-
-*[Subpart 2](#LMS644785) of Part 2* provides for—
-
-- the meaning of critical service; and
-- duties of critical workers and registered businesses and services; and
-- process requirements for businesses and services to register as a critical service and identify critical workers.
-
-The duties of critical workers are to—
-
-- take a rapid antigen test and notify their employer and the Ministry of Health of the result of the test before leaving their place of self-isolation to undertake permitted work; and
-- carry an authorisation letter from a registered business or service when undertaking permitted work or permitted work travel; and
-- comply with any face covering requirements specified in a Director-General notice; and
-- return to the close contact’s place of isolation as soon as practicable after developing any COVID-19 symptoms.
-
-The duties of registered businesses and services include a requirement for the businesses and services to ensure that critical workers have access to a face covering and a defined space in which no other persons are present for the purpose of any breaks during which the critical worker is not wearing a face covering.
-
-### Part 3
-
-*[Clause 24](#LMS644722)* provides that the Director-General may specify anything that this order says may or must be specified by notice.
-
-*[Clauses 25](#LMS646364) and [26](#LMS646365)* consequentially amend [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Order 2020.
-
-### Order revoked without resolution of House
-
-This order must be approved by a resolution of the House of Representatives before the end of the period described in [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020. If that does not happen, the order is revoked at the end of that period.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 16 February 2022.
 
-This order is administered by the Ministry of Health.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the COVID-19 Public Health Response (Requirements for Close Contacts) Order 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Requirements for Close Contacts) Amendment Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/21-covid-19-public-health-response-requirements-for-close-contacts-amendment-order.md) (SL 2022/21)
