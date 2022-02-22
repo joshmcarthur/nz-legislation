@@ -1,0 +1,192 @@
+---
+title: "COVID-19 Support Payments Scheme (Omicron Outbreak) Order 2022"
+work: "secondary-legislation/pco-drafted/2022/45"
+number: "SL 2022/45"
+made: "2022-02-22"
+gazetted: "2022-02-24"
+---
+
+<a id="LMS648130"></a>
+
+# COVID-19 Support Payments Scheme (Omicron Outbreak) Order 2022
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/45-covid-19-support-payments-scheme-omicron-outbreak-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/45-covid-19-support-payments-scheme-omicron-outbreak-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/45-covid-19-support-payments-scheme-omicron-outbreak-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/45/en/2022-02-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Cindy Kiro, Governor-General
+
+**Order in Council**
+
+At Wellington this 22nd day of February 2022
+
+Present:<br>Her Excellency the Governor-General in Council
+
+This order is made under [section 7AAC](../../../act/public/1994/166-tax-administration-act-1994.md#LMS455220) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342) on the advice and with the consent of the Executive Council.
+
+**Order**
+
+<a id="LMS648133"></a>
+
+#### 1 Title
+
+This order is the COVID-19 Support Payments Scheme (Omicron Outbreak) Order 2022.
+
+<a id="LMS648134"></a>
+
+#### 2 Commencement
+
+This order comes into force on 28 February 2022.
+
+<a id="LMS648153"></a>
+
+#### 3 Interpretation
+
+(1) In this order, unless the context otherwise requires,—
+
+**7-day period** means a period of 7 consecutive days
+
+**affected revenue period** means the 7-day period nominated by the applicant under [clause 6(1)(a)](#LMS648160)
+
+**Commissioner** means the Commissioner of Inland Revenue
+
+**commonly owned group**, in relation to a group of specified persons, has the meaning described in eligibility criteria set by the Commissioner
+
+**comparator period** means the 7-day period nominated by the applicant under [clause 6(1)(b)](#LMS648160)
+
+**CSP scheme** means the COVID-19 Support Payments Scheme (Omicron Outbreak)
+
+**full-time equivalent worker** means a person who is an employee and who regularly works 20 or more hours per week
+
+**part-time equivalent worker** means a person who is an employee and who regularly works less than 20 hours per week
+
+**specified person** means a person described in [clause 5](#LMS648159).
+
+(2) For the purposes of this order, a part-time equivalent worker must be treated as 0.6 of a full-time equivalent worker.
+
+<a id="LMS648154"></a>
+
+#### 4 Activation and operation of CSP scheme
+
+(1) The CSP scheme is activated on 28 February 2022 in relation to the following COVID-19 circumstances:
+
+- (a) the widespread presence of COVID-19 in the New Zealand community:
+- (b) public health legislative measures taken in order to reduce the spread of COVID-19 in the New Zealand community:
+- (c) any business circumstances that are, or are reasonably likely to be, a consequence of the circumstances described in paragraph (a) or (b) or both.
+
+(2) The CSP scheme operates on and after 28 February 2022.
+
+<a id="LMS648159"></a>
+
+#### 5 Class of persons who may apply for grant (specified persons)
+
+(1) A person described in this clause may apply for a grant under the CSP scheme.
+
+(2) The person must be living, or (if a non-natural person) registered or otherwise established, in New Zealand and must be one of the following:
+
+- (a) an individual who is self-employed:
+- (b) a body corporate or an unincorporated body:
+- (c) a registered charity:
+- (d) an incorporated society:
+- (e) a post-settlement governance entity:
+- (f) a trust:
+- (g) a partnership (as defined in [sections 8](../../../act/public/2019/53-partnership-law-act-2019.md#LMS205985) and [9](../../../act/public/2019/53-partnership-law-act-2019.md#LMS205986) of the Partnership Law Act 2019):
+- (h) a department or organisation in the State services (as defined in [section 5](../../../act/public/2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020) that is approved by the Minister of Finance as a participant in the CSP scheme:
+- (i) a non-government organisation:
+- (j) a pre-revenue firm:
+- (k) a joint venture.
+
+(3) The person must have—
+
+- (a) experienced the revenue decline specified in [clause 6](#LMS648160) as a result of 1 or more of the COVID-19 circumstances described in [clause 4(1)](#LMS648154); and
+- (b) been operating the business or organisation in relation to which the revenue is received for a period of at least 1 month before 16 February 2022 (but *see* clause 9 if the person has not); and
+- (c) taken all reasonably practicable steps (if any) to minimise revenue losses.
+
+(4) If the person is, or is applying for a grant in relation to, a regulated business or service, the business or service must have been operating in compliance with the CVC requirements for both the comparator period and the affected revenue period.
+
+(5) The person must not have received, have an application pending for, or apply for or receive in future, funding under the Cultural Sector Emergency Relief Fund administered by the Ministry for Culture and Heritage (except in the case of any class of funding specified in eligibility requirements determined by the Commissioner).
+
+(6) In this clause,—
+
+**CVC requirements** means the CVC requirements specified in [subpart 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) of Part 2 of the COVID-19 Public Health Response (Protection Framework) Order 2021
+
+**regulated business or service** has the meaning given in [clause 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Order 2021.
+
+<a id="LMS648160"></a>
+
+#### 6 Revenue decline required before specified person applies for grant
+
+(1) For the purposes of [clause 5(3)(a)](#LMS648159), a specified person must have experienced a minimum 40% decline in revenue in relation to their business or organisation, which is calculated by comparing the following:
+
+- (a) the revenue received by the person during a 7-day period—
+  - (i) nominated by the person in accordance with the eligibility requirements set by the Commissioner; and
+  - (ii) that falls during the period beginning on 16 February 2022 and ending at the close of a date set by the Commissioner:
+- (b) the revenue received by the person during a 7-day period—
+  - (i) nominated by the person in accordance with the eligibility requirements set by the Commissioner; and
+  - (ii) that falls during the period beginning on 5 January 2022 and ending at the close of 15 February 2022 or within any other comparator period specified in eligibility requirements determined by the Commissioner that applies to that person’s business or organisation.
+
+(2) However, in the case of a person who is one of a commonly owned group of specified persons, those persons collectively must have a 40% decline in revenue, which is calculated by comparing the following:
+
+- (a) the revenue received by the commonly owned group of specified persons during the same affected revenue period:
+- (b) the revenue received by the commonly owned group of specified persons during the same comparator period.
+
+<a id="LMS648161"></a>
+
+#### 7 Amount of grant
+
+(1) The amount of the grant must be calculated under subclauses (2) and (3) (but a person who is one of a commonly owned group of specified persons may apply the modifications in [clause 8](#LMS648162)).
+
+(2) The amount of each grant is the lesser of the following:
+
+- (a) $4,000 plus an additional amount of $400 for each full-time equivalent worker employed by the person (up to a maximum of 50 full-time equivalent workers):
+- (b) 8 times the amount by which the eligible person’s revenue has declined (as calculated in accordance with clause 6 and declared by the person in their application).
+
+(3) For the purposes of calculating the number of full-time equivalent workers employed by a person, the number of full-time and part-time workers must be added together (applying [clause 3(2)](#LMS648153)), and if that addition produces a fraction it must be rounded up to the nearest whole number.
+
+<a id="LMS648162"></a>
+
+#### 8 Calculating number of workers for members of commonly owned group
+
+(1) A person who is one of a commonly owned group of specified persons may calculate the number of full-time equivalent workers it employs in accordance with [clause 7(2) and (3)](#LMS648161), as modified by this clause.
+
+(2) The person may count an employee of another member of the commonly owned group as their own employee if that employee regularly works for them.
+
+(3) In determining whether the employee is a full-time equivalent worker or a part-time equivalent worker, the person may only count the hours that the employee regularly works for them.
+
+(4) For the purposes of this clause, whether, and to what extent, an employee regularly works for a person must be established in accordance with the terms and conditions determined by the Commissioner.
+
+<a id="LMS648164"></a>
+
+#### 9 Businesses acquired after 16 January 2022
+
+(1) [Clause 6](#LMS648160) applies with the modifications in this clause if—
+
+- (a) the person applying for the grant (the **applicant**) has not been operating the business or organisation in relation to which the revenue is received for a period of at least 1 month before 16 February 2022; and
+- (b) the business or organisation in relation to which the revenue is received has been operating for a period of at least 1 month before 16 February 2022; and
+- (c) the applicant acquired that business or organisation from another person (the **vendor**) after 16 January 2022; and
+- (d) the nature and character of the business or organisation has not substantially changed between the comparator period and the affected revenue period.
+
+(2) Any revenue received by the vendor from operating that business or organisation in a comparator period is treated as having been received by the applicant for the purposes of the calculation involving that comparator period.
+
+(3) For the purposes of this clause, whether a business or an organisation has been acquired, and whether the nature and character of the business or organisation has not substantially changed, must be established in accordance with the terms and conditions determined by the Commissioner.
+
+Michael Webster,<br>Clerk of the Executive Council.
+
+<a id="LMS648166"></a>
+
+## Explanatory note
+
+**This note is not part of the order, but is intended to indicate its general effect.**
+
+This order, which comes into force on 28 February 2022, activates the COVID-19 Support Payments Scheme (Omicron Outbreak) . The order describes the class of specified persons who can apply for a grant under the scheme. Those persons must have—
+
+- experienced a minimum 40% decline in revenue in relation to a business or organisation during a nominated 7-day period (which must be as a result of the COVID-19 circumstances described in *[clause 4](#LMS648154)*):
+- been operating the business or organisation in relation to which the revenue is received for a period of at least 1 month before 16 February 2022 (or acquired it from another person who has done so):
+- taken reasonably practicable steps to minimise revenue losses:
+- been operating in compliance with the CVC requirements (whether the CVC or non-CVC rules), if applicable.
+
+A person who has received funding under the Cultural Sector Emergency Relief Fund administered by the Ministry for Culture and Heritage may not apply for the grant (except as specified in eligibility requirements determined by the Commissioner).
+
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
+
+Date of notification in *Gazette*: 24 February 2022.
+
+This order is administered by the Inland Revenue Department.
