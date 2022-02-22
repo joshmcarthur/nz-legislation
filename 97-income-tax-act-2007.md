@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2021-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2022-02-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 December 2021
+**Version as at:** 22 February 2022
 
 **Assent:** 1 November 2007
 
@@ -108360,6 +108360,8 @@ In this Act, unless the context requires otherwise,—
 
 **class of policies** means life insurance policies that have substantially the same terms and conditions, and that are priced by the life insurer using substantially the same assumptions
 
+**clean vehicle discount scheme** means the clean vehicle discount scheme administered by the New Zealand Transport Agency
+
 **close company**—
 
 - (a) means, at any time, a company to which 1 of the following applies:
@@ -113658,6 +113660,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **class**: amended (with effect on 1 April 2017), on 30 March 2021, by [section 135(11)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **class closing animal balance**: inserted (with effect on 28 March 2012), on 17 July 2013, by [section 98(11)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **class of policies**: inserted, on 1 July 2010, by [section 557(27)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **clean vehicle discount scheme**: inserted (with effect on 1 July 2021), on 22 February 2022, by [section 26](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536405) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 - Section YA 1 **close company** paragraph (a)(i): replaced, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **close company** paragraph (a)(ii): replaced, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **close company** paragraph (b): repealed (with effect on 1 April 2008), on 30 March 2017, by [section 288(9)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -119037,20 +119040,42 @@ The highest of the following amounts is the relevant amount for clause 4(c):
 - (a) the tax value of the vehicle under this schedule for whichever of person A or person B last used tax value for the vehicle under clause 1, immediately before the last disposal of the vehicle by that person:
 - (b) the cost of the vehicle to person A on the last acquisition of it by them.
 
+<a id="LMS648397"></a>
+
+#### 7B
+
+For the purposes of this schedule, if a person who owns a motor vehicle to which this schedule applies receives a payment under the clean vehicle discount scheme for the vehicle,—
+
+- (a) the cost price of the vehicle to the person on the first acquisition of it by them is net of the amount of the payment; and
+- (b) the cost of the vehicle to the person on the first acquisition of it by them is net of the amount of the payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 7B: inserted (with effect on 1 July 2021), on 22 February 2022, by [section 27(1)](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536406) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
 <a id="DLM1523329"></a>
 
 #### 8
 
 To determine the value of a benefit under clause 1—
 
-- (a) any GST paid on the acquisition of a vehicle by the owner or lessor of the vehicle is—
-  - (i) included in the cost price of the motor vehicle or in the calculation of the motor vehicle’s tax value:
+- (a) any GST paid on the acquisition of a vehicle by the owner or lessor of the vehicle is,—
+  - (i) subject to clause 7B, included in the cost price of the motor vehicle or in the calculation of the motor vehicle’s tax value:
   - (ii) not reduced by an amount of input tax on the supply of the vehicle to the owner or lessor:
 - (b) if, in the period of 2 years before the vehicle’s acquisition by the person providing it to the employee, the vehicle is owned by the person or by someone associated with them, the cost price is treated as being the highest one of the cost prices paid for the vehicle by the person or an associate since its manufacture:
 - (c) subject to paragraph (b), the cost price of the vehicle is treated as being equal to the vehicle’s market value if,—
   - (i) the cost to the person who acquires the vehicle is zero; or
   - (ii) the cost price is unable to be established to the satisfaction of the Commissioner by the person who acquires the vehicle; or
   - (iii) at the time the vehicle is acquired, the cost price to the person who acquires the vehicle is less than the market value because of an arrangement between that person and an associated person, and that arrangement has the purpose of defeating the intent and application of the FBT rules.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 8(a): amended (with effect on 1 July 2021), on 22 February 2022, by [section 27(2)](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536406) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Schedule 5 clause 8(a)(i): amended (with effect on 1 July 2021), on 22 February 2022, by [section 27(3)](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536406) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
 
 <a id="DLM1523330"></a>
 
@@ -137593,6 +137618,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): [sections 26](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536405), [27](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536406)
 
 Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52): [sections 9](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602694), [13](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602698), [15](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602701)
 
