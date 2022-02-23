@@ -9,9 +9,9 @@ assent: "2000-05-15"
 
 # Energy Efficiency and Conservation Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/14/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/14/en/2022-02-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 23 February 2022
 
 **Assent:** 15 May 2000
 
@@ -497,6 +497,7 @@ Every transferred employee becomes, on his or her transfer, an employee of the A
 
 - (a) prescribing minimum energy performance standards for energy-using products and services, including all vehicles:
 - (b) prescribing requirements in relation to the labelling of products, including all vehicles, in terms of their energy efficiency or proficiency in conserving energy:
+- (ba) prescribing requirements in relation to the labelling of vehicles in terms of their carbon dioxide emissions and any financial rebates receivable or charges payable relating to those emissions:
 - (c) requiring specified classes of persons to provide, on the request of the Authority, evidence in the specified form that a minimum energy performance standard prescribed under paragraph (a) has been complied with:
 - (d) prescribing, for the purposes of paragraphs (a) to (c), the form and manner of testing or verifying the energy performance of energy-using products and services, including vehicles:
 - (e) requiring, for the purposes of paragraphs (a) to (c), specified classes of persons to certify, in the prescribed form and manner, as to the energy performance of energy-using products and services, including vehicles:
@@ -524,6 +525,7 @@ Every transferred employee becomes, on his or her transfer, an employee of the A
 
 <details><summary>Amendment history</summary>
 
+- Section 36(1)(ba): inserted, on 23 February 2022, by [section 24](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536400) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 - Section 36(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1150,6 +1152,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): [section 24](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536400)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
