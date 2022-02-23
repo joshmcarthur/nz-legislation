@@ -10,9 +10,9 @@ gazetted: "2011-03-31"
 
 # Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2022-02-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 23 February 2022
 
 Anand Satyanand, Governor-General
 
@@ -133,7 +133,15 @@ In these regulations, unless the context otherwise requires,—
 
 (2) The Registrar must not issue a certificate of registration for a motor vehicle if the Police have advised the Registrar that the motor vehicle has been reported as having been stolen.
 
+(2A) The Registrar must not issue a certificate of registration for a motor vehicle if the fees or charges prescribed for the vehicle under [section 167(1)(j)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) for the purpose of [section 167A](../../../act/public/1998/110-land-transport-act-1998.md#LMS648522) of the Act have not been paid.
+
 (3) Certificates of registration are to be in such form as the Registrar may determine.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(2A): inserted, on 23 February 2022, by [section 29](../../../act/public/2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536409) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
 
 <a id="DLM2938324"></a>
 
@@ -2342,6 +2350,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): [section 29](../../../act/public/2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536409)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 125](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509253), [126](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473442)
 
