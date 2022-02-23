@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2021-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2022-02-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 November 2021
+**Version as at:** 23 February 2022
 
 **Assent:** 8 December 1998
 
@@ -145,6 +145,8 @@ An Act—
 
 **class exemption** means an exemption granted under [section 168D(1)(b)](#LMS481851)
 
+**clean vehicle discount scheme** has the same meaning as in [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003
+
 **Commissioner** means the Commissioner of Police
 
 **compulsory impairment test** means a test, carried out in a manner prescribed by the Minister of Police by notice (*see* subsection (6)), to determine whether a person’s capacity to drive is impaired
@@ -253,7 +255,7 @@ An Act—
   - (vi) the use of trailers towed by small passenger service vehicles to carry passengers' luggage; or
   - (vii) any service specified as an exempt goods service in the regulations or the rules
 
-**goods service licence** means a licence granted or deemed to be granted under subpart 3 of [Part 4A](#DLM434587) that authorises its holder to carry on a goods service
+**goods service licence** means a licence granted or deemed to be granted under [subpart 3](#DLM434601) of Part 4A that authorises its holder to carry on a goods service
 
 **goods service vehicle**—
 
@@ -307,7 +309,10 @@ An Act—
 - (d) the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567); and
 - (e) the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800)
 
-**land transport documents** means licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under this Act, the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), or the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800)
+**land transport documents** means—
+
+- (a) licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under this Act, the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), or the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800); and
+- (b) carbon dioxide accounts opened under [section 189(2)](#DLM435476)
 
 **land transport record** means a record of a decision or any other thing that is included in the register of land transport records established by [section 200E](#LMS411539)
 
@@ -328,6 +333,8 @@ An Act—
 **light rail vehicle** has the same meaning as in [section 4(1)](../2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005
 
 **light rental service vehicle** means a rental service vehicle having a gross vehicle mass of not more than 3 500 kg
+
+**light vehicle** means a motor vehicle that has a gross vehicle mass of not more than 3,500 kg
 
 **load**—
 
@@ -832,6 +839,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **breath screening test**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 2(1) **certificate of compliance**: inserted, on 29 December 2001, by [section 4(1)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128654) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 2(1) **class exemption**: inserted, on 1 April 2021, by [section 4](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290325) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+- Section 2(1) **clean vehicle discount scheme**: inserted, on 23 February 2022, by [section 4(1)](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536285) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 - Section 2(1) **commercial public transport service**: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 2(1) **compulsory impairment test**: inserted, on 1 November 2009, by [section 5(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014910) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **compulsory impairment test**: amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -890,7 +898,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **infringement offence** paragraph (ca): inserted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **invalid carriage**: repealed, on 22 June 2005, by [section 4(2)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **land transport Act**: inserted, on 1 September 2020, by [section 24(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
-- Section 2(1) **land transport documents**: amended, on 1 September 2020, by [section 24(8)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 2(1) **land transport documents**: replaced, on 23 February 2022, by [section 4(2)](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536285) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 - Section 2(1) **land transport record**: inserted, on 1 September 2020, by [section 24(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **land transport register** paragraph (a): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 2(1) **land transport register** paragraph (a): amended, on 1 October 2007, by [section 4(7)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -902,6 +910,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **licensed** paragraph (b): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **light rail vehicle**: inserted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **light rental service vehicle**: amended, on 11 August 2017, by [section 46(6)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) **light vehicle**: inserted, on 23 February 2022, by [section 4(1)](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536285) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **logbook**: amended, on 1 April 2021, by [section 24(9)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **logbook**: amended, on 1 October 2007, by [section 4(8)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -9618,11 +9627,11 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 1993 No 88 s 32
 
-2022-03-18
+2022-09-16
 
 [Land Transport Act 1998](#DLM433612)
 
-Subsections 139(8) to (13) and the heading above subsection (8) are repealed (by section 139(13)) when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 4) 2021 (https://gazette.govt.nz/notice/id/2021-go5311) comes into force on 18 December 2021, and renews the principal notice until 18 March 2022, under section 7 of Epidemic Preparedness Act 2006.
+Subsections 139(8) to (13) and the heading above subsection (8) are repealed (by section 139(13)) when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) That notice was renewed on 16 June 2022 and now expires on 16 September 2022 (Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2022) (https://gazette.govt.nz/notice/id/2022-sl2326), UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -10147,10 +10156,7 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 |  |  |  |
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for the [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) and [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md#DLM302187) and amendments to them** |  |  |
-| **Publication** | The maker must: | LA19 [ss 67(d)(iii)](../2019/58-legislation-act-2019.md#DLM7298346), [73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cls 14](../2019/58-legislation-act-2019.md#LMS208655), [23](../2019/58-legislation-act-2019.md#LMS8841) |
-|  | • notify it in the *Gazette* and specify a place where it is available for inspection free of charge and for purchase |  |
-|  | • make it available for inspection free of charge |  |
-|  | • make it available for purchase by members of the public at a reasonable price |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [ss 67(d)(iii)](../2019/58-legislation-act-2019.md#DLM7298346), [69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353), Sch 1 [cl 23](../2019/58-legislation-act-2019.md#LMS8841) |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
@@ -10288,7 +10294,9 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 - (f) subject to [Part 17](#DLM2214226),—
   - (i) specify when vehicles are to be registered, deregistered, or re-registered:
   - (ii) set out procedures to verify compliance with standards and requirements of the regulations and the rules:
-  - (iii) provide for the recording and making available of information about vehicles (including their systems, components, devices, fittings, and equipment).
+  - (iii) provide for the recording and making available of information about vehicles (including their systems, components, devices, fittings, and equipment):
+- (g) prescribe requirements for the provision of information and data related to vehicles in terms of their fuel or energy consumption, efficiency, or carbon dioxide emissions:
+- (h) prescribe formulas or methodologies for the purposes of determining the fuel or energy consumption, efficiency, or carbon dioxide emissions of a vehicle, including to estimate a value where information or data is incomplete or a test cycle other than the approved test cycle (within the meaning of [section 172(1)](#DLM435427)) has been used:
 
 (2) Ordinary rules under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -10321,6 +10329,8 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 
 - Section 155(1)(ea): inserted, on 16 January 2006, by [section 75](../2005/77-land-transport-amendment-act-2005.md#DLM352969) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 155(1)(f): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 155(1)(g): inserted, on 23 February 2022, by [section 5](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS604283) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+- Section 155(1)(h): inserted, on 23 February 2022, by [section 5](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS604283) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 - Section 155(2): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -10419,6 +10429,7 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 
 - (a) provide for the identification, classification, registration, licensing, inspection, and audit of all or any of the following:
   - (i) vehicles:
+  - (ia) vehicle importers (as defined in [section 172(1)](#LMS649413)):
   - (ii) road users:
   - (iii) transport service operators:
   - (iv) transport services:
@@ -10490,6 +10501,7 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 
 <details><summary>Amendment history</summary>
 
+- Section 158(1)(a)(ia): inserted, on 23 February 2022, by [section 6](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS604296) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 - Section 158(1)(a)(ix): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 158(1)(b)(vi)(A): amended, on 22 June 2005, by [section 76(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 158(1)(b)(vi)(C): amended, on 1 October 2017, by [section 87(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960887) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -10530,6 +10542,7 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 (1) Without limiting the general power to make rules under [section 152](#DLM435179), ordinary rules may require that a land transport document be held by or in respect of all or any of the following:
 
 - (a) vehicles:
+- (aa) vehicle importers (as defined in [section 172(1)](#LMS649413)):
 - (b) road users:
 - (c) transport service operators:
 - (d) transport services:
@@ -10579,6 +10592,7 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 
 <details><summary>Amendment history</summary>
 
+- Section 159(1)(aa): inserted, on 23 February 2022, by [section 7](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS604310) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 - Section 159(1)(i): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 159(3): amended, on 1 April 2021, by [section 115(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286795) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 159(3)(a): amended, on 1 October 2007, by [section 77](../2005/77-land-transport-amendment-act-2005.md#DLM352971) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -11010,6 +11024,12 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 
 1962 No 135 [ss 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [199](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md); 1993 No 88 s 33
 
+2023-07-01
+
+[Land Transport (Clean Vehicle Discount Scheme Charges) Regulations 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/52-land-transport-clean-vehicle-discount-scheme-charges-regulations-2022.md)
+
+These regulations must be confirmed by an Act before the close of 30 June 2023, otherwise they will be revoked on the close of that date.
+
 **Example**
 
 |  |  |  |
@@ -11048,6 +11068,140 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 - Section 167(2)(a)(iv): amended, on 10 May 2011, by [section 87(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231272) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 167(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="LMS648522"></a>
+
+#### 167A Regulations imposing fees and charges for purposes of clean vehicle discount scheme
+
+(1) Without limiting the generality of [section 167(1)(j)](#DLM435407), regulations for the purpose of promoting the transition of New Zealand’s light vehicle fleet to zero- and low-emission vehicles and reducing vehicle carbon dioxide emissions may be made under that provision providing for fees and charges to be paid in relation to the carbon dioxide emissions of imported new and used light vehicles.
+
+(2) Subsection (1) is subject to subsections (5) and (7).
+
+(3) Regulations made under [section 167(1)(j)](#DLM435407) for the purpose specified in subsection (1) may—
+
+- (a) do any of the things specified in [section 168(4)(a), (aa), (ab), and (d) to (h)](#DLM435411):
+- (b) prescribe any vehicle or class of vehicle as excluded from the definition of light vehicle for the purposes of the regulations:
+- (c) apply, with any necessary modifications, provisions of this Act concerning the manner in which carbon dioxide emissions of vehicles must be determined for the purposes of the regulations:
+- (d) prescribe, for the purposes of applying [section 174](#LMS649416) in the regulations, how the carbon dioxide emissions of an imported vehicle must be determined, which may be in accordance with a land transport rule:
+- (e) provide for unpaid fees or charges to be recoverable as a debt due to the Crown.
+
+(4) Different rates of fees or charges, or both, may be prescribed or fixed in respect of different classes of vehicles or on any other differential basis.
+
+(5) Regulations under [section 167(1)(j)](#DLM435407) for the purpose specified in subsection (1) may be made only on the recommendation of the Minister in accordance with subsection (7).
+
+(6) Before recommending the making of regulations, the Minister must consult such persons as the Minister considers appropriate.
+
+(7) The Minister must not recommend the making of regulations unless the Minister is satisfied—
+
+- (a) that the fees or charges are appropriate to sustain a scheme designed to increase consumer demand for zero- and low-emission vehicles and decrease consumer demand for high-emission vehicles:
+- (b) that the imposition and level of fees or charges are appropriate, after considering—
+  - (i) the variety and availability of zero- and low-emission vehicles expected to enter the New Zealand light vehicle market in the following 12 to 24 months; and
+  - (ii) the market behaviour of consumers, including the nature of any continued demand for high-emission vehicles; and
+  - (iii) international and domestic climate change ambitions and commitments; and
+  - (iv) the anticipated impact of the fees and charges on the market; and
+  - (v) whether the estimated revenue to be received from the charges is sufficient to meet the costs and expenses of the clean vehicle discount scheme funded under [section 9(1E) and (1F)](../2003/118-land-transport-management-act-2003.md#DLM227132) of the Land Transport Management Act 2003.
+
+<details><summary>Amendment history</summary>
+
+- Section 167A: inserted, on 23 February 2022, by [section 8](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536289) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649474"></a>
+
+#### 167B Regulations setting fees and charges for purpose of Part 13 (clean vehicle standard) requirements to import vehicles with zero carbon dioxide emissions
+
+(1) Without limiting the generality of [section 167(1)(j)](#DLM435407), regulations for the purpose set out in [section 170](#LMS649381) may be made under section 167(1)(j) setting fees and charges payable by vehicle importers for not including, among the vehicles they imported in any given year, the minimum proportion of vehicles with zero carbon dioxide emissions required under regulations made under [section 167C(1)(k)](#LMS649475).
+
+(2) Subsection (1) is subject to subsection (6).
+
+(3) Different rates of fees or charges, or both, may be prescribed or fixed in respect of different classes of vehicles or on any other differential basis.
+
+(4) [Section 167A(3)(a) to (e)](#LMS648522) applies to any regulations made under [section 167(1)(j)](#DLM435407) for the purpose specified in subsection (1).
+
+(5) Before recommending the making of regulations, the Minister must consult such persons as the Minister considers appropriate.
+
+(6) The Minister must not recommend the making of regulations unless the Minister is satisfied—
+
+- (a) that the fees and charges are appropriate to increase the supply and availability of vehicles with zero carbon dioxide emissions; and
+- (b) that the imposition and level of charges and fees are appropriate after considering international and domestic climate change ambitions and commitments.
+
+<details><summary>Amendment history</summary>
+
+- Section 167B: inserted, on 23 February 2022, by [section 8](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536289) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649475"></a>
+
+#### 167C Regulations for purposes of Part 13 (clean vehicle standard)
+
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+
+- (a) declaring, for the purposes of the definition of excluded vehicle in [section 172](#LMS649413), excluded vehicles for the purposes of [Part 13](#LMS649463):
+- (b) declaring, for the purposes of the definition of Type A vehicle in [section 172](#LMS649413), a vehicle to be a Type A vehicle for the purposes of [Part 13](#LMS649463):
+- (c) declaring, for the purposes of the definition of Type B vehicle in [section 172](#LMS649413), a vehicle to be a Type B vehicle for the purposes of [Part 13](#LMS649463):
+- (d) prescribing the process for approving a person as a category 1 light vehicle importer:
+- (e) prescribing criteria for the approval of a person as a category 1 light vehicle importer:
+- (f) prescribing the process for suspending or revoking the approval of a person as a category 1 light vehicle importer:
+- (g) prescribing criteria for suspending or revoking the approval of a person as a category 1 light vehicle importer:
+- (h) prescribing provisions that apply to a person whose approval as a category 1 light vehicle importer is suspended or revoked, for the purpose of transitioning from the law applicable to the person under this Part immediately before the suspension or revocation to the law that applies or has effect immediately after:
+- (i) prescribing, for the purposes of [section 174](#LMS649416), how the carbon dioxide emissions of an imported vehicle must be determined, which may be in accordance with a land transport rule:
+- (j) prescribing targets for the level of carbon dioxide emissions from light vehicles imported annually, and matters relating to those targets, including—
+  - (i) separate targets for different classes of imported vehicles; and
+  - (ii) targets adjusted for vehicle weights; and
+  - (iii) formulas for calculating targets, including vehicle weight-adjusted targets; and
+  - (iv) targets in respect of any calendar year after 2027, beginning on 1 January of the relevant calendar year:
+- (k) requiring vehicle importers to include, among the vehicles they import in any given year, a minimum proportion of vehicles with zero carbon dioxide emissions:
+- (l) prescribing procedures and requirements for the purposes of banking and transferring carbon dioxide credits:
+- (m) prescribing procedures and requirements for deferring an obligation to meet carbon dioxide emissions targets:
+- (n) providing for the refund or waiver, or enabling the refund or waiver, of charges imposed under [section 177](#LMS649424):
+- (o) providing for unpaid charges under [section 177](#LMS649424) to be recoverable as a debt due to the Crown:
+- (p) prescribing information to be contained in carbon dioxide accounts:
+- (q) prescribing the manner in which carbon dioxide accounts must be operated:
+- (r) prescribing, for the purposes of [section 186](#LMS649438), requirements in respect of the allocation of account numbers for carbon dioxide accounts:
+- (s) prescribing, for the purposes of [section 188(2)](#LMS649440), the manner in which a person may apply for information contained in the record of carbon dioxide accounts:
+- (t) prescribing, for the purposes of [section 188(3)](#LMS649440), requirements for the keeping and operation of the record of carbon dioxide accounts:
+- (u) prescribing, for the purposes of [section 194(1)](#LMS649450), data and information to be collected:
+- (v) prescribing, for the purposes of any provision of [Part 13](#LMS649463) that requires a thing to be done in a prescribed manner, or for the purposes of any provision in this section that empowers regulations to prescribe the manner in which something must be done, the manner in which the thing must be done, including prescribing—
+  - (i) by whom, when, where, and how the thing must be done:
+  - (ii) the form that must be used in connection with the thing:
+  - (iii) requirements with which evidence or documents that are provided in connection with the thing must comply:
+  - (iv) that fees and charges must be paid in connection with doing the thing:
+- (w) providing for any other matter contemplated by [Part 13](#LMS649463), necessary for its administration, or necessary for giving it full effect.
+
+(2) Subsection (1)(j)(iv) is subject to subsection (3).
+
+(3) Regulations may be made under subsection (1)(j)(iv) only on the recommendation of the Minister, and the Minister must, before making a recommendation,—
+
+- (a) consult such persons as the Minister considers appropriate; and
+- (b) take into account—
+  - (i) the expected reduction in vehicle carbon dioxide emissions resulting from the targets; and
+  - (ii) the expected impact of the targets on vehicle safety, affordability, and availability; and
+- (c) be satisfied—
+  - (i) that the targets are set at an appropriate level to increase the supply of zero- and low-emission vehicles in the market; and
+  - (ii) that the targets are consistent with transport-specific policies and strategies set out in the emissions reduction plan made under [section 5ZG](../2002/40-climate-change-response-act-2002.md#LMS282043) of the Climate Change Response Act 2002 for meeting the emissions budget set under that Act.
+
+(4) Nothing in this section limits [section 167](#DLM435407) or [168](#DLM435411).
+
+(5) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+|  |  |  |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 167C: inserted, on 23 February 2022, by [section 8](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536289) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 
 </details>
 
@@ -11150,13 +11304,14 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 
 <a id="LMS375181"></a>
 
-#### 168AA Land transport revenue to be paid into national land transport fund
+#### 168AA Land transport revenue to be paid into Crown Bank Account
 
 All fees and charges (excluding applicable refunds and goods and services tax) identified in regulations made under this Part as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) must be paid into a Crown Bank Account and treated as land transport revenue.
 
 <details><summary>Amendment history</summary>
 
 - Section 168AA: inserted, on 1 July 2020, by [section 19](../2020/33-land-transport-rail-legislation-act-2020.md#LMS328699) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+- Section 168AA heading: amended, on 23 February 2022, by [section 9](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536290) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 
 </details>
 
@@ -11471,6 +11626,779 @@ The functions of the Minister under this Act are—
 <details><summary>Amendment history</summary>
 
 - Section 169A: inserted, on 1 December 2004, by [section 6](../2004/96-land-transport-amendment-act-2004.md#DLM321268) of the Land Transport Amendment Act 2004 (2004 No 96).
+
+</details>
+
+<a id="LMS649463"></a>
+
+## Part 13 Clean vehicle standard
+
+<details><summary>Amendment history</summary>
+
+- Part 13: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649417"></a>
+
+### Subpart 1 Preliminary provisions
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649381"></a>
+
+#### 170 Purpose of this Part
+
+The purpose of this Part is to achieve a rapid reduction in carbon dioxide emissions from light vehicles imported into New Zealand, to assist New Zealand in meeting its 2050 target and emissions budgets under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) and its domestic and international climate change ambitions and commitments.
+
+<details><summary>Amendment history</summary>
+
+- Section 170: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649382"></a>
+
+#### 171 Application of this Part
+
+This Part applies to light vehicles imported into New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 171: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649413"></a>
+
+#### 172 Interpretation in this Part
+
+(1) In this Part, unless the context otherwise requires,—
+
+**approved test cycle** means the WLTP
+
+**category 1 light vehicle importer** means a person who carries on the business of importing new or used light vehicles and whom the Director approves as a category 1 light vehicle importer under the regulations
+
+**category 1 light vehicle importer fleet target** means a vehicle carbon dioxide emissions target for a category 1 light vehicle importer calculated in accordance with the formula prescribed by the regulations
+
+**category 2 light vehicle importer** means any person who imports a new or used light vehicle and who is not a category 1 light vehicle importer
+
+**category 2 light vehicle importer target** means a vehicle carbon dioxide emissions target calculated for a category 2 light vehicle importer, in respect of a vehicle, in accordance with the formula prescribed by the regulations
+
+**excluded vehicle** means a vehicle declared by the regulations to be an excluded vehicle for the purposes of this Part
+
+**imported** has the meaning given in [section 173](#LMS649415)
+
+**new**, in relation to a light vehicle, means a vehicle that is not a used vehicle
+
+**obligation year** means the relevant calendar year starting on 1 January and ending on the close of 31 December
+
+**regulations** means regulations made under [section 167C](#LMS649475)
+
+**Type A vehicle** means—
+
+- (a) a light motor vehicle that—
+  - (i) is constructed primarily for the carriage of passengers and has not more than 9 seating positions (including the driver’s seating position); and
+  - (ii) either has at least 4 wheels or has 3 wheels and a gross vehicle mass exceeding 1,000 kg; and
+  - (iii) is not an excluded vehicle:
+- (b) any vehicle or class of vehicle that is declared by the regulations to be a Type A vehicle for the purposes of this Part
+
+**Type B vehicle** means—
+
+- (a) a light motor vehicle that—
+  - (i) is constructed primarily for—
+    - (A) the carriage of passengers and has more than 9 seating positions (including the driver’s seating position); or
+    - (B) the carriage of goods and either has at least 4 wheels or has 3 wheels and a gross vehicle mass exceeding 1,000 kg; and
+  - (ii) is not an excluded vehicle:
+- (b) any vehicle or class of vehicle that is declared by the regulations to be a Type B vehicle for the purposes of this Part
+
+**used**, in relation to a light vehicle, means a vehicle that has been registered under any of the following:
+
+- (a) [Part 17](#DLM2214226) of this Act:
+- (b) the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md):
+- (c) the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md):
+- (d) any corresponding enactment of another country
+
+**vehicle importer** means, as the case may require,—
+
+- (a) a category 1 light vehicle importer:
+- (b) a category 2 light vehicle importer
+
+**WLTP** means the three-phase variant of the Worldwide Harmonised Light Vehicles Test Procedure cycle as specified in UN Regulation No. 154.
+
+(2) A reference in this Part to a specified level of vehicle carbon dioxide emissions is a reference to the number of grams of carbon dioxide emitted per kilometre measured in accordance with the WLTP.
+
+<details><summary>Amendment history</summary>
+
+- Section 172: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649415"></a>
+
+#### 173 Meaning of imported
+
+For the purposes of this Part, a vehicle is **imported** into New Zealand at the point at which the vehicle is certified for entry under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 173: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649416"></a>
+
+#### 174 Measurement and determination of carbon dioxide emissions
+
+(1) For the purposes of this Part, carbon dioxide emissions from imported light vehicles must be measured in grams per kilometre based on the approved test cycle.
+
+(2) The carbon dioxide emissions of an imported light vehicle are the amount determined in accordance with the regulations or rules made under this Act.
+
+(3) If the carbon dioxide emissions of a vehicle have been determined using a test cycle other than the approved test cycle, the carbon dioxide emissions of the vehicle must be determined in accordance with the regulations or rules made under this Act, which may include estimating the carbon dioxide emissions that would have been expected if the vehicle had been tested using the approved test cycle.
+
+<details><summary>Amendment history</summary>
+
+- Section 174: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649449"></a>
+
+### Subpart 2 Clean vehicle standard
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+### Targets for reducing carbon dioxide emissions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649420"></a>
+
+#### 175 Targets for reducing carbon dioxide emissions
+
+(1) The targets for the purposes of calculating the weight-adjusted target applicable to each vehicle importer in accordance with the regulations are,—
+
+- (a) for the calendar year beginning on 1 January 2023,—
+  - (i) for Type A vehicles, 145 grams; and
+  - (ii) for Type B vehicles, 218.3 grams; and
+- (b) for the calendar year beginning on 1 January 2024,—
+  - (i) for Type A vehicles, 133.9 grams; and
+  - (ii) for Type B vehicles, 201.9 grams; and
+- (c) for the calendar year beginning on 1 January 2025,—
+  - (i) for Type A vehicles, 112.6 grams; and
+  - (ii) for Type B vehicles, 155 grams; and
+- (d) for the calendar year beginning on 1 January 2026,—
+  - (i) for Type A vehicles, 84.5 grams; and
+  - (ii) for Type B vehicles, 116.3 grams; and
+- (e) for the calendar year beginning on 1 January 2027 and, subject to paragraph (f), any subsequent year,—
+  - (i) for Type A vehicles, 63.3 grams; and
+  - (ii) for Type B vehicles, 87.2 grams; and
+- (f) for any calendar year after 2027, any target set by regulations made under [section 167C(1)(j)(iv)](#LMS649475).
+
+(2) Every reference to **grams** in subsection (1) must be read as a reference to grams of carbon dioxide per kilometre.
+
+<details><summary>Amendment history</summary>
+
+- Section 175: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649421"></a>
+
+#### 175A Minister must review targets
+
+(1) The Minister must, not later than 30 June 2024, initiate a review of the targets for reducing carbon dioxide emissions set out in [section 175](#LMS649420) or prescribed in any regulations made under [section 167C(1)(j)(iv)](#LMS649475).
+
+(2) The review must take into account—
+
+- (a) the anticipated impact of the targets on vehicle carbon dioxide emissions, vehicle safety, and the affordability and availability of vehicles; and
+- (b) the levels of ambition of other jurisdictions, in terms of their existing and proposed carbon dioxide emissions targets; and
+- (c) any other matter the Minister considers relevant in carrying out the review.
+
+(3) The review may be undertaken by any method the Minister considers appropriate.
+
+(4) In conducting the review, the Minister must consult such persons as the Minister considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 175A: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+### Category 1 light vehicle importers: obligations and ways of complying with targets
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649423"></a>
+
+#### 176 Category 1 light vehicle importers: annual, fleet-based compliance regime applies
+
+(1) A category 1 light vehicle importer must comply with the targets on an annual basis in relation to the fleet of Type A vehicles, the fleet of Type B vehicles, or (if they imported both Type A and Type B vehicles) each of those fleets of vehicles they imported in the relevant obligation year.
+
+(2) The actual average vehicle carbon dioxide emissions across a fleet of vehicles imported by a category 1 light vehicle importer in an obligation year must be less than or equal to the category 1 light vehicle importer fleet target applicable to that importer for the relevant vehicle type of that fleet, calculated in accordance with the formula prescribed by the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 176: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649424"></a>
+
+#### 177 Charges payable by category 1 light vehicle importer if carbon dioxide emissions targets exceeded
+
+(1) If the actual average vehicle carbon dioxide emissions across the fleet of vehicles imported by a category 1 light vehicle importer in an obligation year exceed the category 1 light vehicle importer fleet target, the charges calculated in accordance with subsection (2) apply, unless—
+
+- (a) there are sufficient carbon dioxide credits available in the importer’s carbon dioxide account to offset the excess emissions (whether such credits may have resulted from banking overachievement under [section 178](#LMS649426) or from 1 or more transfers of carbon dioxide credits into the importer’s carbon dioxide account under [section 180](#LMS649430)); or
+- (b) the importer can defer their obligation under [section 179](#LMS649429).
+
+(2) The charges are,—
+
+- (a) from 1 January 2023,—
+  - (i) $22.50 per gram of carbon dioxide in excess multiplied by the number of used vehicles in the fleet; and
+  - (ii) $45.00 per gram of carbon dioxide in excess multiplied by the number of new vehicles in the fleet; and
+- (b) from 1 January 2025,—
+  - (i) $33.75 per gram of carbon dioxide in excess multiplied by the number of used vehicles in the fleet; and
+  - (ii) $67.50 per gram of carbon dioxide in excess multiplied by the number of new vehicles in the fleet.
+
+(3) The charges payable under this section are land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
+
+<details><summary>Amendment history</summary>
+
+- Section 177: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649426"></a>
+
+#### 178 Category 1 light vehicle importer may bank overachievement of carbon dioxide emissions target
+
+(1) If the actual average vehicle carbon dioxide emissions across the fleet of vehicles imported by a category 1 light vehicle importer in an obligation year are less than the fleet target applicable to that importer, the excess reduction in emissions may be carried forward to the next obligation year (**banked**) in the vehicle importer’s carbon dioxide account in accordance with the regulations.
+
+(2) Banking provides that the vehicle importer’s carbon dioxide account for the next obligation year will be credited by the amount carried forward.
+
+(3) Carbon dioxide credits banked in an importer’s carbon dioxide account expire 3 years from the end of the year in which the credits accrue.
+
+<details><summary>Amendment history</summary>
+
+- Section 178: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649429"></a>
+
+#### 179 Category 1 light vehicle importer may defer obligation
+
+(1) This section applies in relation to obligation years 2023, 2024, and 2025.
+
+(2) A category 1 light vehicle importer may apply to the Director, in accordance with the regulations, to defer their obligation to meet the category 1 light vehicle importer fleet target for an applicable obligation year (**year 1**) until the following obligation year (**year 2**).
+
+(3) If a category 1 light vehicle importer defers their year 1 obligation until year 2, the importer must, at the end of year 2, ensure that they have met or bettered both the year 1 and the year 2 fleet targets.
+
+(4) If the vehicle importer does not meet the year 1 and year 2 fleet targets, the charges in [section 177](#LMS649424) apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 179: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649430"></a>
+
+#### 180 Category 1 light vehicle importer may transfer carbon dioxide credits
+
+(1) A category 1 light vehicle importer who imports new vehicles may transfer carbon dioxide credits in their carbon dioxide account to the carbon dioxide account of another light vehicle importer who imports new vehicles, in accordance with the regulations.
+
+(2) A category 1 light vehicle importer who imports used vehicles may transfer carbon dioxide credits in their carbon dioxide account to the carbon dioxide account of another light vehicle importer who imports used vehicles, in accordance with the regulations.
+
+(3) No transfer may be made under subsection (1) or (2) between a carbon dioxide account relating to new vehicles and a carbon dioxide account relating to used vehicles.
+
+<details><summary>Amendment history</summary>
+
+- Section 180: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+### Category 2 light vehicle importers: obligations and ways of complying with targets
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649432"></a>
+
+#### 181 Category 2 light vehicle importers: vehicle-by-vehicle compliance regime applies
+
+(1) A category 2 light vehicle importer must ensure that each vehicle they import in an obligation year complies with the category 2 light vehicle importer target that applies in respect of that vehicle.
+
+(2) The vehicle emissions targets applicable in respect of Type A and Type B vehicles imported by a category 2 light vehicle importer must be calculated in accordance with the formulas prescribed by the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 181: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649433"></a>
+
+#### 182 Charges payable by category 2 light vehicle importer if emissions targets exceeded
+
+(1) If the carbon dioxide emissions of a vehicle imported by a category 2 light vehicle importer exceed the category 2 light vehicle importer target, the charges set out in subsection (2) apply unless there are sufficient credits available in the importer’s carbon dioxide account (whether such credits may have resulted from banking overachievement under [section 183](#LMS649434) or from 1 or more transfers into the importer’s account under [section 184](#LMS649435)) to offset the excess emissions.
+
+(2) The charges are,—
+
+- (a) from 1 January 2023,—
+  - (i) $18.00 per gram of carbon dioxide by which a used vehicle exceeds its target; and
+  - (ii) $36.00 per gram of carbon dioxide by which a new imported vehicle exceeds its target; and
+- (b) from 1 January 2025,—
+  - (i) $27.00 per gram of carbon dioxide by which a used vehicle exceeds its target; and
+  - (ii) $54.00 per gram of carbon dioxide by which a new vehicle exceeds its target.
+
+(3) The charges payable under this section are land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
+
+<details><summary>Amendment history</summary>
+
+- Section 182: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649434"></a>
+
+#### 183 Category 2 light vehicle importer may bank overachievement of carbon dioxide emissions
+
+(1) If the carbon dioxide emissions of a vehicle imported by a category 2 light vehicle importer are less than the category 2 light vehicle importer target in respect of that vehicle, the overachievement may be banked in the importer’s carbon dioxide account in accordance with the regulations.
+
+(2) [Section 178(3)](#LMS649426) applies to any credits banked under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 183: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649435"></a>
+
+#### 184 Category 2 light vehicle importer may transfer carbon dioxide credits
+
+(1) A category 2 light vehicle importer who imports new vehicles may transfer carbon dioxide credits in their carbon dioxide account to the carbon dioxide account of another light vehicle importer who imports new vehicles, in accordance with the regulations.
+
+(2) A category 2 light vehicle importer who imports used vehicles may transfer carbon dioxide credits in their carbon dioxide account to the carbon dioxide account of another light vehicle importer who imports used vehicles, in accordance with the regulations.
+
+(3) No transfer may be made under subsection (1) or (2) between a carbon dioxide account relating to new vehicles and a carbon dioxide account relating to used vehicles.
+
+<details><summary>Amendment history</summary>
+
+- Section 184: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+### Carbon dioxide accounts: general provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649437"></a>
+
+#### 185 Vehicle importers must hold carbon dioxide accounts
+
+(1) Every vehicle importer who imports a light vehicle on or after 1 December 2022 must hold a carbon dioxide account with the Director.
+
+(2) The account must contain the information and be operated in the manner prescribed by the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 185: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649438"></a>
+
+#### 186 Director must allocate unique numbers for carbon dioxide accounts
+
+The Director must, in accordance with the regulations, allocate a unique account number to each carbon dioxide account when the account is opened.
+
+<details><summary>Amendment history</summary>
+
+- Section 186: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649439"></a>
+
+#### 187 Carbon dioxide account information required for vehicle importation
+
+On and after 1 December 2022, no light vehicle may be certified for entry under this Act, unless—
+
+- (a) the carbon dioxide account number of the vehicle importer has been provided to the Director; and
+- (b) the carbon dioxide emissions of the vehicle have been recorded in the vehicle importer’s carbon dioxide account.
+
+<details><summary>Amendment history</summary>
+
+- Section 187: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649440"></a>
+
+#### 188 Director to keep accessible record of carbon dioxide accounts
+
+(1) The Director must establish and maintain a record of all carbon dioxide holders and the carbon dioxide account number that corresponds to each account holder.
+
+(2) Any person may apply to the Director for information contained in the record, in accordance with the regulations, for any of the purposes in subsection (3)(a) or (b).
+
+(3) The Director must maintain and operate the record in a manner that—
+
+- (a) allows members of the public to verify whether a person holds a current carbon dioxide account and whether an account number is correct; and
+- (b) facilitates the transfer of carbon dioxide credits between account holders; and
+- (c) complies with any requirements prescribed by the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 188: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+### Opening, closing, and suspension of carbon dioxide accounts
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649442"></a>
+
+#### 189 Opening carbon dioxide accounts
+
+(1) Any person who intends to import a light vehicle into New Zealand may apply to the Director to open a carbon dioxide account by submitting an application in the manner prescribed by the regulations, accompanied by the prescribed fee (if any).
+
+(2) The Director must open a carbon dioxide account on receipt of an application under subsection (1) if the Director is satisfied that—
+
+- (a) the application complies with the prescribed requirements; and
+- (b) if the applicant intends to import new vehicles, the applicant does not already hold a carbon dioxide account that relates to new vehicles; and
+- (c) if the applicant intends to import used vehicles, the applicant does not already hold a carbon dioxide account that relates to used vehicles.
+
+<details><summary>Amendment history</summary>
+
+- Section 189: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649443"></a>
+
+#### 190 Carbon dioxide account holder may require Director to close account
+
+(1) A person who holds a carbon dioxide account may require the Director to close their account.
+
+(2) The requirement must be made in the manner prescribed by the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 190: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649445"></a>
+
+#### 191 When Director may close carbon dioxide accounts
+
+(1) The Director may close a carbon dioxide account—
+
+- (a) if the Director receives a requirement from the account holder to close the account; or
+- (b) where the Director has not received a requirement from the account holder, if the Director has given the account holder reasonable notice and the Director is satisfied that the account holder no longer requires the account.
+
+(2) For the purposes of subsection (1)(b), **reasonable notice** means notice in writing to the account holder of the Director’s intention to close the account and sufficient opportunity in the circumstances for the account holder to make submissions to the Director regarding the account holder’s need to retain the account.
+
+<details><summary>Amendment history</summary>
+
+- Section 191: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649447"></a>
+
+#### 192 Director may suspend carbon dioxide accounts
+
+(1) The Director may suspend the operation of a carbon dioxide account for a period not exceeding 5 years if—
+
+- (a) the Director is satisfied that the account holder has failed to comply with specified provisions of this Part or the regulations and the Director has given the account holder reasonable notice; or
+- (b) the account holder has been convicted of an offence under this Part and the Director considers suspension of the account for the relevant period to be necessary for the purpose of maintaining the integrity of the clean vehicle standard.
+
+(2) For the purposes of subsection (1)(a), **reasonable notice** means notice in writing to the account holder of the Director’s intention to suspend the account and sufficient opportunity in the circumstances for the account holder to comply with the specified provisions of this Part or the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 192: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649448"></a>
+
+#### 193 Application of general right of appeal to District Court
+
+[Section 106](#DLM435083) (which provides for a general right of appeal to the District Court against decisions made by the Director in respect of the grant, issue, revocation, or suspension of a land transport document sought or held by a person) applies in respect of a carbon dioxide account—
+
+- (a) as if every reference to the grant, issue, revocation, or suspension of a land transport document were a reference to the opening, closing, or suspension of a carbon dioxide account; and
+- (b) with all other necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 193: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649462"></a>
+
+### Subpart 3 Information gathering and enforcement powers
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649450"></a>
+
+#### 194 Requirement to collect and keep information and records for purposes of clean vehicle standard
+
+(1) A vehicle importer must, in relation to each vehicle they import,—
+
+- (a) collect the data and information prescribed (if any); and
+- (b) keep records of the data and information in the prescribed manner (if any); and
+- (c) keep sufficient information to enable the Director to verify, in relation to each obligation year, the vehicle importation, charges payable, and charges paid.
+
+(2) The data, records, and information specified in subsection (1)(a) to (c) must be kept for a period of at least 7 years after the end of the year to which they relate.
+
+<details><summary>Amendment history</summary>
+
+- Section 194: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649451"></a>
+
+#### 195 Offence in relation to failure to collect data and keep records for purposes of clean vehicle standard
+
+(1) A vehicle importer commits an offence against this Act if the vehicle importer, without reasonable excuse, fails to comply with [section 194](#LMS649450).
+
+(2) A person who is convicted of an offence against subsection (1) is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $15,000:
+- (b) in the case of a body corporate, to a fine not exceeding $75,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 195: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649452"></a>
+
+#### 196 Offence of knowingly producing false records or information
+
+(1) A vehicle importer commits an offence against this Act if the vehicle importer knowingly or recklessly, in relation to the administration or enforcement of the clean vehicle standard under this Part, provides to the Director information that is false or misleading.
+
+(2) A person who is convicted of an offence against subsection (1) is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $15,000:
+- (b) in the case of a body corporate, to a fine not exceeding $75,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 196: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649453"></a>
+
+#### 197 Inspection of records or other information
+
+(1) The Director may require a vehicle importer to produce for inspection any records or other information in the vehicle importer’s possession or control that the Director reasonably considers necessary to establish compliance with the requirements and obligations of the clean vehicle standard.
+
+(2) The Director may, in relation to any records or other information produced under subsection (1),—
+
+- (a) inspect and make copies of, or take extracts from, the records or other information:
+- (b) where the vehicle importer chooses to produce the records or other information at their premises or any other place of inspection,—
+  - (i) make copies of the records or other information at the place of inspection:
+  - (ii) remove the records or other information if the Director is satisfied that it is impracticable to copy the records or other information at the place of inspection.
+
+(3) If the Director removes any records or other information under subsection (2)(b)(ii), the Director must—
+
+- (a) issue a receipt for the records or other information to the person from whom the records or other information was taken; and
+- (b) return the records or other information as soon as practicable; and
+- (c) for as long as the Director holds the records or other information, allow the person from whom the records or other information was taken to inspect, and obtain copies of, the records or other information at any reasonable time at the premises where the records or other information is held.
+
+<details><summary>Amendment history</summary>
+
+- Section 197: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649454"></a>
+
+#### 197A Offence in relation to production of records or other information
+
+(1) A vehicle importer commits an offence against this Act if the vehicle importer, without reasonable excuse, fails or refuses to comply with a requirement made under [section 197](#LMS649453) in relation to the production of records or other information.
+
+(2) A person who is convicted of an offence against subsection (1) is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $15,000:
+- (b) in the case of a body corporate, to a fine not exceeding $75,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 197A: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649456"></a>
+
+#### 197B Director may require person to supply information, produce documents, or give evidence
+
+(1) If the Director considers it necessary or desirable for the purposes of performing or exercising the Director’s functions, powers, or duties under this Part, the Director may, by notice in writing, require a person—
+
+- (a) to supply to the Director, within the time and in the manner specified in the notice, any information or class of information specified in the notice; or
+- (b) to produce to the Director, or to a person specified in the notice acting on the Director’s behalf in accordance with the notice, any document or class of documents specified in the notice (within the time and in the manner specified in the notice); or
+- (c) if necessary, to reproduce, or assist in reproducing, in usable form, information recorded or stored in any document or class of documents specified in the notice (within the time and in the manner specified in the notice); or
+- (d) to appear before a specified person, at a time and place specified in the notice, to give evidence, either orally or in writing, and produce any document or class of documents specified in the notice.
+
+(2) Information supplied in response to a notice under subsection (1)(a) must be—
+
+- (a) given in writing; and
+- (b) signed in the manner specified in the notice.
+
+(3) If a document is produced in response to a notice under subsection (1), the Director, or the person to whom the document is produced, may—
+
+- (a) inspect and make records of that document; and
+- (b) take copies of the document or extracts from the document.
+
+(4) In this section, **specified person** means—
+
+- (a) an employee of the Agency:
+- (b) another person to whom the Director has delegated the power to receive the relevant document or class of documents or to receive evidence and the relevant document or class of documents (being a person that the Director is satisfied is suitably qualified or trained, or is a member of a class of persons who are suitably qualified or trained, to exercise the power).
+
+<details><summary>Amendment history</summary>
+
+- Section 197B: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649457"></a>
+
+#### 197C Offence in relation to requirement to supply information, produce documents, or give evidence
+
+(1) A person commits an offence against this Act if the person,—
+
+- (a) without reasonable excuse, fails or refuses to comply with a notice given under [section 197B](#LMS649456); or
+- (b) in purported compliance with a notice given under that section, provides information, or produces a document, or gives evidence knowing it to be false or misleading.
+
+(2) A person who is convicted of an offence against subsection (1) is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $15,000:
+- (b) in the case of a body corporate, to a fine not exceeding $75,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 197C: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649458"></a>
+
+#### 197D Privileges for person required to supply information, produce documents, or give evidence
+
+Every person has the same privileges in relation to providing information and documents to, and answering questions before, the Director, an employee of the Agency, or a person authorised under [section 197B(4)(b)](#LMS649456) as witnesses have in proceedings before a court.
+
+<details><summary>Amendment history</summary>
+
+- Section 197D: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649459"></a>
+
+#### 197E Confidentiality of information and documents
+
+[Sections 109A](../2003/118-land-transport-management-act-2003.md#LMS411065) and [109B](../2003/118-land-transport-management-act-2003.md#LMS411074) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) apply to information and documents obtained under [section 197B](#LMS649456).
+
+<details><summary>Amendment history</summary>
+
+- Section 197E: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649460"></a>
+
+#### 197F Effect of proceedings
+
+(1) If a person commences a proceeding in any court in respect of the exercise of any powers conferred by [section 197B](#LMS649456), until a final decision in relation to the proceeding is given,—
+
+- (a) the powers may be, or may continue to be, exercised as if the proceeding had not been commenced; and
+- (b) no person is excused from fulfilling the person’s obligations under that section by reason of the proceeding.
+
+(2) However, the court may make an interim order overriding subsection (1), but only if the court is satisfied that—
+
+- (a) the applicant has established a prima facie case that the exercise of the power in question is unlawful; and
+- (b) the applicant would suffer substantial harm from the exercise or discharge of the power or obligation; and
+- (c) if the power or obligation is exercised or discharged before a final decision is made in the proceeding, none of the remedies specified in subsection (3), or any combination of those remedies, could subsequently provide an adequate remedy for that harm; and
+- (d) the terms of the order do not unduly hinder or restrict the Director in performing or exercising the Director’s functions, powers, or duties under this Act.
+
+(3) The remedies are as follows:
+
+- (a) any remedy that the court may grant in making a final decision in relation to the proceeding (for example, a declaration):
+- (b) any damages that the applicant may be able to claim in concurrent or subsequent proceedings:
+- (c) any opportunity that the applicant may have, as defendant in a proceeding, to challenge the admissibility of any evidence obtained as a result of the exercise or discharge of the power or obligation.
+
+<details><summary>Amendment history</summary>
+
+- Section 197F: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649461"></a>
+
+#### 197G Effect of final decision that exercise of powers under section 197B unlawful
+
+(1) This section applies in any case where it is declared, in a final decision given in any proceeding in respect of the exercise of any powers conferred by [section 197B](#LMS649456), that the exercise of any powers conferred by that section is unlawful.
+
+(2) If this section applies, to the extent to which the exercise of those powers is declared unlawful, the Director must ensure that, immediately after the decision of the court is given,—
+
+- (a) any information obtained as a consequence of the exercise of powers declared to be unlawful and any record of that information are destroyed; and
+- (b) any documents, or extracts from documents, that are obtained as a consequence of the exercise of powers declared to be unlawful are returned to the person who previously had possession or control of them, and any copies of those documents or extracts are destroyed; and
+- (c) any information derived from or based on such information, documents, or extracts is destroyed.
+
+(3) However, the court may order that any information, record, or copy of any document or extract from a document may, instead of being destroyed, be retained by the Director subject to any terms and conditions that the court imposes.
+
+(4) No information, and no document or extracts from a document, obtained as a consequence of the exercise of any powers declared to be unlawful, and no record of any such information or document,—
+
+- (a) is admissible as evidence in any civil proceeding unless the court hearing the proceeding in which the evidence is sought to be adduced is satisfied that there was no unfairness in obtaining the evidence:
+- (b) is admissible as evidence in any criminal proceeding if the evidence is excluded under [section 30](../2006/69-evidence-act-2006.md#DLM393610) of the Evidence Act 2006:
+- (c) may otherwise be used in connection with the exercise of any powers conferred by this Act unless the court that declared the exercise of the powers to be unlawful is satisfied that there was no unfairness in obtaining the evidence.
+
+<details><summary>Amendment history</summary>
+
+- Section 197G: inserted, on 23 February 2022, by [section 10](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536377) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 
 </details>
 
@@ -12456,7 +13384,7 @@ Once a land transport record is created, the Registrar must notify the person th
 (3) The Agency may, by warrant, appoint an employee of the Agency to be—
 
 - (a) an enforcement officer for the purposes of—
-  - (i) any of [Parts 4A](#DLM434587), [4B](#DLM434620), [6A](#DLM434857), and [6B](#DLM434871), including any rules or regulations made in relation to transport services, or [sections 22B](#DLM434546), [22C](#DLM434549), [36B](#DLM434655), [113(2)(f)](#DLM435099), [113A](#DLM435104), [115](#DLM435107), [118(6)](#DLM435112), [124](#DLM435124), [128A](#DLM435129), [128B](#DLM435130), [135(1A)](#DLM435149), [138](#DLM435154), and [139](#DLM435155):
+  - (i) any of [Parts 4A](#DLM434587), [4B](#DLM434620), [6A](#DLM434857), [6B](#DLM434871), and [13](#LMS649463), including any rules or regulations made in relation to transport services, or [sections 22B](#DLM434546), [22C](#DLM434549), [36B](#DLM434655), [113(2)(f)](#DLM435099), [113A](#DLM435104), [115](#DLM435107), [118(6)](#DLM435112), [124](#DLM435124), [128A](#DLM435129), [128B](#DLM435130), [135(1A)](#DLM435149), [138](#DLM435154), and [139](#DLM435155):
   - (ia) [subpart 3](../2003/118-land-transport-management-act-2003.md#LMS56407) of Part 2 of the Land Transport Management Act 2003:
   - (ii) [Part 5](../2003/118-land-transport-management-act-2003.md#DLM5285410) of the Land Transport Management Act 2003:
   - (iii) any provision in the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) relating to tolls; or
@@ -12481,6 +13409,7 @@ Once a land transport record is created, the Registrar must notify the person th
 - Section 208(2): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 208(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 208(3)(a): substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 208(3)(a)(i): amended, on 23 February 2022, by [section 11](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536378) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 - Section 208(3)(a)(ia): inserted, on 27 June 2018, by [section 8(2)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24694) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
 - Section 208(3)(a)(ii): replaced, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 208(3)(a)(iii): inserted, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
@@ -12597,11 +13526,11 @@ OIC
 
 1962 No 135 [s 192](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
-2022-03-18
+2022-09-16
 
 [Land Transport Act 1998](#DLM433612)
 
-Subsections 210(4) to (7) and the heading above subsection (4) are repealed (by section 210(7)) when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 4) 2021 (https://gazette.govt.nz/notice/id/2021-go5311) comes into force on 18 December 2021, and renews the principal notice until 18 March 2022, under section 7 of Epidemic Preparedness Act 2006.
+Subsections 210(4) to (7) and the heading above subsection (4) are repealed (by section 210(7)) when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) That notice was renewed on 16 June 2022 and now expires on 16 September 2022 (Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2022) (https://gazette.govt.nz/notice/id/2022-sl2326), UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -12695,6 +13624,14 @@ The Agency must pay each assessment centre, from money appropriated for the purp
 (1) If a regulation or rule specifies requirements for motor vehicles imported into New Zealand, a motor vehicle imported into New Zealand must remain subject to the control of Customs until those requirements are complied with.
 
 (2) The importer is liable for any fees and charges payable in respect of a motor vehicle while it is subject to the control of Customs for the purposes of this section.
+
+(3) In subsection (1), **regulation** does not include a regulation made under [section 167B](#LMS649474) or [167C](#LMS649475).
+
+<details><summary>Amendment history</summary>
+
+- Section 213(3): inserted, on 23 February 2022, by [section 12](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536380) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
 
 <a id="DLM435650"></a>
 
@@ -13294,7 +14231,8 @@ The purposes of the register are to facilitate—
 - (a) may be supplied for the purposes set out in [section 235(a) to (c)](#DLM3701406) if the supply of the information is approved by the Registrar; and
 - (b) must be released if disclosure is—
   - (i) required by another enactment; or
-  - (ii) to the Police at the request of the Commissioner of Police.
+  - (ii) to the Police at the request of the Commissioner of Police; or
+  - (iii) to the Agency, if necessary for the administration of the clean vehicle discount scheme.
 
 (5) In considering under subsection (4)(a) whether to approve a supply of information, the Registrar must—
 
@@ -13306,6 +14244,7 @@ The purposes of the register are to facilitate—
 <details><summary>Amendment history</summary>
 
 - Section 239: inserted, on 1 May 2011, by [section 32(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 239(4)(b)(iii): inserted, on 23 February 2022, by [section 13](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536381) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 
 </details>
 
@@ -13418,6 +14357,8 @@ The purposes of the register are to facilitate—
 
 (1A) An application for registration of a motor vehicle must also be accompanied by the amount of the motor vehicle (synthetic greenhouse gas) levy for the motor vehicle if required under [section 227(1)(a)](../2002/40-climate-change-response-act-2002.md#DLM4973778) of the Climate Change Response Act 2002.
 
+(1B) An application for registration of a motor vehicle must also be accompanied by the amount of any fees or charges prescribed under [section 167(1)(j)](#DLM435407) for the purpose under [section 167A](#LMS648522).
+
 (2) The only persons who may be registered in respect of motor vehicles are—
 
 - (a) a natural person of or over 15 years of age; or
@@ -13439,6 +14380,7 @@ The purposes of the register are to facilitate—
 
 - Section 243: inserted, on 1 May 2011, by [section 32(5)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 243(1A): inserted, on 1 January 2013, by [section 103](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 243(1B): inserted, on 23 February 2022, by [section 14](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536382) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 
 </details>
 
@@ -14566,7 +15508,7 @@ Taxi stands, shuttle stands, and transit lanes that may be used by any type of s
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 2: inserted, on 1 April 2021, by [section 128](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS325109) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Schedule 1 Part 2: inserted, on 1 April 2021, by [section 128](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS325109) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -14587,7 +15529,7 @@ In this Part,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 11: inserted, on 1 April 2021, by [section 128](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS325109) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Schedule 1 clause 11: inserted, on 1 April 2021, by [section 128](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS325109) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -14609,7 +15551,7 @@ In this Part,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 12: inserted, on 1 April 2021, by [section 128](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS325109) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Schedule 1 clause 12: inserted, on 1 April 2021, by [section 128](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS325109) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -14621,7 +15563,7 @@ If the Agency collected personal information when performing a Director function
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 13: inserted, on 1 April 2021, by [section 128](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS325109) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Schedule 1 clause 13: inserted, on 1 April 2021, by [section 128](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS325109) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Schedule 1 clause 13: amended, on 1 April 2021, by [section 21(1)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290340) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
 
 </details>
@@ -14638,7 +15580,7 @@ On and from the transfer date, a reference to the Agency in a land transport doc
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 14: inserted, on 1 April 2021, by [section 128](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS325109) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Schedule 1 clause 14: inserted, on 1 April 2021, by [section 128](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS325109) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -14749,6 +15691,47 @@ This subpart applies until the main commencement date (as defined in [clause 2](
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 19: inserted, on 1 April 2021, by [section 21(2)(a)](../2021/9-regulatory-systems-transport-amendment-act-2021.md#LMS290340) of the Regulatory Systems (Transport) Amendment Act 2021 (2021 No 9).
+
+</details>
+
+<a id="LMS649598"></a>
+
+## Part 4 Provisions relating to Land Transport (Clean Vehicles) Amendment Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 4: inserted, on 23 February 2022, by [section 15(a)](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536383) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649596"></a>
+
+#### 20 Interpretation
+
+In this Part, **amendment Act** means the [Land Transport (Clean Vehicles) Amendment Act 2022](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536269).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 20: inserted, on 23 February 2022, by [section 15(a)](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536383) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
+
+</details>
+
+<a id="LMS649597"></a>
+
+#### 21 Transitional provision concerning regulations relating to motor vehicle labelling
+
+(1) For the purposes set out in subclause (2), the Minister may, before the commencement of [section 24](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536400) of the amendment Act,—
+
+- (a) publicly notify a proposal to make regulations under [section 36(1)(ba)](../2000/14-energy-efficiency-and-conservation-act-2000.md#DLM55728) of the Energy Efficiency and Conservation Act 2000 as soon as practicable after the commencement of [section 24](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536400) of the amendment Act; and
+- (b) consult any persons as the Minister considers appropriate.
+
+(2) The purposes are to ensure that interested persons are given reasonable time to make submissions on the proposed regulations and to enable the Minister to consult any persons as the Minister considers appropriate before the regulations are made.
+
+(3) If any action referred to in subclause (1) is taken by or on behalf of the Minister before the commencement of [section 24](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536400) of the amendment Act, the action is deemed to have been validly taken by the Minister under [section 36(2)](../2000/14-energy-efficiency-and-conservation-act-2000.md#DLM55728) of the Energy Efficiency and Conservation Act 2000 for the purposes of making the regulations under [section 36(1)(ba)](../2000/14-energy-efficiency-and-conservation-act-2000.md#DLM55728) of that Act and bringing those regulations into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 21: inserted, on 23 February 2022, by [section 15(a)](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536383) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
 
 </details>
 
@@ -15140,6 +16123,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): [Part 1](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536384)
 
 COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): [Schedule 7](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558304)
 
