@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Isolation and Quarantine) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/241/en/2022-02-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/241/en/2022-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 February 2022
+**Version as at:** 24 February 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -215,13 +215,15 @@ A relevant person must report for, and undergo, medical examination and testing 
 - (aa) *\[Revoked\]*
 - (b) any longer period  needed to satisfy the chief executive, based on the advice of a suitably qualified health practitioner, that the person meets the low-risk indicators, but no longer than the period ending at the same time of day as, but on the 20th day after, their start time.
 
+(1A) However, if [clause 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Order 2022 applies to the person, the person’s **period of isolation or quarantine** is instead the period that applies to the person under clause 29(2) of that order.
+
 **Start time**
 
 (2) A person’s **start time** is—
 
 - (a) the time and date of the person’s arrival in New Zealand (for example, 3.30 pm on 15 September 2020), unless paragraph (b) applies; or
-- (b) the start time that applies to the person under the [COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md); or
-- (c) the time and date on which the person became a close contact under the [COVID-19 Public Health Response (Requirements for Close Contacts) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/19-covid-19-public-health-response-requirements-for-close-contacts-order-2022.md).
+- (b) the start time that applies to the person under the [COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md).
+- (c) *\[Revoked\]*
 
 (3) However, if another person is designated as their fellow resident, and the fellow resident’s start time under subclause (2) is a later start time, the person’s **start time** becomes that later start time.
 
@@ -246,8 +248,9 @@ A relevant person must report for, and undergo, medical examination and testing 
 - Clause 10(1)(b): amended, at 11.59 pm on 23 December 2021, by [clause 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/429-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2021 (SL 2021/429).
 - Clause 10(1)(b): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Clause 10(1)(b): amended, at 11.59 pm on 13 November 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/365-covid-19-public-health-response-isolation-and-quarantine-and-maritime-border.md) of the COVID-19 Public Health Response (Isolation and Quarantine and Maritime Border) Amendment Order 2021 (SL 2021/365).
+- Clause 10(1A): inserted, at 11.59 pm on 24 February 2022, by [clause 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Order 2022 (SL 2022/46).
 - Clause 10(2)(a): amended, at 11.59 pm on 4 October 2020, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
-- Clause 10(2)(c): inserted, at 11.59 pm on 18 February 2022, by [clause 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/19-covid-19-public-health-response-requirements-for-close-contacts-order-2022.md) of the COVID-19 Public Health Response (Requirements for Close Contacts) Order 2022 (SL 2022/19).
+- Clause 10(2)(c): revoked, at 11.59 pm on 24 February 2022, by [clause 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Order 2022 (SL 2022/46).
 - Clause 10(3): replaced, at 11.59 pm on 4 October 2020, by [clause 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 10(3A): inserted, at 11.59 pm on 4 October 2020, by [clause 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 10(5) heading: inserted, at 11.59 pm on 13 November 2021, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/365-covid-19-public-health-response-isolation-and-quarantine-and-maritime-border.md) of the COVID-19 Public Health Response (Isolation and Quarantine and Maritime Border) Amendment Order 2021 (SL 2021/365).
@@ -368,15 +371,52 @@ A relevant person must report for, and undergo, medical examination and testing 
 
 <a id="LMS401721"></a>
 
-#### 13 Leaving place of isolation or quarantine
+#### 13 Leaving place of isolation or quarantine to visit fellow resident
 
 (1) A person is permitted to leave their room at their place of isolation or quarantine to visit a fellow resident.
 
-(2) A person leaving their room at their place of isolation or quarantine under this clause must comply with any directions of, or conditions imposed by, the chief executive.
+(2) A person leaving their room at their place of isolation or quarantine under this clause must comply with any directions of, or conditions imposed by, the chief executive (*see* [section 32P(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act).
 
 <details><summary>Amendment history</summary>
 
 - Clause 13: replaced, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Clause 13 heading: amended, at 11.59 pm on 24 February 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/22-covid-19-public-health-response-isolation-and-quarantine-amendment-order-2022.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order 2022 (SL 2022/22).
+- Clause 13(2): amended, at 11.59 pm on 24 February 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/22-covid-19-public-health-response-isolation-and-quarantine-amendment-order-2022.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order 2022 (SL 2022/22).
+
+</details>
+
+<a id="LMS650107"></a>
+
+#### 13A Leaving place of isolation or quarantine for purpose of approved event or programme
+
+(1) A person is permitted to leave their room at their place of isolation or quarantine for the purpose of a Government-approved event or major Government-approved programme if—
+
+- (a) the Minister is satisfied that it is necessary and appropriate for the person to leave their room in order to facilitate the event or programme; and
+- (b) the Minister has had regard to the Director-General’s advice in determining whether it is appropriate for the person to leave their room; and
+- (c) the Director-General has specified, by written notice, the conditions in which it is appropriate for the person to leave their room; and
+- (d) the person complies with the Director-General’s conditions and any directions of, or conditions imposed by, the chief executive (*see* [section 32P(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act).
+
+(2) The Director-General’s conditions may relate to any of the following matters:
+
+- (a) medical examination and testing for COVID-19 that the person must undergo; and
+- (b) maintaining physical distancing; and
+- (c) the conduct of in-person contact; and
+- (d) public health measures regarding travel requirements for facilitating the event or programme.
+
+(3) [Clause 8](#LMS401706) does not apply to the person when they leave their room in accordance with subclause (1).
+
+(4) In this clause,—
+
+**Government-approved event or major Government-approved programme** means a Government-approved event or major Government-approved programme within the meaning of the relevant immigration instructions
+
+**relevant immigration instructions** means the immigration instructions (as in force from time to time) that—
+
+- (a) are certified under [section 22](../../../act/public/2009/51-immigration-act-2009.md#DLM1440613) of the Immigration Act 2009; and
+- (b) relate to the grant of temporary entry class visas.
+
+<details><summary>Amendment history</summary>
+
+- Clause 13A: inserted, at 11.59 pm on 24 February 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/22-covid-19-public-health-response-isolation-and-quarantine-amendment-order-2022.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order 2022 (SL 2022/22).
 
 </details>
 
@@ -384,7 +424,7 @@ A relevant person must report for, and undergo, medical examination and testing 
 
 #### 14 Leaving place of isolation or quarantine with special authorisation
 
-(1) A person is also permitted to leave their room at their place of isolation or quarantine—
+(1) A person is permitted to leave their room at their place of isolation or quarantine—
 
 - (a) to assist or accompany a fellow resident to travel somewhere under any provision in [section 32P(1)(b) to (f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act; or
 - (b) for any exceptional reason.
@@ -392,7 +432,7 @@ A relevant person must report for, and undergo, medical examination and testing 
 (2) However, the person may leave only—
 
 - (a) if authorised by the chief executive; and
-- (b) in accordance with the conditions (if any) imposed by the chief executive.
+- (b) in accordance with the conditions (if any) imposed by the chief executive (*see* [section 32P(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act).
 
 (3) The chief executive must not authorise a person to leave under this clause unless—
 
@@ -418,8 +458,10 @@ A relevant person must report for, and undergo, medical examination and testing 
 
 <details><summary>Amendment history</summary>
 
+- Clause 14(1): amended, at 11.59 pm on 24 February 2022, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/22-covid-19-public-health-response-isolation-and-quarantine-amendment-order-2022.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order 2022 (SL 2022/22).
 - Clause 14(1)(a): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Clause 14(2)(a): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
+- Clause 14(2)(b): amended, at 11.59 pm on 24 February 2022, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/22-covid-19-public-health-response-isolation-and-quarantine-amendment-order-2022.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order 2022 (SL 2022/22).
 - Clause 14(2)(b): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Clause 14(3): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 
@@ -483,44 +525,13 @@ A relevant person must report for, and undergo, medical examination and testing 
 
 #### 15A Power for Minister to grant exemptions from this Part
 
-(1) The Minister may exempt any class of relevant persons from the requirement to comply with any provision of this Part or the application of any provision of this Part if the Minister is satisfied that—
-
-- (a) the exemption (together with any conditions) is not inconsistent with the purpose of the Act; and
-- (b) the exemption is necessary to facilitate a Government-approved event, or a major Government-approved programme, within the meaning of the relevant immigration instructions; and
-- (c) the extent of the exemption is not broader than is reasonably necessary to facilitate that event or programme.
-
-(2) The Minister may impose conditions on the exemption as the Minister considers necessary.
-
-(3) The Minister must take into account the advice of the Director-General when deciding—
-
-- (a) whether to grant an exemption; and
-- (b) what (if any) conditions to impose on an exemption.
-
-(4) An exemption is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
-
-(5) In this clause, **relevant immigration instructions** means the immigration instructions (as in force from time to time) that—
-
-- (a) are certified under [section 22](../../../act/public/2009/51-immigration-act-2009.md#DLM1440613) of the Immigration Act 2009; and
-- (b) relate to the grant of temporary entry class visas.
-
-**Example**
-
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
-| **Publication** | The maker must: | LA19 [ss 73](../../../act/public/2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../../../act/public/2019/58-legislation-act-2019.md#LMS208655) |
-|  | • notify it in the *Gazette* |  |
-|  | • publish it on a publicly accessible Internet site maintained by, or on behalf of, the New Zealand Government |  |
-| **Presentation** | It is not required to be presented to the House of Representatives because a transitional exemption applies under [Schedule 1](../../../act/public/2019/58-legislation-act-2019.md#DLM7298525) of the Legislation Act 2019 | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../../../act/public/2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the secondary legislation.* |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Clause 15A: inserted, at 11.59 pm on 20 September 2020, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/254-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2020 (LI 2020/254).
-- Clause 15A(4): replaced, on 28 October 2021, by [regulation 110](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS507558) of the Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248).
+- Clause 15A: revoked, at 11.59 pm on 24 February 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/22-covid-19-public-health-response-isolation-and-quarantine-amendment-order-2022.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order 2022 (SL 2022/22).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS415267"></a>
 
@@ -2103,7 +2114,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-COVID-19 Public Health Response (Requirements for Close Contacts) Order 2022 (SL 2022/19): [clause 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/19-covid-19-public-health-response-requirements-for-close-contacts-order-2022.md)
+COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Order 2022 (SL 2022/46): [clause 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md)
+
+[COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/22-covid-19-public-health-response-isolation-and-quarantine-amendment-order-2022.md) (SL 2022/22)
 
 COVID-19 Public Health Response (Isolation and Quarantine and Maritime Border) Amendment Order 2022 (SL 2022/16): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/16-covid-19-public-health-response-isolation-and-quarantine-and-maritime-border.md)
 
@@ -2131,8 +2144,6 @@ COVID-19 Public Health Response (Isolation and Quarantine and Maritime Border) A
 
 [COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 2) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/264-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-2.md) (LI 2021/264)
 
-Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 109](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509233), [110](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS507558)
-
 [COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/163-covid-19-public-health-response-isolation-and-quarantine-amendment-order-2021.md) (LI 2021/163)
 
 COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021 (LI 2021/73): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md)
@@ -2142,5 +2153,3 @@ COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendm
 COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330): [Part 2](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437701)
 
 COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md)
-
-COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2020 (LI 2020/254): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/254-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md)
