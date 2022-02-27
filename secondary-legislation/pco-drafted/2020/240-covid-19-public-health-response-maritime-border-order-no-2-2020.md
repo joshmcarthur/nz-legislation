@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/240/en/2022-02-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/240/en/2022-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 February 2022
+**Version as at:** 27 February 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -91,7 +91,7 @@ LI 2020/134 [cl 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 **exclusive economic zone**, in relation to New Zealand, has the same meaning as in [section 9](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442682) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
-**exempt crew member** means a crew member who is exempt from the requirement to comply with [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) 2020 because of an exemption made by or under that order
+**exempt crew member** means a crew member who is not required by another COVID-19 order to be isolated or quarantined in accordance with the Isolation and Quarantine Order
 
 **fishing ship** has the same meaning as in [section 2(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
@@ -221,7 +221,8 @@ LI 2020/134 [cl 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Clause 4(1) **Customs officer**: inserted, at 11.59 pm on 23 December 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020 (LI 2020/329).
-- Clause 4(1) **exempt crew member**: replaced, at 11.59 pm on 20 December 2020, by [clause 19(2)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437705) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+- Clause 4(1) **exempt crew member**: replaced, at 11.59 pm on 27 February 2022, by [clause 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/428-covid-19-public-health-response-isolation-and-quarantine-and-other-matters.md) of the COVID-19 Public Health Response (Isolation and Quarantine and Other Matters) Amendment Order 2021 (SL 2021/428).
+- Clause 4(1) **exempt crew member**: replaced, at 11.58 pm on 27 February 2022, by [clause 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
 - Clause 4(1) **isolation or quarantine** paragraph (b): amended, at 11.59 pm on 21 June 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
 - Clause 4(1) **last contact**: replaced, at 11.59 pm on 21 June 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021 (LI 2021/158).
 - Clause 4(1) **new person** paragraph (b): replaced, at 11.59 pm on 12 December 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/412-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-3.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 3) 2021 (SL 2021/412).
@@ -1268,7 +1269,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47): [clause 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md)
+
 COVID-19 Public Health Response (Isolation and Quarantine and Maritime Border) Amendment Order 2022 (SL 2022/16): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/16-covid-19-public-health-response-isolation-and-quarantine-and-maritime-border.md)
+
+COVID-19 Public Health Response (Isolation and Quarantine and Other Matters) Amendment Order 2021 (SL 2021/428): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/428-covid-19-public-health-response-isolation-and-quarantine-and-other-matters.md)
 
 [COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 3) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/412-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-3.md) (SL 2021/412)
 
@@ -1279,7 +1284,5 @@ Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/
 [COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order (No 2) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/158-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-no-2.md) (LI 2021/158)
 
 [COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/32-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2021.md) (LI 2021/32)
-
-COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330): [clause 19](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437705)
 
 [COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md) (LI 2020/329)
