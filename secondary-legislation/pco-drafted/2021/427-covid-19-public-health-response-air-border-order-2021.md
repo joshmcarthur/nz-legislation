@@ -10,9 +10,9 @@ gazetted: "2021-12-21"
 
 # COVID-19 Public Health Response (Air Border) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/427/en/2022-02-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/427/en/2022-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 February 2022
+**Version as at:** 27 February 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -89,14 +89,6 @@ In this order, unless the context otherwise requires,—
 - (b) if the owner or charterer is not in New Zealand, includes the agent in New Zealand of the owner or charterer; and
 - (c) if there is no agent in New Zealand, includes the person in charge of the craft
 
-**category A person** means a person described in [clause 1](#LMS614693) of Schedule 11
-
-**category B person** means a person described in [clause 1](#LMS614887) of Schedule 12
-
-**category C person** means a person described in [clause 1](#LMS615125) of Schedule 13
-
-**category Z person** means a person described in [clause 1](#LMS614743) of Schedule 14
-
 **connecting flight**, in relation to a person other than an aircrew member, means any of the 2 or more flights that—
 
 - (a) carry the person to New Zealand from another country; and
@@ -135,18 +127,24 @@ In this order, unless the context otherwise requires,—
 
 **health protection officer** has the meaning given by [section 2(1)](../../../act/public/1956/65-health-act-1956.md#DLM305845) of the Health Act 1956
 
+**high risk infringement offence** means the high risk class of infringement offence prescribed by [regulation 5(1)](393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021
+
 **Isolation and Quarantine Order** means the [COVID-19 Public Health Response (Isolation and Quarantine) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md)
 
 **key safety standards** means the key safety standards set out in [Schedule 15](#LMS619217)
 
-**landside**, in relation to an airport, means any part of the airport that is—
-
-- (a) accessible to the general public; but
-- (b) not accessible to any person who has not entered the country where the airport is located
+**low risk infringement offence** means the low risk class of infringement offence prescribed by [regulation 5(1)](393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021
 
 **medical attendant** has the meaning given in [clause 1(2)](#LMS621994) of Schedule 7
 
 **medical officer of health** has the meaning given by [section 2(1)](../../../act/public/1956/65-health-act-1956.md#DLM305845) of the Health Act 1956
+
+**medical practitioner** means a health practitioner who—
+
+- (a) is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine; and
+- (b) holds a current practising certificate
+
+**medium risk infringement offence** means the medium risk class of infringement offence prescribed by [regulation 5(1)](393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021
 
 **military craft**—
 
@@ -156,10 +154,10 @@ In this order, unless the context otherwise requires,—
 **New Zealand-based aircrew member** means a person who—
 
 - (a) is ordinarily resident in New Zealand; and
-- (b) arrives in New Zealand, as soon as is reasonably practicable after travelling on a flight from New Zealand,—
+- (b) arrives in New Zealand—
   - (i) on an aircraft on which they are working as crew (as defined in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009); or
   - (ii) for repositioning purposes (that is, for the purpose of connecting with another aircraft on which they are working as crew); or
-  - (iii) after completing training that they were directed by their employer to undertake and that the Civil Aviation Authority, or an equivalent international regulator, requires aircrew members to complete
+  - (iii) for the purpose of returning to New Zealand after having left New Zealand to complete training that they were directed by their employer to undertake and that the Civil Aviation Authority, or an equivalent international regulator, requires aircrew members to complete
 
 **New Zealand citizen** has the meaning given by [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009
 
@@ -169,9 +167,9 @@ In this order, unless the context otherwise requires,—
 - (b) arrives in New Zealand—
   - (i) on an aircraft on which they are working as crew (as defined in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009); or
   - (ii) for repositioning purposes (that is, for the purpose of connecting with another aircraft on which they are working as crew); and
-- (c) is scheduled to depart New Zealand as soon as is reasonably practicable after they arrive (and after they complete any stand-down time required by the Civil Aviation Authority or an equivalent international regulator for safety and well-being purposes)
+- (c) *\[Revoked\]*
 
-**overseas-qualified health practitioner** means a person who is registered or licensed, in a country other than New Zealand, as a health professional equivalent to a medical practitioner
+**overseas-qualified medical practitioner** means a person who is registered or licensed, in a country other than New Zealand, as a health professional equivalent to a medical practitioner
 
 **place of isolation or quarantine**, in relation to a person, means the place at which they must be isolated or quarantined under the Isolation and Quarantine Order
 
@@ -191,6 +189,8 @@ In this order, unless the context otherwise requires,—
 
 **route safety plan** means a route safety plan approved by the Director-General under [clause 51](#LMS617838)
 
+**scheduled international air service** has the meaning given by [section 87A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+
 **specified 14-day period**, in relation to a person, means the period that—
 
 - (a) starts at the beginning of the 14th day before the day on which the person boards the direct flight or first connecting flight on which they arrive in New Zealand; and
@@ -209,9 +209,23 @@ In this order, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Clause 4(1) **aircrew member**: amended, at 11.58 pm on 16 January 2022, by [clause 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
-- Clause 4(1) **international aircrew member**: revoked, at 11.58 pm on 16 January 2022, by [clause 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
-- Clause 4(1) **overseas-based aircrew member**: inserted, at 11.58 pm on 16 January 2022, by [clause 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+- Clause 4 **aircrew member**: amended, at 11.58 pm on 16 January 2022, by [clause 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+- Clause 4 **category A person**: revoked, at 11.58 pm on 27 February 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 4 **category B person**: revoked, at 11.58 pm on 27 February 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 4 **category C person**: revoked, at 11.58 pm on 27 February 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 4 **category Z person**: revoked, at 11.58 pm on 27 February 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 4 **high risk infringement offence**: inserted, at 11.58 pm on 27 February 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 4 **international aircrew member**: revoked, at 11.58 pm on 16 January 2022, by [clause 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+- Clause 4 **landside**: revoked, at 11.58 pm on 27 February 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 4 **low risk infringement offence**: inserted, at 11.58 pm on 27 February 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 4 **medical practitioner**: inserted, at 11.58 pm on 27 February 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 4 **medium risk infringement offence**: inserted, at 11.58 pm on 27 February 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 4 **New Zealand-based aircrew member** paragraph (b): replaced, at 11.58 pm on 27 February 2022, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 4 **overseas-based aircrew member**: inserted, at 11.58 pm on 16 January 2022, by [clause 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+- Clause 4 **overseas-based aircrew member** paragraph (c): revoked, at 11.58 pm on 27 February 2022, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 4 **overseas-qualified health practitioner**: revoked, at 11.58 pm on 27 February 2022, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 4 **overseas-qualified medical practitioner**: inserted, at 11.58 pm on 27 February 2022, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 4 **scheduled international air service**: inserted, at 11.58 pm on 27 February 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
 
 </details>
 
@@ -314,12 +328,14 @@ A person is not required to be isolated or quarantined in accordance with the Is
   - (i) is approved by the chief executive of the Ministry of Business, Innovation, and Employment; or
   - (ii) is directly supported through the Major Events Fund administered by the Ministry of Business, Innovation, and Employment.
 
-**Chief executive may allow person to enter managed isolation or quarantine**
+(5) *\[Revoked\]*
 
-(5) If the specified Part of the Isolation and Quarantine Order is Part 1D,—
+<details><summary>Amendment history</summary>
 
-- (a) the chief executive of the Ministry of Business, Innovation, and Employment may instead allow the person to be isolated or quarantined in accordance with [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of that order (for example, if an individual or a group is unable to self-isolate in accordance with Part 1D); but
-- (b) the person’s period of isolation or quarantine under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of that order ends when their period of self-isolation would have ended, unless it is extended in accordance with that Part.
+- Clause 9(5) heading: revoked, at 11.58 pm on 27 February 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 9(5): revoked, at 11.58 pm on 27 February 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS613931"></a>
 
@@ -350,22 +366,53 @@ A person must not arrive in New Zealand.
 - (a) after they make the declaration; and
 - (b) in the form that is specified by a Director-General notice.
 
+(3) A breach of subclause (1) is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12(3): inserted, at 11.58 pm on 27 February 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
+
 <a id="LMS580974"></a>
 
-#### 13 Must be vaccinated or be excused by certificate
+#### 13 Must be vaccinated or excused by certificate (unless under 17 years of age)
 
-A person must, before they arrive in New Zealand,—
+(1) A person who is aged 17 years or over must, before they arrive in New Zealand,—
 
 - (a) be vaccinated; or
-- (b) have a certificate from a health practitioner or an overseas-qualified health practitioner verifying the practitioner’s advice that, for medical reasons, the person should not be vaccinated.
+- (b) have—
+  - (i) a certificate from a medical practitioner or an overseas-qualified medical practitioner verifying the practitioner’s advice that, for medical reasons, the person should not be vaccinated; and
+  - (ii) if the certificate is not in English, a translation of the certificate into English.
+
+(2) The following persons may arrive in New Zealand without complying with subclause (1):
+
+- (a) a person who is a New Zealand citizen, but only if this clause is applied to them by 1 of the following COVID-19 border requirements schedules:
+  - (i) [Schedule 7](#LMS621971) (relevant workers); or
+  - (ii) [Schedule 9](#LMS620827) (ship crew members arriving to join ship); or
+  - (iii) any of [Schedules 11 to 14](#LMS586267) (which apply to general travellers):
+- (b) a person who travels to New Zealand for the first time as the holder of a residence class visa granted to them under any of the following immigration instructions:
+  - (i) S3.22 (Requirements for grant of a permanent resident visa (mandated refugee)):
+  - (ii) S4.10 (Refugee Family Support Category):
+  - (iii) S4.20 (Refugee Quota Family Reunification Category):
+  - (iv) S4.25 (Community Organisation Refugee Sponsorship Category):
+- (c) a person who is a citizen of Afghanistan and who arrives in New Zealand on or before 12 December 2022.
+
+(3) A breach of subclause (1) is a high risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act, unless an active COVID-19 border requirements schedule applies [clause 10](#LMS613931) to the person on their entry into New Zealand (which means they must enter managed isolation or quarantine under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the Isolation and Quarantine Order).
+
+<details><summary>Amendment history</summary>
+
+- Clause 13: replaced, at 11.58 pm on 27 February 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS577821"></a>
 
-#### 14 Must have pre-departure test for COVID-19 or be excused by certificate
+#### 14 Must have pre-departure test for COVID-19 or be excused by certificate (unless under 2 years of age)
 
-(1) A person must—
+(1) A person who is aged 2 years or over must, before they arrive in New Zealand,—
 
-- (a) undergo a COVID-19 test within the specified period; or
+- (a) have undergone a COVID-19 test within the specified period; or
 - (b) have a certificate to verify that a qualified person has—
   - (i) examined the person within the specified period; and
   - (ii) determined the person to have particular physical or other needs that made it inappropriate for the person to undergo a COVID-19 test; and
@@ -373,11 +420,23 @@ A person must, before they arrive in New Zealand,—
 
 (2) The certificate must be given by the qualified person who carried out the examination.
 
+(2A) A breach of this clause is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
 (3) In this clause,—
 
-**qualified person** means a health practitioner, an overseas-qualified health practitioner, a health protection officer, or a medical officer of health
+**qualified person** means a health practitioner, an overseas-qualified medical practitioner, a health protection officer, or a medical officer of health
 
 **specified period** means the period specified by a Director-General notice.
+
+<details><summary>Amendment history</summary>
+
+- Clause 14 heading: amended, at 11.58 pm on 27 February 2022, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 14(1): amended, at 11.58 pm on 27 February 2022, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 14(1)(a): amended, at 11.58 pm on 27 February 2022, by [clause 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 14(2A): inserted, at 11.58 pm on 27 February 2022, by [clause 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 14(3) **qualified person**: amended, at 11.58 pm on 27 February 2022, by [clause 8(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS617417"></a>
 
@@ -388,25 +447,65 @@ A person must, before they arrive in New Zealand,—
 - (a) a negative result from the COVID-19 test referred to in [clause 14](#LMS577821); or
 - (b) in the case of a positive result from that test, a certificate given by a qualified person to verify that they consider that the person is no longer infectious with COVID-19.
 
-(2) In this clause, **qualified person** means a health practitioner, an overseas-qualified health practitioner, a health protection officer, or a medical officer of health.
+(1A) A breach of this clause is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+(2) In this clause, **qualified person** means a health practitioner, an overseas-qualified medical practitioner, a health protection officer, or a medical officer of health.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15(1A): inserted, at 11.58 pm on 27 February 2022, by [clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 15(2): amended, at 11.58 pm on 27 February 2022, by [clause 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS577832"></a>
 
 #### 16 Must not be waiting for test results
 
-A person must not be awaiting the results of a test for COVID-19 that they have undergone during the specified 14-day period.
+A person must not, when they board their direct flight or first connecting flight to New Zealand, be awaiting the results of a test for COVID-19 that they have undergone during the specified 14-day period.
+
+<details><summary>Amendment history</summary>
+
+- Clause 16: amended, at 11.58 pm on 27 February 2022, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
+
+<a id="LMS651404"></a>
+
+#### 16A Must not exhibit COVID-19 symptoms (or must have certificate)
+
+(1) When a person boards their direct flight or first connecting flight to New Zealand,—
+
+- (a) they must not exhibit any of the symptoms of COVID-19 that are specified by a Director-General notice; or
+- (b) if they do exhibit any of those symptoms, they must have a certificate to verify that a qualified person has—
+  - (i) examined the person within the period of 48 hours before the person boards the flight; and
+  - (ii) determined that the symptoms are likely to be caused by something other than COVID-19.
+
+(2) In this clause, **qualified person** means a health practitioner, an overseas-qualified medical practitioner, a health protection officer, or a medical officer of health.
+
+<details><summary>Amendment history</summary>
+
+- Clause 16A: inserted, at 11.58 pm on 27 February 2022, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS577847"></a>
 
 #### 17 Must not be subject to public health direction in another country
 
-(1) A person must not be a person who—
+(1) A person must not, when they board their direct flight or first connecting flight to New Zealand, be a person who—
 
 - (a) is identified by a health authority of a country other than New Zealand as a person who is at high risk of having or transmitting COVID-19; and
 - (b) is directed by that health authority to take action in relation to the risk (for example, directed to isolate or be tested for COVID-19); and
 - (c) is still subject to that direction when they board their direct flight or first connecting flight to New Zealand.
 
 (2) For the purpose of this clause, it does not matter whether the person is identified or directed individually or as a member of a class of persons.
+
+<details><summary>Amendment history</summary>
+
+- Clause 17(1): amended, at 11.58 pm on 27 February 2022, by [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS577850"></a>
 
@@ -422,15 +521,30 @@ The flight on which a person arrives in New Zealand must be operated by a carrie
 
 <a id="LMS620307"></a>
 
-#### 20 Must travel on regularly scheduled air service
+#### 20 Must travel on scheduled international air service
 
-The flight on which a person arrives in New Zealand must be operated as part of a regularly scheduled air service.
+The flight on which a person arrives in New Zealand must be operated as part of a scheduled international air service.
+
+<details><summary>Amendment history</summary>
+
+- Clause 20 heading: amended, at 11.58 pm on 27 February 2022, by [clause 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 20: amended, at 11.58 pm on 27 February 2022, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS613930"></a>
 
 #### 21 Must have confirmed allocation for managed isolation or quarantine
 
-A person must, before they arrive in New Zealand, have a confirmed allocation (as defined in [section 32J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act).
+(1) A person must, before they arrive in New Zealand, have a confirmed allocation (as defined in [section 32J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act).
+
+(2) A breach of this clause is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 21(2): inserted, at 11.58 pm on 27 February 2022, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS617803"></a>
 
@@ -458,6 +572,14 @@ A person must, before they arrive in New Zealand, have a confirmed allocation (a
 - (a) be made, using the approved system, during the specified period (as specified by a Director-General notice) before the person’s direct flight or first connecting flight to New Zealand begins; and
 - (b) be made when requested by an authorised officer.
 
+(4) A breach of this clause is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 23(4): inserted, at 11.58 pm on 27 February 2022, by [clause 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
+
 <a id="LMS618972"></a>
 
 #### 24 Must provide, at certain times, information necessary to support public health response to COVID-19
@@ -466,7 +588,7 @@ A person must, before they arrive in New Zealand, have a confirmed allocation (a
 
 (2) A person must provide, or someone must provide on their behalf,—
 
-- (a) a telephone number or email address that may be used to easily contact the person or someone who acts on their behalf; and
+- (a) a telephone number and email address that may be used to easily contact the person or someone who acts on their behalf; and
 - (b) any other information that is specified by a Director-General notice.
 
 (3) The Director-General notice may specify any information that the Director-General is satisfied is necessary for the purpose of this clause.
@@ -475,6 +597,15 @@ A person must, before they arrive in New Zealand, have a confirmed allocation (a
 
 - (a) be provided, using the approved system, before the person boards their direct flight or first connecting flight to New Zealand; and
 - (b) be provided to an authorised officer on request.
+
+(5) A breach of this clause is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 24(2)(a): amended, at 11.58 pm on 27 February 2022, by [clause 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 24(5): inserted, at 11.58 pm on 27 February 2022, by [clause 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS614906"></a>
 
@@ -490,14 +621,25 @@ A person must, before they arrive in New Zealand, have a confirmed allocation (a
 - (a) be provided, using the approved system, before the person boards their direct flight or first connecting flight to New Zealand; and
 - (b) be provided to an authorised officer on request.
 
+(3) A breach of this clause is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 25(3): inserted, at 11.58 pm on 27 February 2022, by [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
+
 <a id="LMS577834"></a>
 
 #### 26 Must not exhibit COVID-19 symptoms at certain times
 
-A person must not exhibit any of the symptoms of COVID-19 that are specified by a Director-General notice—
+<details><summary>Amendment history</summary>
 
-- (a) when they board their flight, or any of their connecting flights, to New Zealand; or
-- (b) when they arrive in New Zealand.
+- Clause 26: revoked, at 11.58 pm on 27 February 2022, by [clause 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS620888"></a>
 
@@ -542,6 +684,8 @@ A person must not exhibit any of the symptoms of COVID-19 that are specified by 
 - (a) [clause 37](#LMS577883) (must wear personal protective equipment as directed) also applies to them; and
 - (b) they are directed under that clause to wear personal protective equipment that would make a face covering redundant.
 
+(3A) A breach of this clause is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
 (4) In this clause, **face covering** means,—
 
 - (a) for a person who is carrying out vaccine-mandate work, a medical-grade face covering (as those terms are defined in [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Order 2021); and
@@ -551,6 +695,7 @@ A person must not exhibit any of the symptoms of COVID-19 that are specified by 
 
 <details><summary>Amendment history</summary>
 
+- Clause 28(3A): inserted, at 11.58 pm on 27 February 2022, by [clause 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
 - Clause 28(4): replaced, at 11.59 pm on 3 February 2022, by [clause 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
 
 </details>
@@ -578,6 +723,18 @@ A person must answer any question that an authorised officer asks them, to the e
 - (b) it is produced in a form, and confirms the details, that the authorised officer considers to be satisfactory in the circumstances.
 
 (4) *See* [section 34B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act (protection of evidence collected or obtained for purpose of determining whether person is vaccinated or has complied with Act or COVID-19 order).
+
+(5) A breach of this clause is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act if it relates to evidence of compliance with—
+
+- (a) [clause 13](#LMS580974) (must be vaccinated or excused by certificate (unless under 17 years of age)); or
+- (b) [clause 15](#LMS617417) (must have negative result from pre-departure test for COVID-19 (or certificate)); or
+- (c) [clause 21](#LMS613930) (must have confirmed allocation for managed isolation or quarantine).
+
+<details><summary>Amendment history</summary>
+
+- Clause 30(5): inserted, at 11.58 pm on 27 February 2022, by [clause 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS621950"></a>
 
@@ -637,7 +794,7 @@ A person must be at low risk of having or transmitting COVID-19, as determined b
 
 #### 36 Must maintain physical distancing
 
-(1) A person must remain at least 2 metres away from any other person (other than fellow travellers), to the greatest extent reasonably practicable, throughout the period that the person is—
+(1) A person must remain at least 1 metre away from any other person (other than fellow travellers), to the greatest extent reasonably practicable, throughout the period that the person is—
 
 - (a) at their port of arrival; and
 - (b) travelling from their port of arrival to their place of isolation or quarantine (if they are required by this order to travel to a place of isolation or quarantine).
@@ -647,16 +804,33 @@ A person must be at low risk of having or transmitting COVID-19, as determined b
 - (a) if the person is an aircrew member, an associate of that aircrew member; or
 - (b) in any other case, anyone who accompanies the person on their direct flight or connecting flights to New Zealand
 
+<details><summary>Amendment history</summary>
+
+- Clause 36(1): amended, at 11.58 pm on 27 February 2022, by [clause 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
+
 <a id="LMS577883"></a>
 
 #### 37 Must wear personal protective equipment as directed
 
 (1) A person must comply with any directions to wear personal protective equipment that are given by the Director-General.
 
+(1A) Without limiting subclause (1), a direction may—
+
+- (a) specify the type of personal protective equipment that a person must wear:
+- (b) require a person to replace an item of personal protective equipment that they are wearing (including, for example, a face covering) with one that has not been worn.
+
 (2) Subclause (1) applies throughout the period that the person is—
 
 - (a) at their port of arrival; and
 - (b) travelling from their port of arrival to their place of isolation or quarantine (if they are required by this order to travel to a place of isolation or quarantine).
+
+<details><summary>Amendment history</summary>
+
+- Clause 37(1A): inserted, at 11.58 pm on 27 February 2022, by [clause 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS617747"></a>
 
@@ -682,6 +856,20 @@ A person must comply with the key safety standards—
 - (a) any provision in this subpart that applies [clause 8](#LMS614941) or [9](#LMS577879) to them; and
 - (b) any provision in this subpart that applies [clause 48](#LMS622105) to them.
 
+(3) To the extent that a COVID-19 provision requires a person to satisfy specified criteria from a place outside New Zealand before they arrive in New Zealand, they breach the provision only if they arrive in New Zealand without having satisfied those criteria.
+
+(4) *See*—
+
+- (a) [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act for offences and infringement offences; and
+- (b) [regulation 5(2) and (3)](393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021 for the penalties for the classes of infringement offences.
+
+<details><summary>Amendment history</summary>
+
+- Clause 39(3): inserted, at 11.58 pm on 27 February 2022, by [clause 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 39(4): inserted, at 11.58 pm on 27 February 2022, by [clause 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
+
 <a id="LMS621930"></a>
 
 #### 40 Breach of requirement not to arrive in New Zealand
@@ -699,7 +887,7 @@ A person must comply with the key safety standards—
 
 (1) This clause applies to a person if—
 
-- (a) [clause 13](#LMS580974) (must be vaccinated or be excused by certificate) applies to them; and
+- (a) [clause 13](#LMS580974) (must be vaccinated or be excused by certificate (unless under 17 years of age)) applies to them; and
 - (b) [clause 30](#LMS613912) (must produce evidence of compliance with COVID-19 provisions) applies to them; and
 - (c) they arrive in New Zealand and fail to produce evidence, when requested to do so under [clause 30](#LMS613912), that they have satisfied the requirements of [clause 13](#LMS580974).
 
@@ -707,21 +895,23 @@ A person must comply with the key safety standards—
 
 (3) In any other case, if the person enters New Zealand, [clause 10](#LMS613931) applies to them instead of the clause in [subpart 1](#LMS614940) that would otherwise apply.
 
+<details><summary>Amendment history</summary>
+
+- Clause 41(1)(a): amended, at 11.58 pm on 27 February 2022, by [clause 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
+
 <a id="LMS615482"></a>
 
 #### 42 Failure to produce evidence of pre-departure test or negative result
 
-(1) This clause applies to a person if—
+<details><summary>Amendment history</summary>
 
-- (a) either or both of the following COVID-19 provisions apply to them:
-  - (i) [clause 14](#LMS577821) (must have pre-departure test for COVID-19 or be excused by certificate):
-  - (ii) [clause 15](#LMS617417) (must have negative result from pre-departure test for COVID-19 (or certificate)); and
-- (b) [clause 30](#LMS613912) (must produce evidence of compliance with COVID-19 provisions) applies to them; and
-- (c) they arrive in New Zealand and fail to produce evidence, when requested to do so under [clause 30](#LMS613912), that they have satisfied the requirements of the provisions referred to in paragraph (a).
+- Clause 42: revoked, at 11.58 pm on 27 February 2022, by [clause 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
 
-(2) If [clause 10](#LMS613931) (must enter managed isolation and quarantine under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of Isolation and Quarantine Order) already applies to the person, it continues to apply to them.
+</details>
 
-(3) In any other case, if the person enters New Zealand, [clause 48](#LMS622105) applies to them (must report for and undergo assessment and comply with decision of assessing officer).
+*\[Revoked\]*
 
 <a id="LMS620057"></a>
 
@@ -742,40 +932,25 @@ A person must comply with the key safety standards—
 
 #### 44 Failure to provide details of qualifying place to self-isolate
 
-(1) This clause applies to a person if—
+<details><summary>Amendment history</summary>
 
-- (a) the following COVID-19 provisions apply to them:
-  - (i) [clause 25](#LMS614906) (must provide self-isolation information at certain times); and
-  - (ii) [clause 9(2) and (3)](#LMS577879) (must self-isolate under specified Part of Isolation and Quarantine Order and in qualifying place); and
-- (b) they arrive in New Zealand having failed to provide, in accordance with [clause 25](#LMS614906), details of a place described in [clause 9(2) and (3)](#LMS577879).
+- Clause 44: revoked, at 11.58 pm on 27 February 2022, by [clause 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
 
-(2) If the person enters New Zealand, [clause 48](#LMS622105) applies to them (must report for and undergo assessment and comply with decision of assessing officer).
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS621941"></a>
 
 #### 45 Exhibiting symptoms of COVID-19 on arrival
 
-(1) This clause applies to a person if—
-
-- (a) [clause 26](#LMS577834) applies to them (must not exhibit COVID-19 symptoms at certain times); and
-- (b) they exhibit symptoms of COVID-19 when they arrive in New Zealand by air.
-
-(2) If [clause 10](#LMS613931) (must enter managed isolation and quarantine under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of Isolation and Quarantine Order) already applies to the person, it continues to apply to them.
-
-(3) If the person arrives as an overseas-based aircrew member and enters New Zealand, [clause 10](#LMS613931) applies to them, until they depart from New Zealand, instead of whichever clause in [subpart 1](#LMS614940) would otherwise apply.
-
-(4) If the person arrives as a New Zealand-based aircrew member, a relevant worker, or a category A person, and enters New Zealand, [clause 9](#LMS577879) (must self-isolate under specified Part of Isolation and Quarantine Order and in qualifying place) applies to them, if they enter New Zealand,—
-
-- (a) instead of the clause in [subpart 1](#LMS614940) that would otherwise apply; and
-- (b) as if the specified Part of the Isolation and Quarantine Order were [Part 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md).
-
-(5) In any other case, if the person enters New Zealand, [clause 48](#LMS622105) applies to them (must report for and undergo assessment and comply with decision of assessing officer).
-
 <details><summary>Amendment history</summary>
 
-- Clause 45(3): amended, at 11.58 pm on 16 January 2022, by [clause 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+- Clause 45: revoked, at 11.58 pm on 27 February 2022, by [clause 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS620056"></a>
 
@@ -890,7 +1065,42 @@ A carrier must take all reasonable steps to ensure that each New-Zealand based a
 
 #### 54 Carrier must check compliance with COVID-19 provisions
 
-A carrier must not cause an aircraft to arrive in New Zealand unless the carrier has taken reasonable steps to ensure that each person on board satisfies the requirements of any COVID-19 provisions that apply to them.
+(1) A carrier must not cause an aircraft to arrive in New Zealand unless the carrier has taken reasonable steps to ensure that each person on board satisfies the requirements of any COVID-19 provisions that apply to them.
+
+(2) Subclauses (3) to (6) apply to a carrier only in relation to a flight that is not part of a scheduled international air service.
+
+(3) The carrier must not cause an aircraft to arrive in New Zealand unless the carrier provides to the New Zealand Customs Service—
+
+- (a) a declaration that it has complied with subclause (1); and
+- (b) the following details about each person on board:
+  - (i) passport or official travel document number:
+  - (ii) citizenship, as identified in the passport or official travel document:
+  - (iii) surname:
+  - (iv) given names:
+  - (v) date of birth:
+  - (vi) sex, as identified in the passport or official travel document:
+  - (vii) port of arrival:
+  - (viii) date of arrival:
+  - (ix) estimated time of arrival.
+
+(4) The declaration must be provided before the flight departs, and the details must be provided at least 3 hours before the flight departs.
+
+(5) However, if the aircraft carries any person on more than 1 of their connecting flights to New Zealand,—
+
+- (a) the carrier’s declaration in relation to that person must be provided before the first of those flights departs; and
+- (b) the details for that person must be provided by the carrier 3 hours before the first of those flights departs.
+
+(6) The declaration and the details must be provided in the manner approved by the chief executive of the New Zealand Customs Service for the purpose of this clause.
+
+<details><summary>Amendment history</summary>
+
+- Clause 54(2): inserted, at 11.58 pm on 27 February 2022, by [clause 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 54(3): inserted, at 11.58 pm on 27 February 2022, by [clause 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 54(4): inserted, at 11.58 pm on 27 February 2022, by [clause 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 54(5): inserted, at 11.58 pm on 27 February 2022, by [clause 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 54(6): inserted, at 11.58 pm on 27 February 2022, by [clause 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS577922"></a>
 
@@ -969,17 +1179,16 @@ A carrier must not cause an aircraft to arrive in New Zealand unless the carrier
 
 (1) The Director-General may, by notice,—
 
-- (a) exempt a person or class of persons from [clause 13](#LMS580974) (must be vaccinated or be excused by certificate):
-- (b) exempt a person or class of persons from—
-  - (i) [clause 14](#LMS577821) (must have pre-departure test for COVID-19 or be excused by certificate):
+- (aaa) exempt a person or class of persons from [clause 11](#LMS577814) (must not arrive in New Zealand) for humanitarian reasons:
+- (a) exempt a person or class of persons from [clause 13](#LMS580974) (must be vaccinated or be excused by certificate (unless under 17 years of age)):
+- (b) exempt a class of persons from—
+  - (i) [clause 14](#LMS577821) (must have pre-departure test for COVID-19 or be excused by certificate (unless under 2 years of age)):
   - (ii) [clause 15](#LMS617417) (must have negative result from pre-departure test for COVID-19 (or certificate):
 - (c) exempt a carrier or class of carriers from [clause 50](#LMS591820) (aircraft must arrive at specified airport):
 - (d) exempt from any COVID-19 provision—
   - (i) an aircrew member or a class of aircrew members:
   - (ii) any other person or class of persons whose work is essential to the safe operation of a flight or port of arrival:
-- (e) exempt a person or class of persons, or a carrier or class of carriers, from any provision of this order—
-  - (i) for humanitarian reasons; or
-  - (ii) to assist with the response to an emergency.
+- (e) exempt a person or class of persons, or a carrier or class of carriers, from any provision of this order to assist with the response to an emergency.
 
 (2) *See also* [clauses 55](#LMS590617) and [56](#LMS590730).
 
@@ -987,6 +1196,16 @@ A carrier must not cause an aircraft to arrive in New Zealand unless the carrier
 
 - (a) has the meaning given by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002; and
 - (b) includes an emergency that may occur.
+
+<details><summary>Amendment history</summary>
+
+- Clause 58(1)(aaa): inserted, at 11.58 pm on 27 February 2022, by [clause 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 58(1)(a): amended, at 11.58 pm on 27 February 2022, by [clause 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 58(1)(b): amended, at 11.58 pm on 27 February 2022, by [clause 29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 58(1)(b)(i): amended, at 11.58 pm on 27 February 2022, by [clause 29(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 58(1)(e): replaced, at 11.58 pm on 27 February 2022, by [clause 29(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 ### Director-General notices
 
@@ -1023,28 +1242,23 @@ A carrier must not cause an aircraft to arrive in New Zealand unless the carrier
 
 ## Part 4 Infringement offences
 
+<details><summary>Amendment history</summary>
+
+- Part 4: revoked, at 11.58 pm on 27 February 2022, by [clause 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
+
 <a id="LMS577923"></a>
 
 #### 60 Breaches of this order that are infringement offences
 
-(1) The following table specifies,—
+<details><summary>Amendment history</summary>
 
-- (a) in the first column, the breaches of provisions of this order that are infringement offences; and
-- (b) in the second column, and for the purpose of regulations made under [section 33(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act, the corresponding class of infringement offence:
+- Clause 60: revoked, at 11.58 pm on 27 February 2022, by [clause 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
 
-| **Infringement offence** | **Class** |
-| --- | --- |
-| Any breach of [clause 12](#LMS613957) (must have traveller pass) | Low risk |
-| Any breach of [clause 13](#LMS580974) (must be vaccinated or be excused by certificate) | High risk |
-| Any breach of [clause 14](#LMS577821) (must have pre-departure test for COVID-19 or be excused by certificate) | Medium risk |
-| Any breach of [clause 15](#LMS617417) (must have negative result from pre-departure test for COVID-19 (or certificate)) | Low risk |
-| Any breach of [clause 21](#LMS613930) (must have confirmed allocation for managed isolation or quarantine) | Medium risk |
-| Any breach of [clause 24](#LMS618972) (must provide, at certain times, information necessary to support public health response to COVID-19) | Low risk |
-| Any breach of [clause 25](#LMS614906) (must provide self-isolation information at certain times) | Low risk |
-| Any breach of [clause 28](#LMS613981) (must wear face covering in certain places or circumstances) | Medium risk |
-| Any breach of [clause 30](#LMS613912) (must produce evidence of compliance with COVID-19 provisions) when the person arrives in New Zealand that relates to evidence of compliance with—<br>- (a) [clause 13](#LMS580974) (must be vaccinated or be excused by certificate); or<br>- (b) [clause 15](#LMS617417) (must have negative result from pre-departure test for COVID-19 (or certificate)); or<br>- (c) [clause 21](#LMS613930) (must have confirmed allocation for managed isolation or quarantine) | Low risk |
+</details>
 
-(2) To the extent that a COVID-19 provision requires a person to satisfy specified criteria from a place outside New Zealand before they arrive in or enter New Zealand, they breach the provision if they arrive in or enter New Zealand without having satisfied those criteria.
+*\[Revoked\]*
 
 <a id="LMS577927"></a>
 
@@ -1134,7 +1348,15 @@ Note: commencement clause has now been updated from 16 January to 27 February (c
 
 | **Group 1** | **Group 2** | **Group 3** |
 | --- | --- | --- |
-| Cook Islands<br>New Zealand<br>Niue<br>Samoa<br>Tokelau<br>Tonga<br>Vanuatu |  |  |
+| American Samoa<br>Cook Islands<br>Nauru<br>New Zealand<br>Niue<br>Samoa<br>Tokelau<br>Tuvalu<br>Vanuatu | Australia<br>Tonga |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, at 11.58 pm on 27 February 2022, by [clause 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 2: amended, at 11.58 pm on 27 February 2022, by [clause 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 2: amended, at 11.58 pm on 27 February 2022, by [clause 31(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS577941"></a>
 
@@ -1146,12 +1368,23 @@ The persons identified in the first column, and described in the second column, 
 
 | **Class of person** | **Description of class** | **Exemptions** |
 | --- | --- | --- |
-| Diplomatic or consular officials | Any person who is, for the time being, accorded privileges and immunities under—<br>- (a) the Vienna Convention on Diplomatic Relations in accordance with the [Diplomatic Privileges and Immunities Act 1968](../../../act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM387495); or<br>- (b) the Vienna Convention on Consular Relations in accordance with the [Consular Privileges and Immunities Act 1971](../../../act/public/1971/11-consular-privileges-and-immunities-act-1971.md#DLM397288) | All COVID-19 provisions |
 | New Zealand Defence Force members returning from service | Any person who is a member of the New Zealand Defence Force and is returning from service outside New Zealand | All COVID-19 provisions |
 | Persons arriving on foreign military craft | Any person who arrives in New Zealand by air on board a foreign military craft | [cl 11](#LMS577814) (must not arrive in New Zealand) |
-| Persons with permission to arrive for humanitarian reasons | Any person who has, or is given, permission to arrive in New Zealand for humanitarian reasons | [cl 14](#LMS577821) (must have pre-departure test for COVID-19 or be excused by certificate)<br>[cl 15](#LMS617417) (must have negative result from pre-departure test for COVID-19 (or certificate)) |
-| Refugees | Any person who travels to New Zealand for the first time as the holder of a residence class visa granted to them under any of the following immigration instructions:<br>- (a) S3.22 (Requirements for grant of a permanent resident visa (mandated refugee)):<br>- (b) S4.10 (Refugee Family Support category):<br>- (c) S4.20 (Refugee Quota Family Reunification category):<br>- (d) S4.25 (Community Organisation Refugee Sponsorship category) | [cl 13](#LMS580974) (must be vaccinated or be excused by certificate)<br>[cl 14](#LMS577821) (must have pre-departure test for COVID-19 or be excused by certificate)<br>[cl 15](#LMS617417) (must have negative result from pre-departure test for COVID-19 (or certificate)) |
-| Citizens of Afghanistan | A person who is a citizen of Afghanistan and who arrives in New Zealand on or before 12 December 2022 | [cl 13](#LMS580974) (must be vaccinated or be excused by certificate)<br>[cl 14](#LMS577821) (must have pre-departure test for COVID-19 or be excused by certificate)<br>[cl 15](#LMS617417) (must have negative result from pre-departure test for COVID-19 (or certificate)) |
+| Persons with permission to arrive for humanitarian reasons | Any person who has, or is given, permission to arrive in New Zealand for humanitarian reasons | [cl 14](#LMS577821) (must have pre-departure test for COVID-19 or be excused by certificate (unless under 2 years of age))<br>[cl 15](#LMS617417) (must have negative result from pre-departure test for COVID-19 (or certificate)) |
+| Refugees and related persons | Any person who travels to New Zealand for the first time as the holder of a residence class visa granted to them under any of the following immigration instructions:<br>- (a) S3.22 (Requirements for grant of a permanent resident visa (mandated refugee)):<br>- (b) S4.10 (Refugee Family Support category):<br>- (c) S4.20 (Refugee Quota Family Reunification category):<br>- (d) S4.25 (Community Organisation Refugee Sponsorship category) | [cl 14](#LMS577821) (must have pre-departure test for COVID-19 or be excused by certificate (unless under 2 years of age))<br>[cl 15](#LMS617417) (must have negative result from pre-departure test for COVID-19 (or certificate)) |
+| Citizens of Afghanistan | A person who is a citizen of Afghanistan and who arrives in New Zealand on or before 12 December 2022 | [cl 14](#LMS577821) (must have pre-departure test for COVID-19 or be excused by certificate (unless under 2 years of age))<br>[cl 15](#LMS617417) (must have negative result from pre-departure test for COVID-19 (or certificate)) |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, at 11.58 pm on 27 February 2022, by [clause 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 3: amended, at 11.58 pm on 27 February 2022, by [clause 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 3: amended, at 11.58 pm on 27 February 2022, by [clause 32(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 3: amended, at 11.58 pm on 27 February 2022, by [clause 32(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 3: amended, at 11.58 pm on 27 February 2022, by [clause 32(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 3: amended, at 11.58 pm on 27 February 2022, by [clause 32(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 3: amended, at 11.58 pm on 27 February 2022, by [clause 32(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS614040"></a>
 
@@ -1167,7 +1400,33 @@ The persons identified in the first column, and described in the second column, 
 
 #### 1 Application of this schedule
 
-This schedule applies to a New Zealand-based aircrew member who arrives in New Zealand by air, whether or not they enter New Zealand.
+(1) This schedule applies to a New Zealand-based aircrew member who arrives in New Zealand by air, whether or not they enter New Zealand.
+
+(2) However, this schedule applies to them only if—
+
+- (a) their arrival in New Zealand occurs as soon as is reasonably practicable after they left New Zealand on a flight; and
+- (b) since they most recently left New Zealand on a flight, they have travelled by air—
+  - (i) to no more than 2 ports that are outside New Zealand, whether or not those ports are in the same country; and
+  - (ii) on no more than 1 return flight between those 2 ports.
+
+**Example**
+
+**Example**
+
+Each of the following combinations of flights, including the flight on which the person left New Zealand, would satisfy subclause (2)(b):
+
+- (a) Auckland to Sydney, and Sydney to Auckland (visiting 1 fewer ports outside New Zealand than subclause (2)(b) permits):
+- (b) Auckland to Sydney, Sydney to Los Angeles, Los Angeles to Sydney, and Sydney to Auckland (and no other flights between Sydney and Los Angeles or to or from those ports or any other port that is outside New Zealand):
+- (c) Auckland to Sydney, Sydney to Brisbane, and Brisbane to Wellington (and no other flights to or from Sydney, Brisbane, or any other port that is outside New Zealand).
+
+(3) This schedule does not apply to a New Zealand-based aircrew member if [Schedule 10](#LMS620831) (arrivals on aircraft turned back to New Zealand) applies to them.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 1(2): inserted, at 11.58 pm on 27 February 2022, by [clause 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 4 clause 1(3): inserted, at 11.58 pm on 27 February 2022, by [clause 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS615397"></a>
 
@@ -1184,13 +1443,13 @@ This schedule applies to a New Zealand-based aircrew member who arrives in New Z
 |  | *Consequences* |  |
 | [cl 8](#LMS614941) | No isolation or quarantine required |  |
 |  | *Conditions to satisfy before arrival* |  |
-| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate | [Clause 13(b)](#LMS580974) does not apply to the person (option of being excused from vaccination requirement by certificate). |
-| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate |  |
+| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate (unless under 17 years of age) | [Clause 13(1)(b)](#LMS580974) does not apply to the person (option of being excused from vaccination requirement by certificate). |
+| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate (unless under 2 years of age) |  |
+| [cl 16A](#LMS651404) | Must not exhibit COVID-19 symptoms (or must have certificate) |  |
 | [cl 17](#LMS577847) | Must not be subject to public health direction in another country |  |
 | [cl 22](#LMS617803) | Must comply with key safety standards or route safety plan while outside New Zealand | [Clause 22](#LMS617803) applies to the person only if, during the specified 14-day period, they are in any country other than a group 1 country. |
 |  | *Conditions to satisfy before, on, or after arrival* |  |
-| [cl 23](#LMS609249) | Must make traveller declaration at certain times | [Clause 23(2)(b)](#LMS609249) does not apply, and the person must make a traveller declaration before they enter into New Zealand. |
-| [cl 26](#LMS577834) | Must not exhibit COVID-19 symptoms at certain times |  |
+| [cl 23](#LMS609249) | Must make traveller declaration at certain times | [Clause 23(3)(b)](#LMS609249) does not apply, and the person must make a traveller declaration before they enter into New Zealand. |
 | [cl 28](#LMS613981) | Must wear face covering in certain places or circumstances |  |
 | [cl 29](#LMS577864) | Must answer to authorised officers |  |
 | [cl 30](#LMS613912) | Must produce evidence of compliance with COVID-19 provisions |  |
@@ -1202,6 +1461,17 @@ This schedule applies to a New Zealand-based aircrew member who arrives in New Z
 | [cl 37](#LMS577883) | Must wear personal protective equipment as directed |  |
 |  | *Breach of conditions* |  |
 | [cl 39](#LMS621929) | [Subpart 3](#LMS615475) applies if person breaches COVID-19 provision that applies to them |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 33(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 4 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 33(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 4 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 4 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 33(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 4 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 33(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 4 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 33(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS617451"></a>
 
@@ -1223,12 +1493,18 @@ This schedule applies to a New Zealand-based aircrew member who arrives in New Z
 
 #### 1 Application of this schedule
 
-This schedule applies to an overseas-based aircrew member who arrives in New Zealand by air, whether or not they enter New Zealand.
+(1) This schedule applies to an overseas-based aircrew member who arrives in New Zealand by air, whether or not they enter New Zealand.
+
+(2) However, this schedule applies to them only if they are scheduled to depart from New Zealand as soon as is reasonably practicable after they arrive (and after they complete any stand-down time required by the Civil Aviation Authority of New Zealand or an equivalent international regulator for safety and well-being purposes).
+
+(3) This schedule does not apply to an overseas-based aircrew member if [Schedule 10](#LMS620831) (arrivals on aircraft turned back to New Zealand) applies to them.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 1: amended, at 11.58 pm on 16 January 2022, by [clause 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
-- Schedule 5 clause 1: amended, at 11.58 pm on 16 January 2022, by [clause 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+- Schedule 5 clause 1(1): amended, at 11.58 pm on 16 January 2022, by [clause 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+- Schedule 5 clause 1(1): amended, at 11.58 pm on 16 January 2022, by [clause 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+- Schedule 5 clause 1(2): inserted, at 11.58 pm on 27 February 2022, by [clause 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 5 clause 1(3): inserted, at 11.58 pm on 27 February 2022, by [clause 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
 
 </details>
 
@@ -1271,27 +1547,38 @@ This schedule applies to an overseas-based aircrew member who arrives in New Zea
 | **Clause** | **Brief description** | **Modification** |
 | --- | --- | --- |
 |  | *Consequences* |  |
-| [cl 8](#LMS614941) | No isolation or quarantine required |  |
+| [cl 8](#LMS614941) | No isolation or quarantine required | However, the chief executive of the Ministry of Business, Innovation, and Employment may, at the request of the person or the carrier for whom they work, authorise that the person be isolated or quarantined in accordance with [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the Isolation and Quarantine Order. |
 |  | *Conditions to satisfy before arrival* |  |
-| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate | [Clause 13(b)](#LMS580974) does not apply to the person (option of being excused from vaccination requirement by certificate). |
-| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate |  |
+| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate (unless under 17 years of age) | [Clause 13(1)(b)](#LMS580974) does not apply to the person (option of being excused from vaccination requirement by certificate). |
+| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate (unless under 2 years of age) |  |
 | [cl 15](#LMS617417) | Must have negative result from pre-departure test for COVID-19 (or certificate) |  |
+| [cl 16A](#LMS651404) | Must not exhibit COVID-19 symptoms (or must have certificate) |  |
 | [cl 17](#LMS577847) | Must not be subject to public health direction in another country |  |
 |  | *Conditions to satisfy before, on, or after arrival* |  |
-| [cl 23](#LMS609249) | Must make traveller declaration at certain times | [Clause 23(2)(b)](#LMS609249) does not apply to the person, and they must make a traveller declaration before they enter into New Zealand. |
-| [cl 26](#LMS577834) | Must not exhibit COVID-19 symptoms at certain times |  |
+| [cl 23](#LMS609249) | Must make traveller declaration at certain times | [Clause 23(3)(b)](#LMS609249) does not apply to the person, and they must make a traveller declaration before they enter into New Zealand. |
 | [cl 28](#LMS613981) | Must wear face covering in certain places or circumstances |  |
 | [cl 29](#LMS577864) | Must answer to authorised officers |  |
 | [cl 30](#LMS613912) | Must produce evidence of compliance with COVID-19 provisions |  |
 | [cl 31](#LMS621950) | Must not provide false or misleading information or evidence |  |
 |  | *Conditions to satisfy on or after arrival* |  |
 | [cl 32](#LMS577877) | Must report for and undergo COVID-19 screening |  |
-| [cl 33](#LMS598224) | Must report for and undergo COVID-19 test |  |
 | [cl 34](#LMS577849) | Must be considered at low risk of having or transmitting COVID-19 |  |
 | [cl 36](#LMS577882) | Must maintain physical distancing |  |
 | [cl 37](#LMS577883) | Must wear personal protective equipment as directed |  |
 |  | *Breach of conditions* |  |
 | [cl 39](#LMS621929) | [Subpart 3](#LMS615475) applies if person breaches COVID-19 provision that applies to them |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 5 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 34(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 5 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 34(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 5 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 34(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 5 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 34(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 5 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 34(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 5 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 34(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS617602"></a>
 
@@ -1306,29 +1593,39 @@ This schedule applies to an overseas-based aircrew member who arrives in New Zea
 | **Clause** | **Brief description** | **Modification** |
 | --- | --- | --- |
 |  | *Consequences* |  |
-| [cl 8](#LMS614941) | No isolation or quarantine required |  |
+| [cl 8](#LMS614941) | No isolation or quarantine required | However, the chief executive of the Ministry of Business, Innovation, and Employment may, at the request of the person or the carrier for whom they work, authorise that the person be isolated or quarantined in accordance with [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the Isolation and Quarantine Order. |
 |  | *Conditions to satisfy before arrival* |  |
-| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate | [Clause 13(b)](#LMS580974) does not apply to the person (option of being excused from vaccination requirement by certificate). |
-| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate |  |
+| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate (unless under 17 years of age) | [Clause 13(1)(b)](#LMS580974) does not apply to the person (option of being excused from vaccination requirement by certificate). |
+| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate (unless under 2 years of age) |  |
 | [cl 15](#LMS617417) | Must have negative result from pre-departure test for COVID-19 (or certificate) |  |
+| [cl 16A](#LMS651404) | Must not exhibit COVID-19 symptoms (or must have certificate) |  |
 | [cl 17](#LMS577847) | Must not be subject to public health direction in another country |  |
 |  | *Conditions to satisfy before, on, or after arrival* |  |
 | [cl 23](#LMS609249) | Must make traveller declaration at certain times | [Clause 23(2)(b)](#LMS609249) does not apply, and the person must make a traveller declaration before they enter into New Zealand. |
 | [cl 24](#LMS618972) | Must provide, at certain times, information necessary to support public health response to COVID-19 |  |
-| [cl 26](#LMS577834) | Must not exhibit COVID-19 symptoms at certain times |  |
 | [cl 28](#LMS613981) | Must wear face covering in certain places or circumstances |  |
 | [cl 29](#LMS577864) | Must answer to authorised officers |  |
 | [cl 30](#LMS613912) | Must produce evidence of compliance with COVID-19 provisions |  |
 | [cl 31](#LMS621950) | Must not provide false or misleading information or evidence |  |
 |  | *Conditions to satisfy on or after arrival* |  |
 | [cl 32](#LMS577877) | Must report for and undergo COVID-19 screening |  |
-| [cl 33](#LMS598224) | Must report for and undergo COVID-19 test |  |
 | [cl 34](#LMS577849) | Must be considered at low risk of having or transmitting COVID-19 |  |
 | [cl 36](#LMS577882) | Must maintain physical distancing |  |
 | [cl 37](#LMS577883) | Must wear personal protective equipment as directed |  |
 | [cl 38](#LMS617747) | Must comply with key safety standards while in Green area in New Zealand |  |
 |  | *Breach of conditions* |  |
 | [cl 39](#LMS621929) | [Subpart 3](#LMS615475) applies if person breaches COVID-19 provision that applies to them |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 34(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 5 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 34(9)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 5 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 34(9)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 5 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 34(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 5 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 34(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 5 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 34(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS614807"></a>
 
@@ -1354,11 +1651,20 @@ This schedule applies to an overseas-based aircrew member who arrives in New Zea
 (2) However, the person is not a **transit-only arrival** if either of the following applies to them:
 
 - (a) [Schedule 4](#LMS614040) (New Zealand-based aircrew members):
-- (b) [Schedule 5](#LMS617451) (overseas-based aircrew members).
+- (b) [Schedule 5](#LMS617451) (overseas-based aircrew members):
+- (c) [Schedule 10](#LMS620831) (arrivals on aircraft turned back to New Zealand).
+
+**Example**
+
+**Guidance note**
+
+A person who enters New Zealand ceases to be a transit-only arrival. They become subject to whichever of the other COVID-19 border requirements schedules applies to them. This may depend on the countries the person has been in during the specified 14-day period.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6 clause 1(2) guidance: inserted, at 11.58 pm on 27 February 2022, by [clause 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
 - Schedule 6 clause 1(2)(b): amended, at 11.58 pm on 16 January 2022, by [clause 23(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+- Schedule 6 clause 1(2)(c): inserted, at 11.58 pm on 27 February 2022, by [clause 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
 
 </details>
 
@@ -1375,20 +1681,26 @@ This schedule applies to an overseas-based aircrew member who arrives in New Zea
 | **Clause** | **Brief description** | **Modification** |
 | --- | --- | --- |
 |  | *Conditions to satisfy before arrival* |  |
-| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate | [Clause 13](#LMS580974) does not apply to the person if they are a New Zealand citizen. |
-| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate |  |
-| [cl 15](#LMS617417) | Must have negative result from pre-departure test for COVID-19 (or certificate) |  |
-| [cl 16](#LMS577832) | Must not be waiting for test results |  |
+| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate (unless under 17 years of age) |  |
+| [cl 16A](#LMS651404) | Must not exhibit COVID-19 symptoms (or must have certificate) |  |
 | [cl 17](#LMS577847) | Must not be subject to public health direction in another country |  |
 | [cl 18](#LMS577850) | Must not have prematurely ended period of isolation or quarantine |  |
 |  | *Conditions to satisfy before, on, or after arrival* |  |
-| [cl 26](#LMS577834) | Must not exhibit symptoms of COVID-19 at certain times | [Clause 26(b)](#LMS577834) does not apply. |
 | [cl 28](#LMS613981) | Must wear face covering in certain places or circumstances |  |
 | [cl 29](#LMS577864) | Must answer to authorised officers |  |
 | [cl 30](#LMS613912) | Must produce evidence of compliance with COVID-19 provisions |  |
 | [cl 31](#LMS621950) | Must not provide false or misleading information or evidence |  |
 |  | *Breach of conditions* |  |
 | [cl 39](#LMS621929) | [Subpart 3](#LMS615475) applies if person breaches COVID-19 provision that applies to them |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 35(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 6 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 35(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 6 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 35(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 6 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 35(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS621971"></a>
 
@@ -1426,15 +1738,21 @@ This schedule applies to an overseas-based aircrew member who arrives in New Zea
 
 <a id="LMS622000"></a>
 
-#### 2 Part 2 of this schedule applies to relevant workers who have been in group 1 countries only (category A)
+#### 2 Part 2 of this schedule applies to relevant workers who have been in group 1 countries only
 
 (1) [Part 2](#LMS614815) of this schedule specifies the COVID-19 provisions that apply to a relevant worker if, during the specified 14-day period, the only countries they have been in are group 1 countries.
 
 (2) For the purpose of this clause, a person has not been in a country if they were only a transit passenger in relation to that country.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 2 heading: amended, at 11.58 pm on 27 February 2022, by [clause 36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
+
 <a id="LMS622001"></a>
 
-#### 3 Part 3 of this schedule applies to relevant workers who have been in group 1 or 2 countries only (category B)
+#### 3 Part 3 of this schedule applies to relevant workers who have been in group 1 or 2 countries only
 
 (1) [Part 3](#LMS614951) of this schedule specifies the COVID-19 provisions that apply to a relevant worker if, during the specified 14-day period,—
 
@@ -1443,23 +1761,47 @@ This schedule applies to an overseas-based aircrew member who arrives in New Zea
 
 (2) For the purpose of this clause, a person has not been in a country if they were only a transit passenger in relation to that country.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 3 heading: amended, at 11.58 pm on 27 February 2022, by [clause 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
+
 <a id="LMS622007"></a>
 
-#### 4 Part 4 of this schedule applies to relevant workers who have been in group 3 country (category C)
+#### 4 Part 4 of this schedule applies to relevant workers who have been in group 3 country
 
 (1) [Part 4](#LMS618085) of this schedule specifies the COVID-19 provisions that apply to a relevant worker if, during the specified 14-day period, they have been in a country that is a group 3 country.
 
 (2) For the purpose of this clause, a person has not been in a country if they were only a transit passenger in relation to that country.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 4 heading: amended, at 11.58 pm on 27 February 2022, by [clause 36(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
+
 <a id="LMS622008"></a>
 
-#### 5 Part 5 of this schedule applies to other relevant workers (category Z)
+#### 5 Part 5 of this schedule applies to other relevant workers
 
 [Part 5](#LMS615156) of this schedule specifies the COVID-19 provisions that apply to a relevant worker if none of [clauses 2 to 4](#LMS622000) apply to them.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 5 heading: amended, at 11.58 pm on 27 February 2022, by [clause 36(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
+
 <a id="LMS614815"></a>
 
-## Part 2 Relevant workers (category A)
+## Part 2 Relevant workers—A
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part 2 heading: replaced, at 11.58 pm on 27 February 2022, by [clause 36(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 | **Clause** | **Brief description** | **Modification** |
 | --- | --- | --- |
@@ -1467,13 +1809,13 @@ This schedule applies to an overseas-based aircrew member who arrives in New Zea
 | [cl 8](#LMS614941) | No isolation or quarantine required |  |
 |  | *Conditions to satisfy before arrival* |  |
 | [cl 12](#LMS613957) | Must have traveller pass | [Clause 12](#LMS613957) does not apply to the person if they are a medical attendant. |
-| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate | [Clause 13(b)](#LMS580974) does not apply to the person (option of being excused from vaccination requirement by certificate). |
-| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate |  |
+| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate (unless under 17 years of age) | - (1) [Clause 13(1)(b)](#LMS580974) does not apply to the person (option of being excused from vaccination requirement by certificate).<br>- (2) The person may arrive in New Zealand without being vaccinated if they are a person specified in [clause 13(2)](#LMS580974) (which applies to certain New Zealand citizens, refugees and their family members, and citizens of Afghanistan), but in that case—<br>- (a) [clause 10](#LMS613931) applies to them (must enter managed isolation or quarantine under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of Isolation and Quarantine Order) instead of [clause 8](#LMS614941); and<br>- (b) [clause 21](#LMS613930) applies to them (must have confirmed allocation for managed isolation or quarantine). |
+| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate (unless under 2 years of age) |  |
+| [cl 16A](#LMS651404) | Must not exhibit COVID-19 symptoms (or must have certificate) |  |
 | [cl 17](#LMS577847) | Must not be subject to public health direction in another country |  |
 | [cl 18](#LMS577850) | Must not have prematurely ended period of isolation or quarantine |  |
 |  | *Conditions to satisfy before, on, or after arrival* |  |
 | [cl 23](#LMS609249) | Must make traveller declaration at certain times | [Clause 23](#LMS609249) does not apply to the person if they are a medical attendant. |
-| [cl 26](#LMS577834) | Must not exhibit COVID-19 symptoms at certain times |  |
 | [cl 28](#LMS613981) | Must wear face covering in certain places or circumstances |  |
 | [cl 29](#LMS577864) | Must answer to authorised officers |  |
 | [cl 30](#LMS613912) | Must produce evidence of compliance with COVID-19 provisions |  |
@@ -1486,75 +1828,125 @@ This schedule applies to an overseas-based aircrew member who arrives in New Zea
 |  | *Breach of conditions* |  |
 | [cl 39](#LMS621929) | [Subpart 3](#LMS615475) applies if person breaches COVID-19 provision that applies to them |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 36(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 7 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 36(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 7 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 36(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 7 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 36(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
+
 <a id="LMS614951"></a>
 
-## Part 3 Relevant workers (category B)
+## Part 3 Relevant workers—B
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part 3 heading: replaced, at 11.58 pm on 27 February 2022, by [clause 36(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 | **Clause** | **Brief description** | **Modification** |
 | --- | --- | --- |
 |  | *Consequences* |  |
-| [cl 9](#LMS577879) | Must self-isolate under specified Part of Isolation and Quarantine Order and in qualifying place | For the purpose of [clause 9](#LMS577879), the person must self-isolate under [Part 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the Isolation and Quarantine Order. |
+| [cl 8](#LMS614941) | No isolation or quarantine required |  |
 |  | *Conditions to satisfy before arrival* |  |
-| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate | [Clause 13(b)](#LMS580974) does not apply to the person (option of being excused from vaccination requirement by certificate). |
-| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate |  |
+| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate (unless under 17 years of age) | - (1) [Clause 13(1)(b)](#LMS580974) does not apply to the person (option of being excused from vaccination requirement by certificate).<br>- (2) The person may arrive in New Zealand without being vaccinated if they are a person specified in [clause 13(2)](#LMS580974) (which applies to certain New Zealand citizens, refugees and their family members, and citizens of Afghanistan), but in that case—<br>- (a) [clause 10](#LMS613931) applies to them (must enter managed isolation or quarantine under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of Isolation and Quarantine Order) instead of [clause 8](#LMS614941); and<br>- (b) [clause 21](#LMS613930) applies to them (must have confirmed allocation for managed isolation or quarantine). |
+| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate (unless under 2 years of age) |  |
+| [cl 16A](#LMS651404) | Must not exhibit COVID-19 symptoms (or must have certificate) |  |
 | [cl 17](#LMS577847) | Must not be subject to public health direction in another country |  |
 | [cl 18](#LMS577850) | Must not have prematurely ended period of isolation or quarantine |  |
 | [cl 22](#LMS617803) | Must comply with key safety standards or route safety plan while outside New Zealand |  |
 |  | *Conditions to satisfy before, on, or after arrival* |  |
 | [cl 23](#LMS609249) | Must make traveller declaration at certain times |  |
-| [cl 26](#LMS577834) | Must not exhibit COVID-19 symptoms at certain times |  |
 | [cl 28](#LMS613981) | Must wear face covering in certain places or circumstances |  |
 | [cl 29](#LMS577864) | Must answer to authorised officers |  |
 | [cl 30](#LMS613912) | Must produce evidence of compliance with COVID-19 provisions |  |
 | [cl 31](#LMS621950) | Must not provide false or misleading information or evidence |  |
 |  | *Conditions to satisfy on or after arrival* |  |
 | [cl 32](#LMS577877) | Must report for and undergo COVID-19 screening |  |
-| [cl 33](#LMS598224) | Must report for and undergo COVID-19 test |  |
 | [cl 34](#LMS577849) | Must be considered at low risk of having or transmitting COVID-19 |  |
 | [cl 36](#LMS577882) | Must maintain physical distancing |  |
 | [cl 37](#LMS577883) | Must wear personal protective equipment as directed |  |
 |  | *Breach of conditions* |  |
 | [cl 39](#LMS621929) | [Subpart 3](#LMS615475) applies if person breaches COVID-19 provision that applies to them |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 36(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 7 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 36(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 7 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 36(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 7 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 36(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 7 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 36(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
+
 <a id="LMS618085"></a>
 
-## Part 4 Relevant workers (category C)
+## Part 4 Relevant workers—C
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part 4 heading: replaced, at 11.58 pm on 27 February 2022, by [clause 36(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 | **Clause** | **Brief description** | **Modification** |
 | --- | --- | --- |
 |  | *Consequences* |  |
-| [cl 11](#LMS577814) | Must not arrive in New Zealand | [Clause 11](#LMS577814) does not apply to the person if they are a New Zealand citizen.<br>However,—<br>- (a) [clause 48](#LMS622105) (must report for and undergo assessment and comply with decision of assessing officer) applies to them as if they had breached a COVID-19 provision that applies to them; and<br>- (b) for the purposes of that clause, they must be treated as if [clause 9](#LMS577879) already applies to them (must self-isolate under specified Part of Isolation and Quarantine Order and in qualifying place). |
+| [cl 11](#LMS577814) | Must not arrive in New Zealand | - (1) [Clause 11](#LMS577814) does not apply to the person if they are a New Zealand citizen.<br>- (2) However,—<br>- (a) [clause 48](#LMS622105) (must report for and undergo assessment and comply with decision of assessing officer) applies to them as if they had breached a COVID-19 provision that applies to them; and<br>- (b) for the purposes of that clause, they must be treated as if [clause 9](#LMS577879) already applies to them (must self-isolate under specified Part of Isolation and Quarantine Order and in qualifying place) and as if the specified Part of the Isolation and Quarantine Order is [Part 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md). |
 |  | *Breach of conditions* |  |
 | [cl 39](#LMS621929) | [Subpart 3](#LMS615475) applies if person breaches COVID-19 provision that applies to them |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part 4: amended, at 11.58 pm on 27 February 2022, by [clause 36(17)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
+
 <a id="LMS615156"></a>
 
-## Part 5 Relevant workers (category Z)
+## Part 5 Relevant workers—Z
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part 5 heading: replaced, at 11.58 pm on 27 February 2022, by [clause 36(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 | **Clause** | **Brief description** | **Modification** |
 | --- | --- | --- |
 |  | *Consequences* |  |
 | [cl 9](#LMS577879) | Must self-isolate under specified Part of Isolation and Quarantine Order and in qualifying place | For the purpose of [clause 9](#LMS577879), the person must self-isolate under [Part 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the Isolation and Quarantine Order. |
 |  | *Conditions to satisfy before arrival* |  |
-| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate | [Clause 13](#LMS580974) does not apply to the person if they are a New Zealand citizen. |
-| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate |  |
+| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate (unless under 17 years of age) | The person may arrive in New Zealand without being vaccinated if they are a person specified in [clause 13(2)](#LMS580974) (which applies to certain New Zealand citizens, refugees and their family members, and citizens of Afghanistan), but in that case—<br>- (a) [clause 10](#LMS613931) applies to them (must enter managed isolation or quarantine under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of Isolation and Quarantine Order) instead of [clause 9](#LMS577879); and<br>- (b) [clause 21](#LMS613930) applies to them (must have confirmed allocation for managed isolation or quarantine). |
+| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate (unless under 2 years of age) |  |
+| [cl 16A](#LMS651404) | Must not exhibit COVID-19 symptoms (or must have certificate) |  |
 | [cl 17](#LMS577847) | Must not be subject to public health direction in another country |  |
 | [cl 18](#LMS577850) | Must not have prematurely ended period of isolation or quarantine |  |
 | [cl 22](#LMS617803) | Must comply with key safety standards or route safety plan while outside New Zealand |  |
 |  | *Conditions to satisfy before, on, or after arrival* |  |
-| [cl 26](#LMS577834) | Must not exhibit COVID-19 symptoms at certain times |  |
 | [cl 28](#LMS613981) | Must wear face covering in certain places or circumstances |  |
 | [cl 29](#LMS577864) | Must answer to authorised officers |  |
 | [cl 30](#LMS613912) | Must produce evidence of compliance with COVID-19 provisions |  |
 | [cl 31](#LMS621950) | Must not provide false or misleading information or evidence |  |
 |  | *Conditions to satisfy on or after arrival* |  |
 | [cl 32](#LMS577877) | Must report for and undergo COVID-19 screening |  |
-| [cl 33](#LMS598224) | Must report for and undergo COVID-19 test |  |
 | [cl 34](#LMS577849) | Must be considered at low risk of having or transmitting COVID-19 |  |
 | [cl 36](#LMS577882) | Must maintain physical distancing |  |
 | [cl 37](#LMS577883) | Must wear personal protective equipment as directed |  |
 |  | *Breach of conditions* |  |
 | [cl 39](#LMS621929) | [Subpart 3](#LMS615475) applies if person breaches COVID-19 provision that applies to them |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part 5: amended, at 11.58 pm on 27 February 2022, by [clause 36(19)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 7 Part 5: amended, at 11.58 pm on 27 February 2022, by [clause 36(20)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 7 Part 5: amended, at 11.58 pm on 27 February 2022, by [clause 36(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 7 Part 5: amended, at 11.58 pm on 27 February 2022, by [clause 36(22)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS620769"></a>
 
@@ -1594,12 +1986,12 @@ This schedule applies to a person (an **arrival from Antarctica**) if—
 |  | *Conditions to satisfy before arrival* |  |
 | [cl 12](#LMS613957) | Must have traveller pass |  |
 | [cl 16](#LMS577832) | Must not be waiting for test results |  |
+| [cl 16A](#LMS651404) | Must not exhibit COVID-19 symptoms (or must have certificate) |  |
 | [cl 17](#LMS577847) | Must not be subject to public health direction in another country |  |
 | [cl 18](#LMS577850) | Must not have prematurely ended period of isolation or quarantine |  |
 |  | *Conditions to satisfy before, on, or after arrival* |  |
 | [cl 23](#LMS609249) | Must make traveller declaration at certain times |  |
 | [cl 24](#LMS618972) | Must provide, at certain times, information necessary to support public health response to COVID-19 |  |
-| [cl 26](#LMS577834) | Must not exhibit COVID-19 symptoms at certain times |  |
 | [cl 27](#LMS620888) | Must be considered at negligible risk of having been exposed to COVID-19 |  |
 | [cl 28](#LMS613981) | Must wear face covering in certain places or circumstances |  |
 | [cl 29](#LMS577864) | Must answer to authorised officers |  |
@@ -1612,6 +2004,13 @@ This schedule applies to a person (an **arrival from Antarctica**) if—
 | [cl 37](#LMS577883) | Must wear personal protective equipment as directed |  |
 |  | *Breach of conditions* |  |
 | [cl 39](#LMS621929) | [Subpart 3](#LMS615475) applies if person breaches COVID-19 provision that applies to them |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 8 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS620827"></a>
 
@@ -1634,9 +2033,15 @@ This schedule applies to a person (an **arrival from Antarctica**) if—
 - (c) immediately after leaving their port of arrival, they will travel to and then board that ship (whether that travel is by air or by any other form or forms of transport); and
 - (d) the ship is scheduled to depart from New Zealand as soon as is reasonably practicable after they board it.
 
-(2) However, if the only countries the person has been in during the specified 14-day period are group 1 countries, then [Schedule 11](#LMS586267) (other persons—category A) applies to them instead.
+(2) However, if the only countries the person has been in during the specified 14-day period are group 1 countries, then [Schedule 11](#LMS586267) (general travellers—A) applies to them instead.
 
 (3) In this clause, **crew**, **depart from New Zealand**, and **ship** have the meanings given to them by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 1(2): amended, at 11.58 pm on 27 February 2022, by [clause 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS620974"></a>
 
@@ -1654,28 +2059,36 @@ This schedule applies to a person (an **arrival from Antarctica**) if—
 | [cl 8](#LMS614941) | No isolation or quarantine required |  |
 |  | *Conditions to satisfy before arrival* |  |
 | [cl 12](#LMS613957) | Must have traveller pass |  |
-| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate |  |
-| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate |  |
+| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate (unless under 17 years of age) | The person may arrive in New Zealand without being vaccinated if they are a person specified in [clause 13(2)](#LMS580974) (which applies to certain New Zealand citizens, refugees and their family members, and citizens of Afghanistan). In that case, [clause 8](#LMS614941) continues to apply to them. |
+| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate (unless under 2 years of age) |  |
 | [cl 15](#LMS617417) | Must have negative result from pre-departure test for COVID-19 (or certificate) |  |
 | [cl 16](#LMS577832) | Must not be waiting for test results |  |
+| [cl 16A](#LMS651404) | Must not exhibit COVID-19 symptoms (or must have certificate) |  |
 | [cl 17](#LMS577847) | Must not be subject to public health direction in another country |  |
 | [cl 18](#LMS577850) | Must not have prematurely ended period of isolation or quarantine |  |
 |  | *Conditions to satisfy before, on, or after arrival* |  |
 | [cl 23](#LMS609249) | Must make traveller declaration at certain times |  |
 | [cl 24](#LMS618972) | Must provide, at certain times, information necessary to support public health response to COVID-19 |  |
-| [cl 26](#LMS577834) | Must not exhibit COVID-19 symptoms at certain times |  |
 | [cl 28](#LMS613981) | Must wear face covering in certain places or circumstances |  |
 | [cl 29](#LMS577864) | Must answer to authorised officers |  |
 | [cl 30](#LMS613912) | Must produce evidence of compliance with COVID-19 provisions |  |
 | [cl 31](#LMS621950) | Must not provide false or misleading information or evidence |  |
 |  | *Conditions to satisfy on or after arrival* |  |
 | [cl 32](#LMS577877) | Must report for and undergo COVID-19 screening |  |
-| [cl 33](#LMS598224) | Must report for and undergo COVID-19 test |  |
 | [cl 34](#LMS577849) | Must be considered at low risk of having or transmitting COVID-19 |  |
 | [cl 36](#LMS577882) | Must maintain physical distancing |  |
 | [cl 37](#LMS577883) | Must wear personal protective equipment as directed |  |
 |  | *Breach of conditions* |  |
 | [cl 39](#LMS621929) | [Subpart 3](#LMS615475) applies if person breaches COVID-19 provision that applies to them |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 9 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 38(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 9 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 38(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 9 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 38(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS620831"></a>
 
@@ -1710,7 +2123,6 @@ This schedule applies to a person if—
 |  | *Conditions to satisfy before arrival* |  |
 | [cl 18](#LMS577850) | Must not have prematurely ended period of isolation or quarantine |  |
 |  | *Conditions to satisfy before, on, or after arrival* |  |
-| [cl 26](#LMS577834) | Must not exhibit COVID-19 symptoms at certain times |  |
 | [cl 28](#LMS613981) | Must wear face covering in certain places or circumstances |  |
 | [cl 29](#LMS577864) | Must answer to authorised officers |  |
 | [cl 30](#LMS613912) | Must produce evidence of compliance with COVID-19 provisions |  |
@@ -1723,11 +2135,23 @@ This schedule applies to a person if—
 |  | *Breach of conditions* |  |
 | [cl 39](#LMS621929) | [Subpart 3](#LMS615475) applies if person breaches COVID-19 provision that applies to them |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 10 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
+
 <a id="LMS586267"></a>
 
-## Schedule 11 Other persons—category A
+## Schedule 11 General travellers—A
 
 [cl 7](#LMS613662)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 heading: replaced, at 11.58 pm on 27 February 2022, by [clause 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS586268"></a>
 
@@ -1737,23 +2161,23 @@ This schedule applies to a person if—
 
 #### 1 Application of this schedule
 
-(1) This schedule applies to a person (a **category A person**) if, during the specified 14-day period, the only countries they have been in are group 1 countries.
+This schedule applies to a person if—
 
-(2) However, the person is not a **category A person** if any of the following applies to them:
-
-- (a) [Schedule 4](#LMS614040) (New Zealand-based aircrew members):
-- (b) [Schedule 5](#LMS617451) (overseas-based aircrew members):
-- (c) [Schedule 6](#LMS614807) (transit-only arrivals):
-- (d) [Schedule 7](#LMS621971) (relevant workers):
-- (e) [Schedule 8](#LMS620769) (arrivals from Antarctica):
-- (f) [Schedule 9](#LMS620827) (ship crew members arriving to join ship):
-- (g) [Schedule 10](#LMS620831) (arrivals on aircraft turned back to New Zealand).
-
-(3) For the purpose of this clause, a person has not been in a country if they were only a transit passenger in relation to that country.
+- (a) they arrive in New Zealand by air; and
+- (b) during the specified 14-day period, the only countries they have been in are group 1 countries; and
+- (c) they have not been a transit passenger in relation to any other countries; and
+- (d) none of the following applies to them:
+  - (i) [Schedule 4](#LMS614040) (New Zealand-based aircrew members):
+  - (ii) [Schedule 5](#LMS617451) (overseas-based aircrew members):
+  - (iii) [Schedule 6](#LMS614807) (transit-only arrivals):
+  - (iv) [Schedule 7](#LMS621971) (relevant workers):
+  - (v) [Schedule 8](#LMS620769) (arrivals from Antarctica):
+  - (vi) [Schedule 9](#LMS620827) (ship crew members arriving to join ship) (but *see* [clause 1(2)](#LMS620971) of that schedule):
+  - (vii) [Schedule 10](#LMS620831) (arrivals on aircraft turned back to New Zealand).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 11 clause 1(2)(b): amended, at 11.58 pm on 16 January 2022, by [clause 23(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+- Schedule 11 clause 1: replaced, at 11.58 pm on 27 February 2022, by [clause 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
 
 </details>
 
@@ -1771,7 +2195,13 @@ This schedule applies to a person if—
 
 <a id="LMS586270"></a>
 
-## Part 2 New Zealand citizens (category A)
+## Part 2 New Zealand citizens (A)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 Part 2 heading: amended, at 11.58 pm on 27 February 2022, by [clause 40(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 | **Clause** | **Brief description** | **Modification** |
 | --- | --- | --- |
@@ -1780,27 +2210,39 @@ This schedule applies to a person if—
 |  | *Conditions to satisfy before arrival* |  |
 | [cl 12](#LMS613957) | Must have traveller pass |  |
 | [cl 16](#LMS577832) | Must not be waiting for test results |  |
+| [cl 16A](#LMS651404) | Must not exhibit COVID-19 symptoms (or must have certificate) |  |
 | [cl 17](#LMS577847) | Must not be subject to public health direction in another country |  |
 | [cl 18](#LMS577850) | Must not have prematurely ended period of isolation or quarantine |  |
 |  | *Conditions to satisfy before, on, or after arrival* |  |
 | [cl 23](#LMS609249) | Must make traveller declaration at certain times |  |
 | [cl 24](#LMS618972) | Must provide, at certain times, information necessary to support public health response to COVID-19 |  |
-| [cl 26](#LMS577834) | Must not exhibit COVID-19 symptoms at certain times |  |
 | [cl 28](#LMS613981) | Must wear face covering in certain places or circumstances |  |
 | [cl 29](#LMS577864) | Must answer to authorised officers |  |
 | [cl 30](#LMS613912) | Must produce evidence of compliance with COVID-19 provisions |  |
 | [cl 31](#LMS621950) | Must not provide false or misleading information or evidence |  |
 |  | *Conditions to satisfy on or after arrival* |  |
-| [cl 32](#LMS577877) | Must report for and undergo COVID-19 screening |  |
 | [cl 34](#LMS577849) | Must be considered at low risk of having or transmitting COVID-19 |  |
 | [cl 36](#LMS577882) | Must maintain physical distancing |  |
 | [cl 37](#LMS577883) | Must wear personal protective equipment as directed |  |
 |  | *Breach of conditions* |  |
 | [cl 39](#LMS621929) | [Subpart 3](#LMS615475) applies if person breaches COVID-19 provision that applies to them |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 11 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 40(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 11 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 40(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
+
 <a id="LMS614764"></a>
 
-## Part 3 Persons other than New Zealand citizens (category A)
+## Part 3 Persons other than New Zealand citizens (A)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 Part 3 heading: amended, at 11.58 pm on 27 February 2022, by [clause 40(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 | **Clause** | **Brief description** | **Modification** |
 | --- | --- | --- |
@@ -1808,31 +2250,44 @@ This schedule applies to a person if—
 | [cl 8](#LMS614941) | No isolation or quarantine required |  |
 |  | *Conditions to satisfy before arrival* |  |
 | [cl 12](#LMS613957) | Must have traveller pass |  |
-| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate |  |
+| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate (unless under 17 years of age) | The person may arrive in New Zealand without being vaccinated if they are a person specified in [clause 13(2)(b) or (c)](#LMS580974) (which applies to certain refugees and their family members and citizens of Afghanistan). In that case, [clause 8](#LMS614941) continues to apply to them. |
 | [cl 16](#LMS577832) | Must not be waiting for test results |  |
+| [cl 16A](#LMS651404) | Must not exhibit COVID-19 symptoms (or must have certificate) |  |
 | [cl 17](#LMS577847) | Must not be subject to public health direction in another country |  |
 | [cl 18](#LMS577850) | Must not have prematurely ended period of isolation or quarantine |  |
 |  | *Conditions to satisfy before, on, and after arrival* |  |
 | [cl 23](#LMS609249) | Must make traveller declaration at certain times |  |
 | [cl 24](#LMS618972) | Must provide, at certain times, information necessary to support public health response to COVID-19 |  |
-| [cl 26](#LMS577834) | Must not exhibit COVID-19 symptoms at certain times |  |
 | [cl 28](#LMS613981) | Must wear face covering in certain places or circumstances |  |
 | [cl 29](#LMS577864) | Must answer to authorised officers |  |
 | [cl 30](#LMS613912) | Must produce evidence of compliance with COVID-19 provisions |  |
 | [cl 31](#LMS621950) | Must not provide false or misleading information or evidence |  |
 |  | *Conditions to satisfy on or after arrival* |  |
-| [cl 32](#LMS577877) | Must report for and undergo COVID-19 screening |  |
 | [cl 34](#LMS577849) | Must be considered at low risk of having or transmitting COVID-19 |  |
 | [cl 36](#LMS577882) | Must maintain physical distancing |  |
 | [cl 37](#LMS577883) | Must wear personal protective equipment as directed |  |
 |  | *Breach of conditions* |  |
 | [cl 39](#LMS621929) | [Subpart 3](#LMS615475) applies if person breaches COVID-19 provision that applies to them |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 11 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 40(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 11 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 40(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 11 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 40(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
+
 <a id="LMS577939"></a>
 
-## Schedule 12 Other persons—category B
+## Schedule 12 General travellers—B
 
 [cl 7](#LMS613662)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 heading: replaced, at 11.58 pm on 27 February 2022, by [clause 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS588494"></a>
 
@@ -1842,26 +2297,29 @@ This schedule applies to a person if—
 
 #### 1 Application of this schedule
 
-(1) This schedule applies to a person (a **category B person**) if, during the specified 14-day period,—
+(1) This schedule applies to a person if—
 
-- (a) they have been in a country that is a group 2 country; and
-- (b) the only countries they have been in are group 1 countries or group 2 countries.
+- (a) they arrive in New Zealand by air; and
+- (b) during the specified 14-day period,—
+  - (i) they have been in a group 2 country; and
+  - (ii) the only countries they have been in are group 1 countries or group 2 countries; and
+- (c) none of the following applies to them:
+  - (i) [Schedule 4](#LMS614040) (New Zealand-based aircrew members):
+  - (ii) [Schedule 5](#LMS617451) (overseas-based aircrew members):
+  - (iii) [Schedule 6](#LMS614807) (transit-only arrivals):
+  - (iv) [Schedule 7](#LMS621971) (relevant workers):
+  - (v) [Schedule 8](#LMS620769) (arrivals from Antarctica):
+  - (vi) [Schedule 9](#LMS620827) (ship crew members arriving to join ship):
+  - (vii) [Schedule 10](#LMS620831) (arrivals on aircraft turned back to New Zealand).
 
-(2) However, the person is not a **category B person** if any of the following applies to them:
-
-- (a) [Schedule 4](#LMS614040) (New Zealand-based aircrew members):
-- (b) [Schedule 5](#LMS617451) (overseas-based aircrew members):
-- (c) [Schedule 6](#LMS614807) (transit-only arrivals):
-- (d) [Schedule 7](#LMS621971) (relevant workers):
-- (e) [Schedule 8](#LMS620769) (arrivals from Antarctica):
-- (f) [Schedule 9](#LMS620827) (ship crew members arriving to join ship):
-- (g) [Schedule 10](#LMS620831) (arrivals on aircraft turned back to New Zealand).
+(2) *\[Revoked\]*
 
 (3) For the purpose of this clause, a person has not been in a country if they were only a transit passenger in relation to that country.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 12 clause 1(2)(b): amended, at 11.58 pm on 16 January 2022, by [clause 23(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+- Schedule 12 clause 1(1): replaced, at 11.58 pm on 27 February 2022, by [clause 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 12 clause 1(2): revoked, at 11.58 pm on 27 February 2022, by [clause 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
 
 </details>
 
@@ -1879,79 +2337,115 @@ This schedule applies to a person if—
 
 <a id="LMS614898"></a>
 
-## Part 2 New Zealand citizens (category B)
+## Part 2 New Zealand citizens (B)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 Part 2 heading: amended, at 11.58 pm on 27 February 2022, by [clause 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 | **Clause** | **Brief description** | **Modification** |
 | --- | --- | --- |
 |  | *Consequences* |  |
-| [cl 9](#LMS577879) | Must self-isolate under specified Part of Isolation and Quarantine Order and in qualifying place | For the purpose of [clause 9](#LMS577879), the person must self-isolate under Part 1D of the Isolation and Quarantine Order. |
+| [cl 9](#LMS577879) | Must self-isolate under specified Part of Isolation and Quarantine Order and in qualifying place | - (1) For the purpose of [clause 9](#LMS577879), the person must self-isolate under [Part 1D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the Isolation and Quarantine Order.<br>- (2) However,—<br>- (a) the chief executive of the Ministry of Business, Innovation, and Employment may, at the request of the person or someone acting on their behalf, authorise the person to instead be isolated or quarantined in accordance with [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of that order (for example, if an individual or a group is unable to self-isolate in accordance with [Part 1D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md)); but<br>- (b) the person’s period of isolation or quarantine under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of that order ends when their period of self-isolation would have ended, unless it is extended in accordance with that Part. |
 |  | *Conditions to satisfy before arrival* |  |
 | [cl 12](#LMS613957) | Must have traveller pass |  |
-| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate | [Clause 13(b)](#LMS580974) does not apply to the person (option of being excused from vaccination requirement by certificate). |
-| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate |  |
+| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate (unless under 17 years of age) | - (1) Paragraphs (2) and (3) (below) apply to the person only if they arrive in New Zealand—<br>- (a) with a certificate that satisfies the requirements of [clause 13(1)(b)](#LMS580974) instead of being vaccinated; or<br>- (b) without being vaccinated or excused by certificate, as permitted by [clause 13(2)(a)](#LMS580974) (which applies to New Zealand citizens).<br>- (2) [Clause 10](#LMS613931) applies to the person (must enter managed isolation or quarantine under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of Isolation and Quarantine Order) instead of [clause 9](#LMS577879).<br>- (3) [Clause 21](#LMS613930) applies to the person (must have confirmed allocation for managed isolation or quarantine). |
+| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate (unless under 2 years of age) |  |
 | [cl 15](#LMS617417) | Must have negative result from pre-departure test for COVID-19 (or certificate) |  |
 | [cl 16](#LMS577832) | Must not be waiting for test results |  |
+| [cl 16A](#LMS651404) | Must not exhibit COVID-19 symptoms (or must have certificate) |  |
 | [cl 17](#LMS577847) | Must not be subject to public health direction in another country |  |
 | [cl 18](#LMS577850) | Must not have prematurely ended period of isolation or quarantine |  |
-| [cl 20](#LMS620307) | Must travel on regularly scheduled air service |  |
 |  | *Conditions to satisfy before, on, or after arrival* |  |
 | [cl 23](#LMS609249) | Must make traveller declaration at certain times |  |
 | [cl 24](#LMS618972) | Must provide, at certain times, information necessary to support public health response to COVID-19 |  |
 | [cl 25](#LMS614906) | Must provide self-isolation information at certain times |  |
-| [cl 26](#LMS577834) | Must not exhibit COVID-19 symptoms at certain times |  |
 | [cl 28](#LMS613981) | Must wear face covering in certain places or circumstances |  |
 | [cl 29](#LMS577864) | Must answer to authorised officers |  |
 | [cl 30](#LMS613912) | Must produce evidence of compliance with COVID-19 provisions |  |
 | [cl 31](#LMS621950) | Must not provide false or misleading information or evidence |  |
 |  | *Conditions to satisfy on or after arrival* |  |
-| [cl 32](#LMS577877) | Must report for and undergo COVID-19 screening |  |
-| [cl 33](#LMS598224) | Must report for and undergo COVID-19 test |  |
 | [cl 34](#LMS577849) | Must be considered at low risk of having or transmitting COVID-19 |  |
+| [cl 35](#LMS577881) | Must comply with directions while travelling to place of isolation or quarantine or self-isolation |  |
 | [cl 36](#LMS577882) | Must maintain physical distancing |  |
 | [cl 37](#LMS577883) | Must wear personal protective equipment as directed |  |
 |  | *Breach of conditions* |  |
 | [cl 39](#LMS621929) | [Subpart 3](#LMS615475) applies if person breaches COVID-19 provision that applies to them |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 41(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 12 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 41(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 12 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 41(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 12 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 41(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 12 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 41(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 12 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 41(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS614949"></a>
 
-## Part 3 Persons other than New Zealand citizens (category B)
+## Part 3 Persons other than New Zealand citizens (B)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 Part 3 heading: amended, at 11.58 pm on 27 February 2022, by [clause 41(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 | **Clause** | **Brief description** | **Modification** |
 | --- | --- | --- |
 |  | *Consequences* |  |
-| [cl 9](#LMS577879) | Must self-isolate under specified Part of Isolation and Quarantine Order and in qualifying place | For the purpose of [clause 9](#LMS577879), the person must self-isolate under Part 1D of the Isolation and Quarantine Order. |
+| [cl 9](#LMS577879) | Must self-isolate under specified Part of Isolation and Quarantine Order and in qualifying place | - (1) For the purpose of [clause 9](#LMS577879), the person must self-isolate under [Part 1D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the Isolation and Quarantine Order.<br>- (2) However,—<br>- (a) the chief executive of the Ministry of Business, Innovation, and Employment may, at the request of the person or someone acting on their behalf, authorise the person to instead be isolated or quarantined in accordance with [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of that order (for example, if an individual or a group is unable to self-isolate in accordance with [Part 1D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md)); but<br>- (b) the person’s period of isolation or quarantine under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of that order ends when their period of self-isolation would have ended, unless it is extended in accordance with that Part. |
 |  | *Conditions to satisfy before arrival* |  |
 | [cl 12](#LMS613957) | Must have traveller pass |  |
-| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate | [Clause 13(b)](#LMS580974) does not apply to the person (option of being excused from vaccination requirement by certificate). |
-| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate |  |
+| [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate (unless under 17 years of age) | - (1) Paragraphs (2) and (3) (below) apply to the person only if they arrive in New Zealand—<br>- (a) with a certificate that satisfies the requirements of [clause 13(1)(b)](#LMS580974) instead of being vaccinated; or<br>- (b) without being vaccinated or excused by certificate, as permitted by [clause 13(2)(b) or (c)](#LMS580974) (which applies to certain refugees and their family members and citizens of Afghanistan).<br>- (2) [Clause 10](#LMS613931) applies to the person (must enter managed isolation or quarantine under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of Isolation and Quarantine Order) instead of [clause 9](#LMS577879).<br>- (3) [Clause 21](#LMS613930) applies to the person (must have confirmed allocation for managed isolation or quarantine). |
+| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate (unless under 2 years of age) |  |
 | [cl 15](#LMS617417) | Must have negative result from pre-departure test for COVID-19 (or certificate) |  |
 | [cl 16](#LMS577832) | Must not be waiting for test results |  |
+| [cl 16A](#LMS651404) | Must not exhibit COVID-19 symptoms (or must have certificate) |  |
 | [cl 17](#LMS577847) | Must not be subject to public health direction in another country |  |
 | [cl 18](#LMS577850) | Must not have prematurely ended period of isolation or quarantine |  |
-| [cl 20](#LMS620307) | Must travel on regularly scheduled air service |  |
 |  | *Conditions to satisfy before, on, or after arrival* |  |
 | [cl 23](#LMS609249) | Must make traveller declaration at certain times |  |
 | [cl 24](#LMS618972) | Must provide, at certain times, information necessary to support public health response to COVID-19 |  |
 | [cl 25](#LMS614906) | Must provide self-isolation information at certain times |  |
-| [cl 26](#LMS577834) | Must not exhibit COVID-19 symptoms at certain times |  |
 | [cl 28](#LMS613981) | Must wear face covering in certain places or circumstances |  |
 | [cl 29](#LMS577864) | Must answer to authorised officers |  |
 | [cl 30](#LMS613912) | Must produce evidence of compliance with COVID-19 provisions |  |
 | [cl 31](#LMS621950) | Must not provide false or misleading information or evidence |  |
 |  | *Conditions to satisfy on or after arrival* |  |
-| [cl 32](#LMS577877) | Must report for and undergo COVID-19 screening |  |
-| [cl 33](#LMS598224) | Must report for and undergo COVID-19 test |  |
 | [cl 34](#LMS577849) | Must be considered at low risk of having or transmitting COVID-19 |  |
+| [cl 35](#LMS577881) | Must comply with directions while travelling to place of isolation or quarantine or self-isolation |  |
 | [cl 36](#LMS577882) | Must maintain physical distancing |  |
 | [cl 37](#LMS577883) | Must wear personal protective equipment as directed |  |
 |  | *Breach of conditions* |  |
 | [cl 39](#LMS621929) | [Subpart 3](#LMS615475) applies if person breaches COVID-19 provision that applies to them |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 12 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 41(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 12 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 41(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 12 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 41(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 12 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 41(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 12 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 41(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 12 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 41(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
+
 <a id="LMS614038"></a>
 
-## Schedule 13 Other persons—category C
+## Schedule 13 General travellers—C
 
 [cl 7](#LMS613662)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 13 heading: amended, at 11.58 pm on 27 February 2022, by [clause 42(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS614033"></a>
 
@@ -1961,23 +2455,27 @@ This schedule applies to a person if—
 
 #### 1 Application of this schedule
 
-(1) This schedule applies to a person (a **category C person**) if, during the specified 14-day period, they have been in a country that is a group 3 country.
+(1) This schedule applies to a person if—
 
-(2) However, the person is not a **category C person** if any of the following applies to them:
+- (a) they arrive in New Zealand by air; and
+- (b) during the specified 14-day period, they have been in a group 3 country; and
+- (c) none of the following applies to them:
+  - (i) [Schedule 4](#LMS614040) (New Zealand-based aircrew members):
+  - (ii) [Schedule 5](#LMS617451) (overseas-based aircrew members):
+  - (iii) [Schedule 6](#LMS614807) (transit-only arrivals):
+  - (iv) [Schedule 7](#LMS621971) (relevant workers):
+  - (v) [Schedule 8](#LMS620769) (arrivals from Antarctica):
+  - (vi) [Schedule 9](#LMS620827) (ship crew members arriving to join ship):
+  - (vii) [Schedule 10](#LMS620831) (arrivals on aircraft turned back to New Zealand).
 
-- (a) [Schedule 4](#LMS614040) (New Zealand-based aircrew members):
-- (b) [Schedule 5](#LMS617451) (overseas-based aircrew members):
-- (c) [Schedule 6](#LMS614807) (transit-only arrivals):
-- (d) [Schedule 7](#LMS621971) (relevant workers):
-- (e) [Schedule 8](#LMS620769) (arrivals from Antarctica):
-- (f) [Schedule 9](#LMS620827) (ship crew members arriving to join ship):
-- (g) [Schedule 10](#LMS620831) (arrivals on aircraft turned back to New Zealand).
+(2) *\[Revoked\]*
 
 (3) For the purpose of this clause, a person has not been in a country if they were only a transit passenger in relation to that country.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 13 clause 1(2)(b): amended, at 11.58 pm on 16 January 2022, by [clause 23(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
+- Schedule 13 clause 1(1): replaced, at 11.58 pm on 27 February 2022, by [clause 42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 13 clause 1(2): revoked, at 11.58 pm on 27 February 2022, by [clause 42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
 
 </details>
 
@@ -1998,36 +2496,59 @@ This schedule applies to a person if—
 
 <a id="LMS615129"></a>
 
-## Part 2 New Zealand citizens and relevant family members (category C)
+## Part 2 New Zealand citizens and relevant family members (C)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 13 Part 2 heading: amended, at 11.58 pm on 27 February 2022, by [clause 42(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 | **Clause** | **Brief description** | **Modification** |
 | --- | --- | --- |
 |  | *Consequences* |  |
-| [cl 10](#LMS613931) | Must enter managed isolation or quarantine under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of Isolation and Quarantine Order |  |
+| [cl 10](#LMS613931) | Must enter managed isolation or quarantine under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of Isolation and Quarantine Order | [Clause 10](#LMS613931) does not apply to the person if they are under the age of 17 years and arrive in New Zealand unaccompanied by a relevant family member. Instead, [clause 9](#LMS577879) applies to them and they must self-isolate under [Part 1D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the Isolation and Quarantine Order. |
 |  | *Conditions to satisfy before arrival* |  |
-| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate |  |
+| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate (unless under 2 years of age) |  |
 | [cl 15](#LMS617417) | Must have negative result from pre-departure test for COVID-19 (or certificate) |  |
 | [cl 16](#LMS577832) | Must not be waiting for test results |  |
+| [cl 16A](#LMS651404) | Must not exhibit COVID-19 symptoms (or must have certificate) |  |
 | [cl 17](#LMS577847) | Must not be subject to public health direction in another country |  |
 | [cl 18](#LMS577850) | Must not have prematurely ended period of isolation or quarantine |  |
+| [cl 21](#LMS613930) | Must have confirmed allocation for managed isolation or quarantine |  |
 |  | *Conditions to satisfy before, on, or after arrival* |  |
-| [cl 26](#LMS577834) | Must not exhibit COVID-19 symptoms at certain times |  |
 | [cl 28](#LMS613981) | Must wear face covering in certain places or circumstances |  |
 | [cl 29](#LMS577864) | Must answer to authorised officers |  |
 | [cl 30](#LMS613912) | Must produce evidence of compliance with COVID-19 provisions |  |
 | [cl 31](#LMS621950) | Must not provide false or misleading information or evidence |  |
 |  | *Conditions to satisfy on or after arrival* |  |
 | [cl 32](#LMS577877) | Must report for and undergo COVID-19 screening |  |
-| [cl 33](#LMS598224) | Must report for and undergo COVID-19 test |  |
-| [cl 34](#LMS577849) | Must be considered at low risk of having or transmitting COVID-19 |  |
+| [cl 35](#LMS577881) | Must comply with directions while travelling to place of isolation or quarantine or self-isolation |  |
 | [cl 36](#LMS577882) | Must maintain physical distancing |  |
 | [cl 37](#LMS577883) | Must wear personal protective equipment as directed |  |
 |  | *Breach of conditions* |  |
 | [cl 39](#LMS621929) | [Subpart 3](#LMS615475) applies if person breaches COVID-19 provision that applies to them |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 13 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 42(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 13 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 42(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 13 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 42(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 13 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 42(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 13 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 42(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 13 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 42(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
+
 <a id="LMS615192"></a>
 
-## Part 3 Persons other than New Zealand citizens and relevant family members (category C)
+## Part 3 Persons other than New Zealand citizens and relevant family members (C)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 13 Part 3 heading: amended, at 11.58 pm on 27 February 2022, by [clause 42(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 | **Clause** | **Brief description** | **Modification** |
 | --- | --- | --- |
@@ -2038,9 +2559,15 @@ This schedule applies to a person if—
 
 <a id="LMS614734"></a>
 
-## Schedule 14 Other persons—category Z
+## Schedule 14 General travellers—Z
 
 [cl 7](#LMS613662)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 heading: replaced, at 11.58 pm on 27 February 2022, by [clause 43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS614735"></a>
 
@@ -2050,10 +2577,16 @@ This schedule applies to a person if—
 
 #### 1 Application of this schedule
 
-This schedule applies to a person (a **category Z person**) if—
+This schedule applies to a person if—
 
 - (a) no other COVID-19 border requirements schedule applies to them; and
 - (b) they arrive in New Zealand by air.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 clause 1: amended, at 11.58 pm on 27 February 2022, by [clause 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS615193"></a>
 
@@ -2069,62 +2602,94 @@ This schedule applies to a person (a **category Z person**) if—
 
 <a id="LMS615141"></a>
 
-## Part 2 New Zealand citizens and relevant family members (category Z)
+## Part 2 New Zealand citizens and relevant family members (Z)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 Part 2 heading: amended, at 11.58 pm on 27 February 2022, by [clause 43(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 | **Clause** | **Brief description** | **Modification** |
 | --- | --- | --- |
 |  | *Consequences* |  |
-| [cl 10](#LMS613931) | Must enter managed isolation or quarantine under Part 1 of Isolation and Quarantine Order |  |
+| [cl 10](#LMS613931) | Must enter managed isolation or quarantine under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of Isolation and Quarantine Order | [Clause 10](#LMS613931) does not apply to the person if they are under the age of 17 years and arrive in New Zealand unaccompanied by a relevant family member. Instead, [clause 9](#LMS577879) applies to them and they must self-isolate under [Part 1D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the Isolation and Quarantine Order. |
 |  | *Conditions to satisfy before arrival* |  |
-| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate |  |
+| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate (unless under 2 years of age) |  |
 | [cl 15](#LMS617417) | Must have negative result from pre-departure test for COVID-19 (or certificate) |  |
 | [cl 16](#LMS577832) | Must not be waiting for test results |  |
+| [cl 16A](#LMS651404) | Must not exhibit COVID-19 symptoms (or must have certificate) |  |
 | [cl 17](#LMS577847) | Must not be subject to public health direction in another country |  |
 | [cl 18](#LMS577850) | Must not have prematurely ended period of isolation or quarantine |  |
 | [cl 21](#LMS613930) | Must have confirmed allocation for managed isolation or quarantine |  |
 |  | *Conditions to satisfy before, on, or after arrival* |  |
-| [cl 26](#LMS577834) | Must not exhibit COVID-19 symptoms at certain times |  |
 | [cl 28](#LMS613981) | Must wear face covering in certain places or circumstances |  |
 | [cl 29](#LMS577864) | Must answer to authorised officers |  |
 | [cl 30](#LMS613912) | Must produce evidence of compliance with COVID-19 provisions |  |
 | [cl 31](#LMS621950) | Must not provide false or misleading information or evidence |  |
 |  | *Conditions to satisfy on or after arrival* |  |
 | [cl 32](#LMS577877) | Must report for and undergo COVID-19 screening |  |
-| [cl 33](#LMS598224) | Must report for and undergo COVID-19 test |  |
+| [cl 35](#LMS577881) | Must comply with directions while travelling to place of isolation or quarantine or self-isolation |  |
 | [cl 36](#LMS577882) | Must maintain physical distancing |  |
 | [cl 37](#LMS577883) | Must wear personal protective equipment as directed |  |
 |  | *Breach of conditions* |  |
 | [cl 39](#LMS621929) | [Subpart 3](#LMS615475) applies if person breaches COVID-19 provision that applies to them |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 43(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 14 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 43(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 14 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 43(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 14 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 43(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 14 Part 2: amended, at 11.58 pm on 27 February 2022, by [clause 43(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS615139"></a>
 
-## Part 3 Persons other than New Zealand citizens and relevant family members (category Z)
+## Part 3 Persons other than New Zealand citizens and relevant family members (Z)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 Part 3 heading: amended, at 11.58 pm on 27 February 2022, by [clause 43(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 | **Clause** | **Brief description** | **Modification** |
 | --- | --- | --- |
 |  | *Consequences* |  |
-| [cl 10](#LMS613931) | Must enter managed isolation or quarantine under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of Isolation and Quarantine Order |  |
+| [cl 10](#LMS613931) | Must enter managed isolation or quarantine under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of Isolation and Quarantine Order | [Clause 10](#LMS613931) does not apply to the person if they are under the age of 17 years and arrive in New Zealand unaccompanied by a relevant family member. Instead, [clause 9](#LMS577879) applies to them and they must self-isolate under [Part 1D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the Isolation and Quarantine Order. |
 |  | *Conditions to satisfy before arrival* |  |
 | [cl 13](#LMS580974) | Must be vaccinated or be excused by certificate |  |
-| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate |  |
+| [cl 14](#LMS577821) | Must have pre-departure test for COVID-19 or be excused by certificate (unless under 2 years of age) |  |
 | [cl 15](#LMS617417) | Must have negative result from pre-departure test for COVID-19 (or certificate) |  |
 | [cl 16](#LMS577832) | Must not be waiting for test results |  |
+| [cl 16A](#LMS651404) | Must not exhibit COVID-19 symptoms (or must have certificate) |  |
 | [cl 17](#LMS577847) | Must not be subject to public health direction in another country |  |
 | [cl 18](#LMS577850) | Must not have prematurely ended period of isolation or quarantine |  |
 | [cl 21](#LMS613930) | Must have confirmed allocation for managed isolation or quarantine |  |
 |  | *Conditions to satisfy before, on, or after arrival* |  |
-| [cl 26](#LMS577834) | Must not exhibit COVID-19 symptoms at certain times |  |
 | [cl 28](#LMS613981) | Must wear face covering in certain places or circumstances |  |
 | [cl 29](#LMS577864) | Must answer to authorised officers |  |
 | [cl 30](#LMS613912) | Must produce evidence of compliance with COVID-19 provisions |  |
 | [cl 31](#LMS621950) | Must not provide false or misleading information or evidence |  |
 |  | *Conditions to satisfy on or after arrival* |  |
 | [cl 32](#LMS577877) | Must report for and undergo COVID-19 screening |  |
-| [cl 33](#LMS598224) | Must report for and undergo COVID-19 test |  |
+| [cl 35](#LMS577881) | Must comply with directions while travelling to place of isolation or quarantine or self-isolation |  |
 | [cl 36](#LMS577882) | Must maintain physical distancing |  |
 | [cl 37](#LMS577883) | Must wear personal protective equipment as directed |  |
 |  | *Breach of conditions* |  |
 | [cl 39](#LMS621929) | [Subpart 3](#LMS615475) applies if person breaches COVID-19 provision that applies to them |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 43(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 14 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 43(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 14 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 43(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 14 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 43(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Schedule 14 Part 3: amended, at 11.58 pm on 27 February 2022, by [clause 43(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+
+</details>
 
 <a id="LMS619217"></a>
 
@@ -2251,6 +2816,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md)
 
 COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md)
 
