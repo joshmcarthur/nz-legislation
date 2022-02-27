@@ -10,9 +10,9 @@ gazetted: "2020-08-27"
 
 # COVID-19 Public Health Response (Required Testing) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2022-01-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2022-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 January 2022
+**Version as at:** 27 February 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -555,6 +555,32 @@ For the purposes of facilitating compliance with this order, a relevant PCBU—
 
 There are no transitional, savings, or related provisions relating to this order as made.
 
+<a id="LMS651716"></a>
+
+## Part 2 Provisions relating to COVID-19 Public Health Response (Isolation and Quarantine and Other Matters) Amendment Order 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, at 11.59 pm on 27 February 2022, by [clause 37(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/428-covid-19-public-health-response-isolation-and-quarantine-and-other-matters.md) of the COVID-19 Public Health Response (Isolation and Quarantine and Other Matters) Amendment Order 2021 (SL 2021/428).
+
+</details>
+
+<a id="LMS651715"></a>
+
+#### 1 People who start and stop being aircrew on international flights
+
+(1) This clause applies to an aircrew member who arrives in New Zealand by an international flight on an aircraft on which they worked or for which they were identified as a crew member on the crew manifest.
+
+(2) If it is the first such flight for which the aircrew member is subject to [clause 7(1)](#LMS400344) of this order, they must undergo the testing and medical examination required by that subclause within 72 hours after their arrival.
+
+(3) If it is the last such flight for which the aircrew member is subject to [clause 7(1)](#LMS400344) of this order, they must undergo the testing and medical examination required by that subclause twice after their arrival (at the intervals required by the subclause).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, at 11.59 pm on 27 February 2022, by [clause 37(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/428-covid-19-public-health-response-isolation-and-quarantine-and-other-matters.md) of the COVID-19 Public Health Response (Isolation and Quarantine and Other Matters) Amendment Order 2021 (SL 2021/428).
+
+</details>
+
 <a id="LMS400353"></a>
 
 ## Schedule 2 Groups of affected persons and relevant requirements
@@ -592,6 +618,7 @@ There are no transitional, savings, or related provisions relating to this order
 | 3.12 | Persons (other than excluded airport persons) who spend no more than 15 minutes in enclosed space on board affected aircraft | Community testing centre, testing centre at affected airport, or other healthcare facility | Once every 14 days starting on 22 April 2021 |
 | 3.13 | Health practitioners and health workers carrying out work airside | Community testing centre, testing centre at affected airport, or other healthcare facility | Once every 7 days starting on 8 June 2021 |
 | 3.14 | All landside workers who interact with relevant aircrew members | Community testing centre, testing centre at affected airport, or other healthcare facility | Once every 14 days starting on 22 April 2021 |
+|  |  |  |  |
 | *Part 4: Groups in relation to affected ports* |  |  |  |
 | 4.1 | Persons (other than excluded port persons) who spend more than 15 minutes in enclosed space on board affected ships | Community testing centre, testing centre at affected port, or other healthcare facility | Once every 7 days starting on 25 November 2020 |
 | 4.2 | Pilots (other than excluded port persons) carrying out work on or around affected ships | Community testing centre, testing centre at affected port, or other healthcare facility | Once every 7 days starting on 25 November 2020 |
@@ -680,6 +707,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 COVID-19 Public Health Response (Protection Framework) Amendment Order 2022 (SL 2022/1): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/1-covid-19-public-health-response-protection-framework-amendment-order-2022.md)
+
+COVID-19 Public Health Response (Isolation and Quarantine and Other Matters) Amendment Order 2021 (SL 2021/428): [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/428-covid-19-public-health-response-isolation-and-quarantine-and-other-matters.md)
 
 COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021 (SL 2021/419): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md)
 
