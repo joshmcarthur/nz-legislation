@@ -10,7 +10,7 @@ gazetted: "2021-12-02"
 
 # Wine Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/401/en/2022-02-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/401/en/2022-02-28B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Cindy Kiro, Governor-General
 
@@ -1322,7 +1322,7 @@ Wine that is to be exported for reward or for purposes of trade and that does no
 
 (2) This Part does not apply to—
 
-- (a) the recognition of agencies under [section 71](../../../act/public/2003/114-wine-act-2003.md#DLM223221) of the Act; or
+- (a) the recognition of agencies under [section 72](../../../act/public/2003/114-wine-act-2003.md#DLM223222) of the Act; or
 - (b) the recognition of natural persons under [section 74](../../../act/public/2003/114-wine-act-2003.md#DLM223224) of the Act; or
 - (c) the recognition of classes of persons under [section 75](../../../act/public/2003/114-wine-act-2003.md#DLM223225) of the Act.
 
