@@ -10,9 +10,23 @@ gazetted: "2010-04-01"
 
 # Health and Disability Services (Safety) Standards Notice 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/84-health-and-disability-services-safety-standards-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/84-health-and-disability-services-safety-standards-notice-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/84-health-and-disability-services-safety-standards-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/84/en/2010-03-24B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/84-health-and-disability-services-safety-standards-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/84-health-and-disability-services-safety-standards-notice-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/84-health-and-disability-services-safety-standards-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/84/en/2022-02-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 13](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120545) of the Health and Disability Services (Safety) Act 2001 and after complying with the requirements of [section 18](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120550) of that Act, the Minister of Health gives the following notice.
+**Version as at:** 28 February 2022
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This notice is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Health and Disability Services (Safety) Standards Notice 2010: revoked, on 28 February 2022, by [clause 4(2)(b)](../2021/164-health-and-disability-services-safety-standards-notice-2021.md#LMS505240) of the Health and Disability Services (Safety) Standards Notice 2021 (LI 2021/164).
+
+</details>
+
+Pursuant to [section 13](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120545) of the [Health and Disability Services (Safety) Act 2001](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM119974) and after complying with the requirements of [section 18](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120550) of that Act, the Minister of Health gives the following notice.
 
 **Notice**
 
@@ -20,7 +34,7 @@ Pursuant to [section 13](../../../act/public/2001/93-health-and-disability-servi
 
 #### 1 Title
 
-This notice is the Health and Disability Services (Standards) Notice 2010.
+This notice is the Health and Disability Services (Safety) Standards Notice 2010.
 
 <a id="DLM2825005"></a>
 
@@ -46,8 +60,26 @@ Hon Tony Ryall,<br>Minister of Health.
 
 This notice, which comes into force on 1 October 2010, approves Fertility Services Standard NZS 8181:2007 for providing fertility services.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 1 April 2010.
 
-This notice is administered by the Ministry of Health.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Health and Disability Services (Safety) Standards Notice 2010 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Health and Disability Services (Safety) Standards Notice 2021 (LI 2021/164): [clause 4(2)(b)](../2021/164-health-and-disability-services-safety-standards-notice-2021.md#LMS505240)
