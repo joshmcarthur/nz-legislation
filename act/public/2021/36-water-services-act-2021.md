@@ -9,9 +9,9 @@ assent: "2021-10-04"
 
 # Water Services Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/36-water-services-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/36-water-services-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/36-water-services-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/36/en/2022-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2021
+**Version as at:** 1 March 2022
 
 **Assent:** 4 October 2021
 
@@ -57,6 +57,7 @@ This Act is the Water Services Act 2021.
 <details><summary>Amendment history</summary>
 
 - Section 2(1)(a): this Act brought into force (except for sections 58, 138, 139, 141(c) and (d), 144, 146(1)(c), 147, and 148), on 15 November 2021, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2021/354-water-services-act-commencement-order-2021.md#LMS576364) of the Water Services Act Commencement Order 2021 (SL 2021/354).
+- Section 2(1)(a): section 58 brought into force, on 1 March 2022, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2021/354-water-services-act-commencement-order-2021.md#LMS576364) of the Water Services Act Commencement Order 2021 (SL 2021/354).
 
 </details>
 
@@ -1091,7 +1092,7 @@ Sections 43 and 44 do not apply to a drinking water supplier that is supplied by
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
 | **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-|  | • publish it in the *Gazette* |  |
+|  | • notify it in the *Gazette* |  |
 |  | • publish it on an Internet site maintained by, or on behalf of, Taumata Arowai |  |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
@@ -1128,7 +1129,7 @@ Sections 43 and 44 do not apply to a drinking water supplier that is supplied by
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
 | **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-|  | • publish it in the *Gazette* |  |
+|  | • notify it in the *Gazette* |  |
 |  | • publish it on an Internet site maintained by, or on behalf of, Taumata Arowai |  |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
@@ -1157,7 +1158,7 @@ Sections 43 and 44 do not apply to a drinking water supplier that is supplied by
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
 | **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-|  | • publish it in the *Gazette* |  |
+|  | • notify it in the *Gazette* |  |
 |  | • publish it on an Internet site maintained by, or on behalf of, Taumata Arowai |  |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
@@ -2815,7 +2816,7 @@ An enforceable undertaking takes effect and becomes enforceable when the chief e
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
 | **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-|  | • publish it in the *Gazette* |  |
+|  | • notify it in the *Gazette* |  |
 |  | • publish it on an Internet site maintained by, or on behalf of, Taumata Arowai |  |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
@@ -2974,7 +2975,7 @@ Taumata Arowai must monitor and report in accordance with this subpart on the en
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
 | **Publication** | The maker must: | LA19 [ss 73](../2019/58-legislation-act-2019.md#LMS260120), [74(1)(a)](../2019/58-legislation-act-2019.md#LMS260122), Sch 1 [cl 14](../2019/58-legislation-act-2019.md#LMS208655) |
-|  | • publish it in the *Gazette* |  |
+|  | • notify it in the *Gazette* |  |
 |  | • publish it on an Internet site maintained by, or on behalf of, Taumata Arowai |  |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
