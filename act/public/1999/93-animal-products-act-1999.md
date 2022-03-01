@@ -9,9 +9,9 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2022-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 March 2022
 
 **Assent:** 8 September 1999
 
@@ -5208,6 +5208,12 @@ The methods by which costs may be recovered under this Part are as follows:
 - (a) are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
 - (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of the Legislation Act 2019).
 
+2023-07-01
+
+[Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022](../../../secondary-legislation/pco-drafted/2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692345)
+
+This regulation deemed revoked on close of 30 June 2023 unless confirmed prior to that date
+
 **Example**
 
 |  |  |  |
@@ -7012,35 +7018,19 @@ Except where the court making the order appealed from otherwise directs,—
 
 #### 1 Operator of existing RMP to provide information now required with application to register programme
 
-(1) The Director-General may, by notice under [section 167(1)](#DLM36133), require operators of existing RMPs to provide all or part of the additional information to the Director-General in the manner and within the period specified in the notice.
-
-(2) The operator must provide the information as required by the notice.
-
-(3) If the operator fails to do so, the Director-General may—
-
-- (a) suspend operations under the existing RMP in accordance with [section 27](#DLM34363); or
-- (b) remove the existing RMP from the register in accordance with [section 28](#DLM34365).
-
-(4) For the purposes of subclause (3), [sections 27(1)(c)](#DLM34363) and [28(1)(ba)](#DLM34365) are to be read as including a reference to suspension or removal under this clause.
-
-(5) This clause is repealed on the date that is 2 years after the commencement date.
-
-(6) In this clause,—
-
-**additional information** means information or material that the operator of the existing RMP—
-
-- (a) has not provided to the Director-General; and
-- (b) would have been required by [section 20](#DLM34345) to provide with an application for registration of the existing RMP had the application been made on the day on which the relevant notice under subclause (1) was issued
-
-**commencement date** means the date on which [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 comes into force
-
-**existing RMP** means a risk management programme that was registered before the commencement date.
-
 2022-03-01
 
 [Animal Products Act 1999](#DLM33501)
 
 refer s 1(5) above — (1)(6) commencement date means the date on which section 73 of the Food Safety Law Reform Act 2018 (2018 No 3)— comes into force 2 years after assent or by OIC and clause 1(5) is repealed 2 years after that. If section 73 does come into force by OIC, this date will need to be changed. Sara is going to add a comment line under the commencement section of the Food Safety Law Reform Act 2018 to alert the compiler to change the date here if the commencement order brings into force section 73 any earlier. (Doreen 13 March 2017).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: repealed, on 1 March 2022, by clause 1(5).
+
+</details>
+
+*\[Repealed\]*
 
 ### Saving of notices issued by Director-General
 
@@ -7239,5 +7229,7 @@ District Courts Amendment Act 2002 (2002 No 63): [section 4](https://github.com/
 [Animal Products Act Commencement Order 2000](../../../secondary-legislation/pco-drafted/2000/206-animal-products-act-commencement-order-2000.md#DLM9537) (SR 2000/206)
 
 Animal Welfare Act 1999 (1999 No 142): [section 194](142-animal-welfare-act-1999.md#DLM51965)
+
+Animal Products Act 1999 (1999 No 93): Schedule 1 [clause 1(5)](#LMS19809)
 
 Interpretation Act 1999 (1999 No 85): [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
