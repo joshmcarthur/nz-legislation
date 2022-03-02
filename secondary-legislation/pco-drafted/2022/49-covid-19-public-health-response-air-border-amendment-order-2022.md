@@ -10,7 +10,7 @@ gazetted: "2022-03-02"
 
 # COVID-19 Public Health Response (Air Border) Amendment Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/49-covid-19-public-health-response-air-border-amendment-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/49-covid-19-public-health-response-air-border-amendment-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/49-covid-19-public-health-response-air-border-amendment-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/49/en/2022-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/49-covid-19-public-health-response-air-border-amendment-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/49-covid-19-public-health-response-air-border-amendment-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/49-covid-19-public-health-response-air-border-amendment-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/49/en/2022-03-02B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 This order is made by the Minister for COVID-19 Response under [sections 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) and [15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -194,7 +194,7 @@ In [Schedule 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 > |  |  |  |
 > | --- | --- | --- |
 > | cl 8 | No isolation or quarantine required | - (1) Clause 8 applies to the person only if they are vaccinated.<br>- (2) After the person arrives in New Zealand, they must undergo testing for COVID-19 in accordance with the COVID-19 Public Health Response (Testing for COVID-19) Order 2022. |
-> | cl 10 | Must enter managed isolation or quarantine under Part 1 of Isolation and Quarantine Order | - (1) Clause 10 applies to the person only if they are not vaccinated.<br>- (2) However, clause 10 does not apply to the person if they are under the age of 17 years and arrive in New Zealand unaccompanied by a relevant family member. Instead,—<br>- (a) clause 8 applies to them; and<br>- (i) after they arrive in New Zealand, they must undergo testing for COVID-19 in accordance with the COVID-19 Public Health Response (Testing for COVID-19) Order 2022. |
+> | cl 10 | Must enter managed isolation or quarantine under Part 1 of Isolation and Quarantine Order | - (1) Clause 10 applies to the person only if they are not vaccinated.<br>- (2) However, clause 10 does not apply to the person if they are under the age of 17 years and arrive in New Zealand unaccompanied by a relevant family member. Instead,—<br>- (a) clause 8 applies to them; and<br>- (b) after they arrive in New Zealand, they must undergo testing for COVID-19 in accordance with the COVID-19 Public Health Response (Testing for COVID-19) Order 2022. |
 
 (2) In [Schedule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md), Part 2, item relating to clause 13, replace item in the third column with:
 
@@ -215,7 +215,7 @@ In [Schedule 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 > |  |  |  |
 > | --- | --- | --- |
 > | cl 8 | No isolation or quarantine required | - (1) Clause 8 applies to the person only if they are vaccinated.<br>- (2) After the person arrives in New Zealand, they must undergo testing for COVID-19 in accordance with the COVID-19 Public Health Response (Testing for COVID-19) Order 2022. |
-> | cl 10 | Must enter managed isolation or quarantine under Part 1 of Isolation and Quarantine Order | - (1) Clause 10 applies to the person only if they are not vaccinated.<br>- (2) However, clause 10 does not apply to the person if they are under the age of 17 years and arrive in New Zealand unaccompanied by a relevant family member. Instead,—<br>- (a) clause 8 applies to them; and<br>- (i) after they arrive in New Zealand, they must undergo testing for COVID-19 in accordance with the COVID-19 Public Health Response (Testing for COVID-19) Order 2022. |
+> | cl 10 | Must enter managed isolation or quarantine under Part 1 of Isolation and Quarantine Order | - (1) Clause 10 applies to the person only if they are not vaccinated.<br>- (2) However, clause 10 does not apply to the person if they are under the age of 17 years and arrive in New Zealand unaccompanied by a relevant family member. Instead,—<br>- (a) clause 8 applies to them; and<br>- (b) after they arrive in New Zealand, they must undergo testing for COVID-19 in accordance with the COVID-19 Public Health Response (Testing for COVID-19) Order 2022. |
 
 (6) In [Schedule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md), Part 3, item relating to clause 13, replace item in the third column with:
 
@@ -239,14 +239,14 @@ In [Schedule 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 > |  |  |  |
 > | --- | --- | --- |
-> | cl 10 | Must enter managed isolation or quarantine under Part 1 of Isolation and Quarantine Order | Clause 10 does not apply to the person if they are under the age of 17 years and arrive in New Zealand unaccompanied by a relevant family member. Instead,—<br>- (a) clause 8 applies to them; and<br>- (a) after they arrive in New Zealand, they must undergo testing for COVID-19 in accordance with the COVID-19 Public Health Response (Testing for COVID-19) Order 2022. |
+> | cl 10 | Must enter managed isolation or quarantine under Part 1 of Isolation and Quarantine Order | Clause 10 does not apply to the person if they are under the age of 17 years and arrive in New Zealand unaccompanied by a relevant family member. Instead,—<br>- (a) clause 8 applies to them; and<br>- (b) after they arrive in New Zealand, they must undergo testing for COVID-19 in accordance with the COVID-19 Public Health Response (Testing for COVID-19) Order 2022. |
 
 (2) In [Schedule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md), Part 2, replace the item relating to clause 10 with:
 
 > |  |  |  |
 > | --- | --- | --- |
 > | cl 8 | No isolation or quarantine required | - (1) Clause 8 applies to the person only if they are vaccinated.<br>- (2) After the person arrives in New Zealand, they must undergo testing for COVID-19 in accordance with the COVID-19 Public Health Response (Testing for COVID-19) Order 2022. |
-> | cl 10 | Must enter managed isolation or quarantine under Part 1 of Isolation and Quarantine Order | - (1) Clause 10 applies to the person only if they are not vaccinated.<br>- (2) However, clause 10 does not apply to the person if they are under the age of 17 years and arrive in New Zealand unaccompanied by a relevant family member. Instead,—<br>- (a) clause 8 applies to them; and<br>- (i) after they arrive in New Zealand, they must undergo testing for COVID-19 in accordance with the COVID-19 Public Health Response (Testing for COVID-19) Order 2022. |
+> | cl 10 | Must enter managed isolation or quarantine under Part 1 of Isolation and Quarantine Order | - (1) Clause 10 applies to the person only if they are not vaccinated.<br>- (2) However, clause 10 does not apply to the person if they are under the age of 17 years and arrive in New Zealand unaccompanied by a relevant family member. Instead,—<br>- (a) clause 8 applies to them; and<br>- (b) after they arrive in New Zealand, they must undergo testing for COVID-19 in accordance with the COVID-19 Public Health Response (Testing for COVID-19) Order 2022. |
 
 (3) In [Schedule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md), Part 2, before the item relating to clause 14, insert:
 
@@ -274,14 +274,14 @@ In [Schedule 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 > |  |  |  |
 > | --- | --- | --- |
-> | cl 10 | Must enter managed isolation or quarantine under Part 1 of Isolation and Quarantine Order | Clause 10 does not apply to the person if they are under the age of 17 years and arrive in New Zealand unaccompanied by a relevant family member. Instead,—<br>- (a) clause 8 applies to them; and<br>- (a) after they arrive in New Zealand, they must undergo testing for COVID-19 in accordance with the COVID-19 Public Health Response (Testing for COVID-19) Order 2022. |
+> | cl 10 | Must enter managed isolation or quarantine under Part 1 of Isolation and Quarantine Order | Clause 10 does not apply to the person if they are under the age of 17 years and arrive in New Zealand unaccompanied by a relevant family member. Instead,—<br>- (a) clause 8 applies to them; and<br>- (b) after they arrive in New Zealand, they must undergo testing for COVID-19 in accordance with the COVID-19 Public Health Response (Testing for COVID-19) Order 2022. |
 
 (8) In [Schedule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md), Part 3, replace the item relating to clause 10 with:
 
 > |  |  |  |
 > | --- | --- | --- |
 > | cl 8 | No isolation or quarantine required | - (1) Clause 8 applies to the person only if they are vaccinated.<br>- (2) After the person arrives in New Zealand, they must undergo testing for COVID-19 in accordance with the COVID-19 Public Health Response (Testing for COVID-19) Order 2022. |
-> | cl 10 | Must enter managed isolation or quarantine under Part 1 of Isolation and Quarantine Order | - (1) Clause 10 applies to the person only if they are not vaccinated.<br>- (2) However, clause 10 does not apply to the person if they are under the age of 17 years and arrive in New Zealand unaccompanied by a relevant family member. Instead,—<br>- (a) clause 8 applies to them; and<br>- (i) after they arrive in New Zealand, they must undergo testing for COVID-19 in accordance with the COVID-19 Public Health Response (Testing for COVID-19) Order 2022. |
+> | cl 10 | Must enter managed isolation or quarantine under Part 1 of Isolation and Quarantine Order | - (1) Clause 10 applies to the person only if they are not vaccinated.<br>- (2) However, clause 10 does not apply to the person if they are under the age of 17 years and arrive in New Zealand unaccompanied by a relevant family member. Instead,—<br>- (a) clause 8 applies to them; and<br>- (b) after they arrive in New Zealand, they must undergo testing for COVID-19 in accordance with the COVID-19 Public Health Response (Testing for COVID-19) Order 2022. |
 
 (9) In [Schedule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md), Part 3, before the item relating to clause 13 insert:
 
