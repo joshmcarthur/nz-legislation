@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Isolation and Quarantine) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/241/en/2022-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/241/en/2022-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 February 2022
+**Version as at:** 2 March 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -1957,6 +1957,61 @@ The amendment to [clause 10(1)(b)](#LMS401711) of this order made by the [COVID-
 
 </details>
 
+<a id="LMS654196"></a>
+
+## Part 7 Provisions relating to COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 2) 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 7: inserted, at 11.59 pm on 2 March 2022, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/50-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-2.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 2) 2022 (SL 2022/50).
+
+</details>
+
+<a id="LMS654194"></a>
+
+#### 17 Part 1D ceases to apply at 11.59 pm on 2 March 2022
+
+(1) This clause applies to a person who is subject to [Part 1D](#LMS652452) of this order immediately before 11.59 pm on 2 March 2022.
+
+(2) [Part 1D](#LMS652452) of this order ceases to apply to the person at 11.59 pm on 2 March 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 17: inserted, at 11.59 pm on 2 March 2022, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/50-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-2.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 2) 2022 (SL 2022/50).
+
+</details>
+
+<a id="LMS654195"></a>
+
+#### 18 Part 1 ceases to apply to certain people in managed isolation or quarantine at 11.59 pm on 4 March 2022
+
+(1) This clause applies to a person if—
+
+- (a) the person is subject to [Part 1](#LMS401726) of this order immediately before 11.59 pm on 4 March 2022; but
+- (b) [Part 1](#LMS401726) of this order would not have applied to the person if they had arrived in New Zealand immediately at or after that time.
+
+(2) [Part 1](#LMS401726) of this order ceases to apply to the person at 11.59 pm on 4 March 2022 unless the person is in an MIQF immediately before that time and the chief executive requires the person to remain in the MIQF under subclause (3).
+
+(3) The chief executive—
+
+- (a) may require the person to remain in an MIQF after 11.59 pm on 4 March 2022—
+  - (i) for the purpose of preventing, and limiting the risk of, the outbreak or spread of COVID-19; and
+  - (ii) for as long as is reasonably necessary to enable a co-ordinated, orderly, and proportionate departure from the MIQF; but
+- (b) must not require the person to remain in an MIQF for longer than—
+  - (i) 48 hours after 11.59 pm on 4 March 2022; or
+  - (ii) the period of isolation or quarantine that would otherwise have applied to the person under [Part 1](#LMS401726).
+
+(4) A person who is required to remain in an MIQF under subclause (3) remains subject to [Part 1](#LMS401726) of this order until the earlier of the following:
+
+- (a) the time when the chief executive directs that they are no longer required to remain in the MIQF:
+- (b) 11.59 pm on 6 March 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 18: inserted, at 11.59 pm on 2 March 2022, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/50-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-2.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 2) 2022 (SL 2022/50).
+
+</details>
+
 <a id="LMS439246"></a>
 
 ## Schedule 2 Key safety standards
@@ -2240,6 +2295,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Isolation and Quarantine) Amendment Order (No 2) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/50-covid-19-public-health-response-isolation-and-quarantine-amendment-order-no-2.md) (SL 2022/50)
 
 COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Order 2022 (SL 2022/46): [clause 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md)
 
