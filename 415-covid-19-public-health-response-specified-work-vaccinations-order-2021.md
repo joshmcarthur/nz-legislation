@@ -10,15 +10,21 @@ gazetted: "2021-12-13"
 
 # COVID-19 Public Health Response (Specified Work Vaccinations) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/415-covid-19-public-health-response-specified-work-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/415-covid-19-public-health-response-specified-work-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/415-covid-19-public-health-response-specified-work-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/415/en/2022-02-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/415-covid-19-public-health-response-specified-work-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/415-covid-19-public-health-response-specified-work-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/415-covid-19-public-health-response-specified-work-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/415/en/2022-03-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 February 2022
+**Version as at:** 3 March 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- COVID-19 Public Health Response (Specified Work Vaccinations) Order 2021: revoked, on 3 March 2022, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 (2020 No 12).
+
+</details>
 
 This order is made by the Minister for Workplace Relations and Safety under [section 11AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 11AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -329,3 +335,5 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 [COVID-19 Public Health Response (Specified Work Vaccinations) Amendment Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/14-covid-19-public-health-response-specified-work-vaccinations-amendment-order-2022.md) (SL 2022/14)
 
 [COVID-19 Public Health Response (Specified Work Vaccinations) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/439-covid-19-public-health-response-specified-work-vaccinations-amendment-order-2021.md) (SL 2021/439)
+
+COVID-19 Public Health Response Act 2020 (2020 No 12): [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md)
