@@ -10,7 +10,15 @@ gazetted: "2022-02-24"
 
 # COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/46/en/2022-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/46/en/2022-03-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 March 2022
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Health.
 
 This order is made by the Minister for COVID-19 Response under [sections 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) and [15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -569,13 +577,40 @@ An eligible worker who leaves their place of self-isolation to undertake permitt
 
 <a id="LMS650200"></a>
 
-### Subpart 1 General exemption
+### Subpart 1 Exemptions
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: replaced, at 11.59 pm on 4 March 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/53-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order 2022 (SL 2022/53).
+
+</details>
 
 <a id="LMS650201"></a>
 
 #### 27 Exemption for emergencies
 
 Nothing in this order prevents any person from assisting in, or responding to, an emergency.
+
+<a id="LMS654792"></a>
+
+#### 27A Director-General may exempt COVID-19 case from requirement to remain at place of self-isolation for specified work reasons
+
+(1) The Director-General may, by Director-General notice, exempt any COVID-19 case or class of COVID-19 cases from the application of [clause 9(2)](#LMS647729) while the COVID-19 case or a COVID-19 case of that class is undertaking work of a type specified in the notice or travelling to and from their place of self-isolation to undertake work of that type.
+
+(2) The Director-General may grant an exemption only if they are satisfied that—
+
+- (a) the exemption is necessary or desirable to avoid temporary disruption of a business or service; and
+- (b) temporary disruption of the business or service would cause significant economic, social, or physical harm to a community; and
+- (c) the extent of the exemption is no broader than is reasonably necessary to address the matters that gave rise to the exemption; and
+- (d) the risk of transmission of COVID-19 by the exempted COVID-19 case or cases can be appropriately managed.
+
+(3) The Director-General may impose conditions on the exemption as the Director-General considers necessary.
+
+<details><summary>Amendment history</summary>
+
+- Clause 27A: inserted, at 11.59 pm on 4 March 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/53-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order 2022 (SL 2022/53).
+
+</details>
 
 <a id="LMS648507"></a>
 
@@ -624,13 +659,14 @@ A fellow resident of a relevant person must not permit anyone to enter the relev
 
 <a id="LMS647775"></a>
 
-#### 30 Director-General may specify matters by notice
+#### 30 What Director-General may do under this order by Director-General notice
 
-(1) The Director-General may, by notice, specify anything that this order says may be specified by Director-General notice, including—
+(1) The Director-General may, by notice, do anything that this order says may be done by Director-General notice, including—
 
 - (a) specifying a type of face covering for the purposes of paragraph (a) of the definition of face covering in clause 5(1), which may include different types of face coverings for the purposes of different clauses; and
 - (b) specifying a manner in which a person may travel to and from their place of self-isolation under [clause 13(4)(a)(iii)](#LMS647736) or [17(a)(iii)](#LMS648196) if satisfied that the manner specified minimises, so far as practicable, the risk of transmitting COVID-19 to other persons; and
-- (c) specifying, for the purposes of [clause 24(3)(a)](#LMS647768), a health service or an emergency service to which [clause 24](#LMS647768) does not apply, if the Director-General is satisfied the service has alternative ways of appropriately identifying critical workers.
+- (c) specifying, for the purposes of [clause 24(3)(a)](#LMS647768), a health service or an emergency service to which [clause 24](#LMS647768) does not apply, if the Director-General is satisfied the service has alternative ways of appropriately identifying critical workers; and
+- (d) exempting a COVID-19 case or class of COVID-19 cases from the application of [clause 9(2)](#LMS647729) in accordance with [clause 27A](#LMS654792).
 
 (2) A notice made under this clause is secondary legislation (*see* [Part 3](../../../act/public/2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements), unless it applies only to 1 or more named persons.
 
@@ -645,6 +681,14 @@ A fellow resident of a relevant person must not permit anyone to enter the relev
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the order.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Clause 30 heading: replaced, at 11.59 pm on 4 March 2022, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/53-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order 2022 (SL 2022/53).
+- Clause 30(1): amended, at 11.59 pm on 4 March 2022, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/53-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order 2022 (SL 2022/53).
+- Clause 30(1)(d): inserted, at 11.59 pm on 4 March 2022, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/53-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order 2022 (SL 2022/53).
+
+</details>
 
 <a id="LMS648509"></a>
 
@@ -905,123 +949,26 @@ Dated at Wellington this 24th day of February 2022.
 
 Hon Chris Hipkins,<br>Minister for COVID-19 Response.
 
-<a id="LMS650040"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order revokes and replaces the [COVID-19 Public Health Response (Requirements for Close Contacts) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/19-covid-19-public-health-response-requirements-for-close-contacts-order-2022.md) (the **revoked order)**. It comes into force at 11.59 pm on 24 February 2022.
-
-### Relationship of order to directions under section 70 of Health Act 1956
-
-This order applies to COVID-19 cases, household contacts, and close contacts specified by the Director-General. The requirements in this order are intended to replace the self-isolation requirements under the direction relating to persons who are confirmed or probable cases of COVID-19 issued by the Director-General on 18 February 2022 under [section 70](../../../act/public/1956/65-health-act-1956.md#DLM307083) of the Health Act 1956.
-
-### How to read this order
-
-The self-isolation requirements for each class of persons covered by the order are set out in the following dedicated schedules for each group (each a **self-isolation schedule**:
-
-- *[Schedule 1](#LMS647794)* lists the applicable self-isolation provisions for a **COVID–19 case** (a person for whom there is definitive laboratory evidence that they have COVID-19 or who has returned a positive authorised rapid antigen test result, excluding a person who has previously tested positive and completed their period of self-isolation in the last month):
-- *[Schedule 2](#LMS647915)* lists the applicable self-isolation provisions for a **household contact** (a person who lives in the same household as a COVID–19 case, excluding a person who is a COVID-19 case themselves or who has previously tested positive and completed their period of self-isolation in the last month):
-- *[Schedule 3](#LMS649730)* lists the applicable self-isolation provisions for a **specified close contact** (a person specified by the Director-General to be subject to this schedule, if the Director- General is satisfied that the person has been in contact with a COVID-19 case during the case’s infectious period and the person is at significant risk of having been exposed to COVID-19).
-
-Persons who are not listed in a self-isolation schedule are not required to self-isolate under this order. All self-isolation provisions are set out in the main body of the order, but have no legal effect unless they are made active by being specified in a self-isolation schedule (*see [clause 7](#LMS647721)*).
-
-### Part 1—Self-isolation provisions
-
-*[Clause 8](#LMS647727)* provides that a person’s period of self-isolation is the period specified in the applicable self-isolation schedule. The period of self-isolation for COVID-19 cases, household contacts, and specified close contacts under this order is a maximum of 10 days, commencing as soon as practicable after the person become aware they are a COVID-19 case or household contact, or is notified that they are specified close contact (*see Part 1 of each of Schedules 1 to 3*).
-
-*[Clause 9](#LMS647729)* sets out a range of self-isolation provisions that apply to a person (if those provisions are specified in a self-isolation schedule), including that a person must—
-
-- remain at their place of self-isolation except when undertaking permitted activities (as set out in the relevant self-isolation schedule); and
-- have mobile phone coverage, a landline, or access to the Internet to enable contact with the Ministry of Health or another government agency if required; and
-- have access to a place that enables them to report for and undergo testing for COVID-19 as required.
-
-*[Clause 10](#LMS647731)* provides that a person must not permit anyone to enter their place of self-isolation, except for other residents or someone who needs to enter for contactless delivery, emergency purposes, or home–help services due to sickness or disability.
-
-*[Clauses 11](#LMS647732) and [12](#LMS647733)* provide that a person must report for medical examination and testing for COVID-19 as required by the Director-General in a Director-General notice during their self-isolation period, report the results of the testing, and comply with any monitoring requirements to ensure compliance with testing requirements.
-
-A person may leave their place of self-isolation for essential permitted movement. A person may undertake the following as essential permitted movement (*see [clause 13](#LMS647736)*):
-
-- reporting for and undergoing testing and examination for COVID-19:
-- outdoor exercise in their neighbourhood (except at any shared facility):
-- accessing essential health services for treatment that cannot be deferred:
-- attending a court or tribunal hearing:
-- moving to another place of self-isolation for health or safety reasons:
-- visiting a dying relative who is not expected to live beyond their period of self-isolation, or
-- visiting the body of a relative before a funeral or tangihanga if that would not be possible after their period of self-isolation.
-
-*[Clause 13(5)](#LMS647736)* provides that a person must wear a face covering when undertaking essential permitted movement, except when exercising. In travelling to any essential permitted movement, the person must travel by a private means of transport (either alone or with a fellow resident), or in a manner directed by Director-General notice (*see clause 13(4)*).
-
-*[Clause 14](#LMS647738)* also permits a person (where specified in a self-isolation schedule) to leave their place of self-isolation to undertake work in a defined space where they are the only person present (**work in a bubble-of-one**) or critical work (both **permitted work**), or to undertake travel to and from their place of self-isolation to undertake permitted work or, if the person is a critical worker, to collect authorised rapid antigen tests from a distribution centre (**permitted work travel**).
-
-### Part 2—Permitted work and permitted work travel
-
-*[Part 2](#LMS647772)* provides for the circumstances in which a person may leave their place of self-isolation to undertake permitted work. Currently, only household contacts and specified close contacts may undertake permitted work under this order (*see [Schedules 2](#LMS647915) and [3](#LMS649730)*).
-
-Under *[clauses 16](#LMS647748) and [17](#LMS648196)*, a person who is permitted to undertake permitted work (an **eligible worker**) may leave their place of self-isolation to undertake work if—
-
-- they are vaccinated and asymptomatic; and
-- if undertaking critical work, they have had a negative authorised rapid antigen test result (this is not required for work in a bubble-of-one); and
-- they travel to work in private transport or another manner specified in a Director-General notice; and
-- the work is permitted work.
-
-*[Subpart 1](#LMS647751) of Part 2* provides for additional duties for persons working in a bubble-of-one and businesses or services that have close contacts undertaking work in a bubble-of-one for them, including—
-
-- requirements for an eligible worker working in a bubble-of-one to wear a face covering at all times (subject to exceptions) and return to the eligible worker’s place of isolation as soon as practicable after developing any COVID-19 symptoms; and
-- requirements for a business or service to have systems and processes in place to ensure, as far as practicable, that no other person enters a defined space while an eligible worker is undertaking work in a bubble-of-one in the defined space, that the eligible worker remains at least 2 metres away from any other person, and that the eligible person has access to face coverings and complies with the requirement to wear one.
-
-*[Subpart 2](#LMS647769) of Part 2* provides for—
-
-- duties of critical workers and registered businesses and services; and
-- process requirements for businesses and services to register as a critical service and identify critical workers; and
-- identification of critical workers; and
-- the meaning of critical service.
-
-The duties of critical workers are to—
-
-- take an authorised rapid antigen test each day they undertake permitted work and notify their employer and the Ministry of Health of the result of the test before leaving their place of self-isolation to undertake permitted work; and
-- carry an authorisation letter from a registered business or service when undertaking permitted work or permitted work travel; and
-- wear a face covering at all times (subject to exceptions); and
-- return to the critical worker’s place of isolation as soon as practicable after developing any COVID-19 symptoms.
-
-The duties of registered businesses and services include a requirement for the businesses and services to ensure that critical workers have access to a face covering and a defined space in which no other persons are present for the purpose of any breaks during which the critical worker is not wearing a face covering.
-
-A business or service may only issue an authorisation letter to a worker stating that they are a critical worker if (*see [clauses 22](#LMS648432), [23](#LMS647763), and [24](#LMS647768)*)—
-
-- the business or service is registered in the critical services register or participants in an event listed in *[Schedule 4](#LMS647797)* (specified events) work for the business or service; and
-- the person carries out work for the business or service that cannot be carried out remotely; and
-- the registered business or service has evidence that the person is vaccinated.
-
-*[Clause 25](#LMS647753)* provides that a business or service is a critical service if—
-
-- the business or service provides services to meet basic human needs, key public services, critical support systems and services, or services required for the maintenance or operation of these types of services, and the temporary closure of the business or service will cause significant economic, social, or physical harm to the community; or
-- the business or service is a service (whether public or private) required to meet a statutory obligation (including a statutory obligation under the [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM49663)), if the statutory obligation cannot be fulfilled remotely or alternative service provision is not available.
-
-### Part 4—Miscellaneous
-
-*[Clause 27](#LMS650201)* provides that noting in this order prevents a person from assisting in, or responding to, an emergency.
-
-*[Clause 28](#LMS647740)* provides that any person who lives at a person’s place of self-isolation must not permit anyone to enter the place of self-isolation.
-
-*[Clause 29](#LMS647718)* provides that a person may be isolated or quarantined at a managed isolation and quarantine facility instead of in accordance with the applicable self-isolation provisions under the order when a medical officer of health or a health protection officer has determined that the person does not have a suitable residence or other accommodation for the purposes of complying with the self-isolation provisions. The person’s period of isolation will be the same as the period specified in the applicable self-isolation schedule if an officer is satisfied that the person meets certain low-risk indicators at the end of that period, or otherwise up to 14 days.
-
-*[Clause 30](#LMS647775)* provides that the Director-General may specify anything that the order says may or must be specified by notice.
-
-*[Clauses 32](#LMS648197) and [33](#LMS648198)* consequentially amend [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Order 2020.
-
-### Schedules
-
-*[Schedules 1 to 3](#LMS647794)* set out the self-isolation provisions that apply to COVID-19 cases, household contacts, and specified close contacts as outlined above.
-
-*[Schedule 4](#LMS647797)* specifies the events at which specified participants will be considered critical workers.
-
-### Approval by resolution required
-
-This order must be approved by resolution of the House of Representatives before the expiry of the period described in [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020. If this does not happen, the order is revoked on the expiry of that period.
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 24 February 2022.
 
-This order is administered by the Ministry of Health.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Order 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/53-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) (SL 2022/53)
