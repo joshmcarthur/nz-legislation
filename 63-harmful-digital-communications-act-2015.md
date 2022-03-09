@@ -9,9 +9,9 @@ assent: "2015-07-02"
 
 # Harmful Digital Communications Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/63-harmful-digital-communications-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/63/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/63-harmful-digital-communications-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/63/en/2022-03-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 9 March 2022
 
 **Assent:** 2 July 2015
 
@@ -127,22 +127,30 @@ In this Act, unless the context otherwise requires,—
 
 **online content host**, in relation to a digital communication, means the person who has control over the part of the electronic retrieval system, such as a website or an online application, on which the communication is posted and accessible by the user
 
-**posts a digital communication**—
+**post**, in relation to a digital communication,—
 
-- (a) means transfers, sends, posts, publishes, disseminates, or otherwise communicates by means of a digital communication—
+- (a) means to transfer, send, publish, disseminate, or otherwise communicate by means of a digital communication—
   - (i) any information, whether truthful or untruthful, about the victim; or
-  - (ii) an intimate visual recording of another individual; and
+  - (ii) an intimate visual recording of an individual; and
 - (b) includes an attempt to do anything referred to in paragraph (a)
 
 **professional leader** has the same meaning as in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
 
-**registered school** has the same meaning as in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020.
+**registered school** has the same meaning as in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
+
+**victim** means,—
+
+- (a) in relation to [section 22](#DLM5711856), an individual who is the target of a posted digital communication; and
+- (b) in relation to [section 22A](#LMS655888), an individual who is the subject of an intimate visual recording.
 
 <details><summary>Amendment history</summary>
 
 - Section 4 **application**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 4 **post**: inserted, on 9 March 2022, by [section 4(1)](../2022/3-harmful-digital-communications-unauthorised-posting-of-intimate-visual.md#LMS520028) of the Harmful Digital Communications (Unauthorised Posting of Intimate Visual Recording) Amendment Act 2022 (2022 No 3).
+- Section 4 **posts a digital communication**: repealed, on 9 March 2022, by [section 4(2)](../2022/3-harmful-digital-communications-unauthorised-posting-of-intimate-visual.md#LMS520028) of the Harmful Digital Communications (Unauthorised Posting of Intimate Visual Recording) Amendment Act 2022 (2022 No 3).
 - Section 4 **professional leader**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 4 **registered school**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 4 **victim**: inserted, on 9 March 2022, by [section 4(1)](../2022/3-harmful-digital-communications-unauthorised-posting-of-intimate-visual.md#LMS520028) of the Harmful Digital Communications (Unauthorised Posting of Intimate Visual Recording) Amendment Act 2022 (2022 No 3).
 
 </details>
 
@@ -527,9 +535,9 @@ A digital communication should not denigrate an individual by reason of his or h
 
 #### 20 Court may vary or discharge order
 
-(1) Any applicant who obtains an order under [section 18](#DLM5711852) or [19](#DLM5711853) or any other party to that order may apply for an order under subsection (2).
+(1) Any applicant who obtains an order under section [18](#DLM5711852), [19](#DLM5711853), or [22B](#LMS655905) or any other party to that order may apply for an order under subsection (2).
 
-(2) The District Court may, by order, do any of the following things to an order made under [section 18](#DLM5711852) or [19](#DLM5711853):
+(2) The District Court may, by order, do any of the following things to an order made under section [18](#DLM5711852), [19](#DLM5711853), or [22B](#LMS655905):
 
 - (a) vary the duration of the order:
 - (b) vary any conditions of the order:
@@ -537,18 +545,31 @@ A digital communication should not denigrate an individual by reason of his or h
 
 (3) The court may make an order referred to in subsection (2)(a) or (b) on its own initiative, whether or not an application is made.
 
+<details><summary>Amendment history</summary>
+
+- Section 20(1): amended, on 9 March 2022, by [section 5](../2022/3-harmful-digital-communications-unauthorised-posting-of-intimate-visual.md#LMS529316) of the Harmful Digital Communications (Unauthorised Posting of Intimate Visual Recording) Amendment Act 2022 (2022 No 3).
+- Section 20(2): amended, on 9 March 2022, by [section 5](../2022/3-harmful-digital-communications-unauthorised-posting-of-intimate-visual.md#LMS529316) of the Harmful Digital Communications (Unauthorised Posting of Intimate Visual Recording) Amendment Act 2022 (2022 No 3).
+
+</details>
+
 ### Offences
 
 <a id="DLM5711855"></a>
 
 #### 21 Offence of non-compliance with order
 
-(1) A person who, without reasonable excuse, fails to comply with an order made under [section 18](#DLM5711852) or [19](#DLM5711853) commits an offence.
+(1) A person who, without reasonable excuse, fails to comply with an order made under section [18](#DLM5711852), [19](#DLM5711853), or [22B](#LMS655905) commits an offence.
 
 (2) A person who commits an offence against this section is liable on conviction to,—
 
 - (a) in the case of a natural person, imprisonment for a term not exceeding 6 months or a fine not exceeding $5,000:
 - (b) in the case of a body corporate, a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1): amended, on 9 March 2022, by [section 6](../2022/3-harmful-digital-communications-unauthorised-posting-of-intimate-visual.md#LMS529419) of the Harmful Digital Communications (Unauthorised Posting of Intimate Visual Recording) Amendment Act 2022 (2022 No 3).
+
+</details>
 
 <a id="DLM5711856"></a>
 
@@ -575,9 +596,73 @@ A digital communication should not denigrate an individual by reason of his or h
 - (a) in the case of a natural person, imprisonment for a term not exceeding 2 years or a fine not exceeding $50,000:
 - (b) in the case of a body corporate, a fine not exceeding $200,000.
 
-(4) In this section, **victim** means the individual who is the target of a posted digital communication.
+(4) This section does not apply if the posted digital communication is an intimate visual recording to which the offence in [section 22A](#LMS655888) applies.
 
 1961 No 43 [s 216G](../1961/43-crimes-act-1961.md#DLM329852); Michigan Penal Code 1931 s 750.411s
+
+<details><summary>Amendment history</summary>
+
+- Section 22(4): replaced, on 9 March 2022, by [section 7](../2022/3-harmful-digital-communications-unauthorised-posting-of-intimate-visual.md#LMS520181) of the Harmful Digital Communications (Unauthorised Posting of Intimate Visual Recording) Amendment Act 2022 (2022 No 3).
+
+</details>
+
+<a id="LMS655888"></a>
+
+#### 22A Posting intimate visual recording without consent
+
+(1) A person commits an offence if the person, without reasonable excuse, posts a digital communication that is an intimate visual recording of a victim—
+
+- (a) knowing that the victim has not consented to the posting; or
+- (b) being reckless as to whether the victim has consented to the posting.
+
+(2) An individual under the age of 16 years cannot consent to the posting of an intimate visual recording of which they are the subject.
+
+(3) A person who commits an offence against this section is liable on conviction to,—
+
+- (a) in the case of a natural person, imprisonment for a term not exceeding 2 years or a fine not exceeding $50,000:
+- (b) in the case of a body corporate, a fine not exceeding $200,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 22A: inserted, on 9 March 2022, by [section 8](../2022/3-harmful-digital-communications-unauthorised-posting-of-intimate-visual.md#LMS368115) of the Harmful Digital Communications (Unauthorised Posting of Intimate Visual Recording) Amendment Act 2022 (2022 No 3).
+
+</details>
+
+<a id="LMS655905"></a>
+
+#### 22B Court may make civil order during proceedings for offence under section 22A
+
+(1) On application under this section and if the court considers it desirable to do so, the court conducting the proceedings for an offence under [section 22A](#LMS655888) may make,—
+
+- (a) during the proceedings, 1 or more of the interim orders set out in subsection (2) against the defendant for the duration of the proceedings; and
+- (b) if the defendant is proven to have committed the offence, 1 or more of the orders set out in subsection (3) against the defendant.
+
+(2) The following interim orders are available to the court under subsection (1)(a):
+
+- (a) an order to take down or disable material:
+- (b) an order that the defendant cease or refrain from the conduct concerned:
+- (c) an order that the defendant not encourage any other persons to engage in similar communications towards the affected individual.
+
+(3) The following orders are available to the court under subsection (1)(b):
+
+- (a) an order to take down or disable material:
+- (b) an order that the defendant cease or refrain from the conduct concerned:
+- (c) an order that the defendant not encourage any other persons to engage in similar communications towards the affected individual:
+- (d) an order that a correction be published:
+- (e) an order that a right of reply be given to the affected individual:
+- (f) an order that an apology be published.
+
+(4) In this section, a defendant is **proven to have committed** an offence under [section 22A](#LMS655888) if—
+
+- (a) the defendant is convicted of the offence; or
+- (b) the defendant is found guilty of, or pleads guilty to, the offence, but is discharged without conviction under [section 106](../2002/9-sentencing-act-2002.md#DLM136807) of the Sentencing Act 2002; or
+- (c) the Youth Court makes an order under [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) of the Oranga Tamariki Act 1989 discharging the charge relating to the offence after finding that the offence was proved.
+
+<details><summary>Amendment history</summary>
+
+- Section 22B: inserted, on 9 March 2022, by [section 8](../2022/3-harmful-digital-communications-unauthorised-posting-of-intimate-visual.md#LMS368115) of the Harmful Digital Communications (Unauthorised Posting of Intimate Visual Recording) Amendment Act 2022 (2022 No 3).
+
+</details>
 
 ### Liability of online content host
 
@@ -919,6 +1004,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Harmful Digital Communications (Unauthorised Posting of Intimate Visual Recording) Amendment Act 2022](../2022/3-harmful-digital-communications-unauthorised-posting-of-intimate-visual.md#LMS368103) (2022 No 3)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
