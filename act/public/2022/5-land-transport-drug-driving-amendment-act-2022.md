@@ -9,7 +9,7 @@ assent: "2022-03-11"
 
 # Land Transport (Drug Driving) Amendment Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/5-land-transport-drug-driving-amendment-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/5-land-transport-drug-driving-amendment-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/5-land-transport-drug-driving-amendment-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/5/en/2022-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/5-land-transport-drug-driving-amendment-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/5-land-transport-drug-driving-amendment-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/5-land-transport-drug-driving-amendment-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/5/en/2022-03-11B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 11 March 2022
 
@@ -308,7 +308,7 @@ Replace [section 57A](../1998/110-land-transport-act-1998.md#DLM2507342) with:
 
 (2) In [section 61(2A)](../1998/110-land-transport-act-1998.md#DLM434807), delete “or (2)(c)”.
 
-(3) In [section 61(3A)](../1998/110-land-transport-act-1998.md#DLM434807), replace “or section 56(1) or (2), or section 57A(1), or section 58(1), or section 60(1)” with “any of sections 56(1), 56(2), 57A(1), 57B(1), 57C(1), 58(1), and [60(1)](../1998/110-land-transport-act-1998.md#DLM434802)”.
+(3) In [section 61(3A)](../1998/110-land-transport-act-1998.md#DLM434807), replace “section 56(1) or (2), or section 57A(1), or section 58(1), or section 60(1)” with “any of sections 56(1), 56(2), 57A(1), 57B(1), 57C(1), 58(1), and [60(1)](../1998/110-land-transport-act-1998.md#DLM434802)”.
 
 <a id="LMS378894"></a>
 
@@ -784,11 +784,11 @@ Before [section 167(2)(a)](../1998/110-land-transport-act-1998.md#DLM435407), in
 
 <a id="LMS378938"></a>
 
-#### 37 New sections 167A and 167B inserted
+#### 37 New sections 167AAA and 167AAB inserted
 
 After [section 167](../1998/110-land-transport-act-1998.md#DLM435407), insert:
 
-> #### 167A Setting or amending high-risk and tolerance blood concentration levels for drug-driving offences
+> #### 167AAA Setting or amending high-risk and tolerance blood concentration levels for drug-driving offences
 >
 > (1) The Governor-General may, by Order in Council, in accordance with a recommendation of the Minister and the Minister of Police, amend Schedule 5 by doing any 1 or more of the following:
 >
@@ -803,7 +803,7 @@ After [section 167](../1998/110-land-transport-act-1998.md#DLM435407), insert:
 >
 > (3) Before making a recommendation under subsection (1), the Ministers must, in respect of each qualifying drug referred to in the proposed order,—
 >
-> - (a) seek and consider independent advice from independent experts appointed under section 167B on—
+> - (a) seek and consider independent advice from independent experts appointed under section 167AAB on—
 >   - (i) the specific effects of each drug referred to in the proposed order; and
 >   - (ii) the appropriate high-risk level for each drug referred to in any proposed amendment to Part 1 of Schedule 5; and
 >   - (iii) the appropriate tolerance level for each drug referred to in any proposed amendment to Part 2 of Schedule 5; and
@@ -811,7 +811,7 @@ After [section 167](../1998/110-land-transport-act-1998.md#DLM435407), insert:
 > - (c) give interested persons a reasonable time, which must be specified in the notice published under paragraph (b), to make submissions on the proposed order; and
 > - (d) consult the persons, representative groups, government departments, and Crown entities that the Ministers consider reasonable and appropriate to consult in the circumstances.
 >
-> (4) The Minister may seek and consider independent advice from independent experts appointed under section 167B on any other matter the Minister considers appropriate before making a recommendation under subsection (1).
+> (4) The Minister may seek and consider independent advice from independent experts appointed under section 167AAB on any other matter the Minister considers appropriate before making a recommendation under subsection (1).
 >
 > (5) The Governor-General may, by Order in Council, amend the name or description of any qualifying drug named or described in Schedule 5, if the amendment is necessary for the purpose of rendering that name or description consistent with the name or description of the qualifying drug in the Misuse of Drugs Act 1975.
 >
@@ -830,9 +830,9 @@ After [section 167](../1998/110-land-transport-act-1998.md#DLM435407), insert:
 > | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 > | *This note is not part of the Act.* |  |  |
 >
-> #### 167B Ministers may appoint independent experts for purposes of section 167A
+> #### 167AAB Ministers may appoint independent experts for purposes of section 167AAA
 >
-> (1) The Minister of Transport, the Minister of Police, and the Science Minister (the **Ministers**) may from time to time appoint 1 or more independent experts to advise the Ministers on matters relating to setting and amending high-risk blood concentration levels and tolerance blood concentration levels for qualifying drugs under section 167A.
+> (1) The Minister of Transport, the Minister of Police, and the Science Minister (the **Ministers**) may from time to time appoint 1 or more independent experts to advise the Ministers on matters relating to setting and amending high-risk blood concentration levels and tolerance blood concentration levels for qualifying drugs under section 167AAA.
 >
 > (2) The independent experts appointed under subsection (1) must together have appropriate expertise in relevant medical and scientific fields, including pharmacology and toxicology.
 >
@@ -893,7 +893,7 @@ In [section 209](../1998/110-land-transport-act-1998.md#DLM435639), replace “s
 
 #### 40 Schedule 1 amended
 
-In Schedule 1, after [Part 1](../1998/110-land-transport-act-1998.md#DLM7417426), insert the Part 4 set out in Schedule 1 of this Act.
+In Schedule 1, after Part 5, insert the Part 6 set out in Schedule 1 of this Act.
 
 ### Blood concentration levels for offences relating to drug driving
 
@@ -923,7 +923,7 @@ After [Schedule 4](../1998/110-land-transport-act-1998.md#DLM435943), insert the
 
 > |  |  |
 > | --- | --- |
-> | Land Transport Act 1998 | 167A(1) |
+> | Land Transport Act 1998 | 167AAA(1) |
 
 2023-03-11
 
@@ -983,13 +983,13 @@ After [Schedule 4](../1998/110-land-transport-act-1998.md#DLM435943), insert the
 
 <a id="LMS644938"></a>
 
-## Schedule 1 New Part 4 inserted into Schedule 1
+## Schedule 1 New Part 6 inserted into Schedule 1
 
 [s 40](#LMS378943)
 
-> ## Part 4 Provision relating to Land Transport (Drug Driving) Amendment Act 2022
+> ## Part 6 Provision relating to Land Transport (Drug Driving) Amendment Act 2022
 >
-> #### 20 Review of amendments made by Land Transport (Drug Driving) Amendment Act 2022
+> #### 24 Review of amendments made by Land Transport (Drug Driving) Amendment Act 2022
 >
 > (1) The Minister must appoint a reviewer to undertake a review of the amendments made by the Land Transport (Drug Driving) Amendment Act 2022—
 >
@@ -1001,7 +1001,7 @@ After [Schedule 4](../1998/110-land-transport-act-1998.md#DLM435943), insert the
 > - (a) New Zealand Police; and
 > - (b) Ministry of Transport.
 >
-> (3) The review undertaken under subclause (1) must, subject to clause 21, consider—
+> (3) The review undertaken under subclause (1) must, subject to clause 25, consider—
 >
 > - (a) the impact of the amendments; and
 > - (b) the reliability of oral fluid tests and blood tests in assessing a person’s impairment; and
@@ -1022,9 +1022,9 @@ After [Schedule 4](../1998/110-land-transport-act-1998.md#DLM435943), insert the
 > - (a) the review; and
 > - (b) a response to the review.
 >
-> #### 21 Order for review to not consider matters
+> #### 25 Order for review to not consider matters
 >
-> (1) The Governor-General may, by Order in Council, on the advice of the Minister, require that the review undertaken under clause 20 not consider 1 or more of the matters identified in clause 20(3).
+> (1) The Governor-General may, by Order in Council, on the advice of the Minister, require that the review undertaken under clause 24 not consider 1 or more of the matters identified in clause 24(3).
 >
 > (2) Before advising the Governor-General to make an Order in Council under subclause (1), the Minister must present a paper to the House of Representatives explaining the reasons why, in the Minister’s view, the review should not consider the matters identified in the Order in Council.
 >
@@ -1048,7 +1048,7 @@ After [Schedule 4](../1998/110-land-transport-act-1998.md#DLM435943), insert the
 
 > ## Schedule 5 Blood concentration levels for offences related to drug driving
 >
-> ss 2, 167A, 167B
+> ss 2, 167AAA, 167AAB
 >
 > ## Part 1 High-risk blood concentration levels for drug-driving offences
 >
