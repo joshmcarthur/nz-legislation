@@ -9,9 +9,9 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2022-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 March 2022
 
 **Assent:** 16 October 2009
 
@@ -374,6 +374,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
   - (iv) the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490):
   - (v) the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056):
   - (vi) the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
+  - (vii) the [Russia Sanctions Act 2022](../2022/6-russia-sanctions-act-2022.md#LMS652882):
 - (c) the performance by the New Zealand Security Intelligence Service or the Government Communications Security Bureau of its functions under the [Intelligence and Security Act 2017](../2017/10-intelligence-and-security-act-2017.md#DLM6920802):
 - (d) the detection and prevention of the harms specified in [section 58(2)](../2017/10-intelligence-and-security-act-2017.md#DLM7118931) of the Intelligence and Security Act 2017:
 - (e) any purpose or action referred to in paragraphs (a) to (d) relating to, or taken in respect of, legislation of an overseas jurisdiction that is broadly equivalent to the enactments referred to in those paragraphs
@@ -588,6 +589,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - Section 5(1) **international wire transfer**: inserted, on 1 July 2017, by [section 5(1)](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602209) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 5(1) **KiwiSaver scheme**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) **law enforcement purposes**: replaced, on 11 August 2017, by [section 5(5)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **law enforcement purposes** paragraph (b)(vii): inserted, on 12 March 2022, by [section 33(2)](../2022/6-russia-sanctions-act-2022.md#LMS654614) of the Russia Sanctions Act 2022 (2022 No 6).
 - Section 5(1) **law firm**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **lawyer**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **legal arrangement**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
@@ -3581,6 +3583,7 @@ An AML/CFT supervisor may only use information obtained under [section 137](#DLM
 - (r) the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909):
 - (s) the [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900):
 - (t) the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
+- (ta) the [Russia Sanctions Act 2022](../2022/6-russia-sanctions-act-2022.md#LMS652882):
 - (u) the [Secondhand Dealers and Pawnbrokers Act 2004](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111):
 - (v) the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
 - (w) the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490):
@@ -3596,6 +3599,7 @@ An AML/CFT supervisor may only use information obtained under [section 137](#DLM
 - Section 140(2)(ha): inserted, on 24 October 2019, by [section 5](../2019/56-statutes-amendment-act-2019.md#LMS58873) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 140(2)(pa): inserted, on 16 June 2020, by [section 58](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342576) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 140(2)(r): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 140(2)(ta): inserted, on 12 March 2022, by [section 33(3)](../2022/6-russia-sanctions-act-2022.md#LMS654614) of the Russia Sanctions Act 2022 (2022 No 6).
 
 </details>
 
@@ -3635,6 +3639,7 @@ The financial intelligence functions of the Commissioner are to—
 - (ja) receive, analyse, and (if appropriate) refer to investigative branches of the New Zealand Police and to other law enforcement agencies, any prescribed transaction reports:
 - (k) produce risk assessments relating to money laundering offences and the financing of terrorism to be used by the Ministry, the Ministry of Justice, AML/CFT supervisors, and the New Zealand Customs Service:
 - (ka) receive and analyse financial intelligence relating to law enforcement purposes from international authorities authorised to perform functions broadly equivalent to the Commissioner’s financial intelligence functions:
+- (kb) co-operate with the Secretary of Foreign Affairs and Trade to implement and enforce the [Russia Sanctions Act 2022](../2022/6-russia-sanctions-act-2022.md#LMS652882):
 - (l) co-operate with the Ministry, the Ministry of Justice, AML/CFT supervisors, the New Zealand Customs Service, regulators, and any other relevant agencies to help ensure the effective implementation of the requirements under this Act and regulations.
 
 <details><summary>Amendment history</summary>
@@ -3652,6 +3657,7 @@ The financial intelligence functions of the Commissioner are to—
 - Section 142(h): amended, on 1 July 2017, by [section 22(4)](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602241) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 142(ja): inserted, on 1 July 2017, by [section 22(1)](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602241) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 142(ka): inserted, on 11 August 2017, by [section 53(9)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161335) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 142(kb): inserted, on 12 March 2022, by [section 33(4)](../2022/6-russia-sanctions-act-2022.md#LMS654614) of the Russia Sanctions Act 2022 (2022 No 6).
 - Section 142(l): amended, on 11 August 2017, by [section 53(10)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161335) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
 </details>
@@ -4552,6 +4558,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Russia Sanctions Act 2022 (2022 No 6): [section 33](../2022/6-russia-sanctions-act-2022.md#LMS654614)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 83](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504300)
 
