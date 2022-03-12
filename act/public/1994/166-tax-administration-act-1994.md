@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2021-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2022-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 December 2021
+**Version as at:** 12 March 2022
 
 **Assent:** 20 December 1994
 
@@ -27545,6 +27545,20 @@ This schedule contains the following parts:
 
 </details>
 
+<a id="LMS658974"></a>
+
+#### 23A Government agencies: Russia sanctions purposes
+
+(1) [Section 18](#DLM350412) does not prevent the Commissioner disclosing to the Ministry of Foreign Affairs and Trade or to another government agency information supplied or obtained under an Act referred to in [section 31](../2022/6-russia-sanctions-act-2022.md#LMS654617) of the Russia Sanctions Act 2022 that is necessary or desirable for the purposes of that section.
+
+(2) In this clause, **government agency** has the meaning given in [section 5(1)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 23A: inserted, on 12 March 2022, by [section 35(2)](../2022/6-russia-sanctions-act-2022.md#LMS655367) of the Russia Sanctions Act 2022 (2022 No 6).
+
+</details>
+
 <a id="LMS335093"></a>
 
 #### 23B Government agencies: COVID-19 response purposes
@@ -29467,6 +29481,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Russia Sanctions Act 2022 (2022 No 6): [section 35](../2022/6-russia-sanctions-act-2022.md#LMS655367)
 
 Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52): [Part 1](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602692)
 
