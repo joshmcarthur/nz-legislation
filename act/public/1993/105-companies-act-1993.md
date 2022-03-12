@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2022-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2022
+**Version as at:** 12 March 2022
 
 **Assent:** 28 September 1993
 
@@ -14684,6 +14684,7 @@ must, if directed to do so by the Registrar, give the document, information, or 
 - (d) the Government Communications Security Bureau:
 - (e) the Inland Revenue Department:
 - (f) the Ministry of Business, Innovation and Employment:
+- (fa) the Ministry of Foreign Affairs and Trade:
 - (g) the Ministry of Justice:
 - (h) the New Zealand Customs Service:
 - (i) the New Zealand Security Intelligence Service:
@@ -14704,6 +14705,7 @@ must, if directed to do so by the Registrar, give the document, information, or 
 - (c) the enforcement of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) or the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
 - (d) the enforcement of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100):
 - (e) the enforcement of the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490):
+- (ea) the enforcement of the [Russia Sanctions Act 2022](../2022/6-russia-sanctions-act-2022.md#LMS652882):
 - (f) the administration of the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056):
 - (g) the performance by the New Zealand Security Intelligence Service or the Government Communications Security Bureau of its function under [section 10](../2017/10-intelligence-and-security-act-2017.md#DLM6920928) or [11](../2017/10-intelligence-and-security-act-2017.md#DLM6920930) of the Intelligence and Security Act 2017:
 - (h) any action referred to in paragraphs (a) to (g) taken in respect of legislation of an overseas jurisdiction that is broadly equivalent to the enactments listed in those paragraphs.
@@ -14741,7 +14743,9 @@ must not disclose that document, information, or report except—
 - Section 366(1)(g): amended, on 1 May 2015, by [section 49(2)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 366(1A): inserted, on 1 May 2015, by [section 49(3)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 366(1B): inserted, on 1 May 2015, by [section 49(3)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 366(1B) **government agency** paragraph (fa): inserted, on 12 March 2022, by [section 34(2)](../2022/6-russia-sanctions-act-2022.md#LMS655363) of the Russia Sanctions Act 2022 (2022 No 6).
 - Section 366(1B) **law enforcement purposes** paragraph (b)(v): replaced, on 7 November 2015, by [section 5](../2015/97-companies-amendment-act-2015.md#DLM6602509) of the Companies Amendment Act 2015 (2015 No 97).
+- Section 366(1B) **law enforcement purposes** paragraph (ea): inserted, on 12 March 2022, by [section 34(3)](../2022/6-russia-sanctions-act-2022.md#LMS655363) of the Russia Sanctions Act 2022 (2022 No 6).
 - Section 366(1B) **law enforcement purposes** paragraph (g): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 366(2): amended, on 1 May 2015, by [section 49(4)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 366(3): amended, on 1 May 2015, by [section 49(4)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
@@ -19552,6 +19556,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Russia Sanctions Act 2022 (2022 No 6): [section 34](../2022/6-russia-sanctions-act-2022.md#LMS655363)
 
 Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307): [regulation 9](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549141)
 
