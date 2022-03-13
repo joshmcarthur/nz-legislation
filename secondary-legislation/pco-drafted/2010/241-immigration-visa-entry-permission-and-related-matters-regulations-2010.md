@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2022-02-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2022-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 February 2022
+**Version as at:** 13 March 2022
 
 Anand Satyanand, Governor-General
 
@@ -493,6 +493,7 @@ A person must notify his or her interest in obtaining an invitation to apply for
   - (ii) the Vienna Convention on Consular Relations in accordance with the [Consular Privileges and Immunities Act 1971](../../../act/public/1971/11-consular-privileges-and-immunities-act-1971.md#DLM397288); or
 - (d) is applying for a person who is a member of the officially recognised accompanying family of a person described in paragraph (c); or
 - (e) is applying for a Recognised Seasonal Employer limited visa under immigration instructions; or
+- (ea) is applying for a work visa under a working holiday scheme under immigration instructions; or
 - (f) may, by virtue of COVID-19 immigration instructions, apply for the visa if invited to do so and holds a current invitation to apply for the visa.
 
 (1A) *\[Revoked\]*
@@ -513,6 +514,7 @@ Revocation of regulation 9A. See regulation 9A(4).
 
 - Regulation 9A: inserted, on 10 August 2020, by [regulation 5](../2020/173-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS376152) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations 2020 (LI 2020/173).
 - Regulation 9A(1)(aa): replaced, on 22 September 2021, by [regulation 4(1)](../2021/262-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS545880) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 2) 2021 (LI 2021/262).
+- Regulation 9A(1)(ea): inserted, at 11.59 pm on 13 March 2022, by [regulation 4](../2022/58-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS644848) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations 2022 (SL 2022/58).
 - Regulation 9A(1A): revoked, on 22 September 2021, by [regulation 4(2)](../2021/262-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS545880) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 2) 2021 (LI 2021/262).
 - Regulation 9A(3): amended, on 5 February 2022, by [regulation 6](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594905) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021 (SL 2021/377).
 - Regulation 9A(4): amended, on 5 February 2022, by [regulation 6](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594905) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021 (SL 2021/377).
@@ -2803,6 +2805,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations 2022](../2022/58-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS644842) (SL 2022/58)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594897) (SL 2021/377)
 
