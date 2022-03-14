@@ -1,0 +1,95 @@
+---
+title: "Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022"
+work: "secondary-legislation/pco-drafted/2022/64"
+number: "SL 2022/64"
+made: "2022-03-14"
+gazetted: "2022-03-14"
+---
+
+<a id="LMS659507"></a>
+
+# Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/64/en/2022-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Cindy Kiro, Governor-General
+
+**Order in Council**
+
+At Wellington this 14th day of March 2022
+
+Present:<br>Her Excellency the Governor-General in Council
+
+These regulations are made under [section 45](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227547) of the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229) on the advice and with the consent of the Executive Council.
+
+**Regulations**
+
+<a id="LMS659510"></a>
+
+#### 1 Title
+
+These regulations are the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022.
+
+<a id="LMS659511"></a>
+
+#### 2 Commencement
+
+(1) These regulations, except for [regulation 5](#LMS659514), come into force on 15 March 2022.
+
+(2) [Regulation 5](#LMS659514) comes into force on 15 June 2022.
+
+<a id="LMS659512"></a>
+
+#### 3 Principal regulations
+
+These regulations amend the [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM276771).
+
+2022-03-15
+
+[Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM276771)
+
+Except regulation 5
+
+2022-06-15
+
+[Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM276771)
+
+Regulation 5 only
+
+<a id="LMS659513"></a>
+
+#### 4 Regulation 6 amended (Rates of refunds)
+
+Replace [regulation 6(a)](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM277705) with:
+
+> - (a) in respect of motor spirits, at the rate of 51.7776 cents per litre:
+
+<a id="LMS659514"></a>
+
+#### 5 Regulation 6 amended (Rates of refunds)
+
+Replace [regulation 6(a)](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM277705) with:
+
+> - (a) in respect of motor spirits, at the rate of 80.5276 cents per litre:
+
+Michael Webster,<br>Clerk of the Executive Council.
+
+<a id="LMS659516"></a>
+
+## Explanatory note
+
+**This note is not part of the regulations, but is intended to indicate their general effect.**
+
+These regulations amend the [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM276771).
+
+The Excise and Excise-equivalent Duties Table (Temporary Reduction of Motor Spirits Duty) Amendment Order 2022 temporarily decreases excise and excise-equivalent duties on motor spirits by 25 cents per litre for a period of 3 months from 15 March 2022.
+
+*[Regulation 4](#LMS659513)*, which comes into force on 15 March 2022, decreases the rate at which those duties and the related goods and services tax are refunded to align with the decrease in duties.
+
+*[Regulation 5](#LMS659514)*, which comes into force on 15 June 2022, resets the rate to the current rate after the 3-month period of the temporary reduction ends.
+
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
+
+Date of notification in *Gazette*: 14 March 2022.
+
+These regulations are administered by the Ministry of Transport.
