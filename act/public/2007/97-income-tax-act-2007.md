@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2022-02-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2022-03-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 February 2022
+**Version as at:** 16 March 2022
 
 **Assent:** 1 November 2007
 
@@ -64572,7 +64572,7 @@ associated person, trading stock
 
 - (a) to a donee organisation or a public authority; and
 - (b) in—
-  - (i) the period that begins on 17 March 2020 and ends on 16 March 2022; or
+  - (i) the period that begins on 17 March 2020 and ends on 31 March 2023; or
   - (ii) a period specified by an Order in Council made under [section 225ABA](../1994/166-tax-administration-act-1994.md#LMS477199) of the Tax Administration Act 1994.
 
 donee organisation, public authority, trading stock
@@ -64580,6 +64580,7 @@ donee organisation, public authority, trading stock
 <details><summary>Amendment history</summary>
 
 - Section GZ 4: inserted (with effect on 17 March 2020), on 30 March 2021, by [section 84](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468307) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GZ 4(b)(i): amended, on 16 March 2022, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/55-tax-administration-extension-of-period-of-relief-for-certain-disposals-of.md) of the Tax Administration (Extension of Period of Relief for Certain Disposals of Trading Stock) Order 2022 (SL 2022/55).
 
 </details>
 
@@ -64595,7 +64596,7 @@ donee organisation, public authority, trading stock
   - (i) is not associated with person A; and
   - (ii) is not a donee organisation or a public authority; and
 - (b) in—
-  - (i) the period that begins on 17 March 2020 and ends on 16 March 2022; or
+  - (i) the period that begins on 17 March 2020 and ends on 31 March 2023; or
   - (ii) a period specified by an Order in Council made under [section 225ABA](../1994/166-tax-administration-act-1994.md#LMS477199) of the Tax Administration Act 1994.
 
 **Exclusion from section GC 1**
@@ -64635,6 +64636,7 @@ amount, associated, donee organisation, income year, pay, public authority, trad
 <details><summary>Amendment history</summary>
 
 - Section GZ 5: inserted (with effect on 17 March 2020), on 30 March 2021, by [section 84](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468307) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section GZ 5(1)(b)(i): amended, on 16 March 2022, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/55-tax-administration-extension-of-period-of-relief-for-certain-disposals-of.md) of the Tax Administration (Extension of Period of Relief for Certain Disposals of Trading Stock) Order 2022 (SL 2022/55).
 
 </details>
 
@@ -137618,6 +137620,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Tax Administration (Extension of Period of Relief for Certain Disposals of Trading Stock) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/55-tax-administration-extension-of-period-of-relief-for-certain-disposals-of.md) (SL 2022/55)
 
 Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): [sections 26](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536405), [27](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536406)
 
