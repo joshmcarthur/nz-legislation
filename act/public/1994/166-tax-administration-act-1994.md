@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2022-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2022-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 March 2022
+**Version as at:** 17 March 2022
 
 **Assent:** 20 December 1994
 
@@ -27572,7 +27572,7 @@ This schedule contains the following parts:
   - (ii) it is reasonable and practicable to disclose the information; and
   - (iii) it is not undesirable to disclose the information; and
   - (iv) the information is reasonably necessary for the purpose referred to in subclause (1); and
-- (b) no more than 24 months have passed since the date on which this clause comes into force.
+- (b) no more than 24 months and 15 days have passed since the date on which this clause comes into force.
 
 (3) The time limit imposed by subclause (2)(b) may be extended by Order in Council made—
 
@@ -27611,6 +27611,7 @@ This schedule contains the following parts:
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 23B: inserted (with effect on 17 March 2020), on 25 March 2020, by [section 34](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327228) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Schedule 7 clause 23B(2)(b): amended, on 17 March 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/71-tax-administration-extension-of-power-to-disclose-information-relating-to-covid.md) of the Tax Administration (Extension of Power to Disclose Information Relating to COVID-19 Response) Order 2022 (SL 2022/71).
 - Schedule 7 clause 23B(5): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 7 clause 23B(6)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 7 clause 23B(6)(e): inserted (with effect on 1 July 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
@@ -29481,6 +29482,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Tax Administration (Extension of Power to Disclose Information Relating to COVID-19 Response) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/71-tax-administration-extension-of-power-to-disclose-information-relating-to-covid.md) (SL 2022/71)
 
 Russia Sanctions Act 2022 (2022 No 6): [section 35](../2022/6-russia-sanctions-act-2022.md#LMS655367)
 
