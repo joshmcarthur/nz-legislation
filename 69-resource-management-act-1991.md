@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2021-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2022-03-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2021
+**Version as at:** 19 March 2022
 
 **Assent:** 22 July 1991
 
@@ -32166,6 +32166,8 @@ Ngāti Rangi Claims Settlement Act 2019
 
 Ngāti Rangiteaorere Claims Settlement Act 2014
 
+Ngāti Rangitihi Claims Settlement Act 2022
+
 Ngāti Rangiwewehi Claims Settlement Act 2014
 
 Ngati Ruanui Claims Settlement Act 2003
@@ -32252,6 +32254,7 @@ Waitaha Claims Settlement Act 2013
 - Schedule 11 Ngāti Pūkenga Claims Settlement Act 2017: inserted, on 15 August 2017, by [section 41(2)](../2017/39-ngati-pukenga-claims-settlement-act-2017.md#DLM6745774) of the Ngāti Pūkenga Claims Settlement Act 2017 (2017 No 39).
 - Schedule 11 Ngāti Rangi Claims Settlement Act 2019: inserted, on 1 August 2019, by [section 39(2)](../2019/40-ngati-rangi-claims-settlement-act-2019.md#LMS48177) of the Ngāti Rangi Claims Settlement Act 2019 (2019 No 40).
 - Schedule 11 Ngāti Rangiteaorere Claims Settlement Act 2014: inserted, on 17 April 2014, by [section 44](../2014/13-ngati-rangiteaorere-claims-settlement-act-2014.md#DLM5324314) of the Ngāti Rangiteaorere Claims Settlement Act 2014 (2014 No 13).
+- Schedule 11 Ngāti Rangitihi Claims Settlement Act 2022: inserted, on 19 March 2022, by [section 40(2)](../2022/7-ngati-rangitihi-claims-settlement-act-2022.md#LMS466321) of the Ngāti Rangitihi Claims Settlement Act 2022 (2022 No 7).
 - Schedule 11 Ngāti Rangiwewehi Claims Settlement Act 2014: inserted, on 17 April 2014, by [section 46](../2014/14-ngati-rangiwewehi-claims-settlement-act-2014.md#DLM5992605) of the Ngāti Rangiwewehi Claims Settlement Act 2014 (2014 No 14).
 - Schedule 11 Ngati Ruanui Claims Settlement Act 2003: inserted, on 6 May 2003, by [section 107](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM193390) of the Ngati Ruanui Claims Settlement Act 2003 (2003 No 20).
 - Schedule 11 Ngati Tama Claims Settlement Act 2003: inserted, on 26 November 2003, by [section 71](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM234287) of the Ngati Tama Claims Settlement Act 2003 (2003 No 126).
@@ -33516,6 +33519,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Ngāti Rangitihi Claims Settlement Act 2022 (2022 No 7): [section 40](../2022/7-ngati-rangitihi-claims-settlement-act-2022.md#LMS466321)
 
 [Resource Management (Enabling Housing Supply and Other Matters) Amendment Act 2021](../2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md#LMS566031) (2021 No 59)
 
