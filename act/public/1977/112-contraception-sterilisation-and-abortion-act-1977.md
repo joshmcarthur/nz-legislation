@@ -9,9 +9,9 @@ assent: "1977-12-16"
 
 # Contraception, Sterilisation, and Abortion Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/112/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/112/en/2022-03-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 19 March 2022
 
 **Assent:** 16 December 1977
 
@@ -86,13 +86,20 @@ In this Act, unless the context otherwise requires,—
 
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
+**premises**, in relation to the provision of abortion services, means—
+
+- (a) the building in which the abortion services are provided; and
+- (b) the land on which that building is sited
+
 **qualified health practitioner**, in relation to the provision of abortion services, means a health practitioner who is acting in accordance with the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311)
 
-**safe area** means any premises at which abortion services are provided, and any area around those premises, prescribed in regulations made under [section 17(1)](#DLM18182) as a safe area.
+**safe area** means any premises at which abortion services are provided, and any area around those premises, prescribed in regulations made under [section 13C(1)](#LMS664644) as a safe area.
 
 <details><summary>Amendment history</summary>
 
 - Section 2: replaced, on 24 March 2020, by [section 5](../2020/6-abortion-legislation-act-2020.md#LMS237580) of the Abortion Legislation Act 2020 (2020 No 6).
+- Section 2 **premises**: inserted, on 19 March 2022, by [section 4(2)](../2022/8-contraception-sterilisation-and-abortion-safe-areas-amendment-act-2022.md#LMS378603) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Act 2022 (2022 No 8).
+- Section 2 **safe area**: amended, on 19 March 2022, by [section 4(1)](../2022/8-contraception-sterilisation-and-abortion-safe-areas-amendment-act-2022.md#LMS378603) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Act 2022 (2022 No 8).
 
 </details>
 
@@ -342,6 +349,88 @@ A qualified health practitioner may not, as a condition of providing abortion se
 <details><summary>Amendment history</summary>
 
 - Section 13: replaced, on 24 March 2020, by [section 8](../2020/6-abortion-legislation-act-2020.md#LMS237600) of the Abortion Legislation Act 2020 (2020 No 6).
+
+</details>
+
+<a id="LMS664638"></a>
+
+#### 13A Certain behaviour prohibited in safe areas
+
+(1) A person must not—
+
+- (a) obstruct a person in a safe area who is approaching, entering, or leaving any building in which abortion services are provided; or
+- (b) make a visual recording of another person in a safe area in a manner that is likely to cause emotional distress to a person accessing, providing, or assisting with providing, abortion services; or
+- (c) do any of the following in a safe area in a manner that could be easily seen or heard by another person (**A**) who may be accessing, providing, or assisting with providing, abortion services:
+  - (i) advise or persuade A to refrain from accessing or providing abortion services (unless the advice or persuasion is by a person who is, with the consent of A, accompanying A):
+  - (ii) inform A about matters related to the provision of abortion services, other than during the course of providing those services, or assisting with provision of those services (unless the information is provided by a person who is, with the consent of A, accompanying A):
+  - (iii) engage in protest about matters relating to the provision of abortion services.
+
+(2) A person who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $1,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 13A: inserted, on 19 March 2022, by [section 5](../2022/8-contraception-sterilisation-and-abortion-safe-areas-amendment-act-2022.md#LMS378604) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Act 2022 (2022 No 8).
+
+</details>
+
+<a id="LMS664641"></a>
+
+#### 13B Power of constable to arrest without warrant
+
+If a constable reasonably believes that a person is engaging in prohibited behaviour in a safe area, the constable may—
+
+- (a) require the person to stop engaging in the prohibited behaviour; and
+- (b) if the person fails to stop engaging in the prohibited behaviour, arrest the person and take the person into custody without a warrant.
+
+<details><summary>Amendment history</summary>
+
+- Section 13B: inserted, on 19 March 2022, by [section 5](../2022/8-contraception-sterilisation-and-abortion-safe-areas-amendment-act-2022.md#LMS378604) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Act 2022 (2022 No 8).
+
+</details>
+
+<a id="LMS664644"></a>
+
+#### 13C Regulations: safe areas
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Health after consultation with the Minister of Justice, make regulations for the purposes of [section 13A](#LMS664638) prescribing as a safe area—
+
+- (a) any specified premises at which abortion services are provided; and
+- (b) an area around those premises that is an area having a boundary of not more than 150 metres from the perimeter of the premises.
+
+(2) The Minister of Health may recommend the making of regulations under subsection (1) if the Minister is satisfied that prescribing a safe area—
+
+- (a) is desirable to address any risk to the safety and well-being of persons doing any of the following, and to respect the privacy and dignity of those persons:
+  - (i) accessing abortion services:
+  - (ii) providing, or assisting with providing, abortion services:
+  - (iii) seeking advice or information about abortion services:
+  - (iv) providing, or assisting with providing, advice or information about abortion services; and
+- (b) can be demonstrably justified in a free and democratic society as a reasonable limitation on people’s rights and freedoms.
+
+(3) Not later than 5 years after making any regulations under subsection (1) prescribing a particular safe area, and then at subsequent intervals of not more than 5 years, the Director-General, in consultation with the Secretary for Justice, must—
+
+- (a) review the regulations (if they are still in force) to determine whether that prescribed safe area is still—
+  - (i) desirable for the purposes specified in subsection (2)(a); and
+  - (ii) demonstrably justified as specified in subsection (2)(b); and
+- (b) report to the Minister of Health and the Minister of Justice on whether the regulations should be—
+  - (i) continued without amendment; or
+  - (ii) continued with amendment; or
+  - (iii) revoked.
+
+(4) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 13C: inserted, on 19 March 2022, by [section 5](../2022/8-contraception-sterilisation-and-abortion-safe-areas-amendment-act-2022.md#LMS378604) of the Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Act 2022 (2022 No 8).
 
 </details>
 
@@ -1058,6 +1147,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Contraception, Sterilisation, and Abortion (Safe Areas) Amendment Act 2022](../2022/8-contraception-sterilisation-and-abortion-safe-areas-amendment-act-2022.md#LMS378592) (2022 No 8)
 
 Secondary Legislation 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
