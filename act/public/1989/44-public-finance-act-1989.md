@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2022-03-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 19 March 2022
 
 **Assent:** 26 July 1989
 
@@ -6560,10 +6560,10 @@ This Part is repealed 4 years after the commencement date.
 | Pacific Co-operation Foundation |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | Pacific Island Business Development Trust |  |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | Reserves Boards as defined in [section 2](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977 |  |  |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |
-| Te Ariki trust |  |  |  |  |  |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 19 March 2022, by [section 119(2)](../2022/7-ngati-rangitihi-claims-settlement-act-2022.md#LMS466484) of the Ngāti Rangitihi Claims Settlement Act 2022 (2022 No 7).
 - Schedule 4: amended, on 24 October 2019, by [section 117(1)](../2019/56-statutes-amendment-act-2019.md#LMS59064) of the Statutes Amendment Act 2019 (2019 No 56).
 - Schedule 4: amended, on 24 October 2019, by [section 117(2)](../2019/56-statutes-amendment-act-2019.md#LMS59064) of the Statutes Amendment Act 2019 (2019 No 56).
 - Schedule 4: amended, on 24 October 2019, by [section 117(3)](../2019/56-statutes-amendment-act-2019.md#LMS59064) of the Statutes Amendment Act 2019 (2019 No 56).
@@ -6586,7 +6586,6 @@ This Part is repealed 4 years after the commencement date.
 - Schedule 4: amended, on 14 January 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2009/400-public-finance-crown-fibre-holdings-limited-order-2009.md#DLM2615817) of the Public Finance (Crown Fibre Holdings Limited) Order 2009 (SR 2009/400).
 - Schedule 4: amended, on 24 December 2009, by [clause 3](../../../secondary-legislation/pco-drafted/2009/355-public-finance-new-zealand-fast-forward-limited-order-2009.md#DLM2539550) of the Public Finance (New Zealand Fast Forward Limited) Order 2009 (SR 2009/355).
 - Schedule 4: amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Schedule 4: amended, on 4 June 2009, by [section 93(3)](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375859) of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98).
 - Schedule 4: amended, on 1 July 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/167-public-finance-national-pacific-radio-trust-order-2008.md#DLM1374406) of the Public Finance (National Pacific Radio Trust) Order 2008 (SR 2008/167).
 - Schedule 4: amended, on 1 November 2007, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/25-sentencing-council-act-2007.md) of the Sentencing Council Act 2007 (2007 No 25).
 - Schedule 4: amended, on 11 May 2006, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/96-public-finance-research-and-education-advanced-network-new-zealand-limited.md) of the Public Finance (Research and Education Advanced Network New Zealand Limited) Order 2006 (SR 2006/96).
@@ -6813,6 +6812,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Ngāti Rangitihi Claims Settlement Act 2022 (2022 No 7): [section 119(2)](../2022/7-ngati-rangitihi-claims-settlement-act-2022.md#LMS466484)
+
 [Public Finance (Crown Regional Holdings Limited) Order 2021](../../../secondary-legislation/pco-drafted/2021/177-public-finance-crown-regional-holdings-limited-order-2021.md#LMS511923) (LI 2021/177)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
@@ -6908,8 +6909,6 @@ Crown Retail Deposit Guarantee Scheme Act 2009 (2009 No 30): [section 10](../200
 Local Government (Tamaki Makaurau Reorganisation) Act 2009 (2009 No 13): [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
-
-Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98): [section 93(3)](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375859)
 
 [Public Finance (National Pacific Radio Trust) Order 2008](../../../secondary-legislation/pco-drafted/2008/167-public-finance-national-pacific-radio-trust-order-2008.md#DLM1374400) (SR 2008/167)
 
