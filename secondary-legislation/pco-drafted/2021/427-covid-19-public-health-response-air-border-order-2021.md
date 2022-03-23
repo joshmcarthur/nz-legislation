@@ -10,9 +10,9 @@ gazetted: "2021-12-21"
 
 # COVID-19 Public Health Response (Air Border) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/427/en/2022-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/427/en/2022-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 March 2022
+**Version as at:** 23 March 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -405,13 +405,23 @@ A person must not arrive in New Zealand.
   - (ii) S4.10 (Refugee Family Support Category):
   - (iii) S4.20 (Refugee Quota Family Reunification Category):
   - (iv) S4.25 (Community Organisation Refugee Sponsorship Category):
-- (c) a person who is a citizen of Afghanistan and who arrives in New Zealand on or before 12 December 2022.
+- (c) a person who is a citizen of Afghanistan and who arrives in New Zealand on or before 12 December 2022:
+- (d) a person who is an arrival from Ukraine.
 
 (3) A breach of subclause (1) is a high risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act, unless an active COVID-19 border requirements schedule applies [clause 10](#LMS613931) to the person on their entry into New Zealand (which means they must enter managed isolation or quarantine under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the Isolation and Quarantine Order).
+
+(4) In this clause and in [Schedule 3](#LMS577941),—
+
+- (a) a person is an **arrival from Ukraine** if—
+  - (i) they travel to New Zealand for the first time as a holder of a visa granted to them under the 2022 Special Ukraine Visa Policy; or
+  - (ii) they are, or have been, ordinarily resident in Ukraine at any point on, or after, 1 January 2022; but
+- (b) a person is not an **arrival from Ukraine** if they travel to New Zealand as the holder of a work visa or visitor visa granted to them for the purpose of becoming a member of the crew of a fishing vessel in New Zealand waters.
 
 <details><summary>Amendment history</summary>
 
 - Clause 13: replaced, at 11.58 pm on 27 February 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 13(2)(d): inserted, at 11.59 pm on 23 March 2022, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/76-covid-19-public-health-response-air-border-amendment-order-no-3-2022.md) of the COVID-19 Public Health Response (Air Border) Amendment Order (No 3) 2022 (SL 2022/76).
+- Clause 13(4): inserted, at 11.59 pm on 23 March 2022, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/76-covid-19-public-health-response-air-border-amendment-order-no-3-2022.md) of the COVID-19 Public Health Response (Air Border) Amendment Order (No 3) 2022 (SL 2022/76).
 
 </details>
 
@@ -1412,9 +1422,11 @@ The persons identified in the first column, and described in the second column, 
 | Persons with permission to arrive for humanitarian reasons | Any person who has, or is given, permission to arrive in New Zealand for humanitarian reasons | [cl 14](#LMS577821) (must have pre-departure test for COVID-19 or be excused by certificate (unless under 2 years of age))<br>[cl 15](#LMS617417) (must have negative result from pre-departure test for COVID-19 (or certificate)) |
 | Refugees and related persons | Any person who travels to New Zealand for the first time as the holder of a residence class visa granted to them under any of the following immigration instructions:<br>- (a) S3.22 (Requirements for grant of a permanent resident visa (mandated refugee)):<br>- (b) S4.10 (Refugee Family Support category):<br>- (c) S4.20 (Refugee Quota Family Reunification category):<br>- (d) S4.25 (Community Organisation Refugee Sponsorship category) | [cl 14](#LMS577821) (must have pre-departure test for COVID-19 or be excused by certificate (unless under 2 years of age))<br>[cl 15](#LMS617417) (must have negative result from pre-departure test for COVID-19 (or certificate)) |
 | Citizens of Afghanistan | A person who is a citizen of Afghanistan and who arrives in New Zealand on or before 12 December 2022 | [cl 14](#LMS577821) (must have pre-departure test for COVID-19 or be excused by certificate (unless under 2 years of age))<br>[cl 15](#LMS617417) (must have negative result from pre-departure test for COVID-19 (or certificate)) |
+| Arrivals from Ukraine | Any person who travels to New Zealand and is an arrival from Ukraine as defined in [clause 13(4)](#LMS580974) | [cl 14](#LMS577821) (must have pre-departure test for COVID-19 or be excused by certificate (unless under 2 years of age))<br>[cl 15](#LMS617417) (must have negative result from pre-departure test for COVID-19 (or certificate)) |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, at 11.59 pm on 23 March 2022, by [clause 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/76-covid-19-public-health-response-air-border-amendment-order-no-3-2022.md) of the COVID-19 Public Health Response (Air Border) Amendment Order (No 3) 2022 (SL 2022/76).
 - Schedule 3: amended, at 11.58 pm on 27 February 2022, by [clause 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
 - Schedule 3: amended, at 11.58 pm on 27 February 2022, by [clause 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
 - Schedule 3: amended, at 11.58 pm on 27 February 2022, by [clause 32(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
@@ -2886,6 +2898,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Air Border) Amendment Order (No 3) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/76-covid-19-public-health-response-air-border-amendment-order-no-3-2022.md) (SL 2022/76)
 
 COVID-19 Public Health Response (Air Border) Amendment Order (No 2) 2022 (SL 2022/75): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/75-covid-19-public-health-response-air-border-amendment-order-no-2-2022.md)
 
