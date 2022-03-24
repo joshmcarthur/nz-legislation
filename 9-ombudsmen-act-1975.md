@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2022-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2021
+**Version as at:** 24 March 2022
 
 **Assent:** 26 June 1975
 
@@ -62,7 +62,7 @@ An Act to consolidate and amend the Parliamentary Commissioner (Ombudsman) Act 1
 
 **Ombudsman**, in relation to any function, power, or duty under this Act, means the Ombudsman for the time being investigating the complaint in respect of which the function, power, or duty is being exercised
 
-**public service agencies** means the departments, departmental agencies, interdepartmental executive boards, and interdepartmental ventures named in [Parts 1 to 1C](#LMS323922) of Schedule 1, and **public service agency** means any one of those agencies, but for the purposes of this Act—
+**public service agencies** means the departments, departmental agencies, interdepartmental executive boards, and interdepartmental ventures named in [Parts 1 to 1C](#DLM431205) of Schedule 1, and **public service agency** means any one of those agencies, but for the purposes of this Act—
 
 - (a) a departmental agency listed in the first column of the table in [Part 1A](#LMS399489) of Schedule 1 is part of its host department listed in the second column of that table:
 - (b) an interdepartmental executive board listed in the first column of the table in [Part 1B](#LMS399493) of Schedule 1 is to be treated as part of its servicing department listed in the second column of that table
@@ -1281,11 +1281,13 @@ Treasury
 | **Interdepartmental executive board** | **Servicing department** |
 | --- | --- |
 | Border Executive Board | New Zealand Customs Service |
+| Executive Board for the Elimination of Family Violence and Sexual Violence | Ministry of Justice |
 | Strategic Planning Reform Board | Ministry for the Environment |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 1B Border Executive Board: inserted, on 11 January 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2020/306-ombudsmen-border-executive-board-order-2020.md#LMS436126) of the Ombudsmen (Border Executive Board) Order 2020 (LI 2020/306).
+- Schedule 1 Part 1B Executive Board for the Elimination of Family Violence and Sexual Violence: inserted, on 24 March 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/43-ombudsmen-executive-board-for-the-elimination-of-family-violence-and-sexual.md#LMS641483) of the Ombudsmen (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/43).
 - Schedule 1 Part 1B Strategic Planning Reform Board: inserted, on 29 April 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/55-ombudsmen-strategic-planning-reform-board-order-2021.md#LMS464609) of the Ombudsmen (Strategic Planning Reform Board) Order 2021 (LI 2021/55).
 
 </details>
@@ -2221,6 +2223,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Ombudsmen (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022](../../../secondary-legislation/pco-drafted/2022/43-ombudsmen-executive-board-for-the-elimination-of-family-violence-and-sexual.md#LMS641476) (SL 2022/43)
 
 Water Services Act 2021 (2021 No 36): [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952)
 
