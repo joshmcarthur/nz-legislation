@@ -10,15 +10,15 @@ gazetted: "2019-01-24"
 
 # Judicial Officers Superannuation Determination 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/5/en/2020-06-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/5-judicial-superannuation-determination-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/5/en/2022-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 June 2020
+**Version as at:** 24 March 2022
 
 **Former title:** Judicial Superannuation Determination 2019
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 <details><summary>Amendment history</summary>
 
@@ -118,7 +118,7 @@ This determination applies to the following judicial officers:
 (1) The maximum subsidy (inclusive of any income tax payable on it) on contributions paid, in any year, to a retirement scheme by a judicial officer is,—
 
 - (a) in the case of a chief coroner, deputy chief coroner, or coroner (other than a chief coroner or deputy chief coroner who is a Judge), 37.5% of the gross salary and National Duty Coroner allowance actually paid to the chief coroner, deputy chief coroner, or coroner in that year; and
-- (ab) in the case of the Chief Judge or any other Judge of the Court Martial (other than a Judge of the Court Martial who is a District Court Judge), 37.5% of the gross salary actually paid to the Judge in that year; and
+- (ab) in the case of an appointed Judge of the Court Martial Appeal Court or the Chief Judge or any other Judge of the Court Martial (other than a Judge of the Court Martial who is a District Court Judge), 37.5% of the gross salary and allowances actually paid to the judicial officer in that year; and
 - (b) in the case of any other judicial officer to whom this determination applies, 37.5% of the judicial officer’s salary.
 
 (2) However,—
@@ -127,20 +127,18 @@ This determination applies to the following judicial officers:
 - (b) the following persons are not entitled to a superannuation subsidy under this determination:
   - (i) a former coroner appointed under [section 103(5)](../../../act/public/2006/38-coroners-act-2006.md#DLM377850) of the Coroners Act 2006; and
   - (ii) a relief coroner appointed under [section 104](../../../act/public/2006/38-coroners-act-2006.md#DLM377853) of the Coroners Act 2006; and
-  - (iii) an appointed Judge of the Court Martial Appeal Court (other than a Judge who is also a District Court Judge); and
-  - (iv) the Chief Judge or any other Judge of the Court Martial if the Judge—
-    - (i) acts on a part-time basis; or
-    - (ii) is a current contributor to the new GSF scheme.
+  - (iii) an appointed Judge of the Court Martial Appeal Court appointed in an acting, fixed-term, or temporary capacity; and
+  - (iv) the Chief Judge or any other Judge of the Court Martial appointed in an acting, fixed-term, or temporary capacity.
 
-(3) In this clause, the Chief Judge or any other Judge of the Court Martial is presumed to act on a part-time basis unless the Judge performs the functions of the Judge’s office for 226 or more full working days in a calendar year.
+(3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Clause 5: replaced (with effect on 1 January 2020), on 5 March 2020, by [clause 7](../2020/30-judicial-officers-superannuation-amendment-determination-2020.md#LMS320375) of the Judicial Officers Superannuation Amendment Determination 2020 (LI 2020/30).
-- Clause 5(1)(ab): inserted (with effect on 1 January 2020), on 11 June 2020, by [clause 6(1)](../2020/116-judicial-officers-superannuation-amendment-determination-no-2-2020.md#LMS353382) of the Judicial Officers Superannuation Amendment Determination (No 2) 2020 (LI 2020/116).
-- Clause 5(2)(b)(iii): inserted (with effect on 1 January 2020), on 11 June 2020, by [clause 6(2)](../2020/116-judicial-officers-superannuation-amendment-determination-no-2-2020.md#LMS353382) of the Judicial Officers Superannuation Amendment Determination (No 2) 2020 (LI 2020/116).
-- Clause 5(2)(b)(iv): inserted (with effect on 1 January 2020), on 11 June 2020, by [clause 6(2)](../2020/116-judicial-officers-superannuation-amendment-determination-no-2-2020.md#LMS353382) of the Judicial Officers Superannuation Amendment Determination (No 2) 2020 (LI 2020/116).
-- Clause 5(3): inserted (with effect on 1 January 2020), on 11 June 2020, by [clause 6(3)](../2020/116-judicial-officers-superannuation-amendment-determination-no-2-2020.md#LMS353382) of the Judicial Officers Superannuation Amendment Determination (No 2) 2020 (LI 2020/116).
+- Clause 5(1)(ab): replaced (with effect on 1 October 2021), on 24 March 2022, by [clause 4(1)](../2022/78-judicial-officers-superannuation-amendment-determination-2022.md#LMS658476) of the Judicial Officers Superannuation Amendment Determination 2022 (SL 2022/78).
+- Clause 5(2)(b)(iii): replaced (with effect on 1 October 2021), on 24 March 2022, by [clause 4(2)](../2022/78-judicial-officers-superannuation-amendment-determination-2022.md#LMS658476) of the Judicial Officers Superannuation Amendment Determination 2022 (SL 2022/78).
+- Clause 5(2)(b)(iv): replaced (with effect on 1 October 2021), on 24 March 2022, by [clause 4(2)](../2022/78-judicial-officers-superannuation-amendment-determination-2022.md#LMS658476) of the Judicial Officers Superannuation Amendment Determination 2022 (SL 2022/78).
+- Clause 5(3): revoked (with effect on 1 October 2021), on 24 March 2022, by [clause 4(3)](../2022/78-judicial-officers-superannuation-amendment-determination-2022.md#LMS658476) of the Judicial Officers Superannuation Amendment Determination 2022 (SL 2022/78).
 
 </details>
 
@@ -219,6 +217,7 @@ Len Cook,<br>Member.
 
 **Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Judicial Officers Superannuation Amendment Determination 2022**
 - **Judicial Officers Superannuation Amendment Determination (No 2) 2020**
 - **Judicial Officers Superannuation Amendment Determination 2020**
 
@@ -240,28 +239,33 @@ The Authority sought and received advice from an independent firm of actuaries w
 
 **Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Judicial Officers Superannuation Amendment Determination 2022**
 - **Judicial Officers Superannuation Amendment Determination (No 2) 2020**
 - **Judicial Officers Superannuation Amendment Determination 2020**
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 24 January 2019.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Judicial Officers Superannuation Determination 2019 that incorporates all the amendments to that determination as at the date of the last amendment to it.
+This is a consolidation of the Judicial Officers Superannuation Determination 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Judicial Officers Superannuation Amendment Determination 2022](../2022/78-judicial-officers-superannuation-amendment-determination-2022.md#LMS658470) (SL 2022/78)
 
 [Judicial Officers Superannuation Amendment Determination (No 2) 2020](../2020/116-judicial-officers-superannuation-amendment-determination-no-2-2020.md#LMS353369) (LI 2020/116)
 
