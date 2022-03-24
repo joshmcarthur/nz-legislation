@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2022-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 24 March 2022
 
 **Assent:** 6 August 2020
 
@@ -2797,29 +2797,39 @@ The Treasury
 
 ### Part 3 Interdepartmental executive boards and servicing departments
 
-|  |  |  |
-| --- | --- | --- |
-| **Interdepartmental executive board** | **Departments in board’s remit (see [section 26(2)(b)](#LMS356887))** | **Servicing department** |
-| Border Executive Board | Ministry of Business, Innovation, and Employment | New Zealand Customs Service |
-|  | Ministry of Foreign Affairs and Trade |  |
-|  | Ministry of Health |  |
-|  | Ministry for Primary Industries |  |
-|  | Ministry of Transport |  |
-|  | New Zealand Customs Service |  |
-| Strategic Planning Reform Board | Department of Conservation | Ministry for the Environment |
-|  | Department of Internal Affairs |  |
-|  | Ministry for Culture and Heritage |  |
-|  | Ministry for Primary Industries |  |
-|  | Ministry for the Environment |  |
-|  | Ministry of Business, Innovation, and Employment |  |
-|  | Ministry of Housing and Urban Development |  |
-|  | Ministry of Māori Development—Te Puni Kōkiri |  |
-|  | Ministry of Transport |  |
-|  | Office for Māori Crown Relations—Te Arawhiti |  |
-|  | The Treasury |  |
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Interdepartmental executive board** |  | **Departments in board’s remit (see [section 26(2)(b)](#LMS356887))** | **Servicing department** |
+| Border Executive Board |  | Ministry of Business, Innovation, and Employment | New Zealand Customs Service |
+|  |  | Ministry of Foreign Affairs and Trade |  |
+|  |  | Ministry of Health |  |
+|  |  | Ministry for Primary Industries |  |
+|  |  | Ministry of Transport |  |
+|  |  | New Zealand Customs Service |  |
+| Executive Board for the Elimination of Family Violence and Sexual Violence |  | Department of Corrections | Ministry of Justice |
+|  | Ministry of Education |  |  |
+|  | Ministry of Health |  |  |
+|  |  | Ministry of Justice |  |
+|  |  | Ministry of Māori Development—Te Puni Kōkiri |  |
+|  |  | Ministry of Social Development |  |
+|  |  | New Zealand Police |  |
+|  |  | Oranga Tamariki—Ministry for Children |  |
+|  |  | Public Service Commission |  |
+| Strategic Planning Reform Board |  | Department of Conservation | Ministry for the Environment |
+|  | Department of Internal Affairs |  |  |
+|  |  | Ministry for Culture and Heritage |  |
+|  |  | Ministry for Primary Industries |  |
+|  |  | Ministry for the Environment |  |
+|  |  | Ministry of Business, Innovation, and Employment |  |
+|  |  | Ministry of Housing and Urban Development |  |
+|  |  | Ministry of Māori Development—Te Puni Kōkiri |  |
+|  |  | Ministry of Transport |  |
+|  |  | Office for Māori Crown Relations—Te Arawhiti |  |
+|  |  | The Treasury |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 3: amended, on 24 March 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/25-public-service-executive-board-for-the-elimination-of-family-violence-and.md#LMS635892) of the Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022 (SL 2022/25).
 - Schedule 2 Part 3: amended, on 29 April 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/54-public-service-strategic-planning-reform-board-order-2021.md#LMS465242) of the Public Service (Strategic Planning Reform Board) Order 2021 (LI 2021/54).
 - Schedule 2 Part 3: amended, on 11 January 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2020/307-public-service-border-executive-board-order-2020.md#LMS436111) of the Public Service (Border Executive Board) Order 2020 (LI 2020/307).
 
@@ -4090,6 +4100,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022](../../../secondary-legislation/pco-drafted/2022/25-public-service-executive-board-for-the-elimination-of-family-violence-and.md#LMS635886) (SL 2022/25)
 
 [Public Service (Health New Zealand and Māori Health Authority) Order 2021](../../../secondary-legislation/pco-drafted/2021/186-public-service-health-new-zealand-and-maori-health-authority-order-2021.md#LMS514757) (LI 2021/186)
 
