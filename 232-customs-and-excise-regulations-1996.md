@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2022-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2022
+**Version as at:** 25 March 2022
 
 Michael Hardie Boys, Governor General
 
@@ -4731,22 +4731,6 @@ where—
 
 #### 71E Refunds and remissions of interest and penalty due to COVID-19
 
-(1) For the purposes of [section 171](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245174) of the Act, this regulation prescribes circumstances in which the chief executive must remit or refund any interest or penalty that is payable by a duty payer under [subpart 8](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245103) of Part 3 of the Act.
-
-(2) The chief executive must remit or refund the interest or penalty if—
-
-- (a) the payment date for the duty in respect of which the interest or penalty is (or was) payable is on or after 25 March 2020; and
-- (b) in the case of interest, the interest accrued on or after 25 March 2020; and
-- (c) the duty payer’s ability to pay the duty before the close of the payment date is (or was) significantly adversely affected by the effects of COVID-19; and
-- (d) the duty payer notifies Customs, before, on, or as soon as is reasonably practicable after the payment date, that they are or were unable to pay the duty before the close of the payment date for the reason specified in paragraph (c); and
-- (e) the duty payer has—
-  - (i) paid the duty (after the payment date); or
-  - (ii) entered into an agreement under which Customs has agreed to accept payment of the duty by a specified date or by instalment over a specified period.
-
-(3) In this regulation, **payment date** has the meaning given in [section 160(2), (4), or (6)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245124) of the Act (as applicable).
-
-(4) This regulation is revoked on 25 March 2022.
-
 2022-03-25
 
 [Customs and Excise Regulations 1996](#DLM220030)
@@ -4755,9 +4739,11 @@ Regulation 71E revoked on 25 March 2022.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 71E: inserted, on 29 May 2020, by [regulation 4](../2020/99-customs-and-excise-refunds-and-remissions-amendment-regulations-2020.md#LMS345441) of the Customs and Excise (Refunds and Remissions) Amendment Regulations 2020 (LI 2020/99).
+- Regulation 71E: revoked, on 25 March 2022, by regulation 71E(4).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM221271"></a>
 
@@ -6744,8 +6730,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
 
-[Customs and Excise (Refunds and Remissions) Amendment Regulations 2020](../2020/99-customs-and-excise-refunds-and-remissions-amendment-regulations-2020.md#LMS345432) (LI 2020/99)
-
 [Customs and Excise Amendment Regulations (No 3) 2019](../2019/311-customs-and-excise-amendment-regulations-no-3-2019.md#LMS281017) (LI 2019/311)
 
 [Customs and Excise Amendment Regulations (No 2) 2019](../2019/250-customs-and-excise-amendment-regulations-no-2-2019.md#LMS264659) (LI 2019/250)
@@ -6847,5 +6831,7 @@ Customs and Excise Amendment Act 2000 (2000 No 13): [section 4(1)](https://githu
 [Customs and Excise Amendment Regulations (No 2) 1999](../1999/309-customs-and-excise-amendment-regulations-no-2-1999.md#DLM293939) (SR 1999/309)
 
 [Customs and Excise Amendment Regulations 1998](../1998/103-customs-and-excise-amendment-regulations-1998.md#DLM248191) (SR 1998/103)
+
+Customs and Excise Regulations 1996 (SR 1996/232): [regulation 71E(4)](#LMS351804)
 
 Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
