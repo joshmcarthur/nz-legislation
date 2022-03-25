@@ -10,9 +10,9 @@ gazetted: "2021-12-21"
 
 # COVID-19 Public Health Response (Air Border) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/427/en/2022-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/427/en/2022-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 March 2022
+**Version as at:** 25 March 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -161,6 +161,10 @@ In this order, unless the context otherwise requires,—
 
 **New Zealand citizen** has the meaning given by [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009
 
+**NZTD system** has the meaning given in [clause 60](#LMS667098)
+
+**NZTD traveller pass** has the meaning given in [clause 12(2B)](#LMS613957)
+
 **overseas-based aircrew member** means a person who—
 
 - (a) is not ordinarily resident in New Zealand; and
@@ -221,6 +225,8 @@ In this order, unless the context otherwise requires,—
 - Clause 4 **medical practitioner**: inserted, at 11.58 pm on 27 February 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
 - Clause 4 **medium risk infringement offence**: inserted, at 11.58 pm on 27 February 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
 - Clause 4 **New Zealand-based aircrew member** paragraph (b): replaced, at 11.58 pm on 27 February 2022, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
+- Clause 4 **NZTD system**: inserted, at 11.00 am on 25 March 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/76-covid-19-public-health-response-air-border-amendment-order-no-3-2022.md) of the COVID-19 Public Health Response (Air Border) Amendment Order (No 3) 2022 (SL 2022/76).
+- Clause 4 **NZTD traveller pass**: inserted, at 11.00 am on 25 March 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/76-covid-19-public-health-response-air-border-amendment-order-no-3-2022.md) of the COVID-19 Public Health Response (Air Border) Amendment Order (No 3) 2022 (SL 2022/76).
 - Clause 4 **overseas-based aircrew member**: inserted, at 11.58 pm on 16 January 2022, by [clause 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022 (SL 2022/2).
 - Clause 4 **overseas-based aircrew member** paragraph (c): revoked, at 11.58 pm on 27 February 2022, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
 - Clause 4 **overseas-qualified health practitioner**: revoked, at 11.58 pm on 27 February 2022, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
@@ -370,15 +376,23 @@ A person must not arrive in New Zealand.
 
 (1) A person must, before they arrive in New Zealand, have a traveller pass.
 
-(2) In this clause, **traveller pass** means the record of a person’s traveller declaration (*see* [clause 23](#LMS609249)) that is issued to the person—
+(2) The traveller pass must be an NZTD traveller pass.
 
-- (a) after they make the declaration; and
-- (b) in the form that is specified by a Director-General notice.
+(2A) However, in the circumstances specified by a Director-General notice, the traveller pass may be an alternate traveller pass.
+
+(2B) In this clause,—
+
+**alternate traveller pass** means a traveller pass in the form that is specified by a Director-General notice
+
+**NZTD traveller pass** means a traveller pass issued to the person under [clause 60](#LMS667098) after they make, or someone makes on their behalf, a traveller declaration using the NZTD system.
 
 (3) A breach of subclause (1) is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 <details><summary>Amendment history</summary>
 
+- Clause 12(2): replaced, at 11.00 am on 25 March 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/76-covid-19-public-health-response-air-border-amendment-order-no-3-2022.md) of the COVID-19 Public Health Response (Air Border) Amendment Order (No 3) 2022 (SL 2022/76).
+- Clause 12(2A): inserted, at 11.00 am on 25 March 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/76-covid-19-public-health-response-air-border-amendment-order-no-3-2022.md) of the COVID-19 Public Health Response (Air Border) Amendment Order (No 3) 2022 (SL 2022/76).
+- Clause 12(2B): inserted, at 11.00 am on 25 March 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/76-covid-19-public-health-response-air-border-amendment-order-no-3-2022.md) of the COVID-19 Public Health Response (Air Border) Amendment Order (No 3) 2022 (SL 2022/76).
 - Clause 12(3): inserted, at 11.58 pm on 27 February 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
 
 </details>
@@ -586,15 +600,25 @@ The flight on which a person arrives in New Zealand must be operated as part of 
 
 (2) The declaration must include the information and confirm the matters that are specified by a Director-General notice.
 
-(3) The declaration must—
+(3) The declaration must be made using the NZTD system—
 
-- (a) be made, using the approved system, during the specified period (as specified by a Director-General notice) before the person’s direct flight or first connecting flight to New Zealand begins; and
-- (b) be made when requested by an authorised officer.
+- (a) during the specified period (as specified by a Director-General notice); and
+- (b) when requested by an authorised officer.
+
+(3A) However, in the circumstances specified by a Director-General notice, the declaration may instead be made using an alternate system—
+
+- (a) during the period specified by that notice; and
+- (b) when requested by an authorised officer.
+
+(3B) An **alternate system** for the purposes of subclause (3A) must be an approved system for the purposes of this clause.
 
 (4) A breach of this clause is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 <details><summary>Amendment history</summary>
 
+- Clause 23(3): replaced, at 11.00 am on 25 March 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/76-covid-19-public-health-response-air-border-amendment-order-no-3-2022.md) of the COVID-19 Public Health Response (Air Border) Amendment Order (No 3) 2022 (SL 2022/76).
+- Clause 23(3A): inserted, at 11.00 am on 25 March 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/76-covid-19-public-health-response-air-border-amendment-order-no-3-2022.md) of the COVID-19 Public Health Response (Air Border) Amendment Order (No 3) 2022 (SL 2022/76).
+- Clause 23(3B): inserted, at 11.00 am on 25 March 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/76-covid-19-public-health-response-air-border-amendment-order-no-3-2022.md) of the COVID-19 Public Health Response (Air Border) Amendment Order (No 3) 2022 (SL 2022/76).
 - Clause 23(4): inserted, at 11.58 pm on 27 February 2022, by [clause 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
 
 </details>
@@ -1254,6 +1278,45 @@ A carrier must take all reasonable steps to ensure that each New-Zealand based a
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../../../act/public/2019/58-legislation-act-2019.md#DLM7298429) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Order.* |  |  |
+
+<a id="LMS667099"></a>
+
+## Part 4 New Zealand traveller declaration system
+
+<details><summary>Amendment history</summary>
+
+- Part 4: inserted, at 11.00 am on 25 March 2022, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/76-covid-19-public-health-response-air-border-amendment-order-no-3-2022.md) of the COVID-19 Public Health Response (Air Border) Amendment Order (No 3) 2022 (SL 2022/76).
+
+</details>
+
+<a id="LMS667098"></a>
+
+#### 60 New Zealand traveller declaration system
+
+(1) The New Zealand traveller declaration system (the **NZTD system**) is a system that is established and administered by the chief executive and has the following features:
+
+- (a) features to enable the chief executive to identify which COVID-19 provisions are likely to apply to a person who travels to New Zealand before, on, and after the person’s arrival in New Zealand:
+- (b) features to enable the chief executive to collect evidence of the person’s compliance with the COVID-19 provisions that apply to the person:
+- (c) features to enable the person to make a traveller declaration for the purposes of [clause 23(3)](#LMS609249):
+- (d) features to enable the chief executive to issue NZTD traveller passes for the purposes of [clause 12](#LMS613957).
+
+(2) The chief executive must issue an NZTD traveller pass, in the form that is specified by a Director-General notice, to a person who makes a traveller declaration using the NZTD system.
+
+(3) However, the chief executive may decline to issue an NZTD traveller pass to a person, or cancel a person’s NZTD traveller pass before they enter New Zealand, if—
+
+- (a) the person’s traveller declaration does not meet the requirements of [clause 23](#LMS609249); or
+- (b) the person has not produced satisfactory evidence of compliance with a COVID-19 provision; or
+- (c) the chief executive reasonably believes that the person’s traveller declaration includes information, or the person has produced evidence, that is false or misleading in any material particular.
+
+(4) In subclause (3)(b), evidence is **satisfactory** if it is produced in the form that is specified by a Director-General notice and confirms the details that are specified by a Director-General notice.
+
+(5) In this clause, **chief executive** means the chief executive of the New Zealand Customs Service.
+
+<details><summary>Amendment history</summary>
+
+- Clause 60: inserted, at 11.00 am on 25 March 2022, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/76-covid-19-public-health-response-air-border-amendment-order-no-3-2022.md) of the COVID-19 Public Health Response (Air Border) Amendment Order (No 3) 2022 (SL 2022/76).
+
+</details>
 
 <a id="LMS577924"></a>
 
