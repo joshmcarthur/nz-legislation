@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2022-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2022-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 March 2022
+**Version as at:** 25 March 2022
 
 **Assent:** 20 December 1994
 
@@ -24261,7 +24261,7 @@ An amount that is interest under [section 120D](#DLM355139), or a late payment p
 - (a) the Commissioner is satisfied that the taxpayer—
   - (i) asked for the relief as soon as practicable; and
   - (ii) made the payment as soon as practicable; and
-- (b) no more than 24 months have passed since the date on which this section comes into force.
+- (b) no more than 4 years and 15 days have passed since the date on which this section comes into force.
 
 (4) The time limit imposed by subsection (3)(b) may be extended by Order in Council made—
 
@@ -24297,6 +24297,7 @@ An amount that is interest under [section 120D](#DLM355139), or a late payment p
 - Section 183ABAB heading: replaced, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section 183ABAB(1)(c): amended (with effect on 15 April 2020), on 30 April 2020, by [section 22(1)(a)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340954) (and see [section 22(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340954) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 183ABAB(1)(d): inserted (with effect on 15 April 2020), on 30 April 2020, by [section 22(1)(b)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340954) (and see [section 22(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340954) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Clause 183ABAB(3)(b): amended, on 25 March 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/70-taxation-extension-of-covid-19-interest-remission-order-2022.md) of the Taxation (Extension of COVID-19 Interest Remission) Order 2022 (SL 2022/70).
 - Section 183ABAB(7): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -29484,6 +29485,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [Tax Administration (Extension of Power to Disclose Information Relating to COVID-19 Response) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/71-tax-administration-extension-of-power-to-disclose-information-relating-to-covid.md) (SL 2022/71)
+
+[Taxation (Extension of COVID-19 Interest Remission) Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/70-taxation-extension-of-covid-19-interest-remission-order-2022.md) (SL 2022/70)
 
 Russia Sanctions Act 2022 (2022 No 6): [section 35](../2022/6-russia-sanctions-act-2022.md#LMS655367)
 
