@@ -10,9 +10,9 @@ gazetted: "2001-10-18"
 
 # Fisheries (Infringement Offences) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/316/en/2019-01-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/316/en/2022-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 January 2019
+**Version as at:** 25 March 2022
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 15th day of October 2001
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -291,108 +291,140 @@ The following infringement offences and infringement fees apply in respect of a 
 
 [r 6](#DLM88654)
 
-|  |  |  |
-| --- | --- | --- |
-| (Front) |  |  |
-|  |  |  |
-| Ministry of Fisheries<br>Te Tautiaki i nga tini a Tangaroa |  | Notice No: |
-|  |  |  |
-| **Infringement notice** |  |  |
-| *Issued under the authority of [section 260A](../../../act/public/1996/88-fisheries-act-1996.md#DLM399320) of the* <br>*Fisheries Act 1996* |  |  |
-| Infringement notice served on— |  |  |
-| Full name (*or* company name): |  |  |
-| Full address (residential or business): |  |  |
-| Occupation: |  | Date of birth: |
-|  |  |  |
-| **Alleged infringement offence details** |  |  |
-| Date: | Time: | Day of week: |
-| Location: |  | Location code (if known): |
-| Offence: |  | Infringement fee payable: |
-|  |  | $ |
-|  |  | Offence code (if known): |
-|  |  |  |
-| **Details (if applicable)** |  |  |
-| Species: |  |  |
-| Max allowable daily limit: |  |  |
-| Min legal size: |  |  |
-| Min net mesh size: |  |  |
-|  |  |  |
-| **Issuing details** |  |  |
-| Issuing officer's warrant No: |  |  |
-| Method infringement notice served by: |  |  |
-|  |  |  |
-| **Procedures for payment of infringement fee** |  |  |
-| The infringement fee is payable within 28 days after \[*specify date*\]. |  |  |
-| **Important:** please read the information about infringement offences printed on the back of this notice. |  |  |
-| Infringement fees may be paid to the Ministry of Fisheries by any of the following methods \[*specify payment options*\]. |  |  |
-| Cheques should be payable to “Ministry of Fisheries” and should be crossed and marked “not transferable”. |  |  |
-| \[*Deposit slip is printed here*\] |  |  |
-
-|  |  |  |  |
-| --- | --- | --- | --- |
-| **Information about infringement offences** |  |  |  |
-| (Back) |  |  |  |
-| **Note:** if, after reading this information, there is something in it that you do not understand, you should consult a lawyer immediately. |  |  |  |
-|  |  |  |  |
-| **1** | **Payment of infringement fee** |  |  |
-|  | If you pay the infringement fee within 28 days after the service of this notice, no further action in respect of the infringement offence will be taken. Payment should be made to the Ministry of Fisheries in accordance with the instructions on the front page of this notice. If any fish or any proceeds of sale of fish have been seized from you, they will be forfeit to the Crown when you pay the infringement fee. |  |  |
-|  |  |  |  |
-| **2** | **Further action** |  |  |
-|  | If you wish to raise any matter relating to circumstances of the alleged offence, you should do so by writing to the informant at the address shown in the Note at the end of this information within 28 days after the service of this notice. |  |  |
-|  |  |  |  |
-| **3** | **Defences** |  |  |
-| (1) | You have a defence against any proceedings for the offence alleged in this notice if you can prove that the infringement fee has been paid to the Ministry of Fisheries by one of the payment methods specified on the front of this notice within 28 days after you are served with a reminder notice in respect of the offence. |  |  |
-|  | **Note:** late payment, or payment by any other method, will not be a defence. |  |  |
-| (2) | You have a further defence (in addition to that indicated in subparagraph (1) above) against proceedings relating to the alleged offence if you prove— |  |  |
-|  | (a) | that— |  |
-|  |  | (i) | the contravention was due to the act or default of another person, or to an accident or to some other cause beyond your control; and |
-|  |  | (ii) | you took reasonable precautions and exercised due diligence to avoid the contravention; and |
-|  | (b) | in the case of an offence concerning the taking of any fish, aquatic life, or seaweed in contravention of any provision of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), that you immediately returned the fish, aquatic life, or seaweed to the water from which they were taken, except where their return was prohibited by the Fisheries Act 1996 and you complied with all the material requirements of that Act in respect of the recording and reporting of the taking, return, or landing of the fish, aquatic life, or seaweed. |  |
-|  | **Note**: paragraph 3(2) summarises [section 241](../../../act/public/1996/88-fisheries-act-1996.md#DLM398695) of the Fisheries Act 1996. If you intend to use the defence summarised in paragraph 3(2), you should not rely on the summary but should get a copy of section 241. |  |  |
-|  |  |  |  |
-| **4** | **Right to request hearing** |  |  |
-| (1) | You have the right to request a hearing. A request for a hearing must be made in writing, be signed by you, and be delivered to the informant at the address shown in the Note at the end of this information within 28 days after you have been served with this notice. If you request a hearing, you may deny liability for the offence, or admit liability and make submissions as to penalty or any other matter. |  |  |
-| (2) | If you deny liability for the offence, the Ministry of Fisheries will serve you with a notice of hearing setting out the place and time at which the matter will be heard by the court (unless the Ministry of Fisheries decides not to commence court proceedings). |  |  |
-|  | **Note:** if the court finds you guilty of the offence, costs will be imposed in addition to any fine. |  |  |
-| (3) | If you admit liability for the offence but want the court to consider your submissions, you should, in your request for a hearing,— |  |  |
-|  | (a) | admit the offence; and |  |
-|  | (b) | set out the written submissions you wish to be considered by the court. The Ministry of Fisheries will then file your letter with the court (unless the Ministry of Fisheries decides not to commence court proceedings). There will be no oral hearing before the court if you follow this course of action. |  |
-|  | **Note:** any costs will be imposed in addition to any fine. |  |  |
-| (4) | If you are found guilty or admit the commission of the infringement offence, then, unless the court for special reasons relating to the offence orders otherwise, any fish or any proceeds of sale of fish seized are forfeit to the Crown. |  |  |
-|  |  |  |  |
-| **5** | **Consequences of taking no action** |  |  |
-| (1) | If you do not pay the infringement fee and do not request a hearing within 28 days after the service of this notice, you will be served with a reminder notice (unless the informant decides otherwise). |  |  |
-| (2) | If you do not pay the infringement fee and do not request a hearing in respect of the alleged infringement offence within 28 days after the service of the reminder notice, you will become liable to pay **costs in addition to the infringement fee** (unless the informant decides not to commence court proceedings against you). |  |  |
-|  |  |  |  |
-| **6** | **Questions and other correspondence** |  |  |
-|  | In any correspondence, please include— |  |  |
-|  | (a) | the date of the infringement notice; and |  |
-|  | (b) | the infringement notice number; and |  |
-|  | (c) | the course of action you are taking in respect of the alleged offence; and |  |
-|  | (d) | your full address for replies. |  |
-| **Note:** all queries and all correspondence regarding this notice must be directed to the Ministry of Fisheries, \[*specify full address*\]. |  |  |  |
-| Further details of your rights and obligations are set out in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957. |  |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2: amended, on 1 April 2008, by [regulation 5(1)](../2008/27-fisheries-infringement-offences-amendment-regulations-2008.md#DLM1164920) of the Fisheries (Infringement Offences) Amendment Regulations 2008 (SR 2008/27).
-- Schedule 2: amended, on 1 April 2008, by [regulation 5(2)](../2008/27-fisheries-infringement-offences-amendment-regulations-2008.md#DLM1164920) of the Fisheries (Infringement Offences) Amendment Regulations 2008 (SR 2008/27).
-- Schedule 2: amended, on 10 October 2006, by [regulation 4(a)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404587) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 2: amended, on 10 October 2006, by [regulation 4(b)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404587) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 2: amended, on 10 October 2006, by [regulation 4(g)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404587) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 2: amended, on 10 October 2006, by [regulation 4(h)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404587) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 2: amended, on 10 October 2006, by [regulation 4(i)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404587) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 2: amended, on 10 October 2006, by [regulation 4(j)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404587) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 2: amended, on 10 October 2006, by [regulation 4(k)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404587) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 2: amended, on 10 October 2006, by [regulation 4(l)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404587) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 2: amended, on 10 October 2006, by [regulation 4(n)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404587) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 2: amended, on 10 October 2006, by [regulation 4(o)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404587) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 2: amended, on 10 October 2006, by [regulation 4(p)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404587) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 2: amended, on 10 October 2006, by [regulation 4(q)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404587) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 2: amended, on 10 October 2006, by [regulation 4(r)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404587) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 2: amended, on 10 October 2006, by [regulation 4(s)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404587) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
+- Schedule 2: replaced, on 25 March 2022, by [regulation 4](../2022/41-fisheries-infringement-offences-amendment-regulations-2022.md#LMS642815) of the Fisheries (Infringement Offences) Amendment Regulations 2022 (SL 2022/41).
 
 </details>
+
+<a id="LMS667145"></a>
+
+### 1 Infringement notice
+
+[Section 260A(1)(b)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399320), Fisheries Act 1996
+
+|  |  |
+| --- | --- |
+| Infringement notice No: | Date of notice: |
+
+###### Enforcement authority
+
+This infringement notice is issued by \[*full name of enforcement officer, identification number of enforcement officer, or full name of other person authorised to issue an infringement notice*\].
+
+Address for correspondence:
+
+###### Details of person infringement notice issued to
+
+Full name:
+
+Full address:
+
+†Date of birth:
+
+\*†Gender:
+
+\*†Occupation:
+
+\*Telephone number:
+
+\*Client number:
+
+|  |
+| --- |
+| \*Specify only if known. |
+| †Omit if the notice is served on a company or other body corporate. |
+
+###### Details of alleged infringement offence
+
+The offence is one against \[*specify provision*\].
+
+Date:
+
+Time:
+
+Place:
+
+Nature of alleged infringement: \[*details of alleged infringement, including (if applicable) species, maximum allowable daily limit, minimum legal size, and minimum net mesh size*\]
+
+Infringement fee payable:
+
+###### Service details
+
+This infringement notice was served by \[*method of service*\] on \[*date*\].
+
+###### Payment of infringement fee
+
+This infringement fee is payable within 28 days after \[*date infringement notice served*\].
+
+This infringement fee may be paid to \[*name of enforcement agency*\] by \[*specify method(s)*\].
+
+###### What you need to know
+
+If you pay the infringement fee in full as shown above, no further action will be taken. For a more detailed statement of your rights, *see* below. This includes—
+
+- what happens if you are late paying the fee or do not pay the fee at all (*see* paragraphs 4 to 6):
+- what to do if you want to query this notice (*see* paragraphs 7 to 15).
+
+###### Statement of rights
+
+If there is anything in this statement you do not understand, you should consult a lawyer.
+
+- (1) This notice sets out an alleged infringement offence.
+
+###### Payments
+
+- (2) If you pay the infringement fee in full as shown above in **Payment of infringement fee**, no further enforcement action will be taken for the offence. Please note that unless you have an arrangement as described in paragraph 3, part payment of an infringement fee is not sufficient to avoid further enforcement action for the offence.
+- (3) If \[*name of enforcement agency*\] offers the ability to pay an infringement fee by instalments and you enter into an instalment arrangement,—
+  - (a) the time to pay will be agreed with \[*name of enforcement agency*\]:
+  - (b) the enforcement action in paragraphs 4 to 6 may be taken if you default on a payment:
+  - (c) you cannot request a court hearing about the infringement offence (*see* paragraph 14).
+
+###### What happens if you do not pay on time
+
+- (4) If you do not pay the infringement fee on time as shown above and do not request a hearing (*see* paragraph 9 for your ability to do this), you will be served with a reminder notice (unless \[*name of enforcement agency*\] decides to take no further action to require payment for the alleged offence). Please note that in some circumstances if you do not receive a reminder notice you may still become liable to pay a fine and court costs as set out in paragraph 5.
+- (5) If you do not pay the infringement fee and do not request a hearing within 28 days after being served with the reminder notice,—
+  - (a) \[*name of enforcement agency*\] may, unless it decides to take no further action to require payment for the alleged offence, provide particulars of the reminder notice for filing in the District Court; and
+  - (b) if so, you will become liable to pay court costs as well as a fine.
+- (6) The fine will be equal to the amount of the infringement fee or the amount of the infringement fee remaining unpaid.
+
+###### Defences
+
+- (7) You have a complete defence against proceedings for the alleged infringement offence if the infringement fee has been paid in full to \[*name of enforcement agency*\] in the manner specified in this notice before, or within 28 days after, a reminder notice for the alleged offence is served on you. Late payment or payment made in any other manner is not a defence.
+- (8) You may have a further defence against any proceedings for the alleged infringement offence under [section 241](../../../act/public/1996/88-fisheries-act-1996.md#DLM398695) of the Fisheries Act 1996. If you believe you have a defence, you should refer to that Act.
+
+###### Further action you may take
+
+- (9) You may—
+  - (a) ask \[*name of enforcement agency*\] to consider any matter relating to the circumstances of the alleged offence; or
+  - (b) deny liability for the alleged offence and request a court hearing; or
+  - (c) admit liability for the alleged offence, but have a court consider written submissions as to penalty or otherwise.
+- (10) To take an action listed in paragraph 9, you must write to \[*name of enforcement agency*\] at the address shown on this notice. You must sign the written communication and it must be delivered within 28 days after you have been served with this notice, or within any further time that \[*name of enforcement agency*\] allows.
+- (11) If, in your written communication to \[*name of enforcement agency*\] referred to in paragraph 9, you deny liability for the alleged offence and request a court hearing, \[*name of enforcement agency*\] will serve you with a notice of hearing that sets out the place and time at which the court will hear the matter (unless \[*name of enforcement agency*\] decides to take no further action to require payment for the alleged offence).
+
+  **Note**: If the court finds you guilty of the offence, the court is entitled to take into account any maximum fine for the offence, and not just the infringement fee. So the court may impose a fine that is greater than the infringement fee. Also, if the court finds you guilty of the offence, costs will be imposed in addition to any penalty and you will be required to pay a hearing fee. You cannot get a conviction for an infringement offence.
+
+- (12) If you admit liability for the alleged offence but want the court to consider your submissions as to penalty or otherwise, you must, in your written communication to \[*name of enforcement agency*\],—
+  - (a) request a hearing; and
+  - (b) admit liability for the offence; and
+  - (c) set out the submissions you wish the court to consider.
+- (13) If you take the action in paragraph 12, \[*name of enforcement agency*\] will file your written communication with the court (unless \[*name of enforcement agency*\] decides to take no further action to require payment for the alleged offence). If you follow this process, there will be no oral hearing before the court.
+
+  **Note**: The court is entitled to take into account any maximum fine for the offence, and not just the infringement fee. So the court may impose a fine that is greater than the infringement fee. Also, costs will be imposed in addition to any penalty. You cannot get a conviction for an infringement offence.
+
+- (14) If \[*name of enforcement agency*\] offers the ability to pay an infringement fee by instalments and you enter into an instalment arrangement, paragraphs 9(b) and (c) and 10 to 13 do not apply, and you are not entitled to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise).
+
+###### Contacting the enforcement authority
+
+- (15) When writing, please specify—
+  - (a) the date of the alleged infringement offence; and
+  - (b) the infringement notice number; and
+  - (c) your full name and address for replies.
+
+  **Note**: All correspondence regarding the infringement offence must be directed to \[*name of enforcement agency*\] at the address shown on this notice.
+
+###### Further details of your rights and obligations
+
+- (16) Further details of your rights and obligations are set out in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
 
 <a id="DLM89514"></a>
 
@@ -402,129 +434,167 @@ The following infringement offences and infringement fees apply in respect of a 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: added, on 21 October 2004, by [regulation 5](../2004/327-fisheries-infringement-offences-amendment-regulations-no-2-2004.md#DLM290063) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2004 (SR 2004/327).
+- Schedule 3: replaced, on 25 March 2022, by [regulation 5](../2022/41-fisheries-infringement-offences-amendment-regulations-2022.md#LMS642816) of the Fisheries (Infringement Offences) Amendment Regulations 2022 (SL 2022/41).
 
 </details>
 
-|  |  |  |
-| --- | --- | --- |
-| (Front) |  |  |
-|  |  |  |
-| Ministry of Fisheries |  | Notice No: |
-| Te Tautiaki i nga tini a Tangaroa |  |  |
-|  |  |  |
-| **Reminder notice for fisheries infringement offence** |  |  |
-| *Issued under the authority of [section 21(2)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the* <br>*Summary Proceedings Act 1957* |  |  |
-|  |  |  |
-| Reminder notice served on— |  |  |
-| Full name: | Date of birth: | Gender: |
-| Full address: | Occupation: | Telephone No: |
-|  | Driver licence No: | Reg No: |
-|  |  |  |
-| The informant alleges that you committed an infringement offence— |  |  |
-|  |  |  |
-| On \[*insert date*\]: | At \[*insert time*\]: | At \[*insert location*\]: |
-|  |  |  |
-| In that you: |  |  |
-|  |  |  |
-| This is an infringement offence against \[*insert section or regulation number*\] of the \[*insert Act or regulation name*\]. |  |  |
-| The penalty for the offence is $ \[*infringement fee*\]. |  |  |
-| Infringement notice issued by \[*insert issuing officer’s number*\] |  |  |
-|  |  |  |
-| **Service details** |  |  |
-| (*To be provided for filing in court*) |  |  |
-| Infringement notice served by \[*method of service*\] on \[*date of service*\] |  |  |
-| Reminder notice served by \[*method of service*\] at \[*full address of service*\] on \[*date of service*\] |  |  |
-| The last day for payment is \[*specify date*\], being 28 days from the date of service recorded on this notice. |  |  |
-|  |  |  |
-|  |  |  |
-| **Procedures for payment** |  |  |
-| Payment is to be made to the informant by any of the following methods: \[*specify payment options*\] |  |  |
-| Please quote the “Notice No:” shown above in the top right corner. Cheques should be payable to “Ministry of Fisheries” and should be crossed and marked “not transferable”. |  |  |
-| If you wish to deny the offence or wish to have the court consider submissions in respect of the offence, follow the directions contained in paragraphs 2 to 4 printed overleaf. |  |  |
-| **Important:** it is in your own interests that you read the notes on the back of this form. |  |  |
-| \[*Deposit slip is printed here*\] |  |  |
+<a id="LMS667186"></a>
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| (Back) |  |  |  |
-|  |  |  |  |
-| **Information about infringement offences** |  |  |  |
-| **Note:** If, after reading this information, there is something in it that you do not understand, you should consult a lawyer immediately. |  |  |  |
-| **Note:** Infringement offence notices may be issued in respect of fisheries related offences against the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) or regulations made pursuant to that Act. |  |  |  |
-| The type of infringement offence that you are alleged to have committed appears on the front of this form. |  |  |  |
-|  |  |  |  |
-| **1** | **Payment of infringement fee** |  |  |
-|  | If you pay the infringement fee within 28 days after the service of this notice, no further enforcement action will be taken against you. Payments should be made as per the procedures for payment shown on the front page of this notice. If any fish or any proceeds of sale of fish have been seized from you, they will be forfeit to the Crown when you pay the infringement fee. |  |  |
-|  |  |  |  |
-| **2** | **Further action** |  |  |
-| (1) | If you wish to raise any matter relating to the circumstances of the alleged offence, you should do so by writing to the informant at the address shown in the Note at the end of this notice within 28 days after the service of this notice. |  |  |
-| (2) | If you wish to deny liability in respect of the alleged offence, you must, within 28 days after the service of this notice, write to the informant at the address shown in the Note at the end of this notice requesting a hearing in respect of the offence. The informant will then, if it decides to commence court proceedings in respect of the offence, serve you with a notice of hearing setting out the place and time at which the court will hear the matter. |  |  |
-|  | **Note:** If the court finds you guilty of the offence, costs will be imposed in addition to any penalty. |  |  |
-| (3) | If you admit liability in respect of the alleged offence but wish to have the court consider submissions as to penalty or other matters, you must, within 28 days after the service of this notice write to the informant at the address shown in the Note at the end of this notice requesting a hearing in respect of the offence **and** in that same letter admit liability in respect of the offence **and** set out the submissions that you wish to be considered by the court. The informant will then, if it decides to commence court proceedings in respect of the offence, file your letter with the court. You are not entitled to make oral submissions to the court if you follow this course of action. |  |  |
-|  | **Note:** Costs will be imposed in addition to any penalty. |  |  |
-|  | **Note:** When writing, please include the date of the infringement, the reminder notice number, and your full address for replies. |  |  |
-| (4) | If you are found guilty or admit the commission of the infringement offence, then, unless the court for special reasons relating to the offence orders otherwise, any fish or any proceeds of sale of fish seized are forfeit to the Crown. |  |  |
-|  |  |  |  |
-| **3** | **Non-payment of fee** |  |  |
-|  | If you do not pay the infringement fee, and do not request a hearing in respect of the alleged infringement offence within 28 days after the service of this notice, you will become liable to pay **costs in addition to a fine** (unless the informant decides not to commence court proceedings against you). The fine will be equal to the amount of the infringement fee or the amount of the infringement fee remaining unpaid. If any fish or any proceeds of sale of fish have been seized from you, they are forfeit to the Crown when a copy of a reminder notice is filed, or is deemed to be filed, in court within 6 months from the time when the offence is alleged to have been committed. |  |  |
-|  |  |  |  |
-| **4** | **Defences** |  |  |
-| (1) | You have a defence against any proceedings for the offence alleged in this notice if the infringement fee is paid to the informant by one of the payment methods specified on the front of this notice before, or within 28 days after, you are served with this notice. Late payment, or payment by any other method, will not be a defence. |  |  |
-| (2) | You have a further defence (in addition to that indicated in paragraph 4(1) above) against any proceedings for the alleged offence if you prove— |  |  |
-|  | (a) | that— |  |
-|  |  | (i) | the contravention was due to the act or default of another person, or to an accident, or to some other cause beyond your control; and |
-|  |  | (ii) | you took reasonable precautions and exercised due diligence to avoid the contravention; and |
-|  | (b) | in the case of an offence concerning the taking of any fish, aquatic life, or seaweed in contravention of any provision of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), that you immediately returned the fish, aquatic life, or seaweed to the water from which it was taken, except where return was prohibited by the Fisheries Act 1996 and you complied with all the material requirements of that Act in respect of the recording and reporting of the taking, return, or landing of the fish, aquatic life, or seaweed. |  |
-|  | **Note:** Paragraph 4(2) summarises [section 241](../../../act/public/1996/88-fisheries-act-1996.md#DLM398695) of the Fisheries Act 1996. If you intend to use the defence summarised in paragraph 4(2), you should not rely on the summary but should get a copy of section 241. |  |  |
-|  | **Note:** All queries and correspondence regarding this infringement must be directed to the informant at the Ministry of Fisheries, \[*specify full address*\]. |  |  |
-|  | Payments relating to this infringement should be made in accordance with the procedure for payment shown on the front page of this notice. |  |  |
+### Reminder notice
 
-<details><summary>Amendment history</summary>
+[Section 21(2)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346), Summary Proceedings Act 1957
 
-- Schedule 3: amended, on 1 April 2008, by [regulation 6(1)](../2008/27-fisheries-infringement-offences-amendment-regulations-2008.md#DLM1164921) of the Fisheries (Infringement Offences) Amendment Regulations 2008 (SR 2008/27).
-- Schedule 3: amended, on 1 April 2008, by [regulation 6(2)](../2008/27-fisheries-infringement-offences-amendment-regulations-2008.md#DLM1164921) of the Fisheries (Infringement Offences) Amendment Regulations 2008 (SR 2008/27).
-- Schedule 3: amended, on 1 April 2007, by [regulation 5](../2007/35-fisheries-infringement-offences-amendment-regulations-2007.md#DLM427164) of the Fisheries (Infringement Offences) Amendment Regulations 2007 (SR 2007/35).
-- Schedule 3: amended, on 10 October 2006, by [regulation 5(1)(a)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404588) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 3: amended, on 10 October 2006, by [regulation 5(1)(b)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404588) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 3: amended, on 10 October 2006, by [regulation 5(1)(c)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404588) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 3: amended, on 10 October 2006, by [regulation 5(1)(d)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404588) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 3: amended, on 10 October 2006, by [regulation 5(1)(e)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404588) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 3: amended, on 10 October 2006, by [regulation 5(1)(i)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404588) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 3: amended, on 10 October 2006, by [regulation 5(1)(j)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404588) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 3: amended, on 10 October 2006, by [regulation 5(1)(k)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404588) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 3: amended, on 10 October 2006, by [regulation 5(1)(l)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404588) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 3: amended, on 10 October 2006, by [regulation 5(1)(m)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404588) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 3: amended, on 10 October 2006, by [regulation 5(1)(n)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404588) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 3: amended, on 10 October 2006, by [regulation 5(2)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404588) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 3: amended, on 10 October 2006, by [regulation 5(3)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404588) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 3: amended, on 10 October 2006, by [regulation 5(4)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404588) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 3: amended, on 10 October 2006, by [regulation 5(5)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404588) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
-- Schedule 3: amended, on 10 October 2006, by [regulation 5(6)](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404588) of the Fisheries (Infringement Offences) Amendment Regulations 2006 (SR 2006/238).
+|  |  |
+| --- | --- |
+| Reminder notice No: | Date of notice: |
 
-</details>
+This notice is to remind you that you have been issued with an infringement notice. The details of the notice are as follows:
+
+###### Enforcement authority
+
+The infringement notice was issued by \[*full name of enforcement officer, identification number of enforcement officer, or full name of other person authorised to issue an infringement notice*\].
+
+Address for correspondence:
+
+###### Details of person to whom infringement notice issued
+
+Full name:
+
+Full address:
+
+†Date of birth:
+
+\*†Gender:
+
+\*†Occupation:
+
+\*Telephone number:
+
+\*Client number:
+
+|  |
+| --- |
+| \*Specify only if known. |
+| †Omit if the notice is served on a company or other body corporate. |
+
+###### Details of alleged infringement offence
+
+The offence is one against \[*specify provision*\].
+
+Date:
+
+Time:
+
+Place:
+
+Nature of alleged infringement: \[*details of alleged infringement, including (if applicable) species, maximum allowable daily limit, minimum legal size, and minimum net mesh size*\]
+
+Infringement fee payable:
+
+Amount of infringement fee remaining unpaid:
+
+###### Service details
+
+(To be provided for filing in court.)
+
+Infringement notice served by \[*method of service*\] on \[*date*\].
+
+Reminder notice served by \[*method of service*\] at \[*full address of service*\] on \[*date*\].
+
+###### Payment of infringement fee
+
+The infringement fee was payable to \[*name of enforcement agency*\] within 28 days after \[*date infringement notice served*\]. The infringement fee has not been paid.
+
+The last day for payment of the infringement fee is \[*date*\], being 28 days after the date of service of this notice.
+
+The infringement fee may be paid to \[*name of enforcement agency*\] by \[*specify method(s)*\].
+
+###### What you need to know
+
+If you pay the infringement fee in full as shown above, no further action will be taken. For a more detailed statement of your rights, *see* below. This includes—
+
+- what happens if you are late paying the fee or do not pay the fee at all (*see* paragraphs 3 and 4):
+- what to do if you want to query this notice (*see* paragraphs 5 to 13).
+
+###### Statement of rights
+
+If there is anything in this statement you do not understand, you should consult a lawyer.
+
+- (1) You have not paid the infringement fee described in this notice, or asked for a hearing, within 28 days after you were served with the infringement notice. That is why you have been served with this reminder notice.
+
+###### Payments
+
+- (2) If you pay the infringement fee in full within 28 days after you are served with this notice, no further enforcement action will be taken for the offence. Payments should be made to \[*name of enforcement agency*\] as shown above in **Payment of infringement fee**.
+
+###### What happens if you do not pay on time
+
+- (3) If you do not pay the infringement fee on time as shown above and do not request a hearing (*see* paragraph 7 for your ability to do this), you will become liable to pay court costs as well as a fine (unless \[*name of enforcement agency*\] decides to take no further action to require payment for the alleged offence).
+- (4) The fine will be equal to the amount of the infringement fee or the amount of the infringement fee remaining unpaid.
+
+###### Defences
+
+- (5) You have a complete defence against proceedings for an alleged infringement offence if the infringement fee has been paid in full to \[*name of enforcement agency*\] in the manner specified in this notice before, or within 28 days after, this reminder notice is served on you. Late payment or payment made in any other manner is not a defence.
+- (6) You may have a further defence against any proceedings for the alleged infringement offence under [section 241](../../../act/public/1996/88-fisheries-act-1996.md#DLM398695) of the Fisheries Act 1996. If you believe you have a defence, you should refer to that Act.
+
+###### Further action you may take
+
+- (7) You may—
+  - (a) ask \[*name of enforcement agency*\] to consider any matter relating to the circumstances of the alleged offence; or
+  - (b) deny liability for the alleged offence and request a court hearing; or
+  - (c) admit liability for the alleged offence but have a court consider written submissions as to penalty or otherwise.
+- (8) To take an action listed in paragraph 7, you must write to \[*name of enforcement agency*\] at the address shown on this notice. You must sign the written communication and it must be delivered within 28 days after you have been served with this notice, or within any further time that \[*name of enforcement agency*\] allows.
+- (9) If, in your written communication to \[*name of enforcement agency*\] referred to in paragraph 8, you deny liability for the alleged offence and request a court hearing, \[*name of enforcement agency*\] will serve you with a notice of hearing that sets out the place and time at which the court will hear the matter (unless \[*name of enforcement agency*\] decides to take no further action to require payment for the alleged offence).
+
+  **Note**: If the court finds you guilty of the offence, the court is entitled to take into account any maximum fine for the offence, and not just the infringement fee. So the court may impose a fine that is greater than the infringement fee. Also, if the court finds you guilty of the offence, costs will be imposed in addition to any penalty and you will be required to pay a hearing fee. You cannot get a conviction for an infringement offence.
+
+- (10) If you admit liability for the alleged offence but want the court to consider your submissions as to penalty or otherwise, you must, in your written communication to \[*name of enforcement agency*\],—
+  - (a) request a hearing; and
+  - (b) admit liability for the offence; and
+  - (c) set out the submissions you wish the court to consider.
+- (11) If you take the action in paragraph 10, \[*name of enforcement agency*\] will file your written communication with the court (unless \[*name of enforcement agency*\] decides to take no further action to require payment for the alleged offence). If you follow this process, there will be no oral hearing before the court.
+
+  **Note**: The court is entitled to take into account any maximum fine for the offence, and not just the infringement fee. So the court may impose a fine that is greater than the infringement fee. Also, costs will be imposed in addition to any penalty. You cannot get a conviction for an infringement offence.
+
+- (12) If \[*name of enforcement agency*\] offers the ability to pay an infringement fee by instalments and you enter into an instalment arrangement, paragraphs 7(b) and (c) and 8 to 11 do not apply, and you are not entitled to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise).
+
+###### Contacting the enforcement authority
+
+- (13) When writing, please specify—
+  - (a) the date of the alleged infringement offence; and
+  - (b) the number of this reminder notice; and
+  - (c) your full name and address for replies.
+
+  **Note**: All correspondence regarding the infringement offence must be directed to \[*name of enforcement agency*\] at the address shown on this notice.
+
+###### Further details of your rights and obligations
+
+- (14) Further details of your rights and obligations are set out in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 18 October 2001.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Fisheries (Infringement Offences) Regulations 2001 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Fisheries (Infringement Offences) Regulations 2001 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Infringement Offences) Amendment Regulations 2022](../2022/41-fisheries-infringement-offences-amendment-regulations-2022.md#LMS642809) (SL 2022/41)
 
 [Fisheries (Infringement Offences) Amendment Regulations 2018](../2018/262-fisheries-infringement-offences-amendment-regulations-2018.md#LMS141020) (LI 2018/262)
 
@@ -537,7 +607,3 @@ Fisheries (Amateur Fishing) Regulations 2013 (SR 2013/482): [regulation 161(2)](
 [Fisheries (Infringement Offences) Amendment Regulations 2008](../2008/27-fisheries-infringement-offences-amendment-regulations-2008.md#DLM1164911) (SR 2008/27)
 
 [Fisheries (Infringement Offences) Amendment Regulations 2007](../2007/35-fisheries-infringement-offences-amendment-regulations-2007.md#DLM427153) (SR 2007/35)
-
-[Fisheries (Infringement Offences) Amendment Regulations 2006](../2006/238-fisheries-infringement-offences-amendment-regulations-2006.md#DLM404578) (SR 2006/238)
-
-[Fisheries (Infringement Offences) Amendment Regulations (No 2) 2004](../2004/327-fisheries-infringement-offences-amendment-regulations-no-2-2004.md#DLM290053) (SR 2004/327)
