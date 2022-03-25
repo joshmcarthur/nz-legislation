@@ -10,9 +10,9 @@ gazetted: "2019-02-28"
 
 # Accident Compensation (Experience Rating) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/38/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/38/en/2022-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 25 March 2022
 
 Patsy Reddy, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 25th day of February 2019
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -55,7 +55,7 @@ These regulations come into force on 1 April 2019.
 
 (1) These regulations provide an experience rating system.
 
-(2) The experience rating system applies to the section 167(4)(a) levy or the self-employed and shareholder-employee levy that the levy payer (that is, an employer, a private domestic worker, a self-employed person, or a shareholder-employee) must pay.
+(2) The experience rating system applies to the [section 167(4)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870) levy or the self-employed and shareholder-employee levy that the levy payer (that is, an employer, a private domestic worker, a self-employed person, or a shareholder-employee) must pay.
 
 (3) The system provides for the Corporation to adjust the levy up or down, or not to adjust the levy, in line with the qualifying claims accepted for the employer’s current or former employees or the private domestic worker or the self-employed person or the shareholder-employee.
 
@@ -156,7 +156,7 @@ These regulations apply to the [section 167(4)(a)](../../../act/public/2001/49-i
 - (a) in [Part 1](#LMS158335), means a qualifying class 1 levy payer in the applicable levy year:
 - (b) in [Part 2](#LMS158428), means a qualifying class 2 levy payer in the applicable levy year:
 - (c) in [Part 3](#LMS158436), means—
-  - (i) an employer or a private domestic worker or a self-employed person who pays, or is liable to pay, a section 167(4)(a) levy; and
+  - (i) an employer or a private domestic worker or a self-employed person who pays, or is liable to pay, a [section 167(4)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870) levy; and
   - (ii) a self-employed person or a shareholder-employee who pays, or is liable to pay, a self-employed and shareholder-employee levy; and
   - (iii) an accredited employer
 
@@ -183,7 +183,7 @@ These regulations apply to the [section 167(4)(a)](../../../act/public/2001/49-i
   - (ii) for the tax year starting on 1 April 2017 and ending on the close of 31 March 2018, $31,720:
   - (iii) for the tax year starting on 1 April 2016 and ending on the close of 31 March 2017, $30,680; and
 - (c) in relation to the tax years that form part of the experience period for the applicable levy year starting on 1 April 2021 and ending on the close of 31 March 2022, are as follows:
-  - (i) for the tax year starting on 1 April 2019 and ending on the close of 31 March 2020, $32,760:
+  - (i) for the tax year starting on 1 April 2019 and ending on the close of 31 March 2020, $36,816:
   - (ii) for the tax year starting on 1 April 2018 and ending on the close of 31 March 2019, $32,760:
   - (iii) for the tax year starting on 1 April 2017 and ending on the close of 31 March 2018, $31,720
 
@@ -209,18 +209,18 @@ These regulations apply to the [section 167(4)(a)](../../../act/public/2001/49-i
 **qualifying class 1 levy payer**—
 
 - (a) means an employer who,—
-  - (i) in each tax year in the experience period, paid, or was liable to pay, a section 167(4)(a) levy; and
-  - (ii) in at least 1 of the tax years in the experience period, paid, or was liable to pay, a section 167(4)(a) levy of less than $10,000; and
+  - (i) in each tax year in the experience period, paid, or was liable to pay, a [section 167(4)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870) levy; and
+  - (ii) in at least 1 of the tax years in the experience period, paid, or was liable to pay, a [section 167(4)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870) levy of less than $10,000; and
   - (iii) in each tax year in the experience period, had liable earnings greater than the minimum liable earnings for the tax year:
 - (b) does not include an employer described in paragraph (a) who—
-  - (i) is included in a group made under [regulation 18](#LMS158429) that paid, or was liable to pay, in each tax year in the experience period, a section 167(4)(a) levy of $10,000 or more; or
+  - (i) is included in a group made under [regulation 18](#LMS158429) that paid, or was liable to pay, in each tax year in the experience period, a [section 167(4)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870) levy of $10,000 or more; or
   - (ii) is an accredited employer:
 - (c) means a private domestic worker who,—
-  - (i) in each tax year in the experience period, paid, or was liable to pay, a section 167(4)(a) levy; and
-  - (ii) in at least 1 of the tax years in the experience period, paid, or was liable to pay, a section 167(4)(a) levy of less than $10,000; and
+  - (i) in each tax year in the experience period, paid, or was liable to pay, a [section 167(4)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870) levy; and
+  - (ii) in at least 1 of the tax years in the experience period, paid, or was liable to pay, a [section 167(4)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870) levy of less than $10,000; and
   - (iii) in each tax year in the experience period, had liable earnings greater than the minimum liable earnings for the tax year:
 - (d) means a self-employed person who,—
-  - (i) in each tax year in the experience period, paid, or was liable to pay, either a section 167(4)(a) levy or a self-employed and shareholder-employee levy; and
+  - (i) in each tax year in the experience period, paid, or was liable to pay, either a [section 167(4)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870) levy or a self-employed and shareholder-employee levy; and
   - (ii) in each tax year in the experience period, had liable earnings greater than the minimum liable earnings for the tax year:
 - (e) means a shareholder-employee who,—
   - (i) in each tax year in the experience period, paid, or was liable to pay, a self-employed and shareholder-employee levy; and
@@ -229,13 +229,13 @@ These regulations apply to the [section 167(4)(a)](../../../act/public/2001/49-i
 **qualifying class 2 levy payer**—
 
 - (a) means an employer or a private domestic worker who, in each tax year in the experience period,—
-  - (i) paid, or was liable to pay, a section 167(4)(a) levy of $10,000 or more; and
+  - (i) paid, or was liable to pay, a [section 167(4)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870) levy of $10,000 or more; and
   - (ii) had liable earnings greater than the minimum liable earnings for the tax year:
 - (b) does not include an employer described in paragraph (a) who is an accredited employer:
 - (c) means a group made under [regulation 18](#LMS158429) that, in each tax year in the experience period,—
-  - (i) paid, or was liable to pay, a section 167(4)(a) levy of $10,000 or more; and
+  - (i) paid, or was liable to pay, a [section 167(4)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870) levy of $10,000 or more; and
   - (ii) had liable earnings greater than the minimum liable earnings for the tax year; and
-  - (iii) for the purposes of the application of Part 2 to the group, is treated as if any of the following who are in the group were not in it:
+  - (iii) for the purposes of the application of [Part 2](#LMS158428) to the group, is treated as if any of the following who are in the group were not in it:
     - (A) a self-employed person:
     - (B) a shareholder-employee who paid, or was liable to pay, a self-employed and shareholder levy:
     - (C) an accredited employer
@@ -256,7 +256,7 @@ These regulations apply to the [section 167(4)(a)](../../../act/public/2001/49-i
 
 **self-employed and shareholder-employee levy**—
 
-- (a) means the levy payable by shareholder-employees and self-employed persons to purchase and maintain weekly compensation under sections 190 and 208 respectively:
+- (a) means the levy payable by shareholder-employees and self-employed persons to purchase and maintain weekly compensation under [sections 190](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102445) and [208](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102809) respectively:
 - (b) if the levy described in paragraph (a) is adjusted under [section 174A](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM6807075) or [175](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102418), means the amount of the levy before the levy is adjusted
 
 **weekly compensation day** means a day or part-day within a period recorded by the Corporation as the period, or a period, of weekly compensation on a qualifying claim
@@ -284,6 +284,7 @@ These regulations apply to the [section 167(4)(a)](../../../act/public/2001/49-i
 - Regulation 6(1) **minimum liable earnings** paragraph (a): revoked, on 1 April 2020, by [regulation 6(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/24-accident-compensation-experience-rating-amendment-regulations-2020.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2020 (LI 2020/24).
 - Regulation 6(1) **minimum liable earnings** paragraph (b)(iii): amended, on 7 August 2020, by [section 3](../../../act/public/2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Regulation 6(1) **minimum liable earnings** paragraph (c): inserted, on 7 August 2020, by [section 3](../../../act/public/2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Regulation 6(1) **minimum liable earnings** paragraph (c)(i): amended, on 25 March 2022, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/33-accident-compensation-experience-rating-amendment-regulations-2022.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2022 (SL 2022/33).
 - Regulation 6(1) **non-industry peer group**: revoked, on 1 April 2020, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/24-accident-compensation-experience-rating-amendment-regulations-2020.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2020 (LI 2020/24).
 - Regulation 6(1) **qualifying claim**: replaced, on 1 April 2020, by [regulation 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/24-accident-compensation-experience-rating-amendment-regulations-2020.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2020 (LI 2020/24).
 - Regulation 6(1) **whole group**: revoked, on 1 April 2020, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/24-accident-compensation-experience-rating-amendment-regulations-2020.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2020 (LI 2020/24).
@@ -328,7 +329,7 @@ These regulations apply to the [section 167(4)(a)](../../../act/public/2001/49-i
 
 (1) This regulation applies if the numbers the Corporation calculates under [regulation 7A(1) and (3)](#LMS330601) for the levy payer are both zero.
 
-(2) The Corporation must apply a discount of 10% to the section 167(4)(a) levy or the self-employed and shareholder-employee levy payable by the levy payer in the applicable levy year.
+(2) The Corporation must apply a discount of 10% to the [section 167(4)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870) levy or the self-employed and shareholder-employee levy payable by the levy payer in the applicable levy year.
 
 <details><summary>Amendment history</summary>
 
@@ -345,7 +346,7 @@ These regulations apply to the [section 167(4)(a)](../../../act/public/2001/49-i
 - (a) the number the Corporation calculates under [regulation 7A(2)](#LMS330601) for the levy payer is 71 or more; or
 - (b) the number the Corporation calculates under [regulation 7A(3)](#LMS330601) for the levy payer is 1 or more.
 
-(2) The Corporation must apply a loading of 10% to the section 167(4)(a) levy or the self-employed and shareholder-employee levy payable by the levy payer in the applicable levy year.
+(2) The Corporation must apply a loading of 10% to the [section 167(4)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870) levy or the self-employed and shareholder-employee levy payable by the levy payer in the applicable levy year.
 
 <details><summary>Amendment history</summary>
 
@@ -363,7 +364,7 @@ These regulations apply to the [section 167(4)(a)](../../../act/public/2001/49-i
 - (a) the number the Corporation calculates under [regulation 7A(2)](#LMS330601) for the levy payer is from 1 to 70 (inclusive); and
 - (b) the number the Corporation calculates under [regulation 7A(3)](#LMS330601) for the levy payer is zero.
 
-(2) The Corporation must not apply a discount under [regulation 8](#LMS158331) or a loading under [regulation 9](#LMS158332) to the section 167(4)(a) levy or the self-employed and shareholder-employee levy payable by the levy payer in the applicable levy year.
+(2) The Corporation must not apply a discount under [regulation 8](#LMS158331) or a loading under [regulation 9](#LMS158332) to the [section 167(4)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870) levy or the self-employed and shareholder-employee levy payable by the levy payer in the applicable levy year.
 
 <details><summary>Amendment history</summary>
 
@@ -690,7 +691,7 @@ The Corporation must determine the credibility weightings referred to in [regula
 
 (2) For the purposes of [regulation 12(6)](#LMS158351), the Corporation must round the levy payer’s experience period modifier as follows:
 
-- (a) if the experience period modifier is a negative number, the Corporation must apply a discount to the section 167(4)(a) levy payable by the levy payer in the applicable levy year in accordance with the following table:
+- (a) if the experience period modifier is a negative number, the Corporation must apply a discount to the [section 167(4)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870) levy payable by the levy payer in the applicable levy year in accordance with the following table:
 
   | **Result of calculation under regulation 15E** | **Discount to be applied** |
   | --- | --- |
@@ -700,7 +701,7 @@ The Corporation must determine the credibility weightings referred to in [regula
   | Over −0.25 and equal to or under −0.15 | −0.20 |
   | Over −0.15 and equal to or under −0.05 | −0.10 |
 
-- (b) if the experience period modifier is a positive number, the Corporation must apply a loading to the section 167(4)(a) levy payable by the levy payer in the applicable levy year in accordance with the following table:
+- (b) if the experience period modifier is a positive number, the Corporation must apply a loading to the [section 167(4)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870) levy payable by the levy payer in the applicable levy year in accordance with the following table:
 
   | **Result of calculation under regulation 15E** | **Loading to be applied** |
   | --- | --- |
@@ -722,7 +723,7 @@ The Corporation must determine the credibility weightings referred to in [regula
 
 #### 15G Application of discount or loading (if any)
 
-(1) The Corporation must not apply a discount or a loading to the section 167(4)(a) levy payable by the levy payer in the applicable levy year if the levy payer’s experience period modifier calculated under [regulation 15E](#LMS330710) is over −0.05 and equal to or under 0.05.
+(1) The Corporation must not apply a discount or a loading to the [section 167(4)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870) levy payable by the levy payer in the applicable levy year if the levy payer’s experience period modifier calculated under [regulation 15E](#LMS330710) is over −0.05 and equal to or under 0.05.
 
 (2) In all other cases, for the purposes of [regulation 12(7)](#LMS158351) the Corporation must apply the discount or loading to the levy paid or payable by the levy payer in the applicable levy year using the following formula:
 
@@ -2574,25 +2575,29 @@ If the Corporation’s exercise of its grouping power in [regulation 18](#LMS158
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 28 February 2019.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Accident Compensation (Experience Rating) Regulations 2019 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Accident Compensation (Experience Rating) Regulations 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Accident Compensation (Experience Rating) Amendment Regulations 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/33-accident-compensation-experience-rating-amendment-regulations-2022.md) (SL 2022/33)
 
 COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): [section 3](../../../act/public/2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426)
 
