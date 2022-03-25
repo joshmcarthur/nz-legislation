@@ -10,9 +10,9 @@ gazetted: "2010-03-25"
 
 # Biosecurity (Infringement Offences) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/67-biosecurity-infringement-offences-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/67-biosecurity-infringement-offences-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/67-biosecurity-infringement-offences-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/67/en/2018-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/67-biosecurity-infringement-offences-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/67-biosecurity-infringement-offences-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/67-biosecurity-infringement-offences-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/67/en/2022-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 December 2018
+**Version as at:** 25 March 2022
 
 Anand Satyanand, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 22nd day of March 2010
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -69,9 +69,9 @@ The fee specified in the third column of [Schedule 1](#DLM2806510) for an infrin
 
 #### 6 Infringement notices
 
-(1) The infringement notice for an infringement offence (other than a border infringement offence) must be in [form 1](#DLM2806513) set out in Schedule 2.
+(1) The infringement notice for an infringement offence (other than a border infringement offence) must be in [form 1](#LMS667153) set out in Schedule 2.
 
-(2) The infringement notice for a border infringement offence must be in [form 2](#DLM2806514) set out in Schedule 2.
+(2) The infringement notice for a border infringement offence must be in [form 2](#LMS667154) set out in Schedule 2.
 
 <a id="DLM2806510"></a>
 
@@ -100,319 +100,301 @@ The fee specified in the third column of [Schedule 1](#DLM2806510) for an infrin
 
 [r 6](#DLM2806509)
 
-<a id="DLM2806513"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 2: replaced, on 25 March 2022, by [regulation 4](../2022/40-biosecurity-infringement-offences-amendment-regulations-2022.md#LMS642846) of the Biosecurity (Infringement Offences) Amendment Regulations 2022 (SL 2022/40).
+
+</details>
+
+<a id="LMS667153"></a>
 
 ### 1 Infringement notice
 
 [Section 159](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316728), Biosecurity Act 1993
 
-Infringement notice No:
+|  |  |
+| --- | --- |
+| Infringement notice No: | Date of notice: |
 
-Date of infringement notice:
+###### Enforcement authority
 
-Issuing inspector:
+This infringement notice is issued by \[*full name of enforcement officer, identification number of enforcement officer, or full name of other person authorised to issue an infringement notice*\].
 
-Pax ref:
+Address for correspondence:
 
-This notice is issued to the person described below in respect of the alleged offence described below:
+###### Details of person infringement notice issued to
 
-Name:
+Full name:
 
-Address:
+Full address:
 
-Date of birth:
+†Date of birth:
 
-Proof of identity:
+\*†Gender:
 
-Occupation:
+\*†Occupation:
 
-###### Details of alleged offence
+\*Telephone number:
+
+|  |
+| --- |
+| \*Specify only if known. |
+| †Omit if the notice is served on a company or other body corporate. |
+
+###### Details of alleged infringement offence
+
+The offence is one against \[*specify provision*\].
 
 Date:
 
 Time:
 
-Day of week: S M T W T F S
+Place:
 
-Location:
+Nature of alleged infringement:
 
-Offence: \[*specify details of the relevant regulation and the nature of the offence*\].
+Infringement fee payable:
 
-The infringement fee payable for this offence is $\[*amount*\], and is payable to the Ministry of Agriculture and Forestry not later than 28 days after a reminder notice has been served.
+###### Service details
 
-Method of service: Personal/Postal service\*
+This infringement notice was served by \[*method of service*\] on \[*date*\].
 
-|  |
-| --- |
-| \*Select one. |
+###### Payment of infringement fee
 
-Served by: \[*full name or identifying number*\]
+This infringement fee is payable within 28 days after \[*date infringement notice served*\].
 
-On: \[*date*\]
+This infringement fee may be paid to \[*name of enforcement agency*\] by \[*specify method(s)*\].
 
-At: \[*full address of place where served*\]
+###### What you need to know
 
-###### Methods of payment
+If you pay the infringement fee in full as shown above, no further action will be taken. For a more detailed statement of your rights, *see* below. This includes—
 
-Infringement fees must be paid to the Ministry of Agriculture and Forestry using 1 of the following methods: \[*specify methods of payment and places at which payment may be made*\].
+- what happens if you are late paying the fee or do not pay the fee at all (*see* paragraphs 4 to 6):
+- what to do if you want to query this notice (*see* paragraphs 8 to 14).
 
-###### Remittance advice
+###### Statement of rights
 
-Infringement notice No:
+If there is anything in this statement you do not understand, you should consult a lawyer.
 
-Date of infringement notice:
+- (1) This notice sets out an alleged infringement offence.
 
-Pax ref:
+###### Payments
 
-Name of person who committed infringement offence:
+- (2) If you pay the infringement fee in full as shown above in **Payment of infringement fee**, no further enforcement action will be taken for the offence. Please note that unless you have an arrangement as described in paragraph 3, part payment of an infringement fee is not sufficient to avoid further enforcement action for the offence.
+- (3) If \[*name of enforcement agency*\] offers the ability to pay an infringement fee by instalments and you enter into an instalment arrangement,—
+  - (a) the time to pay will be agreed with \[*name of enforcement agency*\]:
+  - (b) the enforcement action in paragraphs 4 to 6 may be taken if you default on a payment:
+  - (c) you cannot request a court hearing about the infringement offence (*see* paragraph 13).
 
-Address:
+###### What happens if you do not pay on time
 
-The remittance advice must accompany payment by cheque. Please detach the remittance advice and send it with payment to:
-
-Ministry of Agriculture and Forestry
-
-PO Box 53137
-
-Manukau 2150
-
-New Zealand
-
-###### Important
-
-Please read the following information.
-
-###### Information
+- (4) If you do not pay the infringement fee on time as shown above and do not request a hearing (*see* paragraph 8 for your ability to do this), you will be served with a reminder notice (unless \[*name of enforcement agency*\] decides to take no further action to require payment for the alleged offence). Please note that in some circumstances if you do not receive a reminder notice you may still become liable to pay a fine and court costs as set out in paragraph 5.
+- (5) If you do not pay the infringement fee and do not request a hearing within 28 days after being served with the reminder notice,—
+  - (a) \[*name of enforcement agency*\] may, unless it decides to take no further action to require payment for the alleged offence, provide particulars of the reminder notice for filing in the District Court; and
+  - (b) if so, you will become liable to pay court costs as well as a fine.
+- (6) The fine will be equal to the amount of the infringement fee or the amount of the infringement fee remaining unpaid.
 
 ###### Defence
 
-- (1) You have a defence against any proceedings for the offence alleged in this notice if you can prove that the infringement fee has been paid to the Ministry of Agriculture and Forestry (**MAF**) using one of the methods of payment specified on this form before or within 14 days after you have been served with this notice.
+- (7) You have a complete defence against proceedings for the alleged infringement offence if the infringement fee has been paid in full to \[*name of enforcement agency*\] in the manner specified in this notice before, or within 28 days after, a reminder notice for the alleged offence is served on you. Late payment or payment made in any other manner is not a defence.
 
-  **Note**: Late payment or payment at any other address will not be a defence.
+###### Further action you may take
 
-###### Right to request hearing
+- (8) You may—
+  - (a) ask \[*name of enforcement agency*\] to consider any matter relating to the circumstances of the alleged offence; or
+  - (b) deny liability for the alleged offence and request a court hearing; or
+  - (c) admit liability for the alleged offence, but have a court consider written submissions as to penalty or otherwise.
+- (9) To take an action listed in paragraph 8, you must write to \[*name of enforcement agency*\] at the address shown on this notice. You must sign the written communication and it must be delivered within 28 days after you have been served with this notice, or within any further time that \[*name of enforcement agency*\] allows.
+- (10) If, in your written communication to \[*name of enforcement agency*\] referred to in paragraph 8, you deny liability for the alleged offence and request a court hearing, \[*name of enforcement agency*\] will serve you with a notice of hearing that sets out the place and time at which the court will hear the matter (unless \[*name of enforcement agency*\] decides to take no further action to require payment for the alleged offence).
 
-- (2) You have the right to request a hearing. A request for a hearing must be made in writing (in English), be signed by you, and be delivered to the Ministry of Agriculture and Forestry, PO Box 53137, Manukau 2150, New Zealand before or within 28 days after you have been served with a reminder notice.
-- (3) If you request a hearing, you may deny liability for the offence or admit liability and make submissions as to penalty or any other matter.
-- (4) If you deny liability for the offence, MAF will serve you with a notice of hearing setting out the place and time at which the matter will be heard by the court (unless MAF decides not to commence court proceedings).
+  **Note**: If the court finds you guilty of the offence, the court is entitled to take into account any maximum fine for the offence, and not just the infringement fee. So the court may impose a fine that is greater than the infringement fee. Also, if the court finds you guilty of the offence, costs will be imposed in addition to any penalty and you will be required to pay a hearing fee. You cannot get a conviction for an infringement offence.
 
-  **Note**: If the court finds you guilty of the offence, it may impose costs in addition to any fine.
+- (11) If you admit liability for the alleged offence but want the court to consider your submissions as to penalty or otherwise, you must, in your written communication to \[*name of enforcement agency*\],—
+  - (a) request a hearing; and
+  - (b) admit liability for the offence; and
+  - (c) set out the submissions you wish the court to consider.
+- (12) If you take the action in paragraph 11, \[*name of enforcement agency*\] will file your written communication with the court (unless \[*name of enforcement agency*\] decides to take no further action to require payment for the alleged offence). If you follow this process, there will be no oral hearing before the court.
 
-- (5) If you admit liability for the offence but want the court to consider your submissions, you should, in your request for a hearing,—
-  - (a) admit the offence; and
-  - (b) set out the written submissions you wish the court to consider.
+  **Note**: The court is entitled to take into account any maximum fine for the offence, and not just the infringement fee. So the court may impose a fine that is greater than the infringement fee. Also, costs will be imposed in addition to any penalty. You cannot get a conviction for an infringement offence.
 
-  MAF will then file your letter and request for hearing with the court (unless MAF decides not to commence court proceedings).
+- (13) If \[*name of enforcement agency*\] offers the ability to pay an infringement fee by instalments and you enter into an instalment arrangement, paragraphs 8(b) and (c) and 9 to 12 do not apply, and you are not entitled to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise).
 
-  There will be no oral hearing before the court if you follow this course of action.
+###### Contacting the enforcement authority
 
-  **Note:** The court may impose costs in addition to any fine.
-
-###### Consequences of taking no action
-
-- (6) If, within 28 days after being served with this notice, you have not paid the infringement fee and MAF has not received a request for a hearing, you will be served with a reminder notice (unless MAF decides not to pursue the matter).
-- (7) If, within 28 days after being served with a reminder notice, you have not paid the infringement fee and MAF has not received a request for a hearing, you will become liable to pay costs in addition to the infringement fee specified in this notice (unless MAF decides not to commence court proceedings against you).
-
-###### Questions and other correspondence
-
-- (8) When writing or making payment to MAF, please include—
-  - (a) the date of the infringement notice; and
+- (14) When writing, please specify—
+  - (a) the date of the alleged infringement offence; and
   - (b) the infringement notice number; and
-  - (c) the course of action you are taking in respect of the alleged offence; and
-  - (d) your full address for replies.
+  - (c) your full name and address for replies.
 
-###### Rights and obligations
+  **Note**: All correspondence regarding the infringement offence must be directed to \[*name of enforcement agency*\] at the address shown on this notice.
 
-- (9) Further details of your rights and obligations are set out in section 159 of the Biosecurity Act 1993 and section 21 of the Summary Proceedings Act 1957.
+###### Further details of your rights and obligations
 
-###### MAF's postal address
-
-All queries and correspondence regarding this notice must be directed to:
-
-Ministry of Agriculture and Forestry
-
-PO Box 53137
-
-Manukau 2150
-
-New Zealand
+- (15) Further details of your rights and obligations are set out in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 1: amended, on 13 December 2018, by [regulation 5(1)](../2018/228-biosecurity-infringement-offences-amendment-regulations-2018.md#LMS117695) of the Biosecurity (Infringement Offences) Amendment Regulations 2018 (LI 2018/228).
+- Schedule 2 form 1: replaced, on 25 March 2022, by [regulation 4](../2022/40-biosecurity-infringement-offences-amendment-regulations-2022.md#LMS642846) of the Biosecurity (Infringement Offences) Amendment Regulations 2022 (SL 2022/40).
 
 </details>
 
-<a id="DLM2806514"></a>
+<a id="LMS667154"></a>
 
 ### 2 Infringement notice for border infringement offence
 
 [Section 159A](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316729), Biosecurity Act 1993
 
-Infringement notice No:
+|  |  |
+| --- | --- |
+| Infringement notice No: | Date of notice: |
 
-Date of infringement notice:
+###### Enforcement authority
 
-Issuing inspector:
+This infringement notice is issued by \[*full name of enforcement officer, identification number of enforcement officer, or full name of other person authorised to issue an infringement notice*\].
 
-Pax ref:
+Address for correspondence:
 
-This notice is issued to the person described below in respect of the alleged offence described below:
+###### Details of person infringement notice issued to
 
-Name:
+Full name:
 
-Address:
+Full address:
 
-Date of birth:
+†Date of birth:
 
-Passport No:
+†Passport No:
 
-Country of issue:
+\*†Gender:
 
-Occupation:
+\*†Occupation:
 
-###### Details of alleged offence
+\*Telephone number:
+
+|  |
+| --- |
+| \*Specify only if known. |
+| †Omit if the notice is served on a company or other body corporate. |
+
+###### Details of alleged infringement offence
+
+The offence is one against \[*specify provision*\].
 
 Date:
 
 Time:
 
-Day of week: S M T W T F S
+Place:
 
-Location:
+Nature of alleged infringement:
 
-Offence: \[*specify details of the relevant regulation and the nature of the offence*\].
+Infringement fee payable:
 
-The infringement fee payable for this offence is $\[*amount*\], and is payable to the Ministry of Agriculture and Forestry within 14 days after \[*date*\] (earliest date notice delivered personally or posted).
+###### Service details
 
-Method of service: Personal/Postal service\*
+This infringement notice was served by \[*method of service*\] on \[*date*\].
 
-|  |
-| --- |
-| \*Select one. |
+###### Payment of infringement fee
 
-Served by: \[*full name or identifying number*\]
+This infringement fee is payable within 14 days after \[*date infringement notice served*\].
 
-On: \[*date*\]
+This infringement fee may be paid to \[*name of enforcement agency*\] by \[*specify method(s)*\].
 
-At: \[*full address of place where served*\]
+###### What you need to know
 
-###### Methods of payment
+If you pay the infringement fee in full as shown above, no further action will be taken. For a more detailed statement of your rights, *see* below. This includes—
 
-Infringement fees must be paid to the Ministry of Agriculture and Forestry using 1 of the following methods: \[*specify methods of payment and places at which payment may be made*\].
+- what happens if you are late paying the fee or do not pay the fee at all (*see* paragraphs 4 and 5):
+- what to do if you want to query this notice (*see* paragraphs 7 to 13).
 
-###### Immediate payment
+###### Statement of rights
 
-If this notice has been served on you at an airport approved under section 37 or 37A of the Biosecurity Act 1993, you may choose to make an immediate payment at the MAF Infringement Desk. Payment can be made in cash, by approved credit card, or by cheque.
+If there is anything in this statement you do not understand, you should consult a lawyer.
 
-###### Remittance advice
+- (1) This notice sets out an alleged infringement offence.
 
-Infringement notice No:
+###### Payments
 
-Date of infringement notice:
+- (2) If you pay the infringement fee in full as shown above in **Payment of infringement fee**, no further enforcement action will be taken for the offence. Please note that unless you have an arrangement as described in paragraph 3, part payment of an infringement fee is not sufficient to avoid further enforcement action for the offence.
+- (3) If \[*name of enforcement agency*\] offers the ability to pay an infringement fee by instalments and you enter into an instalment arrangement,—
+  - (a) the time to pay will be agreed with \[*name of enforcement agency*\]:
+  - (b) the enforcement action in paragraphs 4 and 5 may be taken if you default on a payment:
+  - (c) you cannot request a court hearing about the infringement offence (*see* paragraph 12).
 
-Pax ref:
+###### What happens if you do not pay on time
 
-Name of person who committed infringement offence:
-
-Address:
-
-The remittance advice must accompany payment by cheque. Please detach the remittance advice and send it with payment to:
-
-Ministry of Agriculture and Forestry
-
-PO Box 53137
-
-Manukau 2150
-
-New Zealand
-
-###### Important
-
-Please read the following information.
-
-###### Information
+- (4) If you do not pay the infringement fee and do not request a hearing within 14 days after being served with this notice,—
+  - (a) \[*name of enforcement agency*\] may, unless it decides to take no further action to require payment for the alleged offence, provide particulars of this notice for filing in the District Court; and
+  - (b) if so, you will become liable to pay court costs as well as a fine.
+- (5) The fine will be equal to the amount of the infringement fee or the amount of the infringement fee remaining unpaid.
 
 ###### Defence
 
-- (1) You have a defence against any proceedings for the offence alleged in this notice if you can prove that the infringement fee has been paid to the Ministry of Agriculture and Forestry (**MAF**), either—
-  - (a) using 1 of the methods of payment specified on this form before or within 14 days after you have been served with this notice; or
-  - (b) in person (if you were served with this notice at a port or airport approved under the Biosecurity Act 1993).
+- (6) You have a complete defence against proceedings for the alleged infringement offence if the infringement fee has been paid in full to \[*name of enforcement agency*\] in the manner specified in this notice and within 14 days after this notice is served on you. Late payment or payment made in any other manner is not a defence.
 
-  **Note**: Late payment or payment at any other address will not be a defence.
+###### Further action you may take
 
-###### Right to request hearing
+- (7) You may—
+  - (a) ask \[*name of enforcement agency*\] to consider any matter relating to the circumstances of the alleged offence; or
+  - (b) deny liability for the alleged offence and request a court hearing; or
+  - (c) admit liability for the alleged offence, but have a court consider written submissions as to penalty or otherwise.
+- (8) To take an action listed in paragraph 7, you must write to \[*name of enforcement agency*\] at the address shown on this notice. You must sign the written communication and it must be delivered within 14 days after you have been served with this notice, or within any further time that \[*name of enforcement agency*\] allows.
+- (9) If, in your written communication to \[*name of enforcement agency*\] referred to in paragraph 7, you deny liability for the alleged offence and request a court hearing, \[*name of enforcement agency*\] will serve you with a notice of hearing that sets out the place and time at which the court will hear the matter (unless \[*name of enforcement agency*\] decides to take no further action to require payment for the alleged offence).
 
-- (2) You have the right to request a hearing. A request for a hearing must be made in writing (in English), be signed by you, and be delivered to the Ministry of Agriculture and Forestry, PO Box 53137, Manukau 2150, New Zealand before or within 14 days after you have been served with this notice.
-- (3) If you request a hearing, you may deny liability for the offence or admit liability and make submissions as to penalty or any other matter.
-- (4) If you deny liability for the offence, MAF will serve you with a notice of hearing setting out the place and time at which the matter will be heard by the court (unless MAF decides not to commence court proceedings).
+  **Note**: If the court finds you guilty of the offence, the court is entitled to take into account any maximum fine for the offence, and not just the infringement fee. So the court may impose a fine that is greater than the infringement fee. Also, if the court finds you guilty of the offence, costs will be imposed in addition to any penalty and you will be required to pay a hearing fee. You cannot get a conviction for an infringement offence.
 
-  **Note**: If the court finds you guilty of the offence, it may impose costs in addition to any fine.
+- (10) If you admit liability for the alleged offence but want the court to consider your submissions as to penalty or otherwise, you must, in your written communication to \[*name of enforcement agency*\],—
+  - (a) request a hearing; and
+  - (b) admit liability for the offence; and
+  - (c) set out the submissions you wish the court to consider.
+- (11) If you take the action in paragraph 10, \[*name of enforcement agency*\] will file your written communication with the court (unless \[*name of enforcement agency*\] decides to take no further action to require payment for the alleged offence). If you follow this process, there will be no oral hearing before the court.
 
-- (5) If you admit liability for the offence but want the court to consider your submissions, you should, in your request for a hearing,—
-  - (a) admit the offence; and
-  - (b) set out the written submissions you wish the court to consider.
+  **Note**: The court is entitled to take into account any maximum fine for the offence, and not just the infringement fee. So the court may impose a fine that is greater than the infringement fee. Also, costs will be imposed in addition to any penalty. You cannot get a conviction for an infringement offence.
 
-  MAF will then file your letter with the court (unless MAF decides not to commence court proceedings).
+- (12) If \[*name of enforcement agency*\] offers the ability to pay an infringement fee by instalments and you enter into an instalment arrangement, paragraphs 7(b) and (c) and 8 to 11 do not apply, and you are not entitled to request a hearing to deny liability or to ask the court to consider any submissions (as to penalty or otherwise).
 
-  There will be no oral hearing before the court if you follow this course of action.
+###### Contacting the enforcement authority
 
-  **Note**: The court may impose costs in addition to any fine.
-
-###### Consequences of taking no action
-
-- (6) If, within 14 days after being served with this notice, you have not paid the infringement fee and MAF has not received a request for a hearing, you will become liable to pay costs in addition to the infringement fee specified in this notice (unless MAF decides not to commence court proceedings against you).
-
-###### Questions and other correspondence
-
-- (7) When writing or making payment to MAF, please include—
-  - (a) the date of the infringement notice; and
+- (13) When writing, please specify—
+  - (a) the date of the alleged infringement offence; and
   - (b) the infringement notice number; and
-  - (c) the course of action you are taking in respect of the alleged offence; and
-  - (d) your full address for replies.
+  - (c) your full name and address for replies.
 
-###### Rights and obligations
+  **Note**: All correspondence regarding the infringement offence must be directed to \[*name of enforcement agency*\] at the address shown on this notice.
 
-- (8) Further details of your rights and obligations are set out in section 159A of the Biosecurity Act 1993 and section 21 of the Summary Proceedings Act 1957.
+###### Further details of your rights and obligations
 
-###### MAF's postal address
-
-All queries and correspondence regarding this notice must be directed to:
-
-Ministry of Agriculture and Forestry
-
-PO Box 53137
-
-Manukau 2150
-
-New Zealand
+- (14) Further details of your rights and obligations are set out in [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 2: amended, on 13 December 2018, by [regulation 5(2)](../2018/228-biosecurity-infringement-offences-amendment-regulations-2018.md#LMS117695) of the Biosecurity (Infringement Offences) Amendment Regulations 2018 (LI 2018/228).
+- Schedule 2 form 2: replaced, on 25 March 2022, by [regulation 4](../2022/40-biosecurity-infringement-offences-amendment-regulations-2022.md#LMS642846) of the Biosecurity (Infringement Offences) Amendment Regulations 2022 (SL 2022/40).
 
 </details>
 
 Martin Bell,<br> for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 25 March 2010.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Biosecurity (Infringement Offences) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Biosecurity (Infringement Offences) Regulations 2010 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Biosecurity (Infringement Offences) Amendment Regulations 2022](../2022/40-biosecurity-infringement-offences-amendment-regulations-2022.md#LMS642840) (SL 2022/40)
 
 [Biosecurity (Infringement Offences) Amendment Regulations 2018](../2018/228-biosecurity-infringement-offences-amendment-regulations-2018.md#LMS117687) (LI 2018/228)
