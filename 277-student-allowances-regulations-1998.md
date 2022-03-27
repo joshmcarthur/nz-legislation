@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2021-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2022-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2021
+**Version as at:** 27 March 2022
 
 Michael Hardie Boys, Governor-General
 
@@ -163,7 +163,7 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (a) means having a partner; and
 - (b) for the avoidance of doubt, does not include a person who is in a civil union or a de facto relationship (as defined in [section 29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999) but who does not have a partner (as defined in this subclause)
 
-**permanent resident** means a person who meets the description in [regulation 12(1)(a)(ii), (iii), or (iv)](#DLM260337)
+**permanent resident** means a person who meets the description in [regulation 12(1)(a)(ii), (iii), (iv), (vii)(A), or (viii)](#DLM260337)
 
 **personal income**, in relation to any student, means the personal income of that student which is derived in New Zealand or overseas, whether or not taxable; and—
 
@@ -353,6 +353,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **partner** paragraph (b): amended, on 1 January 2009, by [regulation 4(2)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
 - Regulation 2(1) **partnered**: substituted, on 1 April 2007, by [regulation 9](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418349) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
 - Regulation 2(1) **permanent resident**: inserted, on 27 October 2016, by [regulation 4](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966229) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
+- Regulation 2(1) **permanent resident**: amended, on 27 March 2022, by [regulation 4](../2022/66-student-allowances-amendment-regulations-no-2-2022.md#LMS655594) of the Student Allowances Amendment Regulations (No 2) 2022 (SL 2022/66).
 - Regulation 2(1) **personal income**: amended, on 7 October 2004, by [regulation 3(1)(a)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 2(1) **personal income** paragraph (aa): inserted, on 7 October 2004, by [regulation 3(1)(b)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 2(1) **personal income** paragraph (a): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
@@ -754,6 +755,10 @@ SR 1991/295 rr 34, 36
   - (vi) satisfies the chief executive that the student is a person who—
     - (A) holds a residence class visa (other than a Christchurch response visa) under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); and
     - (B) would have been eligible for a Christchurch response visa if the student did not hold a residence class visa (other than a Christchurch response visa) under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); and
+  - (vii) satisfies the chief executive that the student holds a temporary entry class visa and—
+    - (A) has been recognised under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) as a person who is a refugee or protected person; or
+    - (B) is residing in New Zealand, is a specified family member of a person who has been recognised under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) as a refugee or protected person, and is eligible to transition to a residence class visa with that person; or
+  - (viii) satisfies the chief executive that the student holds a residence class visa that was transitioned from a temporary entry class visa at the time when a family member recognised under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) as a refugee or protected person was issued with a residence class visa; and
 - (ab) if the allowance is in respect of a course of study commencing on or after 1 January 2014, he or she is, when the course of study commences, under the age specified in [section 7(1)](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113987) of the New Zealand Superannuation and Retirement Income Act 2001; and
 - (b) he or she makes an application for an allowance in accordance with [Part 7](#DLM260393); and
 - (c) he or she either—
@@ -779,6 +784,16 @@ SR 1991/295 rr 34, 36
 - (a) [regulation 47B](#DLM5575628) (which relates to the effect of the 1 September 2013 changes to residence-related eligibility periods); and
 - (b) [regulation 47C](#DLM5575629) (which contains an exception to the ineligibility ground introduced on 1 September 2013).
 
+(5) In subsection (1)(a)(vii)(B),—
+
+**specified family member**, in relation to a person who has been recognised under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) as a refugee or protected person, means—
+
+- (a) the husband or wife of that person:
+- (b) the civil union partner of that person:
+- (c) the de facto partner of that person:
+- (d) a child of that person:
+- (e) a parent or sibling of that person, if the person is a dependent child.
+
 SR 1991/295 rr 9, 22(3)
 
 <details><summary>Amendment history</summary>
@@ -792,6 +807,8 @@ SR 1991/295 rr 9, 22(3)
 - Regulation 12(1)(a)(iv)(A): amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 6](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946728) of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 12(1)(a)(v): inserted, on 21 September 2020, by [regulation 5](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370869) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
 - Regulation 12(1)(a)(vi): inserted, on 21 September 2020, by [regulation 5](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370869) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
+- Regulation 12(1)(a)(vii): inserted, on 27 March 2022, by [regulation 5(1)](../2022/66-student-allowances-amendment-regulations-no-2-2022.md#LMS655597) of the Student Allowances Amendment Regulations (No 2) 2022 (SL 2022/66).
+- Regulation 12(1)(a)(viii): inserted, on 27 March 2022, by [regulation 5(1)](../2022/66-student-allowances-amendment-regulations-no-2-2022.md#LMS655597) of the Student Allowances Amendment Regulations (No 2) 2022 (SL 2022/66).
 - Regulation 12(1)(ab): inserted, on 1 September 2013, by [regulation 5(3)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499210) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
 - Regulation 12(1)(b): amended, on 1 July 2015, by [regulation 5(1)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486039) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 - Regulation 12(1)(c): amended, on 1 July 2015, by [regulation 5(2)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486039) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
@@ -802,6 +819,7 @@ SR 1991/295 rr 9, 22(3)
 - Regulation 12(3)(a)(ii): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 12(3)(b): amended, on 1 October 2002, by [regulation 4](../2002/257-student-allowances-amendment-regulations-no-2-2002.md#DLM142946) of the Student Allowances Amendment Regulations (No 2) 2002 (SR 2002/257).
 - Regulation 12(4): inserted, on 1 September 2013, by [regulation 5(4)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499210) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
+- Regulation 12(5): inserted, on 27 March 2022, by [regulation 5(2)](../2022/66-student-allowances-amendment-regulations-no-2-2022.md#LMS655597) of the Student Allowances Amendment Regulations (No 2) 2022 (SL 2022/66).
 
 </details>
 
@@ -1845,6 +1863,32 @@ SR 1991/295 r 52
 
 </details>
 
+<a id="LMS667757"></a>
+
+## Part 6 Provision relating to Student Allowances Amendment Regulations (No 2) 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 6: inserted, on 27 March 2022, by [regulation 6(a)](../2022/66-student-allowances-amendment-regulations-no-2-2022.md#LMS655598) of the Student Allowances Amendment Regulations (No 2) 2022 (SL 2022/66).
+
+</details>
+
+<a id="LMS667756"></a>
+
+#### 6 Amendments apply only to study starting on or after 1 May 2022
+
+(1) This clause applies to the amendments to these regulations made by the [Student Allowances Amendment Regulations (No 2) 2022](../2022/66-student-allowances-amendment-regulations-no-2-2022.md#LMS655587).
+
+(2) The amendments apply only to study starting on or after 1 May 2022.
+
+(3) Subclause (2) applies even if the enrolment concerned was applied for or permitted, or both, before 1 May 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: inserted, on 27 March 2022, by [regulation 6(a)](../2022/66-student-allowances-amendment-regulations-no-2-2022.md#LMS655598) of the Student Allowances Amendment Regulations (No 2) 2022 (SL 2022/66).
+
+</details>
+
 <a id="DLM260819"></a>
 
 ## Schedule 2 Amounts of certain grants
@@ -2280,6 +2324,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Student Allowances Amendment Regulations (No 2) 2022](../2022/66-student-allowances-amendment-regulations-no-2-2022.md#LMS655587) (SL 2022/66)
 
 [Student Allowances Amendment Regulations (No 2) 2021](../2021/396-student-allowances-amendment-regulations-no-2-2021.md#LMS598818) (SL 2021/396)
 
