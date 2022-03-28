@@ -10,9 +10,9 @@ gazetted: "2022-02-24"
 
 # COVID-19 Support Payments Scheme (Omicron Outbreak) Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/45-covid-19-support-payments-scheme-omicron-outbreak-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/45-covid-19-support-payments-scheme-omicron-outbreak-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/45-covid-19-support-payments-scheme-omicron-outbreak-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/45/en/2022-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/45-covid-19-support-payments-scheme-omicron-outbreak-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/45-covid-19-support-payments-scheme-omicron-outbreak-order-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/45-covid-19-support-payments-scheme-omicron-outbreak-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/45/en/2022-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 March 2022
+**Version as at:** 28 March 2022
 
 Cindy Kiro, Governor-General
 
@@ -66,7 +66,7 @@ This order comes into force on 28 February 2022.
 
 **part-time equivalent worker** means a person who is an employee and who regularly works less than 20 hours per week
 
-**specified person** means a person described in [clause 5](#LMS648159), [5A](#LMS659023), or 5B.
+**specified person** means a person described in [clause 5](#LMS648159), [5A](#LMS659023), or [5B](#LMS667569).
 
 (2) For the purposes of this order, a part-time equivalent worker must be treated as 0.6 of a full-time equivalent worker.
 
@@ -154,18 +154,40 @@ This order comes into force on 28 February 2022.
 
 </details>
 
+<a id="LMS667569"></a>
+
+#### 5B Class of persons who may apply for third grant (specified persons)
+
+(1) A person described in [clause 5(2)](#LMS648159) may apply for a third grant under the CSP scheme.
+
+(2) The person must have—
+
+- (a) experienced the revenue decline specified in [clause 6](#LMS648160) as a result of 1 or more of the COVID-19 circumstances described in [clause 4(1)](#LMS648154); and
+- (b) been operating the business or organisation in relation to which the revenue is received for a period of at least 1 month before 16 February 2022 (but *see* [clause 9](#LMS648164) if the person has not); and
+- (c) taken all reasonably practicable steps (if any) to minimise revenue losses.
+
+(3) [Clause 5(4) and (6)](#LMS648159) applies in relation to an application for a third grant under the CSP scheme.
+
+(4) [Clause 5(5)](#LMS648159) does not apply in relation to an application for a third grant under the CSP scheme.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5B: inserted, on 28 March 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/54-covid-19-support-payments-scheme-omicron-outbreak-amendment-order-2022.md) of the COVID-19 Support Payments Scheme (Omicron Outbreak) Amendment Order 2022 (SL 2022/54).
+
+</details>
+
 <a id="LMS648160"></a>
 
 #### 6 Revenue decline required before specified person applies for grant
 
-(1) For the purposes of [clauses 5(3)(a)](#LMS648159), [5A(2)(a)](#LMS659023), and 5B(2)(a), a specified person must have experienced a minimum 40% decline in revenue in relation to their business or organisation, which is calculated by comparing the following:
+(1) For the purposes of [clauses 5(3)(a)](#LMS648159), [5A(2)(a)](#LMS659023), and [5B(2)(a)](#LMS667569), a specified person must have experienced a minimum 40% decline in revenue in relation to their business or organisation, which is calculated by comparing the following:
 
 - (a) the revenue received by the person during a 7-day period—
   - (i) nominated by the person in accordance with the eligibility requirements set by the Commissioner; and
   - (ii) that falls—
     - (A) in a case where [clause 5(3)(a)](#LMS648159) applies, during the period beginning on 16 February 2022 and ending at the close of 4 April 2022:
     - (B) in a case where [clause 5A(2)(a)](#LMS659023) applies, during the period beginning on 7 March 2022 and ending at the close of 4 April 2022:
-    - (C) in a case where clause 5B(2)(a) applies, during the period beginning on 21 March 2022 and ending at the close of 4 April 2022:
+    - (C) in a case where [clause 5B(2)(a)](#LMS667569) applies, during the period beginning on 21 March 2022 and ending at the close of 4 April 2022:
 - (b) the revenue received by the person during a 7-day period—
   - (i) nominated by the person in accordance with the eligibility requirements set by the Commissioner; and
   - (ii) that falls during any of the following:
@@ -217,7 +239,7 @@ This order comes into force on 28 February 2022.
 
 <a id="LMS648164"></a>
 
-#### 9 Businesses acquired after 16 January 2022
+#### 9 Businesses acquired after 15 February 2021
 
 (1) [Clause 6](#LMS648160) applies with the modifications in this clause if—
 
@@ -226,9 +248,21 @@ This order comes into force on 28 February 2022.
 - (c) the applicant acquired that business or organisation from another person (the **vendor**) after 16 January 2022; and
 - (d) the nature and character of the business or organisation has not substantially changed between the comparator period and the affected revenue period.
 
+(1A) [Clause 6](#LMS648160) also applies with the modifications in this clause if—
+
+- (a) the person applying for the grant (the **applicant**) acquired a business or organisation from another person (the **vendor**) after 15 February 2021 but before 17 January 2022; and
+- (b) the nature and character of the business or organisation has not substantially changed between the comparator period and the affected revenue period.
+
 (2) Any revenue received by the vendor from operating that business or organisation in a comparator period is treated as having been received by the applicant for the purposes of the calculation involving that comparator period.
 
 (3) For the purposes of this clause, whether a business or an organisation has been acquired, and whether the nature and character of the business or organisation has not substantially changed, must be established in accordance with the terms and conditions determined by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Clause 9 heading: amended, on 28 March 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/84-covid-19-support-payments-scheme-omicron-outbreak-amendment-order-no-2-2022.md) of the COVID-19 Support Payments Scheme (Omicron Outbreak) Amendment Order (No 2) 2022 (SL 2022/84).
+- Clause 9(1A): inserted, on 28 March 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/84-covid-19-support-payments-scheme-omicron-outbreak-amendment-order-no-2-2022.md) of the COVID-19 Support Payments Scheme (Omicron Outbreak) Amendment Order (No 2) 2022 (SL 2022/84).
+
+</details>
 
 Michael Webster,<br>Clerk of the Executive Council.
 
@@ -253,5 +287,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Support Payments Scheme (Omicron Outbreak) Amendment Order (No 2) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/84-covid-19-support-payments-scheme-omicron-outbreak-amendment-order-no-2-2022.md) (SL 2022/84)
 
 [COVID-19 Support Payments Scheme (Omicron Outbreak) Amendment Order 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/54-covid-19-support-payments-scheme-omicron-outbreak-amendment-order-2022.md) (SL 2022/54)
