@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2021-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2022-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 December 2021
+**Version as at:** 30 March 2022
 
 **Assent:** 6 September 2006
 
@@ -88,6 +88,8 @@ This Act is the KiwiSaver Act 2006.
 
 **administration manager** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
+**assessment** has the same meaning as in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
+
 **Australian complying superannuation scheme** means—
 
 - (a) an entity that is a complying superannuation fund for the purposes of Part 5, Division 2 of the Superannuation Industry (Supervision) Act 1993 (Aust) and that is regulated by the Australian Prudential Regulation Authority:
@@ -148,6 +150,7 @@ This Act is the KiwiSaver Act 2006.
 
 - (a) means an employer’s superannuation contribution made by an employer for an employee’s KiwiSaver scheme or complying superannuation fund; and
 - (b) includes a compulsory employer contribution under [subpart 3A](#DLM1233468) of Part 3; and
+- (bb) if the employer knows that the employee has opted out, does not include an amount that would otherwise be an employer contribution; and
 - (c) does not include an amount that does not count as a contribution under [section 68(2)](#DLM379042)
 
 **employer contributor**, in relation to a KiwiSaver scheme, means an employer who—
@@ -329,6 +332,7 @@ This Act is the KiwiSaver Act 2006.
 <details><summary>Amendment history</summary>
 
 - Section 4(1) **administration manager**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **assessment**: inserted, on 30 March 2022, by [section 246(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544279) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 4(1) **Australian complying superannuation scheme**: replaced, on 8 December 2021, by [section 192(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352737) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 4(1) **benefit**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) **complying superannuation fund**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -353,6 +357,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **employer** paragraph (c): amended, on 1 April 2019, by [section 374(1)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175825) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) **employer** paragraph (c): amended, on 1 April 2008, by [section 27(5)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **employer contribution**: inserted, on 1 April 2008, by [section 27(6)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) **employer contribution** paragraph (bb): inserted, on 30 March 2022, by [section 246(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544279) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 4(1) **employer contribution** paragraph (c): replaced, on 1 April 2020, by [section 4(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217722) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 4(1) **employer monthly schedule**: repealed, on 1 April 2019, by [section 374(1)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175825) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) **employer’s superannuation contribution**: inserted, on 1 April 2008, by [section 27(7)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -1665,6 +1670,7 @@ This subpart applies when, because of a mistake,—
 - (b) the automatic enrolment rules have been applied to a person who, at the time, does not meet the requirements of—
   - (i) 1 or more of [section 10(a), (b), and (c)(ii)](#DLM378830):
   - (ii) [section 10(c)(i)](#DLM378830):
+- (bb) the rule in [section 33](#DLM378872) allowing opt-in has been applied prior to 1 July 2019 to a person who, at the time, did not meet the requirements of section 33(a):
 - (c) *\[Repealed\]*
 - (d) the rule in [section 34](#DLM378873) allowing opt-in has been applied to a person who, at the time, does not meet the requirements of [section 10(c)(i)](#DLM378830).
 
@@ -1673,6 +1679,7 @@ This subpart applies when, because of a mistake,—
 - Section 59A: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 59A(a): replaced, on 2 June 2016, by [section 212](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516270) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 59A(b): replaced, on 2 June 2016, by [section 212](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516270) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 59A(bb): inserted (with effect on 1 September 2021), on 30 March 2022, by [section 247](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS615486) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 59A(c): repealed, on 1 July 2019, by [section 312](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55656) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5 ).
 - Section 59A(d): inserted, on 2 June 2016, by [section 212](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516270) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
@@ -1684,13 +1691,13 @@ This subpart applies when, because of a mistake,—
 
 (1) As soon as practicable after anyone discovers the mistake, they must notify the Commissioner or the relevant KiwiSaver scheme provider.
 
-(2) The person described in [section 59A](#DLM1144698) is treated as a person who meets the requirements of [section 6](#DLM378821), the requirements for the application of the automatic enrolment rules, or the age requirement for the application of the opt-in rule in [section 34](#DLM378873), for a period—
+(2) The person described in [section 59A](#DLM1144698) is treated as a person who meets the requirements of [section 6](#DLM378821), the requirements for the application of the automatic enrolment rules, the age requirement for the application of the opt-in rule in [section 33](#DLM378872), or the age requirement for the application of the opt-in rule in [section 34](#DLM378873), for a period—
 
 - (a) starting on the earliest day on which this Act applies, the automatic enrolment rules, or the rule allowing opt-in were applied to the person because of the mistake described in [section 59A](#DLM1144698); and
 - (ab) for a person referred to in [section 59A(a)](#DLM1144698), ending on the earlier of—
   - (i) the day the mistake is discovered by the person’s KiwiSaver scheme provider:
   - (ii) the day the mistake is notified to the provider by the Commissioner or another person; and
-- (b) for a person referred to in [section 59A(b)(i), and (d)](#DLM1144698), ending on the earlier of—
+- (b) for a person referred to in [section 59A(b)(i), (bb), and (d)](#DLM1144698), ending on the earlier of—
   - (i) the 92nd day after the mistake is discovered by the person’s KiwiSaver scheme provider:
   - (ii) the 92nd day after the mistake is notified to the provider by the Commissioner or another person:
   - (iii) the day the provider pays the amount of the member's accumulation, less the amount that was transferred from an Australian complying superannuation scheme for the person to the Commissioner; and
@@ -1701,8 +1708,10 @@ This subpart applies when, because of a mistake,—
 <details><summary>Amendment history</summary>
 
 - Section 59B: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 59B(2): amended (with effect on 1 September 2021), on 30 March 2022, by [section 248(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS615539) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 59B(2): amended, on 1 July 2019, by [section 313(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55657) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 59B(2)(ab): inserted, on 1 April 2020, by [section 16(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217728) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 59B(2)(b): amended (with effect on 1 September 2021), on 30 March 2022, by [section 248(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS615539) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 59B(2)(b): amended, on 1 April 2020, by [section 16(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217728) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 59B(2)(b): amended, on 1 July 2019, by [section 313(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55657) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 59B(2)(b): amended, on 2 June 2016, by [section 213(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516271) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -1720,15 +1729,16 @@ This subpart applies when, because of a mistake,—
 
 (1) This section applies if,—
 
-- (a) during the period of initial back-dated validation under [section 59B](#DLM1144699), the person described in [section 59A](#DLM1144698) is a person to whom the automatic enrolment rules were applied because of the mistake described in section 59A(b)(i), and—
-  - (i) they are less than the New Zealand superannuation qualification age; and
+- (a) during the period of initial back-dated validation under [section 59B](#DLM1144699), the person described in [section 59A](#DLM1144698) is a person to whom the automatic enrolment rules were applied because of the mistake described in [section 59A(b)(i)](#DLM1144698), or the opt-in rule in [section 33](#DLM378872) was applied to a person because of the mistake described in section 59A(bb), and—
+  - (i) *\[Repealed\]*
   - (ii) they do not opt out; and
 - (b) the person described in [section 59A](#DLM1144698) is not a person to whom this Act has been applied because of a mistake described in section 59A(a).
 
 (2) The person is treated as a person—
 
 - (a) in relation to whom no mistake described in [section 59A(b)(i)](#DLM1144698) was made; and
-- (b) who, at the time, met the requirements of the automatic enrolment rules described in [section 59A(b)(i)](#DLM1144698).
+- (b) who, at the time, met the requirements of the automatic enrolment rules described in [section 59A(b)(i)](#DLM1144698); and
+- (c) in relation to whom no mistake described in [section 59A(bb)](#DLM1144698) was made.
 
 (3) The Commissioner must notify the provider that this section applies.
 
@@ -1738,9 +1748,13 @@ This subpart applies when, because of a mistake,—
 
 - Section 59C: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 59C(1): replaced, on 1 April 2020, by [section 17(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217729) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 59C(1)(a): amended (with effect on 1 September 2021), on 30 March 2022, by [section 249(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS615485) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 59C(1)(a)(i): repealed (with effect on 1 September 2021), on 30 March 2022, by [section 249(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS615485) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 59C(2): replaced, on 2 June 2016, by [section 214(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516272) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 59C(2)(a): amended, on 1 April 2020, by [section 17(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217729) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 59C(2)(b): amended, on 1 April 2020, by [section 17(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217729) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 59C(2)(b): amended (with effect on 1 September 2021), on 30 March 2022, by [section 249(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS615485) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 59C(2)(c): inserted (with effect on 1 September 2021), on 30 March 2022, by [section 249(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS615485) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -1798,7 +1812,7 @@ This subpart applies when, because of a mistake,—
 (1) This section applies when—
 
 - (aa) in relation to a person described in [section 59A(a)](#DLM1144698), the period described in [section 59B(2)(a) and (ab)](#DLM1144699) has ended:
-- (a) in relation to a person to whom the automatic enrolment rules were applied because of the mistake described in [section 59A(b)(i)](#DLM1144698), confirmed backdated validation under [section 59C](#DLM1145300) does not occur in the period of initial back-dated validation under [section 59B](#DLM1144699):
+- (a) in relation to a person to whom the automatic enrolment rules were applied because of the mistake described in [section 59A(b)(i)](#DLM1144698), or the opt-in rule in [section 33](#DLM378872) was applied to a person because of the mistake described in section 59A(bb), confirmed backdated validation under [section 59C](#DLM1145300) does not occur in the period of initial back-dated validation under [section 59B](#DLM1144699):
 - (b) in relation to a person described in [section 59CB(1)](#DLM6866927), the person opts out under section 59CB(3).
 
 (2) The relevant provider must immediately—
@@ -1839,6 +1853,7 @@ This subpart applies when, because of a mistake,—
 - Section 59D(1): replaced, on 2 June 2016, by [section 216(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516275) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 59D(1)(aa): inserted, on 1 April 2020, by [section 18(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217730) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 59D(1)(a): replaced, on 1 April 2020, by [section 18(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217730) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 59D(1)(a): amended (with effect on 1 September 2021), on 30 March 2022, by [section 250](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS615811) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 59D(2)(a)(i): amended, on 1 July 2013, by [section 184(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546439) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 59D(2)(b): replaced, on 1 July 2013, by [section 184(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546439) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 59D(2)(c): inserted, on 1 July 2013, by [section 184(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546439) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -2075,7 +2090,7 @@ The employer must make deductions of contributions from each payment of the empl
 
 (3) However, the following do not apply to any amount required to be deducted under this subpart:
 
-- (a) [sections BC 1](../2007/97-income-tax-act-2007.md#DLM1512331), [LA 6](../2007/97-income-tax-act-2007.md#DLM1517903),[RA 2](../2007/97-income-tax-act-2007.md#DLM1519728), [RD 9](../2007/97-income-tax-act-2007.md#DLM1519959), [RD 10](../2007/97-income-tax-act-2007.md#DLM1519961), [RD 10B](../2007/97-income-tax-act-2007.md#DLM7273014), [RD 13](../2007/97-income-tax-act-2007.md#DLM1519968), [RD 16](../2007/97-income-tax-act-2007.md#DLM1519974), [RD 17](../2007/97-income-tax-act-2007.md#DLM1519976), and [RD 18](../2007/97-income-tax-act-2007.md#DLM1519978) of the Income Tax Act 2007 and subpart 3D and schedule 5 of the Tax Administration Act 1994; and
+- (a) [sections BC 1](../2007/97-income-tax-act-2007.md#DLM1512331), [LA 6](../2007/97-income-tax-act-2007.md#DLM1517903),[RA 2](../2007/97-income-tax-act-2007.md#DLM1519728), [RD 9](../2007/97-income-tax-act-2007.md#DLM1519959), [RD 10](../2007/97-income-tax-act-2007.md#DLM1519961), [RD 10B](../2007/97-income-tax-act-2007.md#DLM7273014), [RD 13](../2007/97-income-tax-act-2007.md#DLM1519968), [RD 16](../2007/97-income-tax-act-2007.md#DLM1519974), [RD 17](../2007/97-income-tax-act-2007.md#DLM1519976), and [RD 18](../2007/97-income-tax-act-2007.md#DLM1519978) of the Income Tax Act 2007 and [subpart 3D](../1994/166-tax-administration-act-1994.md#LMS191855) and [schedule 5](../1994/166-tax-administration-act-1994.md#LMS195590) of the Tax Administration Act 1994; and
 - (b) [sections 139C](../1994/166-tax-administration-act-1994.md#DLM356158), [140 to 140DB](../1994/166-tax-administration-act-1994.md#DLM356176), [141FD](../1994/166-tax-administration-act-1994.md#DLM356602), [141JA](../1994/166-tax-administration-act-1994.md#DLM356619), [142E](../1994/166-tax-administration-act-1994.md#DLM356676), [144](../1994/166-tax-administration-act-1994.md#DLM356913), and [150B](../1994/166-tax-administration-act-1994.md#DLM356945) of the Tax Administration Act 1994.
 
 (4) Any deduction made under this subpart is not part of or included in any amount of tax withheld under the PAYE rules on account of income tax.
@@ -2190,6 +2205,8 @@ Any amount that is held by the Commissioner under [section 70(2)](#DLM379044) is
   - (i) for an amount included in the information as a deduction, has been deducted from salary or wages under [subpart 1](#DLM379030):
   - (ii) for an amount included in the information as an employer contribution, that the employer to whom the information relates has sufficient funds available, at the time at which that employer makes the payment of salary or wages to which the contribution relates, to be able to pay to the Commissioner.
 
+(1B) For the purposes of subsection (1)(a)(ii), an amount of an employer contribution for an employee includes a contribution payable on or before 31 March 2020 that remains unpaid on 1 April 2020 in relation to which the relevant information referred to in subsection (1)(b) and (c) has been provided to the Commissioner.
+
 (2) As soon as practicable after receiving employment income information in relation to an amount described in subsection (1), the Commissioner must enter the amount in the holding account in respect of the person, as applicable,—
 
 - (a) from whose salary or wages the deduction was made; or
@@ -2207,6 +2224,7 @@ Any amount that is held by the Commissioner under [section 70(2)](#DLM379044) is
 
 - Section 73 heading: replaced, on 1 April 2020, by [section 23(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217737) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 73(1): replaced, on 1 April 2020, by [section 23(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217737) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 73(1B): inserted, on 30 March 2022, by [section 251](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS657704) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 73(2): replaced, on 1 April 2020, by [section 23(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217737) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 73(3): amended, on 1 April 2020, by [section 23(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217737) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 73(3): amended (with effect on 1 July 2007), on 19 December 2007, by [section 51](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107249) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -2304,11 +2322,13 @@ Any amount that is held by the Commissioner under [section 70(2)](#DLM379044) is
 (3) The amount is treated, for the purposes of [section 73](#DLM379051), as having been received by the Commissioner,—
 
 - (a) for employment income information received by the Commissioner that includes the date of the payday for the payment of salary or wages to which the deduction or employer contribution relates, on that date; or
+- (ab) for an employer contribution referred to in [section 73(1B)](#DLM379051), on 1 April 2020; or
 - (b) otherwise, on the 15th day of the month in which the payment of salary or wages to which the deduction or employer contribution relates was made.
 
 <details><summary>Amendment history</summary>
 
 - Section 78: replaced, on 1 April 2020, by [section 27](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217742) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 78(3)(ab): inserted, on 30 March 2022, by [section 252](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS657705) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -2330,9 +2350,12 @@ The Commissioner must supply, to the provider of a KiwiSaver scheme to which the
 
 (2) However, if a request is made under [section 173L](../1994/166-tax-administration-act-1994.md#DLM357958) of the Tax Administration Act 1994, the Commissioner may apply any amount of that contribution in accordance with that request.
 
+(3) This section is subject to [section 91B](#LMS672908).
+
 <details><summary>Amendment history</summary>
 
 - Section 80(1): amended (with effect on 1 July 2007), on 19 December 2007, by [section 54](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107252) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 80(3): inserted, on 30 March 2022, by [section 253](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544280) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -2349,11 +2372,14 @@ The Commissioner must supply, to the provider of a KiwiSaver scheme to which the
 
 (3) However, if a request is made under [section 173L](../1994/166-tax-administration-act-1994.md#DLM357958) of the Tax Administration Act 1994, the Commissioner may apply any amount of that contribution in accordance with that request.
 
+(4) This section is subject to [section 91B](#LMS672908).
+
 <details><summary>Amendment history</summary>
 
 - Section 81 heading: replaced, on 1 April 2020, by [section 28(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217743) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 81(1): replaced, on 1 April 2020, by [section 28(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217743) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 81(2): amended, on 1 April 2020, by [section 28(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217743) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 81(4): inserted, on 30 March 2022, by [section 254](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544281) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -2361,11 +2387,14 @@ The Commissioner must supply, to the provider of a KiwiSaver scheme to which the
 
 #### 81B Residual refunds
 
-If the Commissioner can not process an amount held in the holding account in accordance with this Act, or the amount is in excess of what this Act or a Revenue Act requires to be in the holding account, then the Commissioner may refund the amount to the person that the Commissioner considers has the best claim to it.
+(1) If the Commissioner can not process an amount held in the holding account in accordance with this Act, or the amount is in excess of what this Act or a Revenue Act requires to be in the holding account, then the Commissioner may refund the amount to the person that the Commissioner considers has the best claim to it.
+
+(2) This section is subject to [section 91B](#LMS672908).
 
 <details><summary>Amendment history</summary>
 
 - Section 81B: inserted, on 29 August 2011, by [section 211](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389054) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81B(2): inserted, on 30 March 2022, by [section 255](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544282) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -2397,7 +2426,7 @@ If the Commissioner can not process an amount held in the holding account in acc
 - (a) as if the Commissioner is the holder of the money for the purposes of the [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422); and
 - (ab) for money relating to an employer deduction or employer contribution to which subsection (1)(b) applies, as if the date on which the Commissioner becomes the holder is the last day of the month to which the employment income information for the money relates; and
 - (b) as if the money must be processed in accordance with this Act, and not paid to the owner, if a valid claim is made to the money; and
-- (c) as if the money would not cease to be unclaimed money under [section 4(2)(e)](../1971/28-unclaimed-money-act-1971.md#DLM398446) of the Unclaimed Money Act 1971 (which sets a $100 cap); and
+- (c) as if the words “more than $100” in the words before the subparagraphs in [section 4(3)(a)](../1971/28-unclaimed-money-act-1971.md#DLM398446) of the Unclaimed Money Act 1971 were replaced with the words “1 cent or more”; and
 - (d) with other necessary modifications.
 
 (4) If the Commissioner enters into a special arrangement under [section 9](../1971/28-unclaimed-money-act-1971.md#DLM398460) of that Act, the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of the [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422) must carry out, after consultation with the Minister of Finance, the responsibilities that would otherwise have been carried out by the Commissioner under that Act.
@@ -2406,7 +2435,7 @@ If the Commissioner can not process an amount held in the holding account in acc
 
 - Section 83(1)(a): amended, on 30 March 2021, by [section 193(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438192) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 83(3)(ab): inserted, on 30 March 2021, by [section 193(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438192) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
-- Section 83(3)(c): amended, on 30 March 2021, by [section 193(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438192) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 83(3)(c): replaced (with effect on 30 March 2021), on 30 March 2022, by [section 256](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544283) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -2433,24 +2462,21 @@ If the Commissioner can not process an amount held in the holding account in acc
 
 #### 85 Time when deductions and employer contributions treated as received for interest purposes
 
-(1) This section applies to any amount that—
+(1) *\[Repealed\]*
 
-- (a) is included in employment income information provided under [section RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007 as—
-  - (i) a deduction made from an employee’s salary or wages under [subpart 1](#DLM379030); or
-  - (ii) an employer contribution for an employee; and
-- (b) the Commissioner is satisfied,—
-  - (i) for an amount included in the information as a deduction, has been deducted from salary or wages under [subpart 1](#DLM379030):
-  - (ii) for an amount included in the information as an employer contribution, that the employer to whom the information relates has sufficient funds available, at the time at which that employer makes the payment of salary or wages to which the contribution relates, to be able to pay to the Commissioner.
-
-(2) The amount is treated, for the purpose of the payment of interest, as received by the Commissioner, as applicable,—
+(2) An amount referred to in [section 73(1)](#DLM379051) is treated, for the purpose of the payment of interest, as received by the Commissioner, as applicable,—
 
 - (a) for employment income information that includes the date of the payday on which the deduction was made, on that date if the Commissioner is satisfied that the deduction has been made on that date; or
 - (b) for employment income information that includes the date of the payday for the payment of salary or wages to which the employer contribution relates, on that date; or
+- (bb) for an employer contribution referred to in [section 73(1B)](#DLM379051), on 1 April 2020; or
 - (c) otherwise, on the 15th day of the month in which the payment of salary or wages to which the deduction or employer contribution relates was made.
 
 <details><summary>Amendment history</summary>
 
 - Section 85: replaced, on 1 April 2020, by [section 29](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217745) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 85(1): repealed, on 30 March 2022, by [section 257(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS657706) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 85(2): amended, on 30 March 2022, by [section 257(2)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS657706) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 85(2)(bb): inserted, on 30 March 2022, by [section 257(2)(b)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS657706) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -2543,6 +2569,43 @@ Interest overpaid by the Commissioner under [sections 84 to 90](#DLM379063) may 
 <details><summary>Amendment history</summary>
 
 - Section 91: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+
+</details>
+
+### Time bar for refunding contributions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 March 2022, by [section 258](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544286) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+</details>
+
+<a id="LMS672908"></a>
+
+#### 91B Time bar for refunding contributions
+
+(1) A provider must not refund an amount of contribution paid to the provider by the Commissioner in respect of a member of that provider’s KiwiSaver scheme that is in excess of the amount that is required to be paid to the provider under the KiwiSaver scheme and this Act if—
+
+- (a) the amount is—
+  - (i) an amount that was deducted from the member’s salary or wages; or
+  - (ii) an amount of employer contribution; and
+- (b) the amount has arisen on an amended assessment; and
+- (c) the 4-year period under [section 108AB](../1994/166-tax-administration-act-1994.md#LMS674865) of the Tax Administration Act 1994 for amendment of an assessment has ended; and
+- (d) the Commissioner has not requested the provider to refund the amount to the Commissioner.
+
+(2) The Commissioner must not refund an amount of contribution that is in excess of the amount that this Act requires to be deducted or paid if—
+
+- (a) the amount is—
+  - (i) an amount that was deducted from a member’s salary or wages; or
+  - (ii) an amount of employer contribution; and
+- (b) the amount has arisen on an amended assessment; and
+- (c) the 4-year period under [section 108AB](../1994/166-tax-administration-act-1994.md#LMS674865) of the Tax Administration Act 1994 for amendment of an assessment has ended.
+
+(3) For the purposes of this section, the provision by a person of employment income information for an amount of a contribution for a payday is treated as the making of an assessment of the amount of the contribution by the person.
+
+<details><summary>Amendment history</summary>
+
+- Section 91B: inserted, on 30 March 2022, by [section 258](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544286) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -2749,11 +2812,14 @@ For the purposes of the [Tax Administration Act 1994](../1994/166-tax-administra
 
 #### 100 Refunds of employer contribution by Commissioner if employee opts out
 
-If an employee opts out after an employer contribution is paid to the Commissioner, the Commissioner must, if it is still in his or her possession, refund the employer contribution to the employer.
+(1) If an employee opts out after an employer contribution is paid to the Commissioner, the Commissioner must, if it is still in his or her possession, refund the employer contribution to the employer.
+
+(2) This section is subject to [section 91B](#LMS672908).
 
 <details><summary>Amendment history</summary>
 
-- Section 100: amended (with effect on 1 April 2008), on 6 October 2009, by [section 724](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401729) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 100(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 724](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401729) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 100(2): inserted, on 30 March 2022, by [section 259](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544287) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -2765,6 +2831,8 @@ If an employee opts out after an employer contribution is paid to the Commission
 
 (1B) If an employee opts out after an employer contribution is paid to a provider by the Commissioner, the provider must refund the employer contribution to the Commissioner.
 
+(1C) This section is subject to [section 91B](#LMS672908).
+
 (2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
@@ -2772,6 +2840,7 @@ If an employee opts out after an employer contribution is paid to the Commission
 - Section 101(1): amended, on 19 December 2007, by [section 64(1)(a)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107265) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 101(1): amended, on 19 December 2007, by [section 64(1)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107265) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 101(1B): inserted, on 1 April 2020, by [section 37](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217756) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 101(1C): inserted, on 30 March 2022, by [section 260](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544288) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 101(2): repealed, on 19 December 2007, by [section 64(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107265) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -2789,9 +2858,12 @@ If an employee opts out after an employer contribution is paid to the Commission
   - (ii) the amount has not been paid to the Commissioner by the employer to whom the employer contribution relates; or
 - (b) otherwise, refund the amount to the employer who made the employer contribution.
 
+(3) This section is subject to [section 91B](#LMS672908).
+
 <details><summary>Amendment history</summary>
 
 - Section 101AA: inserted, on 1 April 2020, by [section 38](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217758) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 101AA(3): inserted, on 30 March 2022, by [section 261](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544289) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -3427,10 +3499,13 @@ The Commissioner must give notice to each affected employer known to the Commiss
 
 (3) The Commissioner may refund that money to the employee if the money is held by the Commissioner.
 
+(4) This section is subject to [section 91B](#LMS672908).
+
 <details><summary>Amendment history</summary>
 
 - Section 114 heading: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 114(1)(a): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 114(4): inserted, on 30 March 2022, by [section 262](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544290) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -6661,12 +6736,15 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
   - (i) the date on which the member first became a member of a KiwiSaver scheme:
   - (ii) the date, under [section 85](#DLM379064), on which the Commissioner first received a contribution for a KiwiSaver scheme in relation to the member:
   - (iii) the date on which the member first became a member of a complying superannuation fund, if the member has become a member of the KiwiSaver scheme as a result of a transfer from a complying superannuation fund; but
-- (b) does not include a person who has given their KiwiSaver scheme provider notice of the person’s election that this definition does not apply to them.
+- (b) does not include a person who has given their KiwiSaver scheme provider notice of the person’s election that this definition does not apply to them; and
+- (c) does not include a person who was of New Zealand superannuation qualification age before 1 July 2019.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 4: replaced, on 1 July 2019, by [section 320(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55667) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Schedule 1 clause 4(6) **grandparented member**: replaced, on 1 April 2020, by [section 320(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55667) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 1 clause 4(6) **grandparented member** paragraph (b): amended (with effect on 1 September 2021), on 30 March 2022, by [section 263](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS623878) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Schedule 1 clause 4(6) **grandparented member** paragraph (c): inserted (with effect on 1 September 2021), on 30 March 2022, by [section 263](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS623878) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -7388,6 +7466,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): [sections 246–263](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544279)
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [sections 192](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352737), [193](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438192)
 
