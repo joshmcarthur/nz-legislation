@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2021-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2022-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2021
+**Version as at:** 30 March 2022
 
 **Assent:** 18 December 1991
 
@@ -2647,7 +2647,7 @@ Child Support (Assessment) Act 1989 s 71 (Aust)
 (1) The Commissioner may, for the purposes of assessing the amount of child support payable under a formula assessment, by written notice given to a person who is a parent of a qualifying child, require that person—
 
 - (a) to notify the Commissioner, in writing, of information relating to that person's living circumstances; and
-- (b) where that person is a taxpayer who derives no income other than reportable income described in section 22D(3) of the Tax Administration Act 1994 in respect of the last relevant tax year, to either—
+- (b) where that person is a taxpayer who derives no income other than reportable income described in [section 22D(3)](../1994/166-tax-administration-act-1994.md#LMS191588) of the Tax Administration Act 1994 in respect of the last relevant tax year, to either—
   - (i) supply a return of income for the last relevant tax year; or
   - (ii) supply an estimate of the income derived in the last relevant tax year; or
   - (iii) supply an estimate of the income expected to be derived in the child support year.
@@ -2673,12 +2673,14 @@ Child Support (Assessment) Act 1989 s 71 (Aust)
 
 <a id="LMS580779"></a>
 
-#### 81A Amendments of assessments arising from living circumstances existing at time initial assessment made
+#### 81A Amendments of assessments arising from living circumstances existing at time when assessment begins
 
 (1) This section applies if—
 
-- (a) the Commissioner made an assessment on the basis that certain living circumstances existed at the time of assessment; and
-- (b) the recipient of the assessment advises the Commissioner that the circumstances did not exist at the time of assessment; and
+- (a) the Commissioner made an assessment on the basis that certain living circumstances existed at the time when the assessment begins; and
+- (b) the recipient of the assessment advises the Commissioner—
+  - (i) that those circumstances did not exist at that time; and
+  - (ii) of the relevant living circumstances that did exist at that time; and
 - (c) [section 82](#DLM254391) does not apply.
 
 (2) The Commissioner may backdate any amendment made under [section 87](#DLM254702) to the time when the assessment begins if the recipient of the assessment advises the Commissioner within the period of 28 days beginning with the date of the notice of assessment.
@@ -2688,11 +2690,18 @@ Child Support (Assessment) Act 1989 s 71 (Aust)
 - (a) is a liable parent, and the backdating has the effect of increasing the amount of the parent’s child support liability:
 - (b) is a receiving carer, and the backdating has the effect of decreasing the amount of child support payable in respect of that carer.
 
-(4) Otherwise, an amendment of the assessment under [section 87](#DLM254702) is effective only from the date on which the recipient advises the Commissioner.
+(4) However, the Commissioner may only backdate any amendment made under [section 87](#DLM254702) to the time when the assessment begins if—
+
+- (a) the recipient has provided to the Commissioner such supporting documentation as the Commissioner requires; and
+- (b) the Commissioner is satisfied that—
+  - (i) the assessment was made on the basis that certain living circumstances existed at the time when the assessment begins that did not in fact exist at that time; and
+  - (ii) the relevant living circumstances advised by the recipient did exist at that time.
+
+(5) Otherwise, an amendment of the assessment under [section 87](#DLM254702) is effective only from the date on which the recipient advises the Commissioner.
 
 <details><summary>Amendment history</summary>
 
-- Section 81A: inserted, on 26 October 2021, by [section 18](../2021/6-child-support-amendment-act-2021.md#LMS301942) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 81A: replaced (with effect on 26 October 2021), on 30 March 2022, by [section 237](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544266) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -2863,7 +2872,7 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 
 (1) Despite [section 87](#DLM254702), the Commissioner may amend an assessment only—
 
-- (a) before the expiry of the fourth child support year after the end of the child support year in which the assessment was given; or
+- (a) before the expiry of the fourth child support year after the end of the child support year to which the assessment relates; or
 - (b) as a result of information or an application that was received by the Commissioner before the expiry of that fourth child support year; or
 - (c) if an exception in subsection (2) or (3) applies.
 
@@ -2877,10 +2886,11 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 
 - (a) a liable person, child, or payee to whom the assessment relates has died; or
 - (b) a person is not a parent of the child; or
-- (c) reassessment is necessary to avoid double liability of a liable person who has paid financial support in an overseas jurisdiction in respect of the same child or payee and period; or
+- (c) reassessment is necessary to avoid double liability of a liable person who has paid, or is liable to pay, financial support in an overseas jurisdiction in respect of the same child or payee and period; or
 - (d) a court order is received that applies to an earlier period; or
 - (e) a new assessment is made in relation to a qualifying child (for example, because a paternity order is provided) and it results in a reassessment of an existing child support assessment in relation to another qualifying child or children; or
-- (f) the Commissioner did not meet the requirements of [section 88](#DLM254708) (which relates to notice of assessment) or [section 89](#DLM254710) (which relates to notification).
+- (f) the Commissioner did not meet the requirements of [section 88](#DLM254708) (which relates to notice of assessment) or [section 89](#DLM254710) (which relates to notification); or
+- (g) the Commissioner has made a determination under [Part 6A](#DLM255138) in relation to an application under [section 96B](#DLM255143) to which the 4-month time limit in [section 96BA](#LMS580839) applies.
 
 (4) This section does not otherwise restrict rights in respect of review, objection, or appeal under other Parts of this Act.
 
@@ -2889,6 +2899,10 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 87A: inserted, on 26 October 2021, by [section 20](../2021/6-child-support-amendment-act-2021.md#LMS301943) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 87A(1)(a): amended (with effect on 26 October 2021), on 30 March 2022, by [section 238(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544267) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 87A(3)(c): amended (with effect on 26 October 2021), on 30 March 2022, by [section 238(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544267) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 87A(3)(f): amended (with effect on 26 October 2021), on 30 March 2022, by [section 238(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544267) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 87A(3)(g): inserted (with effect on 26 October 2021), on 30 March 2022, by [section 238(4)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544267) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -2910,7 +2924,7 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 
 (3) Without limiting subsection (2), the notice of assessment must contain sufficient information to enable the recipient to exercise his or her rights to object under [section 90](#DLM255121) or [91](#DLM255129).
 
-(3A) Any notice of assessment to which [section 81A(2)](#LMS580779) could apply must specifically draw the attention of the recipient to the 28-day time limit for advising the Commissioner of any living circumstances that existed at the time when the assessment was made but that appear not to have been taken into account by the Commissioner.
+(3A) Any notice of assessment to which [section 81A(2)](#LMS580779) could apply must specifically draw the attention of the recipient to the 28-day time limit for advising the Commissioner of any living circumstances that existed at the time when the assessment begins but that appear not to have been taken into account by the Commissioner.
 
 (4) The notice must also include, or be accompanied by, statements that specifically draw to the attention of the recipient the recipient's right to—
 
@@ -2929,6 +2943,7 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 - Section 88(2): replaced, on 25 February 2016, by [section 25](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391545) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 88(2A): inserted, on 25 February 2016, by [section 25](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391545) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 88(3A): inserted, on 26 October 2021, by [section 21](../2021/6-child-support-amendment-act-2021.md#LMS301944) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 88(3A): amended (with effect on 26 October 2021), on 30 March 2022, by [section 239](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544268) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 88(4)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -3357,7 +3372,9 @@ In this Part, unless the context otherwise requires,—
   - (ii) the relevant period of imprisonment ends (in the case of an application for an exemption under [section 89D](#DLM254744)); or
   - (iii) the expiry of 3 months after the day on which the person turns 16 (in the case of an application for an exemption under [section 89E](#DLM254747)); and
 - (c) specify the person's estimate of his or her weekly and total income for the periods specified on the form; and
-- (ca) in the case of an application for an exemption under [section 89CA](#LMS580811), include evidence, as reasonably required by the Commissioner, to satisfy the Commissioner that the applicant has a long-term period of illness during the period to which the application relates; and
+- (ca) in the case of an application for an exemption under [section 89CA](#LMS580811), include evidence, as reasonably required by the Commissioner, to satisfy the Commissioner that, during the period to which the application relates, the applicant—
+  - (i) has a long-term period of illness; and
+  - (ii) is unable to engage in paid work as a result of the long-term period of illness; and
 - (d) include the information that the approved form requires to be included.
 
 (2) An application for an exemption under—
@@ -3371,7 +3388,7 @@ In this Part, unless the context otherwise requires,—
 
 - Section 89H: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 89H(1)(b)(ia): inserted, on 26 October 2021, by [section 31(1)](../2021/6-child-support-amendment-act-2021.md#LMS302043) of the Child Support Amendment Act 2021 (2021 No 6).
-- Section 89H(1)(ca): inserted, on 26 October 2021, by [section 31(2)](../2021/6-child-support-amendment-act-2021.md#LMS302043) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 89H(1)(ca): replaced (with effect on 26 October 2021), on 30 March 2022, by [section 240](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544269) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 89H(2)(aa): inserted, on 26 October 2021, by [section 31(3)](../2021/6-child-support-amendment-act-2021.md#LMS302043) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
@@ -7138,7 +7155,7 @@ In any case where—
 
 #### 152B Offsetting child support payments
 
-(1) This section applies if 2 persons are each liable to pay in respect of the other an amount of child support under a formula assessment (whether or not those amounts have become due and payable).
+(1) This section applies if 2 persons are each liable to pay in respect of the other an amount of child support under a formula assessment or a voluntary agreement (whether or not those amounts have become due and payable).
 
 (1A) The Commissioner may at any time offset one amount against the other if the Commissioner is satisfied that it would be just and equitable to do so.
 
@@ -7155,6 +7172,7 @@ In any case where—
 
 - Section 152B: inserted, on 1 April 2015, by [section 28](../2013/12-child-support-amendment-act-2013.md#DLM4071845) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 152B(1): replaced, on 26 October 2021, by [section 55(1)](../2021/6-child-support-amendment-act-2021.md#LMS302059) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 152B(1): amended (with effect on 26 October 2021), on 30 March 2022, by [section 241](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544270) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 152B(1A): inserted, on 26 October 2021, by [section 55(1)](../2021/6-child-support-amendment-act-2021.md#LMS302059) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 152B(2): amended, on 26 October 2021, by [section 55(2)](../2021/6-child-support-amendment-act-2021.md#LMS302059) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 152B(2): amended, on 25 February 2016, by [section 49](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6643901) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -7337,7 +7355,7 @@ Any person making a deduction or payment pursuant to a deduction notice shall be
 (1) A payer who has made a deduction under this Part from money payable to a liable person must—
 
 - (a) pay to the Commissioner the sum deducted to the credit of the liable person by the date required by [section RD 4](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007; and
-- (b) provide the Commissioner with the employment income information referred to in [section RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of that Act and sections 23E to 23H and 23J of the Tax Administration Act 1994 by the date set out in that section.
+- (b) provide the Commissioner with the employment income information referred to in [section RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of that Act and [sections 23E to 23H](../1994/166-tax-administration-act-1994.md#LMS191839) and [23J](../1994/166-tax-administration-act-1994.md#LMS191844) of the Tax Administration Act 1994 by the date set out in that section.
 
 (2) The Commissioner may, by notice in writing to the payer, vary, in such instances and to such extent as the Commissioner thinks fit, the requirements of this section.
 
@@ -7751,13 +7769,19 @@ The Commissioner may write off some or all of an amount of child support debt th
 
 In [sections 180B](#DLM6803477) and [180C](#DLM6803478), **child support debt** includes the following:
 
-- (a) an initial late payment penalty (as defined in [section 135](#DLM256026)) imposed in relation to child support:
-- (b) an incremental penalty (as defined in [section 135](#DLM256026)) imposed in relation to child support:
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
+- (ba) a penalty (as defined in [section 135](#DLM256026)) imposed in relation to child support:
+- (bb) a pre-2021 penalty (as defined in [section 135](#DLM256026)) imposed in relation to child support:
 - (c) a penalty imposed under [section 45](#DLM254058) as in force before 1 April 2015 (including as applied on and after that date by [clauses 1A](#DLM6763116) and [2A](#DLM6763135) of Schedule 1).
 
 <details><summary>Amendment history</summary>
 
 - Section 180D: inserted, on 1 April 2016, by [section 60](../2013/12-child-support-amendment-act-2013.md#DLM4071911) of the Child Support Amendment Act 2013 (2013 No 12) (as amended by section 66(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1)).
+- Section 180D(a): repealed (with effect on 1 April 2021), on 30 March 2022, by [section 242(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544271) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 180D(b): repealed (with effect on 1 April 2021), on 30 March 2022, by [section 242(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544271) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 180D(ba): inserted (with effect on 1 April 2021), on 30 March 2022, by [section 242(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544271) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 180D(bb): inserted (with effect on 1 April 2021), on 30 March 2022, by [section 242(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544271) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -9766,10 +9790,10 @@ the repealed provision shall be deemed to continue in effect for the purpose of 
 <details><summary>Amendment history</summary>
 
 - Section 276: inserted, on 17 April 2013, by [section 31](../2013/12-child-support-amendment-act-2013.md#DLM4837653) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 276 heading: amended (with effect on 1 April 2015), on 25 February 2016, by [section 54(1)](#DLM254085) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 276(1): amended (with effect on 1 April 2015), on 25 February 2016, by [section 54(2)](#DLM254085) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 276 heading: amended (with effect on 1 April 2015), on 25 February 2016, by [section 54(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391576) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 276(1): amended (with effect on 1 April 2015), on 25 February 2016, by [section 54(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391576) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 276(1): amended (with effect on 17 April 2013), on 27 February 2014, by [section 148](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933109) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section 276(2): inserted, on 25 February 2016, by [section 54(3)](#DLM254085) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 276(2): inserted, on 25 February 2016, by [section 54(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391576) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 276(2) table: amended, on 1 April 2016, by [section 62](../2013/12-child-support-amendment-act-2013.md#DLM4837669) of the Child Support Amendment Act 2013 (2013 No 12) (as amended by section 68 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
@@ -10204,13 +10228,12 @@ In this Part,—
 
 **commencement**, in relation to any provision of the 2021 Amendment Act, means the commencement of that provision
 
-**old**, in relation to a provision, means the provision as if the amendments made to the provision by the 2021 Amendment Act had not been made
-
-**old Act** means the [Child Support Act 1991](#DLM253150) as if the amendments made by the 2021 Amendment Act had not been made.
+**old**, in relation to a provision, means the provision as if the amendments made to the provision by the 2021 Amendment Act had not been made.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 13: inserted, on 1 April 2021, by [section 57(a)](../2021/6-child-support-amendment-act-2021.md#LMS302064) of the Child Support Amendment Act 2021 (2021 No 6).
+- Schedule 1 clause 13 **old Act**: repealed (with effect on 1 April 2021), on 30 March 2022, by [section 243(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544273) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -10218,13 +10241,13 @@ In this Part,—
 
 #### 14 2021 Amendment Act does not have retrospective effect
 
-Except as provided in this Part and in [section 2(2)](../2021/6-child-support-amendment-act-2021.md#LMS301928) of the 2021 Amendment Act, the old Act continues to apply in relation to financial support in respect of a child support year ending before 1 April 2021.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 14: inserted, on 1 April 2021, by [section 57(a)](../2021/6-child-support-amendment-act-2021.md#LMS302064) of the Child Support Amendment Act 2021 (2021 No 6).
+- Schedule 1 clause 14: repealed (with effect on 1 April 2021), on 30 March 2022, by [section 243(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544273) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS483574"></a>
 
@@ -10255,6 +10278,20 @@ Except as provided in this Part and in [section 2(2)](../2021/6-child-support-am
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 16: inserted, on 1 April 2021, by [section 57(a)](../2021/6-child-support-amendment-act-2021.md#LMS302064) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
+
+<a id="LMS672326"></a>
+
+#### 16A Amendment to section 44 (End-of-year reconciliation)
+
+(1) The amendment to [section 44](#DLM254043) made by [section 16](../2021/6-child-support-amendment-act-2021.md#LMS304195) of the 2021 Amendment Act applies only in relation to child support in respect of child support years ending after commencement of section 16 of the 2021 Amendment Act.
+
+(2) The old section 44 continues to apply in relation to child support in respect of child support years ending before commencement of [section 16](../2021/6-child-support-amendment-act-2021.md#LMS304195) of the 2021 Amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 16A: inserted (with effect on 1 April 2021), on 30 March 2022, by [section 243(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544273) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -10352,6 +10389,84 @@ The amendments to [section 134](#DLM256023) made by [section 8(2) and (4)](../20
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 23: inserted, on 1 November 2021, by [section 9(2)](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496047) of the Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19).
+
+</details>
+
+<a id="LMS672339"></a>
+
+## Part 6 Provisions relating to Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 6: inserted, on 30 March 2022, by [section 243(4)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544273) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+</details>
+
+<a id="LMS672334"></a>
+
+#### 24 Interpretation in this Part
+
+In this Part,—
+
+**2022 Act** means the [Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS543945)
+
+**commencement**, in relation to any provision of the 2022 Act, means the commencement of that provision
+
+**old**, in relation to a provision, means the provision as if the amendments made to the provision by the [Child Support Amendment Act 2021](../2021/6-child-support-amendment-act-2021.md#LMS301923) and the 2022 Act had not been made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 24: inserted, on 30 March 2022, by [section 243(4)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544273) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+</details>
+
+<a id="LMS672335"></a>
+
+#### 25 Amendment to section 44 (End-of-year reconciliation)
+
+(1) The amendment to [section 44](#DLM254043) made by [section 236](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544264) of the 2022 Act applies only in relation to child support in respect of child support years ending after commencement of section 236 of the 2022 Act.
+
+(2) The old section 44 continues to apply in relation to child support in respect of child support years ending before commencement of [section 236](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544264) of the 2022 Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 25: inserted, on 30 March 2022, by [section 243(4)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544273) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+</details>
+
+<a id="LMS672336"></a>
+
+#### 26 Replacement of section 81A (Amendments of assessments arising from living circumstances existing at time when assessment begins)
+
+[Section 81A](#LMS580779) (as replaced by [section 237](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544266) of the 2022 Act) applies on and after commencement, including if the assessment begins, was made, or both, before commencement of section 237 of the 2022 Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 26: inserted, on 30 March 2022, by [section 243(4)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544273) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+</details>
+
+<a id="LMS672337"></a>
+
+#### 27 Amendments to section 87A (Four-year time bar for amendment of certain assessments)
+
+The amendments to [section 87A](#LMS580782) made by [section 238](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544267) of the 2022 Act apply in respect of all child support years, whether ending before commencement or on or after commencement of section 238 of the 2022 Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 27: inserted, on 30 March 2022, by [section 243(4)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544273) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+</details>
+
+<a id="LMS672338"></a>
+
+#### 28 Amendment to section 152B (Offsetting child support payments)
+
+The amendment to [section 152B](#DLM6439592) made by [section 241](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544270) of the 2022 Act applies to all child support years, regardless of the period in which the liability to pay financial support arose or when an amount of financial support became due and payable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 28: inserted, on 30 March 2022, by [section 243(4)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544273) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -10711,6 +10826,12 @@ see section 2
 
 (2) In this Act, the District Courts Act 1947 is called “the principal Act”.
 
+<details><summary>Amendment history</summary>
+
+- District Courts Amendment Act 2002: repealed, on 1 January 2018, pursuant to [section 240](../2016/49-district-court-act-2016.md#DLM6942646) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM2129988"></a>
 
 #### 2 Commencement
@@ -10914,6 +11035,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): [sections 234–244](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544261)
 
 Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19): [Part 2](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496048)
 
