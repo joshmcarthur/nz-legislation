@@ -9,17 +9,17 @@ assent: "1971-10-16"
 
 # Unclaimed Money Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/28-unclaimed-money-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/28/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/28-unclaimed-money-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/28-unclaimed-money-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/28/en/2022-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2021
+**Version as at:** 30 March 2022
 
 **Assent:** 16 October 1971
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Inland Revenue Department.
 
@@ -255,9 +255,9 @@ provided that where any holder referred to in paragraph (e) or paragraph (g) or 
 
 - (a) a quarter, except if paragraph (b) or (c) applies; or
 - (b) a period consisting of 2 consecutive quarters and starting and ending on calendar dates approved by the Commissioner, if the Commissioner approves the use of a 6-monthly reporting period by the holder and paragraph (c) does not apply; or
-- (c) for a period that is the first reporting period of the holder ending after the date on which this Act receives the Royal assent, and for which the Commissioner approves a different length from that of the later reporting periods, the period that ends on a date that is —
+- (c) for a period that is the first reporting period of the holder ending after 30 March 2021, and for which the Commissioner approves a different length from that of the later reporting periods, the period that ends on a date that is —
   - (i) approved by the Commissioner; and
-  - (ii) less than 2 years after the date on which the [Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352573) receives the Royal assent; and
+  - (ii) less than 2 years after 30 March 2021; and
   - (iii) consistent with the later reporting periods under paragraph (a) or (b) for the holder.
 
 1932 No 11 [s 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/11-finance-act-1932.md)
@@ -268,6 +268,8 @@ provided that where any holder referred to in paragraph (e) or paragraph (g) or 
 - Section 8(2): amended, on 30 March 2021, by [section 210(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS459179) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 8(3): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 8(5): inserted, on 30 March 2021, by [section 210(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS459179) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 8(5)(c): amended (with effect on 30 March 2021), on 30 March 2022, by [section 267(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS644915) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 8(5)(c)(ii): amended (with effect on 30 March 2021), on 30 March 2022, by [section 267(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS644915) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -453,21 +455,25 @@ Every person commits an offence, and is liable on conviction to a fine not excee
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Unclaimed Money Act 1971 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Unclaimed Money Act 1971 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): [section 267](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS644915)
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [sections 205–217](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS459174)
 
