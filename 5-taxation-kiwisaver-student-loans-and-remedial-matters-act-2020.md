@@ -9,17 +9,17 @@ assent: "2020-03-23"
 
 # Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/5/en/2020-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/5/en/2022-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 March 2020
+**Version as at:** 30 March 2022
 
 **Assent:** 23 March 2020
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Inland Revenue Department.
 
@@ -107,11 +107,12 @@ This Act is the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 20
 
 (36) [Sections 10(2)](#LMS261231), [11(2)](#LMS261232), and [20(1)](#LMS217733) come into force on 1 April 2022 or on an earlier date set by Order in Council.
 
-(37) [Sections 235](#LMS258433) and [239(3)](#LMS217902) come into force on a date to be set by Order in Council.
+(37) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 2(35): amended (with effect on 23 March 2020), on 25 March 2020, by [section 37](8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327235) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section 2(37): repealed, on 30 March 2022, by [section 268(2)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544296) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -2264,7 +2265,7 @@ In [section LD 6](../2007/97-income-tax-act-2007.md#DLM2781414), list of defined
 
 (7) Subsections (2), (3), (4) and (5) apply for the 2020–21 and later income years.
 
-(8) Subsection (1)  applies for the 2019–20 and later income years.
+(8) Subsection (1) applies for the 2019–20 and later income years.
 
 <a id="LMS217852"></a>
 
@@ -2284,7 +2285,7 @@ In [section LD 6](../2007/97-income-tax-act-2007.md#DLM2781414), list of defined
 
 #### 165 Section LZ 13 amended (Part-year override of section LY 3(2)(b))
 
-In section LZ 13(2), replace “a person is eligible for a research and development tax credit” with “subpart LY may apply to a person”.
+In [section LZ 13(2)](../2007/97-income-tax-act-2007.md#LMS341209), replace “a person is eligible for a research and development tax credit” with “subpart LY may apply to a person”.
 
 <a id="LMS260607"></a>
 
@@ -2779,7 +2780,7 @@ OIC
 
 [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
-Sections 235 and 239(3) come into force on a date to be set by Order in Council.
+Sections 235 and 239(3) come into force on a date to be set by Order in Council. (Section 2(37), which commences these sections, and sections 235 and 239(3) repealed on 30 March 2022. ED entry closed off. TJ 4/22)
 
 <a id="LMS246463"></a>
 
@@ -2817,9 +2818,9 @@ In [section 22(2)(ke)](../1994/166-tax-administration-act-1994.md#DLM350462), re
 
 #### 195 Section 22AAB amended (Records to be kept by payers of passive income)
 
-(1) In section 22AAB(2), after “English”, insert “or te reo Maori”.
+(1) In [section 22AAB(2)](../1994/166-tax-administration-act-1994.md#LMS336533), after “English”, insert “or te reo Maori”.
 
-(2) In section 22AAB(5), after “English”, insert “or te reo Maori”.
+(2) In [section 22AAB(5)](../1994/166-tax-administration-act-1994.md#LMS336533), after “English”, insert “or te reo Maori”.
 
 <a id="LMS321747"></a>
 
@@ -2865,7 +2866,7 @@ In [section 22C(1)](../1994/166-tax-administration-act-1994.md#LMS191575), repla
 
 #### 199 Section 25B amended (Investment income information: outline of provisions)
 
-After section 25B(3), insert:
+After [section 25B(3)](../1994/166-tax-administration-act-1994.md#LMS336602), insert:
 
 > **Custodial institutions**
 >
@@ -2875,11 +2876,11 @@ After section 25B(3), insert:
 
 #### 200 Section 25E amended (Who must provide investment income information to Commissioner)
 
-(1) After section 25E(1)(i), insert:
+(1) After [section 25E(1)(i)](../1994/166-tax-administration-act-1994.md#LMS336628), insert:
 
 > - (ib) a custodial institution that pays on or transfers an amount of investment income to an end investor, *see* section 25MB:
 
-(2) After section 25E(2), insert:
+(2) After [section 25E(2)](../1994/166-tax-administration-act-1994.md#LMS336628), insert:
 
 > (3) If a person who has an obligation under this section to provide investment income information to the Commissioner makes a payment to a custodial institution referred to in subsection (1)(ib), whether or not the institution pays on or transfers the amount to an end investor, the person must, for the purposes of this subpart, treat the institution as a payee.
 
@@ -2887,7 +2888,7 @@ After section 25B(3), insert:
 
 #### 201 New section 25MB inserted (Information from custodial institutions)
 
-After section 25M, insert:
+After [section 25M](../1994/166-tax-administration-act-1994.md#LMS336636), insert:
 
 > #### 25MB Information from custodial institutions
 >
@@ -3246,7 +3247,7 @@ After [section 113E](../1994/166-tax-administration-act-1994.md#LMS200829), inse
 
 #### 228 Section 124ZI amended (Certificates for research and development)
 
-(1) Replace section 124ZI(4) with:
+(1) Replace [section 124ZI(4)](../1994/166-tax-administration-act-1994.md#LMS337356) with:
 
 > (4) The Commissioner must not approve a person whose approval—
 >
@@ -3254,7 +3255,7 @@ After [section 113E](../1994/166-tax-administration-act-1994.md#LMS200829), inse
 > - (b) the Commissioner has revoked under subsection (7) in the last 2 years:
 > - (c) was surrendered by the person in the last 2 years in anticipation of a revocation.
 
-(2) Replace section 124ZI(7)(b) with:
+(2) Replace [section 124ZI(7)(b)](../1994/166-tax-administration-act-1994.md#LMS337356) with:
 
 > - (b) the person has given a research and development certificate to another person who has, in the 2 years before the income year,—
 >   - (i) been liable to a shortfall penalty under section 141D or 141E in relation to research and development tax credits:
@@ -3335,7 +3336,13 @@ Repeal [section 141JA](../1994/166-tax-administration-act-1994.md#DLM356619).
 
 #### 235 Section 143D amended (Offences related to disclosure of certain information by persons other than revenue officers)
 
-In [section 143D(1)(a)(i)](../1994/166-tax-administration-act-1994.md#DLM356903), replace “part A, clauses 7, 10,” with “part A, clauses 10,”.
+<details><summary>Amendment history</summary>
+
+- Section 235: repealed, on 30 March 2022, by [section 268(2)(b)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544296) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS217898"></a>
 
@@ -3385,7 +3392,7 @@ In [schedule 4](../1994/166-tax-administration-act-1994.md#LMS195583), table 1, 
 >   - (i) is relevant to a decision of the Commissioner disallowing the person’s approval as a representative or refusing to approve the person as a representative:
 >   - (ii) in the Commissioner’s opinion, is or would be relevant to a decision referred to in subparagraph (i).
 
-(3) Repeal schedule 7, part A, [clause 7](../1994/166-tax-administration-act-1994.md#LMS185611).
+(3) *\[Repealed\]*
 
 (4) In schedule 7, part C, subpart 1, replace [clauses 38 and 39](../1994/166-tax-administration-act-1994.md#LMS185655) with:
 
@@ -3410,6 +3417,12 @@ In [schedule 4](../1994/166-tax-administration-act-1994.md#LMS195583), table 1, 
 >
 > - (a) the claim by a New Zealand resident wine producer for payment of an Australian wine producer rebate in respect of wine produced in New Zealand that is sold in Australia:
 > - (b) the approval or verification of the entitlement of a New Zealand resident wine producer to a payment of an Australian wine producer rebate.
+
+<details><summary>Amendment history</summary>
+
+- Section 239(3): repealed, on 30 March 2022, by [section 268(2)(c)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544296) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+</details>
 
 <a id="LMS217903"></a>
 
@@ -4087,20 +4100,24 @@ In [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575), insert, in appr
 
 In [schedule 36](../2007/97-income-tax-act-2007.md#DLM1523394), part A, replace “Housing New Zealand Corporation” with “Kāinga Ora–Homes and Communities”.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): [section 268](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544296)
 
 COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8): [section 37](8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327235), [38](8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327236)
