@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2022-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2022-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2022
+**Version as at:** 31 March 2022
 
 **Assent:** 20 December 1994
 
@@ -9424,16 +9424,17 @@ that person shall disclose to the Commissioner in the prescribed form and within
   - (i) is not the provision to the trustee, at less than market value, of minor services incidental to the activities of the trust; and
   - (ii) is made on the trust in the income year:
 - (c) the name, date of birth, jurisdiction of tax residence, and tax file number and taxpayer identification number, of each settlor who makes a settlement on the trust in the income year or whose details have not previously been supplied to the Commissioner:
-- (d) for each distribution made by the trustee of the trust in the income year,—
-  - (i) the amount of the distribution:
-  - (ii) the name, date of birth, jurisdiction of tax residence, and tax file number and taxpayer identification number, of the beneficiary who receives the distribution:
+- (d) the amount, and nature, of each distribution that—
+  - (i) is not a distribution, other than of money, that is minor and incidental to the activities of the trust; and
+  - (ii) is made by the trustee in the income year:
+- (db) the name, date of birth, jurisdiction of tax residence, and tax file number or taxpayer identification number, of the beneficiary who receives a distribution referred to in paragraph (d):
 - (e) the name, date of birth, jurisdiction of tax residence, and tax file number and taxpayer identification number, of each person having a power under the trust to appoint or dismiss a trustee, to add or remove a beneficiary, or to amend the trust deed:
 - (f) the other information required by the Commissioner.
 
 (3) A trustee of a trust who is required to file a return for a tax year under subsection (1) is not required to file a return in the form required by subsection (2) if—
 
 - (a) the trustee is excluded from the requirement to make a return by [section 43B](#DLM6661704) (which relates to non-active trusts):
-- (b) the trustee is required to make a return by [section 59D](#DLM7127021) (which relates to foreign trusts):
+- (b) the trust is a foreign trust:
 - (c) the trustees of the trust are incorporated as a board under the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795):
 - (d) the trust is a charitable trust registered under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367):
 - (e) the trustee is eligible under [section HF 2](../2007/97-income-tax-act-2007.md#DLM1517475) of the Income Tax Act 2007 to choose under [section HF 11](../2007/97-income-tax-act-2007.md#DLM1517497) of that Act to become a Maori authority:
@@ -9463,7 +9464,10 @@ that person shall disclose to the Commissioner in the prescribed form and within
 - Section 59BA: inserted, on 7 December 2020, by [section 35(1)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430795) (and see [section 35(2)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430795) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
 - Section 59BA(1): replaced, on 30 March 2021, by [section 162(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468347) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 59BA(2): amended, on 30 March 2021, by [section 162(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468347) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 59BA(2)(d): replaced, on 31 March 2022, by [section 194(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS643552) (and see [section 194(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS643552) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 59BA(2)(db): inserted, on 31 March 2022, by [section 194(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS643552) (and see [section 194(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS643552) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 59BA(3): replaced, on 30 March 2021, by [section 162(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468347) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 59BA(3)(b): replaced, on 31 March 2022, by [section 194(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS643552) (and see [section 194(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS643552) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 59BA(5): inserted, on 30 March 2021, by [section 162(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468347) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 59BA(6): inserted, on 30 March 2021, by [section 162(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468347) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
