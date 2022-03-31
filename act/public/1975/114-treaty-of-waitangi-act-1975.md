@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2022-03-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2022-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 March 2022
+**Version as at:** 31 March 2022
 
 **Assent:** 10 October 1975
 
@@ -1524,6 +1524,8 @@ Ngāti Manawa Claims Settlement Act 2012, [section 13(3) to (6)](../2012/27-ngat
 
 Ngāti Manuhiri Claims Settlement Act 2012, [section 14(4) and (5)](../2012/90-ngati-manuhiri-claims-settlement-act-2012.md#DLM4326768)
 
+Ngāti Maru (Taranaki) Claims Settlement Act 2022, [section 15(4) and (5)](../2022/9-ngati-maru-taranaki-claims-settlement-act-2022.md#LMS493633)
+
 Ngāti Mutunga Claims Settlement Act 2006, [section 15(2) and (3)](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391599)
 
 Ngāti Pāhauwera Treaty Claims Settlement Act 2012, [section 14(4) and (5)](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562645)
@@ -1604,6 +1606,7 @@ Waitaha Claims Settlement Act 2013, [section 12(4) and (5)](../2013/38-waitaha-c
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 31 March 2022, by [section 16(2)](../2022/9-ngati-maru-taranaki-claims-settlement-act-2022.md#LMS493635) of the Ngāti Maru (Taranaki) Claims Settlement Act 2022 (2022 No 9).
 - Schedule 3: amended, on 19 March 2022, by [section 16(2)](../2022/7-ngati-rangitihi-claims-settlement-act-2022.md#LMS466262) of the Ngāti Rangitihi Claims Settlement Act 2022 (2022 No 7).
 - Schedule 3: amended, on 14 December 2021, by [section 16(2)](../2021/54-ahuriri-hapu-claims-settlement-act-2021.md#LMS300393) of the Ahuriri Hapū Claims Settlement Act 2021 (2021 No 54).
 - Schedule 3: amended, on 26 November 2021, by [section 16(2)](../2021/49-moriori-claims-settlement-act-2021.md#LMS238154) of the Moriori Claims Settlement Act 2021 (2021 No 49).
@@ -1677,6 +1680,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Ngāti Maru (Taranaki) Claims Settlement Act 2022 (2022 No 9): [section 16](../2022/9-ngati-maru-taranaki-claims-settlement-act-2022.md#LMS493635)
 
 Ngāti Rangitihi Claims Settlement Act 2022 (2022 No 7): [section 16](../2022/7-ngati-rangitihi-claims-settlement-act-2022.md#LMS466262)
 
