@@ -10,13 +10,13 @@ gazetted: "2015-09-17"
 
 # Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2021-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2022-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2021
+**Version as at:** 31 March 2022
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This notice is administered by the Ministry for Primary Industries.
 
@@ -280,14 +280,14 @@ See cl 9(2)
 | COC8 | 3 | 0 | 3.42 | 3.80 | Standard |
 | COC9 | 13 | 0 | 3.42 | 3.80 | Standard |
 | **Rock lobster—spiny (red)** |  |  |  |  |  |
-| CRA1 | 203 | 110 | 99.00 | 110.00 | Standard |
+| CRA1 | 193 | 105 | 99.00 | 110.00 | Standard |
 | CRA2 | 173 | 80 | 99.00 | 110.00 | Standard |
 | CRA3 | 302 | 195 | 99.00 | 110.00 | Standard |
 | CRA4 | 388 | 280 | 99.00 | 110.00 | Standard |
 | CRA5 | 514 | 350 | 99.00 | 110.00 | Standard |
 | CRA6 | 370 | 360 | 99.00 | 110.00 | Standard |
-| CRA7 | 126.2 | 106.2 | 99.00 | 110.00 | Standard |
-| CRA8 | 1,282.7 | 1,191.7 | 99.00 | 110.00 | Standard |
+| CRA7 | 134.5 | 111.5 | 99.00 | 110.00 | Standard |
+| CRA8 | 1,453 | 1,251 | 99.00 | 110.00 | Standard |
 | CRA9 | 115.8 | 60.8 | 99.00 | 110.00 | Standard |
 | CRA10 |  | 0.086 | 72.00 | 80.00 | Standard |
 | **Surf clam—ringed dosinia** |  |  |  |  |  |
@@ -710,13 +710,13 @@ See cl 9(2)
 | **Southern blue whiting** |  |  |  |  |  |
 | SBW1 | 100 | 98 | 0.41 | 0.46 | Standard |
 | SBW6A | 1,640 | 1,640 | 0.41 | 0.46 | Special |
-| SBW6B | 2,888 | 2,830 | 0.41 | 0.46 | Special |
+| SBW6B | 2,309 | 2,264 | 0.41 | 0.46 | Special |
 | SBW6I | 40,000 | 39,200 | 0.41 | 0.46 | Special |
 | SBW6R | 5,500 | 5,500 | 0.41 | 0.46 | Special |
 | **Scallop** |  |  |  |  |  |
-| SCA1 | 30 | 10 | 25.20 | 28.00 | Standard |
+| SCA1 | 8.5 | 0 | 25.20 | 28.00 | Standard |
 | SCA1A | 8 | 1 | 6.30 | 7.00 | Standard |
-| SCACS | 81 | 50 | 33.30 | 37.00 | Standard |
+| SCACS | 19 | 5 | 33.30 | 37.00 | Standard |
 | SCA2A | 4 | 1 | 6.30 | 7.00 | Standard |
 | SCA3 | 4 | 1 | 6.30 | 7.00 | Standard |
 | SCA4 | 26 | 23 | \*25.20 | \*28.00 | Standard\* |
@@ -935,6 +935,12 @@ See cl 9(2)
 | YEM10 | 0 | 0 | 0.30 | 0.33 | None |
 | **Yellowfin tuna** |  |  |  |  |  |
 | YFN1 | 358 | 263 | 6.07 | 6.74 | Standard |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 31 March 2022, by [clause 5](../2022/85-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS667677) (and see [clause 3](../2022/85-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS667674) for application ) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2022 (SL 2022/85).
+
+</details>
 
 <a id="DLM6581961"></a>
 
@@ -1186,25 +1192,29 @@ Dated at Wellington this 10th day of September 2015.
 
 Hon Nathan Guy,<br>Minister for Primary Industries.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 17 September 2015.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+This is a consolidation of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2022](../2022/85-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS667669) (SL 2022/85)
 
 [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2021](../2021/270-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS552836) (LI 2021/270)
 
