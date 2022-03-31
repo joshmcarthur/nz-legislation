@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2022-03-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2022-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 March 2022
+**Version as at:** 31 March 2022
 
 **Assent:** 22 July 1991
 
@@ -27944,7 +27944,7 @@ whichever is the latest, decide under which of subclauses (2), (3), and (4), or 
 - (d) the request or part of the request would make the policy statement or plan inconsistent with [Part 5](#DLM233301); or
 - (e) in the case of a proposed change to a policy statement or plan, the policy statement or plan has been operative for less than 2 years.
 
-(4A) A specified territorial authority must not accept or adopt a request if it does not incorporate the MDRS as required by [section 80F(1) or (2)](#LMS634021).
+(4A) A specified territorial authority must not accept or adopt a request if it does not incorporate the MDRS as required by [section 77G(1)](#LMS633608).
 
 (5) The local authority shall notify the person who made the request, within 10 working days, of its decision under this clause, and the reasons for that decision, including the decision on notification.
 
@@ -32154,6 +32154,8 @@ Ngāti Manawa Claims Settlement Act 2012
 
 Ngāti Manuhiri Claims Settlement Act 2012
 
+Ngāti Maru (Taranaki) Claims Settlement Act 2022
+
 Ngāti Mutunga Claims Settlement Act 2006
 
 Ngāti Pāhauwera Treaty Claims Settlement Act 2012
@@ -32248,6 +32250,7 @@ Waitaha Claims Settlement Act 2013
 - Schedule 11 Ngāti Mākino Claims Settlement Act 2012: inserted, on 1 August 2012, by [section 36](../2012/53-ngati-makino-claims-settlement-act-2012.md#DLM4062829) of the Ngāti Mākino Claims Settlement Act 2012 (2012 No 53).
 - Schedule 11 Ngāti Manawa Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 54](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3277018) of the Ngāti Manawa Claims Settlement Act 2012 (2012 No 27).
 - Schedule 11 Ngāti Manuhiri Claims Settlement Act 2012: inserted, on 20 November 2012, by [section 41](../2012/90-ngati-manuhiri-claims-settlement-act-2012.md#DLM4326816) of the Ngāti Manuhiri Claims Settlement Act 2012 (2012 No 90).
+- Schedule 11 Ngāti Maru (Taranaki) Claims Settlement Act 2022: inserted, on 31 March 2022, by [section 42(2)](../2022/9-ngati-maru-taranaki-claims-settlement-act-2022.md#LMS493702) of the Ngāti Maru (Taranaki) Claims Settlement Act 2022 (2022 No 9).
 - Schedule 11 Ngāti Mutunga Claims Settlement Act 2006: inserted, on 22 November 2006, by [section 62](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391771) of the Ngāti Mutunga Claims Settlement Act 2006 (2006 No 61).
 - Schedule 11 Ngāti Pāhauwera Treaty Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 79](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562785) of the Ngāti Pāhauwera Treaty Claims Settlement Act 2012 (2012 No 30).
 - Schedule 11 Ngati Porou Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 56](../2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3548996) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
@@ -33519,6 +33522,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Ngāti Maru (Taranaki) Claims Settlement Act 2022 (2022 No 9): [section 42](../2022/9-ngati-maru-taranaki-claims-settlement-act-2022.md#LMS493702)
 
 Ngāti Rangitihi Claims Settlement Act 2022 (2022 No 7): [section 40](../2022/7-ngati-rangitihi-claims-settlement-act-2022.md#LMS466321)
 
