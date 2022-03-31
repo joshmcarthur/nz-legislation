@@ -9,9 +9,9 @@ assent: "2021-03-24"
 
 # Child Support Amendment Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/6-child-support-amendment-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/6-child-support-amendment-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/6-child-support-amendment-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/6/en/2021-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/6-child-support-amendment-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/6-child-support-amendment-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/6-child-support-amendment-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/6/en/2022-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2021
+**Version as at:** 31 March 2022
 
 **Assent:** 24 March 2021
 
@@ -293,7 +293,7 @@ After [section 35B(2)](../1991/142-child-support-act-1991.md#DLM6438927), insert
 
 > - (c) if notice of the election is given after the child support year to which it relates, state—
 >   - (i) the person’s year-to-date income; and
->   - (ii) the person’s estimated taxable income for the election period.
+>   - (ii) the person’s estimated income for the election period.
 
 (3) After [section 40(6)](../1991/142-child-support-act-1991.md#DLM254018), insert:
 
@@ -302,6 +302,12 @@ After [section 35B(2)](../1991/142-child-support-act-1991.md#DLM6438927), insert
 > (8) The person may make an election after the end of a child support year to which the election relates, provided the election is received by the Commissioner on or before the 28th day after notification of the assessment.
 >
 > (9) If an election is made after the end of a child support year under subsection (8), this section applies as if separate elections were made for each child support year to which the assessment relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2): amended, on 31 March 2022, by [section 269(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS631838) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+</details>
 
 <a id="LMS304195"></a>
 
@@ -986,5 +992,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): [section 269](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS631838)
 
 [Child Support Amendment Act 2021 Commencement Order 2021](../../../secondary-legislation/pco-drafted/2021/301-child-support-amendment-act-2021-commencement-order-2021.md#LMS552686) (LI 2021/301)
