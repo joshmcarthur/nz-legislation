@@ -10,9 +10,9 @@ gazetted: "2004-09-02"
 
 # Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/272/en/2021-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/272/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 December 2021
+**Version as at:** 1 April 2022
 
 Silvia Cartwright, Governor-General
 
@@ -264,8 +264,8 @@ Each low fixed charge tariff option that an electricity retailer makes available
 The electricity retailer must ensure that any low fixed charge tariff option that it makes available in respect of a home complies with the following minimum requirements:
 
 - (a) the electricity retailer must not charge the consumer more than 1 fixed charge for the delivered electricity supplied to the home; and
-- (b) in the case of a bundled low fixed charge tariff option, that 1 fixed charge must be not more than 30 cents per day, excluding goods and services tax; and
-- (c) in the case of a split-charging low fixed charge tariff option, the fixed charge must be not more than 30 cents per day (excluding goods and services tax), less the amount charged directly to the consumer by the electricity distributor under a regulated distributor tariff option; and
+- (b) in the case of a bundled low fixed charge tariff option, that 1 fixed charge must be not more than 60 cents per day, excluding goods and services tax; and
+- (c) in the case of a split-charging low fixed charge tariff option, the fixed charge must be not more than 60 cents per day (excluding goods and services tax), less the amount charged directly to the consumer by the electricity distributor under a regulated distributor tariff option; and
 - (d) the electricity retailer may not recover any charges associated with the delivered electricity other than by all or any of the following:
   - (i) that fixed charge; and
   - (ii) a variable charge or charges; and
@@ -273,7 +273,9 @@ The electricity retailer must ensure that any low fixed charge tariff option tha
 
 <details><summary>Amendment history</summary>
 
+- Regulation 8(b): amended, on 1 April 2022, by Schedule [clause 2(1)](#LMS635157).
 - Regulation 8(c): substituted, on 1 April 2009, by [regulation 8](../2008/315-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md#DLM1608324) of the Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Amendment Regulations 2008 (SR 2008/315).
+- Regulation 8(c): amended, on 1 April 2022, by Schedule [clause 2(2)](#LMS635157).
 
 </details>
 
@@ -292,21 +294,11 @@ The electricity retailer must ensure that any low fixed charge tariff option tha
 - (a) for separately charged controlled and uncontrolled any-time electricity consumption, 40% of total consumption is controlled and 60% is uncontrolled:
 - (b) for separately charged controlled night and uncontrolled any-time electricity consumption, 25% of total consumption is controlled and 75% is uncontrolled.
 
-**Example**
+<details><summary>Amendment history</summary>
 
-**Example**
+- Regulation 9 example: revoked, on 1 April 2022, by Schedule [clause 3](#LMS635158).
 
-Mrs A has an uncontrolled supply of electricity.
-
-Mr B has an electricity supply comprising both controlled hot water and uncontrolled other supply.
-
-Mrs A and Mr B are both average consumers.
-
-The alternative tariff option for Mrs A is 65 cents per day plus a variable charge of 16.75 cents per kWh of electricity used. So a compliant low fixed charge tariff option for Mrs A would be 30 cents per day plus a variable charge of 18.34 cents per kWh of electricity used. For both tariff options, the cost per year for Mrs A would be $1,577.
-
-The alternative tariff option for Mr B is 65 cents per day plus variable charges of 16.75 cents per kWh of electricity used for the uncontrolled supply and 14.87 cents per kWh of electricity used for the controlled hot water. So a compliant low fixed charge tariff option for Mr B would be 30 cents per day plus variable charges of 18.34 cents per kWh of electricity used for the uncontrolled supply and 16.46 per kWh of electricity used for the controlled hot water (*see* assumptions in regulation 9(4)). For both tariff options, the cost per year for Mr B would be $1,517.
-
-All figures in this example are exclusive of goods and services tax.
+</details>
 
 <a id="DLM283672"></a>
 
@@ -373,7 +365,7 @@ The purpose of [regulations 14 to 17](#DLM283677) is to regulate the way in whic
 (1) An electricity distributor must ensure that any arrangement it has with an electricity retailer in respect of a home that is on a bundled low fixed charge tariff option, and that any arrangement it has with a domestic consumer in respect of a home that is on a split-charging low fixed charge tariff option, complies with the following minimum requirements:
 
 - (a) the electricity distributor must not charge more than 1 fixed charge for the line function services supplied to the home; and
-- (b) that fixed charge must be not more than 15 cents per day, excluding goods and services tax; and
+- (b) that fixed charge must be not more than 30 cents per day, excluding goods and services tax; and
 - (c) the electricity distributor may not recover any charges associated with the delivered electricity supplied to the home other than by all or any of the following:
   - (i) the fixed charge referred to in paragraph (b); and
   - (ii) a variable charge or charges; and
@@ -385,6 +377,7 @@ The purpose of [regulations 14 to 17](#DLM283677) is to regulate the way in whic
 
 <details><summary>Amendment history</summary>
 
+- Regulation 14(1)(b): amended, on 1 April 2022, by Schedule [clause 4](#LMS635159).
 - Regulation 14(2): added, on 1 April 2009, by [regulation 11](../2008/315-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md#DLM1608328) of the Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Amendment Regulations 2008 (SR 2008/315).
 
 </details>
@@ -421,7 +414,13 @@ The purpose of [regulations 14 to 17](#DLM283677) is to regulate the way in whic
 
 #### 17 Distributors providing wholesale pricing
 
-If an electricity distributor charges an electricity retailer on the basis of the quantity of electricity metered in bulk at a grid exit point (**wholesale pricing**), the distributor is treated as complying with [regulations 14 to 16](#DLM283677) if there is a wholesale tariff option available to the electricity retailer, referable to homes, that includes a fixed charge at not more than 15 cents per day per home (exclusive of goods and service tax) and the distributor's wholesale tariff option is in all other respects consistent with the purpose referred to in [regulation 13](#DLM283676).
+If an electricity distributor charges an electricity retailer on the basis of the quantity of electricity metered in bulk at a grid exit point (**wholesale pricing**), the distributor is treated as complying with [regulations 14 to 16](#DLM283677) if there is a wholesale tariff option available to the electricity retailer, referable to homes, that includes a fixed charge at not more than 30 cents per day per home (exclusive of goods and service tax) and the distributor's wholesale tariff option is in all other respects consistent with the purpose referred to in [regulation 13](#DLM283676).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17: amended, on 1 April 2022, by Schedule [clause 5](#LMS635160).
+
+</details>
 
 ### Provisions that apply to both low fixed charge tariff options and regulated distributor tariff options
 
@@ -429,7 +428,14 @@ If an electricity distributor charges an electricity retailer on the basis of th
 
 #### 18 Prompt payment discounts
 
-The 30 cents per day amounts in [regulation 8(b) and (c)](#DLM283670) and the 15 cents per day amounts in [regulation 14(b)](#DLM283677) and [regulation 17](#DLM283680) are the charges after the deduction of any prompt payment discounts.
+The 60 cents per day amounts in [regulation 8(b) and (c)](#DLM283670) and the 30 cents per day amounts in [regulation 14(b)](#DLM283677) and [regulation 17](#DLM283680) are the charges after the deduction of any prompt payment discounts.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18: amended, on 1 April 2022, by Schedule [clause 6(a)](#LMS635161).
+- Regulation 18: amended, on 1 April 2022, by Schedule [clause 6(b)](#LMS635161).
+
+</details>
 
 <a id="DLM283684"></a>
 
@@ -538,10 +544,7 @@ An electricity retailer or electricity distributor that without reasonable excus
 
 #### 26 Minister may grant exemptions
 
-(1) The Minister may exempt an electricity retailer or electricity distributor, or an electricity retailer or electricity distributor in relation to a particular area or areas, from the application of any provision or provisions of these regulations if, in the opinion of the Minister,—
-
-- (a) any of the criteria in [regulations 27 to 30](#DLM283696) are satisfied; and
-- (b) the electricity retailer or electricity distributor materially complies with the objective of [section 172B](../../../act/public/1992/122-electricity-act-1992.md#DLM283703) of the Act.
+(1) The Minister may exempt an electricity retailer or electricity distributor, or an electricity retailer or electricity distributor in relation to a particular area or areas, from the application of any provision or provisions of these regulations if, in the opinion of the Minister, any of the criteria in [regulations 27 to 29A](#DLM283696) are satisfied.
 
 (2) The Minister may also exempt an electricity distributor, or an electricity distributor in relation to a particular area or areas, from the application of any provision or provisions of these regulations if—
 
@@ -551,6 +554,7 @@ An electricity retailer or electricity distributor that without reasonable excus
 
 <details><summary>Amendment history</summary>
 
+- Regulation 26(1): replaced, on 1 April 2022, by Schedule [clause 7](#LMS635162).
 - Regulation 26(2): added, on 1 April 2009, by [regulation 14](../2008/315-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md#DLM1608331) of the Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Amendment Regulations 2008 (SR 2008/315).
 
 </details>
@@ -1141,3 +1145,5 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 [Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Amendment Regulations 2008](../2008/315-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md#DLM1608300) (SR 2008/315)
+
+Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Regulations 2004 (SR 2004/272): Schedule [Part 1](#LMS635163)
