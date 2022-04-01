@@ -10,9 +10,9 @@ gazetted: "2014-12-04"
 
 # Veterans' Support Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2022-01-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 January 2022
+**Version as at:** 1 April 2022
 
 Jerry Mateparae, Governor-General
 
@@ -336,10 +336,7 @@ where—
 
 *c* is the CPI figure for the December quarter prior to the quarter referred to in item b.
 
-(3) In subclause (2), **CPI**—
-
-- (a) means the Consumers Price Index (All Groups) published by Statistics New Zealand; but
-- (b) except in relation to adjustments to retirement lump sums payable under [section 149](../../../act/public/2014/56-veterans-support-act-2014.md#DLM6209608) of the Act, does not include index numbers of the CPI for cigarettes and other tobacco products.
+(3) In subclause (2), **CPI** means the New Zealand Consumers Price Index (All Groups) published by Statistics New Zealand.
 
 (4) For the purposes of applying the formula in subclause (2),—
 
@@ -356,6 +353,7 @@ where—
 
 - Regulation 16(1): replaced, on 7 December 2015, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/251-veterans-support-amendment-regulations-no-3-2015.md) of the Veterans' Support Amendment Regulations (No 3) 2015 (LI 2015/251).
 - Regulation 16(2) formula: replaced, on 7 December 2015, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/251-veterans-support-amendment-regulations-no-3-2015.md) of the Veterans' Support Amendment Regulations (No 3) 2015 (LI 2015/251).
+- Regulation 16(3): replaced, on 1 April 2022, by [regulation 4](../2022/72-veterans-support-amendment-regulations-2022.md#LMS653396) of the Veterans' Support Amendment Regulations 2022 (SL 2022/72).
 
 </details>
 
@@ -2339,6 +2337,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Veterans' Support Amendment Regulations 2022](../2022/72-veterans-support-amendment-regulations-2022.md#LMS653389) (SL 2022/72)
 
 [Veterans’ Support Amendment Regulations (No 6) 2021](../2021/437-veterans-support-amendment-regulations-no-6-2021.md#LMS614138) (SL 2021/437)
 
