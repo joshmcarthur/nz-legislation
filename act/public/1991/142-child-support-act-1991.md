@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2022-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2022
+**Version as at:** 1 April 2022
 
 **Assent:** 18 December 1991
 
@@ -57,7 +57,7 @@ Title
 
 (1) In this Act, unless the context otherwise requires,—
 
-**adjusted taxable income** has the meaning in [section 35](#DLM253965)
+**adjusted income** has the meaning in [section 35](#DLM253965)
 
 **annual amount of child support** means the amount payable in a child support year by a liable parent in respect of a qualifying child
 
@@ -130,10 +130,12 @@ Title
 - (b) self-employment of the person in any business, profession, trade, manufacture, or undertaking carried on for pecuniary profit for not less than an average of 30 hours per week; or
 - (c) employment of the person for any number of hours which is regarded as full-time employment for the purposes of any award, agreement, or contract relating to that employment
 
+**income** has the same meaning as **net income** has in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
 **income amount order** means a determination under [Part 5A](#DLM254712), [6A](#DLM255138), or [6B](#DLM255179), or an order under [Part 7](#DLM255315), that, in relation to a person who is subject to a formula assessment, substitutes a new—
 
 - (a) child support income amount; or
-- (b) amount of taxable income or adjusted taxable income; or
+- (b) amount of income or adjusted income; or
 - (c) annual amount of child support
 
 **income from employment** has the same meaning as in paragraph (a) of the definition of that term in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 in respect of the activities of a specified office
@@ -144,7 +146,7 @@ Title
 
 **last relevant tax year** means,—
 
-- (a) in a case where a parent's taxable income for the most recent tax year was derived solely from withholding income,  the calendar year ending in that tax year:
+- (a) in a case where a parent's income for the most recent tax year was derived solely from withholding income,  the calendar year ending in that tax year:
 - (b) in any other case, the tax year immediately preceding the most recent tax year
 
 **liable parent** means,—
@@ -213,8 +215,6 @@ Title
 
 **tax year** has the meaning in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**taxable income** has the meaning in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
-
 **unincorporated body of persons** includes—
 
 - (a) a partnership:
@@ -241,7 +241,8 @@ Title
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1) **adjusted taxable income**: inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **adjusted income** (previously **adjusted taxable income**): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 2(1) **adjusted income** (previously **adjusted taxable income**): inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **annual amount of child support**: inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **annual rate of child support**: inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **assessment**: amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
@@ -273,7 +274,9 @@ Title
 - Section 2(1) **financially independent** paragraph (c): amended, on 1 October 1998, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 2(1) **financially independent** paragraph (d): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) **formula assessment**: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **income**: inserted, on 1 April 2022, by [section 4(1)](../2021/6-child-support-amendment-act-2021.md#LMS301931) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 2(1) **income amount order**: replaced, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **income amount order** paragraph (b): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 2(1) **income from employment**: inserted (with effect on 1 April 2001), on 7 November 2001, by [section 3(1)(b)](../2001/90-child-support-amendment-act-2001.md#DLM119907) of the Child Support Amendment Act 2001 (2001 No 90).
 - Section 2(1) **income from employment**: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **income percentage**: inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
@@ -281,6 +284,7 @@ Title
 - Section 2(1) **inflation percentage**: replaced, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **last relevant income year**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) **last relevant tax year**: replaced, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **last relevant tax year** paragraph (a): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 2(1) **last relevant tax year** paragraph (a): amended, on 25 February 2016, by [section 4(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391516) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) **liable parent**: replaced, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **liable spouse**: repealed, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
@@ -310,7 +314,7 @@ Title
 - Section 2(1) **step-parent**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **substantially equal sharing of ongoing daily care**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **tax year**: inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 2(1) **taxable income**: replaced, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **taxable income**: repealed, on 1 April 2022, by [section 4(3)](../2021/6-child-support-amendment-act-2021.md#LMS301931) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 2(1) **withholding income**: added (with effect on 1 April 2001), on 7 November 2001, by [section 3(1)(b)](../2001/90-child-support-amendment-act-2001.md#DLM119907) of the Child Support Amendment Act 2001 (2001 No 90).
 - Section 2(1) **withholding income** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **withholding income** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -1202,9 +1206,21 @@ where—
 
 *n* is the number of children in the same child support group as the child.
 
+(3) However, if no child expenditure table applies because at least 1 child is aged 0 to 12 and 1 or 2 children are aged 13 or over, e is the amount, determined in accordance with the child expenditure table that would apply to the parent in respect of the child if all of the children in the child support group were the same age as the qualifying child, on the basis of—
+
+- (a) the combined child support income amounts of both parents of the child; and
+- (b) the number of children in the child’s child support group.
+
+(4) However, the Commissioner may make modifications to the child expenditure amount for the child that the Commissioner considers necessary or desirable if the Commissioner believes on reasonable grounds that—
+
+- (a) there are exceptional circumstances (for example, exceptional complexity of care arrangements for children within a particular child support group); and
+- (b) applying the provisions of this section without modification would result in an unjust or inequitable outcome (for example, an apportionment of costs that is disproportionate to the amount of expenditure attributable to the child).
+
 <details><summary>Amendment history</summary>
 
 - Section 30: replaced, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 30(3): inserted, on 1 April 2022, by [section 8](../2021/6-child-support-amendment-act-2021.md#LMS301936) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 30(4): inserted, on 1 April 2022, by [section 8](../2021/6-child-support-amendment-act-2021.md#LMS301936) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -1296,7 +1312,7 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 
 #### 34 Child support income amount
 
-(1) A parent's **child support income amount** for a child support year in relation to a child is the person's adjusted taxable income (determined under [section 35](#DLM253965)) for the child support year minus each of the following:
+(1) A parent's **child support income amount** for a child support year in relation to a child is the person's adjusted income (determined under [section 35](#DLM253965)) for the child support year minus each of the following:
 
 - (a) the person's living allowance (as determined under [section 35A](#DLM6438917)) for the child support year:
 - (b) the sum of any dependent child allowances to which the person is entitled under [section 35B](#DLM6438927) for the child support year:
@@ -1304,52 +1320,41 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 
 (2) If the result of the calculation in subsection (1) is zero or less, the parent's child support income amount must be treated as being nil.
 
-(3) If the adjusted taxable income of a parent of a qualifying child cannot reasonably be ascertained, or cannot be applied by the Commissioner, the parent's child support income amount is to be treated as being,—
+(3) If the adjusted income of a parent of a qualifying child cannot reasonably be ascertained, or cannot be applied by the Commissioner, the parent's child support income amount is to be treated as being,—
 
-- (a) if there is 1 parent whose adjusted taxable income is known, the same as that parent's child support income amount; and
-- (b) if there is more than 1 parent whose adjusted taxable income is known, the average of those parents' child support income amounts.
+- (a) if there is 1 parent whose adjusted income is known, the same as that parent's child support income amount; and
+- (b) if there is more than 1 parent whose adjusted income is known, the average of those parents' child support income amounts.
 
 <details><summary>Amendment history</summary>
 
 - Section 34: replaced, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 34(1): amended, on 1 April 2022, by [section 9(1)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 34(1): amended, on 25 February 2016, by [section 13](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391532) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 34(3): amended, on 1 April 2022, by [section 9(1)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 34(3)(a): amended, on 1 April 2022, by [section 9(1)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 34(3)(b): amended, on 1 April 2022, by [section 9(1)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
 <a id="DLM253965"></a>
 
-#### 35 Adjusted taxable income
+#### 35 Adjusted income
 
-(1) A person’s **adjusted taxable income** for a child support year is—
+(1) A person’s **adjusted income** for a child support year is,—
 
-- (a) the person’s income from employment for the calendar year immediately preceding the start of the child support year if, in the most recent tax year, the person’s taxable income was derived solely from withholding income; or
-- (b) if paragraph (a) does not apply, the person’s taxable income in the tax year immediately preceding the most recent tax year, inflated by the inflation percentage for the child support year.
+- (a) if, in the most recent tax year, the person’s income was derived solely from withholding income, the person’s withholding income for the calendar year immediately preceding the start of the child support year; or
+- (b) if paragraph (a) does not apply, the person’s income derived in the tax year immediately preceding the most recent tax year, inflated by the inflation percentage for the child support year.
 
-(2) *\[Repealed\]*
+(2) If a person’s income for a tax year has not been assessed, the Commissioner must determine the person’s income on the basis of the income and any other particulars known to the Commissioner.
 
-(3) *\[Repealed\]*
+(3) This section is subject to—
 
-(4) *\[Repealed\]*
-
-(5) *\[Repealed\]*
-
-(6) If a person’s taxable income for a tax year has not been assessed, the Commissioner must determine the person’s taxable income on the basis of the income and any other particulars known to the Commissioner.
-
-(7) This section is subject to—
-
-- (a) [sections 38 to 39A](#DLM253981) (which relate to ascertaining taxable income, etc); and
-- (b) [sections 40AA to 44A](#DLM6438961) (which permit elections for adjusted taxable income to be assessed using estimated taxable income).
+- (a) [sections 38 to 39A](#DLM253981) (which relate to ascertaining income, etc); and
+- (b) [sections 40AA to 44A](#DLM6438961) (which permit elections for adjusted income to be assessed using estimated income).
 
 <details><summary>Amendment history</summary>
 
-- Section 35: replaced, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 35(1): replaced, on 25 February 2016, by [section 14(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391533) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 35(2): repealed, on 25 February 2016, by [section 14(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391533) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 35(3): repealed, on 25 February 2016, by [section 14(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391533) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 35(4): repealed, on 25 February 2016, by [section 14(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391533) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 35(5): repealed, on 25 February 2016, by [section 14(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391533) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 35(6): replaced, on 1 April 2019, by [section 323](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55671) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 35(7): replaced, on 25 February 2016, by [section 14(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391533) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 35: replaced, on 1 April 2022, by [section 10](../2021/6-child-support-amendment-act-2021.md#LMS301938) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -1396,9 +1401,19 @@ where—
 
 *c%* is the care cost percentage of the parent in relation to the dependent child (being the percentage that would be determined under [section 16](#DLM253547) if the child were a qualifying child)
 
-*e* is the amount, determined in accordance with the child expenditure table applying to that child support year, that applies to the parent in respect of the dependent child on the basis of—<br>- (a) the child support income amount of the parent alone, with that amount being treated as the adjusted taxable income of the parent, minus the parent's living allowance; and<br>- (b) the total number of the parent's dependent children; and<br>- (c) the age group of those children
+*e* is the amount, determined in accordance with the child expenditure table applying to that child support year, that applies to the parent in respect of the dependent child on the basis of—<br>- (a) the child support income amount of the parent alone, with that amount being treated as the adjusted income of the parent, minus the parent's living allowance; and<br>- (b) the total number of the parent's dependent children; and<br>- (c) the age group of those children
 
 *n* is the total number of the parent's dependent children.
+
+(2A) However, if no child expenditure table applies because at least 1 child is aged 0 to 12 and 1 or 2 children are aged 13 or over, e is the amount, determined in accordance with the child expenditure table that would apply to the parent in respect of the dependent child if all of the parent’s dependent children were the same age as the dependent child, on the basis of—
+
+- (a) the child support income amount of the parent alone, with that amount being treated as the adjusted income of the parent, minus the parent’s living allowance; and
+- (b) the total number of the parent’s dependent children.
+
+(2B) However, the Commissioner may make modifications to the child expenditure amount for the child that the Commissioner considers necessary or desirable if the Commissioner believes on reasonable grounds that—
+
+- (a) there are exceptional circumstances (for example, exceptional complexity of care arrangements for the parent’s dependent children); and
+- (b) applying the provisions of this section without modification would result in an unjust or inequitable outcome (for example, an apportionment of costs that is disproportionate to the amount of expenditure attributable to the dependent child).
 
 (3) In this section, a person's **dependent child** means a child of whom the person is a parent (within the meaning in [section 7](#DLM253518)) and who—
 
@@ -1409,6 +1424,9 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 35B: inserted, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 35B(2)(a): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 35B(2A): inserted, on 1 April 2022, by [section 12](../2021/6-child-support-amendment-act-2021.md#LMS301939) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 35B(2B): inserted, on 1 April 2022, by [section 12](../2021/6-child-support-amendment-act-2021.md#LMS301939) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -1428,13 +1446,14 @@ e ÷ n
 
 where—
 
-*e* is the amount, determined in accordance with the child expenditure table applying to the relevant child support year, that applies to the parent in respect of child D—<br>- (a) on the basis of the child support income amount of that parent alone, with that amount being treated as the adjusted taxable income of the parent, minus the parent's living allowance and the sum of any dependent child allowances to which the parent is entitled; and<br>- (b) as if—<br>- (i) child D were one of n children; and<br>- (ii) all those children were the same age as child D
+*e* is the amount, determined in accordance with the child expenditure table applying to the relevant child support year, that applies to the parent in respect of child D—<br>- (a) on the basis of the child support income amount of that parent alone, with that amount being treated as the adjusted income of the parent, minus the parent's living allowance and the sum of any dependent child allowances to which the parent is entitled; and<br>- (b) as if—<br>- (i) child D were one of n children; and<br>- (ii) all those children were the same age as child D
 
 *n* is the total number of children of the parent in all the parent's child support groups.
 
 <details><summary>Amendment history</summary>
 
 - Section 36: replaced, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 36(4)(a): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -1544,7 +1563,13 @@ where—
 
 </details>
 
-### Provisions relating to taxable income
+### Provisions relating to income
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
 
 <a id="DLM253977"></a>
 
@@ -1562,56 +1587,81 @@ where—
 
 #### 38 Application of assessments under Income Tax Act 1976 or Tax Administration Act 1994
 
-(1) Subject to this Part, where an assessment has been made of a person's taxable income under the Income Tax Act 1976 (other than an assessment made under section 21 of that Act or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (other than an assessment made under [section 106](../1994/166-tax-administration-act-1994.md#DLM354673) of that Act)) for any income year, then, in making a formula assessment, the person's taxable income under the relevant one of those Acts for that income year is, for the purposes of this Act, to be taken to be that taxable income as so assessed or as last so assessed, as the case may be, before the making of the formula assessment.
+(1) Subject to this Part, where an assessment has been made of a person's income under an income tax Act (other than an assessment made where there has been default in furnishing returns) or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (other than an assessment made under [section 106](../1994/166-tax-administration-act-1994.md#DLM354673) of that Act)) for any income year, then, in making a formula assessment, the person's income under the relevant one of those Acts for that income year is, for the purposes of this Act, to be taken to be that income as so assessed or as last so assessed, as the case may be, before the making of the formula assessment.
 
-(2) Subsection (1) has effect despite the making, after the making of the formula assessment, of an amendment under the Income Tax Act 1976 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) to the relevant assessment of the person's taxable income under the relevant one of those Acts (whether or not the amendment is made because of an objection in relation to the assessment).
+(2) Subsection (1) has effect despite the making, after the making of the formula assessment, of an amendment under an income tax Act or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) to the relevant assessment of the person's income under the relevant one of those Acts (whether or not the amendment is made because of an objection in relation to the assessment).
 
 (3) Subsection (2) does not apply in relation to the person in any case where—
 
-- (a) the taxable income of that person assessed under the Income Tax Act 1976 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) in any amended assessment made after the making of a formula assessment for a child support year is more than $500 in excess of, or less than, the taxable income of that person assessed, or last assessed, before the making of the formula assessment; and
+- (a) the income of that person assessed under an income tax Act or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) in any amended assessment made after the making of a formula assessment for a child support year is more than $500 in excess of, or less than, the income of that person assessed, or last assessed, before the making of the formula assessment; and
 - (b) notice of the amended assessment is issued by the Commissioner on or before the last day in the child support year;—
 
-and, where such an amendment is made, the person's taxable income under the relevant Act for that income year is to be taken to be, and always to have been, the person's taxable income for the income year as last so assessed under the relevant Act, and the Commissioner shall amend the formula assessment accordingly.
+and, where such an amendment is made, the person's income under the relevant Act for that income year is to be taken to be, and always to have been, the person's income for the income year as last so assessed under the relevant Act, and the Commissioner shall amend the formula assessment accordingly.
 
-(4) Subsection (2) does not apply in relation to the person in any case where the reason (or one of the reasons) that the amendment was made was because, in the opinion of the Commissioner, the return of income made by the person under the Income Tax Act 1976 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) was fraudulent or wilfully misleading or omitted all mention of income which is of a particular nature or was derived from a particular source, and, where such an amendment is made, the person's taxable income under the relevant Act for that income year is to be taken to be, and always to have been, the person's taxable income for the income year as last so assessed under the relevant Act.
+(4) Subsection (2) does not apply in relation to the person in any case where the reason (or one of the reasons) that the amendment was made was because, in the opinion of the Commissioner, the return of income made by the person under an income tax Act or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) was fraudulent or wilfully misleading or omitted all mention of income which is of a particular nature or was derived from a particular source, and, where such an amendment is made, the person's income under the relevant Act for that income year is to be taken to be, and always to have been, the person's income for the income year as last so assessed under the relevant Act.
 
 (5) Where—
 
 - (a) the Commissioner, applying subsection (1), assesses the annual amount of child support payable by a person; and
-- (b) after the making of the formula assessment, an amendment is made under the Income Tax Act 1976 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) to the relevant assessment of the taxable income of any parent for the last relevant income year; and
+- (b) after the making of the formula assessment, an amendment is made under an income tax Act or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) to the relevant assessment of the income of any parent for the last relevant income year; and
 - (c) neither subsection (3) nor subsection (4) applies in relation to the amendment,—
 
-then, in subsequently amending the formula assessment other than for the purpose of giving effect to the provisions of [section 39(3)](#DLM254004) of this Act, the amendment made under the Income Tax Act 1976 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) is to be disregarded.
+then, in subsequently amending the formula assessment other than for the purpose of giving effect to the provisions of [section 39(3)](#DLM254004) of this Act, the amendment made under an income tax Act or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) is to be disregarded.
 
 (6) Where—
 
-- (a) notice of an assessment (including an amended assessment) of a person's taxable income under the Income Tax Act 1976 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) has been given under the relevant one of those Acts; and
+- (a) notice of an assessment (including an amended assessment) of a person's income under an income tax Act or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) has been given under the relevant one of those Acts; and
 - (b) the notice was dated,—
 
 the assessment is to be taken, for the purposes of this section, to have been made on the date of the notice.
 
 (7) Nothing in this section is to be taken to prevent the Commissioner making a determination under [Part 5A](#DLM254712), [6A](#DLM255138), or [6B](#DLM255179) or the court making an order under [Part 7](#DLM255315).
 
+(8) In this section, unless the context otherwise requires,—
+
+**assessment made where there has been default in furnishing returns** means an assessment made if any person makes default furnishing a return, including by—
+
+- (a) providing information in a return or an account that is not likely to be correct; or
+- (b) providing a return that the Commissioner is not otherwise satisfied with; or
+- (c) not making a return where the Commissioner has reason to suppose that the person is a taxpayer
+
+**income tax Act** means all or any of the [Income Tax Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/65-income-tax-act-1976.md), the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md), the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), and the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
+
 Child Support (Assessment) Act 1989 s 56 (Aust)
 
 <details><summary>Amendment history</summary>
 
 - Section 38 heading: amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 261(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116877) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 38(1): amended, on 1 April 2022, by [section 13(1)](../2021/6-child-support-amendment-act-2021.md#LMS310434) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 38(1): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 38(1): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
+- Section 38(2): amended, on 1 April 2022, by [section 13(2)](../2021/6-child-support-amendment-act-2021.md#LMS310434) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 38(2): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 38(2): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
+- Section 38(3): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 38(3): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
+- Section 38(3)(a): amended, on 1 April 2022, by [section 13(2)](../2021/6-child-support-amendment-act-2021.md#LMS310434) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 38(3)(a): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 38(3)(a): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 - Section 38(3)(b): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 261(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116877) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 38(4): amended, on 1 April 2022, by [section 13(2)](../2021/6-child-support-amendment-act-2021.md#LMS310434) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 38(4): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 38(4): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
+- Section 38(5): amended, on 1 April 2022, by [section 13(2)](../2021/6-child-support-amendment-act-2021.md#LMS310434) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 38(5): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
+- Section 38(5)(a): amended, on 1 April 2022, by [section 13(2)](../2021/6-child-support-amendment-act-2021.md#LMS310434) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 38(5)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 38(5)(b): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 38(5)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 38(5)(b): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 - Section 38(5)(c): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
+- Section 38(6)(a): amended, on 1 April 2022, by [section 13(2)](../2021/6-child-support-amendment-act-2021.md#LMS310434) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 38(6)(a): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 38(6)(a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 261(3)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116877) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 38(6)(a): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 - Section 38(7): substituted (with effect on 1 July 1994), on 15 July 1994, by [section 6(1)](../1994/74-child-support-amendment-act-1994.md#DLM332915) of the Child Support Amendment Act 1994 (1994 No 74).
 - Section 38(7): amended, on 26 September 2006, by [section 12](../2006/42-child-support-amendment-act-2006.md#DLM380689) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 38(8): inserted, on 1 April 2022, by [section 13(3)](../2021/6-child-support-amendment-act-2021.md#LMS310434) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -1629,43 +1679,48 @@ Child Support (Assessment) Act 1989 s 56 (Aust)
 
 <a id="DLM254004"></a>
 
-#### 39 Position where taxable income not readily ascertainable
+#### 39 Position where income not readily ascertainable
 
 (1) Where—
 
-- (a) the Commissioner is unable to readily ascertain a person's taxable income for the last relevant tax year; and
+- (a) the Commissioner is unable to readily ascertain a person's income for the last relevant tax year; and
 - (b) the Commissioner has requested or required that person—
   - (i) to supply a return of income for the last relevant tax year; or
   - (ii) to supply an estimate of income for the last relevant tax year; or
   - (iii) to supply an estimate of the income expected to be derived in the child support year; or
   - (iv) to give information (whether orally or in writing), or to produce a document,—
 
-  (whether the requirement was made under this Act, or under the Income Tax Act 1976 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or otherwise) for the purposes of ascertaining that taxable income; and
+  (whether the requirement was made under this Act, or under the Income Tax Act 1976 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or otherwise) for the purposes of ascertaining that income; and
 
 - (c) the person has refused or failed to comply with the request or requirement,—
 
-the Commissioner may, in making a formula assessment, estimate the taxable income derived by that person in the last relevant tax year.
+the Commissioner may, in making a formula assessment, estimate the income derived by that person in the last relevant tax year.
 
 (2) *\[Repealed\]*
 
 (3) If—
 
 - (a) the Commissioner has applied subsection (1) in making a formula assessment; and
-- (b) the Commissioner subsequently ascertains the person's taxable income for the last relevant tax year (whether or not an assessment has been made under the Income Tax Act 1976 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) in respect of that year),—
+- (b) the Commissioner subsequently ascertains the person's income for the last relevant tax year (whether or not an assessment has been made under the Income Tax Act 1976 or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) in respect of that year),—
 
-the Commissioner shall, as soon as practicable, amend the formula assessment on the basis that the person's taxable income for the last relevant tax year is, and has always been, the subsequently ascertained taxable income.
+the Commissioner shall, as soon as practicable, amend the formula assessment on the basis that the person's income for the last relevant tax year is, and has always been, the subsequently ascertained income.
 
 Child Support (Assessment) Act 1989 s 58 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 39 heading: amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 39(1): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 39(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 39(1)(a): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 39(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 39(1)(b): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 - Section 39(1)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 39(1)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 39(2): repealed, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 39(3): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 39(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 39(3)(b): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 39(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 39(3)(b): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 
@@ -1710,11 +1765,12 @@ Child Support (Assessment) Act 1989 s 58 (Aust)
 
 </details>
 
-### Estimate of taxable income
+### Estimate of income
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
+- Heading: amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -1724,34 +1780,48 @@ Child Support (Assessment) Act 1989 s 58 (Aust)
 
 In [sections 40 to 45](#DLM254018), unless the context otherwise requires,—
 
-**annualised estimated taxable income** means the amount that a person estimates will be their taxable income in an election period, annualised (if the estimate does not cover a full child support year) in accordance with the following formula:
+**annualised estimated taxable income** means the amount that a person estimates will be their income in an election period, annualised (if the estimate does not cover a full child support year) in accordance with the following formula:
 
 (a ÷ b) × 365
 
 where—
 
-*a* is the person’s estimated taxable income for the election period
+*a* is the person’s estimated income for the election period
 
 *b* is the number of days in the election period
 
-**election** means an election, made by a person under [section 40](#DLM254018), to have the person’s estimated taxable income, instead of their income referred to in [section 35(1)(a) or (b)](#DLM253965), applied for the purpose of calculating the person’s adjusted taxable income for an election period
+**election** means an election, made by a person under [section 40](#DLM254018), to have the person’s estimated income, instead of their income referred to in [section 35(1)(a) or (b)](#DLM253965), applied for the purpose of calculating the person’s adjusted income for an election period
 
 **election period**, in relation to a child support year to which an election relates, means,—
 
 - (a) if notice of the election is given under [section 40](#DLM254018) before the start of the child support year, the child support year; and
-- (b) if notice of the election is given during the child support year, the period in the child support year that starts on the first day of the month in which the notice is given under [section 40](#DLM254018) and ends on the last day of the child support year
+- (b) if notice of the election is given under [section 40(1)](#DLM254018) during the child support year, the period in the child support year that starts on the first day of the month in which the notice is given and ends on the last day of the child support year; and
+- (c) if notice of the election is given during or after the child support year under [section 40(8)](#DLM254018), the period that—
+  - (i) starts on the later of the first day of that child support year and the first day of the month in which the formula assessment begins; and
+  - (ii) ends on the last day of that child support year
 
-**estimated taxable income** means the amount specified in a notice of election given by a person under [section 40](#DLM254018) as the amount of taxable income that the person estimates that he or she will earn in the election period
+**estimated taxable income** means the amount specified in a notice of election given by a person under [section 40](#DLM254018) as the amount of income that the person estimates that he or she will earn in the election period
 
-**original adjusted taxable income** means the adjusted taxable income that would have been used to assess a person's child support liability during an election period if the person had not made an election
+**original adjusted taxable income** means the adjusted income that would have been used to assess a person's child support liability during an election period if the person had not made an election
 
-**year-to-date income** means a person's taxable income specified in a notice of election given under [section 40](#DLM254018) for the period beginning with the start of a child support year and ending with the end of the month immediately preceding the month in which the notice of an election is given.
+**reconciliation period** has the meaning given in [section 44(3D)](#DLM254043)
+
+**year-to-date income** means a person's income specified in a notice of election given under [section 40](#DLM254018) for the period beginning with the start of a child support year and ending with the end of the month immediately preceding the month in which the election period starts.
 
 <details><summary>Amendment history</summary>
 
 - Section 40AA: inserted, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 40AA **annualised estimated taxable income**: amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 40AA **election**: amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 40AA **election**: amended, on 25 February 2016, by [section 17(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391537) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 40AA **election period** paragraph (b): replaced, on 1 April 2022, by [section 234(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544261) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 40AA **election period** paragraph (c): replaced, on 1 April 2022 (immediately after being inserted by [section 14(1)](../2021/6-child-support-amendment-act-2021.md#LMS304123) of the Child Support Amendment Act 2021), by [section 234(b)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544261) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 40AA **estimated taxable income**: amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 40AA **original adjusted taxable income**: amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 40AA **original taxable income**: repealed, on 25 February 2016, by [section 17(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391537) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 40AA **reconciliation period**: inserted, on 1 April 2022, by [section 14(2)](../2021/6-child-support-amendment-act-2021.md#LMS304123) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 40AA **year-to-date income**: amended, on 1 April 2022, by [section 14(3)](../2021/6-child-support-amendment-act-2021.md#LMS304123) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 40AA **year-to-date income**: amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -1765,39 +1835,64 @@ where—
 
 <a id="DLM254018"></a>
 
-#### 40 Estimated taxable income
+#### 40 Estimated income
 
-(1) Any person may, by notice to the Commissioner given before or during a child support year, elect that the income to be used to assess their adjusted taxable income for an election period relating to that child support year must be the estimated taxable income specified in the notice of election.
+(1) Any person may, by notice to the Commissioner given before or during a child support year, elect that the income to be used to assess their adjusted income for an election period must be the estimated income specified in the notice of election.
 
-(2) The Commissioner, subject to subsections (4) and (6), must accept an election if the sum of the person's year-to-date income (if any) and the person's estimated taxable income is 85% or less than the person's original adjusted taxable income.
+(2) The Commissioner, subject to subsections (4) and (6), must accept an election if the sum of the person's year-to-date income (if any) and the person's estimated income is 85% or less than the person's original adjusted income.
 
 (3) A notice of election must,—
 
-- (a) if notice of the election is given before the start of the child support year to which it relates, state the person's estimated taxable income for the full child support year; or
+- (a) if notice of the election is given before the start of the child support year to which it relates, state the person's estimated income for the full child support year; or
 - (b) if notice of the election is given during the child support year to which it relates, state—
   - (i) the person's year-to-date income; and
-  - (ii) the person's estimated taxable income for the election period.
+  - (ii) the person's estimated income for the election period; or
+  - (c) if notice of the election is given after the child support year to which it relates, state—
+    - (i) the person’s year-to-date income; and
+    - (ii) the person’s estimated income for the election period.
 
 (4) The Commissioner may not accept an election if—
 
 - (a) an income amount order is in force in relation to the person, and to any months in the child support year in respect of which the election is to apply; or
 - (b) the person is subject to an order of the court under [section 187](#DLM257040); or
-- (c) the person has made an election within the previous 3 months, and the proposed new election would change the person’s annualised estimated taxable income by $500 or less; or
+- (c) the person has made an election within the previous 3 months, and the proposed new election would change the person’s annualised estimated income by $500 or less; or
 - (d) the person made an election in relation to an earlier child support year and was required to provide a return of income under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) in relation to that year, but, at the time the notice is given under this section, the person is in breach of the requirement to furnish a return of income in respect of that year; or
-- (e) the person's annualised estimated taxable income is more than their original adjusted taxable income.
+- (da) notice of the election is given after the child support year to which it relates, and the person has made an earlier election for that child support year; or
+- (e) the person's annualised estimated income is more than their original adjusted income.
 
 (5) A notice under this section may be given in any form acceptable to the Commissioner, and is to be treated by the Commissioner as having been given in the month in which it was sent or provided by the person making the election, even if it is received by the Commissioner in the following month.
 
 (6) The Commissioner may decline to accept an election if the person making the election does not, on request by the Commissioner, provide the information and evidence that the Commissioner requires in order to support the making of the estimate.
 
+(7) Subsection (8) applies to any person who receives an assessment unless they already have an existing assessment of child support.
+
+(8) The person may make an election during or after a child support year to which the election relates, provided the election is received by the Commissioner on or before the 28th day after notification of the assessment.
+
+(9) If an election is made after a child support year under subsection (8), this section applies as if separate elections were made for each child support year to which the assessment relates.
+
 <details><summary>Amendment history</summary>
 
 - Section 40: replaced, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 40 heading: amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 40(1): amended, on 1 April 2022, by [section 15(1)](../2021/6-child-support-amendment-act-2021.md#LMS304159) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 40(1): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 40(1): amended, on 25 February 2016, by [section 18(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391538) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 40(1): amended, on 1 April 2015, by [section 208(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736329) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 40(1): amended, on 1 April 2015, by [section 208(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736329) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 40(2): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 40(2): amended, on 25 February 2016, by [section 18(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391538) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 40(3)(a): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 40(3)(b)(ii): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 40(3)(c): inserted, on 1 April 2022, by [section 15(2)](../2021/6-child-support-amendment-act-2021.md#LMS304159) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 40(4)(c): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 40(4)(da): inserted, on 1 April 2022, by [section 235(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544262) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 40(4)(e): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 40(4)(e): amended, on 25 February 2016, by [section 18(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391538) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 40(7): inserted, on 1 April 2022, by [section 15(3)](../2021/6-child-support-amendment-act-2021.md#LMS304159) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 40(8): inserted, on 1 April 2022, by [section 15(3)](../2021/6-child-support-amendment-act-2021.md#LMS304159) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 40(8): amended, on 1 April 2022, by [section 235(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544262) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 40(9): inserted, on 1 April 2022, by [section 15(3)](../2021/6-child-support-amendment-act-2021.md#LMS304159) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 40(9): amended, on 1 April 2022, by [section 235(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544262) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -1805,7 +1900,7 @@ where—
 
 #### 41 Effect of election
 
-(1) If the Commissioner accepts an election made by a person, the Commissioner must determine the person's adjusted taxable income by calculating the person’s annualised estimated taxable income.
+(1) If the Commissioner accepts an election made by a person, the Commissioner must determine the person's adjusted income by calculating the person’s annualised estimated income.
 
 (2) The Commissioner must then adjust any formula assessment applying to the person during the election period and take whatever steps are necessary to ensure that the amount of child support payable per day during the election period reflects the adjusted assessment.
 
@@ -1815,6 +1910,7 @@ where—
 
 - Section 41: replaced, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 41(1): replaced, on 25 February 2016, by [section 19](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391539) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 41(1): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -1829,7 +1925,7 @@ where—
 - (a) if the Commissioner accepts the later election,—
   - (i) the later election takes effect from the start of the month in which the notice of election is given, and [section 41](#DLM254025) applies accordingly; and
   - (ii) the earlier election ceases to have effect on the last day of the previous month:
-- (b) if the Commissioner does not accept the later election because the amount of year-to-date taxable income plus the new estimated taxable income is more than 85% of the person's original adjusted taxable income, then the earlier estimate is deemed to be revoked:
+- (b) if the Commissioner does not accept the later election because the amount of year-to-date income plus the new estimated income is more than 85% of the person's original adjusted income, then the earlier estimate is deemed to be revoked:
 - (c) if the Commissioner does not accept the election for any other reason, the earlier estimate remains in effect.
 
 (3) A revocation is of no effect to the extent that it is inconsistent with an income amount order.
@@ -1837,6 +1933,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 42: replaced, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 42(2)(b): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 42(2)(b): amended, on 25 February 2016, by [section 20](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391540) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
@@ -1847,7 +1944,7 @@ where—
 
 (1) When an election is revoked, or deemed to be revoked, the Commissioner must—
 
-- (a) adjust any formula assessment applying to the person on the basis of the person's original adjusted taxable income; and
+- (a) adjust any formula assessment applying to the person on the basis of the person's original adjusted income; and
 - (b) take whatever steps are necessary to ensure that the amount of child support payable per day, during the election period to which the revoked election relates, reflects that adjusted assessment.
 
 (2) The revocation of an election does not prevent the Commissioner making a determination under [Part 5A](#DLM254712), [6A](#DLM255138), or [6B](#DLM255179), or the court making an order under [Part 7](#DLM255315), or a person making a further election.
@@ -1855,6 +1952,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 43: replaced, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 43(1)(a): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -1862,24 +1960,59 @@ where—
 
 #### 44 End-of-year reconciliation
 
-(1) For the purpose of determining whether a person has, or has been, underpaid or overpaid child support in an election period, after the end of the child support year to which an election relates, the Commissioner must complete an assessment for the person treating the amount determined under subsection (2) as the person’s adjusted taxable income.
+(1) For the purpose of determining whether a person has, or has been, underpaid or overpaid child support in a reconciliation period (**period A**), after the end of the child support year to which an election relates, the Commissioner must complete an assessment for the person who made the election (**person A**), treating the amount determined under subsection (2) or (3B) as person A’s adjusted income.
 
-(2) The amount to be treated as the person’s adjusted taxable income for the purposes of the assessment is,—
+(1A) Subsections (2) and (3) apply if period A is the only election period, or the last election period, in the child support year.
 
-- (a) if the actual taxable income earned by the person during the year is equal to or less than the year-to-date income specified in the notice of election, nil; or
-- (b) if the actual taxable income earned by the person during the year is more than the year-to-date income specified in the notice of election, the lesser of the following:
-  - (i) the person's actual taxable income earned in the election period (which is the actual taxable income earned in the full year less the year-to-date income specified in a notice of election), annualised in accordance with the formula in subsection (3) (which gives the **annualised actual taxable income in the election period**):
-  - (ii) the person's original adjusted taxable income.
+(2) The amount to be treated as person A’s adjusted income for the purposes of the assessment is,—
 
-(3) The formula for annualising a person's actual taxable income in an election period is—
+- (a) if the actual income earned by person A during the year is equal to or less than the year-to-date income specified in the notice of election, nil; or
+- (b) if the actual income earned by person A during the year is more than the year-to-date income specified in the notice of election, the lesser of the following:
+  - (i) person A’s actual income earned in period A (which is the actual income earned in the full year less the year-to-date income specified in the notice of election), annualised in accordance with the formula in subsection (3) (which gives the **annualised actual income in the reconciliation period**):
+  - (ii) person A’s original adjusted income.
+
+(3) The formula for annualising person A’s actual income in a reconciliation period is—
 
 (a ÷ b) × 365
 
 where—
 
-*a* is the actual taxable income earned during the election period
+*a* is the actual income earned during the reconciliation period
 
-*b* is the number of days in the election period.
+*b* is the number of days in the reconciliation period.
+
+(3A) Subsections (3B) and (3C) apply if period A is a period that is not referred to in subsection (1A).
+
+(3B) The amount to be treated as person A’s adjusted income for the purposes of the assessment is,—
+
+- (a) if the actual income earned by person A during the year is equal to or less than the year-to-date income specified in the notice of election, nil; or
+- (b) if the actual income earned by person A during the year is more than the year-to-date income specified in the notice of election, the lesser of the following:
+  - (i) person A’s actual income earned in period A, annualised in accordance with the formula in subsection (3C) (which gives the **annualised actual income in the reconciliation period**):
+  - (ii) person A’s original adjusted income.
+
+(3C) The formula for annualising person A’s actual income in a reconciliation period is—
+
+((a − z) ÷ b) × 365
+
+where—
+
+*a* is the year-to-date income specified in the estimate for the period that immediately succeeds period A
+
+*z* is the year-to-date income specified in the estimate for period A
+
+*b* is the number of days in the reconciliation period.
+
+(3D) In this section, unless the context otherwise requires,—
+
+**reconciliation period**, in relation to an election, means a period that—
+
+- (a) starts on,—
+  - (i) if the notice of the election is given before the start of the child support year, the start of the child support year; or
+  - (ia) if the notice of the election is given during or after the child support year under [section 40(8)](#DLM254018), the later of the first day of the child support year and the first day of the month in which the formula assessment begins; or
+  - (ii) otherwise, the first day of the month in which the notice is given; and
+- (b) ends with the close of—
+  - (i) the last day of the month before any other immediately subsequent election period starts in relation to another election; or
+  - (ii) otherwise, the last day of the child support year.
 
 (4) After comparing the result of the assessment done under subsection (1) with the results obtained under [section 41](#DLM254025), the Commissioner must take whatever steps are necessary to ensure that the correct amount of child support is assessed for the child support year.
 
@@ -1888,11 +2021,15 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 44: replaced, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 44(1): amended, on 25 February 2016, by [section 21(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391541) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 44(2): replaced, on 1 April 2015, by [section 209](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736330) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 44(2): amended, on 25 February 2016, by [section 21(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391541) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 44(2)(a): amended, on 25 February 2016, by [section 21(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391541) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 44(2)(b)(i): amended, on 25 February 2016, by [section 21(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391541) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 44(1): replaced, on 1 April 2022, by [section 16](../2021/6-child-support-amendment-act-2021.md#LMS304195) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 44(1A): inserted, on 1 April 2022, by [section 16](../2021/6-child-support-amendment-act-2021.md#LMS304195) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 44(2): replaced, on 1 April 2022, by [section 16](../2021/6-child-support-amendment-act-2021.md#LMS304195) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 44(3): replaced, on 1 April 2022, by [section 16](../2021/6-child-support-amendment-act-2021.md#LMS304195) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 44(3A): inserted, on 1 April 2022, by [section 16](../2021/6-child-support-amendment-act-2021.md#LMS304195) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 44(3B): inserted, on 1 April 2022, by [section 16](../2021/6-child-support-amendment-act-2021.md#LMS304195) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 44(3C): inserted, on 1 April 2022, by [section 16](../2021/6-child-support-amendment-act-2021.md#LMS304195) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 44(3D): inserted, on 1 April 2022, by [section 16](../2021/6-child-support-amendment-act-2021.md#LMS304195) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 44(3D) **reconciliation period** paragraph (a)(ia): inserted, on 1 April 2022, by [section 236](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544264) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -1900,9 +2037,9 @@ where—
 
 #### 44A Determining income amount if no tax return filed
 
-(1) This section applies if the Commissioner cannot determine the person's actual taxable income during a child support year because the person, having been required to provide a return of income in respect of the tax year that corresponds to the child support year, has failed to provide it within 28 days of the requirement to provide it.
+(1) This section applies if the Commissioner cannot determine the person's actual income during a child support year because the person, having been required to provide a return of income in respect of the tax year that corresponds to the child support year, has failed to provide it within 28 days of the requirement to provide it.
 
-(2) Where this section applies, the Commissioner must determine that the amount to be treated as the person’s adjusted taxable income for the purpose of the assessment under [section 44(2)](#DLM254043) is the same as the person’s original adjusted taxable income, unless the Commissioner is satisfied that there is reasonable cause for the failure to provide the return of income.
+(2) Where this section applies, the Commissioner must determine that the amount to be treated as the person’s adjusted income for the purpose of the assessment under [section 44(2) or (3B)](#DLM254043) is the same as the person’s original adjusted income, unless the Commissioner is satisfied that there is reasonable cause for the failure to provide the return of income.
 
 (3) A determination under subsection (2) is final unless, within 28 days after the person receives notification from the Commissioner of the determination, the person—
 
@@ -1914,7 +2051,8 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 44A: replaced, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 44A(2): amended, on 25 February 2016, by [section 22](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391542) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 44A(1): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 44A(2): replaced, on 1 April 2022, by [section 17](../2021/6-child-support-amendment-act-2021.md#LMS301940) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -2959,7 +3097,7 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 - (c) the names of any non-parent receiving carers of the child (subject to [section 88(5)](#DLM254708)):
 - (d) the proportion of ongoing daily care that the Commissioner has established (under [section 14](#DLM253542)) that the liable parent provides to the child:
 - (e) the care cost percentage of the liable parent in relation to the child, as determined under [section 16](#DLM253547):
-- (f) the liable parent's adjusted taxable income or such other details as the Commissioner considers appropriate of any income of the liable parent taken into account in making the assessment:
+- (f) the liable parent's adjusted income or such other details as the Commissioner considers appropriate of any income of the liable parent taken into account in making the assessment:
 - (g) the first names and date of birth of every dependent child (as defined in [section 35B(3)](#DLM6438927)) of the liable parent and the sum of any dependent child allowances to which the liable parent is entitled:
 - (h) the amount of any multi-group allowance to which the liable parent is entitled:
 - (i) the liable parent's child support income amount in relation to the child:
@@ -2973,7 +3111,7 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 - (c) the names of any non-parent receiving carers of the child (subject to [section 88(5)](#DLM254708):
 - (d) the proportion of ongoing daily care that the Commissioner has established (under [section 14](#DLM253542)) that the parent provides to the child:
 - (e) the care cost percentage of the parent in relation to the child, as determined under [section 16](#DLM253547):
-- (f) the parent's adjusted taxable income or such other details as the Commissioner considers appropriate of any income of the parent taken into account in making the assessment:
+- (f) the parent's adjusted income or such other details as the Commissioner considers appropriate of any income of the parent taken into account in making the assessment:
 - (g) the first names and date of birth of every dependent child (as defined in [section 35B(3)](#DLM6438927)) of the parent and the sum of any dependent child allowances to which the parent is entitled:
 - (h) the amount of any multi-group allowance to which the parent is entitled:
 - (i) the parent's child support income amount in relation to the child:
@@ -2994,9 +3132,11 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 
 - Section 88A: inserted, on 1 April 2015, by [section 17](../2013/12-child-support-amendment-act-2013.md#DLM4071829) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 88A(1): amended, on 25 February 2016, by [section 26(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391546) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 88A(1)(f): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 88A(1)(f): amended, on 25 February 2016, by [section 26(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391546) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 88A(1)(g): amended, on 25 February 2016, by [section 26(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391546) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 88A(2): amended, on 25 February 2016, by [section 26(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391546) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 88A(2)(f): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 88A(2)(f): amended, on 25 February 2016, by [section 26(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391546) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 88A(2)(g): amended, on 25 February 2016, by [section 26(6)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391546) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 88A(3): amended, on 25 February 2016, by [section 26(7)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391546) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -5359,11 +5499,11 @@ the court may make the order.
 **Re-establishment costs situation if income increases**
 
 - (d) that the application in relation to the child of the provisions of this Act relating to formula assessment of child support would result in an unjust and inequitable determination of the level of child support to be provided by the liable parent for the child in respect of a child support year because—
-  - (i) the adjusted taxable income of a parent of the child for the child support year includes income from relevant additional work (*see* subsections (3A) to (3C)); and
+  - (i) the adjusted income of a parent of the child for the child support year includes income from relevant additional work (*see* subsections (3A) to (3C)); and
   - (ii) some or all of the income from relevant additional work has been used, or will be used, by the parent to meet, wholly or partly, actual and reasonable costs incurred to re-establish himself or herself, and any child or other person that he or she has a duty to maintain, after the child's parents ceased to live together in a marriage, civil union, or de facto relationship.
 - (e) *\[Repealed\]*
 
-(3) For the purposes of subsection (2)(b)(i), costs incurred in enabling a parent or receiving carer to have contact with the child are not to be taken to be high unless the total of those costs during a child support year is more than 5% of the adjusted taxable income for the year of the person incurring the costs.
+(3) For the purposes of subsection (2)(b)(i), costs incurred in enabling a parent or receiving carer to have contact with the child are not to be taken to be high unless the total of those costs during a child support year is more than 5% of the adjusted income for the year of the person incurring the costs.
 
 (3A) In subsection (2)(d), **relevant additional work** means work done by the parent during the relevant 3-year period that, in quantity or nature or both, is additional to work that he or she did before the child's parents ceased to live together in a marriage, civil union, or de facto relationship.
 
@@ -5409,10 +5549,12 @@ Child Support (Assessment) Act 1989 s 117 (Aust)
 - Section 105(2)(c)(iii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 105(2)(d) heading: inserted, on 25 February 2016, by [section 40(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391561) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 105(2)(d): inserted, on 25 February 2016, by [section 40(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391561) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 105(2)(d)(i): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 105(2)(d)(ii): amended, on 1 April 2016, by [section 40(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391561) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 105(2)(e) heading: repealed, on 26 October 2021, by [section 36](../2021/6-child-support-amendment-act-2021.md#LMS302050) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 105(2)(e): repealed, on 26 October 2021, by [section 36](../2021/6-child-support-amendment-act-2021.md#LMS302050) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 105(3): replaced, on 1 April 2015, by [section 25(2)](../2013/12-child-support-amendment-act-2013.md#DLM4837642) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 105(3): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 105(3A): inserted, on 25 February 2016, by [section 40(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391561) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 105(3B): inserted, on 25 February 2016, by [section 40(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391561) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 105(3C): inserted, on 25 February 2016, by [section 40(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391561) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -5430,7 +5572,7 @@ Child Support (Assessment) Act 1989 s 117 (Aust)
 (1) In determining an application made under [section 104](#DLM255345), a court may make any of the following orders:
 
 - (a) an order departing from some or all of the provisions of this Act by substituting a different amount for any of the following amounts as they relate to a formula assessment, or prescribing an amount or a percentage by which any of those amounts must be varied:
-  - (i) a person's adjusted taxable income:
+  - (i) a person's adjusted income:
   - (ii) a person's living allowance:
   - (iii) a person's dependent child allowance:
   - (iv) a person's child support income amount:
@@ -5451,6 +5593,7 @@ Child Support (Assessment) Act 1989 s 118 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 106(1): replaced, on 1 April 2015, by [section 26](../2013/12-child-support-amendment-act-2013.md#DLM4071843) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 106(1)(a)(i): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -5458,14 +5601,16 @@ Child Support (Assessment) Act 1989 s 118 (Aust)
 
 #### 106A Further provision on orders for re-establishment costs situations if income increases
 
-The amount that an order under [section 106](#DLM255352) on the ground in [section 105(2)(d)](#DLM255350) excludes, or in effect excludes, from the parent’s adjusted taxable income is not to exceed the lesser of the following:
+The amount that an order under [section 106](#DLM255352) on the ground in [section 105(2)(d)](#DLM255350) excludes, or in effect excludes, from the parent’s adjusted income is not to exceed the lesser of the following:
 
 - (a) so much of the income from relevant additional work as has been used, or will be used, by the parent as referred to in [section 105(2)(d)(ii)](#DLM255350):
-- (b) 30% of the parent’s adjusted taxable income.
+- (b) 30% of the parent’s adjusted income.
 
 <details><summary>Amendment history</summary>
 
 - Section 106A: inserted, on 25 February 2016, by [section 41(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391564) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 106A: amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
+- Section 106A(b): amended, on 1 April 2022, by [section 9(2)](../2021/6-child-support-amendment-act-2021.md#LMS308605) of the Child Support Amendment Act 2021 (2021 No 6).
 
 </details>
 
@@ -10507,20 +10652,27 @@ The amendment to [section 152B](#DLM6439592) made by [section 241](../2022/10-ta
 
 This table sets out percentages of child support income amounts that are expended on children. The percentages represent marginal expenditure, which means how much of each additional dollar of child support income in an AWE\* band is treated as expenditure on children. Where child support income extends over several AWE bands, expenditure therefore accumulates down the columns.
 
-|  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Fraction of AWE** | **Percentages of child support income amounts** |  |  |  |  |  |  |  |
-|  | *Age group: all children aged 0 to 12* |  |  | *Age group: all, or the oldest 3, children aged 13 or over* |  |  | *Age group: at least 1 child aged 0 to 12, and 1 or 2 children aged 13 or over* |  |
-|  | Number of children |  |  | Number of children |  |  | Number of children |  |
-|  | 1 | 2 | 3 or more | 1 | 2 | 3 or more | 2 | 3 or more |
-| Up to and including 0.5 | 17% | 24% | 27% | 23% | 29% | 32% | 26.5% | 29.5% |
-| More than 0.5 but no more than 1 | 15% | 23% | 26% | 22% | 28% | 31% | 25.5% | 28.5% |
-| More than 1 but no more than 1.5 | 12% | 20% | 25% | 12% | 25% | 30% | 22.5% | 27.5% |
-| More than 1.5 but no more than 2 | 10% | 18% | 24% | 10% | 20% | 29% | 19% | 26.5% |
-| More than 2 but no more than 2.5 | 7% | 10% | 18% | 9% | 13% | 20% | 11.5% | 19% |
-| More than 2.5 | † | † | † | † | † | † | † | † |
-| \*Average weekly earnings, as published by Statistics New Zealand (for all industries, males and females combined) for the June quarter in the immediately preceding child support year. The weekly earnings are annualised. |  |  |  |  |  |  |  |  |
-| †For child support income amounts that exceed 2.5 times AWE, the marginal expenditure on children does not increase. The relevant amounts to be inserted in a child expenditure table in this row are therefore the maximum amounts from the row immediately above it. |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Fraction of AWE** | **Percentages of child support income amounts** |  |  |  |  |  |
+|  | *Age group: all children aged 0 to 12* |  |  | *Age group: all children aged 13 or over* |  |  |
+|  | Number of children |  |  | Number of children |  |  |
+|  | 1 | 2 | 3 or more | 1 | 2 | 3 or more |
+| Up to and including 0.5 | 17% | 24% | 27% | 23% | 29% | 32% |
+| More than 0.5 but no more than 1 | 15% | 23% | 26% | 22% | 28% | 31% |
+| More than 1 but no more than 1.5 | 12% | 20% | 25% | 12% | 25% | 30% |
+| More than 1.5 but no more than 2 | 10% | 18% | 24% | 10% | 20% | 29% |
+| More than 2 but no more than 2.5 | 7% | 10% | 18% | 9% | 13% | 20% |
+| More than 2.5 | † | † | † | † | † | † |
+| \*Average weekly earnings, as published by Statistics New Zealand (for all industries, males and females combined) for the June quarter in the immediately preceding child support year. The weekly earnings are annualised. |  |  |  |  |  |  |
+| †For child support income amounts that exceed 2.5 times AWE, the marginal expenditure on children does not increase. The relevant amounts to be inserted in a child expenditure table in this row are therefore the maximum amounts from the row immediately above it. |  |  |  |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 1 April 2022, by [section 244](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544274) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Schedule 3: amended, on 1 April 2022, by [section 58](../2021/6-child-support-amendment-act-2021.md#LMS302065) of the Child Support Amendment Act 2021 (2021 No 6).
+
+</details>
 
 **Child Support Amendment Act 1993**
 
@@ -11042,7 +11194,7 @@ Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19): [Part 2](../
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
-[Child Support Amendment Act 2021](../2021/6-child-support-amendment-act-2021.md#LMS301923) (2021 No 6)
+[Child Support Amendment Act 2021](../2021/6-child-support-amendment-act-2021.md#LMS301923) (2021 No 6) (as amended by [Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS543945) (2022 No 10))
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
