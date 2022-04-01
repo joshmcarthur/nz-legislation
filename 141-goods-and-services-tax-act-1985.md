@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2022-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2022
+**Version as at:** 1 April 2022
 
 **Assent:** 3 December 1985
 
@@ -230,6 +230,14 @@ provided that nothing in this definition shall apply to any insurance specified 
 **member** includes a partner, a joint venturer, a trustee, or a member of an unincorporated body
 
 **member supply** means a supply by a member of a GST group or supplier group
+
+**mobile roaming services**—
+
+- (a) means mobile telecommunications services supplied to the mobile device of a person who is outside the country of their usual mobile network as determined by the country code of the subscriber identity module for the person’s mobile device; and
+- (b) includes services supplied to enable a person to receive mobile telecommunications services when the person is outside the country of their usual mobile network determined as described in paragraph (a); and
+- (c) are services that are classified as—
+  - (i) inbound mobile roaming services when the services are received by a person who is in New Zealand and whose usual mobile network determined as described in paragraph (a) is outside New Zealand; or
+  - (ii) outbound mobile roaming services when the services are received by a person whose usual mobile network determined as described in paragraph (a) is in New Zealand
 
 **money** includes—
 
@@ -518,6 +526,7 @@ where—
 - Section 2(1) **marketplace** paragraph (b): amended, on 1 December 2019, by [section 5(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136880) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2(1) **member**: inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 82(5)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) **member supply**: inserted, on 30 March 2022, by [section 5(1)(c)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS543991) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 2(1) **mobile roaming services**: inserted, on 1 April 2022, by [section 182](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352725) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 2(1) **name**: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
 - Section 2(1) **new fine metal**: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) **New Zealand**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -1462,9 +1471,17 @@ This Act shall bind the Crown.
 
 (6) Despite subsection (2), telecommunications services are treated as being supplied in New Zealand if the supplier is a non-resident and a person, physically in New Zealand, initiates the supply from a telecommunications supplier, whether or not the person initiates the supply on behalf of another person.
 
-(7) Subsection (6) does not apply to supplies made between telecommunications suppliers.
+(7) Subsection (6) does not apply to—
+
+- (a) supplies made between telecommunications suppliers:
+- (b) inbound mobile roaming services supplied to a non-resident person.
 
 (8) Despite subsection (6) and [section 8A](#DLM82416), telecommunications services supplied by a non-resident to a registered person for the purposes of carrying on the registered person's taxable activity are treated as being supplied outside New Zealand unless the supplier and the recipient of the services agree that this subsection will not apply to the supply.
+
+(8B) Despite subsection (6) but subject to subsection (8), a supply of telecommunications services is treated as being supplied in New Zealand if—
+
+- (a) the services are outbound mobile roaming services supplied by a non–resident; and
+- (b) the recipient of the supply is outside New Zealand when the services are supplied.
 
 (9) For the purposes of subsection (6) and [section 11AB](#DLM83035), the person who initiates a supply of telecommunications services is the person who—
 
@@ -1515,9 +1532,10 @@ This Act shall bind the Crown.
 - Section 8(5): amended, on 1 January 2005, by [section 146(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(6): added, on 1 July 2003, by [section 154](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 8(6): amended, on 25 November 2003, by [section 146(4)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 8(7): added, on 1 July 2003, by [section 154](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 8(7): replaced, on 1 April 2022, by [section 183(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352726) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 8(8): added, on 1 July 2003, by [section 154](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 8(8): amended (with effect on 1 July 2003), on 25 November 2003, by [section 146(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(8B): inserted, on 1 April 2022, by [section 183(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352726) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 8(9): substituted (with effect on 1 July 2003), on 25 November 2003, by [section 146(6)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 
 </details>
@@ -2420,16 +2438,22 @@ amounts received from residents − prizes paid to residents.
 
 #### 11AB Zero-rating of telecommunications services
 
-A supply of services that is chargeable with tax under [section 8](#DLM82299) must be charged at the rate of 0% if—
+(1) A supply of services that is chargeable with tax under [section 8](#DLM82299) must be charged at the rate of 0% if—
 
 - (a) the services are the supply of telecommunications services to an overseas telecommunications supplier by a telecommunications supplier who is a resident; or
-- (b) the services are the supply of telecommunications services to a person, not being an overseas telecommunications supplier, for a telecommunications service that is initiated outside New Zealand under [section 8(9)](#DLM82299).
+- (b) the services are the supply of telecommunications services to a person, not being an overseas telecommunications supplier, for a telecommunications service that is initiated outside New Zealand under [section 8(9)](#DLM82299); or
+- (c) the services are inbound mobile roaming services supplied to a non-resident.
+
+(2) Subsection (1)(b) does not apply to outbound mobile roaming services.
 
 <details><summary>Amendment history</summary>
 
 - Section 11AB: inserted, on 1 July 2003, by [section 157](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187119) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 11AB(a): amended, on 25 November 2003, by [section 150(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232937) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11AB(b): amended (with effect on 1 July 2003), on 25 November 2003, by [section 150(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232937) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11AB(1)(a): amended, on 25 November 2003, by [section 150(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232937) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11AB(1)(b): amended, on 1 April 2022, by [section 185(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352728) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 11AB(1)(b): amended (with effect on 1 July 2003), on 25 November 2003, by [section 150(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232937) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11AB(1)(c): inserted, on 1 April 2022, by [section 185(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352728) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 11AB(2): inserted, on 1 April 2022, by [section 185(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352728) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -5543,7 +5567,7 @@ provided that any such person shall not become liable where the Commissioner is 
 
 - (c) any ending of, including a premature ending of, or any substantial and permanent reduction in the size or scale of, any taxable activity carried on by that person; or
 - (d) the replacement of any plant or other capital asset used in any taxable activity carried on by that person; or
-- (e) the supply, to persons who are non-residents but are physically present in New Zealand, of telecommunications services that are treated as being supplied in New Zealand under [sections 8(6)](#DLM82299) and [8A](#DLM82416).
+- (e) *\[Repealed\]*
 
 (1B) For the purposes of determining under subsection (1) the liability of a unit title body corporate to be registered, the value of a supply of a service made by the body corporate to a member is not included in the total value of supplies made in New Zealand by the body corporate.
 
@@ -5593,8 +5617,7 @@ may apply to the Commissioner in the prescribed form for registration under this
 - Section 51(1)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 26(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 51(1)(c): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 109(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71246) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 51(1)(d): amended, on 1 July 2003, by [section 160](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187123) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 51(1)(e): added, on 1 July 2003, by [section 160](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187123) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 51(1)(e): amended, on 25 November 2003, by [section 162](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232958) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 51(1)(e): repealed, on 1 April 2022, by [section 187](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352730) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 51(1B): inserted (with effect on 1 October 1986), on 24 February 2016, by [section 281(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392014) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 51(1C): inserted, on 1 October 2016, by [section 66](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786611) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 51(1C): amended, on 1 December 2019, by [section 33](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136915) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
