@@ -10,9 +10,9 @@ gazetted: "2021-07-08"
 
 # Fuel Industry Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/174/en/2022-02-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/174/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 February 2022
+**Version as at:** 1 April 2022
 
 Patsy Reddy, Governor-General
 
@@ -314,6 +314,451 @@ For the purpose of [section 22](../../../act/public/2020/60-fuel-industry-act-20
 
 (3) The information required to be displayed on a price board under subclause (1) must be visible to a person in a motor vehicle at, or passing by, the site, unless any other legislation that restricts the location or size of signage at that site would make compliance with this requirement unlawful.
 
+<a id="LMS671656"></a>
+
+## Part 3A Disclosure of information to Commission
+
+<details><summary>Amendment history</summary>
+
+- Part 3A: inserted, on 1 April 2022, by [regulation 6](432-fuel-industry-amendment-regulations-2021.md#LMS615575) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+- Part 3A heading: amended, on 1 April 2022, by [regulation 4](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668388) of the Fuel Industry Amendment Regulations 2022 (SL 2022/86).
+
+</details>
+
+<a id="LMS671643"></a>
+
+#### 17A Which fuels information disclosure requirements in this Part apply to
+
+For the purpose of [section 27(2)(a)](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS324297) of the Act, this Part applies to the following engine fuels:
+
+- (a) regular grade petrol:
+- (b) diesel:
+- (c) premium grade petrol with a research octane number of 95:
+- (d) premium grade petrol with a research octane number of 98.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17A: inserted, on 1 April 2022, by [regulation 6](432-fuel-industry-amendment-regulations-2021.md#LMS615575) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+- Regulation 17A heading: amended, on 1 April 2022, by [regulation 5](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668389) of the Fuel Industry Amendment Regulations 2022 (SL 2022/86).
+
+</details>
+
+<a id="LMS671645"></a>
+
+#### 17B Meaning of own
+
+In this Part, **own** includes holding a beneficial or legal interest or entitlement and includes having any share in ownership.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17B: inserted, on 1 April 2022, by [regulation 6](432-fuel-industry-amendment-regulations-2021.md#LMS615575) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+
+</details>
+
+<a id="LMS671646"></a>
+
+#### 17C Obligation to record and retain copies of fixed wholesale contracts
+
+(1) A fuel importer must record and retain a copy of all fixed wholesale contracts that are in force on 1 April 2022 or that come into force after that date, including a copy of any material changes to the provisions of the contract.
+
+(2) The fuel importer must disclose a copy of a fixed wholesale contract to the Commission upon the Commission’s request.
+
+(3) The fuel importer must continue to retain a copy of a fixed wholesale contract for a period of 7 years after it has expired or been terminated.
+
+(4) A fuel importer must record and retain a copy of any offers or bids made by the fuel importer in relation to a fixed wholesale contract that did not result in a new fixed wholesale contract.
+
+(5) The fuel importer must continue to retain a copy of an offer or bid described in subclause (4) for a period of 7 years after the date on which the offer or bid was disclosed to the Commission under [regulation 17D](#LMS671647).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17C: inserted, on 1 April 2022, by [regulation 6](432-fuel-industry-amendment-regulations-2021.md#LMS615575) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+
+</details>
+
+<a id="LMS671647"></a>
+
+#### 17D Annual disclosure of fixed wholesale contracts
+
+A fuel importer must, by no later than 1 September of each year, provide or disclose the following to the Commission in relation to the previous financial year:
+
+- (a) a copy of any new fixed wholesale contracts entered into by the fuel importer:
+- (b) a copy of any offers or bids made by the fuel importer in relation to a fixed wholesale contract that did not result in a new fixed wholesale contract:
+- (c) a copy of any material changes to provisions of a fixed wholesale contract, including in relation to any of the following:
+  - (i) the parties to the contract, the commencement date of the contract, or the term of the contract:
+  - (ii) the pricing methodology used in the contract:
+  - (iii) any prescribed minimum volumes:
+  - (iv) termination periods, rights of renewal, rights of first refusal, restraints on trade, liquidated damages, or exclusive territories:
+- (d) any expiry or termination of fixed wholesale contracts.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17D: inserted, on 1 April 2022, by [regulation 6](432-fuel-industry-amendment-regulations-2021.md#LMS615575) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+
+</details>
+
+<a id="LMS671648"></a>
+
+#### 17E Annual disclosure of certain financial statements
+
+(1) A wholesale supplier or distributor must, by no later than the date each year that is 5 months after the wholesale supplier or distributor’s balance date, disclose the following to the Commission:
+
+- (a) if the wholesale supplier or distributor has no subsidiaries, their financial statements (as defined in [section 6](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013):
+- (b) if the wholesale supplier or distributor has 1 or more subsidiaries, their group financial statements (as defined in [section 7](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632892) of the Financial Reporting Act 2013).
+
+(2) However, the following persons are exempt from subclause (1):
+
+- (a) a wholesale supplier or distributor that is a subsidiary of a wholesale supplier or distributor required to disclose group financial statements under subclause (1)(b):
+- (b) a wholesale supplier or distributor that does not prepare financial statements under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17E: inserted, on 1 April 2022, by [regulation 6](432-fuel-industry-amendment-regulations-2021.md#LMS615575) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+
+</details>
+
+<a id="LMS671649"></a>
+
+#### 17F Annual disclosure of certain formulas and volumes
+
+(1) A fuel importer must record and retain the following information in respect of engine fuel that it imports:
+
+- (a) if the fuel importer uses an import parity formula, that formula:
+- (b) its domestic shipping costs:
+- (c) the total importer costs incurred, including each of the following (where relevant), and an explanation of what is included in each cost:
+  - (i) all costs of importing refined product; and
+  - (ii) all international shipping costs; and
+  - (iii) all costs of insurance and losses:
+- (d) the volume of imported refined product.
+
+(2) The fuel importer must disclose all information recorded and retained under subclause (1) to the Commission by no later than 1 September of each year in respect of the previous financial year.
+
+(3) The fuel importer must retain the information disclosed to the Commission under subclause (2) for a period of 7 years after the date of the disclosure.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17F: inserted, on 1 April 2022, by [regulation 6](432-fuel-industry-amendment-regulations-2021.md#LMS615575) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+
+</details>
+
+<a id="LMS671650"></a>
+
+#### 17G Annual disclosure of certain travel distances
+
+(1) A fuel importer must record and retain the information required by subclause (2) in respect of—
+
+- (a) each retail fuel site owned or operated by the fuel importer:
+- (b) each retail fuel site that is not owned or operated by the fuel importer and for which the fuel importer supplies the fuel and sets the standard retail price.
+
+(2) The fuel importer must record and retain the distance in kilometres between each bulk storage facility and each retail fuel site for which that bulk storage facility is the largest supplier.
+
+(3) The fuel importer must disclose all information recorded and retained under subclause (2) to the Commission by no later than 1 September of each year in respect of the previous financial year.
+
+(4) The fuel importer must retain the information disclosed to the Commission under subclause (3) for a period of 7 years after the date of the disclosure.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17G: inserted, on 1 April 2022, by [regulation 6](432-fuel-industry-amendment-regulations-2021.md#LMS615575) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+
+</details>
+
+<a id="LMS671651"></a>
+
+#### 17H Annual disclosure of certain discounting or loyalty programmes
+
+(1) A fuel importer must record and retain the information required by subclause (2) in respect of the 2 discounting or loyalty programmes offered by the fuel importer that account for the most revenue from engine fuel sales associated with that programme for that fuel importer.
+
+(2) The fuel importer must record and retain—
+
+- (a) the name of each discounting or loyalty programme; and
+- (b) any conditions that apply to a consumer when claiming one of the discount or loyalty benefits; and
+- (c) the date that each programme became available; and
+- (d) how any discounts under each programme are calculated; and
+- (e) the type of any other benefits received by a consumer under each programme; and
+- (f) any partnerships with third parties in respect of each programme, including incentives received by the fuel importer for honouring the programme.
+
+(3) The fuel importer must record and retain the date that any programme disclosed to the Commission in the previous year ceased to be offered.
+
+(4) The fuel importer must disclose all information recorded and retained under subclauses (2) and (3) to the Commission by no later than 1 September of each year in respect of the previous financial year.
+
+(5) The fuel importer must retain the information disclosed to the Commission under subclause (4) for a period of 7 years after the date of the disclosure.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17H: inserted, on 1 April 2022, by [regulation 6](432-fuel-industry-amendment-regulations-2021.md#LMS615575) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+
+</details>
+
+<a id="LMS671652"></a>
+
+#### 17I Annual disclosure of storage capacity
+
+(1) A fuel importer must record and retain the following information in respect of each bulk storage facility it operates:
+
+- (a) the total storage capacity for each engine fuel type; and
+- (b) if there have been any changes in the storage capacity for any engine fuel type at a bulk storage facility, the reasons for that change.
+
+(2) The fuel importer must disclose all information recorded and retained under subclause (1) to the Commission by no later than 1 September of each year in respect of the previous financial year.
+
+(3) The fuel importer must retain the information disclosed under subclause (2) for a period of 7 years after the date of the disclosure.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17I: inserted, on 1 April 2022, by [regulation 6](432-fuel-industry-amendment-regulations-2021.md#LMS615575) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+
+</details>
+
+<a id="LMS671653"></a>
+
+#### 17J Annual disclosure of retail supply
+
+(1) A wholesale supplier or distributor (other than a fuel importer) must record and retain the total annual volume of each engine fuel type sold from retail fuel sites owned or operated by the wholesale supplier or distributor in respect of a financial year.
+
+(2) The wholesale supplier must record and retain the following information in respect of each retail fuel site for which the wholesale supplier supplies the fuel:
+
+- (a) the addresses of all retail fuel sites that the wholesale supplier currently supplies:
+- (b) the addresses of all new retail fuel sites that the wholesale supplier has begun supplying in the year:
+- (c) the addresses of all retail fuel sites that the wholesale supplier has ceased to supply in the year.
+
+(3) A distributor must record and retain the following information in respect of each retail fuel site owned and operated by the distributor:
+
+- (a) the address of each retail fuel site:
+- (b) the address of each new retail fuel site that the distributor began operating in the year:
+- (c) the address of each retail fuel site that the distributor has ceased to operate during the year.
+
+(4) The wholesale supplier or distributor must disclose the information recorded and retained under subclause (1), (2), or (3) to the Commission by no later than 1 September of each year in respect of the previous financial year.
+
+(5) The wholesale supplier or distributor must retain the information disclosed to the Commission under subclause (4) for a period of 7 years after the date of the disclosure.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17J: inserted, on 1 April 2022, by [regulation 6](432-fuel-industry-amendment-regulations-2021.md#LMS615575) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+
+</details>
+
+<a id="LMS671654"></a>
+
+#### 17K Quarterly disclosures relating to fuel supply
+
+(1) A fuel importer must record and retain the following information:
+
+- (a) in respect of each bulk storage facility to which the fuel importer supplies fuel, the volume of each engine fuel type that has been supplied to each bulk storage facility per month by the fuel importer, and whether the fuel was supplied to the bulk storage facility—
+  - (i) directly from outside New Zealand; or
+  - (ii) from elsewhere in New Zealand:
+- (b) in respect of each bulk storage facility at which the fuel importer has the right to draw fuel, the volume of each engine fuel type drawn from each bulk storage facility per month by the fuel importer, as follows:
+  - (i) the volume drawn to supply retail fuel sites owned or operated by the fuel importer:
+  - (ii) the volume drawn by the fuel importer under an infrastructure sharing agreement:
+  - (iii) the volume of all other engine fuel drawn:
+- (c) in respect of each bulk storage facility that the fuel importer operates, the volume of each engine fuel type at each bulk storage facility on the last day of each month.
+
+(2) A fuel importer must record and retain the following information:
+
+- (a) if a co-ordination event occurs during the quarter,—
+  - (i) whether individual bulk storage facilities or whole ports were involved in the co-ordination event; and
+  - (ii) the date the co-ordination event began; and
+  - (iii) the date the co-ordination event ended; and
+  - (iv) which engine fuel type the co-ordination event applied to; and
+  - (v) how the reduction of supply of engine fuel was rationed amongst fuel industry participants; and
+  - (vi) why the co-ordination event occurred:
+- (b) the forecast monthly demand for each engine fuel type in the quarter after the quarter to which the disclosure relates:
+- (c) information about each individual sale of each engine fuel type from a bulk storage facility, including the following:
+  - (i) the date of the sale:
+  - (ii) the purchaser of the engine fuel:
+  - (iii) whether the fuel was purchased under—
+    - (A) the terminal gate price provisions of [subpart 1 of Part 2](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS355624) of the Act; or
+    - (B) a fixed wholesale contract; or
+    - (C) any other contract:
+  - (iv) the volume of engine fuel sold, on an ambient temperature basis:
+  - (v) the revenue from that sale, with any taxes and other charges (such as delivery costs) identified separately:
+  - (vi) the price, on a cents per litre basis, charged for that engine fuel, with any taxes and other charges (such as delivery costs) identified separately:
+  - (vii) the bulk storage facility from which the engine fuel was sold:
+  - (viii) whether the purchaser is registered under the emissions trading scheme:
+- (d) the throughput fees (exclusive of GST), if any, at each bulk storage facility at which the fuel importer has the right to draw engine fuel, on a cents per litre basis for each engine fuel type, and, where relevant, to whom the fees were charged and the associated fuel volumes:
+- (e) each terminal gate price posted for each engine fuel type subject to the terminal gate price provisions of [subpart 1](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS355624) of Part 2 of the Act, and the date and time that each price was posted:
+- (f) each request for supply under the terminal gate price provisions of [subpart 1](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS355624) of Part 2 of the Act that was refused by the fuel importer, including—
+  - (i) the identity of the reseller that made the request; and
+  - (ii) the date and time of the request; and
+  - (iii) the date of the refusal to supply; and
+  - (iv) the relevant specified engine fuel and bulk storage facility; and
+  - (v) the amount of specified engine fuel that was requested; and
+  - (vi) the grounds for refusal to supply:
+- (g) the terminal to Auckland pipeline costs each month and an explanation of the methodology used to estimate those costs.
+
+(3) The fuel importer must disclose all information recorded and retained under subclause (1) or (2) to the Commission by no later than the date that is 30 days of the end of each financial quarter.
+
+(4) The fuel importer must retain the information disclosed to the Commission under subclause (3) for a period of 7 years after the date of the disclosure.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17K: inserted, on 1 April 2022, by [regulation 6](432-fuel-industry-amendment-regulations-2021.md#LMS615575) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+
+</details>
+
+<a id="LMS671655"></a>
+
+#### 17L Quarterly disclosures relating to retail fuel sites
+
+(1) A fuel importer must record and retain information about the volume of each type of engine fuel supplied in each quarter to each retail fuel site owned or operated by the fuel importer.
+
+(2) A fuel importer must record and retain the following information:
+
+- (a) the addresses of all retail sites that the fuel importer currently supplies:
+- (b) the addresses of all new retail fuel sites that the fuel importer has begun supplying in the quarter:
+- (c) the addresses of all retail fuel sites that the fuel importer has ceased to supply in the quarter.
+
+(3) A fuel importer must record and retain the information required by subclause (4) in respect of—
+
+- (a) each retail fuel site owned or operated by the fuel importer:
+- (b) each retail fuel site that is not owned or operated by the fuel importer but for which the fuel importer supplies the fuel and sets the standard retail price.
+
+(4) The fuel importer must record and retain the following information:
+
+- (a) the last standard retail price of each day for each engine fuel type at each retail fuel site:
+- (b) the discounts (other than a discounting or loyalty programme to which [regulation 17H](#LMS671651) applies or a commercial vehicle discount) offered by the fuel importer each day on a cents per litre basis for each engine fuel type at each retail fuel site:
+- (c) the daily volume of each engine fuel type sold at each retail fuel site:
+- (d) the quarterly revenue from sales of each engine fuel type, aggregated across retail fuel sites.
+
+(5) The fuel importer must disclose all information recorded and retained under subclause (1), (2), or (4) to the Commission by no later than the date that is 30 days after the end of each financial quarter.
+
+(6) The fuel importer must retain the information disclosed to the Commission under subclause (5) for a period of 7 years after the date of the disclosure.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17L: inserted, on 1 April 2022, by [regulation 6](432-fuel-industry-amendment-regulations-2021.md#LMS615575) of the Fuel Industry Amendment Regulations 2021 (SL 2021/432).
+
+</details>
+
+<a id="LMS671714"></a>
+
+## Part 3B Daily and weekly disclosure of information to chief executive
+
+<details><summary>Amendment history</summary>
+
+- Part 3B: inserted, on 1 April 2022, by [regulation 6](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668404) of the Fuel Industry Amendment Regulations 2022 (SL 2022/86).
+
+</details>
+
+<a id="LMS671701"></a>
+
+#### 17M Which engine fuels information disclosure requirements in this Part apply to
+
+For the purpose of [section 27(2)(a)](../../../act/public/2020/60-fuel-industry-act-2020.md#LMS324297) of the Act, this Part applies to the following engine fuels:
+
+- (a) regular grade petrol:
+- (b) diesel:
+- (c) premium grade petrol with a research octane number of 95:
+- (d) premium grade petrol with a research octane number of 98.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17M: inserted, on 1 April 2022, by [regulation 6](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668404) of the Fuel Industry Amendment Regulations 2022 (SL 2022/86).
+
+</details>
+
+<a id="LMS671710"></a>
+
+#### 17N Interpretation
+
+In this Part,—
+
+**ETS costs** means New Zealand emissions trading scheme costs under the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583)
+
+**own** has the same meaning as in [regulation 17B](#LMS671645)
+
+**taxes** includes, where relevant,—
+
+- (a) excise duty and excise-equivalent duty on motor spirits under the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920):
+- (b) goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034):
+- (c) fuel levy under [sections 213(2)(c) and (3)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102817) and [214(4)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102821) of the Accident Compensation Act 2001:
+- (d) local authorities fuel tax under the [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531):
+- (e) petroleum or engine fuel monitoring levy under the [Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md#DLM194753):
+- (f) regional fuel tax under the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229).
+
+**week** means the period beginning at 12.00 am on a Monday and ending at 11.59 pm on the following Sunday.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17N: inserted, on 1 April 2022, by [regulation 6](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668404) of the Fuel Industry Amendment Regulations 2022 (SL 2022/86).
+
+</details>
+
+<a id="LMS671711"></a>
+
+#### 17O Daily disclosures relating to engine fuel prices
+
+(1) A fuel importer must record and retain the following information in relation to each engine fuel to which this Part applies:
+
+- (a) the total volume of engine fuel sold to resellers on each day:
+- (b) the total revenue (before tax) earned from engine fuel sold to resellers on each day:
+- (c) the cost to replace the engine fuel sold to resellers on each day, including international shipping and wharfage costs:
+- (d) the taxes and ETS costs accrued in relation to the engine fuel sold to resellers on each day.
+
+(2) A fuel importer must record and retain the following information in respect of all retail fuel sites owned by the fuel importer and in relation to each engine fuel to which this Part applies:
+
+- (a) the total volume of engine fuel sold from those retail fuel sites on each day:
+- (b) the total revenue (before tax) earned from engine fuel sold on each day:
+- (c) the cost to replace the engine fuel sold on each day, including international shipping and wharfage costs:
+- (d) the taxes and ETS costs accrued in relation to the engine fuel sold on each day.
+
+(3) The fuel importer must disclose all information recorded and retained under subclause (1) or (2) to the chief executive on an indicative basis no later than 5.00 pm on the second working day after the close of the week to which the information relates.
+
+(4) The fuel importer must provide any corrections to the information disclosed under subclause (3) to the extent necessary to ensure that, no later than the 21st day of the calendar month after the close of the week to which disclosure relates, full and correct information has been disclosed to the chief executive in respect of all the matters referred to in subclauses (1) and (2).
+
+(5) The fuel importer must retain the information disclosed to the chief executive under subclauses (3) and (4) for a period of 7 years after the date of the disclosure.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17O: inserted, on 1 April 2022, by [regulation 6](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668404) of the Fuel Industry Amendment Regulations 2022 (SL 2022/86).
+
+</details>
+
+<a id="LMS671712"></a>
+
+#### 17P Weekly disclosures relating to engine fuel prices
+
+(1) A wholesale supplier or distributor (other than a fuel importer) must record and retain the following information in relation to each engine fuel type to which this Part applies:
+
+- (a) the total volume of engine fuel sold to resellers during each week:
+- (b) the total revenue (before tax) earned from engine fuel sold to resellers during each week:
+- (c) the actual price paid by the wholesale supplier or distributor for the engine fuel sold during each week:
+- (d) the taxes and ETS costs accrued in relation to the engine fuel sold during each week.
+
+(2) A wholesale supplier or distributor (other than a fuel importer) must record and retain the following information in respect of retail fuel sites owned by the wholesale supplier or distributor and in relation to each engine fuel type to which this Part applies:
+
+- (a) the total volume of engine fuel sold during each week:
+- (b) the total revenue (before tax) earned from engine fuel sales during each week:
+- (c) the actual price paid by the wholesale supplier or distributor for the engine fuel sold during each week:
+- (d) the taxes and ETS costs accrued in relation to the engine fuel sold during each week.
+
+(3) The wholesale supplier or distributor must disclose all information recorded and retained under subclauses (1) and (2) to the chief executive on an indicative basis no later than 5.00 pm on the second working day after the close of the week to which the information relates.
+
+(4) The wholesale supplier or distributor must provide any corrections to the information disclosed under subclause (3) to the extent necessary to ensure that, no later than the 21st day of the calendar month after the close of the week to which disclosure relates, full and correct information has been disclosed to the chief executive in respect of all the matters referred to in subclauses (1) and (2).
+
+(5) The wholesale supplier or distributor must retain the information disclosed to the chief executive under subclauses (3) and (4) for a period of 7 years after the date of the disclosure.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17P: inserted, on 1 April 2022, by [regulation 6](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668404) of the Fuel Industry Amendment Regulations 2022 (SL 2022/86).
+
+</details>
+
+<a id="LMS671713"></a>
+
+#### 17Q Revocation of Part
+
+This Part is revoked on 15 July 2022.
+
+2022-07-15
+
+[Fuel Industry Regulations 2021](#LMS511695)
+
+Part 3B is revoked on 15 July 2022
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17Q: inserted, on 1 April 2022, by [regulation 6](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668404) of the Fuel Industry Amendment Regulations 2022 (SL 2022/86).
+
+</details>
+
 <a id="LMS511749"></a>
 
 ## Part 4 Mediation
@@ -455,6 +900,71 @@ By no later than 1 September 2022, a fuel importer must disclose to the Commissi
 
 </details>
 
+<a id="LMS671766"></a>
+
+## Part 2 Provisions relating to Fuel Industry Amendment Regulations 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 1 April 2022, by [regulation 7](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668405) of the Fuel Industry Amendment Regulations 2022 (SL 2022/86).
+
+</details>
+
+<a id="LMS671757"></a>
+
+#### 2 Information that must be disclosed in respect of first week
+
+For the purposes of [regulation 17P](#LMS671712), **week** includes the period beginning at 12.00 am on 1 April 2022 and ending at 11.59 pm on the following Sunday.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 1 April 2022, by [regulation 7](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668405) of the Fuel Industry Amendment Regulations 2022 (SL 2022/86).
+
+</details>
+
+<a id="LMS671764"></a>
+
+#### 3 Information that must be disclosed in respect of transitional period
+
+(1) In this clause, unless the context otherwise requires,—
+
+**commencement** means the commencement of the [Fuel Industry Amendment Regulations 2022](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668382)
+
+**transitional period** means the period beginning at 12.00 am on 15 December 2021 and ending at 11.59 pm on 31 March 2022
+
+**week** has the same meaning as in [regulation 17N](#LMS671710), and includes—
+
+- (a) the period beginning at 12.00 am on 15 December 2021 and ending at 11.59 pm on 19 December 2021; and
+- (b) the period beginning at 12.00 am on 28 March 2022 and ending at 11.59 pm on 31 March 2022.
+
+(2) A fuel importer to whom [regulation 17O(1) or (2)](#LMS671711) applies as at commencement must disclose the information referred to in regulation 17O(1)(a) to (d) and (2)(a) to (d) in respect of each day during the transitional period, and each engine fuel to which [Part 3B](#LMS671714) applies, on an indicative basis to the chief executive no later than 5 April 2022.
+
+(3) A wholesale supplier or distributor to whom [regulation 17P(1) or (2)](#LMS671712) applies as at commencement must disclose the information referred to in regulation 17P(1)(a) to (d) and (2)(a) to (d) in respect of each week during the transitional period, and each engine fuel to which [Part 3B](#LMS671714) applies, on an indicative basis to the chief executive no later than 5 April 2022.
+
+(4) The fuel importer, wholesale supplier, or distributor, as the case may be, must provide any corrections to the information disclosed under subclause (2) or (3) to the extent necessary to ensure that, no later than 21 April 2022, full and correct information has been disclosed to the chief executive in respect of all the matters referred to in [regulations 17O(1)(a) to (d) and (2)(a) to (d)](#LMS671711) and [17P(1)(a) to (d) and (2)(a) to (d)](#LMS671712).
+
+(5) The fuel importer, wholesale supplier, or distributor, as the case may be, must retain the information disclosed to the chief executive under this clause for a period of 7 years after the date of the disclosure.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 1 April 2022, by [regulation 7](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668405) of the Fuel Industry Amendment Regulations 2022 (SL 2022/86).
+
+</details>
+
+<a id="LMS671765"></a>
+
+#### 4 Ongoing obligation to retain information disclosed under regulations 17O and 17P
+
+(1) This clause applies on and from the revocation of [Part 3B](#LMS671714) of the Fuel Industry Regulations 2021 (as inserted by the [Fuel Industry Amendment Regulations 2022](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668382)).
+
+(2) A fuel importer, wholesale supplier, or distributor must continue to retain the information disclosed to the chief executive under [regulations 17O](#LMS671711) and [17P](#LMS671712) (as so inserted) for a period of 7 years after the date of the disclosure.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 1 April 2022, by [regulation 7](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668405) of the Fuel Industry Amendment Regulations 2022 (SL 2022/86).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -478,5 +988,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fuel Industry Amendment Regulations 2022](../2022/86-fuel-industry-amendment-regulations-2022.md#LMS668382) (SL 2022/86)
 
 [Fuel Industry Amendment Regulations 2021](432-fuel-industry-amendment-regulations-2021.md#LMS615540) (SL 2021/432)
