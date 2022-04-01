@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2022-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 March 2022
+**Version as at:** 1 April 2022
 
 Michael Hardie Boys, Governor-General
 
@@ -553,7 +553,7 @@ SR 1991/295 r 15
 
 #### 5 Reassessment of parental income
 
-(1) The chief executive may reassess the annual parental income of any student exceeding the amount specified in [clause 3(3)](#DLM260868) of Schedule 2 multiplied by 52 if, in any year during that student's course of study, that income decreases by not less than 25%.
+(1) The chief executive may reassess the annual parental income of any student exceeding the amount specified in [clause 3(3)](#LMS671987) of Schedule 2 multiplied by 52 if, in any year during that student's course of study, that income decreases by not less than 25%.
 
 (2) A decrease in the parental income of any student may not be taken into account unless it is of a percentage to which subclause (1) applies.
 
@@ -668,7 +668,7 @@ SR 1991/295 r 20
 
 - (aa) students who are applicable persons in respect of social housing (as the terms applicable person and social housing are defined in [section 2](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992):
 - (a) students who live in a parental home if neither the student nor his or her spouse or partner (if any) have any supported children:
-- (b) married or partnered students living with a spouse or partner whose combined income before tax for the relevant week is more than the amount of combined income for the week specified in [clause 2(1)](#DLM260863) of Schedule 2.
+- (b) married or partnered students living with a spouse or partner whose combined income before tax for the relevant week is more than the amount of combined income for the week specified in [clause 2(1)](#LMS671983) of Schedule 2.
 
 (3) Where a student without supported children who receives an accommodation benefit begins living in a parental home or a married or partnered student begins living with a spouse or partner in circumstances where subclause 2(b) applies,—
 
@@ -1897,120 +1897,103 @@ SR 1991/295 r 52
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: substituted, on 1 September 2005, by [regulation 16](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347860) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
+- Schedule 2: replaced, on 1 April 2022, by [regulation 5](../2022/26-student-allowances-amendment-regulations-2022.md#LMS645198) of the Student Allowances Amendment Regulations 2022 (SL 2022/26).
 
 </details>
 
-<a id="DLM260857"></a>
+<a id="LMS671989"></a>
 
-### Part 1 Basic grant
+## Part 1 Basic grant
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 1: substituted, on 1 September 2005, by [regulation 16](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347860) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
+- Schedule 2 Part 1: replaced, on 1 April 2022, by [regulation 5](../2022/26-student-allowances-amendment-regulations-2022.md#LMS645198) of the Student Allowances Amendment Regulations 2022 (SL 2022/26).
 
 </details>
 
-<a id="DLM260858"></a>
+<a id="LMS671984"></a>
 
-#### Subpart 1 Married and partnered students
+### Subpart 1 Married and partnered students
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 subpart 1: substituted, on 1 September 2005, by [regulation 16](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347860) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
+- Schedule 2 subpart 1: replaced, on 1 April 2022, by [regulation 5](../2022/26-student-allowances-amendment-regulations-2022.md#LMS645198) of the Student Allowances Amendment Regulations 2022 (SL 2022/26).
 
 </details>
 
-<a id="DLM260859"></a>
+<a id="LMS671981"></a>
 
-#### 1 Combined income not more than $454.36 for week
+#### 1 Combined income not more than $481.40 for week
 
-(1) The table sets out the value of a basic grant payable for a week to a married or partnered student whose combined income for the week is not more than $454.36.
+(1) The table sets out the value of a basic grant payable for a week to a married or partnered student whose combined income for the week is not more than $481.40.
 
 |  |  |  |  |
 | --- | --- | --- | --- |
 | **Item** | **Circumstances** |  | **Value ($)** |
 | 1 | The student’s spouse or partner is not enrolled in more than half of a full-time course, and— |  |  |
-|  | (a) | the student is childless | 560.53 |
-|  | (b) | the student has 1 or more supported children | 593.01 |
+|  | (a) | the student is childless | 655.84 |
+|  | (b) | the student has 1 or more supported children | 690.26 |
 | 2 | The student’s spouse or partner is enrolled in more than half of a full-time course but does not receive, and is not eligible for, a grant, and— |  |  |
-|  | (a) | the student is childless | 314.36 |
-|  | (b) | the student has 1 or more supported children | 464.82 |
+|  | (a) | the student is childless | 364.72 |
+|  | (b) | the student has 1 or more supported children | 524.13 |
 | 3 | The student’s spouse or partner is enrolled in more than half of a full-time course but does not receive, although is eligible for, a grant and— |  |  |
-|  | (a) | the student is childless | 268.88 |
-|  | (b) | the student has 1 or more supported children | 301.31 |
+|  | (a) | the student is childless | 316.51 |
+|  | (b) | the student has 1 or more supported children | 350.90 |
 | 4 | The student’s spouse or partner is enrolled in more than half of a full-time course and receives a grant, and— |  |  |
-|  | (a) | the student is childless | 268.88 |
-|  | (b) | the student has 1 or more supported children | 285.10 |
+|  | (a) | the student is childless | 316.51 |
+|  | (b) | the student has 1 or more supported children | 333.71 |
 
-(2) However, if the student's personal income exceeds $227.18 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
-
-(2A) *\[Revoked\]*
+(2) However, if the student’s personal income exceeds $240.70 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 1 heading: amended, on 1 April 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) of the Student Allowances Amendment Regulations 2021 (LI 2021/19).
-- Schedule 2 clause 1(1): amended, on 1 April 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) of the Student Allowances Amendment Regulations 2021 (LI 2021/19).
-- Schedule 2 clause 1(1) table: replaced, on 28 March 2016, by [regulation 4](../2016/48-student-allowances-amendment-regulations-2016.md#DLM6749508) of the Student Allowances Amendment Regulations 2016 (LI 2016/48).
-- Schedule 2 clause 1(1) table: amended, on 1 April 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) of the Student Allowances Amendment Regulations 2021 (LI 2021/19).
-- Schedule 2 clause 1(2): amended, on 1 April 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) of the Student Allowances Amendment Regulations 2021 (LI 2021/19).
-- Schedule 2 clause 1(2A): revoked, on 1 April 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) of the Student Allowances Amendment Regulations 2009 (SR 2009/22).
+- Schedule 2 clause 1: replaced, on 1 April 2022, by [regulation 5](../2022/26-student-allowances-amendment-regulations-2022.md#LMS645198) of the Student Allowances Amendment Regulations 2022 (SL 2022/26).
 
 </details>
 
-<a id="DLM260863"></a>
+<a id="LMS671983"></a>
 
-#### 2 Combined income between $454.36 and $946.26 for week
+#### 2 Combined income between $481.40 and $1,002.56 for week
 
-(1) The table sets out the value of a basic grant payable for a week to a married or partnered student whose combined income for the week is more than $454.36.
+(1) The table sets out the value of a basic grant payable for a week to a married or partnered student whose combined income for the week is more than $481.40.
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
 | **Item** | **Circumstances** |  |  | **Value ($)** |
+| --- | --- | --- | --- | --- |
 | 1 | The student is childless and— |  |  |  |
-|  | (a) | is living in the same home as his or her spouse or partner |  | 150.11 |
-|  | (b) | is not living in the same home as his or her spouse or partner |  | 194.60 |
-| 2 | The student has 1 or more supported children and is living in the same home as his or her spouse or partner, and— |  |  |  |
-|  | (a) | the student’s spouse or partner is not enrolled in more than half of a full-time course |  | 180.04 |
-|  | (b) | the student’s spouse or partner is enrolled in more than half of a full-time course and |  |  |
-|  |  | (i) | receives a grant | 165.09 |
-|  |  | (ii) | is eligible for but does not receive, or is not eligible for, a grant | 180.04 |
-| 3 | The student has 1 or more supported children and is not living in the same home as his or her spouse or partner, and— |  |  |  |
-|  | (a) | the student’s spouse or partner is not enrolled in more than half of a full-time course |  | 224.55 |
-|  | (b) | the student’s spouse or partner is enrolled in more than half of a full-time course and |  |  |
-|  |  | (i) | receives a grant | 209.58 |
-|  |  | (ii) | is eligible for but does not receive, or is not eligible for, a grant | 224.55 |
+|  | (a) | is living in the same home as their spouse or partner |  | 186.97 |
+|  | (b) | is not living in the same home as their spouse or partner |  | 234.11 |
+| 2 | The student has 1 or more supported children and is living in the same home as their spouse or partner, and— |  |  |  |
+|  | (a) | the student’s spouse or partner is not enrolled in more than half of a full-time course |  | 218.69 |
+|  | (b) | the student’s spouse or partner is enrolled in more than half of a full-time course and— |  |  |
+|  |  | (i) | receives a grant | 202.85 |
+|  |  | (ii) | is eligible for but does not receive, or is not eligible for, a grant | 218.69 |
+| 3 | The student has 1 or more supported children and is not living in the same home as their spouse or partner, and— |  |  |  |
+|  | (a) | the student’s spouse or partner is not enrolled in more than half of a full-time course |  | 265.84 |
+|  | (b) | the student’s spouse or partner is enrolled in more than half of a full-time course and— |  |  |
+|  |  | (i) | receives a grant | 249.98 |
+|  |  | (ii) | is eligible for but does not receive, or is not eligible for, a grant | 265.84 |
 
-(2) However, if the student's personal income exceeds $227.18 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
+(2) However, if the student’s personal income exceeds $240.70 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
 
-(2A) *\[Revoked\]*
-
-(3) Despite subclause (1), the basic grant is not payable for the week if the student's combined income for the week is $946.26 or more.
+(3) Despite subclause (1), the basic grant is not payable for the week if the student’s combined income for the week is $1,002.56 or more.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 2 heading: substituted, on 1 April 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/29-student-allowances-amendment-regulations-2010.md) of the Student Allowances Amendment Regulations 2010 (SR 2010/29).
-- Schedule 2 clause 2 heading: amended, on 1 April 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) of the Student Allowances Amendment Regulations 2021 (LI 2021/19).
-- Schedule 2 clause 2(1): amended, on 1 April 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) of the Student Allowances Amendment Regulations 2021 (LI 2021/19).
-- Schedule 2 clause 2(1) table: replaced, on 28 March 2016, by [regulation 4](../2016/48-student-allowances-amendment-regulations-2016.md#DLM6749508) of the Student Allowances Amendment Regulations 2016 (LI 2016/48).
-- Schedule 2 clause 2(1) table: amended, on 1 April 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) of the Student Allowances Amendment Regulations 2021 (LI 2021/19).
-- Schedule 2 clause 2(2): amended, on 1 April 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) of the Student Allowances Amendment Regulations 2021 (LI 2021/19).
-- Schedule 2 clause 2(2A): revoked, on 1 April 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) of the Student Allowances Amendment Regulations 2009 (SR 2009/22).
-- Schedule 2 clause 2(3): amended, on 1 April 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) of the Student Allowances Amendment Regulations 2021 (LI 2021/19).
+- Schedule 2 clause 2: replaced, on 1 April 2022, by [regulation 5](../2022/26-student-allowances-amendment-regulations-2022.md#LMS645198) of the Student Allowances Amendment Regulations 2022 (SL 2022/26).
 
 </details>
 
-<a id="DLM260867"></a>
+<a id="LMS671988"></a>
 
-#### Subpart 2 Single students
+### Subpart 2 Single students
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 subpart 2: substituted, on 1 September 2005, by [regulation 16](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347860) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
+- Schedule 2 subpart 2: replaced, on 1 April 2022, by [regulation 5](../2022/26-student-allowances-amendment-regulations-2022.md#LMS645198) of the Student Allowances Amendment Regulations 2022 (SL 2022/26).
 
 </details>
 
-<a id="DLM260868"></a>
+<a id="LMS671987"></a>
 
 #### 3 Basic grant for week for single students
 
@@ -2018,102 +2001,57 @@ SR 1991/295 r 52
 
 | **Item** | **Circumstances** | **Value ($)** |
 | --- | --- | --- |
-| 1 | The student has 1 or more supported children | 464.82 |
-| 2 | The student is 24 or older, childless, and not living in a parental home | 314.36 |
-| 3 | The student is 24 or older, childless, and living in a parental home | 260.48 |
-| 4 | The student is under 24, childless, and not living in a parental home | 268.88 |
-| 5 | The student is under 24, childless, and living in a parental home | 226.94 |
+| 1 | The student has 1 or more supported children | 524.13 |
+| 2 | The student is 24 or older, childless, and not living in a parental home | 364.72 |
+| 3 | The student is 24 or older, childless, and living in a parental home | 306.85 |
+| 4 | The student is under 24, childless, and not living in a parental home | 316.51 |
+| 5 | The student is under 24, childless, and living in a parental home | 268.37 |
 
-(2) However, if the student's personal income exceeds $227.18 for the week, the value of the basic grant for the week is reduced by an amount equalling the excess.
+(2) However, subclause (1) is subject to subclauses (3) to (6).
 
-(2A) *\[Revoked\]*
+(3) If the student is under 24, childless, not living in a parental home, and the average gross weekly income of the student’s parents or parent exceeds $1,172.48, the value of the basic grant payable for a week to the student specified in item 4 of the table in subclause (1) is reduced by the amount calculated in accordance with the following formula—
 
-(3) Despite subclause (1), if the student is childless and under 24, and the weekly parental income of the student's parents or parent exceeds $1,106.64 for the week, the value of the basic grant for the week is reduced by 27.93296% of that excess.
+(30.30303% × (the amount of item A up to a maximum of $156.02)) + (27.93296% × (any amount of item A exceeding $156.02))
 
-- (a) *\[Revoked\]*
-- (b) *\[Revoked\]*
-- (c) *\[Revoked\]*
+where—
 
-(4) If both subclauses (2) and (3) apply, the reduction under subclause (2) occurs after the reduction under subclause (3).
+*A* is the average gross weekly income of the student’s parents or parent less $1,172.48.
 
-<details><summary>Amendment history</summary>
+(4) If the student is under 24, childless, living in a parental home, and the average gross weekly income of the student’s parents or parent exceeds $1,172.48, the value of the basic grant payable for a week to the student specified in item 5 of the table in subclause (1) is reduced by 27.93296% of that excess.
 
-- Schedule 2 clause 3(1) table: substituted, on 1 October 2010, by [regulation 15](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184420) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
-- Schedule 2 clause 3(1) table: amended, on 1 April 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) of the Student Allowances Amendment Regulations 2021 (LI 2021/19).
-- Schedule 2 clause 3(2): amended, on 1 April 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) of the Student Allowances Amendment Regulations 2021 (LI 2021/19).
-- Schedule 2 clause 3(2A): revoked, on 1 April 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) of the Student Allowances Amendment Regulations 2009 (SR 2009/22).
-- Schedule 2 clause 3(3): amended, on 1 April 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) of the Student Allowances Amendment Regulations 2021 (LI 2021/19).
-- Schedule 2 clause 3(3): amended, on 1 April 2011, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/18-student-allowances-amendment-regulations-2011.md) of the Student Allowances Amendment Regulations 2011 (SR 2011/18).
-- Schedule 2 clause 3(3): amended, on 1 October 2008, by [regulation 9](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486415) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
-- Schedule 2 clause 3(3): amended, on 19 January 2007, by [regulation 7(a)](../2006/379-student-allowances-amendment-regulations-no-4-2006.md#DLM421625) of the Student Allowances Amendment Regulations (No 4) 2006 (SR 2006/379).
-- Schedule 2 clause 3(3)(a): revoked, on 19 January 2007, by [regulation 7(b)](../2006/379-student-allowances-amendment-regulations-no-4-2006.md#DLM421625) of the Student Allowances Amendment Regulations (No 4) 2006 (SR 2006/379).
-- Schedule 2 clause 3(3)(b): revoked, on 19 January 2007, by [regulation 7(b)](../2006/379-student-allowances-amendment-regulations-no-4-2006.md#DLM421625) of the Student Allowances Amendment Regulations (No 4) 2006 (SR 2006/379).
-- Schedule 2 clause 3(3)(c): revoked, on 19 January 2007, by [regulation 7(b)](../2006/379-student-allowances-amendment-regulations-no-4-2006.md#DLM421625) of the Student Allowances Amendment Regulations (No 4) 2006 (SR 2006/379).
+(5) If the student’s personal income exceeds $240.70 for the week, the value of the basic grant payable for a week to the student is reduced by an amount equalling the excess.
 
-</details>
-
-<a id="DLM260877"></a>
-
-### Part 2 Independent circumstances grant
+(6) If both subclauses (3) and (5) apply, or both subclauses (4) and (5) apply, the reduction described in subclause (3) or (4) (as the case requires) occurs before the reduction described in subclause (5).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 2: substituted, on 1 September 2005, by [regulation 16](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347860) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
+- Schedule 2 clause 3: replaced, on 1 April 2022, by [regulation 5](../2022/26-student-allowances-amendment-regulations-2022.md#LMS645198) of the Student Allowances Amendment Regulations 2022 (SL 2022/26).
 
 </details>
 
-<a id="DLM260878"></a>
+<a id="LMS671991"></a>
+
+## Part 2 Independent circumstances grant
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2: replaced, on 1 April 2022, by [regulation 5](../2022/26-student-allowances-amendment-regulations-2022.md#LMS645198) of the Student Allowances Amendment Regulations 2022 (SL 2022/26).
+
+</details>
+
+<a id="LMS671990"></a>
 
 #### 4 Independent circumstances grant for week
 
-(1) The value of an independent circumstances grant payable for a week to a student is $268.88.
+(1) The value of an independent circumstances grant payable for a week to a student is $316.51.
 
-(2) However, if the student's personal income exceeds $227.18 for the week, the value of the independent circumstances grant for the week is reduced by an amount equalling the excess.
-
-(2A) *\[Revoked\]*
+(2) However, if the student’s personal income exceeds $240.70 for the week, the value of the independent circumstances grant for the week is reduced by an amount equalling the excess.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 4(1): substituted, on 1 October 2010, by [regulation 15](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184420) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
-- Schedule 2 clause 4(1): amended, on 1 April 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) of the Student Allowances Amendment Regulations 2021 (LI 2021/19).
-- Schedule 2 clause 4(2): amended, on 1 April 2021, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) of the Student Allowances Amendment Regulations 2021 (LI 2021/19).
-- Schedule 2 clause 4(2A): revoked, on 1 April 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) of the Student Allowances Amendment Regulations 2009 (SR 2009/22).
+- Schedule 2 clause 4: replaced, on 1 April 2022, by [regulation 5](../2022/26-student-allowances-amendment-regulations-2022.md#LMS645198) of the Student Allowances Amendment Regulations 2022 (SL 2022/26).
 
 </details>
-
-<a id="DLM260881"></a>
-
-### Part 3 Bursaries
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 Part 3: revoked, on 15 December 2006 (applying in respect of allowances payable on and after 1 January 2007), by [regulation 6(4)](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418344) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
-
-</details>
-
-<a id="DLM260883"></a>
-
-#### 5 A-Bursary for year
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 clause 5: revoked, on 15 December 2006 (applying in respect of allowances payable on and after 1 January 2007), by [regulation 6(4)](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418344) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
-
-</details>
-
-*\[Revoked\]*
-
-<a id="DLM260885"></a>
-
-#### 6 B-Bursary for year
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 clause 6: revoked, on 15 December 2006 (applying in respect of allowances payable on and after 1 January 2007), by [regulation 6(4)](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418344) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
-
-</details>
-
-*\[Revoked\]*
 
 <a id="DLM260887"></a>
 
@@ -2327,9 +2265,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 [Student Allowances Amendment Regulations (No 2) 2022](../2022/66-student-allowances-amendment-regulations-no-2-2022.md#LMS655587) (SL 2022/66)
 
-[Student Allowances Amendment Regulations (No 2) 2021](../2021/396-student-allowances-amendment-regulations-no-2-2021.md#LMS598818) (SL 2021/396)
+[Student Allowances Amendment Regulations 2022](../2022/26-student-allowances-amendment-regulations-2022.md#LMS645191) (SL 2022/26)
 
-[Student Allowances Amendment Regulations 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md) (LI 2021/19)
+[Student Allowances Amendment Regulations (No 2) 2021](../2021/396-student-allowances-amendment-regulations-no-2-2021.md#LMS598818) (SL 2021/396)
 
 Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
@@ -2357,8 +2295,6 @@ Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32
 
 [Student Allowances Amendment Regulations (No 2) 2016](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966221) (LI 2016/217)
 
-[Student Allowances Amendment Regulations 2016](../2016/48-student-allowances-amendment-regulations-2016.md#DLM6749500) (LI 2016/48)
-
 [Student Allowances Amendment Regulations (No 2) 2015](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486026) (LI 2015/135)
 
 Veterans' Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587)
@@ -2375,17 +2311,11 @@ Student Loan Scheme Act 2011 (2011 No 62): [section 224](../../../act/public/201
 
 [Student Allowances Amendment Regulations (No 2) 2011](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946737) (SR 2011/288)
 
-[Student Allowances Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/18-student-allowances-amendment-regulations-2011.md) (SR 2011/18)
-
 [Student Allowances Amendment Regulations (No 2) 2010](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184400) (SR 2010/291)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../../../act/public/2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
 
-[Student Allowances Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/29-student-allowances-amendment-regulations-2010.md) (SR 2010/29)
-
 Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347)
-
-[Student Allowances Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) (SR 2009/22)
 
 [Student Allowances Amendment Regulations (No 2) 2008](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486400) (SR 2008/282)
 
