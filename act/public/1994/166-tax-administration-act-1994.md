@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2022-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2022
+**Version as at:** 1 April 2022
 
 **Assent:** 20 December 1994
 
@@ -790,30 +790,6 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **standard-cost household service** means a service that is a standard-cost household service under a determination that is made by the Commissioner under [section 91AA](#DLM353614)
 
-**START tax type** means—
-
-- (aa) income tax:
-- (a) GST:
-- (abb) PAYE:
-- (abc) employees’ child support deducted by employers:
-- (abd) salary or wage deductions (as defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011):
-- (abe) KiwiSaver deductions made by employers under Part 3, [subpart 1](../2006/40-kiwisaver-act-2006.md#DLM379030) of the KiwiSaver Act 2006:
-- (abf) compulsory employer contributions made by employers under Part 3, [subpart 3A](../2006/40-kiwisaver-act-2006.md#DLM1233468) of the KiwiSaver Act 2006:
-- (abg) ESCT:
-- (abh) RSCT:
-- (ab) WFF tax credits:
-- (ac) tax credits under [section 41A](#DLM351302):
-- (b) FBT:
-- (c) RWT:
-- (d) NRWT:
-- (e) approved issuer levy:
-- (f) RLWT:
-- (g) gaming-machine duty:
-- (gb) casino duty:
-- (gc) lottery duty:
-- (gd) totalisator duty:
-- (h) income tax liability of portfolio investment entities to which [section HM 42](../2007/97-income-tax-act-2007.md#DLM2888801) or [HM 43](../2007/97-income-tax-act-2007.md#DLM2888803) of the Income Tax Act 2007 applies
-
 **status ruling** means a ruling made under [section 91GA](#DLM354159)
 
 **student allowance** means an allowance paid under regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020
@@ -1394,21 +1370,7 @@ under the tax law
 - Section 3(1) **specified rate of additional tax**: repealed, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(58)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **specified rate of interest**: repealed, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(59)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **standard-cost household service**: inserted, on 25 November 2003, by [section 103(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232668) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 3(1) **START tax type**: inserted, on 1 April 2018, by [section 261(23)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 3(1) **START tax type** paragraph (aa): inserted, on 1 April 2019, by [section 5(61)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 3(1) **START tax type** paragraph (a): replaced, on 1 April 2019, by [section 5(61)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 3(1) **START tax type** paragraph (abb): inserted, on 1 April 2020, by [section 192(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS246463) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section 3(1) **START tax type** paragraph (abc): inserted, on 1 April 2020, by [section 192(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS246463) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section 3(1) **START tax type** paragraph (abd): inserted, on 1 April 2020, by [section 192(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS246463) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section 3(1) **START tax type** paragraph (abe): inserted, on 1 April 2020, by [section 192(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS246463) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section 3(1) **START tax type** paragraph (abf): inserted, on 1 April 2020, by [section 192(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS246463) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section 3(1) **START tax type** paragraph (abg): inserted, on 1 April 2020, by [section 192(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS246463) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section 3(1) **START tax type** paragraph (abh): inserted, on 1 April 2020, by [section 192(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS246463) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
-- Section 3(1) **START tax type** paragraph (ab): inserted, on 1 April 2019, by [section 5(61)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 3(1) **START tax type** paragraph (ac): inserted, on 1 April 2019, by [section 5(61)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 3(1) **START tax type** paragraph (gb): inserted (with effect on 1 March 2021), on 30 March 2022, by [section 180(6)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544210) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 3(1) **START tax type** paragraph (gc): inserted (with effect on 1 March 2021), on 30 March 2022, by [section 180(6)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544210) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
-- Section 3(1) **START tax type** paragraph (gd): inserted (with effect on 1 March 2021), on 30 March 2022, by [section 180(6)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544210) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 3(1) **START tax type**: repealed, on 1 April 2022, by [section 180(7)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544210) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 3(1) **status ruling**: inserted, on 20 May 1999 (applying on or after 20 May 1999), by [section 62(1)(g)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **student allowance**: inserted, on 21 December 2004, by [section 88(9)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) **student allowance**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -6554,6 +6516,36 @@ A payer referred to in [section 25E(1)(j)](#LMS336628) must deliver the investme
 
 </details>
 
+<a id="LMS682134"></a>
+
+#### 25NB De minimis filing requirements for certain persons
+
+**When this section applies**
+
+(1) This section applies when a person is required to withhold an amount of tax under—
+
+- (a) [section RE 21(3)](../2007/97-income-tax-act-2007.md#DLM1520279) of the Income Tax Act 2007:
+- (b) [section RF 13(2)](../2007/97-income-tax-act-2007.md#DLM1520371) of that Act:
+- (c) [section 86KA](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400883) of the Stamp and Cheque Duties Act 1971.
+
+**When this section does not apply**
+
+(2) This section does not apply when a person withholds an amount of tax referred to in [section RE 21(6) and (7)](../2007/97-income-tax-act-2007.md#DLM1520279) of the Income Tax Act 2007.
+
+**Delivery of investment income information**
+
+(3) Despite [sections 25E](#LMS336628), [25F](#LMS336629), and [25H](#LMS336631), the person may deliver the investment income information for the payment to the Commissioner—
+
+- (a) in electronic form and by means of an electronic communication as prescribed by the Commissioner; and
+- (b) for the period in the tax year from 1 April to 30 September, by 20th October after the end of the period; and
+- (c) for the period in the tax year from 1 October to 31 March, by 20th April after the end of the period.
+
+<details><summary>Amendment history</summary>
+
+- Section 25NB: inserted, on 1 April 2022, by [section 190(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544217) (and see [section 190(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544217) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+</details>
+
 <a id="LMS336638"></a>
 
 #### 25O Correction of errors in investment income information
@@ -8553,40 +8545,51 @@ A person who is adjudicated bankrupt under the [Insolvency Act 2006](../2006/55-
 
 <a id="DLM6661704"></a>
 
-#### 43B Non-active trusts may be excused from filing returns
+#### 43B Trustees of non-active trusts and administrators or executors of non-active estates may be excused from filing returns
 
-(1) A trustee of a trust is not required to furnish a return of income for the trust for a tax year if—
+(1) A person who is a trustee of a trust or an administrator or executor of an estate is not required to make a return of income for a tax year for the trust or estate if—
 
-- (a) throughout that tax year; the trust is—
-  - (i) a non-active trust; and
-  - (ii) a complying trust as described in [section HC 10](../2007/97-income-tax-act-2007.md#DLM1517274) of the Income Tax Act 2007; and
-- (b) a trustee of the trust has made and furnished to the Commissioner, in a form approved by the Commissioner,—
-  - (i) a declaration that the trust is a non-active trust, and that it will notify the Commissioner if it stops being a non-active trust; and
-  - (ii) a statement of such other matters as the Commissioner may require; and
-- (c) the trust has not since the making of the declaration stopped being a non-active trust.
+- (a) the trust or estate is non-active throughout the income year corresponding to the tax year; and
+- (b) for a person who is a trustee, the trust is a complying trust under [section HC 10](../2007/97-income-tax-act-2007.md#DLM1517274) of the Income Tax Act 2007; and
+- (c) the person has provided to the Commissioner, in a form approved by the Commissioner,—
+  - (i) a declaration that the trust or estate is non-active and that the person will notify the Commissioner if the trust or estate ceases to be non-active; and
+  - (ii) a statement of the matters required by the Commissioner.
 
-(2) For the purposes of this section, a trust is a non-active trust for a tax year if, throughout that tax year, the trustee of the trust—
+(2) For the purposes of this section, a trust or estate is non-active for a tax year if, throughout the income year corresponding to the tax year, the trustee of the trust or the administrator or executor of the estate—
 
-- (a) has not derived or been deemed to have derived any income; and
+- (a) has not derived any income; and
 - (b) has no deductions; and
-- (c) has not been a party to or perpetuated or continued with any transactions with assets of the trust which, during the tax year,—
+- (c) has not been a party to, or perpetuated, or continued with, transactions with assets of the trust or estate which, during the corresponding income year,—
   - (i) give rise to income in any person’s hands; or
-  - (ii) give rise to fringe benefits to any employee or to any former employee.
+  - (ii) give rise to fringe benefits to an employee or to a former employee.
 
-(3) In determining whether a trust complies with the requirements of subsection (2), no account shall be taken of any—
+(3) In determining whether a trust or estate complies with the requirements of subsection (2), no account shall be taken of any—
 
-- (a) reasonable fees paid to professional trustees to administer the trust; or
+- (a) reasonable fees paid to professional persons to administer the trust or estate; or
 - (b) bank charges or other minimal administration costs totalling not more than $200 in the tax year; or
-- (c) interest earned on trust assets in any bank account during the tax year, to the extent to which the total interest does not exceed $200; or
-- (d) insurance, rates, and other expenditure incidental to the occupation of a dwelling owned by the trust and incurred by the beneficiaries of the trust.
+- (c) interest earned on trust or estate assets in any bank account during the tax year, to the extent to which the total interest does not exceed $200; or
+- (d) insurance, rates, and other expenditure incidental to the occupation of a dwelling owned by the trust or estate and incurred by the beneficiaries of the trust or estate.
 
-(4) Where at any time any paragraph of subsection (2) ceases to apply to a trust for which a declaration under this section has been made, a trustee of the trust must notify the Commissioner that the trust has ceased to be a non-active trust.
+(4) Where at any time any paragraph of subsection (2) ceases to apply to a trust or estate for which a declaration under this section has been made, a trustee of the trust or administrator or executor of the estate must notify the Commissioner that the trust or estate has ceased to be non-active.
 
-(5) Despite subsection (1), trustees of a non-active trust shall furnish a return of income if required by the Commissioner to do so.
+(5) Despite subsection (1), a person who is a trustee of a non-active trust or an executor or administrator of a non-active estate must furnish a return of income if required by the Commissioner to do so.
 
 <details><summary>Amendment history</summary>
 
 - Section 43B: inserted, on 16 November 2015, by [section 21](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567269) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section 43B heading: replaced, on 1 April 2022, by [section 192(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 43B(1): replaced, on 1 April 2022, by [section 192(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 43B(2): replaced, on 1 April 2022, by [section 192(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 43B(3): amended, on 1 April 2022, by [section 192(3)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 43B(3)(a): amended, on 1 April 2022, by [section 192(3)(b)(i)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 43B(3)(a): amended, on 1 April 2022, by [section 192(3)(b)(ii)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 43B(3)(c): amended, on 1 April 2022, by [section 192(3)(c)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 43B(3)(d): amended, on 1 April 2022, by [section 192(3)(d)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 43B(4): amended, on 1 April 2022, by [section 192(4)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 43B(4): amended, on 1 April 2022, by [section 192(4)(b)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 43B(4): amended, on 1 April 2022, by [section 192(4)(c)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 43B(4): amended, on 1 April 2022, by [section 192(4)(d)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 43B(5): amended, on 1 April 2022, by [section 192(5)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544220) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -19966,10 +19969,7 @@ The purposes of this Part are—
 - (a) it is necessary because of resource constraints imposed on the Commissioner during the period of co-existence of 2 Inland Revenue software platforms; and
 - (b) the taxpayer’s non-compliance is not serious or unreasonable.
 
-(10) Despite subsection (2)(a)(i), a taxpayer is not liable to pay a late filing penalty if the Commissioner considers that, in a particular case or class of cases, a penalty should not be imposed. However the Commissioner’s discretion may be exercised only if—
-
-- (a) it is necessary because of resource constraints imposed on the Commissioner during the period of co-existence of 2 Inland Revenue software platforms; and
-- (b) the taxpayer’s non-compliance is not serious or unreasonable.
+(10) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -20001,7 +20001,7 @@ The purposes of this Part are—
 - Section 139A(7): inserted, on 1 April 2019, by [section 352(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175797) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 139A(8): inserted, on 1 April 2019, by [section 352(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175797) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 139A(9): inserted, on 1 April 2019, by [section 352(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175797) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 139A(10): inserted, on 1 April 2019, by [section 94](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55436) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 139A(10): repealed, on 1 April 2022, by [section 211(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544236) (and see [section 211(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544236) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -20060,10 +20060,7 @@ The purposes of this Part are—
 
 (6) For investment income information, the non-electronic filing penalty is $250.
 
-(7) Despite subsection (2), a person is not liable to pay a non-electronic filing penalty if the Commissioner considers that, in a particular case or class of cases, a penalty should not be imposed. However, the Commissioner’s discretion may be exercised only if—
-
-- (a) it is necessary because of resource constraints imposed on the Commissioner during the period of co-existence of 2 Inland Revenue software platforms; and
-- (b) the taxpayer’s non-compliance is not serious or unreasonable.
+(7) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -20080,7 +20077,7 @@ The purposes of this Part are—
 - Section 139AA(4): replaced, on 1 April 2019, by [section 353(6)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175798) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 139AA(5): inserted, on 29 March 2018, by [section 353(7)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175798) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 139AA(6): inserted, on 1 April 2020, by [section 353(8)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175798) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 139AA(7): inserted, on 1 April 2020, by [section 353(8)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175798) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 139AA(7): repealed, on 1 April 2022, by [section 212(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544237) (and see [section 212(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544237) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -20116,10 +20113,7 @@ The purposes of this Part are—
   - (i) the Commissioner gives the taxpayer a notice setting a further date for payment of the unpaid tax; and
   - (ii) the taxpayer does not pay the unpaid tax before the date that is the earlier of the further date and the date that is 1 month after the date of the notice.
 
-(1B) When determining whether a person has paid amounts of tax on time or failed to pay amounts of tax on time under subsection (1)(b) or (c), the Commissioner has a discretion to ignore any failure to pay tax on time for any tax type that the Commissioner decides it is appropriate to ignore. The discretion may only be exercised if—
-
-- (a) it is necessary because of resource constraints imposed on the Commissioner during the period of co-existence of 2 Inland Revenue Department software platforms; and
-- (b) it does not impose a penalty greater than that which the person would otherwise be liable for in the absence of this subsection.
+(1B) *\[Repealed\]*
 
 (2) The taxpayer is liable to pay a late payment penalty consisting of—
 
@@ -20191,7 +20185,7 @@ The purposes of this Part are—
 - Section 139B(1)(c): amended (with effect on 5 February 2017), on 21 February 2017, by [section 119(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912661) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 139B(1)(c): amended (with effect on 1 October 2010), on 21 December 2010, by [section 157(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425832) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 139B(1)(c): amended, on 1 October 2010, by [section 55(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981098) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 139B(1B): inserted (with effect on 5 February 2017), on 21 February 2017, by [section 119(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912661) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 139B(1B): repealed, on 1 April 2022, by [section 213(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544238) (and see [section 213(5)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544238) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 139B(2): replaced, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(2A): repealed, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(2B): replaced, on 1 April 2017, by [section 120(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912662) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
@@ -24692,18 +24686,18 @@ the Commissioner shall cancel the taxpayer's liability to pay interest under [Pa
 (4B) Subsection (4C) applies, if—
 
 - (a) the Commissioner issues another statement of account (the **second statement**) to a taxpayer within 30 days of a statement of account described in subsection (4) (the **first statement**); and
-- (b) the first and second statements are for a START tax type and any penalties related to the START tax type; and
-- (c) the START tax type and any related penalties in the first statement, together with any interest payable under [Part 7](#DLM354985) in relation to the period before the date of the first statement is paid to the Commissioner on or before the 30th day after the date on which the first statement is issued, or the due date of the tax, whichever occurs first.
+- (b) *\[Repealed\]*
+- (c) the tax assessed and any related penalties in the first statement, together with any interest payable under [Part 7](#DLM354985) in relation to the period before the date of the first statement is paid to the Commissioner on or before the 30th day after the date on which the first statement is issued, or the due date of the tax, whichever occurs first.
 
-(4C) The Commissioner shall cancel the taxpayer’s liability to pay interest under [Part 7](#DLM354985) in relation to the START tax type and related penalties for the period commencing on the day after the date on which the first statement is issued and ending with the day on which the payment described in subsection (4B)(c) is made.
+(4C) The Commissioner shall cancel the taxpayer’s liability to pay interest under [Part 7](#DLM354985) in relation to the tax assessed and related penalties for the period commencing on the day after the date on which the first statement is issued and ending with the day on which the payment described in subsection (4B)(c) is made.
 
 (4D) Subsection (4E) applies, if—
 
 - (a) the Commissioner issues another notice of assessment (the **second assessment**) to a taxpayer within 30 days of a notice of assessment described in subsection (1) or (3) (the **first assessment**); and
-- (b) the first and second assessments are for a START tax type and any penalties related to the START tax type; and
-- (c) the START tax type and any related penalties in the second assessment, together with any interest payable under [Part 7](#DLM354985) in relation to the period before the date of the second assessment is paid to the Commissioner on or before the 30th day after the date on which the second assessment is issued, or the due date of the tax, whichever occurs first.
+- (b) *\[Repealed\]*
+- (c) the tax assessed and any related penalties in the second assessment, together with any interest payable under [Part 7](#DLM354985) in relation to the period before the date of the second assessment is paid to the Commissioner on or before the 30th day after the date on which the second assessment is issued, or the due date of the tax, whichever occurs first.
 
-(4E) The Commissioner shall cancel the taxpayer’s liability to pay interest under [Part 7](#DLM354985) in relation to the START tax type and related penalties for the period commencing on the day after the date on which the second assessment is issued and ending with the day on which the payment described in subsection (4D)(c) is made.
+(4E) The Commissioner shall cancel the taxpayer’s liability to pay interest under [Part 7](#DLM354985) in relation to the tax assessed and related penalties for the period commencing on the day after the date on which the second assessment is issued and ending with the day on which the payment described in subsection (4D)(c) is made.
 
 (5) If the Commissioner issues both a notice of assessment and a statement of account to a taxpayer and the 30th day referred to in subsection (3) occurs on or before the 30th day referred to in subsection (4), the Commissioner must cancel a taxpayer's liability to pay interest under [Part 7](#DLM354985) for the period starting on the day after the date on which the notice of assessment is issued and ending on the date on which payment is made if payment is made on or before the 30th day referred to in subsection (3).
 
@@ -24715,9 +24709,15 @@ the Commissioner shall cancel the taxpayer's liability to pay interest under [Pa
 - Section 183C(2): repealed, on 1 April 2003, by [section 149](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187101) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 183C(4)(b): amended, on 10 October 2000 (applying to statements of account issued on or after 1 April 2001), by [section 79(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70845) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 183C(4B): replaced, on 1 April 2018 (applying for a second statement or assessment issued by the Commissioner on or after 1 April 2018), by [section 364(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12387) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5)
+- Section 183C(4B)(b): repealed, on 1 April 2022, by [section 228(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544253) (and see [section 228(7)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544253) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 183C(4B)(c): amended, on 1 April 2022, by [section 228(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544253) (and see [section 228(7)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544253) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 183C(4C): replaced, on 1 April 2018 (applying for a second statement or assessment issued by the Commissioner on or after 1 April 2018), by [section 364(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12387) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5)
+- Section 183C(4C): amended, on 1 April 2022, by [section 228(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544253) (and see [section 228(7)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544253) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 183C(4D): inserted, on 1 April 2018 (applying for a second statement or assessment issued by the Commissioner on or after 1 April 2018), by [section 364(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12387) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5)
+- Section 183C(4D)(b): repealed, on 1 April 2022, by [section 228(4)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544253) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section 183C(4D)(c): amended, on 1 April 2022, by [section 228(5)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544253) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 183C(4E): inserted, on 1 April 2018 (applying for a second statement or assessment issued by the Commissioner on or after 1 April 2018), by [section 364(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12387) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5)
+- Section 183C(4E): amended, on 1 April 2022, by [section 228(6)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544253) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 183C(5): replaced, on 27 March 2001 (applying to interest cancellations made on and after 27 March 2001), by [section 55(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86454) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 183C(5): amended, on 10 October 2000 (applying to statements of account issued on or after 1 April 2001), by [section 79(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70845) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 183C(6): inserted, on 27 March 2001 (applying to interest cancellations made on and after 27 March 2001), by [section 55(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86454) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
