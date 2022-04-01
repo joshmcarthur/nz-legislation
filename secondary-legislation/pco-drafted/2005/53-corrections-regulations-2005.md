@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2021
+**Version as at:** 1 April 2022
 
 Silvia Cartwright, Governor-General
 
@@ -2087,15 +2087,34 @@ SR 2000/81 rr 98, 99
 
 #### 84 Copying of correspondence
 
-No correspondence to or from a prisoner may be copied unless—
+(1) No correspondence to or from a prisoner may be copied unless—
 
 - (a) it is correspondence between the prisoner and the department; or
-- (b) it is copied for the purpose of sending the copy to an enforcement officer, in circumstances to which [section 108(1)(d)(iv)](../../../act/public/2004/50-corrections-act-2004.md#DLM296051) of the Act applies; or
-- (c) it is copied for the purpose of obtaining legal advice to determine whether—
-  - (i) there are sufficient grounds to withhold the correspondence; or
-  - (ii) there are circumstances to which [section 108(1)(d)(iv)](../../../act/public/2004/50-corrections-act-2004.md#DLM296051) of the Act applies.
+- (b) it is copied in order for an authorised person (as defined in [section 103A](../../../act/public/2004/50-corrections-act-2004.md#DLM1955248) of the Act) to read the correspondence for the purpose of ascertaining whether it may be withheld under [section 108(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296051) of the Act; or
+- (c) it is copied for the purpose of disclosing information under [section 110A](../../../act/public/2004/50-corrections-act-2004.md#DLM1955267) of the Act; or
+- (d) it is copied in order to obtain legal advice to determine—
+  - (i) whether there are sufficient grounds to withhold the correspondence under [section 108(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296051) of the Act; or
+  - (ii) whether correspondence that is withheld under [section 108(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296051) of the Act should be forwarded to an enforcement officer; or
+  - (iii) whether mail may be disclosed for any other applicable purpose set out in the Act (including any of the purposes set out in [section 110A(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM1955267) of the Act); or
+- (e) it is copied for the purpose of complying with any enactment or rule of law; or
+- (f) it is copied for the purpose of having it translated into English or te reo Māori; or
+- (g) the prisoner who sent or received the mail consents to a copy being made.
+
+(2) A copy made under subclause (1) must be destroyed when it is no longer required for the purpose for which it was made or any other applicable purpose set out in the Act or in this regulation.
 
 SR 2000/81 r 105
+
+<details><summary>Amendment history</summary>
+
+- Regulation 84(1)(b): replaced, on 1 April 2022, by [regulation 4(1)](../2022/23-corrections-amendment-regulations-2022.md#LMS639509) of the Corrections Amendment Regulations 2022 (SL 2022/23).
+- Regulation 84(1)(c): replaced, on 1 April 2022, by [regulation 4(1)](../2022/23-corrections-amendment-regulations-2022.md#LMS639509) of the Corrections Amendment Regulations 2022 (SL 2022/23).
+- Regulation 84(1)(d): inserted, on 1 April 2022, by [regulation 4(1)](../2022/23-corrections-amendment-regulations-2022.md#LMS639509) of the Corrections Amendment Regulations 2022 (SL 2022/23).
+- Regulation 84(1)(e): inserted, on 1 April 2022, by [regulation 4(1)](../2022/23-corrections-amendment-regulations-2022.md#LMS639509) of the Corrections Amendment Regulations 2022 (SL 2022/23).
+- Regulation 84(1)(f): inserted, on 1 April 2022, by [regulation 4(1)](../2022/23-corrections-amendment-regulations-2022.md#LMS639509) of the Corrections Amendment Regulations 2022 (SL 2022/23).
+- Regulation 84(1)(g): inserted, on 1 April 2022, by [regulation 4(1)](../2022/23-corrections-amendment-regulations-2022.md#LMS639509) of the Corrections Amendment Regulations 2022 (SL 2022/23).
+- Regulation 84(2): inserted, on 1 April 2022, by [regulation 4(2)](../2022/23-corrections-amendment-regulations-2022.md#LMS639509) of the Corrections Amendment Regulations 2022 (SL 2022/23).
+
+</details>
 
 ### Telephone calls
 
@@ -2837,6 +2856,20 @@ SR 2000/81 r 146
 
 ### Non-lethal weapons
 
+<a id="LMS671928"></a>
+
+#### 119A When non-lethal weapons may be used
+
+(1) An officer or staff member may draw or use a baton only against a prisoner and only if the officer or staff member has reasonable grounds for believing that the use of physical force is reasonably necessary for any of the purposes or any of the circumstances referred to in [section 83(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296018) of the Act.
+
+(2) An officer may draw or use pepper spray only against a prisoner and only if the officer has reasonable grounds for believing that the use of physical force is reasonably necessary for any of the purposes or any of the circumstances referred to in [section 83(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296018) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 119A: inserted, on 1 April 2022, by [regulation 5](../2022/23-corrections-amendment-regulations-2022.md#LMS639511) of the Corrections Amendment Regulations 2022 (SL 2022/23).
+
+</details>
+
 <a id="DLM316282"></a>
 
 #### 120 Meaning of baton
@@ -2918,14 +2951,20 @@ In these regulations, a **baton** means a blunt object that is designed to be us
 
 #### 123A Meaning of pepper spray
 
-In these regulations, **pepper spray** means an aerosol spray or other aerosol substance that—
+(1) In these regulations, **pepper spray** means an aerosol spray or other aerosol substance, contained in a deployment mechanism described in subclause (2), that—
 
-- (a) contains a pepper-based (for example, oleoresin capsicum) or synthetic irritant to the eyes and respiratory passages; and
-- (b) is designed for use as a disabling weapon.
+- (a) contains a pepper-based irritant (for example, oleoresin capsicum) or synthetic irritant to the eyes and respiratory passages; and
+- (b) is designed to temporarily disable, or to temporarily incapacitate, a person against whom it is used.
+
+(2) The deployment mechanisms for pepper spray are the following:
+
+- (a) a hand-held deployment mechanism that deploys a targeted stream of pepper spray at a maximum distance of no more than 7 metres and that is to be carried on the person:
+- (b) a hand-held deployment mechanism that deploys a targeted stream of pepper spray at a maximum distance of no more than 10 metres:
+- (c) a hand-held deployment mechanism that can be equipped with a hose and wand attachment to deliver a dispersed fog of pepper spray into an enclosed space through an opening (such as through a vent or under a door).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 123A: replaced, on 1 July 2017, by [regulation 5](../2017/113-corrections-amendment-regulations-2017.md#DLM7263609) of the Corrections Amendment Regulations 2017 (LI 2017/113).
+- Regulation 123A: replaced, on 1 April 2022, by [regulation 6](../2022/23-corrections-amendment-regulations-2022.md#LMS639514) of the Corrections Amendment Regulations 2022 (SL 2022/23).
 
 </details>
 
@@ -2940,16 +2979,20 @@ In these regulations, **pepper spray** means an aerosol spray or other aerosol s
 - (a) be issued pepper spray; or
 - (b) carry pepper spray while performing his or her functions.
 
-(3) Pepper spray may be issued only at the direction of—
+(3) Pepper spray may be issued only at the direction of the prison manager.
 
-- (a) the manager of a prison; or
-- (b) an officer (other than the officer to whom the pepper spray is to be issued) who has received adequate training in the use of pepper spray, if it is impracticable for the manager to direct the issue of the pepper spray.
+(3A) The prison manager must not issue pepper spray contained in a deployment mechanism of a type described in [regulation 123A(2)(b) or (c)](#DLM4868903) unless he or she reasonably believes that—
+
+- (a) there is a serious threat to prison security or to the safety of any person; and
+- (b) the use of pepper spray will reduce or eliminate the serious threat.
 
 (4) The issuing of pepper spray must comply with any further conditions or restrictions imposed by the chief executive.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 123B: replaced, on 1 July 2017, by [regulation 5](../2017/113-corrections-amendment-regulations-2017.md#DLM7263609) of the Corrections Amendment Regulations 2017 (LI 2017/113).
+- Regulation 123B(3): replaced, on 1 April 2022, by [regulation 7](../2022/23-corrections-amendment-regulations-2022.md#LMS639515) of the Corrections Amendment Regulations 2022 (SL 2022/23).
+- Regulation 123B(3A): inserted, on 1 April 2022, by [regulation 7](../2022/23-corrections-amendment-regulations-2022.md#LMS639515) of the Corrections Amendment Regulations 2022 (SL 2022/23).
 
 </details>
 
@@ -2959,7 +3002,7 @@ In these regulations, **pepper spray** means an aerosol spray or other aerosol s
 
 (1) An officer who has been issued pepper spray may draw or use it while performing the officer’s functions in relation to a prisoner under the Act, these regulations, or any other enactment, while inside or outside a prison.
 
-(2) The officer may draw or use the pepper spray only against a prisoner and only if the officer has reasonable grounds for believing that the use of physical force is reasonably necessary for any of the purposes referred to in [section 83(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296018) of the Act.
+(2) *\[Revoked\]*
 
 (3) The officer must use the pepper spray in a way that minimises pain or injury to the prisoner, so far as that is consistent with protecting prison security or the safety of any person.
 
@@ -2971,6 +3014,7 @@ In these regulations, **pepper spray** means an aerosol spray or other aerosol s
 
 - Regulation 123C: replaced, on 1 July 2017, by [regulation 5](../2017/113-corrections-amendment-regulations-2017.md#DLM7263609) of the Corrections Amendment Regulations 2017 (LI 2017/113).
 - Regulation 123C(1): replaced, on 17 September 2017, by [regulation 16](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395284) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+- Regulation 123C(2): revoked, on 1 April 2022, by [regulation 8](../2022/23-corrections-amendment-regulations-2022.md#LMS639516) of the Corrections Amendment Regulations 2022 (SL 2022/23).
 
 </details>
 
@@ -3390,7 +3434,7 @@ An officer may require hair samples to be taken from a prisoner only if the pris
 
 <details><summary>Amendment history</summary>
 
-- Regulation 143B: replaced, on 17 September 2017, by [regulation 18](../../../act/public/2004/50-corrections-act-2004.md#DLM295416) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+- Regulation 143B: replaced, on 17 September 2017, by [regulation 18](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395286) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
 
 </details>
 
@@ -6329,6 +6373,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Corrections Amendment Regulations 2022](../2022/23-corrections-amendment-regulations-2022.md#LMS639503) (SL 2022/23) (as amended by [Corrections Amendment Regulations 2022 Amendment Regulations 2022](../2022/79-corrections-amendment-regulations-2022-amendment-regulations-2022.md#LMS657808) (SL 2022/77))
 
 Water Services Act 2021 (2021 No 36): [section 206(2)](../../../act/public/2021/36-water-services-act-2021.md#LMS374952)
 
