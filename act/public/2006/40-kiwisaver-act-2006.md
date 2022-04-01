@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2022-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2022
+**Version as at:** 1 April 2022
 
 **Assent:** 6 September 2006
 
@@ -1148,13 +1148,13 @@ A person other than an employee who opts in must continue to be a member of a Ki
 - (a) A’s name and address; and
 - (b) A’s tax file number; and
 - (c) the date of the first contribution received by the provider in respect of A (if any); and
-- (d) if A is an employee, A’s contribution rate; and
+- (d) if A is an employee, the contribution rate chosen by A under [section 64(2)](#DLM379037); and
 - (e) the name and address and tax file number of both the provider and the scheme; and
 - (f) any other information that the Commissioner requires.
 
 <details><summary>Amendment history</summary>
 
-- Section 38(2)(d): replaced, on 1 April 2020, by [section 10(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261231) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 38(2)(d): replaced, on 1 April 2022, by [section 10(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261231) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -1165,12 +1165,13 @@ A person other than an employee who opts in must continue to be a member of a Ki
 The Commissioner must, as soon as practicable after receiving a notice under [section 38](#DLM378878) in respect of an employee who has opted in, give notice to each of the person’s employers, stating—
 
 - (a) that the employer must start to make deductions of contributions from each payment of the person’s salary or wages that is calculated by the employer after the date on which the employer receives the notice under this section; and
-- (b) the contribution rate; and
+- (b) the contribution rate chosen by the person under [section 64(2)](#DLM379037); and
 - (c) the person’s name and tax file number.
 
 <details><summary>Amendment history</summary>
 
 - Section 39: amended, on 1 April 2020, by [section 11(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261232) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 39(b): replaced, on 1 April 2022, by [section 11(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS261232) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
 </details>
 
@@ -1973,9 +1974,28 @@ An employer who makes a deduction under this subpart must specify the amount of 
 - (ab) 4% of the employee's gross salary or wages, if [section 60(1)(a)](#DLM379032), (b) or (c) first applied in respect of the employee before 1 April 2009 and the employee has not given his or her employer a notice under paragraph (b); or
 - (b) 8% of the employee’s gross salary or wages if the employee gives his or her employer a notice requiring contributions to be deducted at that rate.
 
-(2) Despite subsection (1), the employee may choose a contribution rate of 3%, 4%, 6%, 8%, or 10% of their gross salary or wages by giving notice to their employer of the rate they choose.
+(2) Despite subsection (1), the employee may choose a contribution rate of 3%, 4%, 6%, 8%, or 10% of their gross salary or wages by giving notice of the rate they choose to—
 
-(3) The new rate applies to the next payment of salary or wages that is calculated after the employer receives that notice.
+- (a) their employer; or
+- (b) their KiwiSaver scheme provider; or
+- (c) the Commissioner.
+
+(2B) If an employee gives a notice under subsection (2) to the Commissioner, the notice must include any other information that the Commissioner requires.
+
+(2C) A provider must, as soon as practicable after receiving a notice under subsection (2) in relation to an employee, give notice to the Commissioner of—
+
+- (a) the employee’s name and address; and
+- (b) the employee’s tax file number; and
+- (c) the contribution rate chosen by the employee; and
+- (d) any other information that the Commissioner requires.
+
+(2D) The Commissioner must, as soon as practicable after receiving a notice under subsection (2) or (2C) in relation to an employee, give notice to each of the person’s employers of—
+
+- (a) the employee’s name; and
+- (b) the employee’s tax file number; and
+- (c) the contribution rate chosen by the employee.
+
+(3) The new rate applies to the next payment of salary or wages that is calculated after the employer receives the notice under subsection (2) or (2D).
 
 (3B) For a contribution rate under subsection (1)(a), when a change occurs to a rate in this Act, or in regulations made under this Act, affecting the contribution that must be deducted from a payment of salary or wages, the calculation of the amount of the contribution must be made at the rate applying on the day on which the salary or wages are paid.
 
@@ -1987,8 +2007,11 @@ An employer who makes a deduction under this subpart must specify the amount of 
 - Section 64(1)(a): amended, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by [section 231(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986035) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 64(1)(a)(iii): inserted, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by [section 231(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986035) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 64(1)(ab): inserted, on 1 April 2009, by [section 43(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 64(2): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 721](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178975) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 64(2): amended, on 1 April 2019, by [section 314](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55658) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 64(2): replaced, on 1 April 2022, by [section 20(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217733) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 64(2B): inserted, on 1 April 2022, by [section 20(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217733) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 64(2C): inserted, on 1 April 2022, by [section 20(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217733) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 64(2D): inserted, on 1 April 2022, by [section 20(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217733) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 64(3): replaced, on 1 April 2022, by [section 20(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217733) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 64(3B): inserted, on 1 April 2018, by [section 381](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175837) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 64(4): amended, on 1 April 2020, by [section 20(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217733) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
