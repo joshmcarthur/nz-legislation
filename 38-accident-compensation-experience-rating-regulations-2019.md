@@ -10,9 +10,9 @@ gazetted: "2019-02-28"
 
 # Accident Compensation (Experience Rating) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/38/en/2022-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/38/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 March 2022
+**Version as at:** 1 April 2022
 
 Patsy Reddy, Governor-General
 
@@ -27,6 +27,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Accident Compensation (Experience Rating) Regulations 2019: revoked, on 1 April 2022, by [regulation 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/32-accident-compensation-experience-rating-regulations-2022.md) of the Accident Compensation (Experience Rating) Regulations 2022 (SL 2022/32).
+
+</details>
 
 These regulations are made under [sections 169](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101885), [329(1)(ca), (f), and (g) and (2)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497), and [333](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104112) of the [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)—
 
@@ -2598,6 +2604,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [Accident Compensation (Experience Rating) Amendment Regulations 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/33-accident-compensation-experience-rating-amendment-regulations-2022.md) (SL 2022/33)
+
+Accident Compensation (Experience Rating) Regulations 2022 (SL 2022/32): [regulation 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/32-accident-compensation-experience-rating-regulations-2022.md)
 
 COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): [section 3](../../../act/public/2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426)
 
