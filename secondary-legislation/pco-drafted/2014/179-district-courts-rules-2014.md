@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # District Court Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2021-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2021
+**Version as at:** 1 April 2022
 
 **Former title:** District Courts Rules 2014
 
@@ -2086,7 +2086,7 @@ All documents presented for filing must have the proper heading of the proceedin
 (1) The heading of a statement of claim, and of any counterclaim intended to be served upon a person other than the plaintiff, must show—
 
 - (a) the number of the proceeding:
-- (b) the registry of the court in which it is filed:
+- (b) the registry of the court in which it is filed, in both English and te reo Māori (*see* [forms 1](#DLM4873901) and [2](#DLM6119636) in Schedule 2, which set out the name, in both languages, of each registry of the court):
 - (c) if the statement of claim or counterclaim seeks relief in reliance on jurisdiction conferred by an enactment, the title of that enactment:
 - (d) if the relief sought in the statement of claim or counterclaim relates to the validity or interpretation of an instrument other than a will, the name of the maker of, or the names of the parties to, the instrument and its date:
 - (e) if the relief sought in the statement of claim or counterclaim relates to the validity or interpretation of an enactment, the Title and the relevant section or sections of the enactment:
@@ -2097,6 +2097,12 @@ All documents presented for filing must have the proper heading of the proceedin
 (3) The names of parties in the heading of a statement of claim must not be repeated in the heading of a counterclaim, which may, for example, refer to the “Plaintiff and First Counterclaim Defendant”.
 
 [HCR 5.11](../2016/225-high-court-rules-2016.md#DLM6951408)
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.14(1)(b): amended, on 1 April 2022, by [rule 4](../2021/80-district-court-amendment-rules-2021.md#LMS476782) of the District Court Amendment Rules 2021 (LI 2021/80).
+
+</details>
 
 <a id="DLM4874213"></a>
 
@@ -4922,7 +4928,7 @@ If at any stage of the proceeding it appears to a Judge, from evidence or from t
   - (i) whether the documents are or have been in the person's control; and
   - (ii) if the documents have been but are no longer in the person's control, the person's best knowledge and belief as to when the documents ceased to be in the person's control and what has become of them; and
 - (b) to serve the affidavit on a party or parties specified in the order; and
-- (c) if the documents are in the control of the person, to make those documents available for inspection, in accordance with rule 8.27, to the party or parties specified in the order.
+- (c) if the documents are in the control of the person, to make those documents available for inspection, in accordance with [rule 8.27](#DLM4874500), to the party or parties specified in the order.
 
 (3) An application for an order under subclause (2) must be made on notice to the person and to every other party who has filed an address for service.
 
@@ -10946,7 +10952,7 @@ A person who becomes a defendant to a proceeding by being served under a directi
 - (a) [sections 3](../../../act/public/1955/93-adoption-act-1955.md#DLM293128), [8](../../../act/public/1955/93-adoption-act-1955.md#DLM293149), [12](../../../act/public/1955/93-adoption-act-1955.md#DLM293166), [13](../../../act/public/1955/93-adoption-act-1955.md#DLM293169), and [20](../../../act/public/1955/93-adoption-act-1955.md#DLM293308) of the Adoption Act 1955:
 - (b) [sections 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md), [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md), and [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md), of the Alcoholism and Drug Addiction Act 1966:
 - (c) [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md#DLM403276) (other than a proceeding to enforce an award by way of action—*see* [rule 20.101](#DLM4891244)):
-- (d) sections [62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983:
+- (d) [sections 62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983:
 - (e) [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md):
 - (f) [sections 126](../../../act/public/2004/72-building-act-2004.md#DLM307302), [130](../../../act/public/2004/72-building-act-2004.md#DLM307306), [156](../../../act/public/2004/72-building-act-2004.md#DLM307340), [158](../../../act/public/2004/72-building-act-2004.md#DLM307342), [227](../../../act/public/2004/72-building-act-2004.md#DLM307876), [330](../../../act/public/2004/72-building-act-2004.md#DLM308657), and [381](../../../act/public/2004/72-building-act-2004.md#DLM309033) of the Building Act 2004:
 - (g) [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
