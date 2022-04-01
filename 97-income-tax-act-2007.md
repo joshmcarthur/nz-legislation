@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2022-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2022
+**Version as at:** 1 April 2022
 
 **Assent:** 1 November 2007
 
@@ -1025,7 +1025,7 @@ unadjusted income × (exempted non-predominant main home days × main home perce
 
 **Relationship with subject matter**
 
-(15) For the purposes of calculating a person’s net income in relation to the disposal of residential land for which they derive an amount of income under this section, sections FC 9B, FC 9C, and FC 9D (which relate to residential land) provide disposal and acquisition amounts for transactions that subsections (7) to (7C) of this section apply to.
+(15) For the purposes of calculating a person’s net income in relation to the disposal of residential land for which they derive an amount of income under this section, [sections FC 9B](#LMS694002), [FC 9C](#LMS694004), and [FC 9D](#LMS694006) (which relate to residential land) provide disposal and acquisition amounts for transactions that subsections (7) to (7C) of this section apply to.
 
 bright-line acquisition date, bright-line date, bright-line period, dispose, estate, exempt main home period limit, exempted predominant main home day, interest, land, main home, mortgage, new build land, person, residential land, trustee, year
 
@@ -2719,7 +2719,7 @@ amount, associated, capital contribution, estate, general permission, income, la
 <details><summary>Amendment history</summary>
 
 - Section CC 1B: replaced, on 1 April 2015 (applying to an amount derived on or after that date), by [section 10(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735820) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section CC 1B(1): amended (with effect on 1 April 2013, until the replacement of section CC 1B on 1 April 2015), on 23 March 2020, by [section 86(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS252587) (and see section 86(2) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CC 1B(1): amended (with effect on 1 April 2013, until the replacement of section CC 1B on 1 April 2015), on 23 March 2020, by [section 86(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS252587) (and see [section 86(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS252587) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CC 1B(1)(a): amended (with effect on 1 April 2015), on 23 March 2020, by [section 87(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217797) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CC 1B(1)(b)(ii): replaced (with effect on 1 April 2015), on 23 March 2020, by [section 87(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217797) (and see [section 87(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217797) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CC 1B(6) heading: inserted (with effect on 1 April 2015), on 23 March 2020, by [section 87(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217797) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -4477,7 +4477,7 @@ value from company − value from person.
 
 - (a) **value from company** is the market value of the money or money’s worth that the company provides to the person:
 - (b) **value from person**—
-  - (i) is the market value of the money or money’s worth, if any, that the person provides to the company as consideration for the transfer; and
+  - (i) is the market value of the money or money’s worth, if any, that the person provides to the company as consideration for the transfer. To the extent to which the person provides a loan that is cross-border related borrowing under [section GC 6(3B)](#DLM1517090) (Purpose and application of rules and nature of arrangements), the market value of the money or money’s worth that the person provides is determined using the interest rate for a loan made on the same terms, including credit rating, as used for the adjustment to the interest made in accordance with [sections GC 6 to GC 18](#DLM1517090) (which relate to transfer pricing arrangements), if any; and
   - (ii) excludes any amount that is attributable merely to the holding or giving up of rights as a shareholder in the company.
 
 **Relationship with sections CD 39 to CD 42**
@@ -4492,6 +4492,7 @@ amount, company, dividend, shareholder, transfer of company value
 
 - Section CD 38 heading: amended, on 23 March 2020, by [section 93(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217803) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CD 38(1): amended, on 23 March 2020, by [section 93(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217803) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section CD 38(2)(b)(i): replaced, on 1 April 2022, by [section 52(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS622790) (and see [section 52(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS622790) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CD 38 list of defined terms **transfer of company value**: inserted, on 23 March 2020, by [section 93(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217803) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CD 38 list of defined terms **transfer of value**: repealed, on 23 March 2020, by [section 93(3)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217803) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 
@@ -9755,7 +9756,7 @@ company, dividend, deductible foreign equity distribution, exempt income, fixed-
 - (b) it is derived from a company (the **payer**) that is part of the same wholly-owned group of companies as the recipient at the time the dividend is derived; and
 - (c) the payer is not a foreign company; and
 - (d) the payer is not a company that can derive only exempt income; and
-- (e) the requirements of subsections (3) to (6) are met.
+- (e) the requirements of subsections (5) and (6) are met.
 
 **Aligned balance dates**
 
@@ -9763,10 +9764,7 @@ company, dividend, deductible foreign equity distribution, exempt income, fixed-
 
 **Exclusion: dividends from council-controlled organisations**
 
-(3) The dividend must not be derived by a local authority from—
-
-- (a) a council-controlled organisation; or
-- (b) a port company, subsidiary company of a port company, or energy company that would be a council-controlled organisation in the absence of [section 6(4)](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002.
+(3) *\[Repealed\]*
 
 **Exclusion: debt release dividends**
 
@@ -9786,9 +9784,11 @@ company, council-controlled organisation, dividend, exempt income, foreign compa
 
 <details><summary>Amendment history</summary>
 
-- Section CW 10(1)(e): amended, on 29 August 2011, by [section 8(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388814) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section CW 10(1)(e): amended, on 1 April 2022, by [section 55(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544060) (and see [section 55(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544060) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CW 10(2) heading: repealed, on 29 August 2011, pursuant to [section 8(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388814) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CW 10(2): repealed, on 29 August 2011, by [section 8(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388814) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section CW 10(3) heading: repealed, on 1 April 2022, pursuant to [section 55(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544060) (and see [section 55(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544060) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section CW 10(3): repealed, on 1 April 2022, by [section 55(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544060) (and see [section 55(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544060) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section CW 10(4) heading: repealed (with effect on 1 April 2015), on 30 March 2017, pursuant to [section 31](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030409) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CW 10(4): repealed (with effect on 1 April 2015), on 30 March 2017, by [section 31](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030409) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CW 10 list of defined terms **amount**: amended, on 29 March 2018, by [section 33](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12283) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -9796,6 +9796,28 @@ company, council-controlled organisation, dividend, exempt income, foreign compa
 - Section CW 10 list of defined terms **income year**: amended, on 29 March 2018, by [section 33](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12283) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CW 10 list of defined terms **net income**: amended, on 29 March 2018, by [section 33](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12283) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CW 10 list of defined terms **tax avoidance arrangement**: amended, on 29 March 2018, by [section 33](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12283) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS691322"></a>
+
+#### CW 10B Dividends derived by council-controlled organisation holding companies
+
+A dividend derived by a council-controlled organisation (the **recipient**) from another person (the **payer**) is exempt income of the recipient if—
+
+- (a) the payer is—
+  - (i) a council-controlled organisation; or
+  - (ii) a port company, a subsidiary of a port company, or an energy company that would be a council-controlled organisation in the absence of [section 6(4)](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002; and
+- (b) at the time the dividend is derived, 100% of the voting interests in the payer are held by—
+  - (i) 2 or more local authorities; or
+  - (ii) a combination of 1 or more Ministers of the Crown, on behalf of the Crown, and 1 or more local authorities; and
+- (c) at the time the dividend is derived, a local authority holds 100% of the voting interests in the recipient.
+
+council-controlled organisation, dividend, exempt income, local authority, voting interest
+
+<details><summary>Amendment history</summary>
+
+- Section CW 10B: inserted, on 1 April 2022, by [section 56(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS629042) (and see [section 56(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS629042) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -11537,11 +11559,10 @@ amount, company, exempt income, group of persons, income, income tax, local auth
 
 (4) Subsection (2) does not apply to an amount of income that—
 
-- (a) is derived by a local authority; and
-- (b) is not rates; and
-- (c) is derived from—
+- (a) is derived by a local authority from—
   - (i) a council-controlled organisation linked by ownership or control to the local authority, other than a council-controlled organisation operating a hospital as a charitable activity on behalf of the local authority; or
-  - (ii) an organisation linked by ownership or control to the local authority that is a port company, a subsidiary of a port company, or an energy company and that would be a council-controlled organisation in the absence of [section 6(4)](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002.
+  - (ii) an organisation linked by ownership or control to the local authority that is a port company, a subsidiary of a port company, or an energy company and that would be a council-controlled organisation in the absence of [section 6(4)](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002; and
+- (b) is neither rates nor a dividend.
 
 **Exclusion: local authority as port operator**
 
@@ -11556,9 +11577,7 @@ amount, council-controlled organisation, exempt income, income, local authority,
 - Section CW 39(1) heading: replaced (with effect on 1 April 2008), on 23 March 2020, by [section 99(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217811) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 39(2) heading: replaced (with effect on 1 April 2008), on 23 March 2020, by [section 99(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217811) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section CW 39(3): amended, on 30 June 2014, by [section 29](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735894) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section CW 39(4)(c)(i): substituted, on 1 April 2008, by [section 330](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172400) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CW 39(4)(c)(i): amended, on 30 March 2017, by [section 35(a)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030414) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section CW 39(4)(c)(ii): amended, on 30 March 2017, by [section 35(b)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030414) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CW 39(4): replaced, on 1 April 2022, by [section 57(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544061) (and see [section 57(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544061) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -18002,11 +18021,15 @@ capital limitation, deduction, general limitation, general permission, income ye
 
 (3) The deduction for the total of all gifts made in an income year is limited to the amount that would be the company’s net income in the corresponding tax year in the absence of this section.
 
+**Exclusion**
+
+(3B) This section does not apply to a local authority.
+
 **Link with subpart DA**
 
 (4) This section supplements the general permission. The general limitations still apply.
 
-amount, charitable or other public benefit gift, deduction, donee organisation, general limitation, general permission, income year, net income, supplement, tax year
+amount, charitable or other public benefit gift, deduction, donee organisation, general limitation, general permission, income year, local authority, net income, supplement, tax year
 
 2004 No 35 s [DB 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -18020,8 +18043,11 @@ amount, charitable or other public benefit gift, deduction, donee organisation, 
 - Section DB 41(2B) heading: inserted (with effect on 14 April 2014), on 18 March 2019, by [section 151](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55488) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section DB 41(2B): inserted (with effect on 14 April 2014), on 18 March 2019, by [section 151](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55488) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section DB 41(3): amended, on 1 April 2008, by [section 340(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172420) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 41(3B) heading: inserted, on 1 April 2022, by [section 68(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544073) (and see [section 68(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544073) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section DB 41(3B): inserted, on 1 April 2022, by [section 68(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544073) (and see [section 68(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544073) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section DB 41 list of defined terms **close company**: repealed, on 6 January 2010, by [section 74(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178450) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 41 list of defined terms **company**: repealed, on 6 January 2010, by [section 74(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178450) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DB 41 list of defined terms **local authority**: inserted, on 1 April 2022, by [section 68(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544073) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section DB 41 list of defined terms **recognised exchange**: repealed, on 6 January 2010, by [section 74(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178450) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 41 list of defined terms **share**: repealed, on 6 January 2010, by [section 74(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178450) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 41 list of defined terms **donee organisation**: inserted, on 6 January 2010, by [section 74(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178450) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -21902,7 +21928,7 @@ code compliance certificate, dwelling, interest, land, local authority, new buil
   - (i) made on or before 23 March 2021; and
   - (ii) irrevocable before 27 March 2021:
 - (d) in relation to disallowed residential property for which a previous owner (the **original owner**) had loan amounts described in paragraphs (a) to (c), if—
-  - (i) every transfer of the property since the original owner acquired it meets the requirements in [section FB 3A](#DLM6663126), [FC 9](#DLM6663140), FC 9B(a) to (e), or [FO 17](#DLM1516815) (which relate to roll-over relief for the bright-line rule), treating the relevant requirements as applying to a transfer of the disallowed residential property on or after 27 March 2021 instead of a transfer of residential land on or after 1 April 2022; and
+  - (i) every transfer of the property since the original owner acquired it meets the requirements in [section FB 3A](#DLM6663126), [FC 9](#DLM6663140), [FC 9B(a) to (e)](#LMS694002), or [FO 17](#DLM1516815) (which relate to roll-over relief for the bright-line rule), treating the relevant requirements as applying to a transfer of the disallowed residential property on or after 27 March 2021 instead of a transfer of residential land on or after 1 April 2022; and
   - (ii) the loan amounts are equal to or less than the amount of the original owner’s loan at the time the original owner transferred the property:
 - (e) for re-financing, under a new loan facility,—
   - (i) loan amounts described in paragraphs (a) to (d):
@@ -22130,7 +22156,7 @@ deduction, interest, loan
 
 - (a) the end of 26 March 2021, if paragraphs (b) and (c) don’t apply; or
 - (b) the date on which the loan is drawn down, if the loan is a grandparented transitional loan under paragraph (b) or (c) of the definition of that term and is drawn down on or after 27 March 2021; or
-- (c) the date on which the loan is drawn down if the acquisition of the property is described in section FC 9B(a) to (f).
+- (c) the date on which the loan is drawn down if the acquisition of the property is described in [section FC 9B(a) to (f)](#LMS694002).
 
 **Affected loan balance**
 
@@ -38176,6 +38202,7 @@ In this subpart,—
 **residential income** means the following amounts that a person derives for an income year in relation to residential land:
 
 - (a) rental income which is the amount of income the person derives under [sections CC 1 to CC 2](#DLM1512507) (which relate to amounts derived from the use of land) for the income year in relation to their residential portfolio:
+- (ab) income which is the amount that the person derives under [section CC 3](#DLM1512512) (Financial arrangements) for the income year in relation to a loan, denominated in a foreign currency, to the extent to which that loan relates to their residential portfolio:
 - (b) depreciation recovery income which is the amount that the person derives under [section CG 1](#DLM1512830) (Amount of depreciation recovery income) for the income year in relation to their residential portfolio:
 - (c) an amount of net income that the person would have for the corresponding tax year if their only income were income under the land sales provisions from a disposal of property in their residential portfolio:
 - (d) an amount of net income that the person would have for the corresponding tax year if their only income were income referred to in paragraphs (a), (b), and (c) in relation to residential land to which [section EL 4](#LMS223669) does not apply because it is held on revenue account and falls within the exclusion set out in [section EL 10](#LMS223682)
@@ -38205,6 +38232,7 @@ acquire, amount, close company, deduction, depreciation recovery income, dispose
 
 - Section EL 3: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EL 3 **land sales provisions**: amended (with effect on 27 March 2021), on 30 March 2021, by [section 46(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352628) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section EL 3 **residential income** paragraph (ab): inserted, on 1 April 2022, by [section 86(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544081) (and see [section 86(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544081) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section EL 3 **residential income** paragraph (d): amended (with effect on 1 April 2019), on 23 March 2020, by [section 106(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS258341) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section EL 3 **residential rental property** paragraph (b): amended (with effect on 1 April 2019), on 30 March 2021, by [section 46(2)(a)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352628) (and see [section 46(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352628) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section EL 3 **residential rental property** paragraph (c): inserted (with effect on 1 April 2019), on 30 March 2021, by [section 46(2)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352628) (and see [section 46(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352628) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
@@ -38810,15 +38838,16 @@ amount, associated person, deduction, dispose, income, income year, net income, 
 
 - (a) [section EM 2](#DLM5502526) provides rules for who this subpart applies to:
 - (b) [section EM 3](#DLM5502528) provides rules for what hedges this subpart applies to:
-- (c) [section EM 4](#DLM5502530) provides rules for irrevocable elections to choose that eligible hedges are subject to this subpart:
-- (d) [section EM 5](#DLM5502532) provides rules that set maximum fair dividend rate hedge portions for a person's eligible hedges:
+- (c) [section EM 4](#DLM5502530) provides rules for elections to choose that eligible hedges are subject to this subpart by applying either a hedge-by-hedge method or the portfolio method:
+- (d) [section EM 5](#DLM5502532) provides the hedge-by-hedge methods to calculate fair dividend rate hedge portions for a person’s eligible hedges:
+- (db) [section EM 5B](#LMS692974) provides the portfolio method to calculate fair dividend rate hedge portions for a person’s eligible hedges:
 - (e) [section EM 6](#DLM5502550) provides the calculation to determine the income and expenditure for a person's fair dividend rate hedge portions:
 - (f) [section EM 7](#DLM5502557) provides a quarterly test of the person's fair dividend rate hedge portions, and provides rules that apply if the value of hedge portions to eligible hedged assets exceeds 1.05, including a rule to not apply this subpart:
 - (g) [section EM 8](#DLM5502567) provides some definitions for this subpart.
 
 **Relationship with financial arrangements rules**
 
-(3) This subpart, and not [subpart EW](#DLM1515229) (Financial arrangements rules), determines a person's income and expenditure for their fair dividend rate hedge portions.
+(3) This subpart, and not [subpart EW](#DLM1515229) (Financial arrangements rules), determines a person's income and expenditure for their fair dividend rate hedge portions. However, subpart EW determines a person’s income and expenditure for the portion of a hedge that is not a fair dividend rate hedge portion.
 
 attributing interests, Australian non-attributing shares, eligible hedge, excluded income, fair dividend rate hedge portion, fair dividend rate method, FIF, hedge, income
 
@@ -38826,6 +38855,10 @@ attributing interests, Australian non-attributing shares, eligible hedge, exclud
 
 - Section EM 1: inserted, on 17 July 2013, by [section 49](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165959) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EM 1(1)(b)(ii): replaced, on 1 April 2016, by [section 129](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391704) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EM 1(2)(c): replaced, on 1 April 2022, by [section 88(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544082) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 1(2)(d): replaced, on 1 April 2022, by [section 88(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544082) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 1(2)(db): inserted, on 1 April 2022, by [section 88(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544082) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 1(3): amended, on 1 April 2022, by [section 88(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544082) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -38864,76 +38897,95 @@ associated person, exempt income, group investment fund, income, investor class,
 
 #### EM 3 What hedges does this subpart apply to?
 
-This subpart applies to a person's hedge (an **eligible hedge**) if [section EM 1](#DLM5502524) applies to the hedge, and the hedge—
+**General rule**
+
+(1) This subpart applies to a person's hedge (an **eligible hedge**) if [section EM 1](#DLM5502524) applies to the hedge, and the hedge—
 
 - (a) is a contract to conditionally or unconditionally acquire or dispose of foreign exchange in return for New Zealand currency, or is a swap with one leg denominated in a foreign currency and the other leg denominated in New Zealand currency; and
 - (b) is not an option; and
 - (c) is not entered into with an associated person; and
-- (d) has, under IFRSs, a fair value of zero when it is first entered into; and
+- (d) has, under IFRSs, a fair value of zero when it is first entered into or is acquired at its fair value; and
 - (e) is subject to an election under [section EM 4](#DLM5502530).
+
+**Exception**
+
+(2) Despite subsection (1), this subpart applies and a person’s hedge is an **eligible hedge**, if [section EM 1](#DLM5502524) applies to the hedge, the person has not chosen to use [section EM 5(4) and (5)](#DLM5502532) for the hedge, and the hedge—
+
+- (a) is a contract to conditionally or unconditionally acquire or dispose of any currency in return for any other currency, or is a swap with legs denominated in any currency; and
+- (b) meets the requirements of subsection (1)(b) to (e); and
+- (c) is entered into only to rebalance currency exposures for the person’s other eligible hedges.
 
 associated person, eligible hedge, hedge, IFRS
 
 <details><summary>Amendment history</summary>
 
 - Section EM 3: inserted, on 17 July 2013, by [section 49](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165959) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EM 3(1) heading: inserted, on 1 April 2022, by [section 89(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544083) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 3(1)(d): amended, on 1 April 2022, by [section 89(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544083) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 3(2) heading: inserted, on 1 April 2022, by [section 89(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544083) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 3(2): inserted, on 1 April 2022, by [section 89(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544083) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
 <a id="DLM5502530"></a>
 
-#### EM 4 Irrevocable elections
+#### EM 4 Elections
 
 **Elections**
 
-(1) This subpart applies to a person's eligible hedge, to the extent of their fair dividend rate hedge portion for the eligible hedge, if the person has made an election to apply this subpart under subsection (2) or (3).
+(1) This subpart applies to a person’s eligible hedges, to the extent to which the hedges have fair dividend rate hedge portions as a result of an election under this section. The portion of a person’s eligible hedge that is not a fair dividend rate hedge portion does not give rise to income or expenditure under this subpart, despite any election under this section for the eligible hedge. To the extent to which this subpart does apply to calculate income and expenditure (*see*: [section EM 6](#DLM5502550)), the fair dividend rate hedge portion does not give rise to income or expenditure under any other subpart of this Act.
 
-**Elections: specific**
+**Hedge-by-hedge: specific**
 
-(2) For the purposes of subsection (1), for each eligible hedge, an election under this subsection must, unless subsection (3) applies, be made—
+(2) A person may choose to use a hedge-by-hedge method under [section EM 5](#DLM5502532) for an eligible hedge, if the election under this subsection is made before the hedge and any hedge of the hedge is first entered into or acquired by the person.
 
-- (a) when the hedge is first entered into; and
-- (b) when a hedge of the hedge is first entered into.
+**Hedge-by-hedge: general**
 
-**Election: general**
+(3) A person may choose to use a hedge-by-hedge method under [section EM 5](#DLM5502532) for all eligible hedges if the election under this subsection is made before the hedge and any hedge of the hedge is first entered into or acquired by the person. The choice applies for all eligible hedges post-election.
 
-(3) For the purposes of subsection (1), a general election under this subsection may be made before the eligible hedge or a hedge of the hedge is entered into, and that election will apply automatically to the relevant hedge when it is entered into.
+**Specific: effect**
 
-**Elections: effect irrevocable**
+(4) An election under subsection (2) is irrevocable for the life of the relevant hedge, unless the person may choose and does choose, under subsection (6), to use the portfolio method.
 
-(4) An election under this section is irrevocable and cannot be amended, except a general election under subsection (3) may be changed before a relevant hedge is entered into. The income and expenditure for the fair dividend rate hedge portion of the relevant hedge must be determined under this subpart.
+**General: effect**
 
-**Elections: effect on some or all**
+(5) An election under subsection (3) may be changed before the relevant hedge and any hedge of the hedge is first entered into or acquired by the person, but is irrevocable for the life of the relevant hedge, unless the person may choose and does choose, under subsection (6), to use the portfolio method.
 
-(5) The portion of a person's eligible hedge that is not a fair dividend rate hedge portion does not give rise to income and expenditure under this subpart, despite an election for the eligible hedge, and [subpart EW](#DLM1515229) (Financial arrangements rules) determines a person's income and expenditure for that portion.
+**Portfolio**
 
-eligible hedge, fair dividend rate hedge portion, income
+(6) A person that uses a **unit valuation period**, under [section EX 53](#DLM1515604) (Fair dividend rate periodic method), of 1 month or less may choose the portfolio method under [section EM 5B](#LMS692974).
+
+**Portfolio: effect**
+
+(7) An election under subsection (6) is irrevocable for 2 years unless the Commissioner notifies the person that the person may revoke earlier. An election applies for all eligible hedges post-election, but does not have to be made before a relevant hedge is entered into. Also, a new election under subsection (6) cannot be made until 12 months after the end of an old election under subsection (6), unless the Commissioner notifies the person that the person may make a new election earlier.
+
+Commissioner, eligible hedge, fair dividend rate hedge portion, income
 
 <details><summary>Amendment history</summary>
 
-- Section EM 4: inserted, on 17 July 2013, by [section 49](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165959) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EM 4: replaced, on 1 April 2022, by [section 90](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544086) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
 <a id="DLM5502532"></a>
 
-#### EM 5 Fair dividend rate hedge portions
+#### EM 5 Fair dividend rate hedge portions: hedge-by-hedge methods
 
-**Maximum calculated**
+**Fair dividend rate hedge portions**
 
-(1) This section calculates the maximum fair dividend rate hedge portion for a person's eligible hedge.
+(1) This section calculates the maximum fair dividend rate hedge portions for a person’s eligible hedges on a hedge-by-hedge basis under an election provided by [section EM 4](#DLM5502530), or the minimum fair dividend rate hedge portions for hedges that are a hedge of a hedge.
 
 **Choice of fair dividend rate hedge portion: cannot be changed**
 
-(2) A person must, subject to the maximum calculated under this section, irrevocably choose the fair dividend rate hedge portion for a person's eligible hedge.
+(2) *\[Repealed\]*
 
-**Choice of formulas**
+**Choice of methods**
 
-(3) A person may choose to use either subsections (4) and (5), or subsections (6) to (10), to calculate the maximum fair dividend rate hedge portions for all of the person's eligible hedges when the hedge is first entered into. They may not choose to use, for example, subsection (4) for some hedges and subsection (6) for other hedges.
+(3) A person may choose to use either the method in subsections (4) and (5), or the method in subsections (9) to (10D), to calculate the maximum or minimum, as the case may be, fair dividend rate hedge portions for all of the person’s eligible hedges when the relevant hedge is first entered into or acquired. They may not choose to use, for example, the method in subsections (4) and (5) for some hedges and the method in subsections (9) to (10D) for other hedges.
 
-**First formula**
+**First method**
 
-(4) The maximum fair dividend rate hedge portion for a person's eligible hedge (the **calculation hedge**) is the lesser of 100% and the amount, expressed as a percentage, calculated, using the formula in this subsection, when the hedge is first entered into. Subsection (8) overrides this subsection. The formula is—
+(4) The maximum or minimum, as the case may be, fair dividend rate hedge portion for a person's eligible hedge (the **calculation hedge**) is the lesser of 100% and the amount, expressed as a percentage, calculated, using the formula in this subsection, when the hedge is first entered into or acquired. Subsection (8) overrides this subsection. The formula is—
 
 (1.05 × (eligible currency assets + proxied currency assets) <br>− FDR hedges amount) ÷ calculation hedge amount.
 
@@ -38941,7 +38993,9 @@ eligible hedge, fair dividend rate hedge portion, income
 
 (5) In the formula in subsection (4), all items are expressed in the calculation currency (*see*: **eligible currency assets**), and—
 
-- (a) **eligible currency assets** is the total market value of a person's assets described in [section EM 1(1)(a) and (b)](#DLM5502524) that are denominated in the same currency (the **calculation currency**) that the calculation hedge hedges:
+- (a) **eligible currency assets** is the total market value of,—
+  - (i) a person’s assets described in [section EM 1(1)(a) and (b)](#DLM5502524) that are denominated in the same currency (the **calculation currency**) that the calculation hedge hedges; and
+  - (ii) if the person chooses and is a qualifying hedge fund, their interests in assets that are owned by a multi-rate PIE, described in [section EM 1(1)(a) and (b)](#DLM5502524), and denominated in the calculation currency:
 - (b) **proxied currency assets** is,—
   - (i) unless subparagraph (ii) or (iii) applies, the total market value of a person's assets described in [section EM 1(1)(a) and (b)](#DLM5502524) that are denominated in a currency (the **proxied currency**) other than the calculation currency, if an eligible hedge that is denominated in the calculation currency acts like hedging for the assets due to a relationship between exchange rate movements in the proxied currency and the calculation currency:
   - (ii) zero, if the person has hedges denominated in the proxied currency:
@@ -38951,46 +39005,144 @@ eligible hedge, fair dividend rate hedge portion, income
 
 **Second formula**
 
-(6) The maximum fair dividend rate hedge portion for a person's eligible hedge (the **calculation hedge**) is the lesser of the amounts, expressed as percentages, calculated using the formula in this subsection and the formula in subsection (9), when the hedge is first entered into. Subsection (8) overrides this subsection. The formula is—
-
-1 − (non-eligible currency assets ÷ hedges amount).
+(6) *\[Repealed\]*
 
 **Definition of items in formula**
 
-(7) In the formula in subsection (6), all items are expressed in New Zealand currency, and—
-
-- (a) **non-eligible currency assets** is the total market value of a person's assets that:
-  - (i) are denominated in a foreign currency; and
-  - (ii) are not described in [section EM 1(1)(a) and (b)](#DLM5502524):
-- (b) **hedges amount** is the amount of foreign currency that is hedged by a person's hedges including the calculation hedge.
+(7) *\[Repealed\]*
 
 **Exception for more than 100% non-eligible currency asset hedges**
 
-(8) If the maximum fair dividend rate hedge portion for the calculation hedge is less than zero, then the fair dividend rate hedge portion for the hedge is zero.
+(8) If the amount calculated under subsection (4) or (9) is less than zero, then the maximum or minimum, as the case may be, fair dividend rate hedge portion for the relevant calculation hedge is zero.
 
-**Formula for purposes of subsection (6)**
+**Second method**
 
-(9) The formula for the purposes of subsection (6) is:
+(9) The maximum or minimum, as the case may be, fair dividend rate hedge portion for a person’s eligible hedge (the **calculation hedge**) is the amount, expressed as a percentage, calculated using the following formula when the hedge is first entered into or acquired:
 
-(1.05 × eligible currency assets − FDR hedges amount)<br>÷ calculation hedge amount.
+FDR gross amount × apportioned current hedge amount ÷ calculation hedge amount.
 
 **Definition of items in formula**
 
 (10) In the formula in subsection (9), all items are expressed in New Zealand currency, and—
 
-- (a) **eligible currency assets** is the total market value of a person's assets described in [section EM 1(1)(a) and (b)](#DLM5502524):
+- (a) **FDR gross amount** is the amount given by subsection (10B):
+- (b) **apportioned current hedge amount** is the amount given by subsection (10D):
+- (c) **calculation hedge amount** is the amount of foreign currency that is hedged by the calculation hedge.
+
+**FDR gross amount**
+
+(10B) For the purposes of subsection (10), the **FDR gross amount** is either—
+
+- (a) zero if the formula in this subsection does not calculate, when the hedge is first entered into or acquired, an amount; or
+- (b) the lesser of 1 and the amount calculated using the following formula when the hedge is first entered into or acquired:
+
+  (1.05 × eligible currency assets − FDR hedges amount) ÷ apportioned current hedge amount.
+
+**Definition of items in FDR gross formula**
+
+(10C) In the formula in subsection (10B)(b), all items are expressed in New Zealand currency, and—
+
+- (a) **eligible currency assets** is the total market value of a person’s assets described in [section EM 1(1)(a) and (b)](#DLM5502524) and, if the person chooses and is a qualifying hedge fund, their interests in assets that are owned by the relevant multi-rate PIE and described in section EM 1(1)(a) and (b):
 - (b) **FDR hedges amount** is the amount of foreign currency hedged by a person’s fair dividend rate hedge portions, but excluding the portion for the calculation hedge:
-- (c) **current hedge amount** is the amount of foreign currency that is hedged by the calculation hedge.
+- (c) **apportioned current hedge amount** is the amount given by subsection (10D).
+
+**Apportioned current hedge amount**
+
+(10D) The **apportioned current hedge amount** for the purposes of subsections (10) and (10C) is 1 of the following amounts, expressed in New Zealand currency:
+
+- (a) if the calculation hedge is not a hedge of a hedge, or is a hedge of a hedge and paragraph (b) does not apply, the amount is the lesser of the following amounts:
+  - (i) the amount of foreign currency hedged by the calculation hedge:
+  - (ii) the amount of foreign currency that is hedged by a person’s hedges including the calculation hedge *less* the amount of foreign currency that is hedged by a person’s FDR hedge portions excluding the calculation hedge *less* the total market value of a person’s non-eligible assets, treating a negative result as zero:
+- (b) the negative of the amount of foreign currency that is hedged by a person’s FDR hedge portions excluding the calculation hedge, if—
+  - (i) the calculation hedge is a hedge of a hedge; and
+  - (ii) the amount of foreign currency that is hedged by a person’s FDR hedge portions excluding the calculation hedge *plus* the calculation hedge *equals* less than zero.
 
 **Relationship with subject matter**
 
 (11) [Section EM 7](#DLM5502557) overrides this section.
 
-eligible hedge, fair dividend rate hedge portion, hedge, income
+eligible hedge, fair dividend rate hedge portion, hedge, income, non-eligible assets
 
 <details><summary>Amendment history</summary>
 
 - Section EM 5: inserted, on 17 July 2013, by [section 49](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165959) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EM 5 heading: amended, on 1 April 2022, by [section 91(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(1) heading: replaced, on 1 April 2022, by [section 91(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(1): replaced, on 1 April 2022, by [section 91(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(2) heading: repealed, on 1 April 2022, pursuant to [section 91(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(2): repealed, on 1 April 2022, by [section 91(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(3) heading: replaced, on 1 April 2022, by [section 91(4)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(3): replaced, on 1 April 2022, by [section 91(4)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(4) heading: amended, on 1 April 2022, by [section 91(5)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(4): amended, on 1 April 2022, by [section 91(6)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(4): amended, on 1 April 2022, by [section 91(7)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(5)(a): replaced, on 1 April 2022, by [section 91(8)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(6) heading: repealed, on 1 April 2022, pursuant to [section 91(9)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(6): repealed, on 1 April 2022, by [section 91(9)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(7) heading: repealed, on 1 April 2022, pursuant to [section 91(9)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(7): repealed, on 1 April 2022, by [section 91(9)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(8): replaced, on 1 April 2022, by [section 91(10)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(9) heading: replaced, on 1 April 2022, by [section 91(11)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(9): replaced, on 1 April 2022, by [section 91(11)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(10) heading: replaced, on 1 April 2022, by [section 91(11)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(10): replaced, on 1 April 2022, by [section 91(11)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(10B) heading: inserted, on 1 April 2022, by [section 91(11)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(10B): inserted, on 1 April 2022, by [section 91(11)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(10C) heading: inserted, on 1 April 2022, by [section 91(11)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(10C): inserted, on 1 April 2022, by [section 91(11)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(10D) heading: inserted, on 1 April 2022, by [section 91(11)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5(10D): inserted, on 1 April 2022, by [section 91(11)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 5 list of defined terms **non-eligible assets**: inserted, on 1 April 2022, by [section 91(12)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544089) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+</details>
+
+<a id="LMS692974"></a>
+
+#### EM 5B Fair dividend rate hedge portions: portfolio method
+
+**Fair dividend rate hedge portions**
+
+(1) This section calculates the fair dividend rate hedge portions for a person’s eligible hedges on a portfolio basis under an election provided by [section EM 4](#DLM5502530).
+
+**Lowest amount**
+
+(2) The fair dividend rate hedge portion is the lowest of the amounts described in subsections (4) and (6).
+
+**Period calculation**
+
+(3) The fair dividend rate hedge portion is applied for a period of 1 month or less, as chosen by the person, for all of their eligible hedges. The fair dividend rate hedge portion is calculated before the start of the elected period, and the elected period is irrevocable, and is applied for all of their eligible hedges post-election, for the income year.
+
+**First formula**
+
+(4) For the purposes of subsection (2), the amount is calculated using formula—
+
+1 − (non-eligible assets ÷ portfolio hedges amount).
+
+**Definition of items in formula**
+
+(5) In the formula in subsection (4), all items are expressed in New Zealand currency, and—
+
+- (a) **non-eligible assets** is the total market value of non-eligible assets:
+- (b) **portfolio hedges amount** is the total amount of foreign currency that is hedged by a person’s hedges.
+
+**Second formula**
+
+(6) For the purposes of subsection (2), the amount is calculated using the formula—
+
+(1.05 × eligible assets) ÷ portfolio hedges amount.
+
+**Definition of items in formula**
+
+(7) In the formula in subsection (6), all items are expressed in New Zealand currency, and—
+
+- (a) **eligible assets** is the total market value of assets described in [section EM 1(1)(a) and (b)](#DLM5502524) that the person owns directly, and, if the person chooses and is a qualifying hedge fund, their interests in assets that are owned by the relevant multi-rate PIE and described in section EM 1(1)(a) and (b):
+- (b) **portfolio hedges amount** is the total amount of foreign currency that is hedged by a person’s hedges.
+
+eligible hedge, fair dividend rate hedge portion, hedge, non-eligible assets, qualifying hedge fund
+
+<details><summary>Amendment history</summary>
+
+- Section EM 5B: inserted, on 1 April 2022, by [section 92](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544094) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -39006,13 +39158,15 @@ eligible hedge, fair dividend rate hedge portion, hedge, income
 
 (2) The formula for determining a person's income and expenditure for their fair dividend rate hedge portions is—
 
-FDR portions’ value × 0.05 × valuation period ÷ days in the year.
+(FDR portions’ value + period gain − period loss) × 0.05 × valuation period ÷ days in the year.
 
 **Definition of items in formula**
 
 (3) In the formula,—
 
 - (a) **FDR portions' value** is the market value of a person's fair dividend rate hedge portions at the start of a relevant valuation period in New Zealand currency:
+- (ab) **period gain** is the net gain multiplied by the FDR hedge portion for relevant eligible hedges that are entered into and settled within the preceding valuation period:
+- (ac) **period loss** is the net loss multiplied by the FDR hedge portion for relevant eligible hedges that are entered into and settled within the preceding valuation period:
 - (b) **valuation period** is the number of days in whichever of the following periods is relevant:
   - (i) the period described in [section EM 1(1)(a)(ii)](#DLM5502524):
   - (ii) the unit valuation period described in [section EX 53](#DLM1515604) (Fair dividend rate periodic method):
@@ -39023,6 +39177,9 @@ amount, fair dividend rate hedge portion, income, income year
 <details><summary>Amendment history</summary>
 
 - Section EM 6: inserted, on 17 July 2013, by [section 49](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165959) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EM 6(2) formula: amended, on 1 April 2022, by [section 93(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544095) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 6(3)(ab): inserted, on 1 April 2022, by [section 93(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544095) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 6(3)(ac): inserted, on 1 April 2022, by [section 93(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544095) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section EM 6(3)(b)(ii): replaced, on 1 April 2016, by [section 130](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391705) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
@@ -39033,7 +39190,7 @@ amount, fair dividend rate hedge portion, income, income year
 
 **Quarterly FDR hedging ratio**
 
-(1) A person must use the first formula, in subsection (2), on the last day of a quarter of an income year, to calculate their quarterly FDR hedging ratio.
+(1) A person must use the first formula, in subsection (2), on a day (the **calculation day**) they choose within a quarter of an income year, to calculate their quarterly FDR hedging ratio. The calculation day must be the same day for each quarter within the income year.
 
 **First formula**
 
@@ -39050,7 +39207,7 @@ FDR hedges amount ÷ eligible currency assets.
 
 **Second formula**
 
-(4) If a person's quarterly FDR hedging ratio for a quarter is greater than 1.05 and subsection (6) does not apply, then, despite [section EM 5](#DLM5502532), the fair dividend rate hedge portion of each eligible hedge, from 5 working days after the last day of the quarter, is calculated using the formula—
+(4) If a person's quarterly FDR hedging ratio for a quarter is greater than 1.05 and subsection (6) does not apply, then, despite [section EM 5](#DLM5502532), the fair dividend rate hedge portion of each eligible hedge, from 5 working days after the calculation day of the quarter, is calculated using the formula—
 
 (0.85 ÷ quarterly FDR hedging ratio) × FDR hedge portion.
 
@@ -39061,15 +39218,24 @@ FDR hedges amount ÷ eligible currency assets.
 - (a) **FDR hedge portion** is the fair dividend rate hedge portion of the relevant eligible hedge:
 - (b) **quarterly FDR hedging ratio** is the person's quarterly FDR hedging ratio for the relevant quarter.
 
+**Relationship with subject matter**
+
+(5B) This section overrides [section EM 5](#DLM5502532), but does not apply if and to the extent to which [section EM 5B](#LMS692974) applies.
+
 **Subpart not applied for over-hedging**
 
-(6) If a person's quarterly FDR hedging ratio is greater than 1.05 on the last day of 2 consecutive quarters, then this subpart will not apply to the person for the next 2 quarters. [Subpart EW](#DLM1515229) (Financial arrangements rules) applies.
+(6) If a person's quarterly FDR hedging ratio is greater than 1.05 on the calculation day of 2 consecutive quarters, then this subpart will not apply to the person for the next 2 quarters. [Subpart EW](#DLM1515229) (Financial arrangements rules) applies.
 
 eligible hedge, fair dividend rate hedge portion, hedge, income year, person, quarterly FDR hedging ratio
 
 <details><summary>Amendment history</summary>
 
 - Section EM 7: inserted, on 17 July 2013, by [section 49](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165959) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EM 7(1): replaced, on 1 April 2022, by [section 94(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544096) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 7(4): amended, on 1 April 2022, by [section 94(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544096) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 7(5B) heading: inserted, on 1 April 2022, by [section 94(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544096) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 7(5B): inserted, on 1 April 2022, by [section 94(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544096) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 7(6): amended, on 1 April 2022, by [section 94(4)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544096) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -39098,11 +39264,23 @@ In this subpart,—
 - (a) if the relevant entity is a company, a shareholding that gives the holder an entitlement to a distribution of the proceeds from the entity's investments; or
 - (b) if the relevant entity is not a company, an interest that, under the rules of the entity, gives the holder an entitlement to a proportion of the funds available for distribution of the proceeds from the entity's investments, and that distribution is the same as if the entity were a company and the holder were a shareholder in that company
 
+**non-eligible assets**—
+
+- (a) means assets that are denominated in a foreign currency and not described in [section EM 1(1)(a) and (b)](#DLM5502524); but
+- (b) does not include—
+  - (i) cash assets totalling less than 5% of the total market value of a person’s assets described in [section EM 1(1)(a) and (b)](#DLM5502524), or, at the election of the person, foreign cash assets that relate directly to assets described in section EM 1(1)(a) and (b) and to FDR hedge portions:
+  - (ii) eligible hedges:
+  - (iii) New Zealand securities listed on a recognised exchange and denominated in a foreign currency to the extent to which the securities are unhedged as to foreign currency
+
+**qualifying hedge fund** means a person that is an investor in a multi-rate PIE, either directly or indirectly through 1 or more multi-rate PIEs, if and to the extent to which income of the multi-rate PIE from an asset described in [section EM 1(1)(a) and (b)](#DLM5502524) is attributed to the person
+
 **quarterly FDR hedging ratio** means the ratio calculated using the formula in [section EM 7(2)](#DLM5502557).
 
 <details><summary>Amendment history</summary>
 
 - Section EM 8: inserted, on 17 July 2013, by [section 49](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165959) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EM 8 **non-eligible assets**: inserted, on 1 April 2022, by [section 95](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544101) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section EM 8 **qualifying hedge fund**: inserted, on 1 April 2022, by [section 95](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544101) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -55561,6 +55739,63 @@ deduction, dispose, income, land, person, residential land
 
 </details>
 
+### Exceptions for residential land transferred to trustees of certain trusts or other entities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2022, by [section 104](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS631932) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+</details>
+
+<a id="LMS694002"></a>
+
+#### FC 9B Residential land: certain transferors
+
+For the purposes of calculating a person’s net income in relation to the disposal of residential land for which they derive an amount of income under [section CB 6A](#DLM6662300) or [CZ 39](#LMS478297) (which relate to residential land), if the person is 1 of the following then they are treated as disposing of the relevant land for the greater of either its cost to them or the consideration they derive for the disposal:
+
+- (a) a person transferring land to a trustee (the **recipient**), described in [section CB 6AB(1)](#LMS673317) (Residential land transferred in relation to certain family trusts and other capacities), to which that subsection applies:
+- (b) a trustee transferring land to an original settlor (also a **recipient**), described in [section CB 6AB(2)](#LMS673317), to which that subsection applies:
+- (c) a person in a different capacity (also a **recipient**), described in [section CB 6AB(4)](#LMS673317), to which that subsection applies:
+- (d) a person transferring land to a Māori trustee (also **recipient**), described in [section CB 6AC(1)](#LMS673380) (Residential land transferred in relation to certain Māori family trusts), to which that subsection applies:
+- (e) a Māori trustee transferring land to an original settlor (also a **recipient**), described in [section CB 6AC(2)](#LMS673380), to which that subsection applies:
+- (f) a transferor transferring land to a recipient, described in [section CB 6AE](#LMS673392) (Certain transfers of residential land included in settlement of claim under the Treaty of Waitangi), to which that section applies.
+
+cost, dispose, income, net income, residential land
+
+<details><summary>Amendment history</summary>
+
+- Section FC 9B: inserted, on 1 April 2022, by [section 104](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS631932) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+</details>
+
+<a id="LMS694004"></a>
+
+#### FC 9C Residential land: certain recipients
+
+For the purposes of calculating a person’s net income in relation to the disposal of residential land for which they derive an amount of income under [section CB 6A](#DLM6662300) or [CZ 39](#LMS478297) (which relate to residential land), if the person is a recipient of a transfer, as described in [section FC 9B(a), (b), (c), (d), or (e)](#LMS694002), then they are treated as acquiring the relevant land for the greater of either its cost to the person (the **transferor**) that transferred it to them or the consideration they give the transferor for the land.
+
+acquire, cost, dispose, income, net income, residential land
+
+<details><summary>Amendment history</summary>
+
+- Section FC 9C: inserted, on 1 April 2022, by [section 104](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS631932) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+</details>
+
+<a id="LMS694006"></a>
+
+#### FC 9D Residential land: certain recipients of Treaty of Waitangi land
+
+For the purposes of calculating a person’s (**person A’s**) net income in relation to the disposal of residential land for which person A derives an amount of income under [section CB 6A](#DLM6662300) or [CZ 39](#LMS478297) (which relate to residential land), person A is treated as acquiring the land for its market value at the time the land was transferred from the Crown, if person A is the recipient under [CB 6AE](#LMS673392) (Certain transfers of residential land included in settlement of claim under the Treaty of Waitangi).
+
+acquire, cost, dispose, income, net income, residential land
+
+<details><summary>Amendment history</summary>
+
+- Section FC 9D: inserted, on 1 April 2022, by [section 104](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS631932) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+</details>
+
 ### Bankruptcy or insolvency of person under Insolvency Act 2006
 
 <details><summary>Amendment history</summary>
@@ -59734,7 +59969,7 @@ amount, company, consolidated group, income year
   - (i) the disposal of a financial arrangement to which the financial arrangements rules apply; or
   - (ii) the remission of a financial arrangement to which the financial arrangements rules apply, if the parties were not consolidated group companies for the whole term of the arrangement; or
 - (c) a dividend under [section CD 4(1)](#DLM1512548) (Transfers of company value generally) between group companies arising from the release of an obligation to repay money lent before the companies are treated under [section FM 35](#DLM1516725) as part of the consolidated group; or
-- (d) the amount of a dividend derived by a local authority from an entity referred to in [section CW 10(3)](#DLM1513148) (Dividend within New Zealand wholly-owned group).
+- (d) the amount of a dividend derived by a local authority.
 
 amount, arrangement, company, consolidated group, dividend, excluded income, financial arrangement, financial arrangements rules, income, money lent, pay, trading stock
 
@@ -59745,7 +59980,7 @@ amount, arrangement, company, consolidated group, dividend, excluded income, fin
 - Section FM 8(3)(b)(ii): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years, except for a tax position that is inconsistent with subsection (1) and is taken in a tax return filed before 14 September 2011), by [section 72(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985860) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section FM 8(3)(c): amended, on 23 March 2020, by [section 126](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217822) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section FM 8(3)(c): amended, on 1 April 2019, by [section 100(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12313) (and see [section 100(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12313) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section FM 8(3)(d): inserted, on 1 April 2019, by [section 100(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12313) (and see [section 100(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12313) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FM 8(3)(d): replaced, on 1 April 2022, by [section 107(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544111) (and see [section 107(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544111) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -74315,10 +74550,7 @@ amount, foreign investment PIE, foreign investment variable rate PIE, foreign in
 
 **When amount not included in taxable income**
 
-(2) In the determination of a person's prescribed investor rate under subsection (1), the person's taxable income does not include an amount that—
-
-- (a) arises because their notified investor rate is lower than their prescribed investor rate; and
-- (b) is treated as taxable income because [section CX 56](#DLM1513477) (Attributed income of certain investors in multi-rate PIEs) does not apply.
+(2) *\[Repealed\]*
 
 **Increased assessment of trustee arising from election**
 
@@ -74331,8 +74563,8 @@ amount, investor, multi-rate PIE, notified investor rate, prescribed investor ra
 - Section HM 56: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 49(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516248) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 56(1) heading: inserted (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by [section 80(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388832) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 56(1): amended, on 29 August 2011, by [section 80(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388832) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section HM 56(2) heading: added (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by [section 80(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388832) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section HM 56(2): added (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by [section 80(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388832) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 56(2) heading: repealed, on 1 April 2022, pursuant to [section 93](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431042) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section HM 56(2): repealed, on 1 April 2022, by [section 93](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS431042) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section HM 56(3) heading: inserted, on 1 April 2020, by [section 150](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS267698) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HM 56(3): inserted, on 1 April 2020, by [section 150](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS267698) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section HM 56 list of defined terms **amount**: inserted (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by [section 80(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388832) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -85492,8 +85724,8 @@ prescribed amount × days ÷ 365.
 
 (4) **Prescribed amount** is the sum of the following amounts:
 
-- (a) for the eldest dependent child for whom the person is a principal caregiver during the entitlement period, $5,878; and
-- (b) for each dependent child for whom the person is a principal caregiver during the entitlement period, other than the eldest dependent child, $4,745.
+- (a) for the eldest dependent child for whom the person is a principal caregiver during the entitlement period, $6,642; and
+- (b) for each dependent child for whom the person is a principal caregiver during the entitlement period, other than the eldest dependent child, $5,412.
 
 **Days**
 
@@ -85516,7 +85748,9 @@ amount, child, dependent child, entitlement period, family tax credit, principal
 - Section MD 3 heading: amended, on 1 April 2008, by [section 468(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172781) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 3(1): amended, on 1 April 2008, by [section 468(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172781) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 3(4)(a): replaced (with effect on 1 July 2018), on 18 March 2019, by [section 234(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55565) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MD 3(4)(a): amended, on 1 April 2022, by [section 10(1)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602695) (and see [section 10(3)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602695) for application) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section MD 3(4)(b): replaced (with effect on 1 July 2018), on 18 March 2019, by [section 234(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55565) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MD 3(4)(b): amended, on 1 April 2022, by [section 10(2)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602695) (and see [section 10(3)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602695) for application) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section MD 3(6): amended (with effect on 1 July 2018), on 18 March 2019, by [section 234(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55565) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MD 3(7): amended, on 1 April 2008, by [section 468(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172781) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 3 list of defined terms **family support**: repealed, on 1 April 2008, by [section 468(5)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172781) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -86024,8 +86258,8 @@ full-year abatement × days ÷ 365.
 (3) In the formula,—
 
 - (a) **full-year abatement** is,—
-  - (i) if the person has no spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income for the relationship period containing the entitlement period is more than $42,700, 25 cents for each complete dollar of the excess; or
-  - (ii) if the person has a spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for the relationship period containing the entitlement period is more than $42,700, 25 cents for each complete dollar of the excess:
+  - (i) if the person has no spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income for the relationship period containing the entitlement period is more than $42,700, 27 cents for each complete dollar of the excess; or
+  - (ii) if the person has a spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for the relationship period containing the entitlement period is more than $42,700, 27 cents for each complete dollar of the excess:
 - (b) **days** is the number of days in the entitlement period excluding the days of any calendar months in which the person receives protected family tax credit as described in [section MD 14](#DLM1518559).
 
 **When 70-day period crosses 2 tax years and parental tax credit paid in instalments**
@@ -86054,7 +86288,9 @@ amount, civil union partner, de facto partner, entitlement period, family credit
 
 <details><summary>Amendment history</summary>
 
+- Section MD 13(3)(a)(i): amended, on 1 April 2022, by [section 11(1)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602696) (and see [section 11(3)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602696) for application) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section MD 13(3)(a)(i): amended (with effect on 1 July 2018), on 18 March 2019, by [section 238(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55569) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MD 13(3)(a)(ii): amended, on 1 April 2022, by [section 11(2)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602696) (and see [section 11(3)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602696) for application) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section MD 13(3)(a)(ii): amended (with effect on 1 July 2018), on 18 March 2019, by [section 238(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55569) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MD 13(3)(b): amended, on 1 April 2008, by [section 476(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172789) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 13(4) heading: replaced (with effect on 1 April 2014), on 30 March 2017, by [section 173(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832541) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -86201,7 +86437,7 @@ amount, entitlement period, family credit abatement, parental entitlement period
 
 (3) In the formula,—
 
-- (a) **prescribed amount** is $31,096:
+- (a) **prescribed amount** is $32,864:
 - (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886), for a relationship period containing the entitlement period, of—
   - (i) the person; or
   - (ii) their spouse, civil union partner, or de facto partner; or
@@ -86225,7 +86461,7 @@ amount, civil union partner, de facto partner, entitlement period, full-time ear
 - Section ME 1 heading: substituted, on 1 April 2008, by [section 480(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(1): amended, on 1 April 2008, by [section 480(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(2) formula: substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 113(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123532) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section ME 1(3)(a): amended, on 1 July 2021, by [section 4](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496033) of the Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19).
+- Section ME 1(3)(a): amended, on 1 April 2022, by [section 12(1)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602697) (and see [section 12(2)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602697) for application) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section ME 1(3)(b): amended, on 1 April 2008, by [section 480(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **family tax credit**: repealed, on 1 April 2008, by [section 480(4)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **minimum family tax credit**: inserted, on 1 April 2008, by [section 480(4)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -86901,7 +87137,7 @@ prescribed amount × days ÷ 365.
 
 (2) In the formula,—
 
-- (a) **prescribed amount** is, for the dependent child, $3,120:
+- (a) **prescribed amount** is, for the dependent child, $3,388:
 - (b) **days** is the number of days in the entitlement period.
 
 **If dependent child dies during entitlement period**
@@ -86921,6 +87157,7 @@ amount, Best Start tax credit, dependent child, entitlement period
 <details><summary>Amendment history</summary>
 
 - Section MG 2: inserted, on 1 July 2018, by [section 22](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512349) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MG 2(2)(a): amended, on 1 April 2022, by [section 14(1)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602699) (and see [section 14(2)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602699) for application) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 
 </details>
 
@@ -95164,7 +95401,7 @@ amount, company, consolidated imputation group, imputation credit, research and 
 
 **Credit**
 
-(1) A consolidated imputation group has an imputation credit for the amount of an imputation credit attached to a dividend derived by a group company.
+(1) A consolidated imputation group has an imputation credit for the amount of an imputation credit attached to a dividend derived by a group company that is not a local authority.
 
 **Table reference**
 
@@ -95174,9 +95411,16 @@ amount, company, consolidated imputation group, imputation credit, research and 
 
 (3) The credit date is the day the dividend is paid.
 
-amount, company, consolidated imputation group, dividend, imputation credit, pay
+amount, company, consolidated imputation group, dividend, imputation credit, local authority, pay
 
 2004 No 35 s [ME 11(1)(d), (2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section OP 12(1): amended, on 1 April 2022, by [section 147(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544145) (and see [section 147(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544145) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section OP 12 list of defined terms **local authority**: inserted, on 1 April 2022, by [section 147(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544145) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+
+</details>
 
 <a id="DLM1519437"></a>
 
@@ -95571,7 +95815,8 @@ amount, Commissioner, company, consolidated imputation group, imputation debit, 
 (2) The debit in subsection (1) does not include—
 
 - (a) a refund of income tax paid by a life insurer to satisfy its schedular income tax liability for schedular policyholder base income; or
-- (b) a refund of income tax paid before a debit arises under [section OP 42](#DLM1519499) to the extent to which the amount of the refund is less than the amount of the debit.
+- (b) a refund of income tax paid before a debit arises under [section OP 42](#DLM1519499) to the extent to which the amount of the refund is less than the amount of the debit; or
+- (c) a refund of income tax or provisional tax paid to a local authority.
 
 **Table references**
 
@@ -95585,7 +95830,7 @@ amount, Commissioner, company, consolidated imputation group, imputation debit, 
 
 (5) This section does not apply to an amount that gives rise to a debit under [section OP 35](#DLM1519482).
 
-amount, consolidated imputation group, imputation debit, income tax, life insurer, pay, provisional tax, schedular income tax liability, schedular policyholder base income
+amount, consolidated imputation group, imputation debit, income tax, life insurer, local authority, pay, provisional tax, schedular income tax liability, schedular policyholder base income
 
 2004 No 35 s [ME 12(1)(d), (2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -95593,10 +95838,13 @@ amount, consolidated imputation group, imputation debit, income tax, life insure
 
 - Section OP 30(2) heading: substituted, on 1 July 2010, by [section 452(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401024) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 30(2): substituted, on 1 July 2010, by [section 452(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401024) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 30(2)(b): amended, on 1 April 2022, by [section 148(1)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544146) (and see [section 148(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544146) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section OP 30(2)(c): inserted, on 1 April 2022, by [section 148(1)(b)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544146) (and see [section 148(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544146) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section OP 30(3): amended, on 1 July 2010, by [section 452(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401024) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 30(5) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 452(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401024) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 30(5): added (with effect on 1 April 2008), on 6 October 2009, by [section 452(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401024) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 30 list of defined terms **life insurer**: inserted, on 1 July 2010, by [section 452(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401024) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 30 list of defined terms **local authority**: inserted, on 1 April 2022, by [section 148(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544146) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section OP 30 list of defined terms **schedular income tax liability**: added, on 1 July 2010, by [section 452(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401024) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 30 list of defined terms **schedular policyholder base income**: added, on 1 July 2010, by [section 452(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401024) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -100568,7 +100816,7 @@ assessable income, business, early-payment discount, income year, pay, provision
 
 (4) The discount rate is—
 
-- (a) 6.7%, if no rate is set under paragraph (b):
+- (a) the rate that is 2% greater than the Commissioner’s paying rate set by an Order in Council under [section 120H](../1994/166-tax-administration-act-1994.md#DLM355158) of the Tax Administration Act 1994, if no rate is set under paragraph (b):
 - (b) the rate set by the Governor-General by Order in Council.
 
 **Secondary legislation**
@@ -100591,6 +100839,7 @@ amount, apply, balance date, Commissioner, corresponding income year, early-paym
 
 <details><summary>Amendment history</summary>
 
+- Section RC 38(4)(a): amended, on 1 April 2022, by [section 151(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544148) (and see [section 151(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544148) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RC 38(5) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section RC 38(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section RC 38 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -102682,46 +102931,44 @@ company, employee, employer, group of companies
 
 (2) When FBT is paid quarterly, an employer is liable for FBT on an unclassified benefit provided to an employee in a quarter only if—
 
-- (a) the total taxable value of all unclassified benefits provided in the quarter by the employer to the employee is more than $300; or
-- (b) the total taxable value of all unclassified benefits provided in the last 4 quarters including the current quarter by the employer to all employees of the employer, whether accounted for on a quarterly or an income year basis, is more than $22,500.
+- (a) the total taxable value of all unclassified benefits provided in the quarter to the employee by the employer, or by persons associated, at any time in the quarter, with the employer, is more than $300; or
+- (b) the total taxable value of all unclassified benefits in the categories described in subsection (4) provided in the last 4 quarters including the current quarter, whether accounted for on a quarterly or an income year basis, is more than $22,500.
 
 **Yearly payment**
 
-(3) When FBT is paid on either an annual basis or an income year basis, except when subsection (4) applies, an employer is liable for FBT on unclassified benefits provided to an employee in the tax year or income year only if—
+(3) When FBT is paid on either an annual basis or an income year basis, except when subsection (5) applies, an employer is liable for FBT on unclassified benefits provided to an employee in the tax year or income year only if—
 
-- (a) the total taxable value of all unclassified benefits provided in the tax year or income year by the employer to the employee is more than $1,200; or
-- (b) the total taxable value of all unclassified benefits provided in the tax year or income year by the employer to all employees of the employer is more than $22,500.
+- (a) the total taxable value of all unclassified benefits provided in the tax year or income year to the employee by the employer, or by persons associated, at any time in the tax year or income year, with the employer, is more than $1,200; or
+- (b) the total taxable value of all unclassified benefits in the categories described in subsection (4) provided in the tax year or income year is more than $22,500.
+
+**Categories**
+
+(4) The categories, for an employer, are—
+
+- (a) unclassified benefits provided by the employer to their employees:
+- (b) unclassified benefits provided by persons associated, at any time in the relevant period, with the employer to employees of the employer:
+- (c) unclassified benefits provided by the employer to employees of persons associated, at any time in the relevant period, with the employer:
+- (d) if the employer is a company, unclassified benefits provided by other companies that are part of the same group of companies as the employer, at any time in the relevant period, to employees of those other companies.
 
 **Period longer or shorter than income year**
 
-(4) When an employer accounts for FBT on an income year basis, and the period for which they have accounted under [section RD 60](#DLM1520129) differs from an income year for the reasons described in subsection (5), an employer is liable for FBT on unclassified benefits provided in the period only if—
+(5) When an employer accounts for FBT on an income year basis, and the period for which they have accounted under [section RD 60](#DLM1520129) differs from an income year for the reasons described in subsection (6), an employer is liable for FBT on unclassified benefits provided in the period only if—
 
-- (a) the total taxable value of all unclassified benefits provided in the period by the employer to an employee is more than the figure that is the same fraction or multiple of $1,200 as the number of days in the period is a fraction or multiple of 365; or
-- (b) the total taxable value of all unclassified benefits provided in the period by the employer to all employees of the employer is more than the figure that is the same fraction or multiple of $22,500 as the number of days in the period is a fraction or multiple of 365.
+- (a) the total taxable value of all unclassified benefits provided in the period to an employee by the employer, or by persons associated, at any time in the quarter, with the employer, is more than the figure that is the same fraction or multiple of $1,200 as the number of days in the period is a fraction or multiple of 365; or
+- (b) the total taxable value of all unclassified benefits in the categories described in subsection (4) provided in the period is more than the figure that is the same fraction or multiple of $22,500 as the number of days in the period is a fraction or multiple of 365.
 
 **Reasons for difference**
 
-(5) In subsection (4), the income year for which the employer has accounted may be longer or shorter than the normal income year because the employer has either—
+(6) In subsection (5), the income year for which the employer has accounted may be longer or shorter than the normal income year because the employer has either—
 
 - (a) started or ceased business during that income year; or
 - (b) chosen, with the agreement of the Commissioner, to file a return under this subpart for the income year ending with the date of the annual balance of their accounts.
 
-**Employer and associated persons**
-
-(6) In this section, **employer** includes a person associated with them at any time in the relevant period.
-
-associated person, balance date, business, Commissioner, employee, employer, FBT, income year, pay, quarter, return of income, tax year, unclassified benefit
-
-2004 No 35 s [ND 1Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+associated person, balance date, business, Commissioner, company, employee, employer, FBT, group of companies, income year, pay, quarter, return of income, tax year, unclassified benefit
 
 <details><summary>Amendment history</summary>
 
-- Section RD 45(2)(a): amended, on 1 April 2009, by [section 16(a)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826015) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 45(2)(b): amended, on 1 April 2009, by [section 16(b)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826015) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 45(3)(a): amended, on 1 April 2009, by [section 16(c)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826015) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 45(3)(b): amended, on 1 April 2009, by [section 16(d)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826015) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 45(4)(a): amended, on 1 April 2009, by [section 16(e)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826015) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 45(4)(b): amended, on 1 April 2009, by [section 16(f)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826015) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 45: replaced, on 1 April 2022, by [section 154(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544154) (and see [section 154(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544154) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 
 </details>
 
@@ -103840,8 +104087,9 @@ amount, pay, resident passive income, RWT rules
 (5) The following amounts are excluded from a dividend under this section:
 
 - (a) a dividend that is exempt income—
-  - (i) through the application of either of [sections CW 9](#DLM1513146) and [CW 10](#DLM1513148) (which relate to income from equity); or
-  - (ii) under [section CW 27](#DLM1513226) (Certain income derived by transitional resident):
+  - (i) through the application of [section CW 9](#DLM1513146), [CW 10](#DLM1513148), or [CW 10B](#LMS691322) (which relate to income from equity); or
+  - (ii) under [section CW 27](#DLM1513226) (Certain income derived by transitional resident); or
+  - (iib) under [section CW 39](#DLM1513263) (Local authorities):
   - (iii) *\[Repealed\]*
 - (b) an amount—
   - (i) of an association rebate that is excluded from being a dividend by [section CB 34(5)(a)](#DLM1512503) (Amounts derived by members from mutual associations); or
@@ -103852,7 +104100,7 @@ amount, pay, resident passive income, RWT rules
 - (e) a dividend that is non-resident passive income:
 - (f) a dividend derived by a non-resident other than a dividend that has a source in New Zealand:
 - (fb) a dividend paid by a company and derived by another company, if the dividend is fully imputed and the paying company chooses to exclude the dividend from being resident passive income:
-- (g) a dividend paid by a company and derived by another company when both are part of the same group of companies at the time of the payment, other than a dividend referred to in [section CW 10(3)](#DLM1513148):
+- (g) a dividend paid by a company and derived by another company when both are part of the same group of companies at the time of the payment:
 - (gb) an amount treated as a dividend under [section CB 32C](#DLM3683701) (Dividend income for first year of look-through company):
 - (h) a dividend that is excluded income under [section CX 50B](#DLM1618725) (Contributions to retirement savings schemes) or would be excluded income under that section in the absence of subsection (2)(a) and (b):
 - (i) a dividend other than a non-cash dividend that—
@@ -103884,7 +104132,9 @@ amount, association rebate, beneficiary, beneficiary income, building society, C
 - Section RE 2(3)(c): amended (with effect on 1 April 2008), on 6 October 2009, by [section 525(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178713) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RE 2(3)(h): amended, on 30 June 2014, by [section 140(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736146) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section RE 2(3)(i): inserted, on 30 June 2014, by [section 140(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736146) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section RE 2(5)(a)(i): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 127(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324148) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RE 2(5)(a)(i): amended, on 1 April 2022, by [section 160(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544158) (and see [section 160(5)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544158) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RE 2(5)(a)(ii): amended, on 1 April 2022, by [section 160(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544158) (and see [section 160(5)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544158) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
+- Section RE 2(5)(a)(iib): inserted, on 1 April 2022, by [section 160(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544158) (and see [section 160(5)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544158) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RE 2(5)(a)(iii): repealed, on 1 April 2020, by [section 218(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175471) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 2(5)(b): replaced (with effect on 1 April 2008), on 30 March 2021, by [section 131(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352673) (and see [section 131(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352673) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RE 2(5)(bb): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 44(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328085) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
@@ -103892,6 +104142,7 @@ amount, association rebate, beneficiary, beneficiary income, building society, C
 - Section RE 2(5)(d): amended, on 1 April 2020, by [section 218(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175471) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 2(5)(f): amended, on 21 December 2010, by [section 129(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123542) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RE 2(5)(fb): inserted, on 1 April 2017, by [section 265(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832650) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RE 2(5)(g): amended, on 1 April 2022, by [section 160(4)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544158) (and see [section 160(5)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544158) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RE 2(5)(g): amended, on 1 April 2019, by [section 218(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175471) (and see [section 218(6)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175471) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 2(5)(gb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 265(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832650) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RE 2(5)(h): added, on 1 April 2008, by [section 542(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172921) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -110439,7 +110690,7 @@ In this Act, unless the context requires otherwise,—
 - (ab) despite paragraph (a), for the purposes of subpart EE and the definitions of commercial building, commercial fit-out, and residential building, means any place used predominantly as a place of residence or abode, including any appurtenances belonging to or enjoyed with the place:
 - (b) does not include any of the following, in whole or part:
   - (i) a hospital:
-  - (ii) a hotel, motel, inn, hostel, or boardinghouse:
+  - (ii) a hotel, motel, inn, hostel, or boarding establishment:
   - (iii) a serviced apartment for which paid services in addition to the supply of accommodation are provided to a resident, and in relation to which a resident does not have quiet enjoyment, as that term is used in [section 38](../1986/120-residential-tenancies-act-1986.md#DLM95082) of the Residential Tenancies Act 1986:
   - (iv) a convalescent home, nursing home, or hospice:
   - (v) a rest home or retirement village, except to the extent that, in relation to a relevant place, it is, or can reasonably be foreseen to be, occupied as a person's principal place of residence for independent living:
@@ -110468,12 +110719,12 @@ In this Act, unless the context requires otherwise,—
 
 **election day worker** means a person to whom all the following apply:
 
-- (a) the person is engaged as a Deputy Returning Officer, poll clerk, interpreter, or usher, or for any other purpose, for—
+- (a) the person is engaged as an electoral official, interpreter, or usher, or for any other purpose, for—
   - (i) an election or poll held under the provisions of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) or the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300); or
   - (ii) an election or poll to which any of the provisions of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) or the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) applies; or
   - (iii) an election or poll held simultaneously with and in the same premises as an election or poll referred to in subparagraph (i) or (ii); and
 - (b) the person is paid by the authority controlling the election or poll; and
-- (c) the person’s payment is exclusively for work done or services rendered immediately before, on, or immediately after the day on which the election or poll is held
+- (c) the person’s payment is exclusively for work done or services rendered immediately before, on, or immediately after the days on which voting is held in New Zealand for the election or poll
 
 **election expiry date** is defined in [section HC 30(5)](#DLM1517338) (Treatment of foreign trusts when settlor becomes resident) for the purposes of that section
 
@@ -110542,7 +110793,7 @@ In this Act, unless the context requires otherwise,—
 - (c) in the FBT rules, does not include a person if the only PAYE income payment that they pay or are liable to pay is—
   - (i) a payment referred to in [section RD 5(1)(b)(iii), (3), (3B), (6)(b), (bb), (bc), and (c), and (7)](#DLM1519947) (Salary or wages):
   - (ii) a schedular payment referred to in [schedule 4](#DLM1523257), parts A, I, and W (Standard rates of tax for schedular payments):
-- (d) is defined in [section RD 45(6)](#DLM1520066) (Unclassified benefits) for the purposes of that section:
+- (d) *\[Repealed\]*
 - (db) is defined in [section CE 1(3)(a)](#DLM1512779) (Amounts derived in connection with employment) for the purposes of that section and [sections CE 1B](#DLM6439711), and [CW 16B to CW 16F](#DLM6439779) (which relate to accommodation provided in connection with employment):
 - (e) for an employee, means the employer of the employee
 
@@ -110562,7 +110813,7 @@ In this Act, unless the context requires otherwise,—
 
 **employer sponsored group policy**
 
-**employer's superannuation cash contribution** is defined in [section RD 65(1)](#DLM1520142) (Employer's superannuation cash contributions)
+**employer’s superannuation cash contribution** is defined in [section RD 65(1)](#DLM1520142) (Employer's superannuation cash contributions)
 
 **employer’s superannuation contribution** means a superannuation contribution made by an employer for the benefit of 1 or more of their employees
 
@@ -112650,6 +112901,8 @@ In this Act, unless the context requires otherwise,—
 **non-creditable dividend**
 
 **non-discretionary trust** is defined in [section HC 16(8)](#DLM1517294) (Ordering rule for distributions from non-complying and foreign trusts) for the purposes of that section
+
+**non-eligible assets** is defined in [section EM 8](#DLM5502567) (Some definitions)
 
 **non-executive director** is defined in [section CD 20(4)](#DLM1512590) (Benefits of shareholder-employees or directors)
 
@@ -115282,6 +115535,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **dwelling** paragraph (a): replaced (with effect on 1 October 2015), on 30 March 2021, by [section 135(22)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **dwelling** paragraph (ab): inserted (with effect on 1 October 2015), on 30 March 2021, by [section 135(22)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352689) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section YA 1 **dwelling** paragraph (b): amended (with effect on 1 October 2015), on 16 November 2015, by [section 19(5)(a)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 **dwelling** paragraph (b)(ii): amended, on 1 April 2022, by [section 171(15)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) (and see [section 171(52)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 **dwelling** paragraph (b)(vi): amended, on 29 March 2018 (with effect on 1 April 2011 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after 29 March 2018), by [section 243(16)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **dwelling** paragraph (c): inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(5)(b)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **dwelling** paragraph (c): amended (with effect on 27 March 2021), on 30 March 2022, by [section 171(15)(b)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -115290,8 +115544,10 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **earner**: inserted, on 1 July 2020, by [section 29(3)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section YA 1 **effective look-through interest**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(12)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **election commencement year**: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 154(8)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **election day worker** paragraph (a): amended, on 1 April 2022, by [section 171(16)(a)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 **election day worker** paragraph (a)(i): amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 - Section YA 1 **election day worker** paragraph (a)(ii): amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
+- Section YA 1 **election day worker** paragraph (c): amended, on 1 April 2022, by [section 171(16)(b)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 **elective attributing CFC**: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 154(8)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **elective attributing FIF**: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 154(8)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **eligible hedge**: inserted, on 17 July 2013, by [section 98(16)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -115325,6 +115581,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **employer** paragraph (c)(i): amended (with effect on 1 April 2011), on 2 November 2012, by [section 154(10)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **employer** paragraph (c)(ii): amended, on 1 April 2017, by [section 98(5)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **employer** paragraph (c)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(52)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **employer** paragraph (d): repealed, on 1 April 2022, by [section 171(18)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 **employer** paragraph (db): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 144(12)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **employer contribution**: inserted, on 1 April 2008, by [section 135(5)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 **employer monthly schedule**: repealed, on 1 April 2019, by [section 243(20)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -115332,8 +115589,8 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **employer-sourced superannuation savings** paragraph (c): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(55)(b)(i)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer-sourced superannuation savings** paragraph (c): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(55)(b)(ii)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer sponsored group policy**: repealed, on 1 July 2010, by [section 118(6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section YA 1 **employer's superannuation cash contribution**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(57)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **employer's superannuation contribution**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(57)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **employer’s superannuation cash contribution**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(57)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **employer’s superannuation contribution**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(57)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer’s workplace**: inserted, on 29 March 2018 (with effect on 1 April 2015), by [section 243(21)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **employing company**: repealed, on 29 March 2018, by [section 243(22)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **employment**: amended, on 23 November 2010, by [section 25](../2010/122-governor-general-act-2010.md#DLM2999148) of the Governor-General Act 2010 (2010 No 122).
@@ -115813,6 +116070,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **non-attributing Australian CFC**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(128)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-business researcher**: repealed, on 1 April 2020, by [section 185(14)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **non-creditable dividend**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(129)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **non-eligible assets**: inserted, on 1 April 2022, by [section 171(38)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 **non-filing taxpayer**: replaced, on 1 April 2019, by [section 278(21)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **non-fungible token**: inserted, on 30 March 2022, by [section 171(39)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544192) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section YA 1 **non-IFRS designated FX hedge**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 144(30)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -139196,7 +139454,7 @@ Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 
 
 Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): [sections 26](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536405), [27](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536406)
 
-Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52): [sections 9](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602694), [13](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602698), [15](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602701)
+Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52): [Part 2](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602702)
 
 [Income Tax (Crown Regional Holdings Limited) Order 2021](../../../secondary-legislation/pco-drafted/2021/178-income-tax-crown-regional-holdings-limited-order-2021.md#LMS511590) (LI 2021/178)
 
