@@ -10,9 +10,9 @@ gazetted: "2021-02-25"
 
 # Social Security (Rates of Benefits and Allowances) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/15-social-security-rates-of-benefits-and-allowances-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/15-social-security-rates-of-benefits-and-allowances-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/15-social-security-rates-of-benefits-and-allowances-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/15/en/2021-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/15-social-security-rates-of-benefits-and-allowances-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/15-social-security-rates-of-benefits-and-allowances-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/15-social-security-rates-of-benefits-and-allowances-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/15/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 December 2021
+**Version as at:** 1 April 2022
 
 Patsy Reddy, Governor-General
 
@@ -27,6 +27,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security (Rates of Benefits and Allowances) Order 2021: revoked, on 1 April 2022, by [clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/28-social-security-rates-of-benefits-and-allowances-order-2022.md) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
+
+</details>
 
 This order is made under [sections 452](../../../act/public/2018/32-social-security-act-2018.md#DLM6784026), [452A](../../../act/public/2018/32-social-security-act-2018.md#LMS209600), and [453](../../../act/public/2018/32-social-security-act-2018.md#DLM6784028) of the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102) and [sections 15](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114207) and [16](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114216) of the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) on the advice and with the consent of the Executive Council.
 
@@ -164,6 +170,7 @@ The following orders are revoked:
 |  | 59.53 | 61.38 |
 | Clause 7(a) | 247.61 | 255.27 |
 | Clause 7(b) | 274.46 | 282.96 |
+|  |  |  |
 | *Schedule 4, Part 6 (Rates and component of youth payment and young parent payment, and criteria for incentive payments)* |  |  |
 | Clause 1 | 213.10 | 219.70 |
 | Clause 2 | 202.34 | 208.60 |
@@ -327,5 +334,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28): [clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/28-social-security-rates-of-benefits-and-allowances-order-2022.md)
 
 Subordinate Legislation Confirmation Act 2021 (2021 No 56): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/56-subordinate-legislation-confirmation-act-2021.md)
