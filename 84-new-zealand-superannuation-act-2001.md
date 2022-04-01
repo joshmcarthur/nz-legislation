@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2021-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 November 2021
+**Version as at:** 1 April 2022
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -668,7 +668,7 @@ The rate of New Zealand superannuation payable to a person is the appropriate ra
 
 (2A) *See* [section 89](../2018/32-social-security-act-2018.md#DLM6783285) of the Social Security Act 2018, under which a person to whom this section applies may be entitled to a special disability allowance for the purpose of assisting with expenses arising from the hospitalisation of the person’s spouse or partner.
 
-(3) Any benefit payable to a person to whom this section applies is not subject to abatement in respect of any income of the person that has been included in a means assessment of the person’s spouse under the [Residential Care and Disability Support Services Act 2018](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41457).
+(3) Any benefit payable to a person to whom this section applies is not subject to abatement in respect of any income of the person that has been included in a means assessment of the person’s spouse or partner under the [Residential Care and Disability Support Services Act 2018](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41457).
 
 (4) This section applies despite anything to the contrary in this Act (except [sections 19](#DLM114237) and [21 to 35](#DLM114251)).
 
@@ -688,6 +688,7 @@ SR 1993/250 cl 3
 - Section 17(2A): inserted, on 9 November 2020, by [section 16(1)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242797) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 17(3): substituted, on 1 July 2005, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 17(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 17(3): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 17(4): inserted, on 9 November 2020, by [section 16(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242797) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
@@ -2597,28 +2598,28 @@ The following rates are before deduction of tax:
 
 |  |  | **$** |
 | --- | --- | --- |
-| 1 | - (a) to a single person who is living alone | $506.64 a week |
-|  | - (b) to a single person who is not living alone | $466.03 a week |
-|  | - (c) to a person who is married or in a civil union or in a de facto relationship | $384.46 a week |
+| 1 | - (a) to a single person who is living alone | $538.24 a week |
+|  | - (b) to a single person who is not living alone | $495.10 a week |
+|  | - (c) to a person who is married or in a civil union or in a de facto relationship | $408.66 a week |
 | 2 | *\[Repealed\]* |  |
-| 3 | Hospital rate payable under [section 19](#DLM114237) to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, or a single person, who receives New Zealand superannuation | An amount that, after income tax is deducted under tax code M (as stated in schedule 5, part A, [clause 4](../1994/166-tax-administration-act-1994.md#LMS195594), table row 1 of the Tax Administration Act 1994) is equal to $46.56 a week |
+| 3 | Hospital rate payable under [section 19](#DLM114237) to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, or a single person, who receives New Zealand superannuation | An amount that, after income tax is deducted under tax code M (as stated in schedule 5, part A, [clause 4](../1994/166-tax-administration-act-1994.md#LMS195594), table row 1 of the Tax Administration Act 1994) is equal to $49.33 a week |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 heading: amended, on 9 November 2020, by [section 23(1)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242822) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Schedule 1 heading: amended, on 9 November 2020, by [section 23(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242822) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Schedule 1 Part 1 heading: inserted, on 9 November 2020, by [section 23(3)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242822) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
-- Schedule 1 Part 1 clause 1(a): amended, on 1 April 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/15-social-security-rates-of-benefits-and-allowances-order-2021.md) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
+- Schedule 1 Part 1 clause 1(a): amended, on 1 April 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/28-social-security-rates-of-benefits-and-allowances-order-2022.md) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 - Schedule 1 Part 1 clause 1(a): amended, on 9 November 2020, by [section 23(4)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242822) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Schedule 1 Part 1 clause 1(a): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 Part 1 clause 1(b): amended, on 1 April 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/15-social-security-rates-of-benefits-and-allowances-order-2021.md) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
+- Schedule 1 Part 1 clause 1(b): amended, on 1 April 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/28-social-security-rates-of-benefits-and-allowances-order-2022.md) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 - Schedule 1 Part 1 clause 1(b): amended, on 9 November 2020, by [section 23(5)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242822) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Schedule 1 Part 1 clause 1(b): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 Part 1 clause 1(c): amended, on 1 April 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/15-social-security-rates-of-benefits-and-allowances-order-2021.md) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
+- Schedule 1 Part 1 clause 1(c): amended, on 1 April 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/28-social-security-rates-of-benefits-and-allowances-order-2022.md) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 - Schedule 1 Part 1 clause 1(c): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Schedule 1 Part 1 clause 1(c): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Schedule 1 Part 1 clause 2: repealed, on 9 November 2020, by [section 23(6)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242822) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
-- Schedule 1 Part 1 clause 3: amended, on 1 April 2021, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/15-social-security-rates-of-benefits-and-allowances-order-2021.md) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
+- Schedule 1 Part 1 clause 3: amended, on 1 April 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/28-social-security-rates-of-benefits-and-allowances-order-2022.md) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 - Schedule 1 Part 1 clause 3: amended, on 1 April 2019, by [section 259](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12363) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 1 Part 1 clause 3: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Schedule 1 Part 1 clause 3: amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
@@ -2642,14 +2643,14 @@ The following rates are before deduction of tax:
 |  |  |  |
 | --- | --- | --- |
 | 1 | Rate payable under [clause 7](#LMS424472) of Schedule 1AA to a person who is married or in a civil union or in a de facto relationship and whose spouse or partner is not entitled to receive New Zealand superannuation or a veteran’s pension— |  |
-|  | - (a) if, before 1 October 1991, the person was receiving (or had applied for and was entitled to receive) New Zealand superannuation, or a veteran’s pension, at the alternative rate specified in clause 2 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 | $768.92 a week (subject to Income Test 3) or the rate specified in paragraph (b), whichever is the greater |
-|  | - (b) in any other case | $728.64 a week (subject to Income Test 3) |
+|  | - (a) if, before 1 October 1991, the person was receiving (or had applied for and was entitled to receive) New Zealand superannuation, or a veteran’s pension, at the alternative rate specified in clause 2 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 | $817.32 a week (subject to Income Test 3) or the rate specified in paragraph (b), whichever is the greater |
+|  | - (b) in any other case | $774.70 a week (subject to Income Test 3) |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 2 clause 1: inserted, on 9 November 2020, by [section 23(7)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242822) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
-- Schedule 1 Part 2 clause 1(a): amended, on 1 April 2021, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/15-social-security-rates-of-benefits-and-allowances-order-2021.md) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
-- Schedule 1 Part 2 clause 1(b): amended, on 1 April 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/15-social-security-rates-of-benefits-and-allowances-order-2021.md) of the Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15).
+- Schedule 1 Part 2 clause 1(a): amended, on 1 April 2022, by [clause 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/28-social-security-rates-of-benefits-and-allowances-order-2022.md) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
+- Schedule 1 Part 2 clause 1(b): amended, on 1 April 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/28-social-security-rates-of-benefits-and-allowances-order-2022.md) of the Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28).
 
 </details>
 
@@ -3763,11 +3764,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28): [clauses 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/28-social-security-rates-of-benefits-and-allowances-order-2022.md), [8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/28-social-security-rates-of-benefits-and-allowances-order-2022.md)
+
 New Zealand Superannuation and Retirement Income (Fair Residency) Amendment Act 2021 (2021 No 46): [Part 1](../2021/46-new-zealand-superannuation-and-retirement-income-fair-residency-amendment-act.md#LMS475364)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
-
-Social Security (Rates of Benefits and Allowances) Order 2021 (LI 2021/15): [clauses 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/15-social-security-rates-of-benefits-and-allowances-order-2021.md), [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/15-social-security-rates-of-benefits-and-allowances-order-2021.md)
 
 New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36): [Part 1](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242823)
 
