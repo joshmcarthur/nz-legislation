@@ -10,9 +10,9 @@ gazetted: "1993-06-17"
 
 # Health Entitlement Cards Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2021-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2021
+**Version as at:** 1 April 2022
 
 Catherine A Tizard, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 14th day of June 1993
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Health.
 
@@ -446,29 +446,29 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 
 (5) For the purposes of this regulation, the appropriate amount of family income is—
 
-- (a) for a single person living in shared accommodation, $27,909 per annum:
-- (b) for a single person living alone, $29,618 per annum:
-- (c) for a married or partnered person, $44,290 per annum.
+- (a) for a single person living in shared accommodation, $29,570 per annum:
+- (b) for a single person living alone, $31,380 per annum:
+- (c) for a married or partnered person, $46,925 per annum.
 
 (5A) For the purposes of subclause (1)(e), the appropriate amount of superannuation income is,—
 
-- (a) for a single person living in shared accommodation, $29,677 per annum:
-- (b) for a single person living alone, $31,568 per annum:
-- (c) for a married or partnered person, $47,378 per annum.
+- (a) for a single person living in shared accommodation, $31,443 per annum:
+- (b) for a single person living alone, $33,446 per annum:
+- (c) for a married or partnered person, $50,197 per annum.
 
 (6) For the purposes of this regulation, the appropriate amount of family credit income is—
 
-- (a) for a 2-person family, $54,098 per annum:
-- (b) for a 3-person family, $66,589 per annum:
-- (c) for a 4-person family, $76,822 per annum:
-- (d) for a 5-person family, $86,873 per annum:
-- (e) for a family with 6 or more persons, $97,937 for first 6 people, plus a further $9,926 per annum for each additional person.
+- (a) for a 2-person family, $57,317 per annum:
+- (b) for a 3-person family, $70,551 per annum:
+- (c) for a 4-person family, $81,393 per annum:
+- (d) for a 5-person family, $92,042 per annum:
+- (e) for a family with 6 or more persons, $103,764 for the first 6 people, plus a further $10,517 per annum for each additional person.
 
 (7) For the purposes of subclause (6), **family** means a group of persons who live together in the same household, being a group that comprises not less than 1 adult or more than 2 adults who care for 1 or more dependent children who are part of the group, and the dependent children who are part of the group.
 
 (8) In this regulation, **grandparented rate** means—
 
-- (a) a rate specified in clause 1 of Part 2 of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001; or
+- (a) a rate specified in clause 1 of [Part 2](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#LMS424862) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001; or
 - (b) the relationship (partner not receiving superannuation or pension) rate specified in regulations referred to in [section 169](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538031) of the Veterans’ Support Act 2014.
 
 <details><summary>Amendment history</summary>
@@ -504,23 +504,23 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Regulation 8(4)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 8(4)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Regulation 8(5): substituted, on 1 July 1996, by regulation 3(3) of the Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
-- Regulation 8(5)(a): amended, on 1 April 2021, by [regulation 4(1)](../2021/20-health-entitlement-cards-amendment-regulations-2021.md#LMS452747) of the Health Entitlement Cards Amendment Regulations 2021 (LI 2021/20).
+- Regulation 8(5)(a): amended, on 1 April 2022, by [regulation 4(1)](../2022/34-health-entitlement-cards-amendment-regulations-2022.md#LMS645051) of the Health Entitlement Cards Amendment Regulations 2022 (SL 2022/34).
 - Regulation 8(5)(a): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Regulation 8(5)(b): amended, on 1 April 2021, by [regulation 4(2)](../2021/20-health-entitlement-cards-amendment-regulations-2021.md#LMS452747) of the Health Entitlement Cards Amendment Regulations 2021 (LI 2021/20).
+- Regulation 8(5)(b): amended, on 1 April 2022, by [regulation 4(2)](../2022/34-health-entitlement-cards-amendment-regulations-2022.md#LMS645051) of the Health Entitlement Cards Amendment Regulations 2022 (SL 2022/34).
 - Regulation 8(5)(b): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Regulation 8(5)(c): amended, on 1 April 2021, by [regulation 4(3)](../2021/20-health-entitlement-cards-amendment-regulations-2021.md#LMS452747) of the Health Entitlement Cards Amendment Regulations 2021 (LI 2021/20).
+- Regulation 8(5)(c): amended, on 1 April 2022, by [regulation 4(3)](../2022/34-health-entitlement-cards-amendment-regulations-2022.md#LMS645051) of the Health Entitlement Cards Amendment Regulations 2022 (SL 2022/34).
 - Regulation 8(5)(c): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 8(5A): inserted, on 1 April 2016, by [regulation 4(2)](../2016/44-health-entitlement-cards-amendment-regulations-2016.md#DLM6746254) of the Health Entitlement Cards Amendment Regulations 2016 (LI 2016/44).
-- Regulation 8(5A)(a): amended, on 1 April 2021, by [regulation 4(4)](../2021/20-health-entitlement-cards-amendment-regulations-2021.md#LMS452747) of the Health Entitlement Cards Amendment Regulations 2021 (LI 2021/20).
-- Regulation 8(5A)(b): amended, on 1 April 2021, by [regulation 4(5)](../2021/20-health-entitlement-cards-amendment-regulations-2021.md#LMS452747) of the Health Entitlement Cards Amendment Regulations 2021 (LI 2021/20).
-- Regulation 8(5A)(c): amended, on 1 April 2021, by [regulation 4(6)](../2021/20-health-entitlement-cards-amendment-regulations-2021.md#LMS452747) of the Health Entitlement Cards Amendment Regulations 2021 (LI 2021/20).
+- Regulation 8(5A)(a): amended, on 1 April 2022, by [regulation 4(4)](../2022/34-health-entitlement-cards-amendment-regulations-2022.md#LMS645051) of the Health Entitlement Cards Amendment Regulations 2022 (SL 2022/34).
+- Regulation 8(5A)(b): amended, on 1 April 2022, by [regulation 4(5)](../2022/34-health-entitlement-cards-amendment-regulations-2022.md#LMS645051) of the Health Entitlement Cards Amendment Regulations 2022 (SL 2022/34).
+- Regulation 8(5A)(c): amended, on 1 April 2022, by [regulation 4(6)](../2022/34-health-entitlement-cards-amendment-regulations-2022.md#LMS645051) of the Health Entitlement Cards Amendment Regulations 2022 (SL 2022/34).
 - Regulation 8(6): substituted, on 1 July 1996, by regulation 3(3) of the Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
-- Regulation 8(6)(a): amended, on 1 April 2021, by [regulation 4(7)](../2021/20-health-entitlement-cards-amendment-regulations-2021.md#LMS452747) of the Health Entitlement Cards Amendment Regulations 2021 (LI 2021/20).
-- Regulation 8(6)(b): amended, on 1 April 2021, by [regulation 4(8)](../2021/20-health-entitlement-cards-amendment-regulations-2021.md#LMS452747) of the Health Entitlement Cards Amendment Regulations 2021 (LI 2021/20).
-- Regulation 8(6)(c): amended, on 1 April 2021, by [regulation 4(9)](../2021/20-health-entitlement-cards-amendment-regulations-2021.md#LMS452747) of the Health Entitlement Cards Amendment Regulations 2021 (LI 2021/20).
-- Regulation 8(6)(d): amended, on 1 April 2021, by [regulation 4(10)](../2021/20-health-entitlement-cards-amendment-regulations-2021.md#LMS452747) of the Health Entitlement Cards Amendment Regulations 2021 (LI 2021/20).
+- Regulation 8(6)(a): amended, on 1 April 2022, by [regulation 4(7)](../2022/34-health-entitlement-cards-amendment-regulations-2022.md#LMS645051) of the Health Entitlement Cards Amendment Regulations 2022 (SL 2022/34).
+- Regulation 8(6)(b): amended, on 1 April 2022, by [regulation 4(8)](../2022/34-health-entitlement-cards-amendment-regulations-2022.md#LMS645051) of the Health Entitlement Cards Amendment Regulations 2022 (SL 2022/34).
+- Regulation 8(6)(c): amended, on 1 April 2022, by [regulation 4(9)](../2022/34-health-entitlement-cards-amendment-regulations-2022.md#LMS645051) of the Health Entitlement Cards Amendment Regulations 2022 (SL 2022/34).
+- Regulation 8(6)(d): amended, on 1 April 2022, by [regulation 4(10)](../2022/34-health-entitlement-cards-amendment-regulations-2022.md#LMS645051) of the Health Entitlement Cards Amendment Regulations 2022 (SL 2022/34).
 - Regulation 8(6)(e): substituted, on 1 February 1999, by [regulation 6(3)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271841) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
-- Regulation 8(6)(e): amended, on 1 April 2021, by [regulation 4(11)](../2021/20-health-entitlement-cards-amendment-regulations-2021.md#LMS452747) of the Health Entitlement Cards Amendment Regulations 2021 (LI 2021/20).
+- Regulation 8(6)(e): amended, on 1 April 2022, by [regulation 4(11)](../2022/34-health-entitlement-cards-amendment-regulations-2022.md#LMS645051) of the Health Entitlement Cards Amendment Regulations 2022 (SL 2022/34).
 - Regulation 8(7): substituted, on 1 July 1996, by regulation 3(3) of the Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
 - Regulation 8(8): inserted, on 9 November 2020, by [section 50(2)](../../../act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS286973) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
@@ -989,27 +989,29 @@ A member of a family unit may use the pharmaceutical subsidy card issued to that
 
 Bob MacFarlane,<br>Acting for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 17 June 1993.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Health Entitlement Cards Regulations 1993 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Health Entitlement Cards Regulations 1993 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
-[Health Entitlement Cards Amendment Regulations 2021](../2021/20-health-entitlement-cards-amendment-regulations-2021.md#LMS452740) (LI 2021/20)
+[Health Entitlement Cards Amendment Regulations 2022](../2022/34-health-entitlement-cards-amendment-regulations-2022.md#LMS645045) (SL 2022/34)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
