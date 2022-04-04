@@ -10,9 +10,9 @@ gazetted: "2021-04-28"
 
 # COVID-19 Public Health Response (Vaccinations) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2022-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2022-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 March 2022
+**Version as at:** 4 April 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -397,16 +397,14 @@ An affected person must not carry out certain work unless they are—
 
 #### 8A Exclusion from certain duties
 
-(1) Despite [clause 7](#LMS487894), an affected person who is vaccinated may carry out certain work without receiving a booster dose if the affected person—
-
-- (a) is under 18 years of age; or
-- (b) carries out certain work for a group specified in Part 10 of the table in [Schedule 2](#LMS487909) and does not carry out certain work for any other group specified in the table in Schedule 2.
+(1) Despite [clause 7](#LMS487894), an affected person who is vaccinated may carry out certain work without receiving a booster dose if the affected person is under 18 years of age.
 
 (2) Despite [clause 8](#LMS487895), if subclause (1) applies to an affected person, a PCBU may allow the affected person to carry out certain work for the PCBU without a booster dose.
 
 <details><summary>Amendment history</summary>
 
 - Clause 8A: inserted, at 11.59 pm on 23 January 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
+- Clause 8A(1): replaced, at 11.59 pm on 4 April 2022, by [clause 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
 
 </details>
 
@@ -434,7 +432,7 @@ An affected person must not carry out certain work unless they are—
 - (b) in relation to a worker who is not a service worker and who works at an affected port or on board an affected ship, means the Director of Maritime New Zealand:
 - (c) in relation to a worker who is not a service worker and who works at an affected airport or on board an affected aircraft, means the Director of Civil Aviation:
 - (ca) in relation to a staff member of a corrections prison, means the chief executive of the Department of Corrections:
-- (cb) in relation to an affected person who belongs to a group specified in Part 10 of the table in [Schedule 2](#LMS487909), means the chief executive of the Ministry of Business, Innovation, and Employment:
+- (cb) *\[Revoked\]*
 - (d) in relation to any other worker, means the chief executive of the relevant PCBU.
 
 <details><summary>Amendment history</summary>
@@ -458,7 +456,7 @@ An affected person must not carry out certain work unless they are—
 - Clause 9(5)(a): amended, on 20 November 2021, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) of the COVID-19 Public Health Response Amendment Act 2021 (2021 No 48).
 - Clause 9(5)(ca): inserted, at 11.59 pm on 25 October 2021, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
 - Clause 9(5)(ca): amended, at 11.59 pm on 6 November 2021, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
-- Clause 9(5)(cb): inserted, on 3 December 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/385-covid-19-public-health-response-vaccinations-amendment-order-no-6-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 6) 2021 (SL 2021/385).
+- Clause 9(5)(cb): revoked, at 11.59 pm on 4 April 2022, by [clause 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
 
 </details>
 
@@ -497,12 +495,12 @@ An affected person must not carry out certain work unless they are—
 
 #### 9B Director-General may grant COVID-19 vaccination exemption
 
-(1) A suitably qualified medical practitioner or nurse practitioner (the **applicant**) may apply to the Director-General for a COVID-19 vaccination exemption on behalf of a person who—
+(1) A suitably qualified medical practitioner or nurse practitioner (the **applicant**) may apply to the Director-General for a COVID-19 vaccination exemption on behalf of a person if—
 
-- (a) belongs to a group specified in Part 6, 7, 8, or 9 of the table in [Schedule 2](#LMS487909) and—
-  - (i) is not vaccinated:
-  - (ii) has not received a booster dose; or
-- (b) belongs to a group specified in Part 10 of the table in [Schedule 2](#LMS487909) and is not vaccinated.
+- (a) the person belongs to a group specified in Part 6, 7, or 8 of the table in [Schedule 2](#LMS487909); and
+- (b) either or both of the following applies:
+  - (i) the person is not vaccinated:
+  - (ii) the person has not received a booster dose.
 
 (2) An application may be made only on the ground that the person on whose behalf the application is made (the **person**) meets the specified COVID-19 vaccination exemption criteria.
 
@@ -535,7 +533,7 @@ An affected person must not carry out certain work unless they are—
 <details><summary>Amendment history</summary>
 
 - Clause 9B: inserted, at 11.59 pm on 7 November 2021, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
-- Clause 9B(1): replaced, at 11.59 pm on 23 January 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
+- Clause 9B(1): replaced, at 11.59 pm on 4 April 2022, by [clause 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
 - Clause 9B(12): revoked, on 26 November 2021, by [section 18](../../../act/public/2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603438) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 
 </details>
@@ -618,20 +616,20 @@ An affected person must not carry out certain work unless they are—
 - (a) the relevant PCBU; and
 - (b) an enforcement officer on request.
 
-(4) Nothing in this clause applies to an affected person who belongs to a group specified in Part 10 of the table in [Schedule 2](#LMS487909).
+(4) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Clause 11: replaced, at 11.59 pm on 17 October 2021, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
-- Clause 11(4): inserted, on 3 December 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/385-covid-19-public-health-response-vaccinations-amendment-order-no-6-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 6) 2021 (SL 2021/385).
+- Clause 11(4): revoked, at 11.59 pm on 4 April 2022, by [clause 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
 
 </details>
 
 <a id="LMS580570"></a>
 
-#### 11A Duties of relevant PCBUs of affected persons belonging to groups specified in Part 7, item 8.2 of Part 8, or Part 9 or 10 of Schedule 2: vaccine records
+#### 11A Duties of relevant PCBUs of affected persons belonging to groups specified in Part 7 or item 8.2 of Part 8 of Schedule 2: vaccine records
 
-(1) This clause applies to a relevant PCBU who employs or engages an affected person who belongs to a group specified in Part 7, item 8.2 of Part 8, or Parts 9 or 10 of the table in [Schedule 2](#LMS487909).
+(1) This clause applies to a relevant PCBU who employs or engages an affected person who belongs to a group specified in Part 7 or item 8.2 of Part 8 of the table in [Schedule 2](#LMS487909).
 
 (2) The relevant PCBU must, for each affected person employed or engaged by the PCBU, keep and maintain a record of the following information:
 
@@ -662,11 +660,8 @@ An affected person must not carry out certain work unless they are—
 <details><summary>Amendment history</summary>
 
 - Clause 11A: inserted, at 11.59 pm on 25 October 2021, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
-- Clause 11A heading: amended, at 11.59 pm on 23 January 2022, by [clause 8(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
-- Clause 11A heading: amended, at 11.59 pm on 23 January 2022, by [clause 8(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
-- Clause 11A heading: amended, on 3 December 2021, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/385-covid-19-public-health-response-vaccinations-amendment-order-no-6-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 6) 2021 (SL 2021/385).
-- Clause 11A heading: amended, at 11.59 pm on 1 December 2021, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
-- Clause 11A(1): amended, on 3 December 2021, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/385-covid-19-public-health-response-vaccinations-amendment-order-no-6-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 6) 2021 (SL 2021/385).
+- Clause 11A heading: amended, at 11.59 pm on 4 April 2022, by [clause 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
+- Clause 11A(1): amended, at 11.59 pm on 4 April 2022, by [clause 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
 - Clause 11A(1): amended, at 11.59 pm on 1 December 2021, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
 - Clause 11A(2)(ga): inserted, at 11.59 pm on 23 January 2022, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
 - Clause 11A(2)(gb): inserted, at 11.59 pm on 23 January 2022, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
@@ -1311,16 +1306,6 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 |  | *Part 8: Groups in relation to corrections prisons* |
 | 8.1 | Staff members of a corrections prison (other than staff members of a corrections prison who are specified visitors or statutory visitors) who may be required to undergo a security screening process before being allowed entry into the corrections prison |
 | 8.2 | Persons employed or engaged by a contractor or subcontractor to provide services in respect of a corrections prison (other than persons who are specified visitors or statutory visitors) who may be required to undergo a security screening process before being allowed entry into the corrections prison |
-|  | *Part 9: Groups in relation to affected education services* |
-| 9.1 | Workers over the age of 12 years who carry out work at or for an affected education service (including as a volunteer or an unpaid worker) and who— |
-| - (a) may have contact with children or students in the course of carrying out that work; or<br>- (b) will be present at the affected education service at a time when children or students are also present |  |
-| 9.2 | Providers of a home-based education and care service |
-|  | *Part 10: Groups in relation to settings where CVC may be required for persons to enter place or receive service* |
-| 10.1 | Workers at a food and drink business or service |
-| 10.2 | Workers who carry out work at gyms |
-| 10.3 | Workers who carry out work at permitted event, regardless of whether the work is carried out before people arrive at, or leave, the permitted event |
-| 10.4 | Workers at close-proximity business or service |
-| 10.5 | Workers who carry out work for a tertiary education provider at tertiary education premises that are located in an area described in [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) of Schedule 7 of the COVID-19 Public Health Response (Protection Framework) Order 2021 |
 
 <details><summary>Amendment history</summary>
 
@@ -1328,10 +1313,8 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 - Schedule 2 Part 7: inserted, at 11.59 pm on 25 October 2021, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
 - Schedule 2 Part 7: amended, at 11.59 pm on 7 November 2021, by [clause 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
 - Schedule 2 Part 8: replaced, at 11.59 pm on 6 November 2021, by [clause 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
-- Schedule 2 Part 9: inserted, at 11.59 pm on 25 October 2021, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021 (LI 2021/325).
-- Schedule 2 Part 10: inserted, on 3 December 2021, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/385-covid-19-public-health-response-vaccinations-amendment-order-no-6-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 6) 2021 (SL 2021/385).
-- Schedule 2 Part 10 heading: amended, at 11.59 pm on 16 December 2021, by [clause 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021 (SL 2021/419).
-- Schedule 2 Part 10: amended, at 11.59 pm on 16 December 2021, by [clause 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/419-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order (No 2) 2021 (SL 2021/419).
+- Schedule 2 Part 9: revoked, at 11.59 pm on 4 April 2022, by [clause 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
+- Schedule 2 Part 10: revoked, at 11.59 pm on 4 April 2022, by [clause 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
 
 </details>
 
@@ -1405,6 +1388,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89): [Part 2](../../../act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544051)
 
 [COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/77-covid-19-public-health-response-vaccinations-amendment-order-no-3-2022.md) (SL 2022/77)
 
