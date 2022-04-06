@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2022-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 6 April 2022
 
 **Assent:** 28 April 1986
 
@@ -6063,7 +6063,9 @@ Trade Practices Act 1974 s 91(4) (Aust)
 (1) In this section and [sections 65AB to 65AD](#LMS349003), **epidemic period** means a period—
 
 - (a) commencing on the day on which this section comes into force; and
-- (b) ending at the close of the 6-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
+- (b) ending at the earlier of the following:
+  - (i) the close of the 6-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked:
+  - (ii) the date on which [section 24](../2022/11-commerce-amendment-act-2022.md#LMS412147) of the Commerce Amendment Act 2022 (which amends [section 58](#DLM89031)) comes into force.
 
 (2) A person who wishes to enter into a contract or arrangement, or arrive at an understanding, that the person considers would contain, or may contain, a cartel provision may, during the epidemic period, apply to the Commission for an authorisation to do so and the Commission may grant an authorisation for that person to enter into the contract or arrangement, or arrive at the understanding.
 
@@ -6077,6 +6079,7 @@ Trade Practices Act 1974 s 91(4) (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 65AA: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 65AA(1)(b): replaced, on 6 April 2022, by [section 31](../2022/11-commerce-amendment-act-2022.md#LMS534158) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -9466,6 +9469,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Commerce Amendment Act 2022 (2022 No 11): [section 31](../2022/11-commerce-amendment-act-2022.md#LMS534158)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulations 42](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS526016), [43](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS526018)
 
