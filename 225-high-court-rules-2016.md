@@ -9,9 +9,9 @@ made: "2016-10-18"
 
 # High Court Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2022-04-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 7 April 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -110,6 +110,8 @@ the **Crown** has the same meaning as in [section 2(1)](../../../act/public/1950
 
 **electronic** includes electrical, digital, magnetic, optical, electromagnetic, biometric, and photonic, and **electronically** has a corresponding meaning
 
+**emergency** has the meaning set out in [rule 3.3B](#LMS678099)
+
 **expert** means a person who has specialised knowledge or skill based on training, study, or experience
 
 **expert evidence** means the evidence of an expert based on the specialised knowledge or skill of that expert and includes evidence given in the form of an opinion
@@ -191,6 +193,7 @@ to **file**, in relation to any document, means to file the document pursuant to
 - Rule 1.3(1) **application without notice**: inserted, on 1 September 2017, by [rule 4](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374008) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 - Rule 1.3(1) **case management conference**: amended, on 4 February 2013, by [rule 4](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894884) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
 - Rule 1.3(1) **court** paragraph (b): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 1.3(1) **emergency**: inserted, on 7 April 2022, by [rule 4](../2022/59-high-court-amendment-rules-2022.md#LMS649878) of the High Court Amendment Rules 2022 (SL 2022/59).
 - Rule 1.3(1) to **file**: replaced, on 9 April 2020, by [rule 4](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332622) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
 - Rule 1.3(1) **Judge**: amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 1.3(1) **these rules**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
@@ -827,21 +830,60 @@ The court’s registries must be open from 9 am to 5 pm on every day that is not
 
 </details>
 
+<a id="LMS678094"></a>
+
+### Subpart 1A Emergencies
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1A heading: inserted, on 7 April 2022, by [rule 5](../2022/59-high-court-amendment-rules-2022.md#LMS649880) of the High Court Amendment Rules 2022 (SL 2022/59).
+
+</details>
+
+<a id="LMS678099"></a>
+
+#### 3.3B Emergencies
+
+(1) For the purposes of these rules, an **emergency** exists in relation to a place if,—
+
+- (a) in relation to that place,—
+  - (i) a state of emergency is declared, or a transition period is notified, under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
+  - (ii) an emergency is declared under other legislation; or
+  - (iii) an epidemic notice is in force under [section 5](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006; or
+- (b) the Chief High Court Judge, being satisfied of the following, gives notice that an emergency exists in relation to that place for the purposes of these rules:
+  - (i) that a situation exists that is the result of any happening, whether natural or otherwise, including, without limitation, any explosion, earthquake, eruption, tsunami, land movement, flood, storm, tornado, cyclone, serious fire, leakage or spillage of any dangerous gas or substance, technological failure, infestation, plague, epidemic, failure of or disruption to an emergency service or a lifeline utility, or actual or imminent attack or warlike act; and
+  - (ii) that the situation affects, or may affect, the operation of the court or any registry of the court.
+
+(2) A notice is given for the purposes of subclause (1)(b) when it is published in the manner the Chief High Court Judge directs.
+
+(3) The Chief High Court Judge must—
+
+- (a) keep a notice given for the purposes of subclause (1)(b) under review; and
+- (b) revoke the notice when satisfied that the emergency has ended.
+
+(4) Subclause (3)(b) does not limit the Chief High Court Judge’s powers to revoke a notice sooner.
+
+(5) For the purposes of subclause (1), **place** includes the whole of New Zealand.
+
+(6) If an emergency exists, *see* [rules 3.4](#DLM6951249), [3.4A](#LMS336481), [5.1A(6)](#LMS336489), [5.1B(2)(d)](#LMS336491), [6.1A](#LMS336507), and [9.73(4) to (6)](#DLM6951953).
+
+(7) *See also* [sections 24](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404606) and [24A](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#LMS595086) of the Epidemic Preparedness Act 2006 if an epidemic notice is in force.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.3B: inserted, on 7 April 2022, by [rule 6](../2022/59-high-court-amendment-rules-2022.md#LMS649884) of the High Court Amendment Rules 2022 (SL 2022/59).
+
+</details>
+
 <a id="DLM6951249"></a>
 
-#### 3.4 Emergencies
+#### 3.4 Closure of court or registries in emergencies
 
 (1) Despite [rule 3.1](#DLM6951244), the Chief High Court Judge may order that the court or one or more of its registries be closed for a period not exceeding one week specified in the order if an emergency exists in the place where the court or one or more of its registries is located.
 
 (2) For the avoidance of doubt, the Chief High Court Judge may make orders under subclause (1) in respect of consecutive periods of time.
 
-(3) In these rules, **emergency** includes the existence of a state of danger to the health and wellbeing of persons in a place (including the whole of New Zealand) as a result of the existence of a natural disaster, pandemic, armed conflict, or the like in that place:
-
-provided that, for the purposes of these rules, an emergency exists in a place in respect of which,—
-
-- (a) an epidemic notice has been given pursuant to [section 5(1)](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006; or
-- (b) a state of national emergency has been declared pursuant to [section 66(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002; or
-- (c) a state of local emergency has been declared pursuant to [section 68(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002.
+(3) *\[Revoked\]*
 
 (4) A Registrar must ensure that an order made under subclause (1) is immediately advertised in the manner the Judge directs.
 
@@ -850,6 +892,8 @@ provided that, for the purposes of these rules, an emergency exists in a place i
 <details><summary>Amendment history</summary>
 
 - Rule 3.4: replaced, on 9 April 2020, by [rule 5](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332627) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
+- Rule 3.4 heading: replaced, on 7 April 2022, by [rule 7(1)](../2022/59-high-court-amendment-rules-2022.md#LMS649885) of the High Court Amendment Rules 2022 (SL 2022/59).
+- Rule 3.4(3): revoked, on 7 April 2022, by [rule 7(2)](../2022/59-high-court-amendment-rules-2022.md#LMS649885) of the High Court Amendment Rules 2022 (SL 2022/59).
 
 </details>
 
@@ -2125,7 +2169,7 @@ In this rule and [rules 4.58 to 4.64](#DLM6951385), unless the context otherwise
 
 (4) In respect of a copy of a document to which this subclause applies, despite any provision in these rules, or in any enactment, regulation or rule of law to the contrary, that copy of a document, and any matter contained within it, is deemed to have been sufficiently authorised, certified, authenticated, signed, or otherwise endorsed for the purposes of these rules as if the original document had been filed.
 
-(5) For the avoidance of doubt, parties to proceedings and interlocutory applications are not required to have regard to High Court Practice Note 2019/1 (The Use of Electronic Common Bundles and Electronic Casebooks in the High Court) so far as that practice note requires the delivery of any common bundle or casebook to a registry by hand or by post, provided that parties must have regard to that practice note so far as it regulates the preparation and format of, and technical requirements for, the electronic common bundle or casebook.
+(5) *\[Revoked\]*
 
 (6) A Judge (including an Associate Judge) may, if satisfied that an emergency in the place at which the registry of the court in question is situated means that the filing of documents other than electronically would cause, or risk causing, disruption to the orderly and safe dispatch of the court’s business, require that—
 
@@ -2141,6 +2185,7 @@ In this rule and [rules 4.58 to 4.64](#DLM6951385), unless the context otherwise
 <details><summary>Amendment history</summary>
 
 - Rule 5.1A: inserted, on 9 April 2020, by [rule 6](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332634) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
+- Rule 5.1A(5): revoked, on 7 April 2022, by [rule 8](../2022/59-high-court-amendment-rules-2022.md#LMS649886) of the High Court Amendment Rules 2022 (SL 2022/59).
 
 </details>
 
@@ -5045,6 +5090,24 @@ The hearing of an application may, from time to time, be adjourned on any terms 
 
 1908 No 89 Schedule 2 r 255
 
+<a id="LMS678105"></a>
+
+#### 7.42A Judge’s powers to make orders and give directions on interlocutory applications
+
+(1) This rule applies if a Judge considering an interlocutory application is satisfied that the application is plainly an abuse of the process of the court.
+
+(2) The Judge may, on the Judge’s own initiative, make an order or give directions to ensure that the interlocutory application is disposed of or, as the case may be, proceeds in a way that complies with these rules, including (without limitation) an order under [rule 15.1](#DLM6952139) that the application be struck out, stayed, or stayed on conditions.
+
+(3) [Rule 7.43(3)](#DLM6951654) does not apply.
+
+(4) A copy of a Judge’s decision to strike out an interlocutory application must, if practicable, also be served on the person named as a party or, if more than 1 person is named, those persons named as parties to the proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.42A: inserted, on 7 April 2022, by [rule 9](../2022/59-high-court-amendment-rules-2022.md#LMS649888) of the High Court Amendment Rules 2022 (SL 2022/59).
+
+</details>
+
 <a id="DLM6951654"></a>
 
 #### 7.43 Making of interlocutory orders
@@ -5912,18 +5975,20 @@ In this subpart,—
 
 <a id="DLM6951731"></a>
 
-#### 8.5 Discovery orders to be made at case management conferences
+#### 8.5 Discovery orders
 
 (1) A Judge must make a discovery order for a proceeding unless he or she considers that the proceeding can be justly disposed of without any discovery.
 
-(2) An order under subclause (1) must be made at the first case management conference that is held for the proceeding, unless there is good reason for making the order later.
+(2) An order under subclause (1) must be made at the first case management review that is held for the proceeding under [rule 7.3](#DLM6951589), unless there is good reason for making the order later.
 
 (3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Rule 8.5: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.5 heading: amended, on 7 April 2022, by [rule 10(1)](../2022/59-high-court-amendment-rules-2022.md#LMS649889) of the High Court Amendment Rules 2022 (SL 2022/59)
 - Rule 8.5(1): amended, on 4 February 2013, by [rule 13(1)](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895517) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 8.5(2): amended, on 7 April 2022, by [rule 10(2)](../2022/59-high-court-amendment-rules-2022.md#LMS649889) of the High Court Amendment Rules 2022 (SL 2022/59)
 - Rule 8.5(3): revoked, on 4 February 2013, by [rule 13(2)](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895517) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
 
 </details>
@@ -6006,9 +6071,11 @@ Tailored discovery requires a party against whom it is ordered to disclose the d
 
 <a id="DLM6951746"></a>
 
-#### 8.11 Preparation for first case management conference
+#### 8.11 Preparation for first case management review
 
-(1) The parties must, not less than 10 working days before the first case management conference, discuss and endeavour to agree on an appropriate discovery order, and the manner in which inspection will subsequently take place, having addressed the matters in the discovery checklist in accordance with [Part 1](#DLM6953347) of Schedule 9.
+(1) Subclause (1A) applies before the parties file the joint memorandum or separate memoranda under [rule 7.3](#DLM6951589).
+
+(1A) The parties must discuss and endeavour to agree on an appropriate discovery order, and the manner in which inspection will subsequently take place, having addressed the matters in the discovery checklist in accordance with [Part 1](#DLM6953347) of Schedule 9.
 
 (2) The joint memorandum, or separate memoranda, filed under [rule 7.3](#DLM6951589) must, in addition to the matters required to be addressed under rule 7.3(2), set out the terms of the discovery order that the Judge is requested to make and the reasons for a discovery order in those terms.
 
@@ -6017,6 +6084,9 @@ Tailored discovery requires a party against whom it is ordered to disclose the d
 <details><summary>Amendment history</summary>
 
 - Rule 8.11: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.11 heading: amended, on 7 April 2022, by [rule 11(1)](../2022/59-high-court-amendment-rules-2022.md#LMS649890) of the High Court Amendment Rules 2022 (SL 2022/59).
+- Rule 8.11(1): replaced, on 7 April 2022, by [rule 11(2)](../2022/59-high-court-amendment-rules-2022.md#LMS649890) of the High Court Amendment Rules 2022 (SL 2022/59).
+- Rule 8.11(1A): inserted, on 7 April 2022, by [rule 11(2)](../2022/59-high-court-amendment-rules-2022.md#LMS649890) of the High Court Amendment Rules 2022 (SL 2022/59).
 - Rule 8.11(2): amended, on 1 September 2017, by [rule 16](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374029) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 - Rule 8.11(2): amended, on 4 February 2013, by [rule 15(1)](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895519) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
 
@@ -6026,7 +6096,7 @@ Tailored discovery requires a party against whom it is ordered to disclose the d
 
 #### 8.12 Orders that may be made
 
-(1) At the case management conference the Judge may, under [rule 8.5](#DLM6951731), make—
+(1) The Judge may, under [rule 8.5](#DLM6951731), make—
 
 - (a) an order dispensing with discovery; or
 - (b) an order for standard discovery; or
@@ -6049,6 +6119,7 @@ Tailored discovery requires a party against whom it is ordered to disclose the d
 <details><summary>Amendment history</summary>
 
 - Rule 8.12: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.12(1): amended, on 7 April 2022, by [rule 12](../2022/59-high-court-amendment-rules-2022.md#LMS649891) of the High Court Amendment Rules 2022 (SL 2022/59).
 
 </details>
 
@@ -13037,18 +13108,41 @@ Despite [rule 20.6(1)(c)](#DLM6952451), the court may dispense with service on a
 - (c) specify the grounds of the appeal in sufficient detail to fully inform the court, the other parties to the appeal, and the decision-maker of the issues in the appeal; and
 - (d) specify the relief sought.
 
-(2) The notice of appeal must not name the decision-maker as a respondent.
+(2) *\[Revoked\]*
 
-(3) Subclause (2) does not—
-
-- (a) apply to appeals to the court under the [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md#DLM87622):
-- (b) limit or affect [rule 20.17](#DLM6952469) (which entitles a decision-maker, other than a District Court, to be represented and heard on an appeal).
+(3) *\[Revoked\]*
 
 (4) An appellant may amend a notice of appeal at any time with the leave of a Judge.
 
 (5) If the notice of appeal does not attach a copy of the decision against which the appeal is brought, the appellant must file a copy of that decision immediately it becomes available.
 
 1908 No 89 Schedule 2 r 709
+
+<details><summary>Amendment history</summary>
+
+- Rule 20.9(2): revoked, on 7 April 2022, by [rule 13](../2022/59-high-court-amendment-rules-2022.md#LMS649892) of the High Court Amendment Rules 2022 (SL 2022/59).
+- Rule 20.9(3): revoked, on 7 April 2022, by [rule 13](../2022/59-high-court-amendment-rules-2022.md#LMS649892) of the High Court Amendment Rules 2022 (SL 2022/59).
+
+</details>
+
+<a id="LMS678119"></a>
+
+#### 20.9A When to name decision-maker as respondent to appeal
+
+(1) The appellant must name the decision-maker as a respondent to the appeal unless the decision-maker exercised a purely adjudicative function (for example, the decision-maker is the District Court or the Environment Court).
+
+(2) If the decision-maker exercised a purely adjudicative function, the appellant—
+
+- (a) must name the decision-maker as a respondent if directed to do so by the court or if the decision-maker is required by law to be a respondent; and
+- (b) otherwise, must not name the decision-maker as a respondent.
+
+(3) The court may direct the extent to which a decision-maker is to participate in the appeal.
+
+<details><summary>Amendment history</summary>
+
+- Rule 20.9A: inserted, on 7 April 2022, by [rule 14](../2022/59-high-court-amendment-rules-2022.md#LMS649894) of the High Court Amendment Rules 2022 (SL 2022/59).
+
+</details>
 
 <a id="DLM6952456"></a>
 
@@ -13219,12 +13313,13 @@ where—
 
 #### 20.17 Decision-maker entitled to be heard on appeal
 
-The decision-maker is entitled to be represented and heard at the hearing of an appeal on all matters arising in it, unless—
+<details><summary>Amendment history</summary>
 
-- (a) the decision-maker is a District Court; or
-- (b) the court otherwise directs.
+- Rule 20.17: revoked, on 7 April 2022, by [rule 15](../2022/59-high-court-amendment-rules-2022.md#LMS649895) of the High Court Amendment Rules 2022 (SL 2022/59).
 
-1908 No 89 Schedule 2 r 717
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6952470"></a>
 
@@ -27082,6 +27177,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[High Court Amendment Rules 2022](../2022/59-high-court-amendment-rules-2022.md#LMS649870) (SL 2022/59)
 
 [High Court (Personal Property Securities) Amendment Rules 2021](../2021/82-high-court-personal-property-securities-amendment-rules-2021.md#LMS476633) (LI 2021/82)
 
