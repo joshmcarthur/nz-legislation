@@ -10,9 +10,9 @@ gazetted: "2005-03-24"
 
 # Court of Appeal (Civil) Rules 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/69/en/2021-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/69/en/2022-04-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2021
+**Version as at:** 7 April 2022
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 21st day of March 2005
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These rules are administered by the Ministry of Justice.
 
@@ -89,7 +89,16 @@ These rules come into force on 1 May 2005.
 
 **respondent** includes a person who would, on the giving of leave to appeal, be the respondent in the appeal
 
-**specified number of court copies** and **specified number of party copies** have the meanings set out in [rule 28A](#LMS164563)
+**specified number of court copies** means,—
+
+- (a) if the case on appeal will be provided electronically under [rule 39A(1)](#LMS676530), 1 paper copy and 1 electronic copy:
+- (b) if the appeal will be heard by a Court of 3 Judges and the case on appeal will not be provided electronically under [rule 39A(1)](#LMS676530), 4 paper copies:
+- (c) if the appeal will be heard by a Court of 5 Judges and the case on appeal will not be provided electronically under [rule 39A(1)](#LMS676530), 6 paper copies
+
+**specified number of party copies** means,—
+
+- (a) if the case on appeal will be provided electronically under [rule 39A(1)](#LMS676530), 1 paper copy and 1 electronic copy:
+- (b) if the case on appeal will not be provided electronically under [rule 39A(1)](#LMS676530), 1 paper copy
 
 **working day** has the same meaning as in [section 4(1)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759270) of the Senior Courts Act 2016
 
@@ -103,7 +112,8 @@ These rules come into force on 1 May 2005.
 - Rule 3(1) **interlocutory application**: inserted, on 1 March 2019, by [rule 4(1)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139079) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 - Rule 3(1) **legal aid**: amended, on 1 March 2019, by [rule 4(2)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139079) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 - Rule 3(1) **month**: inserted, on 1 March 2019, by [rule 4(1)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139079) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
-- Rule 3(1) **specified number of court copies** and **specified number of party copies**: inserted, on 1 March 2019, by [rule 4(1)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139079) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Rule 3(1) **specified number of court copies**: replaced, on 7 April 2022, by [rule 4](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649814) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+- Rule 3(1) **specified number of party copies**: replaced, on 7 April 2022, by [rule 4](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649814) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 - Rule 3(1) **working day**: replaced, on 1 March 2019, by [rule 4(3)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139079) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 - Rule 3(2): replaced, on 1 March 2019, by [rule 4(4)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139079) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 
@@ -137,13 +147,79 @@ SR 1997/180 r 3
 
 </details>
 
+<a id="LMS676481"></a>
+
+#### 4A Registry hours and Court holidays
+
+(1) The Registry must be open from 9 am to 5 pm on every day that is not a Court holiday.
+
+(2) The following are **Court holidays** for the Court and the Registry:
+
+- (a) the period beginning on Good Friday and ending on the close of the Tuesday after Easter Monday:
+- (b) the period beginning on 24 December and ending on the close of 3 January:
+- (c) Saturdays and Sundays:
+- (d) the Sovereign’s birthday:
+- (e) Anzac Day:
+- (f) Labour Day:
+- (g) Waitangi Day:
+- (h) if Anzac Day or Waitangi Day falls on a Saturday or a Sunday, the following Monday:
+- (i) the day observed as Wellington Anniversary Day:
+- (j) any day that in Wellington is a public holiday or a day observed by the Government as a holiday:
+- (k) any day on which the Court or the Registry, or both, are closed under an order made under [rule 4B](#LMS676487).
+
+(3) The [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md#DLM236386) overrides subclause (2).
+
+(4) The Court may sit on a Court holiday if a Judge considers it desirable to do so.
+
+(5) Despite subclause (4), the Court may sit on a Sunday, Christmas Day, New Year’s Day, or Good Friday only if a Judge considers that the business to be carried out by the Court is extremely urgent.
+
+(6) If the Court sits on a Court holiday, it may—
+
+- (a) authorise the receipt or issue of any document that complies with these rules; and
+- (b) authorise the service of any document received or issued under paragraph (a).
+
+(7) The Court has a long vacation, which begins on 20 December and ends on the close of 31 January.
+
+(8) The Court has an Easter vacation, which begins on the Thursday before Good Friday and ends on the close of the Saturday following Easter Sunday.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4A: inserted, on 7 April 2022, by [rule 5](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649819) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+
+</details>
+
+<a id="LMS676487"></a>
+
+#### 4B Emergencies
+
+(1) The President of the Court of Appeal may order the closure of the Court or the Registry if an emergency exists in the place where the Court or the Registry is located.
+
+(2) The order must specify the dates of the closure, which must not exceed 1 week.
+
+(3) The President of the Court of Appeal may make orders under subclause (1) for consecutive periods.
+
+(4) In this rule, an **emergency** exists in a place if, in respect of that place,—
+
+- (a) an emergency is declared, or an epidemic notice is given, under legislation; or
+- (b) a situation exists that—
+  - (i) is the result of any happening, whether natural or otherwise, including, without limitation, any explosion, earthquake, eruption, tsunami, land movement, flood, storm, tornado, cyclone, serious fire, leakage or spillage of any dangerous gas or substance, technological failure, infestation, plague, epidemic, failure of or disruption to an emergency service or a lifeline utility, or actual or imminent attack or warlike act; and
+  - (ii) affects, or may affect, the operation of the Court or the Registry.
+
+(5) The Registrar must ensure that an order made under subclause (1) is immediately advertised in the manner the President of the Court of Appeal directs.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4B: inserted, on 7 April 2022, by [rule 5](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649819) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+
+</details>
+
 <a id="DLM319777"></a>
 
 #### 5 Directions
 
 (1) The Court may give any directions that seem necessary for the just and expeditious resolution of any matter that arises in a proceeding, whether on application by a party or on the Court’s own initiative.
 
-(2) The Court may extend or shorten the time appointed by these rules, or fixed by any order, for doing any act or taking any proceeding or any step in a proceeding on any terms that the Court thinks just.
+(2) The Court may extend or shorten the time appointed by these rules, or fixed by any order, for doing any act or taking any step in a proceeding on any terms that the Court thinks just.
 
 (3) The Court may exercise a power conferred by subclause (2)—
 
@@ -162,6 +238,7 @@ SR 1997/180 r 25; SR 2004/199 [r 5](../2004/199-supreme-court-rules-2004.md#DLM2
 <details><summary>Amendment history</summary>
 
 - Rule 5(1): amended, on 1 March 2019, by [rule 7(1)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139083) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Rule 5(2): amended, on 7 April 2022, by [rule 6](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649820) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 - Rule 5(3A): inserted, on 1 March 2019, by [rule 7(2)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139083) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 
 </details>
@@ -175,7 +252,7 @@ SR 1997/180 r 25; SR 2004/199 [r 5](../2004/199-supreme-court-rules-2004.md#DLM2
 - (a) exercise any power given to the Registrar by these rules, an Act, or regulations:
 - (b) decline to accept a document for filing—
   - (i) that contains plainly abusive material unless that material is removed:
-  - (ii) that plainly should have been filed in another court instead:
+  - (ii) if the Court lacks jurisdiction in the matter to which the document relates:
 - (c) extend the time for complying with any rule, direction, or order of the Court—
   - (i) by consent; or
   - (ii) by up to 5 working days, despite the absence of consent.
@@ -193,6 +270,7 @@ SR 1997/180 r 25; SR 2004/199 [r 5](../2004/199-supreme-court-rules-2004.md#DLM2
 <details><summary>Amendment history</summary>
 
 - Rule 5A: inserted, on 1 March 2019, by [rule 8](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139085) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Rule 5A(1)(b)(ii): replaced, on 7 April 2022, by [rule 7](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649821) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -251,13 +329,14 @@ Every judgment, minute, or direction must identify on the face of it the Judge o
 (2) The Court or the Registrar may correct the judgment or order or the reasons for the judgment or order on—
 
 - (a) the Court’s or Registrar’s own initiative; or
-- (b) an interlocutory application made for that purpose.
+- (b) an informal application made for that purpose.
 
 (3) The Registrar may correct the judgment or order or the reasons for the judgment or order in accordance with subclause (2) only if the judgment or order in question was made by the Registrar.
 
 <details><summary>Amendment history</summary>
 
 - Rule 8(1)(a): replaced, on 1 March 2019, by [rule 11](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139090) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Rule 8(2)(b): amended, on 7 April 2022, by [rule 8](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649822) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -337,6 +416,11 @@ SR 1997/180 r 15; SR 2004/199 [r 8](../2004/199-supreme-court-rules-2004.md#DLM2
 
 (7) The Court may require an original copy of a document filed electronically to be produced.
 
+(7A) Despite subclause (1),—
+
+- (a) written submissions (and any accompanying authorities) on a contested application for leave to appeal must be filed in accordance with [rule 23](#DLM320305); and
+- (b) written submissions (and any accompanying authorities) on a contested interlocutory application made in accordance with [Part 2A](#LMS164550) must (by virtue of [rule 27C](#LMS164549)) be filed in accordance with [rule 23](#DLM320305).
+
 (8) Despite subclauses (1) and (2),—
 
 - (a) a case on appeal must be filed and served in accordance with [rule 40](#DLM320329); and
@@ -353,6 +437,7 @@ SR 1997/180 r 15; SR 2004/199 [r 8](../2004/199-supreme-court-rules-2004.md#DLM2
 <details><summary>Amendment history</summary>
 
 - Rule 10: replaced, on 20 May 2021, by [rule 4](../2021/84-court-of-appeal-civil-amendment-rules-2021.md#LMS476688) of the Court of Appeal (Civil) Amendment Rules 2021 (LI 2021/84).
+- Rule 10(7A): inserted, on 7 April 2022, by [rule 9](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649823) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -594,7 +679,7 @@ SR 2004/199 [r 15](../2004/199-supreme-court-rules-2004.md#DLM270849)
 
 <a id="DLM319799"></a>
 
-#### 18 Documents required to accompany application for leave
+#### 18 Documents and fee that must accompany application for leave
 
 (1) An application for leave to appeal must be accompanied by—
 
@@ -604,11 +689,20 @@ SR 2004/199 [r 15](../2004/199-supreme-court-rules-2004.md#DLM270849)
 - (d) a copy of any separate reasons for every decision referred to in paragraph (c); and
 - (e) any affidavit relevant to the application.
 
+(1A) *See also* the [Court of Appeal Fees Regulations 2001](../2001/309-court-of-appeal-fees-regulations-2001.md#DLM87087) (for provisions about the filing fee payable or applying for a waiver of the fee).
+
 (2) The documents referred to in subclause (1)(a) to (d) need not be served.
 
 (3) The applicant must serve an affidavit filed under subclause (1)(e).
 
 SR 2004/199 [r 16](../2004/199-supreme-court-rules-2004.md#DLM270850)
+
+<details><summary>Amendment history</summary>
+
+- Rule 18 heading: amended, on 7 April 2022, by [rule 10(1)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649824) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+- Rule 18(1A): inserted, on 7 April 2022, by [rule 10(2)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649824) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+
+</details>
 
 <a id="DLM320300"></a>
 
@@ -626,9 +720,9 @@ SR 2004/199 [r 21](../2004/199-supreme-court-rules-2004.md#DLM270855)
 
 #### 19A Respondent must respond to application for leave
 
-(1) The respondent must, within 10 working days after the date on which the respondent is served with a copy of the application for leave to appeal, file and serve a memorandum stating whether the respondent consents to or opposes the application.
+(1) The respondent must, within 10 working days after the date on which the respondent is served with a copy of the application for leave to appeal, file and serve a memorandum stating whether the respondent consents to or contests the application.
 
-(2) If the respondent opposes the application, the memorandum that is filed and served must—
+(2) If the respondent contests the application, the memorandum that is filed and served must—
 
 - (a) state the grounds of opposition; and
 - (b) be accompanied by any affidavit relevant to the issues.
@@ -641,6 +735,8 @@ SR 2004/199 [r 21](../2004/199-supreme-court-rules-2004.md#DLM270855)
 <details><summary>Amendment history</summary>
 
 - Rule 19A: inserted, on 1 March 2019, by [rule 22](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139108) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Rule 19A(1): amended, on 7 April 2022, by [rule 11(1)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649825) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+- Rule 19A(2): amended, on 7 April 2022, by [rule 11(2)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649825) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -648,9 +744,9 @@ SR 2004/199 [r 21](../2004/199-supreme-court-rules-2004.md#DLM270855)
 
 #### 19B Disposal of application for leave
 
-(1) If the respondent consents to the application for leave to appeal, a Judge may give leave to appeal and give any consequential directions.
+(1) If the respondent consents to the application for leave to appeal or does not comply with [rule 19A](#LMS164398), a Judge may give leave to appeal and give any consequential directions.
 
-(2) If the respondent opposes the application or the respondent does not comply with [rule 19A](#LMS164398),—
+(2) If the respondent contests the application,—
 
 - (a) [rules 23 to 27](#DLM320305) apply; and
 - (b) the application must be determined on the papers, unless a Judge otherwise directs.
@@ -658,6 +754,8 @@ SR 2004/199 [r 21](../2004/199-supreme-court-rules-2004.md#DLM270855)
 <details><summary>Amendment history</summary>
 
 - Rule 19B: inserted, on 1 March 2019, by [rule 22](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139108) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Rule 19B(1): amended, on 7 April 2022, by [rule 12(1)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649826) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+- Rule 19B(2): amended, on 7 April 2022, by [rule 12(2)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649826) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -711,7 +809,9 @@ SR 2004/199 [r 21](../2004/199-supreme-court-rules-2004.md#DLM270855)
 
 (1) Where an application under this Part is contested, the applicant must, within 20 working days after filing the application for leave to appeal,—
 
-- (a) file in the Registry 3 copies of the applicant’s written submissions in support of the application accompanied by any authorities that the applicant considers are essential to the submissions; and
+- (a) file in the Registry 3 paper copies, or 1 paper copy and 1 electronic copy, of—
+  - (i) the applicant’s written submissions in support of the application; and
+  - (ii) any authorities that the applicant considers are essential to the submissions; and
 - (b) serve a copy of those written submissions and authorities on the other party.
 
 (2) The applicant’s written submissions under subclause (1) must set out, clearly and succinctly,—
@@ -723,7 +823,9 @@ SR 2004/199 [r 21](../2004/199-supreme-court-rules-2004.md#DLM270855)
 
 (3) A party who wishes to make written submissions in response to the applicant’s written submissions must, within 15 working days after the date of being served under subclause (1)(b),—
 
-- (a) file 3 copies of the party’s written submissions accompanied by any additional authorities that the party considers are essential to the submissions; and
+- (a) file 3 paper copies, or 1 paper copy and 1 electronic copy, of—
+  - (i) the party’s written submissions; and
+  - (ii) any additional authorities that the party considers are essential to the submissions; and
 - (b) serve a copy of those written submissions and authorities on the applicant.
 
 (4) In each case, the submissions must be contained in a document of not more than 10 pages, using 1.5 line spacing.
@@ -735,6 +837,8 @@ SR 2004/199 [r 21](../2004/199-supreme-court-rules-2004.md#DLM270855)
 <details><summary>Amendment history</summary>
 
 - Rule 23: replaced, on 1 March 2019, by [rule 24](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139111) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Rule 23(1)(a): replaced, on 7 April 2022, by [rule 13(1)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649827) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+- Rule 23(3)(a): replaced, on 7 April 2022, by [rule 13(2)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649827) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -850,6 +954,31 @@ SR 2004/199 [r 24](../2004/199-supreme-court-rules-2004.md#DLM270858)
 
 </details>
 
+<a id="LMS676509"></a>
+
+#### 26C Court’s power to strike out or stay application for leave
+
+(1) The Court may, on an interlocutory application or on its own initiative, make an order striking out or staying an application for leave to appeal in whole or in part if—
+
+- (a) the applicant is in continuing default in complying with any of these rules or with any procedural direction or order made by a Judge; or
+- (b) the applicant has failed to prosecute the application with due diligence and dispatch; or
+- (c) the application is frivolous, vexatious, or otherwise an abuse of the process of the Court.
+
+(2) The Court must—
+
+- (a) give the applicant 10 working days’ prior notice of its intention to consider making an order under this rule; and
+- (b) give ancillary directions as to the filing and service of any written submissions.
+
+(3) The Court may make an order under this rule on the papers or after an oral hearing, as the Court thinks fit.
+
+(4) The Court may order a stay under this rule on any terms that the Court thinks appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Rule 26C: inserted, on 7 April 2022, by [rule 14](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649829) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+
+</details>
+
 ### Determination of applications for leave
 
 <details><summary>Amendment history</summary>
@@ -910,16 +1039,21 @@ All interlocutory applications to the Court (other than an application for leave
 
 #### 27B Mode of bringing interlocutory application
 
-(1) An interlocutory application must be in [form 3](#DLM320359) of Schedule 1.
+(1) An interlocutory application must be in [form 3](#DLM320359) of Schedule 1 or in a form to similar effect.
 
 (2) The application is brought by—
 
 - (a) filing the application in the Registry, with any supporting affidavits; and
-- (b) promptly serving copies of the documents filed on each opposite party.
+- (b) promptly serving copies of the documents filed on each other party.
+
+(3) *See also* the [Court of Appeal Fees Regulations 2001](../2001/309-court-of-appeal-fees-regulations-2001.md#DLM87087) (for provisions about the filing fee payable or applying for a waiver of the fee).
 
 <details><summary>Amendment history</summary>
 
 - Rule 27B: inserted, on 1 March 2019, by [rule 33](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139124) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Rule 27B(1): amended, on 7 April 2022, by [rule 15(1)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649830) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+- Rule 27B(2)(b): amended, on 7 April 2022, by [rule 15(2)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649830) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+- Rule 27B(3): inserted, on 7 April 2022, by [rule 15(3)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649830) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -954,24 +1088,13 @@ This Part applies to—
 
 #### 28A Interpretation in this Part
 
-In this Part,—
-
-**specified number of court copies** means,—
-
-- (a) if the record is electronic, 1 paper copy and 1 electronic copy:
-- (b) if the appeal is to be heard by a Court of 3 Judges and the record is not electronic, 4 paper copies:
-- (c) if the appeal is to be heard by a Court of 5 Judges and the record is not electronic, 6 paper copies
-
-**specified number of party copies** means,—
-
-- (a) if the record is electronic, 1 paper copy and 1 electronic copy:
-- (b) if the record is not electronic, 1 paper copy.
-
 <details><summary>Amendment history</summary>
 
-- Rule 28A: inserted, on 1 March 2019, by [rule 34](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139130) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Rule 28A: revoked, on 7 April 2022, by [rule 16](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649831) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
+
+*\[Revoked\]*
 
 ### Commencement of appeals
 
@@ -1089,6 +1212,27 @@ SR 1997/180 r 7
 
 </details>
 
+<a id="LMS676522"></a>
+
+#### 31A Documents and fee that must accompany notice of appeal
+
+(1) When the notice of appeal is filed, it must be accompanied by—
+
+- (a) a copy of the decision to which the appeal relates; and
+- (b) a copy of any separate reasons for the decision (if available); and
+- (c) if leave has been granted to appeal that decision, a copy of the decision granting leave; and
+- (d) a copy of any separate reasons for the decision granting leave referred to in paragraph (c).
+
+(2) *See also* the [Court of Appeal Fees Regulations 2001](../2001/309-court-of-appeal-fees-regulations-2001.md#DLM87087) (for provisions about the filing fee payable or applying for a waiver of the fee).
+
+(3) The documents referred to in subclause (1)(a) to (d) need not be served.
+
+<details><summary>Amendment history</summary>
+
+- Rule 31A: inserted, on 7 April 2022, by [rule 17](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649833) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+
+</details>
+
 <a id="DLM320319"></a>
 
 #### 32 Mode of bringing cross-appeal
@@ -1097,6 +1241,8 @@ SR 1997/180 r 7
 
 - (a) the respondent files the notice of cross-appeal in the Registry; and
 - (b) a copy of the notice of cross-appeal is served on every person who is a party to the proceeding in the court appealed from.
+
+(1A) *See also* the [Court of Appeal Fees Regulations 2001](../2001/309-court-of-appeal-fees-regulations-2001.md#DLM87087) (for provisions about the filing fee payable or applying for a waiver of the fee).
 
 (2) The respondent is responsible for serving the notice of cross-appeal.
 
@@ -1112,6 +1258,7 @@ SR 1997/180 r 8
 <details><summary>Amendment history</summary>
 
 - Rule 32(1)(a): replaced, on 20 May 2021, by [rule 8](../2021/84-court-of-appeal-civil-amendment-rules-2021.md#LMS476693) of the Court of Appeal (Civil) Amendment Rules 2021 (LI 2021/84).
+- Rule 32(1A): inserted, on 7 April 2022, by [rule 18](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649834) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -1129,11 +1276,23 @@ SR 1997/180 r 8
 
 #### 33A Notice of appearance by respondent
 
-The respondent must file and serve a notice of appearance in [form 4](#LMS165127) of Schedule 1 within 10 working days after the date on which the appellant’s notice of appeal is served on the respondent.
+(1) The respondent must, within the time specified in subclause (2), file and serve a notice of appearance in [form 4](#LMS165127) of Schedule 1.
+
+(2) The time is—
+
+- (a) 10 working days after the date on which the appellant’s notice of appeal is served on the respondent; or
+- (b) any extended time permitted under these rules.
+
+(3) If the respondent does not comply with subclause (1), the appellant must promptly—
+
+- (a) notify the Registrar; and
+- (b) file an affidavit proving service of the notice of appeal in accordance with these rules.
+
+(4) A respondent who does not comply with subclause (1) is not entitled to be served with notice of any step in the appeal or with copies of any further documents filed in the appeal.
 
 <details><summary>Amendment history</summary>
 
-- Rule 33A: inserted, on 1 March 2019, by [rule 39](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139136) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Rule 33A: replaced, on 7 April 2022, by [rule 19](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649836) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -1256,11 +1415,21 @@ SR 1997/180 r 11
 
 (2) The appellant may not apply for the allocation of a hearing date under [rule 38(1)](#DLM320327) if the appellant is in default of any obligation to pay security for costs or prescribed fees.
 
+(3) For the purpose of subclause (2), an appellant is not in default of an obligation to pay security for costs or a prescribed fee if—
+
+- (a) a party has applied to the Registrar under [rule 35(6)](#DLM320323) in relation to security for costs, or to the Registrar for a waiver of a fee, and the application has not yet been determined; or
+- (b) a party has applied for a review of a Registrar’s decision on an application referred to in paragraph (a) and the review has not yet been determined; or
+- (c) a party is seeking leave to appeal or is appealing to the Supreme Court against a decision on a review referred to in paragraph (b), and the application for leave to appeal or the appeal has not yet been determined.
+
+(4) However, if the circumstances in subclause (3)(a), (b), or (c) apply, *see* [rule 38(5A)](#DLM320327).
+
 <details><summary>Amendment history</summary>
 
 - Rule 37 heading: amended, on 1 March 2019, by [rule 42(1)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139139) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 - Rule 37(1): amended, on 1 March 2019, by [rule 42(2)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139139) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 - Rule 37(2): amended, on 1 March 2019, by [rule 42(3)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139139) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Rule 37(3): inserted, on 7 April 2022, by [rule 20](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649837) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+- Rule 37(4): inserted, on 7 April 2022, by [rule 20](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649837) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -1274,7 +1443,7 @@ SR 1997/180 r 11
 
 (3) The party applying to the Registrar for the allocation of a hearing date (**the applicant**) must, at the same time, supply to the Registrar—
 
-- (a) a copy of the decision appealed against, unless the case on appeal has already been filed or is being simultaneously filed; and
+- (a) *\[Revoked\]*
 - (b) written advice of the estimated time of hearing, which must be expressed as follows:
   - (i) 1 hour or less; or
   - (ii) 2 hours or less; or
@@ -1297,6 +1466,11 @@ SR 1997/180 r 11
 - (b) give the parties written notification of that hearing date; and
 - (c) if a request was made under subclause (3)(c), advise whether the request was granted.
 
+(5A) However, if the circumstances in [rule 37(3)(a), (b), or (c)](#DLM320326) apply and unless directed by a Judge, the Registrar may not allocate a hearing date until—
+
+- (a) those circumstances no longer apply; and
+- (b) the appellant has paid all prescribed fees and security for costs, unless the fees are waived or the requirement for security is dispensed with.
+
 (6) *\[Revoked\]*
 
 (7) This rule is subject to [rule 43](#DLM320333).
@@ -1305,6 +1479,7 @@ SR 1997/180 r 12; SR 2004/199 [r 32](../2004/199-supreme-court-rules-2004.md#DLM
 
 <details><summary>Amendment history</summary>
 
+- Rule 38(3)(a): revoked, on 7 April 2022, by [rule 21(1)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649838) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 - Rule 38(3)(b)(i): replaced, on 1 March 2019, by [rule 43(1)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139140) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 - Rule 38(3)(b)(ii): replaced, on 1 March 2019, by [rule 43(1)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139140) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 - Rule 38(3)(b)(iii): replaced, on 1 March 2019, by [rule 43(1)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139140) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
@@ -1315,6 +1490,7 @@ SR 1997/180 r 12; SR 2004/199 [r 32](../2004/199-supreme-court-rules-2004.md#DLM
 - Rule 38(4)(c): inserted, on 1 March 2019, by [rule 43(3)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139140) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 - Rule 38(4)(d): inserted, on 1 March 2019, by [rule 43(3)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139140) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 - Rule 38(5): amended, on 1 March 2019, by [rule 43(4)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139140) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Rule 38(5A): inserted, on 7 April 2022, by [rule 21(2)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649838) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 - Rule 38(6): revoked, on 1 March 2019, by [rule 43(5)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139140) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 
 </details>
@@ -1336,6 +1512,20 @@ SR 2004/199 [r 34](../2004/199-supreme-court-rules-2004.md#DLM270872)
 <details><summary>Amendment history</summary>
 
 - Rule 39(1): amended, on 1 March 2019, by [rule 44](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139141) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+
+</details>
+
+<a id="LMS676530"></a>
+
+#### 39A Case on appeal and other documents must be provided electronically
+
+(1) The case on appeal must be provided electronically unless a Judge directs otherwise.
+
+(2) If the case on appeal must be provided electronically, the written synopsis of argument on appeal, bundle of authorities, and list of issues to be determined in the appeal must also be provided electronically, unless a Judge directs otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Rule 39A: inserted, on 7 April 2022, by [rule 22](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649840) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -1587,14 +1777,14 @@ SR 2004/199 [r 34](../2004/199-supreme-court-rules-2004.md#DLM270872)
 
 (1) An appeal is to be treated as having been abandoned if the appellant does not apply for the allocation of a hearing date and file the case on appeal within 3 months after the appeal is brought.
 
-(1A) Subclause (1) is subject to any suspension granted under subclause (1B) or extension of time granted under subclause (2) or [rule 5A(1)(c)](#LMS164299).
+(1A) Subclause (1) is subject to any extension of time under subclause (4) or (5) or granted by the Registrar or the Court under these rules.
 
-(1B) The Registrar may, on an informal application made before the end of the 3-month period referred to in subclause (1), suspend the application of this rule for periods of up to 1 month at a time if—
+(1B) The Registrar may, on an informal application made before the end of the 3-month period referred to in subclause (1), extend that period by periods of up to 1 month at a time if—
 
-- (a) the applicant has applied for legal aid and the application has yet to be finally determined; or
-- (b) an application under [rule 35(6)](#DLM320323) in relation to security for costs or for a waiver of a fee has yet to be determined; or
-- (c) a review of a Registrar’s decision on an application under [rule 35(6)](#DLM320323) has yet to be determined; or
-- (d) a party is seeking leave to appeal to the Supreme Court against a decision in relation to security for costs.
+- (a) the applicant has applied for legal aid and the application has not yet been finally determined or was finally determined within the previous month; or
+- (b) a party has applied to the Registrar under [rule 35(6)](#DLM320323) in relation to security for costs, or to the Registrar for a waiver of a fee, and the application has not yet been determined or was determined within the previous month; or
+- (c) a party has applied for a review of a Registrar’s decision on an application referred to in paragraph (b) and the review has not yet been determined or was determined within the previous month; or
+- (d) a party is seeking leave to appeal or is appealing to the Supreme Court against a decision on a review referred to in paragraph (c), and the application for leave to appeal or the appeal has not yet been determined or was determined within the previous month.
 
 (2) The Court, on an interlocutory application, may—
 
@@ -1606,9 +1796,9 @@ SR 2004/199 [r 34](../2004/199-supreme-court-rules-2004.md#DLM270872)
 - (a) before the period or extended period ends; or
 - (b) within 3 months after the period or extended period ends.
 
-(4) If, in relation to an application for an extension, the 3-month period under subclause (3) includes any days that fall within the period starting on 25 December in one year and ending on 15 January in the following year, the 3-month period is extended by the number of those days.
+(4) If the 3-month period calculated under subclause (1) or (3)(b), or any extended period under this rule, includes any days that fall within the period beginning on 25 December in one year and ending on 15 January in the following year, the 3-month period or extended period is extended by the number of those days.
 
-(5) However, if the 3-month period calculated under subclause (1) or the extended 3-month period calculated under subclause (3) ends on a non-working day, that period or extended period is extended until the next working day.
+(5) If the 3-month period calculated under subclause (1) or (3)(b), or any extended period under this rule, ends on a non-working day, the 3-month period or extended period is extended until the next working day.
 
 (6) The fact that an appeal is treated as abandoned under subclause (1) does not affect—
 
@@ -1617,7 +1807,7 @@ SR 2004/199 [r 34](../2004/199-supreme-court-rules-2004.md#DLM270872)
 
 (7) An extension of time granted under this rule has the effect of reinstating the appeal as at the date that it was treated as abandoned under subclause (1).
 
-(8) The Registrar’s power to suspend time under subclause (1B) is additional to the Registrar’s power under [rule 5A(1)(c)](#LMS164299).
+(8) The Registrar’s power to extend time under subclause (1B) is additional to the Registrar’s power under [rule 5A(1)(c)](#LMS164299).
 
 (9) This rule overrides [rules 5(2)](#DLM319777) and [6](#DLM319778).
 
@@ -1626,15 +1816,15 @@ SR 1997/180 r 10; SR 2004/199 [r 38](../2004/199-supreme-court-rules-2004.md#DLM
 <details><summary>Amendment history</summary>
 
 - Rule 43(1): replaced, on 4 February 2013, by [rule 4(1)](../2012/404-court-of-appeal-civil-amendment-rules-2012.md#DLM4894414) of the Court of Appeal (Civil) Amendment Rules 2012 (SR 2012/404).
-- Rule 43(1A): replaced, on 20 May 2021, by [rule 9](../2021/84-court-of-appeal-civil-amendment-rules-2021.md#LMS476694) of the Court of Appeal (Civil) Amendment Rules 2021 (LI 2021/84).
-- Rule 43(1B): inserted, on 1 March 2019, by [rule 51(1)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139150) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Rule 43(1A): replaced, on 7 April 2022, by [rule 23(1)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649841) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+- Rule 43(1B): replaced, on 7 April 2022, by [rule 23(1)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649841) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 - Rule 43(2): amended, on 1 March 2019, by [rule 51(2)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139150) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 - Rule 43(3): replaced, on 1 March 2019, by [rule 51(3)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139150) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
-- Rule 43(4): replaced, on 1 March 2019, by [rule 51(3)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139150) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
-- Rule 43(5): replaced, on 1 March 2019, by [rule 51(3)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139150) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Rule 43(4): replaced, on 7 April 2022, by [rule 23(2)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649841) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+- Rule 43(5): replaced, on 7 April 2022, by [rule 23(2)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649841) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 - Rule 43(6): inserted, on 1 March 2019, by [rule 51(3)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139150) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 - Rule 43(7): inserted, on 1 March 2019, by [rule 51(3)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139150) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
-- Rule 43(8): inserted, on 1 March 2019, by [rule 51(3)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139150) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Rule 43(8): amended, on 7 April 2022, by [rule 23(3)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649841) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 - Rule 43(9): inserted, on 1 March 2019, by [rule 51(3)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139150) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 
 </details>
@@ -1702,7 +1892,7 @@ SR 2004/199 [r 39](../2004/199-supreme-court-rules-2004.md#DLM270878)
 
 (2) The parties and their lawyers are entitled to be present at, and take part in, the examination of a witness.
 
-(3) If the application for leave to adduce further evidence is opposed, it must be referred to a Judge to determine whether the application is to be heard before or at the substantive hearing of the appeal.
+(3) If the application for leave to adduce further evidence is contested, it must be referred to a Judge to determine whether the application is to be heard before or at the substantive hearing of the appeal.
 
 SR 1997/180 r 24; SR 2004/199 [r 40](../2004/199-supreme-court-rules-2004.md#DLM270880)
 
@@ -1712,6 +1902,7 @@ SR 1997/180 r 24; SR 2004/199 [r 40](../2004/199-supreme-court-rules-2004.md#DLM
 - Rule 45(1)(c): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 45(2): amended, on 1 March 2019, by [rule 54(2)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139154) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 - Rule 45(3): inserted, on 1 March 2019, by [rule 54(3)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139154) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Rule 45(3): amended, on 7 April 2022, by [rule 24](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649842) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -1757,13 +1948,14 @@ SR 1997/180 r 18
 
 (3) However, the outline must not be longer than 2 pages.
 
-(4) The outline must be cross-referenced, as appropriate, to the synopsis of the argument, the judgment appealed from, and the record.
+(4) The outline must be cross-referenced, as appropriate, to the synopsis of the argument, the judgment appealed from, and the case on appeal.
 
 (5) A copy of the outline must be served on the other party not later than 5 pm on the last day before the hearing.
 
 <details><summary>Amendment history</summary>
 
 - Rule 47A: inserted, on 1 March 2019, by [rule 55](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139156) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Rule 47A(4): amended, on 7 April 2022, by [rule 25](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649843) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -1860,9 +2052,11 @@ SR 1997/180 r 23; SR 2004/199 [r 43](../2004/199-supreme-court-rules-2004.md#DLM
 
 (1) Every judgment must be drawn up in a form approved by the Registrar, who must seal it with the seal of the Court.
 
-(2) [Form 6](#LMS165129) of Schedule 1 must be used.
+(2) [Form 6](#LMS165129) of Schedule 1 must be used, but may be modified if necessary.
 
-(2A) Wherever practicable, the party seeking to seal a judgment must first consult the opposite party or parties as to the form of the judgment and any order as to costs.
+(2A) *See also* the [Court of Appeal Fees Regulations 2001](../2001/309-court-of-appeal-fees-regulations-2001.md#DLM87087) (for provisions about the fee payable or applying for a waiver of the fee).
+
+(2B) Wherever practicable, the party seeking to seal a judgment must first consult the other party or parties about the wording of the judgment and any order for costs or disbursements.
 
 (3) A judgment may be sealed—
 
@@ -1881,8 +2075,9 @@ SR 1997/180 r 23; SR 2004/199 [r 43](../2004/199-supreme-court-rules-2004.md#DLM
 <details><summary>Amendment history</summary>
 
 - Rule 51 heading: replaced, on 1 March 2019, by [rule 57(1)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139158) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
-- Rule 51(2): replaced, on 1 March 2019, by [rule 57(2)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139158) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
-- Rule 51(2A): inserted, on 1 March 2019, by [rule 57(3)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139158) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Rule 51(2): replaced, on 7 April 2022, by [rule 26](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649844) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+- Rule 51(2A): replaced, on 7 April 2022, by [rule 26](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649844) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+- Rule 51(2B): inserted, on 7 April 2022, by [rule 26](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649844) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 - Rule 51(6): revoked, on 1 March 2019, by [rule 57(4)](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139158) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 
 </details>
@@ -1963,11 +2158,13 @@ SR 1997/180 r 22; SR 2004/199 [r 45](../2004/199-supreme-court-rules-2004.md#DLM
 The Court may, in its discretion, make any orders that seem just concerning the whole or any part of the costs and disbursements of—
 
 - (a) an appeal; or
-- (b) an application for leave to appeal.
+- (b) an application for leave to appeal; or
+- (c) an interlocutory application.
 
 <details><summary>Amendment history</summary>
 
 - Rule 53: substituted, on 1 July 2008, by [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+- Rule 53(c): inserted, on 7 April 2022, by [rule 27](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649845) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -2001,7 +2198,7 @@ The Court may, in its discretion, make any orders that seem just concerning the 
 
 #### 53B Categorisation of appeals
 
-(1) For the purposes of [rule 53A(b)](#DLM1409919), appeals may be classified as falling within one of the following 2 categories:
+(1) For the purposes of [rule 53A(1)(b)](#DLM1409919), appeals may be classified as falling within one of the following 2 categories:
 
 - (a) standard appeals, which are appeals of average complexity requiring counsel of skill and experience considered average in the Court of Appeal:
 - (b) complex appeals, which are appeals that because of their complexity or significance require senior counsel.
@@ -2013,6 +2210,7 @@ The Court may, in its discretion, make any orders that seem just concerning the 
 <details><summary>Amendment history</summary>
 
 - Rule 53B: inserted, on 1 July 2008, by [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+- Rule 53B(1): amended, on 7 April 2022, by [rule 28](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649846) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -2020,23 +2218,25 @@ The Court may, in its discretion, make any orders that seem just concerning the 
 
 #### 53C Appropriate daily recovery rates
 
-(1) For the purposes of [rule 53A(c)](#DLM1409919), the following are the appropriate daily recovery rates for the categories of appeal referred to in [rule 53B](#DLM1409920):
+(1) For the purposes of [rule 53A(1)(c)](#DLM1409919), the following are the appropriate daily recovery rates for the categories of appeal referred to in [rule 53B](#DLM1409920):
 
 - (a) for a standard appeal, the current rate for a category 2 proceeding in the High Court, as set out in [Schedule 2](../2016/225-high-court-rules-2016.md#DLM6953317) of the High Court Rules 2016:
 - (b) for a complex appeal, the current rate for a category 3 proceeding in the High Court, as set out in [Schedule 2](../2016/225-high-court-rules-2016.md#DLM6953317) of the High Court Rules 2016, together with any uplift of up to 50% that the Court considers appropriate.
 
 (2) If the rate for a category 2 or 3 proceeding in the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800) is altered by amendment to the High Court Rules 2016, the new rate applies under these rules on and from the date the alteration comes into force.
 
-(3) The appropriate daily recovery rates are calculated, in accordance with the principle referred to in [rule 53A(d)](#DLM1409919), on the basis of being two-thirds of the actual daily rates referred to in that paragraph.
+(3) The appropriate daily recovery rates are calculated, in accordance with the principle referred to in [rule 53A(1)(d)](#DLM1409919), on the basis of being two-thirds of the actual daily rates referred to in that paragraph.
 
 1908 No 89 Schedule 2 r 48A
 
 <details><summary>Amendment history</summary>
 
 - Rule 53C: inserted, on 1 July 2008, by [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+- Rule 53C(1): amended, on 7 April 2022, by [rule 29(1)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649847) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 - Rule 53C(1)(a): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 53C(1)(b): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 53C(2): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 53C(3): amended, on 7 April 2022, by [rule 29(2)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649847) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -2044,7 +2244,7 @@ The Court may, in its discretion, make any orders that seem just concerning the 
 
 #### 53D Determination of reasonable time
 
-(1) For the purposes of [rule 53A(c)](#DLM1409919), a reasonable time for a step in an appeal is—
+(1) For the purposes of [rule 53A(1)(c)](#DLM1409919), a reasonable time for a step in an appeal is—
 
 - (a) the time specified for it in [Schedule 2](#DLM1411321); or
 - (b) the time assessed as likely to be required for the particular step, if [Schedule 2](#DLM1411321) does not apply.
@@ -2059,6 +2259,7 @@ The Court may, in its discretion, make any orders that seem just concerning the 
 <details><summary>Amendment history</summary>
 
 - Rule 53D: inserted, on 1 July 2008, by [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+- Rule 53D(1): amended, on 7 April 2022, by [rule 30](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649848) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -2136,7 +2337,7 @@ Despite [rules 53A to 53D](#DLM1409919), the Court may refuse to make an order f
 
 #### 53G Principles applying to costs on application for leave to appeal
 
-(1) If the Court refuses to give leave to appeal, the applicant will normally be liable for costs in accordance with the principle stated in [rule 53A(a)](#DLM1409919).
+(1) If the Court refuses to give leave to appeal, the applicant will normally be liable for costs in accordance with the principle stated in [rule 53A(1)(a)](#DLM1409919).
 
 (2) If the need for an application for leave to appeal arises from a default on the applicant’s part, the respondent will normally be entitled to costs with respect to the application at the time it is determined, unless the respondent’s opposition to it was in the circumstances unreasonable, in which case there will normally be no order as to costs.
 
@@ -2147,7 +2348,7 @@ Despite [rules 53A to 53D](#DLM1409919), the Court may refuse to make an order f
 (5) The following provisions apply where an appeal is allowed following a determination by the Court to give leave and to reserve costs with respect to the application for leave to appeal (the **application**):
 
 - (a) if the respondent consented to the application, the respondent will normally be entitled to costs with respect to the application:
-- (b) if the respondent opposed the application, there will normally be no award of costs with respect to the application, unless the respondent’s opposition was in the circumstances unreasonable, in which case the respondent will normally be liable for costs with respect to the application.
+- (b) if the respondent contested the application, there will normally be no award of costs with respect to the application, unless the respondent’s opposition was in the circumstances unreasonable, in which case the respondent will normally be liable for costs with respect to the application.
 
 (5A) The costs should be assessed by applying the appropriate daily recovery rate to the time considered reasonable for each step reasonably required in relation to the application for leave to appeal.
 
@@ -2161,6 +2362,8 @@ Despite [rules 53A to 53D](#DLM1409919), the Court may refuse to make an order f
 <details><summary>Amendment history</summary>
 
 - Rule 53G: inserted, on 1 July 2008, by [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+- Rule 53G(1): amended, on 7 April 2022, by [rule 31(1)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649849) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+- Rule 53G(5)(b): amended, on 7 April 2022, by [rule 31(2)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649849) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 - Rule 53G(5A): inserted, on 1 March 2019, by [rule 62](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139165) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 - Rule 53G(5B): inserted, on 1 March 2019, by [rule 62](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139165) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
 
@@ -2314,6 +2517,34 @@ In this Part,—
 
 (3) If, in any specified appeal, a question arises as to the application of any of the amended rules or the rules as in force immediately before the commencement of the amendment rules, the Court or, on the direction of the Court, the Registrar may determine the question and make any order that the Court or the Registrar (as the case may be) thinks fit.
 
+<a id="LMS676588"></a>
+
+## Part 2 Provision relating to Court of Appeal (Civil) Amendment Rules 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 7 April 2022, by [rule 32(a)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649850) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+
+</details>
+
+<a id="LMS676587"></a>
+
+#### 3 Transitional provision
+
+For the purposes of the amendments made to these rules (the **principal rules**) by the [Court of Appeal (Civil) Amendment Rules 2022](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649802), [clause 2](#LMS165106) applies as if—
+
+- (a) **amended rules** means the principal rules as in force immediately after the commencement of the [Court of Appeal (Civil) Amendment Rules 2022](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649802); and
+- (b) **amendment rules** means the [Court of Appeal (Civil) Amendment Rules 2022](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649802); and
+- (c) **specified appeal**—
+  - (i) means an appeal that is in progress at the time the [Court of Appeal (Civil) Amendment Rules 2022](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649802) commence; and
+  - (ii) includes an application for leave to appeal made before the [Court of Appeal (Civil) Amendment Rules 2022](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649802) commence and that is pending or in progress at the time of the commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 7 April 2022, by [rule 32(a)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649850) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+
+</details>
+
 <a id="DLM320353"></a>
 
 ## Schedule 1 Forms
@@ -2330,7 +2561,7 @@ In this Part,—
 
 ### 1 Application for leave to bring civil appeal
 
-[rr 15](#DLM319796), [27B](#LMS164548), [30](#DLM320317), [33A](#LMS164603), [44(1)](#DLM320334), [56](#DLM320352)
+[r 15](#DLM319796)
 
 (Insert the standard heading as specified in [rule 9](#DLM319783))
 
@@ -2385,10 +2616,13 @@ The appellant’s address for service is \[*insert address*\]:
   - (c) if that decision was given on appeal, a copy of every decision previously given in the proceeding on matters of relevance to the appeal; and
   - (d) a copy of any separate reasons for every decision referred to in paragraph (c); and
   - (e) any affidavit relevant to the application.
+- (3) *See also* the [Court of Appeal Fees Regulations 2001](../2001/309-court-of-appeal-fees-regulations-2001.md#DLM87087) (for provisions about the filing fee payable or applying for a waiver of the fee).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 1: replaced, on 1 March 2019, by [rule 68](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139172) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Schedule 1 form 1 heading: amended, on 7 April 2022, by [rule 33(1)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649854) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+- Schedule 1 form 1: amended, on 7 April 2022, by [rule 33(2)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649854) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -2431,10 +2665,17 @@ The appellant’s address for service is \[*insert address*\]:
 - (1) In the case of a cross-appeal, modify this form as appropriate.
 - (2) If the appeal or cross-appeal relates only to a part of the decision appealed against, that part must be identified in this notice: see [rules 31(4)](#DLM320318) and [32(4)](#DLM320319).
 - (3) If the appellant has applied for legal aid for this appeal, the appellant must promptly give the Registrar written notice of the outcome of the application for legal aid.
+- (4) A notice of appeal must be accompanied by—
+  - (a) a copy of the decision to which the appeal relates; and
+  - (b) a copy of any separate reasons for the decision (if available); and
+  - (c) if leave has been granted to appeal that decision, a copy of the decision granting leave; and
+  - (d) a copy of any separate reasons for the decision granting leave referred to in paragraph (c).
+- (5) *See also* the [Court of Appeal Fees Regulations 2001](../2001/309-court-of-appeal-fees-regulations-2001.md#DLM87087) (for provisions about the filing fee payable or applying for a waiver of the fee).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 2: replaced, on 1 March 2019, by [rule 68](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139172) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Schedule 1 form 2: amended, on 7 April 2022, by [rule 33(3)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649854) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -2464,9 +2705,17 @@ Signature of appellant or appellant’s lawyer:
 | --- |
 | <sup>1</sup>Use this form for all applications except an application for leave to appeal under [Part 2](#DLM319787). |
 
+<a id="LMS676602"></a>
+
+###### Notes
+
+- (1) An interlocutory application must be accompanied by any supporting affidavits.
+- (2) *See also* the [Court of Appeal Fees Regulations 2001](../2001/309-court-of-appeal-fees-regulations-2001.md#DLM87087) (for provisions about the filing fee payable or applying for a waiver of the fee).
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 3: replaced, on 1 March 2019, by [rule 68](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139172) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Schedule 1 form 3: amended, on 7 April 2022, by [rule 33(4)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649854) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -2488,9 +2737,16 @@ Date:
 
 Signature of respondent or respondent’s lawyer:
 
+<a id="LMS676604"></a>
+
+###### Note
+
+If the respondent does not file and serve this notice of appearance within 10 working days after the date on which the notice of appeal was served on them or any extended time permitted under these rules, they will not be entitled to be served with notice of any step in the appeal or with copies of any further documents filed in the appeal.
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 4: inserted, on 1 March 2019, by [rule 68](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139172) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Schedule 1 form 4: amended, on 7 April 2022, by [rule 33(5)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649854) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -2535,9 +2791,21 @@ The Court of Appeal determined \[*state the terms of the judgment*\]:
 
 Sealed on: \[*date*\]
 
+<a id="LMS676606"></a>
+
+###### Notes
+
+- (1) *See* the [Court of Appeal Fees Regulations 2001](../2001/309-court-of-appeal-fees-regulations-2001.md#DLM87087) (for provisions about the fee payable or applying for a waiver of the fee).
+- (2) Wherever practicable, the party seeking to seal a judgment must first consult the other party or parties about the wording of the judgment and any order for costs or disbursements.
+- (3) If the judgment contains an order for costs or disbursements,—
+  - (a) include a further paragraph in the judgment for sealing, beneath the terms of the judgment, stating that the costs and disbursements referred to in the judgment are as set out in the attached schedule; and
+  - (b) itemise the costs or disbursements in a schedule attached to the judgment for sealing; and
+  - (c) provide receipts or other evidence of any disbursements to the Registrar for verification.
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 6: inserted, on 1 March 2019, by [rule 68](../2018/253-court-of-appeal-civil-amendment-rules-2018.md#LMS139172) of the Court of Appeal (Civil) Amendment Rules 2018 (LI 2018/253).
+- Schedule 1 form 6: amended, on 7 April 2022, by [rule 33(6)](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649854) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
 
 </details>
 
@@ -2634,6 +2902,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Court of Appeal (Civil) Amendment Rules 2022](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649802) (SL 2022/60)
 
 [Court of Appeal (Civil) Amendment Rules 2021](../2021/84-court-of-appeal-civil-amendment-rules-2021.md#LMS476677) (LI 2021/84)
 
