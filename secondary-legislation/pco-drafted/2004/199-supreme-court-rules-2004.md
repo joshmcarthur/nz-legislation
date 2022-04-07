@@ -10,9 +10,9 @@ gazetted: "2004-06-30"
 
 # Supreme Court Rules 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/199/en/2021-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/199/en/2022-04-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2021
+**Version as at:** 7 April 2022
 
 Dame Sian Elias, Administrator of the Government
 
@@ -22,9 +22,9 @@ At Wellington this 28th day of June 2004
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These rules are administered by the Ministry of Justice.
 
@@ -184,7 +184,7 @@ A power conferred on the Court by these rules to give directions or to decide a 
 
 (1) The first page of each document filed in the Registry must have a heading comprising—
 
-- (a) the words “In the Supreme Court of New Zealand” and, in te reo Māori, the words “I Te Kōti Mana Nui” (in the same manner as in [form 1](#DLM1843700) of Schedule 1); and
+- (a) the words “In the Supreme Court of New Zealand” and, in te reo Māori, the words “I Te Kōti Mana Nui o Aotearoa” (in the same manner as in [form 1](#DLM1843700) of Schedule 1); and
 - (b) the name of each applicant or appellant, followed by the word “Applicant” or “Appellant” (as appropriate); and
 - (c) the name of each respondent, followed by the word Respondent.
 
@@ -200,6 +200,7 @@ A power conferred on the Court by these rules to give directions or to decide a 
 <details><summary>Amendment history</summary>
 
 - Rule 8(1)(a): replaced, on 14 June 2018, by [rule 9(1)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41260) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
+- Rule 8(1)(a): amended, on 7 April 2022, by [rule 4](../2022/61-supreme-court-amendment-rules-2022.md#LMS649998) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
 - Rule 8(1)(b): replaced, on 14 June 2018, by [rule 9(1)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41260) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
 - Rule 8(2): amended, on 14 June 2018, by [rule 9(2)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41260) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
 
@@ -230,6 +231,8 @@ SR 2001/371 [r 40](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96249)
   - (ii) electronically to an electronic address published by the Registrar.
   - (iii) *\[Revoked\]*
 
+(1A) Subclause (1) is subject to [rules 35](#DLM270873), [35AAA](#LMS678165), and [37](#DLM270875).
+
 (2) A document may be served on a party—
 
 - (a) by delivering it to the party by hand; or
@@ -256,6 +259,7 @@ SR 2001/371 [rr 41](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96250)
 - Rule 10(1)(b)(ii): amended, on 1 July 2013, by [rule 6(1)(a)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186947) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
 - Rule 10(1)(b)(ii): amended, on 1 July 2013, by [rule 6(1)(b)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186947) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
 - Rule 10(1)(b)(iii): revoked, on 1 July 2013, by [rule 6(2)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186947) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 10(1A): inserted, on 7 April 2022, by [rule 5](../2022/61-supreme-court-amendment-rules-2022.md#LMS649999) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
 - Rule 10(2)(d): amended, on 1 July 2013, by [rule 6(3)(a)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186947) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
 - Rule 10(2)(d): amended, on 1 July 2013, by [rule 6(3)(b)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186947) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
 - Rule 10(2)(e): revoked, on 1 July 2013, by [rule 6(4)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186947) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
@@ -389,27 +393,40 @@ If, under these rules, or with the authority of the court, any document or bundl
 
 (1) An application for leave to bring a civil appeal must be accompanied by—
 
-- (a) 3 copies of the decision to which the appeal relates; and
-- (b) 3 copies of any separate reasons for the decision (if available); and
-- (c) if that decision was given on appeal, 3 copies of every decision previously given in the proceeding on matters of relevance to the appeal; and
-- (d) 3 copies of any separate reasons for every decision referred to in paragraph (c).
+- (a) a copy of the decision to which the appeal relates; and
+- (b) a copy of any separate reasons for the decision (if available); and
+- (c) if that decision was given on appeal, a copy of every decision previously given in the proceeding on matters of relevance to the appeal; and
+- (d) a copy of any separate reasons for every decision referred to in paragraph (c).
 
 (2) The documents referred to in subclause (1) need not be served.
+
+<details><summary>Amendment history</summary>
+
+- Rule 16(1)(a): amended, on 7 April 2022, by [rule 6](../2022/61-supreme-court-amendment-rules-2022.md#LMS650000) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Rule 16(1)(b): amended, on 7 April 2022, by [rule 6](../2022/61-supreme-court-amendment-rules-2022.md#LMS650000) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Rule 16(1)(c): amended, on 7 April 2022, by [rule 6](../2022/61-supreme-court-amendment-rules-2022.md#LMS650000) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Rule 16(1)(d): amended, on 7 April 2022, by [rule 6](../2022/61-supreme-court-amendment-rules-2022.md#LMS650000) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+
+</details>
 
 <a id="DLM270851"></a>
 
 #### 17 Documents to be supplied where leave sought for appeal under section 237(1) or 253(1) of Criminal Procedure Act 2011
 
-Promptly after receiving a copy of an application for leave to appeal under [section 237(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360410) or [253(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360429) of the Criminal Procedure Act 2011 (or both), the Registrar of the Court of Appeal must supply the Supreme Court with—
+Promptly after receiving a copy of an application for leave to appeal under [section 237(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360410) or [253(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360429) of the Criminal Procedure Act 2011 (or both), the Registrar of the Court of Appeal must supply the Supreme Court with an electronic copy of each of—
 
-- (a) 3 copies of the final case on appeal prepared under [rule 13](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM95794) of the Court of Appeal (Criminal) Rules 2001; and
-- (b) 3 copies of the decision to which the appeal relates; and
-- (c) 3 copies of any separate reasons for the decision.
+- (a) the final case on appeal prepared under [rule 13](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM95794) of the Court of Appeal (Criminal) Rules 2001; and
+- (b) the decision to which the appeal relates; and
+- (c) any separate reasons for the decision.
 
 <details><summary>Amendment history</summary>
 
 - Rule 17 heading: amended, on 1 July 2013, by [rule 7(1)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186948) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 17: amended, on 7 April 2022, by [rule 7(1)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650001) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
 - Rule 17: amended, on 1 July 2013, by [rule 7(2)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186948) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 17(a): amended, on 7 April 2022, by [rule 7(2)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650001) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Rule 17(b): amended, on 7 April 2022, by [rule 7(2)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650001) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Rule 17(c): amended, on 7 April 2022, by [rule 7(2)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650001) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
 
 </details>
 
@@ -417,13 +434,17 @@ Promptly after receiving a copy of an application for leave to appeal under [sec
 
 #### 18 Documents to be supplied where leave sought under section 229(1) or 244(1) of Criminal Procedure Act 2011 (direct appeal)
 
-Promptly after receiving a copy of an application for leave to appeal under [section 229(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360397) or [244(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360419) of the Criminal Procedure Act 2011 (or both), the Registrar of the court appealed from must supply the Supreme Court with 3 copies of the documents required by [section 323(2)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360518) of that Act (which include the trial transcript, the trial Judge's summing up to the jury (if that Registrar considers it relevant to the grounds of the appeal), and the other documents, exhibits, and things connected with the proceeding that are, by that Registrar, considered to be relevant to the grounds of the appeal).
+(1) Promptly after receiving a copy of an application for leave to appeal under [section 229(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360397) or [244(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360419) of the Criminal Procedure Act 2011 (or both), the Registrar of the court appealed from must supply the Supreme Court with a copy of the documents required by [section 323(2)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360518) of that Act (which include the trial transcript, the trial Judge's summing up to the jury (if that Registrar considers it relevant to the grounds of the appeal), and the other documents, exhibits, and things connected with the proceeding that are, by that Registrar, considered to be relevant to the grounds of the appeal).
+
+(2) The copy of the documents may be supplied by that Registrar in paper or electronic form.
 
 <details><summary>Amendment history</summary>
 
 - Rule 18 heading: amended, on 1 July 2013, by [rule 8(1)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186949) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
-- Rule 18: amended, on 1 July 2013, by [rule 8(2)(a)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186949) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
-- Rule 18: amended, on 1 July 2013, by [rule 8(2)(b)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186949) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 18(1): amended, on 7 April 2022, by [rule 8(1)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650002) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Rule 18(1): amended, on 1 July 2013, by [rule 8(2)(a)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186949) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 18(1): amended, on 1 July 2013, by [rule 8(2)(b)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186949) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 18(2): inserted, on 7 April 2022, by [rule 8(2)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650002) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
 
 </details>
 
@@ -431,16 +452,23 @@ Promptly after receiving a copy of an application for leave to appeal under [sec
 
 #### 19 Documents to be supplied in case of other application for leave for criminal appeal
 
-Promptly after receiving a copy of an application for leave to bring a criminal appeal, under an enactment other than [section 229(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360397), [237(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360410), [244(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360419), or [253(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360429) of the Criminal Procedure Act 2011, the Registrar of the court appealed from must supply the Supreme Court with the material that is relevant to the decision to which the appeal relates, including—
+(1) Promptly after receiving a copy of an application for leave to bring a criminal appeal, under an enactment other than [section 229(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360397), [237(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360410), [244(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360419), or [253(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360429) of the Criminal Procedure Act 2011, the Registrar of the court appealed from must supply the Supreme Court with the material that is relevant to the decision to which the appeal relates, including—
 
-- (a) 3 copies of the decision; and
-- (b) 3 copies of any separate reasons for the decision; and
-- (c) if that decision was given on appeal, 3 copies of every decision previously given in the proceeding on matters of relevance to the appeal; and
-- (d) 3 copies of any separate reasons for every decision referred to in paragraph (c).
+- (a) a copy of the decision; and
+- (b) a copy of any separate reasons for the decision; and
+- (c) if that decision was given on appeal, a copy of every decision previously given in the proceeding on matters of relevance to the appeal; and
+- (d) a copy of any separate reasons for every decision referred to in paragraph (c).
+
+(2) The Registrar of the court appealed from may supply the material in paper or electronic form.
 
 <details><summary>Amendment history</summary>
 
-- Rule 19: amended, on 1 July 2013, by [rule 9](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186950) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 19(1): amended, on 1 July 2013, by [rule 9](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186950) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 19(1)(a): amended, on 7 April 2022, by [rule 9(1)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650003) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Rule 19(1)(b): amended, on 7 April 2022, by [rule 9(1)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650003) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Rule 19(1)(c): amended, on 7 April 2022, by [rule 9(1)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650003) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Rule 19(1)(d): amended, on 7 April 2022, by [rule 9(1)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650003) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Rule 19(2): inserted, on 7 April 2022, by [rule 9(2)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650003) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
 
 </details>
 
@@ -545,11 +573,18 @@ If the Court directs that an application for leave to appeal is to be heard oral
 
 #### 23 Filing of bundle of authorities
 
-(1) If a hearing date is allocated under [rule 22](#DLM270856), the applicant must, not later than 5 working days before that date, file in the Registry 3 copies of a bundle of authorities that consists only of the authorities that the applicant considers essential to the applicant's argument in support of the application for leave.
+(1) If a hearing date is allocated under [rule 22](#DLM270856), the applicant must, not later than 5 working days before that date, file in the Registry a copy of a bundle of authorities that consists only of the authorities that the applicant considers essential to the applicant's argument in support of the application for leave.
 
-(2) If any authorities that the respondent considers essential to the respondent's argument in relation to any application for leave are not included in the bundle filed under subclause (1), the respondent must, not later than 3 working days before the date fixed for the hearing of the application, file in the Registry 3 copies of a bundle of those authorities.
+(2) If any authorities that the respondent considers essential to the respondent's argument in relation to any application for leave are not included in the bundle filed under subclause (1), the respondent must, not later than 3 working days before the date fixed for the hearing of the application, file in the Registry a copy of a bundle of those authorities.
 
 (3) If an official report (for example, NZLR, CLR, AC, SCR) of a case is available, that report is to be used for the bundle of authorities.
+
+<details><summary>Amendment history</summary>
+
+- Rule 23(1): amended, on 7 April 2022, by [rule 10](../2022/61-supreme-court-amendment-rules-2022.md#LMS650004) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Rule 23(2): amended, on 7 April 2022, by [rule 10](../2022/61-supreme-court-amendment-rules-2022.md#LMS650004) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+
+</details>
 
 <a id="DLM270858"></a>
 
@@ -756,7 +791,7 @@ SR 1997/180 r 9
 
 #### 35 Filing and form of case on appeal in civil appeals
 
-(1) The appellant must, within 10 working days after receipt of the Registrar's advice under [rule 34(6)](#DLM270872), file in the Registry 6 copies of the case on appeal, which must—
+(1) The appellant must, within 10 working days after receipt of the Registrar's advice under [rule 34(6)](#DLM270872), file in the Registry the specified number of court copies of the case on appeal, which must—
 
 - (a) include any changes required by the Registrar; and
 - (b) be in the form prescribed by this rule.
@@ -765,12 +800,14 @@ SR 1997/180 r 9
 
 (3) Each volume must—
 
-- (a) be bound by cloth-binding or by a flexibinding or spiral binding process; and
+- (a) *\[Revoked\]*
 - (b) be limited to a maximum of 250 pages; and
 - (c) have a title page as the cover showing a heading and the names of the solicitors and the address for service of each party; and
 - (d) have a table of contents that—
   - (i) appears immediately after the title page; and
   - (ii) consists of a complete list of all documents contained in the case on appeal.
+
+(3A) Each volume that is a paper copy must be bound by cloth binding or by a flexibinding or spiral binding process.
 
 (4) If the appeal involves a question of fact, the evidence bearing on the question that was taken in the court or tribunal of first instance, or the court appealed from, must be shown by including in the case on appeal—
 
@@ -794,9 +831,39 @@ SR 1997/180 r 9
 
 (7) So far as possible and subject to subclause (6), all documents must be arranged in chronological order.
 
+(8) In this rule, **specified number of court copies**, in relation to a case on appeal,—
+
+- (a) if the case on appeal must be filed electronically under [rule 35AAA](#LMS678165), means 2 paper copies and 1 electronic copy; and
+- (b) otherwise, means 6 paper copies.
+
+(9) However, the Court may direct that a fewer number of paper copies is required to be filed under this rule in relation to a case on appeal and, if the Court has so directed, the requirement to file paper copies under subclause (1) in relation to the case on appeal is subject to that direction.
+
+(10) Subclause (1) does not apply in relation to a case on appeal if—
+
+- (a) the case on appeal is not required to be filed electronically; and
+- (b) the Court has directed that no paper copies are required to be filed.
+
 <details><summary>Amendment history</summary>
 
 - Rule 35 heading: amended, on 1 July 2013, by [rule 11](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186952) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 35(1): amended, on 7 April 2022, by [rule 11(1)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650006) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Rule 35(3)(a): revoked, on 7 April 2022, by [rule 11(2)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650006) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Rule 35(3A): inserted, on 7 April 2022, by [rule 11(3)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650006) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Rule 35(8): inserted, on 7 April 2022, by [rule 11(4)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650006) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Rule 35(9): inserted, on 7 April 2022, by [rule 11(4)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650006) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Rule 35(10): inserted, on 7 April 2022, by [rule 11(4)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650006) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+
+</details>
+
+<a id="LMS678165"></a>
+
+#### 35AAA Case on appeal in civil appeals must be filed electronically
+
+The case on appeal in a civil appeal must be filed electronically unless the Court directs otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Rule 35AAA: inserted, on 7 April 2022, by [rule 12](../2022/61-supreme-court-amendment-rules-2022.md#LMS650008) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
 
 </details>
 
@@ -895,11 +962,33 @@ SR 2001/371 [r 27](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96214)
 
 #### 37 Filing of bundle of authorities
 
-(1) The appellant must, at the time of filing the appellant's submissions under [rule 36(1)](#DLM270874), file in the Registry 6 copies of a bundle of authorities that consists only of the authorities that the appellant considers essential to the appellant's case.
+(1) The appellant must, at the time of filing the appellant's submissions under [rule 36(1)](#DLM270874), file in the Registry the specified number of court copies of a bundle of authorities that consists only of the authorities that the appellant considers essential to the appellant's case.
 
-(2) If any authorities that the respondent considers essential to the respondent's case are not included in the bundle filed under subclause (1), the respondent must, at the time of filing the respondent's submissions under [rule 36(1)](#DLM270874), file in the Registry 6 copies of a bundle of those authorities.
+(2) If any authorities that the respondent considers essential to the respondent's case are not included in the bundle filed under subclause (1), the respondent must, at the time of filing the respondent's submissions under [rule 36(1)](#DLM270874), file in the Registry the specified number of court copies of a bundle of those authorities.
 
 (3) If an official report (for example, NZLR, CLR, AC, SCR) of a case is available, that report is to be used for the bundle of authorities.
+
+(4) In this rule, **specified number of court copies**, in relation to an appeal,—
+
+- (a) if the case on appeal must be filed electronically under [rule 35AAA](#LMS678165), means 1 paper copy and 1 electronic copy; and
+- (b) otherwise, means 6 paper copies.
+
+(5) However, the Court may direct that a fewer number of paper copies is required to be filed under subclause (1) or (2) in relation to a matter and, if the Court has so directed, the requirement to file paper copies under that subclause in relation to that matter is subject to that direction.
+
+(6) A filing requirement in subclause (1) or (2) in relation to a matter does not apply to the party if—
+
+- (a) the case on appeal is not required to be filed electronically; and
+- (b) the Court has directed that no paper copies are required to be filed by that party in relation to that matter.
+
+<details><summary>Amendment history</summary>
+
+- Rule 37(1): amended, on 7 April 2022, by [rule 13(1)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650010) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Rule 37(2): amended, on 7 April 2022, by [rule 13(1)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650010) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Rule 37(4): inserted, on 7 April 2022, by [rule 13(2)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650010) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Rule 37(5): inserted, on 7 April 2022, by [rule 13(2)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650010) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Rule 37(6): inserted, on 7 April 2022, by [rule 13(2)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650010) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+
+</details>
 
 ### Termination before hearing
 
@@ -910,11 +999,11 @@ SR 2001/371 [r 27](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96214)
 (1) A civil appeal is to be treated as having been abandoned if the appellant does not—
 
 - (a) submit the draft case on appeal for approval within the period required by [rule 34(5)](#DLM270872); or
-- (b) file the case on appeal within the period required by [rule 35(1)](#DLM270873).
+- (b) file the case on appeal within the period required by [rule 35(1)](#DLM270873) (if that rule applies).
 
 (2) The Court—
 
-- (a) may, by leave, grant an extension of any period referred to in subclause (1); and
+- (a) may, by leave, grant an extension of any period referred to in subclause (1) that applies; and
 - (b) may then, by leave, grant 1 or more further extensions of any extended period.
 
 (3) An application for the grant of an extension may be made before the expiry of the period to which the application relates or within 3 months after that expiry; but no extension may be granted on an application that is made later than 3 months after that expiry.
@@ -927,6 +1016,8 @@ SR 1997/180 r 10
 
 <details><summary>Amendment history</summary>
 
+- Rule 38(1)(b): amended, on 7 April 2022, by [rule 14(1)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650011) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Rule 38(2)(a): amended, on 7 April 2022, by [rule 14(2)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650011) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
 - Rule 38(4): revoked, on 1 July 2013, by [rule 13](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186955) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
 
 </details>
@@ -1133,6 +1224,34 @@ In this Part,—
 
 (3) If, in any specified appeal, a question arises as to the application of any of the amended rules or the rules as in force immediately before the commencement of the amendment rules, the Court or, on the direction of the Court, the Registrar may determine the question and make any order that the Court or the Registrar thinks fit.
 
+<a id="LMS678221"></a>
+
+## Part 2 Provision relating to Supreme Court Amendment Rules 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 7 April 2022, by [rule 15(a)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650012) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+
+</details>
+
+<a id="LMS679399"></a>
+
+#### 3 Transitional provision
+
+For the purposes of the amendments made to these rules (the **principal rules**) by the [Supreme Court Amendment Rules 2022](../2022/61-supreme-court-amendment-rules-2022.md#LMS649992), [clause 2](#LMS51433) applies as if—
+
+- (a) **amended rules** means the principal rules as in force immediately after the commencement of the [Supreme Court Amendment Rules 2022](../2022/61-supreme-court-amendment-rules-2022.md#LMS649992); and
+- (b) **amendment rules** means the [Supreme Court Amendment Rules 2022](../2022/61-supreme-court-amendment-rules-2022.md#LMS649992); and
+- (c) **specified appeal**—
+  - (i) means an application for leave to appeal that is made before the commencement of the [Supreme Court Amendment Rules 2022](../2022/61-supreme-court-amendment-rules-2022.md#LMS649992) and that is pending or in progress at the time of the commencement; and
+  - (ii) includes an appeal for which leave is granted before the amendment rules commence and that is in progress at the time the [Supreme Court Amendment Rules 2022](../2022/61-supreme-court-amendment-rules-2022.md#LMS649992) commence.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 7 April 2022, by [rule 15(a)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650012) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+
+</details>
+
 <a id="DLM270889"></a>
 
 ## Schedule 1 Forms
@@ -1153,7 +1272,7 @@ In this Part,—
 
 <a id="LMS51441"></a>
 
-###### In the Supreme Court of New Zealand I Te Kōti Mana Nui
+###### In the Supreme Court of New Zealand I Te Kōti Mana Nui o Aotearoa
 
 ###### \[*Identify proceeding to which application relates*\]
 
@@ -1167,7 +1286,7 @@ I, \[*full name*\], the \[*state your role in the proceeding, eg, appellant*\] i
 - 4 If the decision you wish to appeal against was not made by the Court of Appeal, what exceptional circumstances justify taking the proposed appeal directly to the Supreme Court?
 - 5 You have 20 working days from the date of the decision against which you wish to appeal in which to file your application. (If you are the respondent, the time for filing your application is 15 working days after the appellant's application is served on you.) The Court may extend this time. If your application is out of time, what are your reasons for saying that the Court should nevertheless extend the time and consider your application?
 
-\[*Your attention is drawn to [rule 16](#DLM270850) of the Supreme Court Rules 2004, which requires you to provide 3 copies of every decision given in the proceeding.*\]
+\[*Your attention is drawn to [rule 16](#DLM270850) of the Supreme Court Rules 2004, which requires you to provide a copy of every decision given in the proceeding.*\]
 
 Dated this \[*date*\] day of \[*month*\] \[*year*\].
 
@@ -1188,6 +1307,8 @@ The address for service is \[*insert address*\]:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 1: amended, on 7 April 2022, by [rule 16(1)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650013) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
+- Schedule 1 form 1: amended, on 7 April 2022, by [rule 16(2)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650013) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
 - Schedule 1 form 1: amended, on 14 June 2018, by [rule 34(1)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41291) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
 - Schedule 1 form 1: amended, on 14 June 2018, by [rule 34(2)(a)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41291) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
 - Schedule 1 form 1: amended, on 14 June 2018, by [rule 34(2)(b)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41291) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
@@ -1207,7 +1328,7 @@ The address for service is \[*insert address*\]:
 
 <a id="LMS51452"></a>
 
-###### In the Supreme Court of New Zealand I Te Kōti Mana Nui
+###### In the Supreme Court of New Zealand I Te Kōti Mana Nui o Aotearoa
 
 ###### \[*Identify proceeding to which application relates*\]
 
@@ -1251,6 +1372,7 @@ Dated this \[*date*\] day of \[*month*\] \[*year*\].
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 2: amended, on 7 April 2022, by [rule 16(1)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650013) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
 - Schedule 1 form 2: amended, on 14 June 2018, by [rule 35(1)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41293) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
 - Schedule 1 form 2: amended, on 14 June 2018, by [rule 35(2)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41293) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
 - Schedule 1 form 2: amended, on 14 June 2018, by [rule 35(3)(a)](../2018/71-supreme-court-amendment-rules-2018.md#LMS41293) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
@@ -1272,7 +1394,7 @@ Dated this \[*date*\] day of \[*month*\] \[*year*\].
 
 [r 12](#DLM270846)
 
-###### In the Supreme Court of New Zealand I Te Kōti Mana Nui
+###### In the Supreme Court of New Zealand I Te Kōti Mana Nui o Aotearoa
 
 ###### To the Registrar of the Supreme Court
 
@@ -1291,6 +1413,7 @@ Signature of Solicitor-General:
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 3A: inserted, on 14 June 2018, by [rule 36](../2018/71-supreme-court-amendment-rules-2018.md#LMS41294) of the Supreme Court Amendment Rules 2018 (LI 2018/71).
+- Schedule 1 form 3A: amended, on 7 April 2022, by [rule 16(1)](../2022/61-supreme-court-amendment-rules-2022.md#LMS650013) of the Supreme Court Amendment Rules 2022 (SL 2022/61).
 
 </details>
 
@@ -1308,25 +1431,29 @@ Signature of Solicitor-General:
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 30 June 2004.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Supreme Court Rules 2004 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+This is a consolidation of the Supreme Court Rules 2004 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Supreme Court Amendment Rules 2022](../2022/61-supreme-court-amendment-rules-2022.md#LMS649992) (SL 2022/61)
 
 [Supreme Court Amendment Rules 2021](../2021/86-supreme-court-amendment-rules-2021.md#LMS476620) (LI 2021/86)
 
