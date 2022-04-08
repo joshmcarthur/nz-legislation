@@ -10,9 +10,9 @@ gazetted: "2021-12-21"
 
 # COVID-19 Public Health Response (Air Border) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/427/en/2022-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/427-covid-19-public-health-response-air-border-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/427/en/2022-04-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2022
+**Version as at:** 8 April 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -1460,10 +1460,11 @@ Note: commencement clause has now been updated from 16 January to 27 February (c
 
 | **Group 1** | **Group 2** | **Group 3** |
 | --- | --- | --- |
-| American Samoa<br>Cook Islands<br>Nauru<br>New Zealand<br>Niue<br>Samoa<br>Tokelau<br>Tuvalu<br>Vanuatu |  |  |
+| Nauru<br>New Zealand<br>Niue<br>Tokelau<br>Tuvalu |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, at 11.59 pm on 8 April 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/91-covid-19-public-health-response-air-border-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Air Border) Amendment Order (No 4) 2022 (SL 2022/91).
 - Schedule 2: amended, at 11.59 pm on 4 March 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/49-covid-19-public-health-response-air-border-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Amendment Order 2022 (SL 2022/49).
 - Schedule 2: amended, at 11.58 pm on 27 February 2022, by [clause 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
 - Schedule 2: amended, at 11.58 pm on 27 February 2022, by [clause 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/47-covid-19-public-health-response-air-border-order-2021-amendment-order-2022.md) of the COVID-19 Public Health Response (Air Border) Order 2021 Amendment Order 2022 (SL 2022/47).
@@ -2998,6 +2999,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Air Border) Amendment Order (No 4) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/91-covid-19-public-health-response-air-border-amendment-order-no-4-2022.md) (SL 2022/91)
 
 [COVID-19 Public Health Response (Air Border) Amendment Order (No 3) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/76-covid-19-public-health-response-air-border-amendment-order-no-3-2022.md) (SL 2022/76)
 
