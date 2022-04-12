@@ -9,9 +9,9 @@ assent: "2016-12-05"
 
 # Te Atiawa Claims Settlement Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/94-te-atiawa-claims-settlement-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/94-te-atiawa-claims-settlement-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/94-te-atiawa-claims-settlement-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/94/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/94-te-atiawa-claims-settlement-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/94-te-atiawa-claims-settlement-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/94-te-atiawa-claims-settlement-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/94/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 5 December 2016
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -165,14 +165,14 @@ This Act binds the Crown.
 - (b) its purchasing contributed to discord, enmity, and fighting within hapū of Te Atiawa, resulting in the loss of life; and
 - (c) the cumulative effect of the Crown’s actions in continuing to purchase land in Taranaki created tensions that eventually led to the outbreak of war between the Crown and Māori in Taranaki; and
 - (d) Te Atiawa suffered loss of life and the destruction of homes, property, and cultivations during the Taranaki wars; and
-- (e) the Taranaki wars constituted an injustice and were in breach of the Treaty of Waitangi and its principles.
+- (e) the Taranaki wars constituted an injustice and were in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (4) The Crown acknowledges that—
 
 - (a) it unfairly treated Te Atiawa as being in rebellion; and
 - (b) the confiscations of 1865 were indiscriminate in extent and application and had a devastating effect on the welfare, economy, culture, and social development of Te Atiawa; and
 - (c) as a result of the confiscations, Te Atiawa were deprived of access to their wāhi tapu and sites of ancestral significance, traditional sources of food, and other resources on that land; and
-- (d) the confiscations were wrongful and unjust, and were in breach of the Treaty of Waitangi and its principles.
+- (d) the confiscations were wrongful and unjust, and were in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (5) The Crown acknowledges that the prejudicial effects of the confiscations were compounded by the inadequacies in the Compensation Court process, including long delays in the promised return of land to Te Atiawa individuals. These delays left many Māori, including Te Atiawa, uncertain about the status of their lands and without security about where they were to live.
 
@@ -186,14 +186,14 @@ This Act binds the Crown.
 - (d) the imprisonment of Taranaki Māori in South Island gaols for political reasons inflicted unwarranted hardships on them and their whānau and hapū; and
 - (e) the treatment of these political prisoners—
   - (i) was wrongful, a breach of natural justice, and deprived them of basic human rights; and
-  - (ii) was a breach of the Treaty of Waitangi and its principles.
+  - (ii) was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (7) The Crown acknowledges that—
 
 - (a) large numbers of Te Atiawa people were residing at Parihaka when it invaded the settlement in 1881; and
 - (b) it inflicted serious damage on the prosperous Māori village of Parihaka and the people residing there, forcibly dispersed many of the inhabitants, and assaulted the human rights of the people; and
 - (c) these actions caused great distress and were a complete denial of the Māori right to develop and sustain autonomous communities in a peaceful manner; and
-- (d) its treatment of Te Atiawa people at Parihaka was unconscionable and unjust and that these actions constituted a breach of the Treaty of Waitangi and its principles.
+- (d) its treatment of Te Atiawa people at Parihaka was unconscionable and unjust and that these actions constituted a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (8) The Crown acknowledges that—
 
@@ -206,7 +206,7 @@ This Act binds the Crown.
 (9) The Crown acknowledges that its actions with respect to the West Coast Settlement Reserves, considered cumulatively, including the imposition of a regime of perpetually renewable leases and the sale of large quantities of land by the Public Trustee and Māori Trustee,—
 
 - (a) ultimately deprived Te Atiawa of the control and ownership of the lands reserved for them in Taranaki; and
-- (b) were in breach of the Treaty of Waitangi and its principles.
+- (b) were in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (10) The Crown acknowledges that the lands and other resources confiscated from Te Atiawa have made a significant contribution to the wealth and development of New Zealand.
 
@@ -216,7 +216,7 @@ This Act binds the Crown.
 
 (13) The Crown recognises the efforts and struggles of Te Atiawa in pursuit of their claims for redress and compensation against the Crown for 140 years.
 
-(14) The Crown acknowledges that its breaches of the Treaty of Waitangi and its principles during the nineteenth and twentieth centuries have together significantly undermined the traditional systems of authority and economic capacity of Te Atiawa, and the physical, cultural, and spiritual well-being of its people. The Crown acknowledges that it has failed to protect the rangatiratanga of Te Atiawa, in breach of its obligations under Article Two of the Treaty of Waitangi.
+(14) The Crown acknowledges that its breaches of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles during the nineteenth and twentieth centuries have together significantly undermined the traditional systems of authority and economic capacity of Te Atiawa, and the physical, cultural, and spiritual well-being of its people. The Crown acknowledges that it has failed to protect the rangatiratanga of Te Atiawa, in breach of its obligations under Article Two of the Treaty of Waitangi.
 
 <a id="DLM6460017"></a>
 
@@ -229,8 +229,8 @@ The text of the apology offered by the Crown to Te Atiawa, as set out in the dee
 - (c) The Crown is sorry for the immense prejudice it caused by confiscating the lands of Te Atiawa. The raupatu was indiscriminate, unjust, and unconscionable. The Crown deeply regrets the damage this caused to the economy and society of Te Atiawa.
 - (d) The Crown profoundly regrets its unjust treatment of those Te Atiawa people it imprisoned for taking part in campaigns of peaceful resistance. The Crown sincerely apologises to those tupuna it exiled hundreds of kilometres from their homes, to the whanau who grieved in their absence, to their descendants, and to Te Atiawa.
 - (e) The Crown deeply regrets and unreservedly apologises for its unconscionable actions at Parihaka, and for the damage those actions caused to the community and to those Te Atiawa people who resided there.
-- (f) The Crown is remorseful that its failure to uphold the Treaty of Waitangi has undermined the social structures, autonomy, culture, and well-being of Te Atiawa. The Crown solemnly apologises to Te Atiawa for all its breaches of the Treaty of Waitangi and its principles.
-- (g) Through this settlement and this apology, the Crown hopes to relieve the burden of grievance that Te Atiawa has carried for so many years, and to assist the process of healing. The Crown looks forward to building a relationship of mutual trust and co-operation with Te Atiawa based on respect for the Treaty of Waitangi and its principles.”
+- (f) The Crown is remorseful that its failure to uphold the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) has undermined the social structures, autonomy, culture, and well-being of Te Atiawa. The Crown solemnly apologises to Te Atiawa for all its breaches of the Treaty of Waitangi and its principles.
+- (g) Through this settlement and this apology, the Crown hopes to relieve the burden of grievance that Te Atiawa has carried for so many years, and to assist the process of healing. The Crown looks forward to building a relationship of mutual trust and co-operation with Te Atiawa based on respect for the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.”
 
 ### Interpretation provisions
 
@@ -361,10 +361,16 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day:
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day:
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday:
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 - (d) the days observed as the anniversaries of the provinces of Taranaki and Wellington.
+
+<details><summary>Amendment history</summary>
+
+- Section 12 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
+
+</details>
 
 <a id="DLM6460112"></a>
 
@@ -419,7 +425,7 @@ In this Act, unless the context otherwise requires,—
 (2) The historical claims are every claim that Te Atiawa or a representative entity had on or before the settlement date, or may have after the settlement date, and that—
 
 - (a) is founded on a right arising—
-  - (i) from the Treaty of Waitangi or its principles; or
+  - (i) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) or its principles; or
   - (ii) under legislation; or
   - (iii) at common law (including aboriginal title or customary law); or
   - (iv) from a fiduciary duty; or
@@ -681,7 +687,7 @@ Protocols do not restrict—
 
 #### 27 Fisheries protocol
 
-(1) The chief executive of the department of State responsible for the administration of the Fisheries Act 1996 must note a summary of the terms of the fisheries protocol in any fisheries plan that affects the fisheries protocol area.
+(1) The chief executive of the department of State responsible for the administration of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) must note a summary of the terms of the fisheries protocol in any fisheries plan that affects the fisheries protocol area.
 
 (2) The noting of the summary is—
 
@@ -1587,7 +1593,7 @@ Committee members who are appointed under [section 77(3)](#DLM6460266) must act 
 
 #### 80 Interpretation
 
-In subparts 1 and 2,—
+In [subparts 1](#DLM6460275) and [2](#DLM6460282),—
 
 **deferred selection property** means a property described in part 3 of the property redress schedule for which the requirements for transfer under the deed of settlement have been satisfied
 
@@ -2216,7 +2222,7 @@ This subpart does not limit the ability of the Crown, or a Crown body, to sell o
 - (c) specify the names of the assignees and, if they are the trustees of a trust, the name of the trust; and
 - (d) specify the street address, postal address, and fax number or electronic address for notices to the assignees.
 
-(3) This subpart and Schedule 4 apply to the assignees (instead of to the RFR holder) as if the assignees were the trustees of the relevant offer trust, with any necessary modifications.
+(3) This subpart and [Schedule 4](#DLM6460402) apply to the assignees (instead of to the RFR holder) as if the assignees were the trustees of the relevant offer trust, with any necessary modifications.
 
 (4) In this section,—
 
@@ -2710,7 +2716,7 @@ where—
 
 | **Name of property** | **Description** | **Interests** |
 | --- | --- | --- |
-| Mataora (Round Rock), Motuotamatea (Snapper Rock), and Pararaki (Seagull Rock) | *Taranaki Land District—New Plymouth District*<br>2.8150 hectares, more or less, being Sections 13, 14, 15, and 16 SO 488325. Part computer freehold register TNB3/32. | Subject to being a wildlife refuge under section 14 of the Wildlife Act 1953, as referred to in [section 65(6)(a)](#DLM6460240). |
+| Mataora (Round Rock), Motuotamatea (Snapper Rock), and Pararaki (Seagull Rock) | *Taranaki Land District—New Plymouth District*<br>2.8150 hectares, more or less, being Sections 13, 14, 15, and 16 SO 488325. Part computer freehold register TNB3/32. | Subject to being a wildlife refuge under [section 14](../1953/31-wildlife-act-1953.md#DLM277234) of the Wildlife Act 1953, as referred to in [section 65(6)(a)](#DLM6460240). |
 |  |  |  |
 | Motumahanga (Saddleback), Moturoa, Waikaranga (Seal Rocks), and Whareumu (Lion Rock) | *Taranaki Land District—New Plymouth District*<br>2.6300 hectares, more or less, being Sections 1, 2, 3, 4, 5, 6, 7, 8, and 9 SO 488325. Part computer freehold register TN144/101.<br>1.8150 hectares, more or less, being Sections 18, 19, 20, and 21 SO 488325. Part computer freehold register TN102/148.<br>0.3550 hectares, more or less, being Section 17 SO 488325. |  |
 | Koruanga / Motukuku and Tokatapu | *Taranaki Land District—New Plymouth District*<br>0.1220 hectares, more or less, being Sections 10, 11, and 12 SO 488325. Part computer freehold register TN144/101. |  |
@@ -2792,6 +2798,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
