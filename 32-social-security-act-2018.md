@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2022
+**Version as at:** 12 April 2022
 
 **Assent:** 28 September 2018
 
@@ -11444,7 +11444,7 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 **working day**—
 
 - (a) means a day of the week other than—
-  - (i) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+  - (i) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
   - (ii) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
   - (iii) a day in the period commencing on 25 December in any year and ending with 15 January in the following year; and
   - (iv) the day observed as the anniversary day of the appropriate province; but
@@ -11508,6 +11508,7 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 - Schedule 2 **standard tax**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Schedule 2 **student allowance**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **temporary OB or UCB caregiver**: inserted, on 1 July 2021, by [section 6](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS475448) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Schedule 2 **working day** paragraph (a)(i): amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 
 </details>
 
@@ -16091,6 +16092,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 [Social Security (Rates of Benefits and Allowances) Order (No 2) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/67-social-security-rates-of-benefits-and-allowances-order-no-2-2022.md) (SL 2022/67)
 
