@@ -9,19 +9,19 @@ assent: "2014-07-27"
 
 # Tūhoe Claims Settlement Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/50-tuhoe-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/50-tuhoe-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/50-tuhoe-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/50/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/50-tuhoe-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/50-tuhoe-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/50-tuhoe-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/50/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 27 July 2014
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -142,7 +142,7 @@ This Act binds the Crown.
 
 #### 8 Summary of historical account
 
-(1) Tūhoe did not sign the Treaty of Waitangi, and the Crown had no official presence in Te Urewera before the 1860s. Tūhoe remained in full control of their customary lands until 1865 when the Crown confiscated much of their most productive land, even though they were not in rebellion and the confiscation was not directed at Tūhoe.
+(1) Tūhoe did not sign the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009), and the Crown had no official presence in Te Urewera before the 1860s. Tūhoe remained in full control of their customary lands until 1865 when the Crown confiscated much of their most productive land, even though they were not in rebellion and the confiscation was not directed at Tūhoe.
 
 (2) The prejudice created by the confiscation was exacerbated by the Compensation Court process, which returned much of the confiscated land to other Māori but excluded Tūhoe from land they traditionally occupied and cultivated.
 
@@ -168,7 +168,7 @@ This Act binds the Crown.
 
 #### 9 Acknowledgements
 
-(1) The Crown acknowledges that Tūhoe did not sign the Treaty of Waitangi in 1840. The Crown's authority over New Zealand rested in part on the Treaty, and the Crown's Treaty obligations, including its protective guarantees, applied to Tūhoe. The Crown acknowledges that it has failed to meet many of its Treaty obligations to Tūhoe. Despite the previous efforts of Tūhoe, the Crown has failed to deal with the long-standing and legitimately held grievances of Tūhoe in an appropriate way, and recognition of those grievances is long overdue. The sense of grief and loss suffered by Tūhoe and the impact of the Crown's failings endure today.
+(1) The Crown acknowledges that Tūhoe did not sign the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) in 1840. The Crown's authority over New Zealand rested in part on the Treaty, and the Crown's Treaty obligations, including its protective guarantees, applied to Tūhoe. The Crown acknowledges that it has failed to meet many of its Treaty obligations to Tūhoe. Despite the previous efforts of Tūhoe, the Crown has failed to deal with the long-standing and legitimately held grievances of Tūhoe in an appropriate way, and recognition of those grievances is long overdue. The sense of grief and loss suffered by Tūhoe and the impact of the Crown's failings endure today.
 
 (2) The Crown acknowledges that,—
 
@@ -176,13 +176,13 @@ This Act binds the Crown.
 - (b) prior to the 1866 eastern Bay of Plenty confiscation, the Crown had not established a meaningful relationship with Tūhoe; and
 - (c) the confiscation was indiscriminate in extent and application and included Tūhoe lands even though as an iwi they were not in rebellion; and
 - (d) the confiscation deprived Tūhoe of access to their wāhi tapu, traditional sources of food, and other resources and severed their ties to much of the land; and
-- (e) the confiscation was unjust and excessive and had a devastating effect on the mana, welfare, economy, and development of Tūhoe and was a breach of the Treaty of Waitangi and its principles.
+- (e) the confiscation was unjust and excessive and had a devastating effect on the mana, welfare, economy, and development of Tūhoe and was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (3) The Crown acknowledges that the prejudice created by the confiscation was compounded by the inadequacies of the Compensation Court in that—
 
 - (a) in many cases the Compensation Court validated prior arrangements made by a Crown official with other tribal groups for the distribution of land in the confiscation district that did not take account of Tūhoe customary interests; and
 - (b) the Compensation Court process excluded Tūhoe from all the land they had traditionally occupied and cultivated in the confiscated block; and
-- (c) the Crown's failure to ensure that the interests of Tūhoe in the confiscated land were protected was in breach of the Treaty of Waitangi and its principles.
+- (c) the Crown's failure to ensure that the interests of Tūhoe in the confiscated land were protected was in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (4) The Crown acknowledges that some Tūhoe assisted the Crown in its hunt for Te Kooti and Kereopa and that many felt pressured to do so.
 
@@ -194,24 +194,24 @@ This Act binds the Crown.
   - (iii) the killing of non-combatants, including men, women, and children, and the desecration of bodies, human remains, and urupā at Te Whata-a-pona, Ōpūtao, Tahora, and in the Ruatāhuna district; and
 - (b) the use of the scorched earth policy that resulted in the widespread destruction of kāinga, pā, cultivations, food stores, animals, wāhi tapu, and taonga.
 
-The Crown acknowledges that the impacts of these actions on Tūhoe included widespread starvation and extensive loss of life. The Crown's actions had an enduring and devastating effect on the mana, social structure, and well-being of the iwi. The Crown acknowledges that its conduct showed reckless disregard for Tūhoe, went far beyond what was necessary or appropriate in the circumstances, and was in breach of the Treaty of Waitangi and its principles.
+The Crown acknowledges that the impacts of these actions on Tūhoe included widespread starvation and extensive loss of life. The Crown's actions had an enduring and devastating effect on the mana, social structure, and well-being of the iwi. The Crown acknowledges that its conduct showed reckless disregard for Tūhoe, went far beyond what was necessary or appropriate in the circumstances, and was in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (6) The Crown acknowledges that—
 
 - (a) for those who were kept in detention at Te Pūtere and on the Chatham Islands, the length of time went beyond what was necessary and appropriate; and
 - (b) its failure to provide for all non-combatants, including those kept in exile, inflicted unwarranted hardship on them; and
 - (c) it failed to grant to Tūhoe the reserve established at Te Pūtere and promised to them; and
-- (d) these actions were in breach of the Treaty of Waitangi and its principles.
+- (d) these actions were in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(7) The Crown acknowledges that it breached the rongopai with Tūhoe in 1870 when its armed forces attacked Whakarae and when they destroyed all pā, kāinga, and food supplies around Lake Waikaremoana, and that this was in breach of the Treaty of Waitangi and its principles.
+(7) The Crown acknowledges that it breached the rongopai with Tūhoe in 1870 when its armed forces attacked Whakarae and when they destroyed all pā, kāinga, and food supplies around Lake Waikaremoana, and that this was in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (8) The Crown acknowledges that its confiscation of part of the rohe of Tūhoe and its subsequent conduct in warfare began to erode Tūhoe's mana motuhake, which was guaranteed to them under the Treaty. These Crown actions undermined chiefly authority, and the political impacts resonate today.
 
 (9) The Crown acknowledges that Tūhoe were not compensated for the excessive Crown actions that caused catastrophic and immediate prejudice to the people of Te Urewera, and that Tūhoe have had to endure the lasting impacts for many generations.
 
-(10) The Crown acknowledges that Tūhoe did not receive any compensation following the acquisition of Onepoto and other land beside the Waikaretāheke River, including its timber resources, in 1872, and that this was in breach of the Treaty of Waitangi and its principles.
+(10) The Crown acknowledges that Tūhoe did not receive any compensation following the acquisition of Onepoto and other land beside the Waikaretāheke River, including its timber resources, in 1872, and that this was in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(11) The Crown acknowledges that in 1875 it acquired all of Tūhoe interests in 172 500 acres in the 4 southern blocks in southern Waikaremoana, including Onepoto, after threatening to confiscate Tūhoe interests in this land. The aggressive measures undertaken to acquire land in this district had lasting and detrimental effects on the customary interests of Tūhoe at Waikaremoana and breached the Treaty of Waitangi and its principles.
+(11) The Crown acknowledges that in 1875 it acquired all of Tūhoe interests in 172 500 acres in the 4 southern blocks in southern Waikaremoana, including Onepoto, after threatening to confiscate Tūhoe interests in this land. The aggressive measures undertaken to acquire land in this district had lasting and detrimental effects on the customary interests of Tūhoe at Waikaremoana and breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (12) The Crown acknowledges that—
 
@@ -231,24 +231,24 @@ The Crown acknowledges that the impacts of these actions on Tūhoe included wide
 - (b) Te Whitu Tekau objected to land dealings, roads, surveys, and the Native Land Court operating within the boundaries it had established; and
 - (c) despite Te Whitu Tekau policies, the Crown eventually exerted pressure to open up Te Urewera to surveying, Native Land Court sittings, and roads.
 
-(15) The Crown acknowledges that it introduced the Native Land Court to Tūhoe lands despite the opposition of Te Whitu Tekau and that the operation and impact of the native land laws, in particular, the awarding of titles to individuals rather than to hapū or iwi, made Tūhoe lands more susceptible to partition, fragmentation, and alienation. This contributed to the undermining of their tribal structures, which were based on collective tribal and hapū custodianship. The Crown failed to protect these structures and this was a breach of the Treaty of Waitangi and its principles.
+(15) The Crown acknowledges that it introduced the Native Land Court to Tūhoe lands despite the opposition of Te Whitu Tekau and that the operation and impact of the native land laws, in particular, the awarding of titles to individuals rather than to hapū or iwi, made Tūhoe lands more susceptible to partition, fragmentation, and alienation. This contributed to the undermining of their tribal structures, which were based on collective tribal and hapū custodianship. The Crown failed to protect these structures and this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (16) The Crown acknowledges that—
 
 - (a) failures to implement the requirement of native land legislation to notify all potential claimants of forthcoming title investigations led to Tūhoe being excluded from titles for the Kūhāwāea and Waipāoa blocks; and
 - (b) failures to implement the requirement of native land legislation to notify the Ngāti Haka Patuheuheu owners of a partition hearing for Waiōhau 1B block meant that they were unable to protect their interests in the block; and
-- (c) processes of rehearing, petition, and Crown inquiry were ineffective in remedying the previous notification failures and protecting Tūhoe interests in the Kūhāwāea and Waipāoa blocks and Ngāti Haka Patuheuheu interests in Waiōhau 1B block, breaching the Treaty of Waitangi and its principles.
+- (c) processes of rehearing, petition, and Crown inquiry were ineffective in remedying the previous notification failures and protecting Tūhoe interests in the Kūhāwāea and Waipāoa blocks and Ngāti Haka Patuheuheu interests in Waiōhau 1B block, breaching the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (17) The Crown acknowledges that one of its objectives in 1873 when it began purchasing land on the edges of the Tūhoe rohe was to undermine the ring-boundary—the rohe pōtae—established by Te Whitu Tekau. The opening up of Te Urewera remained a Crown objective for many years.
 
-(18) The Crown acknowledges that its acquisition of land for unpaid survey costs in 1907, without inquiry into the appropriateness of these costs, resulted in Ngāti Haka Patuheuheu losing large quantities of land in the Matahina and Tuararangaia blocks. The Crown acknowledges that its failure to protect Ngāi Tūhoe from the burden of these excessive costs was a breach of the Treaty of Waitangi and its principles.
+(18) The Crown acknowledges that its acquisition of land for unpaid survey costs in 1907, without inquiry into the appropriateness of these costs, resulted in Ngāti Haka Patuheuheu losing large quantities of land in the Matahina and Tuararangaia blocks. The Crown acknowledges that its failure to protect Ngāi Tūhoe from the burden of these excessive costs was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (19) The Crown acknowledges that—
 
 - (a) it retrospectively authorised the secret survey of Tahora 2, which had been conducted without approval and contrary to survey regulations; and
 - (b) it was aware of significant Tūhoe opposition to the survey, its authorisation, and subsequent court hearings; and
 - (c) Tūhoe then had to sell land they wished to retain to meet the resulting survey costs; and
-- (d) the Crown's failure to act with utmost good faith and honesty, and actively protect Tūhoe interests in land they wished to retain, was in breach of the Treaty of Waitangi and its principles.
+- (d) the Crown's failure to act with utmost good faith and honesty, and actively protect Tūhoe interests in land they wished to retain, was in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (20) The Crown acknowledges that,—
 
@@ -256,7 +256,7 @@ The Crown acknowledges that the impacts of these actions on Tūhoe included wide
 - (b) despite this agreement, following further obstruction because of disagreement over the agreed boundary of the survey, in 1893 the Crown insisted that the entire Ruātoki block be surveyed; and
 - (c) the presence of armed Police and a contingent of armed forces ensured that the survey proceeded, an action that resulted in further opposition from Tūhoe and ended in the arrest and imprisonment of 4 Tūhoe men and 11 Tūhoe women; and
 - (d) this may have been avoided if the Crown had continued to be willing to negotiate a compromise; and
-- (e) its failure to pursue a peaceful resolution of the dispute was in breach of the Treaty of Waitangi and its principles.
+- (e) its failure to pursue a peaceful resolution of the dispute was in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (21) The Crown acknowledges that the loss of the Waiōhau 1B block in a fraudulent transaction caused great suffering to those Ngāti Haka Patuheuheu who were evicted from their homes in 1907 and that the loss of this land continues to cause prejudice to Ngāti Haka Patuheuheu today.
 
@@ -266,7 +266,7 @@ The Crown acknowledges that the impacts of these actions on Tūhoe included wide
 - (b) it requested the removal of the caveat placed on Waiōhau 1B block without consulting or informing Ngāti Haka Patuheuheu; and
 - (c) it recognised the wrong that could be done to Ngāti Haka Patuheuheu when steps were taken to evict them from their homes in 1906, but did not take adequate steps to prevent this wrong from occurring; and
 - (d) compensation later provided in the form of a small grant of land in another iwi's rohe was an inadequate and inappropriate remedy for the prejudice suffered by Ngāti Haka Patuheuheu; and
-- (e) these acts and omissions meant that the Crown breached the Treaty of Waitangi and its principles.
+- (e) these acts and omissions meant that the Crown breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (23) The Crown acknowledges that in 1894 through 1895, Tūhoe negotiated in good faith to secure Crown agreement to a solemn compact respecting their mana motuhake, but that the Crown undermined their mana motuhake and caused Tūhoe severe prejudice by the manner in which the Crown implemented the Urewera District Native Reserve Act 1896 (the **1896 Act**).
 
@@ -277,14 +277,14 @@ The Crown acknowledges that the impacts of these actions on Tūhoe included wide
 - (c) it failed to provide any role for Te Urewera Māori on the Urewera Commission appellate body; and
 - (d) it failed to uphold the agreement in the compact that land titles in the Urewera District Native Reserve (the **Reserve**) would be awarded to hapū; and
 - (e) it undermined the 1896 Act’s core principle of self-government by intervening in 1909 to change the membership of the General Committee, which the Act had provided would be elected; and
-- (f) it ultimately failed to establish an effective system of local land administration and governance and this was a breach of the Treaty of Waitangi and its principles.
+- (f) it ultimately failed to establish an effective system of local land administration and governance and this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(25) The Crown acknowledges that it breached its compact with Tūhoe by promoting unilateral changes to the 1896 Act and that this breached the Treaty of Waitangi and its principles.
+(25) The Crown acknowledges that it breached its compact with Tūhoe by promoting unilateral changes to the 1896 Act and that this breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (26) The Crown acknowledges that—
 
 - (a) it began to illegally purchase individual interests in the Reserve in 1910 without the consent of the General Committee and in 1916 promoted legislation to validate these purchases before continuing to purchase individual interests; and
-- (b) the manner in which its land purchasing undermined the governance of the Reserve and circumvented protection mechanisms of communal decision-making breached the Treaty of Waitangi and its principles.
+- (b) the manner in which its land purchasing undermined the governance of the Reserve and circumvented protection mechanisms of communal decision-making breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (27) The Crown acknowledges that it exempted the Reserve from statutory provisions intended to prevent landlessness and that its purchase of more than half of the Reserve by 1921 resulted in many individuals, including World War I veterans, being left landless.
 
@@ -303,9 +303,9 @@ The Crown acknowledges that the impacts of these actions on Tūhoe included wide
   - (ii) further distress and discomfort for women and children and the theft of possessions during the Police occupation of Maungapōhatu; and
   - (iii) the arrest and detention of 31 men; and
   - (iv) the loss of livestock and land interests, which the Maungapōhatu people were forced to sell to meet the crippling costs of the trial of Rua Kēnana and the others who were arrested and taken to Auckland. The Crown refused to provide assistance to the community; and
-- (d) the unreasonable manner in which it acted towards Rua Kēnana and the Maungapōhatu community caused them serious prejudice and was a breach of the Treaty of Waitangi and its principles.
+- (d) the unreasonable manner in which it acted towards Rua Kēnana and the Maungapōhatu community caused them serious prejudice and was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(30) The Crown acknowledges that its actions restricted Tūhoe economic development opportunities by preventing timber sales and preventing Reserve owners from partitioning their interests from those of the Crown prior to the introduction of the Urewera Consolidation Scheme in 1921 and that this breached the Treaty of Waitangi and its principles.
+(30) The Crown acknowledges that its actions restricted Tūhoe economic development opportunities by preventing timber sales and preventing Reserve owners from partitioning their interests from those of the Crown prior to the introduction of the Urewera Consolidation Scheme in 1921 and that this breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (31) The Crown acknowledges that the need for title consolidation arose as a result of its purchasing of individual interests in Urewera Reserve blocks between 1910 and 1921, and that in promoting title consolidation to Tūhoe in 1921 it did not offer them any alternative solution to the title difficulties caused by the purchasing of undefined individual interests.
 
@@ -318,7 +318,7 @@ The Crown acknowledges that the impacts of these actions on Tūhoe included wide
 - (e) it required Tūhoe to pay excessive costs for the surveys required to implement the scheme, and took more than 30 000 acres from Tūhoe for this purpose, but the surveys were not sufficient for the issuing of the land transfer titles promised as part of the Urewera Consolidation Scheme; and
 - (f) the survey costs included 4 000 acres acquired through an unrectified survey error for which no compensation was paid; and
 - (g) it did not create some of the reserves, such as at Waikokopu hot springs and Maungapōhatu, which were to be retained or allocated to Tūhoe as part of the consolidation of the Crown’s interests; and
-- (h) these actions and omissions undermined the integrity of the Urewera Consolidation Scheme and caused significant prejudice to Tūhoe and breached the Treaty of Waitangi and its principles.
+- (h) these actions and omissions undermined the integrity of the Urewera Consolidation Scheme and caused significant prejudice to Tūhoe and breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (33) The Crown acknowledges that—
 
@@ -328,7 +328,7 @@ The Crown acknowledges that the impacts of these actions on Tūhoe included wide
 - (d) it caused considerable hardship to those Tūhoe from whom it acquired the remaining interests by not ensuring that they were paid the interest due on the debentures they accepted; and
 - (e) it did not finally pay off the capital value of the debentures until 25 years after it first became due; and
 - (f) it failed to ensure that Waikaremoana hapū retained sufficient land for their present and future needs; and
-- (g) by these acts and omissions, the Crown breached the Treaty of Waitangi and its principles.
+- (g) by these acts and omissions, the Crown breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (34) The Crown acknowledges that—
 
@@ -341,7 +341,7 @@ The Crown acknowledges that the impacts of these actions on Tūhoe included wide
 - (a) notwithstanding Tūhoe’s interest in the lakebed, the Crown did not consult Tūhoe before commencing the construction of Kaitawa power station, which ultimately led to some of the lakebed becoming dry land and the degradation of fishing stocks; and
 - (b) it constructed roads and significant structures on the exposed lakebed without the consent of its owners; and
 - (c) it did not pay Tūhoe rent for this land until 1971, and has never paid Tūhoe for its use of the lakebed before this time; and
-- (d) in its administration of the lakebed, the Crown failed for many years to respect Tūhoe’s mana motuhake and breached the Treaty of Waitangi and its principles.
+- (d) in its administration of the lakebed, the Crown failed for many years to respect Tūhoe’s mana motuhake and breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (36) The Crown acknowledges that Tūhoe have a special relationship with Te Urewera National Park and the resources, wāhi tapu, and taonga that lie within.
 
@@ -350,7 +350,7 @@ The Crown acknowledges that the impacts of these actions on Tūhoe included wide
 - (a) it neither consulted Tūhoe about the establishment of the park in 1954 nor about the expansion of the park in 1957; and
 - (b) the governance of the park severely restricted Tūhoe’s ability to use and develop the resources of their land adjoining or enclosed by the park; and
 - (c) Tūhoe interests in Lake Waikaremoana were included in the park in 1954 without their consent; and
-- (d) its failure to respect Tūhoe mana motuhake and adequately provide for the interests of Tūhoe in the establishment and governance of Te Urewera National Park breached the Treaty of Waitangi and its principles.
+- (d) its failure to respect Tūhoe mana motuhake and adequately provide for the interests of Tūhoe in the establishment and governance of Te Urewera National Park breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (38) The Crown acknowledges that,—
 
@@ -367,7 +367,7 @@ The Crown acknowledges that the impacts of these actions on Tūhoe included wide
 
 (1) To the iwi of Tūhoe, to the tipuna, the descendants, the hapū and the whānau, the Crown makes the following long-overdue apology.
 
-(2) The Crown unreservedly apologises for not having honoured its obligations to Tūhoe under te Tiriti o Waitangi (the Treaty of Waitangi) and profoundly regrets its failure to appropriately acknowledge and respect te mana motuhake o Tūhoe for many generations.
+(2) The Crown unreservedly apologises for not having honoured its obligations to Tūhoe under [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) (the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009)) and profoundly regrets its failure to appropriately acknowledge and respect te mana motuhake o Tūhoe for many generations.
 
 (3) The relationship between Tūhoe and the Crown, which should have been defined by honour and respect, was instead disgraced by many injustices, including indiscriminate raupatu, wrongful killings, and years of scorched earth warfare. The Crown apologises for its unjust and excessive behaviour and the burden carried by generations of Tūhoe who suffer greatly and carry the pain of their ancestors.
 
@@ -479,10 +479,16 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day:
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day:
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday:
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 - (d) the days observed as the anniversaries of the provinces of Auckland and Wellington.
+
+<details><summary>Amendment history</summary>
+
+- Section 12 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
+
+</details>
 
 <a id="DLM5481318"></a>
 
@@ -519,7 +525,7 @@ In this Act, unless the context otherwise requires,—
 (2) The historical claims are every claim that Tūhoe or a representative entity had on or before the settlement date, or may have after the settlement date, and that—
 
 - (a) is founded on a right arising—
-  - (i) from the Treaty of Waitangi or its principles; or
+  - (i) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) or its principles; or
   - (ii) under legislation; or
   - (iii) at common law (including aboriginal title or customary law); or
   - (iv) from a fiduciary duty; or
@@ -972,7 +978,7 @@ The owners of the reserve land must not mortgage, or give a security interest in
 
 (3) The authorised person must make the written application under subsection (2)—
 
-- (a) as soon as practicable after the vesting of the CNI forests properties in the trustees under section 23(1); and
+- (a) as soon as practicable after the vesting of the CNI forests properties in the trustees under [section 23(1)](#DLM5481363); and
 - (b) before written application is made under [section 28](#DLM5481371).
 
 <a id="DLM5481389"></a>
@@ -1166,7 +1172,7 @@ In this subpart,—
 
 #### 51 Interpretation
 
-In subparts 1 and 2,—
+In [subparts 1](#DLM5481430) and [2](#DLM5481439),—
 
 **deferred selection property** means a property described in subpart A of part 3 of the property redress schedule and for which the requirements for transfer under the deed of settlement have been satisfied
 
@@ -1189,7 +1195,7 @@ To give effect to part 4C of the deed of settlement, the Crown (acting by and th
 
 #### 53 Computer freehold registers for deferred selection properties
 
-(1) This section applies to a deferred selection property to be transferred to the trustees under section 52.
+(1) This section applies to a deferred selection property to be transferred to the trustees under [section 52](#DLM5481431).
 
 (2) However, this section applies only to the extent that—
 
@@ -1362,7 +1368,7 @@ In this subpart and [Schedule 3](#DLM5481893),—
 
 - (a) the fee simple estate in the land transfers from the RFR landowner to—
   - (i) the trustees or their nominee (for example, under [section 52](#DLM5481431) in the case of a deferred selection property or under a contract formed under [section 65](#DLM5481477)); or
-  - (ii) any other person (including the Crown or a Crown body) under section 60(d); or
+  - (ii) any other person (including the Crown or a Crown body) under [section 60(d)](#DLM5481471); or
 - (b) the fee simple estate in the land transfers or vests from the RFR landowner to or in a person other than the Crown or a Crown body—
   - (i) under any of [sections 69 to 76](#DLM5481484) (which relate to permitted disposals of RFR land); or
   - (ii) under any matter referred to in [section 77(1)](#DLM5481494) (which specifies matters that may override the obligations of an RFR landowner under this subpart); or
@@ -2150,7 +2156,7 @@ Amend the [Lake Waikaremoana Act 1971](../1971/152-lake-waikaremoana-act-1971.md
 |  |  | Subject to a Variation of Crown Forestry Licence SA52D/450 created by Instrument B558475.33 |
 |  |  | Subject to a Variation of Crown Forestry Licence SA52D/450 created by Instrument 8957349.11 |
 |  |  | Subject to a Variation of Crown Forestry Licence SA52D/450 created by Instrument 9226672.16 |
-|  |  | Subject to a notice pursuant to section 195(2) of the Climate Change Response Act 2002 created by Instrument 8772394.1 |
+|  |  | Subject to a notice pursuant to [section 195(2)](../2002/40-climate-change-response-act-2002.md#DLM1662799) of the Climate Change Response Act 2002 created by Instrument 8772394.1 |
 |  |  | Subject to a Forestry Right created by Instrument 8954914.1 |
 |  |  | Subject to a Variation of *profit à prendre* 8954914.1 created by Instrument 9179966.1 |
 |  |  | Together with a right of way easement created by Easement Instrument 8212199.1 and held in Computer Interest Register 482467 (as partially surrendered by Easement Instrument 9224886.3) |
@@ -2163,7 +2169,7 @@ Amend the [Lake Waikaremoana Act 1971](../1971/152-lake-waikaremoana-act-1971.md
 |  |  | Subject to a Variation of Crown Forestry Licence SA52D/450 created by Instrument B558475.33 |
 |  |  | Subject to a Variation of Crown Forestry Licence SA52D/450 created by Instrument 8957349.11 |
 |  |  | Subject to a Variation of Crown Forestry Licence SA52D/450 created by Instrument 9226672.16 |
-|  |  | Subject to a notice pursuant to section 195(2) of the Climate Change Response Act 2002 created by Instrument 8772394.1 |
+|  |  | Subject to a notice pursuant to [section 195(2)](../2002/40-climate-change-response-act-2002.md#DLM1662799) of the Climate Change Response Act 2002 created by Instrument 8772394.1 |
 |  |  | Subject to a Forestry Right created by Instrument 8954914.1 |
 |  |  | Subject to a Variation of *profit à prendre* 8954914.1 created by Instrument 9179966.1 |
 |  |  | Together with a right of way easement created by Easement Instrument 8212199.1 and held in Computer Interest Register 482467 (as partially surrendered by Easement Instrument 9224886.3) |
@@ -2176,7 +2182,7 @@ Amend the [Lake Waikaremoana Act 1971](../1971/152-lake-waikaremoana-act-1971.md
 |  |  | Subject to a Variation of Crown Forestry Licence SA57A/750 created by Instrument 8957349.14 |
 |  |  | Subject to a Variation of Crown Forestry Licence SA57A/750 created by Instrument 9226672.4 |
 |  |  | Subject to a Protective Covenant created by B251339.2 and held in Computer Interest Register SA57A/751 |
-|  |  | Subject to a notice pursuant to section 195(2) of the Climate Change Response Act 2002 created by Instrument 8772419.1 |
+|  |  | Subject to a notice pursuant to [section 195(2)](../2002/40-climate-change-response-act-2002.md#DLM1662799) of the Climate Change Response Act 2002 created by Instrument 8772419.1 |
 |  |  | Subject to a Forestry Right created by Instrument 8954914.1 |
 |  |  | Subject to a Variation of *profit à prendre* 8954914.1 created by Instrument 9179966.1 |
 |  |  | Together with a right of way easement created by Easement Instrument 8241609.1 |
@@ -2191,7 +2197,7 @@ Amend the [Lake Waikaremoana Act 1971](../1971/152-lake-waikaremoana-act-1971.md
 |  |  | Subject to a Variation of Crown Forestry Licence SA52D/450 created by Instrument B558475.33 |
 |  |  | Subject to a Variation of Crown Forestry Licence SA52D/450 created by Instrument 8957349.11 |
 |  |  | Subject to a Variation of Crown Forestry Licence SA52D/450 created by Instrument 9226672.16 |
-|  |  | Subject to a notice pursuant to section 195(2) of the Climate Change Response Act 2002 created by Instrument 8772394.1 |
+|  |  | Subject to a notice pursuant to [section 195(2)](../2002/40-climate-change-response-act-2002.md#DLM1662799) of the Climate Change Response Act 2002 created by Instrument 8772394.1 |
 |  |  | Subject to a Forestry Right created by Instrument 8954914.1 |
 |  |  | Subject to a Variation of *profit à prendre* 8954914.1 created by Instrument 9179966.1 |
 |  |  | Together with a right of way easement created by Easement Instrument 8212199.1 and held in Computer Interest Register 482467 (as partially surrendered by Easement Instrument 9224886.3) |
@@ -2298,21 +2304,25 @@ Replace [section 14](../1971/152-lake-waikaremoana-act-1971.md#DLM405574) with:
 >
 > (3) Any necessary expenses incurred in negotiating the lease and carrying out the requirements of this Act may be met from the rent payable under the lease before it is paid to the Tūhoe Charitable Trust Board as trustee of the Tūhoe Charitable Trust and the Wairoa-Waikaremoana Maori Trust Board respectively.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Tūhoe Claims Settlement Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Tūhoe Claims Settlement Act 2014 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
