@@ -9,19 +9,19 @@ assent: "2012-04-05"
 
 # Ngāti Whare Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/28/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/28/en/2022-04-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 5 April 2012
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -121,9 +121,9 @@ This Act binds the Crown.
 
 (6) Ngāti Whare generally lived in peace with their neighbours. At times, however, Ngāti Whare hapū fought against their neighbours and sometimes they allied with their neighbours against common foes. In the 1820s Ngāti Whare were drawn into the wars which ranged throughout New Zealand, as access to muskets upset existing relationships between hapū and iwi. The disruption caused by the fighting and the complex alliances that were made and remade in this period was considerable. By the mid 1830s more stable relationships between Ngāti Whare and their neighbours were reinstated, often with the assistance of peace-making marriages. Ngāti Whare continued to occupy their lands largely as before.
 
-(7) Ngāti Whare did not sign the Treaty of Waitangi. Ngāti Whare visited places of early European settlement, such as Whakatane, Tūranganui-a-Kiwa and Ahuriri in the Hawke's Bay where they were exposed to new ideas and practices such as literacy. They also worked and traded goods in the developing colonial economy.
+(7) Ngāti Whare did not sign the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834). Ngāti Whare visited places of early European settlement, such as Whakatane, Tūranganui-a-Kiwa and Ahuriri in the Hawke's Bay where they were exposed to new ideas and practices such as literacy. They also worked and traded goods in the developing colonial economy.
 
-(8) In the two decades following the signing of the Treaty of Waitangi the Crown did not try to exercise any form of authority in the Urewera region, including over Ngāti Whare. Ngāti Whare did not sell any of their land. The only European presence was the missionary James Preece and his family, from 1847 to 1852, who resided on land that Ngāti Whare gifted near their kāinga Ahikereru. After Preece’s departure Ngāti Whare continued to practise the Christian faith, led by their own teachers.
+(8) In the two decades following the signing of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) the Crown did not try to exercise any form of authority in the Urewera region, including over Ngāti Whare. Ngāti Whare did not sell any of their land. The only European presence was the missionary James Preece and his family, from 1847 to 1852, who resided on land that Ngāti Whare gifted near their kāinga Ahikereru. After Preece’s departure Ngāti Whare continued to practise the Christian faith, led by their own teachers.
 
 **War in the Waikato**
 
@@ -186,7 +186,7 @@ This Act binds the Crown.
 
 **The Seddon Agreement 1894–1895 and the Urewera District Native Reserve Act 1896**
 
-(32) In 1894 a delegation led by Premier Richard Seddon travelled through Te Urewera. Seddon wanted to hear the views of Urewera groups on a range of issues. All land in Te Urewera was still held under Māori customary title and Seddon also wanted to explain Crown policy on issues relating to Māori land and prosperity, in particular in relation to the determination of title. When visiting Ngāti Whare, Seddon argued that benefits would flow to Ngāti Whare if title to their lands was determined. He stated that the Crown would act as a ‘protector’ for Ngāti Whare, as set out in the Treaty of Waitangi. Ngāti Whare responded positively to these suggestions and agreed to enter further discussions.
+(32) In 1894 a delegation led by Premier Richard Seddon travelled through Te Urewera. Seddon wanted to hear the views of Urewera groups on a range of issues. All land in Te Urewera was still held under Māori customary title and Seddon also wanted to explain Crown policy on issues relating to Māori land and prosperity, in particular in relation to the determination of title. When visiting Ngāti Whare, Seddon argued that benefits would flow to Ngāti Whare if title to their lands was determined. He stated that the Crown would act as a ‘protector’ for Ngāti Whare, as set out in the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834). Ngāti Whare responded positively to these suggestions and agreed to enter further discussions.
 
 (33) Crown officials met with Te Urewera leaders in Ruatoki in January 1895 and advised that trigonometrical survey work would be carried out through Te Urewera in the near future. Survey work began in April 1895. Ngāti Whare and other Urewera Māori were fearful that consequences of the surveying would be land loss. Ngāti Whare obstructed the survey party at Te Whāiti. The Crown responded by sending soldiers to occupy Te Whāiti among other places.
 
@@ -294,7 +294,7 @@ This Act binds the Crown.
 
 **The End of the Forest Service and the Handover of Minginui**
 
-(74) In 1984 the Whirinaki Conservation Park (commonly referred to as the Whirinaki Forest Park) was established and shortly thereafter the Crown stopped the felling of indigenous timber. From early 1985 the Forest Service was restructured, ultimately into three new organisations: the Ministry of Forestry, the New Zealand Forestry Corporation and the Department of Conservation. In 1987 most of the Whirinaki Conservation Park was transferred to the Department of Conservation to be preserved as an ecological reserve. The balance of the Park was allocated to ongoing commercial use under the Crown Forestry Licence regime set out in the Crown Forest Assets Act 1989.
+(74) In 1984 the Whirinaki Conservation Park (commonly referred to as the Whirinaki Forest Park) was established and shortly thereafter the Crown stopped the felling of indigenous timber. From early 1985 the Forest Service was restructured, ultimately into three new organisations: the Ministry of Forestry, the New Zealand Forestry Corporation and the Department of Conservation. In 1987 most of the Whirinaki Conservation Park was transferred to the Department of Conservation to be preserved as an ecological reserve. The balance of the Park was allocated to ongoing commercial use under the Crown Forestry Licence regime set out in the [Crown Forest Assets Act 1989](../1989/99-crown-forest-assets-act-1989.md#DLM191768).
 
 (75) The New Zealand Forestry Corporation, established on 1 April 1987, did not wish to provide housing for their employees and support forestry communities such as Minginui. Minginui residents who had been employed by the Forest Service were no longer required. There were significant job losses as a result. Unemployment in Minginui was recorded at 51 percent in April 1987 and estimated at 95 percent in late 1988 after the last private mill closed. Many of those made redundant were Ngāti Whare.
 
@@ -314,7 +314,7 @@ This Act binds the Crown.
 
 (1) The Crown acknowledges that it has failed to address the long standing grievances of Ngāti Whare in an appropriate way and that recognition of these grievances is long overdue.
 
-(2) The Crown acknowledges that Ngāti Whare did not sign the Treaty of Waitangi in 1840 and that by 1864, when Ngāti Whare were involved in fighting against the Crown alongside the Kingitanga, Ngāti Whare and the Crown had not established a relationship from which Ngāti Whare felt a meaningful duty of allegiance to the Crown could be derived.
+(2) The Crown acknowledges that Ngāti Whare did not sign the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) in 1840 and that by 1864, when Ngāti Whare were involved in fighting against the Crown alongside the Kingitanga, Ngāti Whare and the Crown had not established a relationship from which Ngāti Whare felt a meaningful duty of allegiance to the Crown could be derived.
 
 (3) The Crown acknowledges that from 1868 war was brought to Te Urewera as the Crown sought to apprehend Te Kooti and Ngāti Whare chose to support Te Kooti, seeing him as a prophet and identifying with the injustice of his detention without trial by the Crown.
 
@@ -327,7 +327,7 @@ This Act binds the Crown.
 - (e) the failure to provide sufficiently for all those kept in exile at Te Pūtere; and
 - (f) that Ngāti Whare were not compensated for the impacts of any excessive Crown actions.
 
-(5) The Crown acknowledges that its actions during and after its 1869 attack on Te Harema pā as set out in subsection (4) had a destructive effect on the mana, social structure, and well-being of Ngāti Whare. The Crown acknowledges that its conduct showed reckless disregard for Ngāti Whare, went beyond what was necessary or appropriate in these circumstances, and was in breach of the Treaty of Waitangi and its principles.
+(5) The Crown acknowledges that its actions during and after its 1869 attack on Te Harema pā as set out in subsection (4) had a destructive effect on the mana, social structure, and well-being of Ngāti Whare. The Crown acknowledges that its conduct showed reckless disregard for Ngāti Whare, went beyond what was necessary or appropriate in these circumstances, and was in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
 
 (6) The Crown acknowledges the sense of grievance suffered by Ngāti Whare and the distress to generations of Ngāti Whare who have carried the stigma of being labelled rebels by the Crown.
 
@@ -337,7 +337,7 @@ This Act binds the Crown.
 - (b) Ngāti Whare, due to their allegiance to Te Whitu Tekau, consistently opposed the introduction and operation of the native land laws and did not participate in the Native Land Court processes as an iwi for lands in which they had mana/ahi kaa; and
 - (c) Ngāti Whare's non-participation resulted in their rights to these lands not being fully recognised; and
 - (d) Ngāti Whare's non-participation resulted in Ngāti Whare being deprived of access to their traditional sources of food and to resources that might have been developed in future years; and
-- (e) it failed to consider the impact of Ngāti Whare's non-participation in the Native Land Court processes on them and did not act to remedy the prejudicial effects on Ngāti Whare. In so doing the Crown failed to actively protect the interests of Ngāti Whare in land they wished to retain and this was a breach of the Treaty of Waitangi and its principles.
+- (e) it failed to consider the impact of Ngāti Whare's non-participation in the Native Land Court processes on them and did not act to remedy the prejudicial effects on Ngāti Whare. In so doing the Crown failed to actively protect the interests of Ngāti Whare in land they wished to retain and this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
 
 (8) The Crown acknowledges that its 1894–1895 discussions with Ngāti Whare and other Urewera Māori were conducted in good faith by both parties. The resulting Urewera District Native Reserve Act 1896 sought to promote tribal autonomy and good governance and to protect land ownership.
 
@@ -348,11 +348,11 @@ This Act binds the Crown.
 - (c) undermined the governance of the reserve and circumvented the protective mechanisms of communal decision making by commencing the purchase of individual interests within the Te Whāiti block between 1915 and 1921 without the collective control of its actions by the General Committee; and
 - (d) hindered Ngāti Whare from commercially exploiting the timber on their land or partitioning their interests from those of the Crown prior to the introduction of the Consolidation Scheme in 1921.
 
-(10) The Crown acknowledges that the actions set out in subsection (9) undermined the Crown's relationship with Ngāti Whare and were a breach of the Treaty of Waitangi and its principles.
+(10) The Crown acknowledges that the actions set out in subsection (9) undermined the Crown's relationship with Ngāti Whare and were a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
 
 (11) The Crown acknowledges that its purchasing of individual interests in the Te Whāiti block left Ngāti Whare virtually landless and that their land holdings were further diminished as a result of the Urewera Consolidation Scheme when the Crown required those Ngāti Whare who managed to retain their lands to pay for survey and roading costs in land.
 
-(12) The Crown acknowledges that the cumulative effect of its actions has alienated Ngāti Whare from their lands hindering their economic, social, and cultural development. The Crown acknowledges that its failure to ensure that Ngāti Whare retained sufficient land for their present and future needs was a breach of the Treaty of Waitangi and its principles.
+(12) The Crown acknowledges that the cumulative effect of its actions has alienated Ngāti Whare from their lands hindering their economic, social, and cultural development. The Crown acknowledges that its failure to ensure that Ngāti Whare retained sufficient land for their present and future needs was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
 
 (13) The Crown acknowledges that the people of New Zealand benefited from the milling of timber on lands alienated from Ngāti Whare and that, following the creation of Whirinaki Conservation Park in 1984, all of New Zealand has benefited from the preservation of the native forest and promotion of the conservation of those lands.
 
@@ -370,7 +370,7 @@ This Act binds the Crown.
 
 (1) The Crown recognises that until now it has failed to address the longstanding grievances of Ngāti Whare in an appropriate way and that the Crown’s recognition of these grievances is long overdue. Accordingly, the Crown makes the following apology to Ngāti Whare and to their ancestors and descendants.
 
-(2) The Crown profoundly regrets and unreservedly apologises to Ngāti Whare for the breaches of the Treaty of Waitangi, and its principles, acknowledged above.
+(2) The Crown profoundly regrets and unreservedly apologises to Ngāti Whare for the breaches of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), and its principles, acknowledged above.
 
 (3) The Crown deeply regrets the loss of lives, destruction, and harm inflicted on Ngāti Whare during and after its 1869 attack on Te Harema pā and unreservedly apologises to Ngāti Whare for its actions.
 
@@ -415,7 +415,7 @@ In this Act, unless the context otherwise requires,—
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (c) a day in the period commencing on 25 December in any year and ending with 15 January in the following year; and
 - (d) the days observed as the anniversaries of the provinces of Auckland and Wellington
@@ -524,7 +524,7 @@ In this Act, unless the context otherwise requires,—
 
 **protected land** means land in respect of which a direction has been made under [section 104(3)(a)](#DLM4340188)
 
-**protocol** means a protocol issued under [section 42(1)(a)](#DLM4340100), including any amendments made under [section 42(1)(b)](#DLM4340100)
+**protocol** means a protocol issued under [section 42(1)(a)](#DLM4340100), including any amendments made under section 42(1)(b)
 
 **regeneration land** means together the following sites:
 
@@ -590,7 +590,7 @@ In this Act, unless the context otherwise requires,—
 
 **supplementary deed of settlement** means the supplementary deed of settlement in relation to the Rangitaiki River between the Crown and Ngāti Whare
 
-**taonga tūturu** has the meaning given to it in section 2(1) of the Protected Objects Act 1975
+**taonga tūturu** has the meaning given to it in [section 2(1)](../1975/41-antiquities-act-1975.md#DLM432125) of the Protected Objects Act 1975
 
 **taonga tūturu protocol**—
 
@@ -654,6 +654,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 10 **business day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 10 **business day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 10 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 10 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
@@ -687,7 +688,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) Ngāti Whare or a representative entity for Ngāti Whare had at any time before the settlement date or at the settlement date or may have at any time after the settlement date, whether or not the claim has arisen or been considered, researched, registered, notified, or made by or on the settlement date; and
 - (b) is, or is founded on, a right arising—
-  - (i) from the Treaty of Waitangi or its principles; or
+  - (i) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) or its principles; or
   - (ii) under legislation; or
   - (iii) at common law (including common law relating to aboriginal title or customary law); or
   - (iv) from a fiduciary duty; or
@@ -732,7 +733,7 @@ In this Act, unless the context otherwise requires,—
 (4) The rights referred to in subsection (3)(b)—
 
 - (a) are rights that arise—
-  - (i) from the Treaty of Waitangi or its principles; or
+  - (i) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) or its principles; or
   - (ii) under legislation; or
   - (iii) at common law (including common law relating to aboriginal title or customary law); or
   - (iv) from a fiduciary duty; or
@@ -759,7 +760,7 @@ In this Act, unless the context otherwise requires,—
 
 (1) This section amends the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367).
 
-(2) Schedule 3 is amended by inserting the following item in its appropriate alphabetical order: “Ngāti Whare Claims Settlement Act 2012, section 13(3) to (6)”.
+(2) [Schedule 3](../1975/114-treaty-of-waitangi-act-1975.md#DLM1347539) is amended by inserting the following item in its appropriate alphabetical order: “Ngāti Whare Claims Settlement Act 2012, section 13(3) to (6)”.
 
 2012-04-06
 
@@ -1106,7 +1107,7 @@ Nothing in this Act affects—
 
 - (a) the status of Te Whāiti-Nui-a-Toi Canyon or Tūwatawata as part of the Whirinaki Te Pua-a-Tāne Conservation Park; or
 - (b) the status of the park as a specially protected area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609); or
-- (c) the application of the Conservation Act 1987 to the park; or
+- (c) the application of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) to the park; or
 - (d) the administration of the park by the Department of Conservation.
 
 ### Whirinaki regeneration project
@@ -1480,7 +1481,7 @@ In [sections 66 to 69](#DLM4340138),—
 
 #### 67 Publication of new official geographic name
 
-The New Zealand Geographic Board must, as soon as practicable after the settlement date, comply with [section 21(2) and (3)](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065497) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (which relate to public notice) as if the alteration under [section 66](#DLM4340138) of this Act were a determination referred to in [section 21(1)](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065497) of that Act.
+The New Zealand Geographic Board must, as soon as practicable after the settlement date, comply with [section 21(2) and (3)](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065497) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (which relate to public notice) as if the alteration under [section 66](#DLM4340138) of this Act were a determination referred to in section 21(1) of that Act.
 
 <a id="DLM4340140"></a>
 
@@ -1827,7 +1828,7 @@ Each cultural redress property vests under this Act subject to, or together with
 (1) The Registrar-General must record on the computer freehold register for—
 
 - (a) a reserve site—
-  - (i) that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but that section 24 of that Act does not apply; and
+  - (i) that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but that [section 24](../1987/65-conservation-act-1987.md#DLM104699) of that Act does not apply; and
   - (ii) that the land is subject to [sections 94(3)](#DLM4340174) and [100](#DLM4340182) of this Act; and
 - (b) any other cultural redress property that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987.
 
@@ -1940,7 +1941,7 @@ If a provision in this Act has the same effect for a jointly vested site as a pr
 
 (1) The CNI forests sites were vested in CNI Iwi Holdings Limited under the [Central North Island Forests Land Collective Settlement Act 2008](../2008/99-central-north-island-forests-land-collective-settlement-act-2008.md#DLM1378400).
 
-(2) The vesting of the CNI forests sites under this Act is deemed to be a transfer from CNI Iwi Holdings Limited to the trustees of Te Rūnanga o Ngāti Whare under paragraph 10 of Schedule 3 of the deed of trust, as defined in section 4 of the [Central North Island Forests Land Collective Settlement Act 2008](../2008/99-central-north-island-forests-land-collective-settlement-act-2008.md#DLM1378400).
+(2) The vesting of the CNI forests sites under this Act is deemed to be a transfer from CNI Iwi Holdings Limited to the trustees of Te Rūnanga o Ngāti Whare under paragraph 10 of Schedule 3 of the deed of trust, as defined in [section 4](../2008/99-central-north-island-forests-land-collective-settlement-act-2008.md#DLM1378415) of the Central North Island Forests Land Collective Settlement Act 2008.
 
 (3) The vesting of the CNI forests sites under this Act is subject to the trustees of Te Rūnanga o Ngāti Whare, and in relation to the Te Rake Pā site the trustees of Te Rūnanga o Ngāti Whare and the trustees of Te Rūnanga o Ngāti Manawa, entering into a deed of covenant (or deeds of covenant as applicable), in the form set out in Part 9 of the schedule to the deed of settlement, under which, in assuming the owner's interest in those sites, they agree in favour of the other parties to the Kaingaroa Forest Road Network deed dated 3 June 2009 and the deed in relation to reciprocal access over Bonisch Road and the Kaingaroa Forest Road Network dated 26 June 2009 (or any amended or replacement deeds) to be bound by the terms of those deeds, while those deeds each remain in force and to the extent applicable to those sites.
 
@@ -2405,7 +2406,7 @@ The following process applies to the preparation of a draft of the River Documen
 
 (4) If the Forum considers as a result of the review that the River Document should be amended in a material way, the amendment must be prepared and approved in accordance with [sections 125 to 127](#DLM4340217).
 
-(5) If the Forum considers the River Document should be amended in a way that is not material, the amendment may be approved under [section 127(2)](#DLM4340219), and the Forum must comply with [section 127(3) to (5)](#DLM4340219).
+(5) If the Forum considers the River Document should be amended in a way that is not material, the amendment may be approved under [section 127(2)](#DLM4340219), and the Forum must comply with section 127(3) to (5).
 
 ### Recognition of tuna
 
@@ -2526,21 +2527,25 @@ The joint management agreement with the Bay of Plenty Regional Council must incl
 | Te Pukemohoao Kāinga | *South Auckland Land District - Whakatane District*<br>1.1751 hectares, more or less, being Section 1 SO 428390. Part GN S372705. |  |
 | Matuatahi Pā | *South Auckland Land District - Whakatane District*<br>0.8778 hectares, more or less, being Section 1 SO 428389. Part GN S372705. |  |
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Ngāti Whare Claims Settlement Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Ngāti Whare Claims Settlement Act 2012 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
