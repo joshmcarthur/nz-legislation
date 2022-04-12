@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Te Roroa Claims Settlement Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/100-te-roroa-claims-settlement-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/100-te-roroa-claims-settlement-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/100-te-roroa-claims-settlement-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/100/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/100-te-roroa-claims-settlement-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/100-te-roroa-claims-settlement-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/100-te-roroa-claims-settlement-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/100/en/2022-04-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 29 September 2008
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 <a id="DLM1132305"></a>
 
@@ -43,7 +43,7 @@ This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 #### Treaty of Waitangi
 
-(6) By 1840, there was a steady trade in the far north, primarily based on the extraction of timber and kauri gum. The timber trade on Te Roroa lands began in the south on their Northern Wairoa lands. Te Roroa rangatira Te Pana Ruka, Wiremu Whangaroa, Timoti Takare (of Waimamaku) and Hamiora Paekoraha (of Waipoua) signed the Treaty of Waitangi at Hokianga on 6 February 1840. A fifth Te Roroa rangatira Matiu Tauhara, signed at Kaitaia on 28 April 1840. Te Roroa supported the Crown in the Northern War (1845–1846) when some Te Roroa joined their kinsmen and the Crown against northern iwi:
+(6) By 1840, there was a steady trade in the far north, primarily based on the extraction of timber and kauri gum. The timber trade on Te Roroa lands began in the south on their Northern Wairoa lands. Te Roroa rangatira Te Pana Ruka, Wiremu Whangaroa, Timoti Takare (of Waimamaku) and Hamiora Paekoraha (of Waipoua) signed the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) at Hokianga on 6 February 1840. A fifth Te Roroa rangatira Matiu Tauhara, signed at Kaitaia on 28 April 1840. Te Roroa supported the Crown in the Northern War (1845–1846) when some Te Roroa joined their kinsmen and the Crown against northern iwi:
 
 #### Te Kopuru cession
 
@@ -157,7 +157,7 @@ This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 #### Waitangi Tribunal claim
 
-(53) In 1987, following an amendment to the Treaty of Waitangi Act 1975, Te Roroa lodged a claim with the Waitangi Tribunal to investigate their Treaty grievances:
+(53) In 1987, following an amendment to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367), Te Roroa lodged a claim with the Waitangi Tribunal to investigate their Treaty grievances:
 
 (54) Between 1987 and 1990 several Te Roroa claims were lodged with the Waitangi Tribunal, including those by Turoro Raniera (Lovey) Te Rore Taoho and E D Nathan on behalf of Te Roroa at Kaihu; Alex Nathan and Manos Nathan on behalf of Te Roroa at Waipoua; Ropata Parore Te Awha on behalf of Te Roroa at Kaihu and Emily Paniora on behalf of Te Roroa at Waimamaku:
 
@@ -237,11 +237,11 @@ This Act binds the Crown.
 - (b) defines terms used in this Act, including key terms such as **Te Roroa** and **Te Roroa historical claims**; and
 - (c) provides that the settlement of the Te Roroa historical claims is final and deals with related issues, including—
   - (i) the effect of the settlement on the jurisdiction of a court, tribunal, or other judicial body to consider the Te Roroa historical claims; and
-  - (ii) provision for consequential amendments to the Treaty of Waitangi Act 1975; and
+  - (ii) provision for consequential amendments to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367); and
   - (iii) the effect of the settlement on certain resumptive memorials; and
   - (iv) miscellaneous matters relating to the settlement, including the exclusion of the limit on the duration of a trust and the timing of actions or matters provided for in this Act.
 
-(3) Part 2 provides for cultural redress and includes provisions relating to the following matters:
+(3) [Part 2](#DLM1132459) provides for cultural redress and includes provisions relating to the following matters:
 
 - (a) the issue, amendment, and cancellation of protocols to the trustees of the Manawhenua Trust by the Minister of Conservation, the Minister of Fisheries, the Minister of Energy, and the Minister for Arts, Culture and Heritage:
 - (b) the vesting in the trustees of the Manawhenua Trust of the fee simple estate in 15 cultural redress properties:
@@ -249,7 +249,7 @@ This Act binds the Crown.
 - (d) a statutory acknowledgement by the Crown of the statements made by Te Roroa of their particular cultural, spiritual, historical, and traditional association with 2 statutory areas:
 - (e) the altering and assigning of place names.
 
-(4) Part 3 provides for commercial redress and includes provisions relating to—
+(4) [Part 3](#DLM1132572) provides for commercial redress and includes provisions relating to—
 
 - (a) the transfer of the Waipoua Forest and the other commercial redress properties (except Waikara Farm 4, 5, and 6) to the trustees of the Whatu Ora Trust in accordance with the Deed of Settlement; and
 - (b) the transfer of Waikara Farm 4, 5, and 6 to either the trustees of the Whatu Ora Trust or the trustees of the Manawhenua Trust in accordance with the Deed of Settlement.
@@ -272,7 +272,7 @@ This Act binds the Crown.
 
 #### 6 Acknowledgements and apology
 
-Sections 7 and 8 record the acknowledgements and the apology offered by the Crown to Te Roroa in the Deed of Settlement.
+[Sections 7](#DLM1132319) and [8](#DLM1132320) record the acknowledgements and the apology offered by the Crown to Te Roroa in the Deed of Settlement.
 
 <a id="DLM1132319"></a>
 
@@ -282,13 +282,13 @@ Sections 7 and 8 record the acknowledgements and the apology offered by the Crow
 
 (2) The Crown acknowledges that Te Roroa have sought redress on a wide range of issues since 1861 and that the Crown has failed to deal with the grievances of Te Roroa in an appropriate way. Recognition of these grievances is long overdue.
 
-(3) The Crown acknowledges that the process used to determine the amount of reparation for the plunder of a store, which led to the cession of land at Te Kopuru, as punishment for the plunder was prejudicial to Te Roroa. The Crown acknowledges that its actions caused the alienation of land in which Te Roroa had interests, that the Crown failed to consider those interests, and that this was a breach of the Treaty of Waitangi and its principles.
+(3) The Crown acknowledges that the process used to determine the amount of reparation for the plunder of a store, which led to the cession of land at Te Kopuru, as punishment for the plunder was prejudicial to Te Roroa. The Crown acknowledges that its actions caused the alienation of land in which Te Roroa had interests, that the Crown failed to consider those interests, and that this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(4) The Crown acknowledges that when it purchased a large amount of land from Te Roroa in 1876 the Crown failed to instigate and follow clear procedures to identify and exclude from sale all the lands Te Roroa indicated to surveyors they wished to retain. This failure to implement proper processes was a breach of the Treaty of Waitangi and its principles.
+(4) The Crown acknowledges that when it purchased a large amount of land from Te Roroa in 1876 the Crown failed to instigate and follow clear procedures to identify and exclude from sale all the lands Te Roroa indicated to surveyors they wished to retain. This failure to implement proper processes was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(5) The Crown acknowledges that the awarding of land to individual Te Roroa rather than to iwi or hapu, made those lands susceptible to partition, fragmentation and alienation. The Crown acknowledges that the operation and impact of the native land laws and the Crown’s continued acquisition of the lands that Te Roroa had retained had a prejudicial effect on those Te Roroa who wished to retain their lands and was a breach of the Treaty of Waitangi and its principles.
+(5) The Crown acknowledges that the awarding of land to individual Te Roroa rather than to iwi or hapu, made those lands susceptible to partition, fragmentation and alienation. The Crown acknowledges that the operation and impact of the native land laws and the Crown’s continued acquisition of the lands that Te Roroa had retained had a prejudicial effect on those Te Roroa who wished to retain their lands and was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(6) The Crown acknowledges that the cumulative effect of the Crown’s actions and omissions has left Te Roroa virtually landless. The alienation of Te Roroa from their lands has also hindered their economic, social and cultural development. The Crown acknowledges that its failure to ensure that Te Roroa retained sufficient land for their present and future needs was a breach of the Treaty of Waitangi and its principles.
+(6) The Crown acknowledges that the cumulative effect of the Crown’s actions and omissions has left Te Roroa virtually landless. The alienation of Te Roroa from their lands has also hindered their economic, social and cultural development. The Crown acknowledges that its failure to ensure that Te Roroa retained sufficient land for their present and future needs was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (7) The Crown acknowledges that the separation of Te Roroa from their wahi tapu and taonga has been a source of great spiritual and emotional pain for Te Roroa. The Crown acknowledges that nga aureretanga o Te Roroa (the continuous crying of Te Roroa) is a result of this separation. The sense of grief and loss suffered by Te Roroa remains today.
 
@@ -300,7 +300,7 @@ The text of the apology offered by the Crown as set out in the Deed of Settlemen
 
 |  |
 | --- |
-| The Crown profoundly regrets its breaches of the Treaty of Waitangi and its principles as detailed above and seeks to atone for those breaches. |
+| The Crown profoundly regrets its breaches of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles as detailed above and seeks to atone for those breaches. |
 
 <a id="DLM1132322"></a>
 
@@ -320,7 +320,7 @@ In this Act, unless the context otherwise requires,—
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s Birthday, and Labour Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (b) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 - (ba) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (c) the days observed as the anniversaries of the provinces of Wellington and Northland
@@ -339,7 +339,7 @@ In this Act, unless the context otherwise requires,—
 
 **Crown** has the same meaning as in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
-**Crown owned mineral** means a mineral (as that term is defined in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991) that is the property of the Crown under [section 10](../1991/70-crown-minerals-act-1991.md#DLM246310) or [11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991 or over which the Crown has jurisdiction under the Continental Shelf Act 1964
+**Crown owned mineral** means a mineral (as that term is defined in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991) that is the property of the Crown under [section 10](../1991/70-crown-minerals-act-1991.md#DLM246310) or [11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991 or over which the Crown has jurisdiction under the [Continental Shelf Act 1964](../1964/28-continental-shelf-act-1964.md#DLM351638)
 
 **cultural redress properties** has the meaning set out in [section 26](#DLM1132476)
 
@@ -404,7 +404,7 @@ In this Act, unless the context otherwise requires,—
 - (b) the Minister of Conservation:
 - (c) the Minister of Energy:
 - (d) the Minister of Fisheries:
-- (e) any other Minister of the Crown who is authorised by the Prime Minister to exercise powers and perform functions and duties under subpart 1 of Part 2
+- (e) any other Minister of the Crown who is authorised by the Prime Minister to exercise powers and perform functions and duties under [subpart 1](#DLM1132460) of Part 2
 
 **responsible Ministers**, in [Part 3](#DLM1132572), has the meaning set out in [section 87](#DLM1132573)
 
@@ -490,6 +490,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 10 **business day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 10 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 10 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 10 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
@@ -530,7 +531,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) means every claim (whether or not the claim has arisen or been considered, researched, registered, notified, or made by or on the settlement date) that Te Roroa (or a representative entity) had at, or at any time before, the settlement date, or may have at any time after the settlement date, and that—
   - (i) is, or is founded on, a right arising—
-    - (A) from the Treaty of Waitangi or the principles of the Treaty of Waitangi; or
+    - (A) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) or the principles of the Treaty of Waitangi; or
     - (B) under legislation; or
     - (C) at common law (including aboriginal title or customary law); or
     - (D) from fiduciary duty; or
@@ -712,7 +713,7 @@ Protocols do not restrict—
 
 (1) The Crown must comply with a protocol while it is in force.
 
-(2) If the Crown fails, without good cause, to comply with a protocol, the trustees of the Manawhenua Trust may, subject to the Crown Proceedings Act 1950, enforce the protocol.
+(2) If the Crown fails, without good cause, to comply with a protocol, the trustees of the Manawhenua Trust may, subject to the [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466), enforce the protocol.
 
 (3) Despite subsection (2), damages or any form of monetary compensation are not available as a remedy for failure by the Crown to comply with a protocol.
 
@@ -736,7 +737,7 @@ Protocols do not restrict—
 
 (3) The Te Roroa–DOC Protocol does not have the effect of granting, creating, or providing evidence of an estate or interest in, or rights relating to, land held, managed, or administered, or flora or fauna managed or administered, under—
 
-- (a) the Conservation Act 1987; or
+- (a) the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609); or
 - (b) the statutes listed in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act.
 
 ### Te Roroa–Fisheries Protocol
@@ -754,10 +755,10 @@ Protocols do not restrict—
 
 (3) The Te Roroa–Fisheries Protocol does not have the effect of granting, creating, or providing evidence of an estate or interest in, or rights relating to, assets or other property rights held, managed, or administered under—
 
-- (a) the Fisheries Act 1996; or
-- (b) the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992; or
-- (c) the Maori Fisheries Act 2004; or
-- (d) the Maori Commercial Aquaculture Claims Settlement Act 2004.
+- (a) the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191); or
+- (b) the [Treaty of Waitangi (Fisheries Claims) Settlement Act 1992](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281432); or
+- (c) the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463); or
+- (d) the [Maori Commercial Aquaculture Claims Settlement Act 2004](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348).
 
 (4) In this section, **fisheries plan** means a plan approved or amended under [section 11A](../1996/88-fisheries-act-1996.md#DLM395502) of the Fisheries Act 1996.
 
@@ -775,7 +776,7 @@ Protocols do not restrict—
 (2) The noting of the Te Roroa–MED Protocol is—
 
 - (a) for the purpose of public notice only; and
-- (b) not an amendment to the minerals programme for the purposes of the Crown Minerals Act 1991.
+- (b) not an amendment to the minerals programme for the purposes of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
 
 (3) The Te Roroa–MED Protocol does not have the effect of granting, creating, or providing evidence of an estate or interest in, or rights relating to, any Crown owned mineral.
 
@@ -845,12 +846,12 @@ In this subpart,—
 
 (2) The road referred to in subsection (1)—
 
-- (a) is vested in the Crown as a conservation area under the Conservation Act 1987; and
+- (a) is vested in the Crown as a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609); and
 - (b) forms part of Kawerua.
 
 (3) To avoid doubt, [section 345(3)](../1974/66-local-government-act-1974.md#DLM420626) of the Local Government Act 1974 does not apply to the stopping of the road under subsection (1).
 
-(4) Kawerua ceases to be a conservation area under the Conservation Act 1987.
+(4) Kawerua ceases to be a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
 
 (5) The fee simple estate in Kawerua vests in the trustees of the Manawhenua Trust.
 
@@ -1111,13 +1112,13 @@ The vesting of each cultural redress property is subject to the encumbrances (if
 
 #### 45 Right of access over Kawerua must be noted on title
 
-The Registrar-General must note a memorial on the computer freehold register for Kawerua that it is subject to section 30 (which relates to the right of access across Kawerua to the landlocked land).
+The Registrar-General must note a memorial on the computer freehold register for Kawerua that it is subject to [section 30](#DLM1132484) (which relates to the right of access across Kawerua to the landlocked land).
 
 <a id="DLM1132515"></a>
 
 #### 46 Minister of Conservation may grant easements
 
-(1) The Minister of Conservation may grant all easements required by the Deed of Settlement in relation to cultural redress properties over lands held under the Conservation Act 1987 for conservation purposes.
+(1) The Minister of Conservation may grant all easements required by the Deed of Settlement in relation to cultural redress properties over lands held under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) for conservation purposes.
 
 (2) An easement granted under subsection (1)—
 
@@ -1448,7 +1449,7 @@ The purpose or classification of an area as a national park, conservation area, 
 
 (1) On and from the effective date, a relevant consent authority must have regard to a statutory acknowledgement relating to a statutory area in forming an opinion, in accordance with [sections 93 to 94C](../1991/69-resource-management-act-1991.md#DLM234301) of the Resource Management Act 1991, as to whether the trustees of the Manawhenua Trust are persons who may be adversely affected by the granting of a resource consent for activities within, adjacent to, or impacting directly on the statutory area.
 
-(2) Subsection (1) does not limit the obligations of a relevant consent authority under the Resource Management Act 1991.
+(2) Subsection (1) does not limit the obligations of a relevant consent authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <a id="DLM1132550"></a>
 
@@ -1456,7 +1457,7 @@ The purpose or classification of an area as a national park, conservation area, 
 
 (1) On and from the effective date, the Environment Court must have regard to a statutory acknowledgement relating to a statutory area in determining under [section 274](../1991/69-resource-management-act-1991.md#DLM237755) of the Resource Management Act 1991 whether the trustees of the Manawhenua Trust are persons having an interest in the proceedings greater than the public generally in respect of an application for a resource consent for activities within, adjacent to, or impacting directly on the statutory area.
 
-(2) Subsection (1) does not limit the obligations of the Environment Court under the Resource Management Act 1991.
+(2) Subsection (1) does not limit the obligations of the Environment Court under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <a id="DLM1132551"></a>
 
@@ -1513,7 +1514,7 @@ The purpose or classification of an area as a national park, conservation area, 
 
 (5) This section does not affect the obligation of a relevant consent authority to—
 
-- (a) notify an application in accordance with [sections 93 and 94C](../1991/69-resource-management-act-1991.md#DLM234301) of the Resource Management Act 1991:
+- (a) notify an application in accordance with [sections 93](../1991/69-resource-management-act-1991.md#DLM234301) and [94C](../1991/69-resource-management-act-1991.md#DLM234321) of the Resource Management Act 1991:
 - (b) form an opinion as to whether the trustees of the Manawhenua Trust are persons that are likely to be adversely affected under those sections.
 
 <a id="DLM1132556"></a>
@@ -1750,7 +1751,7 @@ In this Part,—
 
 #### 88 Transfer of Waipoua Forest
 
-Despite anything in the Crown Forest Assets Act 1989 and to give effect to clause 12.2.1 of the Deed of Settlement in relation to the Waipoua Forest, the Crown (acting through the responsible Ministers) is authorised to do 1 or more of the following:
+Despite anything in the [Crown Forest Assets Act 1989](../1989/99-crown-forest-assets-act-1989.md#DLM191768) and to give effect to clause 12.2.1 of the Deed of Settlement in relation to the Waipoua Forest, the Crown (acting through the responsible Ministers) is authorised to do 1 or more of the following:
 
 - (a) transfer the fee simple estate in the Waipoua Forest to the trustees of the Whatu Ora Trust:
 - (b) sign a transfer instrument or other document, or do any other thing, to effect the transfer.
@@ -1784,10 +1785,10 @@ After the Waipoua Forest is transferred to the trustees of the Whatu Ora Trust u
 
 #### 92 Crown may grant easements and forestry right over Waipoua Forest
 
-Despite the Crown Forest Assets Act 1989, the responsible Ministers may, by or on the settlement date, sign and grant—
+Despite the [Crown Forest Assets Act 1989](../1989/99-crown-forest-assets-act-1989.md#DLM191768), the responsible Ministers may, by or on the settlement date, sign and grant—
 
 - (a) easements over any part or parts of the Waipoua Forest on the terms and conditions set out in Part 2 of Schedule 9 of the Deed of Settlement; and
-- (b) the forestry right in accordance with the Forestry Rights Registration Act 1983.
+- (b) the forestry right in accordance with the [Forestry Rights Registration Act 1983](../1983/42-forestry-rights-registration-act-1983.md#DLM72448).
 
 <a id="DLM1132626"></a>
 
@@ -1971,7 +1972,7 @@ That part of the Waipoua Forest: Former Department of Conservation Headquarters 
 
 #### 104 Minister of Conservation may grant easements
 
-(1) The Minister of Conservation may grant all easements required by the Deed of Settlement in relation to lands held under the Conservation Act 1987 for conservation purposes.
+(1) The Minister of Conservation may grant all easements required by the Deed of Settlement in relation to lands held under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) for conservation purposes.
 
 (2) An easement granted under subsection (1)—
 
@@ -2085,6 +2086,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
