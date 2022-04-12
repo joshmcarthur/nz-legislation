@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 5 May 2002
 
@@ -176,7 +176,7 @@ The purposes of this Act are—
 
 **minimum period of imprisonment** means the period of imprisonment that the court has, under [section 86](#DLM136450), [86D(4)](#DLM3023017), [86E(4)(a)](#DLM3023018), [89](#DLM136461), or [103](#DLM136499), ordered that an offender must serve before he or she can be released under [subpart 2](10-parole-act-2002.md#DLM138435) of Part 1 of the Parole Act 2002
 
-**non-release day** means a Saturday, a Sunday, Christmas Day, Boxing Day, New Year's Day, the second day of January, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and, in respect of a particular place where an offender is serving a sentence of community detention or home detention, the anniversary day of the region in which that place is situated
+**non-release day** means a Saturday, a Sunday, Christmas Day, Boxing Day, New Year's Day, the second day of January, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, Labour Day, and, in respect of a particular place where an offender is serving a sentence of community detention or home detention, the anniversary day of the region in which that place is situated
 
 **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
 
@@ -279,6 +279,7 @@ The purposes of this Act are—
 - Section 4(1) **medical practitioner**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **minimum period of imprisonment**: amended, on 1 June 2010, by [section 5](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836303) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
 - Section 4(1) **non-release day**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 4(1) **non-release day**: amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 4(1) **nurse**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **post-detention conditions**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
@@ -9146,6 +9147,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
 
