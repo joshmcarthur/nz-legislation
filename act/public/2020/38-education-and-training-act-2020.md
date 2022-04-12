@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2022
+**Version as at:** 12 April 2022
 
 **Assent:** 31 July 2020
 
@@ -19559,7 +19559,7 @@ MSD may use the following information as specified:
 - (a) be removed from office by the Minister by notice in the *Gazette* for inability to adequately perform the duties of office, bankruptcy, neglect of duty, or misconduct, proved to the Minister’s satisfaction; and
 - (b) resign by written notice to the Minister.
 
-(2) A Student Allowance Appeal Authority is a **statutory Board** within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
+(2) A Student Allowance Appeal Authority is a statutory Board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
 
 (3) A person is entitled to receive—
 
@@ -22518,7 +22518,7 @@ The Secretary must, at least once every 3 years after the date on which an enrol
 
 (1) A board must ensure that each school it administers is closed on—
 
-- (a) Saturdays, Sundays, New Year's Day, 2 January, Waitangi Day, Good Friday, Easter Monday, Easter Tuesday, Anzac Day, the Sovereign's birthday, Labour Day, Christmas Day, and Boxing Day; and
+- (a) Saturdays, Sundays, New Year's Day, 2 January, Waitangi Day, Good Friday, Easter Monday, Easter Tuesday, Anzac Day, the Sovereign's birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, Labour Day, Christmas Day, and Boxing Day; and
 - (b) the day observed as anniversary day in the locality in which the school is situated; and
 - (c) if 1 January falls on a Friday, the following Monday; and
 - (d) if 1 January falls on a Saturday or a Sunday, the following Monday and Tuesday; and
@@ -22548,6 +22548,7 @@ The Secretary must, at least once every 3 years after the date on which an enrol
 
 <details><summary>Amendment history</summary>
 
+- Schedule 21 clause 3(1)(a): amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Schedule 21 clause 3(2): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 21 clause 3(3): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 21 clause 3(5): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -26154,6 +26155,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 [Education and Training Amendment Act 2021](../2021/58-education-and-training-amendment-act-2021.md#LMS485331) (2021 No 58)
 
