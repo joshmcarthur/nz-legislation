@@ -9,17 +9,17 @@ assent: "2014-07-31"
 
 # Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/52/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/52/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 31 July 2014
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -337,13 +337,19 @@ It is the intention of Parliament that this Act is interpreted in a manner that 
 
 **working day** means a day other than—
 
-- (a) Saturday, Sunday, Waitangi Day (or the following Monday, if the day falls on a Saturday or a Sunday), Good Friday, Easter Monday, Anzac Day (or the following Monday, if the day falls on a Saturday or a Sunday), the Sovereign’s birthday, and Labour Day:
+- (a) Saturday, Sunday, Waitangi Day (or the following Monday, if the day falls on a Saturday or a Sunday), Good Friday, Easter Monday, Anzac Day (or the following Monday, if the day falls on a Saturday or a Sunday), the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day:
 - (b) a day in the period starting on 25 December in a year and ending on 15 January in the following year:
 - (c) the day observed as the anniversary of the province of Auckland or the province of Wellington.
 
 (2) In this Act, unless the context requires another meaning, **improvement** includes utilities infrastructure (for example, water, sewerage, electricity, and telecommunications pipes or lines).
 
 (3) Subsection (2) is for the avoidance of doubt.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(1) **working day** paragraph (a): amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
+
+</details>
 
 <a id="DLM5322474"></a>
 
@@ -4219,21 +4225,25 @@ On and from the specified date, for the purposes of any registration matter rela
 >
 > The land described as the Islington Bay Hall property in Part 2 of Schedule 3 of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
