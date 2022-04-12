@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2020-08-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 August 2020
+**Version as at:** 12 April 2022
 
 **Former title:** Family Courts Rules 2002
 
@@ -24,9 +24,9 @@ At Wellington this 16th day of September 2002
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These rules are administered by the Ministry of Justice.
 
@@ -215,7 +215,7 @@ A rule in the [District Court Rules 2014](../2014/179-district-courts-rules-2014
 
 <details><summary>Amendment history</summary>
 
-- Rule 7(1)(a): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Rule 7(1)(a): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Rule 7(1)(ab): inserted, on 26 April 2005, by [section 46](../../../act/public/2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
@@ -820,7 +820,7 @@ Every document or form to be filed must comply with applicable requirements stat
 - Rule 28(1)(c): amended, on 1 July 2019, by [rule 50(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194102) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 28(2): amended, on 1 July 2019, by [rule 50(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194102) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 28(2)(a): amended, on 1 July 2019, by [rule 50(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194102) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
-- Rule 28(2)(a): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Rule 28(2)(a): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Rule 28(2)(b): amended, on 1 July 2019, by [rule 50(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194102) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 28(3): amended, on 1 July 2019, by [rule 50(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194102) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 28(3)(b): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -1016,7 +1016,7 @@ If an application is made under one of the following family law Acts, [rule 36](
 <details><summary>Amendment history</summary>
 
 - Rule 38(a): amended, on 27 May 2010, by [rule 12](../2010/97-family-courts-amendment-rules-2010.md#DLM2912062) of the Family Courts Amendment Rules 2010 (SR 2010/97).
-- Rule 38(a): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Rule 38(a): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Rule 38(ab): revoked, on 14 August 2018, by [section 40](../../../act/public/2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS26402) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Rule 38(c): revoked, on 14 August 2018, by [section 40](../../../act/public/2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS26402) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 
@@ -2673,7 +2673,7 @@ SR 1992/109 [r 215](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 104 Certain documents must not be served on certain non-working days
 
-A document must not be served on a Sunday, Christmas Day, New Year's Day, Good Friday, or Anzac Day unless—
+A document must not be served on a Sunday, Christmas Day, New Year's Day, Good Friday, Anzac Day, or Te Rā Aro ki a Matariki/Matariki Observance Day unless—
 
 - (a) it is a witness summons; or
 - (b) it is an interlocutory injunction; or
@@ -2688,6 +2688,7 @@ SR 1992/109 [r 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
+- Rule 104: amended, on 12 April 2022, by [wehenga 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Rule 104(d): amended, on 1 July 2019, by [rule 29](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194000) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 104(e)(i): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 104(e)(ii): replaced, on 1 July 2005, by [rule 13](../2005/101-family-courts-amendment-rules-2005.md#DLM326619) of the Family Courts Amendment Rules 2005 (SR 2005/101).
@@ -10590,7 +10591,7 @@ SR 1959/109 [r 5](../1959/109-adoption-regulations-1959.md#DLM13665)
 
 <details><summary>Amendment history</summary>
 
-- Rule 425(1): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Rule 425(1): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
 
@@ -11389,7 +11390,7 @@ Date
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form G 9: replaced, on 1 September 2017, by [rule 31](#DLM144193) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Schedule 1 form G 9: replaced, on 1 September 2017, by [rule 31](../2017/189-family-court-amendment-rules-2017.md#DLM7377242) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
 
@@ -22836,21 +22837,25 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 23 January 2014.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Family Court Rules 2002 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+This is a consolidation of the Family Court Rules 2002 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 [Family Court Amendment Rules (No 2) 2020](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362114) (LI 2020/150)
 
