@@ -9,9 +9,9 @@ assent: "2017-08-14"
 
 # Rangitāne Tū Mai Rā (Wairarapa Tamaki nui-ā-Rua) Claims Settlement Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/38-rangitane-tu-mai-ra-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/38-rangitane-tu-mai-ra-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/38-rangitane-tu-mai-ra-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/38/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/38-rangitane-tu-mai-ra-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/38-rangitane-tu-mai-ra-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/38-rangitane-tu-mai-ra-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/38/en/2022-04-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 14 August 2017
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -195,7 +195,7 @@ This Act binds the Crown.
 (2) E whakaae ana te Karauna—
 
 - (a) nāna i whakaweti, tērā ka whakamutua te noho a te Pākehā ki te Wairarapa ki te kore a Rangitāne e hoko whenua ki te Karauna, e whakarere hoki i ngā rīhi whenua i whai moni ai a Rangitāne, i whai hua tauhokohoko ai hoki i te tekau tau 1840 me ngā tau tōmua o te tekau tau 1850:
-- (b) nāna i kōkiri ētahi hokonga whenua maha tonu i ngā tau 1853–1865 i Wairarapa me Tamaki nui-ā-Rua, ā, i aua hokonga rā, nāna i takahi te Tiriti o Waitangi me ōna mātāpono i runga—
+- (b) nāna i kōkiri ētahi hokonga whenua maha tonu i ngā tau 1853–1865 i Wairarapa me Tamaki nui-ā-Rua, ā, i aua hokonga rā, nāna i takahi [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono i runga—
   - (i) i te korenga ōna i whiwhi i te whakaaetanga o ngā tino tāngata e whai take ana i te hokonga o te poraka o Tautāne, tae atu ki a Hēnare Matua, ki te rangatira i Tautāne, i pīrangi nei ki te pupuri i te whenua; ā
   - (ii) i te korenga ōna i kawe tōtika i āna here mō te whakahaere i ngā tikanga e pā ana ki ngā “koha”, arā, ki ngā “rima paiheneti” i raua atu rā ki ētahi o ngā pukapuka hoko whenua, i mea ai ka whakataha te Karauna i ētahi pūtea hei painga mō ngā iwi kāinga inā hokona atu ai te whenua e te Karauna; ā
   - (iii) i te korenga ōna i āta rūri, i rāhui, i tiaki rānei kia kaua ai e riro atu ki te Pākeha ngā whenua i meatia rā hei rāhui i ētahi o ngā hokonga whenua, me te takaroa koretake nei ki te tuku i ngā karāti mō ngā rāhui ahakoa te oatitanga atu ka pērātia:
@@ -208,21 +208,21 @@ This Act binds the Crown.
 - (a) kāore ia i matapaki ki a Rangitāne i mua i te whakaturetanga o ētahi ture whenua Māori e mea ana ki te whakatakitahi i ngā take whenua Māori i puritia ā-iwi nei i mua; ā
 - (b) he nui ngā nama ka hua ake i ngā mahi a te Kooti Whenua Māori ki te whakariterite taitara, tae atu ki ngā utu rūri me ngā utu kooti, ā, tērā ētahi wā ka hoko whenua a Rangitāne ki te utu i ngā nama a te Kooti; ā
 - (c) ka whakamāmātia te whakawehewehenga me te hokonga o ngā whenua o Rangitāne me ōna hapū nā runga i ngā mahi ka hua i ngā ture whenua Māori ki roto o Te Tapere-nui-o-Whātonga, arā, ki Tamaki nui-ā-Rua, me te Wairarapa, mai i 1865, arā rā, ko te whakawhiwhi whenua ki te tangata takitahi me te whakaāhei i te tangata takitahi ki te hoko whenua me te kore aro ki te iwi, ki te hapū rānei. Nā konei, ka whakatanukutia ngā tikanga a Rangitāne me ōna hapū, he mea hanga i runga i te whakaaro nō te takitini te whenua, te mana kaitiaki rānei i ngā take whenua; ā
-- (d) kāore ia i whai kia tika tana tiaki i ngā tikanga a Rangitāne me ōna hapū, ā, he takahanga tēnei i te Tiriti o Waitangi me ōna mātāpono.
+- (d) kāore ia i whai kia tika tana tiaki i ngā tikanga a Rangitāne me ōna hapū, ā, he takahanga tēnei i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
 
-(4) E whakaae ana hoki te Karauna nāna i takahi te Tiriti o Waitangi me ōna mātāpono i runga i te korenga ōna i whakarite tikanga ā-ture nei mō te whakahaere ngātahitanga o ngā whenua o Rangitāne kia tae rā anō ki te tau 1894, otirā, kua riro kē te nuinga o ngā whenua o Rangitāne i tērā wā.
+(4) E whakaae ana hoki te Karauna nāna i takahi [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono i runga i te korenga ōna i whakarite tikanga ā-ture nei mō te whakahaere ngātahitanga o ngā whenua o Rangitāne kia tae rā anō ki te tau 1894, otirā, kua riro kē te nuinga o ngā whenua o Rangitāne i tērā wā.
 
 **Te Tapere-nui-o-Whātonga i muri i te tau 1865**
 
-(5) E whakaae ana te Karauna, tērā ētahi wā ka kino kē te kaha o tāna akiaki kia hainatia ngā pukapuka hoko i ētahi whenua ki te raki o Te Tapere-nui-o-Whātonga, he mahi ēnei ka takahi i te Tiriti o Waitangi me ōna mātāpono.
+(5) E whakaae ana te Karauna, tērā ētahi wā ka kino kē te kaha o tāna akiaki kia hainatia ngā pukapuka hoko i ētahi whenua ki te raki o Te Tapere-nui-o-Whātonga, he mahi ēnei ka takahi i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
 
-(6) E whakaae ana te Karauna nāna i akiaki ngā rangatira me ngā hapū o Rangitāne ki te hoko i ō rātau hea o roto o te poraka o Mangatainoka ki te tonga o Te Tapere-nui-o-Whātonga, nā runga i te kupu tinihanga i kī ai ko te whakaaetanga utu tārewa he whakaaetanga hoko kē, nā runga hoki i te whakatakotoranga take kore o te tikanga i kī ai me hoko ki te Karauna anake te katoa o Mangatainoka i muri i te whakahētanga a te Karauna i te tono a Rangitāne kia hokona tētahi wāhi o Mangatainoka e ea ai ngā nama a te Karauna. E whakaae ana te Karauna kāore ia i whiriwhiri kōrero mō tēnei hoko i runga i te pono, ā, kāore hoki ia i āta tiaki i ngā tika o Rangitāne, ā, ka takahia te Tiriti o Waitangi me ōna mātāpono e ia i roto i tāna whakahaere i ngā whiriwhiringa kōrero mō Mangatainoka.
+(6) E whakaae ana te Karauna nāna i akiaki ngā rangatira me ngā hapū o Rangitāne ki te hoko i ō rātau hea o roto o te poraka o Mangatainoka ki te tonga o Te Tapere-nui-o-Whātonga, nā runga i te kupu tinihanga i kī ai ko te whakaaetanga utu tārewa he whakaaetanga hoko kē, nā runga hoki i te whakatakotoranga take kore o te tikanga i kī ai me hoko ki te Karauna anake te katoa o Mangatainoka i muri i te whakahētanga a te Karauna i te tono a Rangitāne kia hokona tētahi wāhi o Mangatainoka e ea ai ngā nama a te Karauna. E whakaae ana te Karauna kāore ia i whiriwhiri kōrero mō tēnei hoko i runga i te pono, ā, kāore hoki ia i āta tiaki i ngā tika o Rangitāne, ā, ka takahia [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono e ia i roto i tāna whakahaere i ngā whiriwhiringa kōrero mō Mangatainoka.
 
 (7) E whakaae ana te Karauna—
 
 - (a) i raro i ngā ture whenua Māori, i tukuna te nuinga o ngā taitara ki ngā poraka o Te Tapere-nui-o-Whātonga ki te tekau tāngata, ki te tokoiti iho rānei:
 - (b) i mahara ngā hapū o Rangitāne, i te nuinga o te wā, ko ngā tāngata i whakaingoatia ki ngā taitara nei he kaitiaki mā te iwi whānui, engari nā ngā ture whenua Māori i āhei ai tā ngā tāngata whai taitara ki ngā whenua nei hoko me te korenga i whai whakaaetanga i te iwi whānui nō rātau te whenua, me te korenga hoki o tā rātau whai wāhi ki ngā painga i ngā hoko:
-- (c) ahakoa ka whakaturetia mai he ture whakariterite taitara i te tau 1886 hei rongoā mō tēnei āhuatanga mā te whakauruuru tāngata atu anō mai i te iwi whānui nō rātau te whenua ki te taitara, kāore te Karauna i whakarite kia taea ai tēnei rongoā te whakamahi ki roto i ētahi o ngā poraka i Te Tapere-nui-o-Whātonga, tae atu ki ngā whenua rāhui. Ko ngā mahi nei a te Karauna, me ōna hapanga hoki, ka whakararu i a Rangitāne, ka takahi hoki i te Tiriti o Waitangi me ōna mātāpono.
+- (c) ahakoa ka whakaturetia mai he ture whakariterite taitara i te tau 1886 hei rongoā mō tēnei āhuatanga mā te whakauruuru tāngata atu anō mai i te iwi whānui nō rātau te whenua ki te taitara, kāore te Karauna i whakarite kia taea ai tēnei rongoā te whakamahi ki roto i ētahi o ngā poraka i Te Tapere-nui-o-Whātonga, tae atu ki ngā whenua rāhui. Ko ngā mahi nei a te Karauna, me ōna hapanga hoki, ka whakararu i a Rangitāne, ka takahi hoki i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
 
 **Ngā kaupapa tōrangapū**
 
@@ -238,7 +238,7 @@ This Act binds the Crown.
 - (a) he taonga a Wairarapa Moana me ōna awaawa me ōna repo ki ngā hapū o Rangitāne, ā, he pataka kai e kī ana i te kai me ngā rawa e ora ai te iwi; ā
 - (b) i te tau 1896 ka whakatau te Karauna i ngā māharahara o ngā kaipāmu Pākehā mō te waipuketanga o ngā whenua pāmu mā te whakarite i te tukunga o Wairarapa Moana mai i ngā iwi o Wairarapa me Rangitāne tonu; ā
 - (c) kāore ia i whakatutuki i ōna kawenga ki roto i te whakaaetanga mō te moana nei kia whakawhiwhia ngā iwi kāinga ki ētahi rāhui rahi tonu kei te takiwā o te moana, engari ka whakawhiwhia kētia ngā iwi o te Wairarapa ki ētahi whenua tūhāhā, kāore nei he ara ki reira, i Pouākani, i te raki o Taupō Moana, e rua tekau tau te takaroa mai i te whakaaetanga; ā
-- (d) hui katoa āna mahi me ōna hapanga e pā ana ki te whakaaetanga mō te moana, kua takahia te Tiriti o Waitangi me ōna mātāpono.
+- (d) hui katoa āna mahi me ōna hapanga e pā ana ki te whakaaetanga mō te moana, kua takahia [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
 
 **Te tango whenua mō ngā mahi tūmatanui**
 
@@ -255,7 +255,7 @@ This Act binds the Crown.
 
 - (a) tae rawa ake ki te tau 1900, nā te hoko whenua a te Karauna, nā ngā ture whenua Māori, nā ngā tangohanga mahi tūmatanui, hui atu ki ētahi atu momo tango whenua, he iti noa iho nei ngā whenua i toe ki a Rangitāne i kore ai e taea te whai wāhi atu ki te ōhanga o te motu, te whakarite huarahi rānei e ea ai ō rātau hiahia mō te roanga mai o te rautau rua tekau; ā
 - (b) kua tata kore ngā whenua o ngā hapori o Rangitāne i ēnei rā; ā
-- (c) nā tōna kore i whai whakaaro kia nui tonu ngā whenua o Rangitāne e tutuki ai ō rātau hiahia e pā ana ki te ōhanga ā-pāpori, i houtupu ai, i roa ai hoki te taunga o te taumahatanga ki ngā hapori o Rangitāne, ā, he takahanga tēnei i te Tiriti o Waitangi me ōna mātāpono.
+- (c) nā tōna kore i whai whakaaro kia nui tonu ngā whenua o Rangitāne e tutuki ai ō rātau hiahia e pā ana ki te ōhanga ā-pāpori, i houtupu ai, i roa ai hoki te taunga o te taumahatanga ki ngā hapori o Rangitāne, ā, he takahanga tēnei i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
 
 (12) E whakaae ana hoki te Karauna kua roa rawa ngā hapori o Rangitāne e pēhia ana e ngā huhunutanga me ngā pōharatanga ā-pāpori.
 
@@ -295,7 +295,7 @@ This Act binds the Crown.
 (2) The Crown acknowledges that—
 
 - (a) it threatened to end Pākehā settlement in Wairarapa unless Rangitāne sold land to the Crown and gave up the pastoral leases to settlers, which were providing Rangitāne with income and trade benefits in the 1840s and early 1850s:
-- (b) it carried out an extensive series of purchases in the period 1853–1865 in Wairarapa and Tamaki nui-ā-Rua, and that in respect of these purchases it breached te Tiriti o Waitangi/the Treaty of Waitangi and its principles by—
+- (b) it carried out an extensive series of purchases in the period 1853–1865 in Wairarapa and Tamaki nui-ā-Rua, and that in respect of these purchases it breached [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles by—
   - (i) failing to obtain the consent of key rights holders in the Tautāne block purchase, including Hēnare Matua, rangatira at Tautāne, who wished to retain the land; and
   - (ii) failing to adequately discharge its obligations under the “koha” or “five percent” clauses that were incorporated into certain purchase deeds, under which the Crown set aside funds for Māori benefit derived from on-selling the land; and
   - (iii) failing to properly survey, set aside, or protect from being taken up by settlers, lands intended to be reserved from some purchases, or unreasonably delaying issuing grants of reserves where these were promised:
@@ -308,21 +308,21 @@ This Act binds the Crown.
 - (a) it did not consult Rangitāne before introducing native land laws that provided for the individualisation of Māori land holdings, which had previously been held in tribal tenure; and
 - (b) the Native Land Court title determination process carried significant costs, including survey and court costs, which at times contributed to the sale of Rangitāne land; and
 - (c) the operation and impact of the native land laws in the Seventy Mile Bush or Tamaki nui-ā-Rua region, and in Wairarapa, from 1865, in particular the awarding of land to individuals and the enabling of individuals to deal with that land without reference to the iwi and hapū, made the lands of Rangitāne and its constituent hapū more susceptible to partition, fragmentation, and alienation. This contributed to the erosion of the customary tribal structures of Rangitāne and its constituent hapū, which were based on collective ownership or trusteeship of land; and
-- (d) it failed to take steps to adequately protect the traditional tribal structures of Rangitāne and its constituent hapū and that this was a breach of te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+- (d) it failed to take steps to adequately protect the traditional tribal structures of Rangitāne and its constituent hapū and that this was a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(4) The Crown further acknowledges that it breached te Tiriti o Waitangi/the Treaty of Waitangi and its principles by failing to provide a legal means for the collective administration of Rangitāne land until 1894, by which time the bulk of Rangitāne land had been alienated.
+(4) The Crown further acknowledges that it breached [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles by failing to provide a legal means for the collective administration of Rangitāne land until 1894, by which time the bulk of Rangitāne land had been alienated.
 
 **Te Tapere-nui-o-Whātonga (Seventy Mile Bush) post-1865**
 
-(5) The Crown acknowledges that in some cases it applied unreasonable pressure to obtain signatures in favour of sale of certain northern Seventy Mile Bush blocks, actions that were in breach of te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+(5) The Crown acknowledges that in some cases it applied unreasonable pressure to obtain signatures in favour of sale of certain northern Seventy Mile Bush blocks, actions that were in breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(6) The Crown acknowledges that it pressured Rangitāne rangatira and hapū to sell their interests in Mangatainoka block in the southern Seventy Mile Bush by misrepresenting loan agreements as agreements to sell the block, and unreasonably imposing monopoly powers over the whole of Mangatainoka after rejecting a Rangitāne offer to sell more than enough Mangatainoka land to repay the Crown’s advances. The Crown acknowledges that it did not negotiate in good faith, and failed to actively protect Rangitāne interests, and that its conduct of negotiations for Mangatainoka breached te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+(6) The Crown acknowledges that it pressured Rangitāne rangatira and hapū to sell their interests in Mangatainoka block in the southern Seventy Mile Bush by misrepresenting loan agreements as agreements to sell the block, and unreasonably imposing monopoly powers over the whole of Mangatainoka after rejecting a Rangitāne offer to sell more than enough Mangatainoka land to repay the Crown’s advances. The Crown acknowledges that it did not negotiate in good faith, and failed to actively protect Rangitāne interests, and that its conduct of negotiations for Mangatainoka breached [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (7) The Crown acknowledges that—
 
 - (a) under the native land laws, most titles in Seventy Mile Bush were granted to ten or fewer owners:
 - (b) Rangitāne hapū understood that, in most cases, these named owners were to act as trustees for the wider community, but the native land laws allowed the owners to sell the land granted to them without the consent of the wider community of customary owners and without their participation in the benefits of the sale:
-- (c) although it introduced the equitable owners legislation in 1886 to remedy this situation by providing for the addition of other customary owners on legal titles, the Crown failed to ensure that this remedy could be applied to a number of blocks, including reserve blocks, in Seventy Mile Bush. These Crown actions and omissions caused prejudice to Rangitāne and breached te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+- (c) although it introduced the equitable owners legislation in 1886 to remedy this situation by providing for the addition of other customary owners on legal titles, the Crown failed to ensure that this remedy could be applied to a number of blocks, including reserve blocks, in Seventy Mile Bush. These Crown actions and omissions caused prejudice to Rangitāne and breached [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Political movements**
 
@@ -338,7 +338,7 @@ This Act binds the Crown.
 - (a) for Rangitāne hapū, the Wairarapa Lakes and their associated waterways and wetlands were a taonga and an abundant source of food and other customary resources; and
 - (b) in 1896 the Crown addressed settlers’ concerns about the flooding of agricultural land by securing a transfer of the Wairarapa Lakes from Rangitāne and other Wairarapa Māori; and
 - (c) it failed to meet its obligations under the Lakes agreement to provide ample reserves in the vicinity of the Lakes and provided instead remote and inaccessible land north of Lake Taupō, at Pouākani, after a delay of two decades; and
-- (d) its accumulated acts and omissions in relation to the Lakes agreement breached te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+- (d) its accumulated acts and omissions in relation to the Lakes agreement breached [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Public works takings**
 
@@ -355,7 +355,7 @@ This Act binds the Crown.
 
 - (a) the cumulative effect of Crown purchasing, the native land laws, public works takings, and other forms of alienation left Rangitāne with insufficient land by 1900 to engage meaningfully with the colonial economy or to provide for their future needs in the twentieth century; and
 - (b) Rangitāne communities are virtually landless today; and
-- (c) its failure to ensure Rangitāne retained sufficient land for their socio-economic needs caused real and lasting prejudice to Rangitāne communities and was a breach of te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+- (c) its failure to ensure Rangitāne retained sufficient land for their socio-economic needs caused real and lasting prejudice to Rangitāne communities and was a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (12) The Crown further acknowledges that Rangitāne communities have suffered from social deprivation and disadvantage for too long.
 
@@ -395,26 +395,26 @@ The text of the apology offered by the Crown to Rangitāne o Wairarapa and Rangi
 **Te reo Māori**
 
 - (“(a) E whakamihi ana te Karauna ki ngā mahi a ngā tīpuna o Rangitāne ki te rapu utu, ki te rapu tika mō ngā hē o te Karauna, ā, ka tuku i tēnei whakapāha ki a Rangitāne o Wairarapa me Rangitāne o Tamaki nui-ā-Rua, ki ō rātau tīpuna, ki ō rātau uri hoki.
-- (b) E tino whakapāha ana te Karauna mō āna takahanga maha i te Tiriti o Waitangi me ōna mātāpono, me te pānga atu o ngā takahanga nei ki ngā whakatipuranga o Rangitāne o Wairarapa me Rangitāne o Tamaki nui-ā-Rua.
+- (b) E tino whakapāha ana te Karauna mō āna takahanga maha i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono, me te pānga atu o ngā takahanga nei ki ngā whakatipuranga o Rangitāne o Wairarapa me Rangitāne o Tamaki nui-ā-Rua.
 - (c) E pono ana te kōrehu o te Karauna kāore nei ia, i ētahi wā, i whiriwhiri kōrero i runga i te pono, i āta tiaki hoki i ngā tika o Rangitāne o Wairarapa me Rangitāne o Tamaki nui-ā-Rua i āna mahi hoko whenua i tō rātau takiwā.
 - (d) E nui ana te kōrehu o te Karauna kāore nei ia i āta tiaki i ngā tikanga-ā-iwi o Rangitāne o Wairarapa me Rangitāne o Tamaki nui-ā-Rua i muri i te whakaturetanga o ngā ture whenua Māori nā reira i huri rā ngā tikanga pupuri whenua o mua mai i te tikanga ā-iwi ki te tikanga tangata takitahi.
 - (e) E hōhonu ana te kōrehu o te Karauna kāore nei a Rangitāne o Wairarapa me Rangitāne o Tamaki nui-ā-Rua i whai rawa i runga i tā te Karauna i kī ai i āna akiakinga kia hoko rātau i te nui o te whenua i mua i te tau 1865. Ka pono te whakapāha nei a te Karauna i te korenga ōna i hapai i tāna kawenga ā-Tiriti ki te tiaki i a Rangitāne kia kaua ai e riro te nuinga o ngā whenua, ā, kua roa rawa rātau e noho pōhara ana, e huhunutia ana i raro i ngā pēhinga ōhanga ā-pāpori hoki.
 - (f) E hōhonu ana te kōrehu o te Karauna mō ngā kino kua pā nei ki a Rangitāne o Wairarapa me Rangitāne o Tamaki nui-ā-Rua i runga i te heke haere o te ora o ngā roto me ngā awa, te topenga o Te Tapere-nui-o-Whātonga, me te ngaronga o ngā taonga pēnei i te huia.
 - (g) E whakapāha ana te Karauna nā te iti o tōna whai whakaaro ki te mana o Rangitāne o Wairarapa me Rangitāne o Tamaki nui-ā-Rua i ngā wā o mua, i rongo ai a Rangitāne o Wairarapa me Rangitāne o Tamaki nui-ā-Rua i ngā uauatanga o te mau tonu ki tōna tū hei iwi motuhake mai i te tau 1840 ki nāianei.
-- (h) Kāore he horokukūtanga o te whakapāha a te Karauna mō te korenga ōna i whai whakaaro ki te rangatiratanga o Rangitāne o Wairarapa me Rangitāne o Tamaki nui-ā-Rua, mō te korenga hoki ōna i whakatutuki i āna kawenga ki a Rangitāne o Wairarapa me Rangitāne o Tamaki nui-ā-Rua i raro i te Tiriti o Waitangi.
-- (i) Mā tēnei whakataunga me tēnei whakapāha, e whai ana te Karauna ki te whakahoki i tōna mana, ki te whakaea hoki i ōna hara ki ngā whānau me ngā hapū o Rangitāne o Wairarapa me Rangitāne o Tamaki nui-ā-Rua mā te whakamāmā i ngā nawe kua pīkautia e ngā whakatipuranga. E hīkaka ana te Karauna ki te whiri i tētahi hononga hou ki a Rangitāne o Wairarapa me Rangitāne o Tamaki nui-ā-Rua i runga i te pono me te whakaaro nui o tētahi ki tētahi, ki te Tiriti o Waitangi hoki me ōna mātāpono.”
+- (h) Kāore he horokukūtanga o te whakapāha a te Karauna mō te korenga ōna i whai whakaaro ki te rangatiratanga o Rangitāne o Wairarapa me Rangitāne o Tamaki nui-ā-Rua, mō te korenga hoki ōna i whakatutuki i āna kawenga ki a Rangitāne o Wairarapa me Rangitāne o Tamaki nui-ā-Rua i raro i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013).
+- (i) Mā tēnei whakataunga me tēnei whakapāha, e whai ana te Karauna ki te whakahoki i tōna mana, ki te whakaea hoki i ōna hara ki ngā whānau me ngā hapū o Rangitāne o Wairarapa me Rangitāne o Tamaki nui-ā-Rua mā te whakamāmā i ngā nawe kua pīkautia e ngā whakatipuranga. E hīkaka ana te Karauna ki te whiri i tētahi hononga hou ki a Rangitāne o Wairarapa me Rangitāne o Tamaki nui-ā-Rua i runga i te pono me te whakaaro nui o tētahi ki tētahi, ki [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) hoki me ōna mātāpono.”
 
 **English**
 
 - (“(a) The Crown recognises the efforts of the ancestors of Rangitāne in pursuit of redress and justice for the Crown’s wrongs, and offers this apology to Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua, to their ancestors and to their descendants.
-- (b) The Crown is deeply sorry for its many breaches of the Treaty of Waitangi and its principles, and for the effect that these breaches have caused to generations of Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua.
+- (b) The Crown is deeply sorry for its many breaches of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles, and for the effect that these breaches have caused to generations of Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua.
 - (c) The Crown sincerely regrets that on a number of occasions it failed to negotiate in good faith and actively protect Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua interests when purchasing land in their rohe.
 - (d) The Crown profoundly regrets that it failed to actively protect the tribal structures of Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua after it promoted native land legislation which individualised their previously tribal land tenure.
 - (e) The Crown deeply regrets that Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua did not experience the prosperity the Crown led them to expect when it pressured them to sell large areas of land before 1865. The Crown sincerely apologises that it failed in its Treaty duty to protect them from being left virtually landless, and they have for too long experienced socio-economic deprivation and disadvantage.
 - (f) The Crown deeply regrets the prejudice Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua have suffered from the degradation of lakes and rivers, the felling of Te Tapere-nui-o-Whātonga (the Seventy Mile Bush), and the loss of taonga such as the huia.
 - (g) The Crown regrets that its former limited recognition of Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua contributed to the challenges experienced by Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua in maintaining a distinct iwi presence from 1840 to the present.
-- (h) The Crown unreservedly apologises for not respecting the rangatiratanga of Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua and for not having honoured its obligations to Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua under te Tiriti o Waitangi/the Treaty of Waitangi.
-- (i) Through this settlement and this apology, the Crown seeks to restore its honour and atone for its wrongs to the whānau and hapū of Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua by easing the burden of grievance that has been carried for generations. The Crown looks forward to developing a new relationship with Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua that has mutual trust and respect for te Tiriti/the Treaty and its principles as its foundation.”
+- (h) The Crown unreservedly apologises for not respecting the rangatiratanga of Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua and for not having honoured its obligations to Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua under [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009).
+- (i) Through this settlement and this apology, the Crown seeks to restore its honour and atone for its wrongs to the whānau and hapū of Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua by easing the burden of grievance that has been carried for generations. The Crown looks forward to developing a new relationship with Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua that has mutual trust and respect for [te Tiriti](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles as its foundation.”
 
 ### Interpretation provisions
 
@@ -434,14 +434,14 @@ In this Act, unless the context otherwise requires,—
 
 **attachments** means the attachments to the deed of settlement
 
-**commercial redress property** has the meaning given in section 86
+**commercial redress property** has the meaning given in [section 86](#DLM6929986)
 
-**Commissioner of Crown Lands** means the Commissioner of Crown Lands appointed in accordance with section 24AA of the Land Act 1948
+**Commissioner of Crown Lands** means the Commissioner of Crown Lands appointed in accordance with [section 24AA](../1948/64-land-act-1948.md#DLM251181) of the Land Act 1948
 
 **computer register**—
 
-- (a) has the meaning given in section 4 of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002; and
-- (b) includes, where relevant, a certificate of title issued under the Land Transfer Act 1952
+- (a) has the meaning given in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002; and
+- (b) includes, where relevant, a certificate of title issued under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
 
 **consent authority** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
@@ -502,7 +502,7 @@ In this Act, unless the context otherwise requires,—
 - (b) any person, including any trustee, acting for or on behalf of—
   - (i) the collective group referred to in [section 13(1)(a)](#DLM6929811); or
   - (ii) 1 or more members of Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua; or
-  - (iii) 1 or more of the whānau, hapū, or groups referred to in section 13(1)(c)
+  - (iii) 1 or more of the whānau, hapū, or groups referred to in [section 13(1)(c)](#DLM6929811)
 
 **reserve** has the meaning given in [section 2(1)](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977
 
@@ -524,10 +524,16 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day:
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day:
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday:
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 - (d) the days observed as the anniversaries of the provinces of Hawke’s Bay and Wellington.
+
+<details><summary>Amendment history</summary>
+
+- Section 12 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
+
+</details>
 
 <a id="DLM6929811"></a>
 
@@ -609,7 +615,7 @@ In this Act, unless the context otherwise requires,—
 (2) The historical claims are every claim that Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua or a representative entity had on or before the settlement date, or may have after the settlement date, and that—
 
 - (a) is founded on a right arising—
-  - (i) from the Treaty of Waitangi or its principles; or
+  - (i) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) or its principles; or
   - (ii) under legislation; or
   - (iii) at common law (including aboriginal title or customary law); or
   - (iv) from a fiduciary duty; or
@@ -645,7 +651,7 @@ In this Act, unless the context otherwise requires,—
 
 (4) However, the historical claims do not include—
 
-- (a) a claim that a member of Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua, or a whānau, hapū, or group referred to in section 13(1)(c), had or may have that is founded on a right arising by virtue of being descended from—
+- (a) a claim that a member of Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua, or a whānau, hapū, or group referred to in [section 13(1)(c)](#DLM6929811), had or may have that is founded on a right arising by virtue of being descended from—
   - (i) a tupuna who is not a Rangitāne o Wairarapa and Rangitāne o Tamaki nui-ā-Rua tupuna; or
   - (ii) the tupuna Kahungunu; or
 - (b) a claim that a representative entity had or may have that is based on a claim referred to in paragraph (a).
@@ -1480,7 +1486,7 @@ The fee simple estate in the Te Taumata property vests in the trustees.
 
 (1) The reservation of the part of the Hāmua property that is a recreation reserve subject to the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) is revoked.
 
-(2) The part of the Hāmua property comprising former Section 157 Block XIV Mangahao Survey District vests in the Crown as Crown land subject to the Land Act 1948.
+(2) The part of the Hāmua property comprising former Section 157 Block XIV Mangahao Survey District vests in the Crown as Crown land subject to the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
 
 (3) The fee simple estate in the Hāmua property vests in the trustees.
 
@@ -1518,7 +1524,7 @@ The fee simple estate in the Te Taumata property vests in the trustees.
 
 (3) The part of the Wi Waka property comprising Sections 2 and 4 SO 506789 vests in the Crown as Crown land subject to the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
 
-(4) Sections 1 and 3 SO 506789 are declared a reserve and classified as a local purpose reserve, for the purpose of a cemetery, subject to [section 23](../1977/66-reserves-act-1977.md#DLM444626) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
+(4) Sections 1 and 3 SO 506789 are declared a reserve and classified as a local purpose reserve, for the purpose of a cemetery, subject to [section 23](../1977/66-reserves-act-1977.md#DLM444626) of the Reserves Act 1977.
 
 (5) The fee simple estate in the Wi Waka property vests in the trustees.
 
@@ -1655,7 +1661,7 @@ Each cultural redress property vested under this subpart is subject to, or has t
 
 #### 73 Application of Part 4A of Conservation Act 1987
 
-(1) The vesting of the fee simple estate in a cultural redress property in the trustees under this subpart is a disposition for the purposes of [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but [sections 24(2A)](../1987/65-conservation-act-1987.md#DLM104699), 24A, and [24AA](../1987/65-conservation-act-1987.md#DLM104914) of that Act do not apply to the disposition.
+(1) The vesting of the fee simple estate in a cultural redress property in the trustees under this subpart is a disposition for the purposes of [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but [sections 24(2A)](../1987/65-conservation-act-1987.md#DLM104699), [24A](../1987/65-conservation-act-1987.md#DLM104910), and [24AA](../1987/65-conservation-act-1987.md#DLM104914) of that Act do not apply to the disposition.
 
 (2) [Section 24](../1987/65-conservation-act-1987.md#DLM104699) of the Conservation Act 1987 does not apply to the vesting of a reserve property.
 
@@ -1825,7 +1831,7 @@ The owners of reserve land must not mortgage, or give a security interest in, th
 
 (4) The vestings are not affected by—
 
-- (a) Part 4A of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609); or
+- (a) [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987; or
 - (b) [section 10](../1991/70-crown-minerals-act-1991.md#DLM246310) or [11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991; or
 - (c) [section 11](../1991/69-resource-management-act-1991.md#DLM231942) or [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991; or
 - (d) any other enactment relating to the land.
@@ -1921,7 +1927,7 @@ In [subparts 1 to 3](#DLM6930011),—
 - (a) to transfer the fee simple estate in a commercial redress property or a deferred selection property to the trustees; and
 - (b) to sign a transfer instrument or other document, or do anything else, as necessary to effect the transfer.
 
-(2) Subsection (3) applies to a deferred selection property that is subject to a resumptive memorial recorded under any enactment listed in section 17(2).
+(2) Subsection (3) applies to a deferred selection property that is subject to a resumptive memorial recorded under any enactment listed in [section 17(2)](#DLM6929830).
 
 (3) As soon as is reasonably practicable after the date on which a deferred selection property is transferred to the trustees, the chief executive of the land holding agency must give written notice of that date to the chief executive of LINZ for the purposes of [section 18](#DLM6929831) (which relates to the cancellation of resumptive memorials).
 
@@ -2512,7 +2518,7 @@ The Crown may dispose of RFR land—
 
 (2) The chief executive must provide a copy of each certificate to the trustees as soon as is reasonably practicable after issuing the certificate.
 
-(3) The Registrar-General must, as soon as is reasonably practicable after receiving a certificate issued under this section, remove any notification recorded under section 121 from any computer register identified in the certificate.
+(3) The Registrar-General must, as soon as is reasonably practicable after receiving a certificate issued under this section, remove any notification recorded under [section 121](#DLM6930082) from any computer register identified in the certificate.
 
 ### General provisions applying to right of first refusal
 
@@ -2548,7 +2554,7 @@ This subpart does not limit the ability of the Crown, or a Crown body, to sell o
 - (c) specify the names of the assignees and, if they are the trustees of a trust, the name of the trust; and
 - (d) specify the street address, postal address, and fax number or electronic address for notices to the assignees.
 
-(3) This subpart and Schedule 4 apply to the assignees (instead of to the RFR holder) as if the assignees were the trustees, with any necessary modifications.
+(3) This subpart and [Schedule 4](#DLM6930105) apply to the assignees (instead of to the RFR holder) as if the assignees were the trustees, with any necessary modifications.
 
 (4) In this section,—
 
@@ -2658,7 +2664,7 @@ A notice by or to an RFR landowner or the trustees under [subpart 4](#DLM6930026
   - (ii) at least 2 of the trustees, for a notice given by the trustees; and
 - (b) addressed to the recipient at the street address, postal address, fax number, or electronic address,—
   - (i) for a notice to the trustees, specified for the trustees in accordance with the deed of settlement, or in a later notice given by the trustees to the RFR landowner, or identified by the RFR landowner as the current address, fax number, or electronic address of the trustees; or
-  - (ii) for a notice to an RFR landowner, specified by the RFR landowner in an offer made under section 101, or in a later notice given to the trustees, or identified by the trustees as the current address, fax number, or electronic address of the RFR landowner; and
+  - (ii) for a notice to an RFR landowner, specified by the RFR landowner in an offer made under [section 101](#DLM6930056), or in a later notice given to the trustees, or identified by the trustees as the current address, fax number, or electronic address of the RFR landowner; and
 - (c) for a notice given under [section 117](#DLM6930077) or [119](#DLM6930079), addressed to the chief executive of LINZ at the Wellington office of LINZ; and
 - (d) given by—
   - (i) delivering it by hand to the recipient’s street address; or
@@ -2670,7 +2676,7 @@ A notice by or to an RFR landowner or the trustees under [subpart 4](#DLM6930026
 
 #### 2 Use of electronic transmission
 
-Despite clause 1, a notice given in accordance with clause 1(a) may be given by electronic means as long as the notice is given with an electronic signature that satisfies [section 226(1)(a) and (b)](5-contract-and-commercial-law-act-2017.md#DLM6844474) of the Contract and Commercial Law Act 2017.
+Despite [clause 1](#DLM6930106), a notice given in accordance with clause 1(a) may be given by electronic means as long as the notice is given with an electronic signature that satisfies [section 226(1)(a) and (b)](5-contract-and-commercial-law-act-2017.md#DLM6844474) of the Contract and Commercial Law Act 2017.
 
 <a id="DLM6930108"></a>
 
@@ -2704,6 +2710,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
