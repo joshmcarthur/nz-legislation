@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 31 March 1987
 
@@ -350,7 +350,7 @@ but does not include any person who has seized or taken custody of the dog under
 
 **working day** means a day of the week other than—
 
-- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (c) a day in the period commencing on 20 December in any year and ending with 10 January in the following year.
 
@@ -463,6 +463,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **warranted officer**: substituted, on 2 May 1996, by section 2(2) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) **wildlife**: inserted, on 13 March 1996, by [section 2(3)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) **working day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 2(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2(1) **working day** paragraph (c): amended, on 18 October 2017, by [section 200](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132724) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 2(2): amended, on 24 May 2013, by [section 4(2)](../2013/15-conservation-amendment-act-2013.md#DLM5137311) of the Conservation Amendment Act 2013 (2013 No 15).
 - Section 2(3): added, on 10 April 1990, by [section 3(2)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -3975,7 +3976,7 @@ Except as otherwise provided by this Act or any regulations made under it, no me
 - (b) acquire any land or interest in land formerly held by an acclimatisation society:
 - (c) enter into contracts for the provision of services by it.
 
-(3) every agreement under subsection (2) is subject to the following conditions:
+(3) Every agreement under subsection (2) is subject to the following conditions:
 
 - (a) in the case of an acquisition (other than for administrative purposes), the land or interest in land shall be acquired for use for the purposes of the management of sports fish or game, and the protection of their habitat:
 - (b) no disposal (other than for administrative purposes) shall be made if the land or interest in land is required for the management of sports fish or game, or the protection of their habitat:
@@ -8652,6 +8653,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulations 4](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS506280), [5](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS516126)
 
