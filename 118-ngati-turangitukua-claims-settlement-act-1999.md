@@ -9,19 +9,19 @@ assent: "1999-10-14"
 
 # Ngāti Tūrangitukua Claims Settlement Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/118-ngati-turangitukua-claims-settlement-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/118-ngati-turangitukua-claims-settlement-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/118-ngati-turangitukua-claims-settlement-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/118/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/118-ngati-turangitukua-claims-settlement-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/118-ngati-turangitukua-claims-settlement-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/118-ngati-turangitukua-claims-settlement-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/118/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 14 October 1999
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 An Act—
 
@@ -34,7 +34,7 @@ An Act—
 
 **He kōrero tāhuhu**
 
-(A) E mau ake nei te Rārangi Tāpiri Tuatahi mō tēnei ture, e whakaupoko ana i roto i te reo Māori me te reo Pākehā i ngā tikanga o [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
+(A) E mau ake nei [te Rārangi Tāpiri Tuatahi](#DLM44916) mō tēnei ture, e whakaupoko ana i roto i te reo Māori me te reo Pākehā i ngā tikanga o Te Tiriti o Waitangi.
 
 (B) Ko Ngāti Tūrangitukua he hapū nō te iwi o Ngāti Tūwharetoa, ā, i heke mai i tō rātou tipuna i a Tūrangitukua. Ko rātou te tangata whenua o te wāhi e tū nei te Tāone o Tūrangi, ā, nō rātou hoki te mana whenua mai rā anō ā mohoa nei.
 
@@ -64,7 +64,7 @@ An Act—
 
 #### Ngā whakataunga a te Taraipiunara o Waitangi
 
-(J) I whakatau te Taraipiunara he nui tonu ngā takatakahitanga a te Karauna i ngā mātāpono o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834)—
+(J) I whakatau te Taraipiunara he nui tonu ngā takatakahitanga a te Karauna i ngā mātāpono o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)—
 
 - (i) i riro i te Karauna tētahi whenua Māori i Tūrangi-ki-te-uru i te wā he whenua tonu tō te Karauna i Tūrangi-ki-te-rāwhiti:
 - (ii) kāore i rawaka ngā huihuinga a te Karauna ki a Ngāti Tūrangitukua mō te āhua ki te whakatūnga o te tāone:
@@ -74,15 +74,15 @@ An Act—
 - (vi) kāore i rawaka te utu mō ngā whenua i riro:
 - (vii) kore rawa atu te Karauna i aro ake ki te taha tiaki i te taiao:
 - (viii) kāore i kauanuanutia e te Karauna te mana tangata whenua o Ngāti Tūrangitukua:
-- (ix) ko ngā whakarite o roto i te Ture Mahi Tūmatanui 1928 me te Ture Tāone o Tūrangi 1964, i waiho nei e te Karauna hei tautoko i tā rātou urutomo, tango kau noa i te whenua o Ngāti Tūrangitukua kei te noho taupatupatu ki te Ture II o te Tiriti e kī rā e āhei ana te Māori ki te pupuri i ōna whenua ā eke noa ki te wā e hiahia ai ia ki te hoko.
+- (ix) ko ngā whakarite o roto i te Ture Mahi Tūmatanui 1928 me te Ture Tāone o Tūrangi 1964, i waiho nei e te Karauna hei tautoko i tā rātou urutomo, tango kau noa i te whenua o Ngāti Tūrangitukua kei te noho taupatupatu ki te Ture II o [te Tiriti](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) e kī rā e āhei ana te Māori ki te pupuri i ōna whenua ā eke noa ki te wā e hiahia ai ia ki te hoko.
 
-(K) Ko te whakatau a te Taraipiunara nā ngā mahi takatakahi a te Karauna i ngā mātāpono o te Tiriti he nui tonu ngā whenua tipuna o Ngāti Tūrangitukua i ngaro atu. Noho ana ko te tūāpapa ohaoha, iwi anō hoki hei papa mō tēnei mahi, ā, me te aha anō mate ana ko te taha wairua, taha tikanga, taha ohaoha o Ngāti Tūrangitukua.
+(K) Ko te whakatau a te Taraipiunara nā ngā mahi takatakahi a te Karauna i ngā mātāpono o [te Tiriti](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) he nui tonu ngā whenua tipuna o Ngāti Tūrangitukua i ngaro atu. Noho ana ko te tūāpapa ohaoha, iwi anō hoki hei papa mō tēnei mahi, ā, me te aha anō mate ana ko te taha wairua, taha tikanga, taha ohaoha o Ngāti Tūrangitukua.
 
 #### Te whakahaerenga o te take kimi rongoā
 
 (L) Nō muri i te putanga o te pūrongo a te Taraipiunara ka noho te Karauna rāua ko Ngāti Tūrangitukua ki te whiriwhiri, ki te kimi rongoā anō hoki mō ngā mate i pā ki a Ngāti Tūrangitukua.
 
-(M) Ko ngā whiriwhiritanga i waenganui i te Karauna me Ngāti Tūrangitukua i mutu noa iho ki te takiwā i te marama o Pipiri i te tau 1996. I te marama o Hōngongoi i te tau 1996, i whakaaetia a Ngāti Tūrangitukua kia whakahaeretia tana take kimi rongoā ki mua i te aroaro o te Taraipiunara o Waitangi kia āta whakatauhia ai me tino aha ngā āhuatanga whakatatū mō roto o Wai 84, tae atu ki te whakahokinga mai o ngā whenua me ngā whakapainga i aua whenua i runga anō i tā te [Tekiona 27B](../1986/124-state-owned-enterprises-act-1986.md#DLM98400) te Ture Hinonga Kāwanatanga i kī ai. Ko te whakahaeretanga o tēnei take i tū ki te marae o Hīrangi i te marama o Hōngongoi o te tau 1997.
+(M) Ko ngā whiriwhiritanga i waenganui i te Karauna me Ngāti Tūrangitukua i mutu noa iho ki te takiwā i te marama o Pipiri i te tau 1996. I te marama o Hōngongoi i te tau 1996, i whakaaetia a Ngāti Tūrangitukua kia whakahaeretia tana take kimi rongoā ki mua i te aroaro o te Taraipiunara o Waitangi kia āta whakatauhia ai me tino aha ngā āhuatanga whakatatū mō roto o Wai 84, tae atu ki te whakahokinga mai o ngā whenua me ngā whakapainga i aua whenua i runga anō i tā [te Tekiona 27B](../1986/124-state-owned-enterprises-act-1986.md#DLM98400) te Ture Hinonga Kāwanatanga i kī ai. Ko te whakahaeretanga o tēnei take i tū ki te marae o Hīrangi i te marama o Hōngongoi o te tau 1997.
 
 #### Ngā whiriwhiritanga i waenganui i a Ngāti Tūrangitukua me te Karauna
 
@@ -94,7 +94,7 @@ An Act—
 
 **Background in English**
 
-(A) The [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) is set out, in Māori and English, in [Schedule 1](#DLM44916).
+(A) The Treaty of Waitangi is set out, in Māori and English, in [Schedule 1](#DLM44916).
 
 (B) Ngāti Tūrangitukua, a hapū of the tribe Ngāti Tūwharetoa, are descended from their tūpuna, Tūrangitukua. They are the tangata whenua of the area now comprised in the Turangi Township, and have had the mana whenua of that land since time immemorial.
 
@@ -182,9 +182,9 @@ This Part records the apology given by the Crown to Ngāti Tūrangitukua in the 
 
 The text of the apology in Māori is as follows:
 
-> - (1) E whakaae ana te Karauna mō te āhua ki te whakatūnga o te tāone o Tūrangi kāore ia i ū ki ngā mātāpono o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) i roto i āna mahi ki a Ngāti Tūrangitukua. Nā te āhua i waenganui i ngā iwi e rua i haina nei i te Tiriti e tika ana te Karauna kia aronui ki ngā hiahia o te Māori, ā, e kī ana te Karauna i hē ia he kore nōna i aronui atu ki ngā hiahia o te hapū.
+> - (1) E whakaae ana te Karauna mō te āhua ki te whakatūnga o te tāone o Tūrangi kāore ia i ū ki ngā mātāpono o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) i roto i āna mahi ki a Ngāti Tūrangitukua. Nā te āhua i waenganui i ngā iwi e rua i haina nei i te Tiriti e tika ana te Karauna kia aronui ki ngā hiahia o te Māori, ā, e kī ana te Karauna i hē ia he kore nōna i aronui atu ki ngā hiahia o te hapū.
 > - (2) E whakaae ana te Karauna kāore ia i āta whiriwhiri, i rawaka rānei āna whiriwhiritanga ki a Ngāti Tūrangitukua i te katoa o te wā e whakatūria ana te tāone o Tūrangi i muri mai hoki i tērā, ā, e kī ana a ia nā tēnei hē ōna kāore i aronuitia, kāore hoki i kauanuanutia a Ngāti Tūrangitukua me tōna mana tangata whenua tae atu hoki ki ngā kaumātua me ō rātou nā mana.
-> - (3) E whakaae ana te Karauna nā te mea nō Ngāti Tūrangitukua te whenua e tika ana kia manaakitia rātou i raro anō i te Tiriti, ā, nā te mea i whakapono rātou ki ngā kupu taurangi atu a te Karauna ka whakaae atu a Ngāti Tūrangitukua ki te whakawātea i tō rātou whenua i Tūrangi hei wāhi tūnga mō te tāone, ā, nā te korenga o te Karauna i ū ki tāna i kī ai kāore i whāia ngā mātāpono o te Tiriti.
+> - (3) E whakaae ana te Karauna nā te mea nō Ngāti Tūrangitukua te whenua e tika ana kia manaakitia rātou i raro anō i [te Tiriti](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013), ā, nā te mea i whakapono rātou ki ngā kupu taurangi atu a te Karauna ka whakaae atu a Ngāti Tūrangitukua ki te whakawātea i tō rātou whenua i Tūrangi hei wāhi tūnga mō te tāone, ā, nā te korenga o te Karauna i ū ki tāna i kī ai kāore i whāia ngā mātāpono o te Tiriti.
 > - (4) E tino pāpōuri ana te ngākau o te Karauna mō tāna i mahi ai ki te katoa o Ngāti Tūrangitukua i te wā o te whakatūnga o te tāone, ā, i muri mai i tērā kāore te Karauna i āta tiaki i ngā wāhi tapu, ā, noho ana ko te taha wairua me te taha tikanga o Ngāti Tūrangitukua hei papa.
 > - (5) E tino pāpōuri ana te Karauna mō āna mahi hē i mahi ai, nā reira e whakaae nei ki te whakatatūtanga o ngā tono kua roa nei e takoto ana a Ngāti Tūrangitukua e rārangi mai nei i te Whakatatūtanga i hainahia nei i te 26 o ngā rā o Mahuru 1998.
 
@@ -222,7 +222,7 @@ In this Act, unless the context otherwise requires,—
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Labour Day, and Waitangi Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (b) a day in the period commencing with 25 December in any year, and ending with the close of 5 January in the following year; and
 - (ba) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (c) the days observed as the anniversaries of the provinces of Wellington and Auckland
@@ -280,6 +280,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 7 **business day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 7 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
@@ -561,7 +562,7 @@ The revocation of reserves by [sections 25(3)](#DLM44496), [26(2)](#DLM44901), a
 
 (2) The Registrar must enter on the certificates of title for the Kutai Street reserves the following words:
 
-Subject to a public pedestrian right of way that is 3 m in width and immediately adjacent to the Tongariro River, as provided for by section 25(6) and (7) of the Ngāti Tūrangitukua Claims Settlement Act 1999.
+Subject to a public pedestrian right of way that is 3 m in width and immediately adjacent to the Tongariro River, as provided for by [section 25(6) and (7)](#DLM44496) of the Ngāti Tūrangitukua Claims Settlement Act 1999.
 
 (3) Subsection (2) does not limit subsection (1).
 
@@ -926,21 +927,25 @@ Done at Waitangi this Sixth day of February in the year of Our Lord One thousand
 | Water Supply Reserve | 0.0405 hectares, Pt Waipapa, *Gazette* 1985, p 251 | Vested in Council, [sections 20](../1981/35-public-works-act-1981.md#DLM45788) and [50](../1981/35-public-works-act-1981.md#DLM46305), Public Works Act 1981 | Local Purpose Reserve (*Waterworks*) |
 | Water Supply Reserve | 2.2207 hectares, Pt Waipapa, *Gazette* 1985, p 251 | Vested in Council, [sections 20](../1981/35-public-works-act-1981.md#DLM45788) and [50](../1981/35-public-works-act-1981.md#DLM46305), Public Works Act 1981 | Local Purpose Reserve (*Waterworks*) |
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Ngāti Tūrangitukua Claims Settlement Act 1999 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Ngāti Tūrangitukua Claims Settlement Act 1999 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
