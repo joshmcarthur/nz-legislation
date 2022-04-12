@@ -9,9 +9,9 @@ assent: "2014-04-16"
 
 # Ngāti Rangiwewehi Claims Settlement Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/14-ngati-rangiwewehi-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/14-ngati-rangiwewehi-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/14-ngati-rangiwewehi-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/14/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/14-ngati-rangiwewehi-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/14-ngati-rangiwewehi-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/14-ngati-rangiwewehi-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/14/en/2022-04-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 16 April 2014
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -139,7 +139,7 @@ This Act binds the Crown.
 
 #### 8 Summary of historical account
 
-(1) Ngāti Rangiwewehi did not sign the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), but from the 1840s they embraced new economic opportunities made possible by European settlement and sought to work with the Crown in the administration of their district. In the 1850s, the Ngāti Rangiwewehi leader Wiremu Maihi Te Rangikaheke gave manuscripts he had written to Governor George Grey. These writings made a significant contribution to the influential books Grey later wrote on Māori culture, but Grey's publications make no acknowledgement of the contribution of Te Rangikaheke.
+(1) Ngāti Rangiwewehi did not sign the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009), but from the 1840s they embraced new economic opportunities made possible by European settlement and sought to work with the Crown in the administration of their district. In the 1850s, the Ngāti Rangiwewehi leader Wiremu Maihi Te Rangikaheke gave manuscripts he had written to Governor George Grey. These writings made a significant contribution to the influential books Grey later wrote on Māori culture, but Grey's publications make no acknowledgement of the contribution of Te Rangikaheke.
 
 (2) As the Kīngitanga movement developed in the late 1850s, some Ngāti Rangiwewehi chose to align with the Māori King. When the Crown sent troops to Tauranga in 1864, members of Ngāti Rangiwewehi went to Tauranga to assist their traditional allies. In April 1864, they were among the warriors who inflicted a heavy defeat on the British troops at Gate Pā. In June 1864, Crown forces defeated Kīngitanga Māori at Te Ranga, killing 17 Ngāti Rangiwewehi individuals.
 
@@ -171,11 +171,11 @@ This Act binds the Crown.
 (3) The Crown acknowledges that—
 
 - (a) members of Ngāti Rangiwewehi were attacked by Crown forces at Pukehinahina in April 1864, and at Te Ranga, in June 1864, 17 Ngāti Rangiwewehi warriors were killed, including Kaingarara, one of their leading rangatira; and
-- (b) the Crown was ultimately responsible for the outbreak of war in Tauranga in 1864 and the resulting loss of life, and thus breached Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+- (b) the Crown was ultimately responsible for the outbreak of war in Tauranga in 1864 and the resulting loss of life, and thus breached [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Tauranga raupatu/confiscation**
 
-(4) The Crown acknowledges that its 1868 extension of the Tauranga confiscation boundary compulsorily extinguished any customary interests in the enlarged confiscation district, including those of Ngāti Rangiwewehi. This was a breach of Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles. The Crown further acknowledges that after the confiscation land was returned to Ngāti Rangiwewehi in the form of individualised title rather than Māori customary title.
+(4) The Crown acknowledges that its 1868 extension of the Tauranga confiscation boundary compulsorily extinguished any customary interests in the enlarged confiscation district, including those of Ngāti Rangiwewehi. This was a breach of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles. The Crown further acknowledges that after the confiscation land was returned to Ngāti Rangiwewehi in the form of individualised title rather than Māori customary title.
 
 **Te Rangikaheke and his writings**
 
@@ -189,13 +189,13 @@ This Act binds the Crown.
 (6) The Crown acknowledges that the workings of the native land laws, in particular in the awarding of land to individuals rather than iwi or hapū and the enabling of individuals to deal with that land without reference to iwi or hapū,—
 
 - (a) made the lands of Ngāti Rangiwewehi more susceptible to alienation and facilitated the Crown’s acquisition of taonga such as Hamurana Springs against the wishes of Ngāti Rangiwewehi; and
-- (b) eroded the traditional social structures, mana, and rangatiratanga of Ngāti Rangiwewehi. The Crown acknowledges it failed to take adequate steps to protect these structures, and that this was a breach of Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+- (b) eroded the traditional social structures, mana, and rangatiratanga of Ngāti Rangiwewehi. The Crown acknowledges it failed to take adequate steps to protect these structures, and that this was a breach of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (7) The Crown acknowledges that—
 
 - (a) Ngāti Rangiwewehi sought, through leaders like Wiremu Hikairo and Wiremu Maihi Te Rangikaheke, to retain tribal authority over their lands, but the Crown failed to provide an effective form of corporate title until 1894; and
 - (b) by 1894 the great bulk of Ngāti Rangiwewehi lands, including the Mangorewa Kaharoa and Maraeroa Oturoa blocks, had passed through the Native Land Court and were held under individualised title; and
-- (c) the Crown’s failure to provide an effective means in the native land legislation for the collective administration of Ngāti Rangiwewehi lands before 1894 was a breach of Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+- (c) the Crown’s failure to provide an effective means in the native land legislation for the collective administration of Ngāti Rangiwewehi lands before 1894 was a breach of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Fenton Agreement**
 
@@ -225,7 +225,7 @@ This Act binds the Crown.
 
 (1) The Crown hereby makes this apology to Ngāti Rangiwewehi, the people who descend from Tawakeheimoa and his son, Rangiwewehi.
 
-(2) For too many years, the Crown has failed to respond to your grievances in an appropriate way. The task of pursuing justice for the Crown’s wrongs has been the work of generations of Ngāti Rangiwewehi. The Crown now recognises a solemn duty to apologise to you for its failure to honour its obligations to Ngāti Rangiwewehi under Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+(2) For too many years, the Crown has failed to respond to your grievances in an appropriate way. The task of pursuing justice for the Crown’s wrongs has been the work of generations of Ngāti Rangiwewehi. The Crown now recognises a solemn duty to apologise to you for its failure to honour its obligations to Ngāti Rangiwewehi under [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (3) In the 1850s, the bond between the great Ngāti Rangiwewehi leader Wiremu Maihi Te Rangikaheke and Governor George Grey was characterised by goodwill, respect, and co-operation. It was a partnership that should have set a tone for the overall relationship between Ngāti Rangiwewehi and the Crown, but history took a different, unhappy course.
 
@@ -237,7 +237,7 @@ This Act binds the Crown.
 
 (7) Over the generations, the Crown’s breaches of the Treaty compromised your social and traditional structures, your autonomy, and your ability to exercise your customary rights and your responsibilities. With great sorrow, the Crown apologises for its actions and for the impact they had on the individuals, whānau, and hapū of Ngāti Rangiwewehi.
 
-(8) A better future beckons. Through this apology, and this settlement, the Crown turns its face towards that future and hopes to establish a new relationship with Ngāti Rangiwewehi based on mutual trust, co-operation, and respect for Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+(8) A better future beckons. Through this apology, and this settlement, the Crown turns its face towards that future and hopes to establish a new relationship with Ngāti Rangiwewehi based on mutual trust, co-operation, and respect for [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 <a id="DLM5992417"></a>
 
@@ -347,7 +347,7 @@ In this Act, unless the context otherwise requires,—
 
 **resource consent** has the meaning given in [section 2(1](../1991/69-resource-management-act-1991.md#DLM230272)) of the Resource Management Act 1991
 
-**RFR** means the right of first refusal provided for by [subpart 3 of Part 3](#DLM5992727)
+**RFR** means the right of first refusal provided for by [subpart 3](#DLM5992727) of Part 3
 
 **RFR land** has the meaning given in [section 106](#DLM5992749)
 
@@ -373,15 +373,16 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day:
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day:
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday:
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 - (d) the days observed as the anniversaries of the provinces of Auckland and Wellington.
 
 <details><summary>Amendment history</summary>
 
-- Section 13 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 13 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 13 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 13 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 
 </details>
 
@@ -436,7 +437,7 @@ In this Act, unless the context otherwise requires,—
 (2) The historical claims are every claim that Ngāti Rangiwewehi or a representative entity had on or before the settlement date, or may have after the settlement date, and that—
 
 - (a) is founded on a right arising—
-  - (i) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) or its principles; or
+  - (i) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) or its principles; or
   - (ii) under legislation; or
   - (iii) at common law (including aboriginal title or customary law); or
   - (iv) from a fiduciary duty; or
@@ -1273,7 +1274,7 @@ Each cultural redress property vested under this subpart is subject to, or has t
 
 (2) The interest applies as if the owners of the cultural redress property were the grantor of the interest in respect of the property, except to the extent that subsection (3) applies.
 
-(3) If all or part of the cultural redress property is reserve land to which section 60 applies, the interest applies as if the administering body of the reserve land were the grantor of the interest in respect of the reserve land.
+(3) If all or part of the cultural redress property is reserve land to which [section 60](#DLM5992635) applies, the interest applies as if the administering body of the reserve land were the grantor of the interest in respect of the reserve land.
 
 (4) The interest applies—
 
@@ -1656,7 +1657,7 @@ Each joint cultural redress property vests under this subpart subject to or toge
 
 (2) The interest applies as if the owners of the joint cultural redress property were the grantor of the interest in respect of the property, except to the extent that subsection (3) applies.
 
-(3) If all or part of the joint cultural redress property is reserve land to which section 82 applies, the interest applies as if the administering body of the reserve land were the grantor of the interest in respect of the reserve land.
+(3) If all or part of the joint cultural redress property is reserve land to which [section 82](#DLM5992679) applies, the interest applies as if the administering body of the reserve land were the grantor of the interest in respect of the reserve land.
 
 (4) The interest applies—
 
@@ -1754,9 +1755,9 @@ The registered proprietors of a joint cultural redress property must not mortgag
 
 #### 90 Saving of bylaws, etc, in relation to joint cultural redress property
 
-(1) This section applies to any bylaw, or any prohibition or restriction on use or access, that an administering body or the Minister of Conservation made or imposed under the Conservation Act 1987 or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) in relation to a joint cultural redress property before the property vested under [section 77](#DLM5992673) or [78](#DLM5992674).
+(1) This section applies to any bylaw, or any prohibition or restriction on use or access, that an administering body or the Minister of Conservation made or imposed under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) in relation to a joint cultural redress property before the property vested under [section 77](#DLM5992673) or [78](#DLM5992674).
 
-(2) The bylaw, prohibition, or restriction remains in force until it expires or is revoked under the Conservation Act 1987 or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
+(2) The bylaw, prohibition, or restriction remains in force until it expires or is revoked under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
 
 <a id="DLM5992690"></a>
 
@@ -2235,11 +2236,11 @@ An RFR landowner may dispose of RFR land in accordance with—
 
 (1) An RFR landowner may dispose of RFR land in accordance with—
 
-- (a) [section 40(2)](../1981/35-public-works-act-1981.md#DLM46055)or (4) or [41](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981 (including as applied by another enactment); or
+- (a) [section 40(2) or (4)](../1981/35-public-works-act-1981.md#DLM46055) or [41](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981 (including as applied by another enactment); or
 - (b) [section 52](../1981/35-public-works-act-1981.md#DLM46307), [105(1)](../1981/35-public-works-act-1981.md#DLM46966), [106](../1981/35-public-works-act-1981.md#DLM46968), [114(3)](../1981/35-public-works-act-1981.md#DLM47315), [117(7)](../1981/35-public-works-act-1981.md#DLM47324), or [119](../1981/35-public-works-act-1981.md#DLM47332) of the Public Works Act 1981; or
 - (c) [section 117(3)(a)](../1981/35-public-works-act-1981.md#DLM47324) of the Public Works Act 1981; or
 - (d) [section 117(3)(b)](../1981/35-public-works-act-1981.md#DLM47324) of the Public Works Act 1981, if the land is disposed of to the owner of adjoining land; or
-- (e) [section 23(1)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223118) or (4), [24(4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223119), or [26](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223131) of the New Zealand Railways Corporation Restructuring Act 1990.
+- (e) [section 23(1) or (4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223118), [24(4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223119), or [26](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223131) of the New Zealand Railways Corporation Restructuring Act 1990.
 
 (2) To avoid doubt, RFR land may be disposed of by an order of the Maori Land Court under [section 134](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291297) of Te Ture Whenua Maori Act 1993, after an application by an RFR landowner under [section 41(1)(e)](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981.
 
@@ -2371,7 +2372,7 @@ The Crown may dispose of RFR land—
 
 (5) The Registrar-General must, as soon as is reasonably practicable after receiving a certificate issued under this section, record on each computer register for the RFR land identified in the certificate that the land is—
 
-- (a) RFR land, as defined in section 106; and
+- (a) RFR land, as defined in [section 106](#DLM5992749); and
 - (b) subject to this subpart (which restricts disposal, including leasing, of the land).
 
 <a id="DLM5992781"></a>
@@ -2436,7 +2437,7 @@ This subpart does not limit the ability of the Crown, or a Crown body, to sell o
 - (c) specifying the names of the assignees and, if they are the trustees of a trust, the name of the trust; and
 - (d) specifying the street address, postal address, or fax number for notices to the assignees.
 
-(3) This subpart and Schedule 4 apply to the assignees (instead of to the RFR holder) as if the assignees were the trustees, with any necessary modifications.
+(3) This subpart and [Schedule 4](#DLM5992808) apply to the assignees (instead of to the RFR holder) as if the assignees were the trustees, with any necessary modifications.
 
 (4) In this section,—
 
@@ -2516,7 +2517,7 @@ This subpart does not limit the ability of the Crown, or a Crown body, to sell o
 
 | **Name of property** | **Description** | **Interests** |
 | --- | --- | --- |
-| Hamurana Springs A | 35.9 hectares, approximately, being Part Mangorewa Kaharoa 7A2B and Section 42 and Parts Section 12 and 41, and Part Section 47 Block V Rotoiti Survey District. Part computer freehold register SA21A/8. Subject to survey.<br>As shown on OTS–209–31. | Recreation reserve subject to section 17 of the Reserves Act 1977.<br>Subject to a lease to the Rangiwewehi Charitable Trust (on behalf of Te Maru o Ngāti Rangiwewehi) with concession number BP-17887-SSE, dated 18/6/07.<br>Subject to a memorandum of understanding between the Department of Conservation and Hamurana Springs Incorporated Society (dated 24/11/2010).<br>Subject to a variation of lease with concession number BP-12113–GRA to H H Merewether as trustee (dated 31/7/1990).<br>Hamurana Stream (as identified on OTS-209-31) subject to the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) (*Gazette* 1958 page 465). |
+| Hamurana Springs A | 35.9 hectares, approximately, being Part Mangorewa Kaharoa 7A2B and Section 42 and Parts Section 12 and 41, and Part Section 47 Block V Rotoiti Survey District. Part computer freehold register SA21A/8. Subject to survey.<br>As shown on OTS–209–31. | Recreation reserve subject to [section 17](../1977/66-reserves-act-1977.md#DLM444605) of the Reserves Act 1977.<br>Subject to a lease to the Rangiwewehi Charitable Trust (on behalf of Te Maru o Ngāti Rangiwewehi) with concession number BP-17887-SSE, dated 18/6/07.<br>Subject to a memorandum of understanding between the Department of Conservation and Hamurana Springs Incorporated Society (dated 24/11/2010).<br>Subject to a variation of lease with concession number BP-12113–GRA to H H Merewether as trustee (dated 31/7/1990).<br>Hamurana Stream (as identified on OTS-209-31) subject to the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) (*Gazette* 1958 page 465). |
 | Hamurana Springs B | 1.32 hectares, approximately, being Part Section 41 and Parts Section 12 Block V Rotoiti Survey District. Part computer freehold register SA21A/8. Subject to survey.<br>As shown on OTS–209–31. | Historic reserve subject to [section 18](../1977/66-reserves-act-1977.md#DLM444607) of the Reserves Act 1977. |
 | Ngā Tini Roimata a Rangiwewehi | 2.5118 hectares, approximately, being Part Section 53 Block IV Rotorua Survey District. Part *Gazette* 1959, p 565. Subject to survey.<br>As shown on OTS–209–36. | Scenic reserve subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977. |
 | Te Riu o Kereru B | 5.5185 hectares, approximately, being Part Section 32 Block XV Otanewainuku Survey District. Part computer interest register 298730. Subject to survey.<br>As shown on OTS–209–49. | Scenic reserve subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977. |
@@ -2614,6 +2615,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
