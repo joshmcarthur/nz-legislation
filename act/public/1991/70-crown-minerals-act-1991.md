@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2021-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 December 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 22 July 1991
 
@@ -401,7 +401,7 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 
 **working day** means any day except—
 
-- (a) a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 20 December in any year and ending with 15 January in the following year.
 
@@ -479,6 +479,7 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 - Section 2(1) **Tier 2 permit**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **underground gas storage facility**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **work programme**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) **WorkSafe**: repealed, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(2): repealed, on 24 May 2013, by [section 9(16)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -8129,6 +8130,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 [Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508537) (2021 No 53)
 
