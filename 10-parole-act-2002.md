@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 5 May 2002
 
@@ -150,7 +150,7 @@ The purpose of this Act is to reform the law relating to the release from detent
 
 **non-parole period** means the term within, or proportion of, a long-term sentence during which the offender who is subject to the sentence is not eligible to be released on parole from the sentence
 
-**non-release day** means a Thursday, a Friday, a Saturday, a Sunday, Christmas Day, Boxing Day, New Year's Day, the second day of January, Waitangi Day, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and, in respect of release from a particular place, the anniversary day of the region in which that place is situated
+**non-release day** means a Thursday, a Friday, a Saturday, a Sunday, Christmas Day, Boxing Day, New Year's Day, the second day of January, Waitangi Day, Easter Monday, Anzac Day, the Sovereign's birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, Labour Day, and, in respect of release from a particular place, the anniversary day of the region in which that place is situated
 
 **notional single sentence** means the notional single sentence of imprisonment that is created when one determinate sentence is directed to be served cumulatively on another determinate sentence (*see* [section 75](#DLM139320))
 
@@ -228,6 +228,7 @@ The purpose of this Act is to reform the law relating to the release from detent
 - Section 4(1) **medical laboratory technologist**: inserted, on 15 May 2017, by [section 4](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017109) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) **medical officer**: inserted, on 15 May 2017, by [section 4](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017109) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) **medical practitioner**: inserted, on 15 May 2017, by [section 4](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017109) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 4(1) **non-release day**: amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 4(1) **nurse**: inserted, on 15 May 2017, by [section 4](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017109) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -5242,6 +5243,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
