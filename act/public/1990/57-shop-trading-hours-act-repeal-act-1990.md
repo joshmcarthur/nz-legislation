@@ -9,9 +9,9 @@ assent: "1990-07-03"
 
 # Shop Trading Hours Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/57/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/57/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 12 April 2022
 
 **Former title:** Shop Trading Hours Act Repeal Act 1990
 
@@ -19,9 +19,9 @@ assent: "1990-07-03"
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -594,7 +594,7 @@ is hereby consequentially revoked.
 
 **industrial document** means an award or agreement within the meaning of the Labour Relations Act 1987
 
-**protected day** means a day that is a Sunday, New Year's Day, the day after New Year's Day, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, Christmas Day, Boxing Day, or the day observed as anniversary day in the locality concerned
+**protected day** means a day that is a Sunday, New Year's Day, the day after New Year's Day, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, Labour Day, Christmas Day, Boxing Day, or the day observed as anniversary day in the locality concerned
 
 **protected worker**, in relation to an employer on any day, means a worker who has or had been employed by the employer (or persons whose successor the employer is) for the continuous period including all or part of that day and beginning before 1 August 1990 (whether or not the location or designation of the worker has or had changed during that period)
 
@@ -649,6 +649,7 @@ be contained in a subsequent document a provision declared (in the provision its
 <details><summary>Amendment history</summary>
 
 - Section 7(1): amended, on 30 August 2016, by [section 17(1)](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632767) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+- Section 7(1) **protected day**: amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 7(1) **protective provisions**: amended, on 30 August 2016, by [section 17(1)](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632767) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
 - Section 7(1) **subsequent document**: amended, on 30 August 2016, by [section 17(2)](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632767) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
 - Section 7(7): amended, on 30 August 2016, by [section 17(1)](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632767) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
@@ -675,7 +676,7 @@ be contained in a subsequent document a provision declared (in the provision its
 
 (2) No mandatory opening provision in a lease, licence, contract, covenant, or agreement, entered into or made before 1 August 1990 shall so be construed as to require the opening of any shop at any time—
 
-- (a) on any day that is a Sunday, New Year's Day, the day after New Year's Day, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, Christmas Day, Boxing Day, or the day observed as anniversary day in the locality in which the shop is situated; or
+- (a) on any day that is a Sunday, New Year's Day, the day after New Year's Day, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, Labour Day, Christmas Day, Boxing Day, or the day observed as anniversary day in the locality in which the shop is situated; or
 - (b) between 9 pm on any day and 7 am the next day,—
 
 unless the shop was, on 31 July 1990, entitled to be open at that time by virtue of an authority or order under section 13(2), section 15, section 17A, or section 20, of the repealed Act.
@@ -696,6 +697,7 @@ unless the shop was, on 31 July 1990, entitled to be open at that time by virtue
 
 <details><summary>Amendment history</summary>
 
+- Section 8(2)(a): amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 8(2A): inserted, on 11 April 2001, by [section 6](../2001/16-shop-trading-hours-act-repeal-amendment-act-2001.md#DLM90167) of the Shop Trading Hours Act Repeal Amendment Act 2001 (2001 No 16).
 - Section 8(2B): inserted, on 11 April 2001, by [section 6](../2001/16-shop-trading-hours-act-repeal-amendment-act-2001.md#DLM90167) of the Shop Trading Hours Act Repeal Amendment Act 2001 (2001 No 16).
 - Section 8(2C): inserted, on 30 August 2016, by [section 19](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632770) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
@@ -774,21 +776,25 @@ The amendments made by the 2016 Act do not apply to prosecutions initiated under
   - (b) in order to do so, must leave home or work (as the case may be) when suitable public transport (by train, bus, ferry, boat, cable car, or a combination of 2 or more of those means of transport) is not available.
 - (11) The employer shall ensure that the personal security of every worker who works alone at night is reasonably protected (for example by ensuring reasonable access to the presence and support of another worker or some other person).
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Shop Trading Hours Act 1990 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Shop Trading Hours Act 1990 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
