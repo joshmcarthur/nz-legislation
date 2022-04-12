@@ -9,9 +9,9 @@ assent: "2013-06-12"
 
 # Waitaha Claims Settlement Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/38-waitaha-claims-settlement-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/38-waitaha-claims-settlement-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/38-waitaha-claims-settlement-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/38/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/38-waitaha-claims-settlement-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/38-waitaha-claims-settlement-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/38-waitaha-claims-settlement-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/38/en/2022-04-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 12 June 2013
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 <a id="DLM4732310"></a>
 
@@ -153,7 +153,7 @@ The text of the acknowledgements made by the Crown, as set out in the deed of se
 
 - (a) Waitaha warriors, including Hakaraia, took part in the battles at Pukehinahina and Te Ranga in April and June 1864; and
 - (b) members of Waitaha were killed by Crown troops at Te Ranga; and
-- (c) the Crown was ultimately responsible for the outbreak of war in Tauranga and the resulting loss of life, and that its actions were a breach of Te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+- (c) the Crown was ultimately responsible for the outbreak of war in Tauranga and the resulting loss of life, and that its actions were a breach of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (5) The Crown acknowledges that, taken together, the Tauranga confiscation/raupatu and the subsequent Tauranga District Lands Acts 1867 and 1868—
 
@@ -171,7 +171,7 @@ The text of the acknowledgements made by the Crown, as set out in the deed of se
 - (a) had a detrimental effect on the welfare and economy of Waitaha and deprived the iwi of wāhi tapu, access to natural resources and opportunities for development; and
 - (b) prevented Waitaha from exercising mana and rangatiratanga over land and resources within the Tauranga confiscation district.
 
-(8) The Crown acknowledges that in its effects on Waitaha, the confiscation/raupatu and the subsequent Tauranga District Lands Acts 1867 and 1868 were unjust, indiscriminate, and a breach of Te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+(8) The Crown acknowledges that in its effects on Waitaha, the confiscation/raupatu and the subsequent Tauranga District Lands Acts 1867 and 1868 were unjust, indiscriminate, and a breach of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (9) The Crown acknowledges that—
 
@@ -179,20 +179,20 @@ The text of the acknowledgements made by the Crown, as set out in the deed of se
 - (b) the resulting destruction further devastated the welfare and economy of Waitaha; and
 - (c) Waitaha were forced to flee their settlements and were unable to return for many years.
 
-(10) The Crown acknowledges that the treatment that Waitaha received from the Crown during the bush campaign was unreasonable, inflicted considerable unnecessary harm on Waitaha, and was a breach of Te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+(10) The Crown acknowledges that the treatment that Waitaha received from the Crown during the bush campaign was unreasonable, inflicted considerable unnecessary harm on Waitaha, and was a breach of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (11) The Crown acknowledges that—
 
 - (a) it did not consult with Waitaha on the Native Land Acts of 1862 and 1865; and
-- (b) the workings of the native land laws, in particular in the awarding of land to individuals rather than iwi or hapū and the enabling of individuals to deal with that land without reference to the iwi or hapū, made the lands of Waitaha more susceptible to alienation. As a result, the traditional social structures, mana and rangatiratanga of Waitaha were eroded. The Crown acknowledges it failed to take adequate steps to protect these structures, and this was a breach of Te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+- (b) the workings of the native land laws, in particular in the awarding of land to individuals rather than iwi or hapū and the enabling of individuals to deal with that land without reference to the iwi or hapū, made the lands of Waitaha more susceptible to alienation. As a result, the traditional social structures, mana and rangatiratanga of Waitaha were eroded. The Crown acknowledges it failed to take adequate steps to protect these structures, and this was a breach of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(12) The Crown acknowledges that it exploited inter-iwi competition over Te Puke block and used outstanding survey charges and the threat of mortgage to pressure Waitaha into selling the land. The Crown used the Native Lands Act 1877 to prevent Waitaha from selling the land to private parties. The combined effect of these aggressive purchase techniques meant that the Crown failed actively to protect the interests of Waitaha in the land they wished to retain and this was a breach of Te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+(12) The Crown acknowledges that it exploited inter-iwi competition over Te Puke block and used outstanding survey charges and the threat of mortgage to pressure Waitaha into selling the land. The Crown used the Native Lands Act 1877 to prevent Waitaha from selling the land to private parties. The combined effect of these aggressive purchase techniques meant that the Crown failed actively to protect the interests of Waitaha in the land they wished to retain and this was a breach of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (13) The Crown acknowledges further land was lost to Waitaha during the nineteenth and twentieth centuries through purchases by private parties of land originally intended to be inalienable, additional Crown purchases and public works takings. These losses came at a time when Waitaha were already experiencing great economic hardship.
 
-(14) The Crown acknowledges that the cumulative effect of its actions has rendered Waitaha virtually landless. By 1900, members of the iwi held only a fraction—approximately 2.5 per cent—of their former rohe. While the land and resources alienated from Waitaha have benefited the nation as a whole, the reserves created for Waitaha from Te Puke block, including “Manoeka”, were insufficient to support or sustain the iwi’s members. This forced some Waitaha to follow their other tribal affiliations, weakening the identity of Waitaha as an iwi. The Crown’s failure to ensure that Waitaha were left with sufficient land for their present and future needs was a breach of Te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+(14) The Crown acknowledges that the cumulative effect of its actions has rendered Waitaha virtually landless. By 1900, members of the iwi held only a fraction—approximately 2.5 per cent—of their former rohe. While the land and resources alienated from Waitaha have benefited the nation as a whole, the reserves created for Waitaha from Te Puke block, including “Manoeka”, were insufficient to support or sustain the iwi’s members. This forced some Waitaha to follow their other tribal affiliations, weakening the identity of Waitaha as an iwi. The Crown’s failure to ensure that Waitaha were left with sufficient land for their present and future needs was a breach of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(15) The Crown acknowledges that the cumulative effect of its breaches of Te Tiriti o Waitangi/the Treaty of Waitangi and its principles undermined the physical, cultural, social, economic and spiritual well-being of Waitaha to the point where the iwi itself nearly vanished. The suffering and marginalisation caused to Waitaha over the generations have continued to the present day.
+(15) The Crown acknowledges that the cumulative effect of its breaches of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles undermined the physical, cultural, social, economic and spiritual well-being of Waitaha to the point where the iwi itself nearly vanished. The suffering and marginalisation caused to Waitaha over the generations have continued to the present day.
 
 <a id="DLM4732321"></a>
 
@@ -202,7 +202,7 @@ The text of the apology offered by the Crown to Waitaha, as set out in the deed 
 
 (1) The Crown makes the following apology to the descendants of Hei and Waitaha known as Waitaha.
 
-(2) The Crown is deeply sorry that it has failed to fulfil its obligations to Waitaha under Te Tiriti o Waitangi/the Treaty of Waitangi.
+(2) The Crown is deeply sorry that it has failed to fulfil its obligations to Waitaha under [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009).
 
 (3) The Crown’s acts and omissions have severed you from almost all of your traditional lands and driven your ancient iwi to the point where it nearly ceased to exist. For these acts and omissions, and for the suffering they caused and continue to cause, the Crown apologises.
 
@@ -210,7 +210,7 @@ The text of the apology offered by the Crown to Waitaha, as set out in the deed 
 
 (5) The stigma of rebellion has diminished the mana of Waitaha and forced deep divisions among you, and between you and your neighbours. The Crown recognises that this burden has pressed most heavily on the descendants of Hakaraia, but has affected all of Waitaha. The Crown regrets that you have been forced to bear this stigma, and wishes the mana and reputation of Hakaraia and Waitaha to be restored. Accordingly, the Crown apologises for the part it played in placing this burden upon you.
 
-(6) The Crown wishes to restore its own tarnished honour too and hopes that this apology will mark the beginning of a stronger relationship with Waitaha, a relationship based on trust, co-operation, and respect for Te Tiriti o Waitangi/the Treaty of Waitangi. Accordingly, the Crown echoes the following Waitaha whakatauki:
+(6) The Crown wishes to restore its own tarnished honour too and hopes that this apology will mark the beginning of a stronger relationship with Waitaha, a relationship based on trust, co-operation, and respect for [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009). Accordingly, the Crown echoes the following Waitaha whakatauki:
 
 |  |  |
 | --- | --- |
@@ -244,7 +244,7 @@ In this Act, unless the context otherwise requires,—
 
 **business day** means the period from 9 am to 5 pm on any day of the week other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, and Labour Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (b) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 - (c) the day observed as the anniversary of the province of Wellington; and
 - (d) the day observed as the anniversary of the province of Auckland, being the day that is locally observed in the Bay of Plenty as that province's anniversary
@@ -339,7 +339,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) the trustees; and
 - (b) any person (including any trustees) acting for, or on behalf of,—
-  - (i) the collective group referred to in section 10(1); or
+  - (i) the collective group referred to in [section 10(1)](#DLM4732455); or
   - (ii) 1 or more of the whānau, hapū, or groups that together form that collective group; or
   - (iii) 1 or more members of Waitaha
 
@@ -408,6 +408,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 9 **business day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 9 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 9 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
@@ -458,7 +459,7 @@ In this Act, unless the context otherwise requires,—
 (2) The historical claims are every claim (whether or not the claim has arisen or been considered, researched, notified, or made by or on the settlement date) that Waitaha (or a representative entity) had at, or at any time before, the settlement date, or may have after the settlement date, and that—
 
 - (a) is founded on a right arising—
-  - (i) from the Treaty of Waitangi or its principles; or
+  - (i) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) or its principles; or
   - (ii) under legislation; or
   - (iii) at common law (including aboriginal title or customary law); or
   - (iv) from fiduciary duty; or
@@ -1001,7 +1002,7 @@ Except as expressly provided in this subpart, the statutory acknowledgement and 
 
 **protection principles**,—
 
-- (a) for Ōtawa, means the protection principles set out in relation to Ōtawa on pages 4 and 5 of part 1 of the documents schedule at the settlement date, including any amendments made to the principles under section 45(4) or (5):
+- (a) for Ōtawa, means the protection principles set out in relation to Ōtawa on pages 4 and 5 of part 1 of the documents schedule at the settlement date, including any amendments made to the principles under [section 45(4) or (5)](#DLM4732544):
 - (b) for Te Ara a Hei, means the protection principles set out in relation to Te Ara a Hei on pages 7 and 8 of part 1 of the documents schedule at the settlement date, including any amendments made to the principles under [section 45(4) or (5)](#DLM4732544)
 
 **statement of Waitaha values**,—
@@ -1599,7 +1600,7 @@ In this subpart, unless the context otherwise requires,—
 
 (6) A member may be appointed, reappointed, or discharged at the discretion of the appointer.
 
-(7) [Sections 32](../1977/66-reserves-act-1977.md#DLM444659) to 34 of the Reserves Act 1977 apply to the joint management body as if it were a board.
+(7) [Sections 32 to 34](../1977/66-reserves-act-1977.md#DLM444659) of the Reserves Act 1977 apply to the joint management body as if it were a board.
 
 (8) However, the first meeting of the body must be held no later than 2 months after the vesting date.
 
@@ -2116,6 +2117,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
