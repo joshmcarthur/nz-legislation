@@ -9,9 +9,9 @@ assent: "2003-12-17"
 
 # Holidays Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 17 December 2003
 
@@ -1136,12 +1136,13 @@ To avoid doubt, an employer may have different closedown periods for each separa
 
 The purpose of this subpart is—
 
-- (a) to provide employees with an entitlement to 11 public holidays if the holidays fall on days that would otherwise be working days for the employee:
+- (a) to provide employees with an entitlement to 12 public holidays if the holidays fall on days that would otherwise be working days for the employee:
 - (b) to provide for the transfer of public holidays (whether in whole or in part):
 - (c) to specify the entitlements of employees in relation to public holidays.
 
 <details><summary>Amendment history</summary>
 
+- Section 43(a): amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 43(b): substituted, on 1 April 2011, by [section 11](../2010/126-holidays-amendment-act-2010.md#DLM3172344) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 43(c): added, on 30 September 2008, by [section 6](../2008/103-holidays-transfer-of-public-holidays-amendment-act-2008.md#DLM1242417) of the Holidays (Transfer of Public Holidays) Amendment Act 2008 (2008 No 103).
 
@@ -1162,6 +1163,7 @@ The purpose of this subpart is—
 - (g) Easter Monday:
 - (h) ANZAC Day:
 - (i) the birthday of the reigning Sovereign (observed on the first Monday in June):
+- (ia) the day on which a public holiday is observed to acknowledge Matariki (Te Rā Aro ki a Matariki/Matariki Observance Day) (*see* [Schedule 1](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557893) of Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/the Te Kāhui o Matariki Public Holiday Act 2022):
 - (j) Labour Day (being the fourth Monday in October):
 - (k) the day of the anniversary of a province or the day locally observed as that day.
 
@@ -1175,6 +1177,7 @@ The purpose of this subpart is—
 
 <details><summary>Amendment history</summary>
 
+- Section 44(1)(ia): inserted, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 44(2): repealed, on 30 September 2008, by [section 7](../2008/103-holidays-transfer-of-public-holidays-amendment-act-2008.md#DLM1242418) of the Holidays (Transfer of Public Holidays) Amendment Act 2008 (2008 No 103).
 - Section 44(3): repealed, on 30 September 2008, by [section 7](../2008/103-holidays-transfer-of-public-holidays-amendment-act-2008.md#DLM1242418) of the Holidays (Transfer of Public Holidays) Amendment Act 2008 (2008 No 103).
 
@@ -2900,6 +2903,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 [Holidays (Increasing Sick Leave) Amendment Act 2021](../2021/18-holidays-increasing-sick-leave-amendment-act-2021.md#LMS430529) (2021 No 18)
 
