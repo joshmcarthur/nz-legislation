@@ -9,9 +9,9 @@ assent: "2018-12-18"
 
 # Ngāti Tūwharetoa Claims Settlement Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/55/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/55/en/2022-04-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 18 December 2018
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -108,7 +108,7 @@ This Act binds the Crown.
 - (f) provides that the settlement of the historical claims is final; and
 - (g) provides for—
   - (i) the effect of the settlement of the historical claims on the jurisdiction of a court, tribunal, or other judicial body in respect of the historical claims; and
-  - (ii) a consequential amendment to the Treaty of Waitangi Act 1975; and
+  - (ii) a consequential amendment to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367); and
   - (iii) the effect of the settlement on certain memorials; and
   - (iv) the exclusion of the law against perpetuities; and
   - (v) access to the deed of settlement.
@@ -204,11 +204,11 @@ This Act binds the Crown.
 
 #### 9 Acknowledgements
 
-(1) The Crown recognises that every generation of Ngāti Tūwharetoa since 1840 has been adversely affected by the Crown’s failure to uphold its obligations under te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834). The Crown’s recognition of Ngāti Tūwharetoa’s grievances is long overdue. Accordingly, the Crown now makes the following acknowledgements.
+(1) The Crown recognises that every generation of Ngāti Tūwharetoa since 1840 has been adversely affected by the Crown’s failure to uphold its obligations under [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009). The Crown’s recognition of Ngāti Tūwharetoa’s grievances is long overdue. Accordingly, the Crown now makes the following acknowledgements.
 
 **Treaty of Waitangi/te Tiriti o Waitangi**
 
-(2) The Crown acknowledges that Ngāti Tūwharetoa Ariki Mananui Te Heuheu Tukino II refused to sign te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834). Nevertheless, the Crown further acknowledges that the undertakings it made to Māori in te Tiriti o Waitangi/the Treaty of Waitangi apply to Ngāti Tūwharetoa. The Crown hereby recognises the legitimacy of Ngāti Tūwharetoa’s grievances and historical claims.
+(2) The Crown acknowledges that Ngāti Tūwharetoa Ariki Mananui Te Heuheu Tukino II refused to sign [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009). Nevertheless, the Crown further acknowledges that the undertakings it made to Māori in te Tiriti o Waitangi/the Treaty of Waitangi apply to Ngāti Tūwharetoa. The Crown hereby recognises the legitimacy of Ngāti Tūwharetoa’s grievances and historical claims.
 
 **Pre-1865 Crown purchasing**
 
@@ -216,7 +216,7 @@ This Act binds the Crown.
 
 - (a) it included land within the boundary of the 1851 Ahuriri purchase in which Ngāti Tūwharetoa had interests, without obtaining any Ngāti Tūwharetoa consent to this transaction; and
 - (b) it did not pay Ngāti Tūwharetoa for this land until after the Crown had represented this transaction as a completed purchase; and
-- (c) this was a breach of te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+- (c) this was a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Warfare**
 
@@ -225,7 +225,7 @@ This Act binds the Crown.
 - (a) following the invasion of its armed forces in the Waikato in 1863, some hapū of Ngāti Tūwharetoa were drawn into the fighting because of their whakapapa connections and allegiance to the Kīngitanga; and
 - (b) members of Ngāti Tūwharetoa were wounded and killed during the siege and battle at Orakau in 1864, and the loss of these tribal leaders created a profound sense of grief for Ngāti Tūwharetoa, which is still felt to this day.
 
-(5) The Crown acknowledges that the Ngāti Tūwharetoa rangatira Maniapoto and Te Rangitahau, who had whakapapa links to a number of neighbouring iwi and hapū, were caught up in the Crown’s unjustified attack on Ōmarunui in 1866. Te Rangitahau was detained on the Chatham Islands without trial and in harsh conditions for nearly 2 years. These actions were unjust and a breach of te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+(5) The Crown acknowledges that the Ngāti Tūwharetoa rangatira Maniapoto and Te Rangitahau, who had whakapapa links to a number of neighbouring iwi and hapū, were caught up in the Crown’s unjustified attack on Ōmarunui in 1866. Te Rangitahau was detained on the Chatham Islands without trial and in harsh conditions for nearly 2 years. These actions were unjust and a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (6) The Crown acknowledges that—
 
@@ -243,9 +243,9 @@ This Act binds the Crown.
 - (a) between 1867 and 1870 it compulsorily extinguished Ngāti Tūwharetoa customary interests within the Mohaka-Waikare confiscation district; and
 - (b) legislation was not amended until the 1920s to enable the Native Land Court to investigate, and ultimately award, Ngāti Tūwharetoa interests at the Te Matai No. 2 block; and
 - (c) it never returned the other land in the confiscation district in which Ngāti Tūwharetoa held customary interests; and
-- (d) its extinguishment of Ngāti Tūwharetoa’s customary interests and retention of some of this land breached te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+- (d) its extinguishment of Ngāti Tūwharetoa’s customary interests and retention of some of this land breached [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(9) The Crown acknowledges that it unjustly excluded Ngāti Tūwharetoa from the title it awarded for Tarawera when it returned this land to individual Māori following the Mohaka-Waikare confiscation. Although some Ngāti Tūwharetoa were awarded interests in Tarawera in 1924 after the Crown wrongly concluded that the block was outside the boundaries of the confiscation, the Crown took steps in 1952 to restore the pre-1924 position. The unjust exclusion of Ngāti Tūwharetoa from the ownership of Tarawera was a breach of te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+(9) The Crown acknowledges that it unjustly excluded Ngāti Tūwharetoa from the title it awarded for Tarawera when it returned this land to individual Māori following the Mohaka-Waikare confiscation. Although some Ngāti Tūwharetoa were awarded interests in Tarawera in 1924 after the Crown wrongly concluded that the block was outside the boundaries of the confiscation, the Crown took steps in 1952 to restore the pre-1924 position. The unjust exclusion of Ngāti Tūwharetoa from the ownership of Tarawera was a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Native land laws**
 
@@ -253,13 +253,13 @@ This Act binds the Crown.
 
 - (a) it did not consult Ngāti Tūwharetoa before introducing land laws in the 19th century that established the Native Land Court and provided for the individualisation of Māori land holdings that had previously been held in tribal tenure; and
 - (b) it allowed a Native Land Court hearing for Pakaututu to proceed at Napier in 1869 at a time when a number of Ngāti Tūwharetoa refugees had fled their homes to avoid warfare; and
-- (c) between 1865 and 1873 the native land laws provided for legal ownership of Māori land to be awarded to a maximum of 10 individuals who were legally able to treat this land as their property. The native land laws did not prevent the alienation of land awarded under these provisions without the consent of the wider community of owners. This meant the operation of the native land laws did not meet the Crown’s obligations to actively protect Ngāti Tūwharetoa interests and breached te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+- (c) between 1865 and 1873 the native land laws provided for legal ownership of Māori land to be awarded to a maximum of 10 individuals who were legally able to treat this land as their property. The native land laws did not prevent the alienation of land awarded under these provisions without the consent of the wider community of owners. This meant the operation of the native land laws did not meet the Crown’s obligations to actively protect Ngāti Tūwharetoa interests and breached [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(11) The Crown acknowledges Ngāti Tūwharetoa grievances about the impact of the native land system on the Taupōnui-a-Tia block, which the iwi considered their “Rohe Pōtae”, and for which they sought to define the external boundary of Ngāti Tūwharetoa tribal lands. In particular, the Crown acknowledges that the native land system caused division among hapū, which Ngāti Tūwharetoa wanted to avoid. The Crown also acknowledges the expense of the native land system, especially the cost of surveying, led to the sale of a large amount of the Taupōnui-a-Tia block to the Crown. The costs were so excessive that more than half of some of the blocks created during the subdivision of Taupōnui-a-Tia had to be sold to the Crown, and this was a breach of te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+(11) The Crown acknowledges Ngāti Tūwharetoa grievances about the impact of the native land system on the Taupōnui-a-Tia block, which the iwi considered their “Rohe Pōtae”, and for which they sought to define the external boundary of Ngāti Tūwharetoa tribal lands. In particular, the Crown acknowledges that the native land system caused division among hapū, which Ngāti Tūwharetoa wanted to avoid. The Crown also acknowledges the expense of the native land system, especially the cost of surveying, led to the sale of a large amount of the Taupōnui-a-Tia block to the Crown. The costs were so excessive that more than half of some of the blocks created during the subdivision of Taupōnui-a-Tia had to be sold to the Crown, and this was a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(12) The Crown acknowledges that the native land laws failed to offer an effective form of tribal title to facilitate Ngāti Tūwharetoa’s tribal control over their lands until 1894, and this was a breach of te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+(12) The Crown acknowledges that the native land laws failed to offer an effective form of tribal title to facilitate Ngāti Tūwharetoa’s tribal control over their lands until 1894, and this was a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(13) The Crown acknowledges that the individualised titles obtained from Native Land Court processes for Taupōnui-a-Tia and other blocks made Ngāti Tūwharetoa lands more susceptible to partition, fragmentation, and alienation, and this led to the erosion of Ngāti Tūwharetoa’s tribal structures. The Crown’s failure to protect these structures was a breach of te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+(13) The Crown acknowledges that the individualised titles obtained from Native Land Court processes for Taupōnui-a-Tia and other blocks made Ngāti Tūwharetoa lands more susceptible to partition, fragmentation, and alienation, and this led to the erosion of Ngāti Tūwharetoa’s tribal structures. The Crown’s failure to protect these structures was a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **19th century Crown purchasing**
 
@@ -270,13 +270,13 @@ This Act binds the Crown.
 - (c) preventing Ngāti Tūwharetoa from securing the titles they needed to receive regular rentals for a number of years by suspending the operation of the Native Land Court between 1873 and 1877; and
 - (d) imposing monopoly powers which prevented Ngāti Tūwharetoa from drawing economic benefit from their land while it was subject to Crown negotiations; and
 - (e) withdrawing from the lease arrangements after 1877, and refusing to lift its monopoly powers until after Ngāti Tūwharetoa had repaid the Crown’s initial advances of rent; and
-- (f) meant that the Crown purchased land from Ngāti Tūwharetoa that they would have preferred to lease, and that the Crown’s unreasonable approach to negotiations breached te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+- (f) meant that the Crown purchased land from Ngāti Tūwharetoa that they would have preferred to lease, and that the Crown’s unreasonable approach to negotiations breached [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (15) The Crown acknowledges that the large quantity of land the Crown acquired for settlement from Ngāti Tūwharetoa included sites of particular significance to the iwi that were never used for settlement and now form part of the public conservation estate.
 
 **Wharewaka**
 
-(16) The Crown acknowledges that it failed to honour an agreement to reserve an important fishing site at Wharewaka when it purchased Tauhara Middle Block in 1875, and this was a breach of te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+(16) The Crown acknowledges that it failed to honour an agreement to reserve an important fishing site at Wharewaka when it purchased Tauhara Middle Block in 1875, and this was a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Tongariro and Tongariro National Park**
 
@@ -286,12 +286,12 @@ This Act binds the Crown.
 - (b) this began a process whereby Ngāti Tūwharetoa’s authority over the taonga and their ability to exercise their kaitiakitanga has been greatly reduced. In particular, the Crown acknowledges that legislation for the governance of Tongariro National Park failed to maintain a regime that reflected the spirit of the 1887 tuku by—
   - (i) excessively diluting the role of Ngāti Tūwharetoa in the administration of Tongariro National Park by appointing increasing numbers of non-Māori members to the Tongariro National Park Board; and
   - (ii) unilaterally abolishing Tūreiti Te Heuheu Tukino V’s trusteeship on the Board between 1914 and 1922; and
-  - (iii) this was a breach of te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles; and
-- (c) it failed to fulfil the requests Horonuku Te Heuheu made in 1887 that the Crown facilitate the removal of Mananui Te Heuheu Tukino II’s remains from Tongariro Maunga, and erect a memorial to Mananui Te Heuheu. These failures were inconsistent with the Crown’s duty to act in good faith, and were a breach of te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+  - (iii) this was a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles; and
+- (c) it failed to fulfil the requests Horonuku Te Heuheu made in 1887 that the Crown facilitate the removal of Mananui Te Heuheu Tukino II’s remains from Tongariro Maunga, and erect a memorial to Mananui Te Heuheu. These failures were inconsistent with the Crown’s duty to act in good faith, and were a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (18) The Crown acknowledges that changes to the natural environment through commercial development and the introduction of exotic species have caused great distress to Ngāti Tūwharetoa because they are unable to exercise their kaitiakitanga to safeguard the tapu of the taonga within the Tongariro National Park from physical and cultural degradation.
 
-(19) The Crown acknowledges that it breached te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles by failing to purchase from, to identify, to consult with, or to compensate the Ngāti Tūwharetoa owners of some lands that were included in the proclamation that established Tongariro National Park in 1907.
+(19) The Crown acknowledges that it breached [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles by failing to purchase from, to identify, to consult with, or to compensate the Ngāti Tūwharetoa owners of some lands that were included in the proclamation that established Tongariro National Park in 1907.
 
 **Ketetahi Springs**
 
@@ -311,7 +311,7 @@ This Act binds the Crown.
 - (c) much of it was flooded after hydro-electric power developments in the 1940s, and parts of it were transformed into a swamp of no economic value; and
 - (d) its attempt to establish the township was a failure.
 
-(22) The Crown acknowledges that it breached te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) by failing to implement agreed arrangements by which it would return ownership of the Mārakerake thermal bathing pool to Ngāti Kurauia. This issue had been a critical feature of the Native Township negotiations. This had adverse social, cultural, and economic repercussions, which have caused a deep sense of grievance amongst Ngāti Kurauia that is still held today.
+(22) The Crown acknowledges that it breached [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) by failing to implement agreed arrangements by which it would return ownership of the Mārakerake thermal bathing pool to Ngāti Kurauia. This issue had been a critical feature of the Native Township negotiations. This had adverse social, cultural, and economic repercussions, which have caused a deep sense of grievance amongst Ngāti Kurauia that is still held today.
 
 **20th century purchasing**
 
@@ -370,11 +370,11 @@ This Act binds the Crown.
 - (b) the nearby site of Waitahanui pā and urupā are also wāhi tapu for the iwi. Ngāti Tūwharetoa consider all these taonga, along with Lake Rotoitipaku, to be inextricably linked because of their association with the eponymous ancestor Tūwharetoa; and
 - (c) Waitahanui pā and urupā and Lake Rotoitipaku were sited on the land blocks that the Tasman Pulp and Paper Company leased for the pulp and paper mill’s effluent disposal in the 1970s. Since their lease to the company, significant contamination has occurred to the site, causing a sense of anguish and grievance for Ngāti Tūwharetoa Te Atua Reretahi that is still felt today; and
 - (d) the loss of control over their lands while they were under trusteeship and subject to the lease has prejudiced Ngāti Tūwharetoa Te Atua Reretahi, and impeded their ability to exercise control over their taonga and wāhi tapu and maintain and foster spiritual connections to their ancestral lands; and
-- (e) the Crown failed to adequately protect significant taonga and wāhi tapu of Ngāti Tūwharetoa ki Kawerau from pollution when other reasonably practicable alternatives were available to mitigate against pollution. This Crown failure was in breach of te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+- (e) the Crown failed to adequately protect significant taonga and wāhi tapu of Ngāti Tūwharetoa ki Kawerau from pollution when other reasonably practicable alternatives were available to mitigate against pollution. This Crown failure was in breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Waimarino River/Korohe Marae**
 
-(32) The Crown acknowledges that it breached te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) by failing to respect Ngāti Hine’s rangatiratanga over their lands when its contractors repeatedly trespassed across the hapū’s land to obtain gravel from the Waimarino River, and cleared vegetation and erected a crushing and screening plant on Ngāti Hine’s land without seeking the consent of the Māori owners. The Crown further acknowledges that these actions caused severe dust and noise pollution, and disrupted the everyday lives of Ngāti Hine, and had adverse social and cultural repercussions that have caused a deep sense of grievance amongst the hapū which is still held today.
+(32) The Crown acknowledges that it breached [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) by failing to respect Ngāti Hine’s rangatiratanga over their lands when its contractors repeatedly trespassed across the hapū’s land to obtain gravel from the Waimarino River, and cleared vegetation and erected a crushing and screening plant on Ngāti Hine’s land without seeking the consent of the Māori owners. The Crown further acknowledges that these actions caused severe dust and noise pollution, and disrupted the everyday lives of Ngāti Hine, and had adverse social and cultural repercussions that have caused a deep sense of grievance amongst the hapū which is still held today.
 
 **Tongariro Power Development Scheme**
 
@@ -399,7 +399,7 @@ This Act binds the Crown.
 
 (37) The Crown acknowledges that its blasting at Huimako Bluff destroyed Ngāti Hikairo kōiwi and wāhi tapu and caused profound anguish for Ngāti Hikairo. The Crown further acknowledges the distress caused by the relocation of the Te Ūpoko-ō-Taitaia papa kāinga to Pāpākai as a result of the quarrying work.
 
-(38) The Crown acknowledges that it failed to compensate the Ngāti Hikairo owners for the value of the materials taken from Huimako Bluff after a court decision, in relation to another taking, indicated the Crown’s compensation policy was unlawful, and this was a breach of te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+(38) The Crown acknowledges that it failed to compensate the Ngāti Hikairo owners for the value of the materials taken from Huimako Bluff after a court decision, in relation to another taking, indicated the Crown’s compensation policy was unlawful, and this was a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Lake Rotoaira**
 
@@ -408,7 +408,7 @@ This Act binds the Crown.
 - (a) it did not conduct all aspects of negotiations between 1964 and 1972 for the establishment of the Tongariro Power Development Scheme in a manner that reached the standards expected of good faith negotiations; and
 - (b) it failed to actively protect Ngāti Tūwharetoa’s interests when it entered into the 1972 Lake Rotoaira Trust Deed, which exempted it from paying compensation for damage to the lake and its fishery, despite being aware that the Tongariro Power Development Scheme would detrimentally impact the lake; and
 - (c) it did not prevent or mitigate the Tongariro Power Development Scheme’s destructive ecological impact upon Lake Rotoaira, with the result that its owners were unable to derive an income from its fishery; and
-- (d) these failures were breaches of te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles that have been a source of profound distress for Ngāti Tūwharetoa.
+- (d) these failures were breaches of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles that have been a source of profound distress for Ngāti Tūwharetoa.
 
 **Taupo Basin Reserves Scheme**
 
@@ -435,23 +435,23 @@ This Act binds the Crown.
 
 The text of the apology offered by the Crown to Ngāti Tūwharetoa, as set out in the deed of settlement, is as follows:
 
-- (“(a) To the resilient iwi that is Ngāti Tūwharetoa, to your Ariki, your beloved tūpuna, your hapū, and your whānau, the Crown offers this long overdue apology: the Crown unreservedly apologises for the ways it has dishonoured its obligations to you under te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+- (“(a) To the resilient iwi that is Ngāti Tūwharetoa, to your Ariki, your beloved tūpuna, your hapū, and your whānau, the Crown offers this long overdue apology: the Crown unreservedly apologises for the ways it has dishonoured its obligations to you under [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 - (b) Ngāti Tūwharetoa’s relationship with the Crown is one characterised by your iwi’s generosity of spirit. Time and again, your hapū have shared taonga precious to you for the benefit of your fellow New Zealanders. At other times, the Crown has taken your whenua and your resources from you. The Crown regrets, profoundly, its actions, omissions, and policies that have debilitated Ngāti Tūwharetoa’s social, cultural, spiritual, political, and economic structures. The Crown understands, and is deeply remorseful that, by removing the ability of your whānau and hapū to safeguard your whenua and taonga, your ability to nurture yourselves has been hindered.
 - (c) In particular, the Crown apologises for the grief Ngāti Tūwharetoa feel over the loss of their warriors in wars with the Crown, specifically at Orakau and Te Pōrere.
 - (d) The Crown acknowledges that your great Ariki, Horonuku Te Heuheu Tukino IV, could never unconditionally “gift” the peaks of Tongariro Maunga because he could not own them—indeed, it is the mountains that own Ngāti Tūwharetoa. The Crown expresses deep remorse, therefore, that it did not always honour the reciprocal obligations established by Horonuku’s tuku of the peaks of Tongariro Maunga in 1887, with which the Ariki had intended to protect the sacred maunga.
 - (e) The Crown sincerely apologises for failing to protect Ngāti Tūwharetoa from the partitioning, fragmentation, and alienation of your iwi’s whenua, facilitated by the operation of the Native Land Court. The social, political, and economic upheaval you have suffered as a consequence has led to great economic hardship and lost opportunities for Ngāti Tūwharetoa.
 - (f) The Crown is deeply sorry that the geothermal and hydro-electric power generation schemes it has constructed in your rohe, for the benefit of all New Zealanders, have come at great cost for Ngāti Tūwharetoa. These schemes have caused environmental degradation to the waterways and lakes of the central North Island, which are, to Ngāti Tūwharetoa, akin to veins which sustain the beating heart of Te Ika a Maūi—Lake Taupo (Taupomoana). The Crown is profoundly remorseful that its actions forever changed the character of Lake Rotoaira and its fishery, and denigrated its sacred mauri. The Crown also humbly apologises for the destruction and defilement the construction of these schemes has had upon Ngāti Tūwharetoa’s kōiwi and sacred spaces.
-- (g) Through this settlement, and with this apology, the Crown recognises how your resilience as hapū and as an iwi depends upon your deep connection to the whenua and your desire to protect it. The Crown looks forward to building an enduring relationship of mutual trust and co-operation with Ngāti Tūwharetoa based on te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles, and to support you in the revitalisation of ngā hapū o Ngāti Tūwharetoa.”
+- (g) Through this settlement, and with this apology, the Crown recognises how your resilience as hapū and as an iwi depends upon your deep connection to the whenua and your desire to protect it. The Crown looks forward to building an enduring relationship of mutual trust and co-operation with Ngāti Tūwharetoa based on [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles, and to support you in the revitalisation of ngā hapū o Ngāti Tūwharetoa.”
 
 **He kupu whakapāha mai i te Karauna ki a Ngāti Tūwharetoa**
 
-- (“(a) Ki te iwi rangatira o Ngāti Tūwharetoa, ki te Ariki, ki ō tūpuna, ki ō hapū me tō whānau ka tāpae tōmuri rawa atu tēnei kupu whakapāha, ka tino whakamā te Karauna me te kupu whakapāha mō ngā tūkinotanga me ngā hara ki a koe i raro i te mana o te Tiriti o Wāitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me ana mātāpono.
+- (“(a) Ki te iwi rangatira o Ngāti Tūwharetoa, ki te Ariki, ki ō tūpuna, ki ō hapū me tō whānau ka tāpae tōmuri rawa atu tēnei kupu whakapāha, ka tino whakamā te Karauna me te kupu whakapāha mō ngā tūkinotanga me ngā hara ki a koe i raro i te mana o [te Tiriti o Wāitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) me ana mātāpono.
 - (b) Ko te whanaungatanga o Ngāti Tūwharetoa ki te Karauna e whakaaturia ana i te wairua mākohakoha a te iwi. Mai rā anō nā ō hapū maha i tohatoha i ngā taonga tapu ki a koe, hei painga mō ngā iwi katoa o Aotearoa. Tērā ētahi wā anō kua murua e te Karauna o whenua, o rawa hoki. E tino whakamā ana te Karauna ki ana nei mahi, ki ngā kaupapa here ki ngā hapū hoki, nāna i rautami i ngā tikanga ā-wairua, ā-hinengaro, ā-hapori, ā-ahurea, ā-tōrangapū, ā-ohaoha ki ngā pūnaha maha. Tino mārama rawa te Karauna tino hinapōuri kau ana mō te āhua o te muru i ēnei tikanga ā-whānau, ā-hapori kia pūmautia ai hei hunga tiaki i ngā taonga me te whenua, otira, hei whakapakari ake ai i te oranga o te iwi.
 - (c) Waihoki e tino kaha ana te whakapāha a te Karauna ki a Ngāti Tūwharetoa mō te matenga o ō koutou tūpuna toa i riro i te mura o te ahi i ngā pakanga ki Ōrākau, ki Te Pōrere hoki.
 - (d) E whakaae ana te Karauna e kore e taea e te Arikinui Horonuku Te Heuheu Tūkino IV te takoha kau atu i ngā tihi tapu o Tongariro, i te mea he taonga tapu tēnei nō te iwi whānui tonu, ko ngā maunga taniwha e titiro iho ana ki ngā iwi, me kī, ko te maunga ko te iwi, ko te iwi anō ko taua maunga tapu. Ka nui te whakamā o te Karauna i tana kore manaaki i ngā tikanga here i te tuku a Horonuku i ngā tihi tapu o Tongariro maunga i te tau 1887, ko tā te Arikinui, he whakarāhui i te tapu o tēnei kāhui maunga.
 - (e) E whakapāha ana anō te Karauna mō te kore tiaki i a Ngāti Tūwharetoa, mō te whakawehewehe, mō te muru raupatu i ngā whenua tūpuna a te iwi, he tinihanga nā Te Kooti Whenua Māori. Nā ēnei āhuatanga kino i pā te taumahatanga ki te hapori, ki ngā mahi torangapu, ki ngā mahi ohaoha hoki, ka mutu ka rongo i te uauatanga o te wā pōhara, ka ngaro ngā painga me ngā rawa i a Ngāti Tūwharetoa.
 - (f) Tino matapōuri ana te Karauna mō ngā rawa o Papatūānuku, arā, ko ngā wharehiko ā-ngāwhā, ko ngā wharehiko ā-awa, kua oti kē te hanga ki tō rohe, hei painga mō ngā tāngata katoa o Aotearoa kāti ake, he utu nui tā Ngāti Tūwharetoa mō ēnei momo whakahaere. Nā ēnei tū kaupapa hanga hiko kua matemate haere ngā awa me ngā roto ki te puku o te whenua e ai ki a Ngāti Tūwharetoa e rite ana ki ngā ia toto e kapakapa ana ki te manawa o Te Ika-a-Māui ki Taupō moana. Tino hōhonu te whakamā o te Karauna mō te tūkinotanga o Rotoaira, me kī e kore nei a muri e hokia, tūturu ake kua rerekē a Rotoaira me ana tini ika, ka mutu kua takahia tōna mauri tapu. Āpiti atu i tēnā, ka tino hūmārie rawa atu te Karauna me tana kupu whakapāha mō te tukinotanga me te whakaparahako e pā ana ki te whakatū ake i ēnei pūnaha, nāna nei i takahi atu ai i ngā kōiwi me ngā wāhi tapu o Ngāti Tūwharetoa.
-- (g) Nā te whakataunga kokoraho me tēnei kupu whakapāha, e tino mōhio ana te Karauna ki te mana whakapūmau a Ngāti Tūwharetoa ki ōna whenua tuku iho. E titiro whakamua ana te Karauna ki tētahi tatau pounamu e mau ana ki te mana me te tapu o Ngāti Tūwharetoa i runga anō i ngā mātāpono o Te Tiriti o Waitangi, me te tautoko atu i te mahi whakarauora i ngā hapū maha o Ngāti Tūwharetoa.”
+- (g) Nā te whakataunga kokoraho me tēnei kupu whakapāha, e tino mōhio ana te Karauna ki te mana whakapūmau a Ngāti Tūwharetoa ki ōna whenua tuku iho. E titiro whakamua ana te Karauna ki tētahi tatau pounamu e mau ana ki te mana me te tapu o Ngāti Tūwharetoa i runga anō i ngā mātāpono o [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013), me te tautoko atu i te mahi whakarauora i ngā hapū maha o Ngāti Tūwharetoa.”
 
 ### Interpretation
 
@@ -580,10 +580,16 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day:
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day:
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday:
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 - (d) the days observed as the anniversaries of the provinces of Auckland and Wellington.
+
+<details><summary>Amendment history</summary>
+
+- Section 12 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
+
+</details>
 
 <a id="DLM7381836"></a>
 
@@ -1050,7 +1056,7 @@ In this subpart,—
 
 **geothermal resource**—
 
-- (a) means the geothermal energy and the geothermal water within each of the geothermal fields described in [Part 2](#DLM7382336) of Schedule 1, the general location of which is indicated on the deed plan for each field; but
+- (a) means the geothermal energy and the geothermal water within each of the geothermal fields described in [Part 2](#DLM7382289) of Schedule 1, the general location of which is indicated on the deed plan for each field; but
 - (b) does not include any geothermal energy or geothermal water above the ground on land that is not owned by the Crown
 
 **geothermal statutory acknowledgement** means the acknowledgement made by the Crown in [section 38](#DLM6756513) in respect of the geothermal resource, on the terms set out in this subpart
@@ -1070,7 +1076,7 @@ In this subpart,—
 
 **statutory acknowledgement** means the acknowledgement made by the Crown in [section 29](#DLM7381899) in respect of the statutory areas, on the terms set out in this subpart
 
-**statutory area** means an area described in [Part 1](#DLM7381732) of Schedule 1, the general location of which is indicated on the deed plan for that area
+**statutory area** means an area described in [Part 1](#DLM7382282) of Schedule 1, the general location of which is indicated on the deed plan for that area
 
 **statutory plan**—
 
@@ -1798,7 +1804,7 @@ The fee simple estate in Aratiatia site B vests in the trustees.
 
 (2) The Hautū property ceases to be subject to [Part 2](../1989/68-maori-affairs-restructuring-act-1989.md#DLM170445) of the Maori Affairs Restructuring Act 1989.
 
-(3) The memorial noted on computer freehold register 768840 that the land is subject to section 5 of the Native Purposes Act 1939 must not be noted on the register created under [section 113(5)](#DLM7382022) for the Hautū property.
+(3) The memorial noted on computer freehold register 768840 that the land is subject to [section 5](../1939/28-native-purposes-act-1939.md#DLM227734) of the Native Purposes Act 1939 must not be noted on the register created under [section 113(5)](#DLM7382022) for the Hautū property.
 
 (4) The fee simple estate in the Hautū property vests in the trustees.
 
@@ -3353,7 +3359,7 @@ The Crown may dispose of RFR land—
 
 (1) The chief executive of LINZ must, as soon as is reasonably practicable after the RFR period ends in respect of any RFR land, issue to the Registrar-General a certificate that includes—
 
-- (a) the reference for each computer register for that RFR land that still has a notification recorded under section 164; and
+- (a) the reference for each computer register for that RFR land that still has a notification recorded under [section 164](#DLM7382161); and
 - (b) a statement that the certificate is issued under this section.
 
 (2) The chief executive must provide a copy of each certificate to the trustees as soon as is reasonably practicable after issuing the certificate.
@@ -3394,7 +3400,7 @@ This subpart does not limit the ability of the Crown, or a Crown body, to sell o
 - (c) specify the names of the assignees and, if they are the trustees of a trust, the name of the trust; and
 - (d) specify the street address, postal address, and fax number or electronic address for notices to the assignees.
 
-(3) This subpart and Schedule 5 apply to the assignees (instead of to the RFR holder) as if the assignees were the trustees, with any necessary modifications.
+(3) This subpart and [Schedule 5](#DLM7382302) apply to the assignees (instead of to the RFR holder) as if the assignees were the trustees, with any necessary modifications.
 
 (4) In this section,—
 
@@ -3431,7 +3437,7 @@ In this subpart, [subparts 2](#DLM7381886) and [3](#DLM7382092), and [Schedule 6
 
 **local government legislation** means—
 
-- (a) the Local Authorities (Members’ Interests) Act 1968; and
+- (a) the [Local Authorities (Members’ Interests) Act 1968](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002); and
 - (b) the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); and
 - (c) the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531); and
 - (d) the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241)
@@ -4593,7 +4599,7 @@ An appointer must provide technical support to Te Kōpua Kānapanapa to the exte
 (2) If Te Kōpua Kānapanapa considers as a result of a review that—
 
 - (a) a material change should be made to Te Kaupapa Kaitiaki, the amendment must be prepared and approved in accordance with [clauses 18 to 21](#DLM7382338); and
-- (b) a non-material change should be made to Te Kaupapa Kaitiaki, Te Kōpua Kānapanapa may approve the amendment and give public notice of the document (as amended) in accordance with clause 20(5)(a).
+- (b) a non-material change should be made to Te Kaupapa Kaitiaki, Te Kōpua Kānapanapa may approve the amendment and give public notice of the document (as amended) in accordance with [clause 20(5)(a)](#DLM7382342).
 
 **Notes**
 
@@ -4612,6 +4618,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 [Ngāti Tūwharetoa Claims Settlement Act Commencement Order 2021](../../../secondary-legislation/pco-drafted/2021/76-ngati-tuwharetoa-claims-settlement-act-commencement-order-2021.md#LMS478190) (LI 2021/76)
 
