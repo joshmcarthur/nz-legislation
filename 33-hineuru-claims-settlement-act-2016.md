@@ -9,9 +9,9 @@ assent: "2016-07-04"
 
 # Hineuru Claims Settlement Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/33-hineuru-claims-settlement-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/33-hineuru-claims-settlement-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/33-hineuru-claims-settlement-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/33/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/33-hineuru-claims-settlement-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/33-hineuru-claims-settlement-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/33-hineuru-claims-settlement-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/33/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 4 July 2016
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -331,22 +331,22 @@ The text of the apology offered by the Crown to Hineuru, as set out in the deed 
 **Whakapāha**
 
 - (“(a) Tēnei te Karauna te tuku whakapāha atu nei ki a Hineuru, ki ō koutou tīpuna, ō koutou whānau, mokopuna anō hoki.
-- (b) Kua roa rawa te wā kīhai te Karauna i aronui atu ki te mana me te rangatiratanga o Hineuru, kīhai hoki i tutuki ana here i raro i te Tiriti o Waitangi me ōna kaupapa matua.
+- (b) Kua roa rawa te wā kīhai te Karauna i aronui atu ki te mana me te rangatiratanga o Hineuru, kīhai hoki i tutuki ana here i raro i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna kaupapa matua.
 - (c) E kore e taea te whakapuaki i te pouri nui o Te Karauna mōna i tuku ope tauā ki runga o Ōmarunui, i te takiwā hoki o Pētane, i hinga ai tō koutou rangatira a Te Rangihīroa me ētahi atu, me te tūkinotanga, te aitua nui hoki i pā ki a Hineuru nā runga i te mate o te tangata me te peinga i te whenua tupu. I raru nui anō koutou i te kōkiritanga a Te Karauna ki tō koutou kāinga, te mauheretanga o ō koutou tīpuna kāore he whakawā, kāore he aha, me te patu i ngā mauhere kia mate, he mahi weriweri ki te titiro mai a te ao, i Ngātapa. Mō ana mahi, me ngā pouritanga nui kua utaina mai e te Karauna ki runga i a koutou ko ō koutou tīpuna, tēnei te Karauna te tuku whakapāha atu nei.
 - (d) E pouri ana te Karauna mō ngā wharanga nui, wharanga mauroa i ara ake i ana raupatutanga i te wāhi nui o ō koutou whenua tuku iho. Mō tēnei mahi raupatu, mō ngā ngahuru tau o te raruraru me te pōkaikaha, ngā tau i ngaro ngā painga mō te iwi o Hineuru i runga i ngā mahi hē a te Karauna e pā ana ki Tarawera me Tataraakina, e whakapāha ana anō hoki te Karauna.
 - (e) Mai o te wā o te raupatu, i hē kē atu te kino mō Hineuru i ngā mahi hokohoko atu a te Karauna i ngā whenua i toe mai ki a koutou. Tēnei te whakapāha noa atu a te Karauna mō ana kaupapa matua, mō ana mahi, me ana hapanga i noho whenua kore tonu a Hineuru, i ngahoro ai ngā pou o tō koutou noho hei iwi, o ō koutou pūmanawa ki te whai i te oranga, ki te tupu hei iwi, ki te kimi oranga ā-kikokiko, ā-ngākau, ā-wairua anō hoki mō koutou.
 - (f) E mihi ana te Karauna ki te pakari me te mana o Hineuru, me tō koutou whāinga roa i te tika i roto i ngā whakatipuranga maha.
-- (g) Rā roto i tēnei whakatau e mahi nui ana te Karauna ki te utu mō ana hara o tau kē, me te tahuri ki te hāpai i a Hineuru kia hīkina ai ngā taumatanga o te whakamauāhara, kia whakawhiwhia anō te iwi ki te toiora, tae atu ki ngā taonga tuku iho o te iwi. E titiro whakamua ana te Karauna ki tōna whanaungatanga hou ki a Hineuru, i runga i te whakapono, tētahi ki tētahi, te mahi tahi, me te whakamana i te Tiriti o Waitangi me ōna kaupapa nui.”
+- (g) Rā roto i tēnei whakatau e mahi nui ana te Karauna ki te utu mō ana hara o tau kē, me te tahuri ki te hāpai i a Hineuru kia hīkina ai ngā taumatanga o te whakamauāhara, kia whakawhiwhia anō te iwi ki te toiora, tae atu ki ngā taonga tuku iho o te iwi. E titiro whakamua ana te Karauna ki tōna whanaungatanga hou ki a Hineuru, i runga i te whakapono, tētahi ki tētahi, te mahi tahi, me te whakamana i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna kaupapa nui.”
 
 **Crown apology**
 
 - (“(a) The Crown makes this apology to the iwi of Hineuru, to the tīpuna, whānau, and descendants.
-- (b) For too long, the Crown has failed to respect the mana and rangatiratanga of Hineuru, and to fulfil its obligations under the Treaty of Waitangi and its principles.
+- (b) For too long, the Crown has failed to respect the mana and rangatiratanga of Hineuru, and to fulfil its obligations under the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 - (c) The Crown profoundly regrets its unjust attacks at Ōmarunui and near Pētane that took the lives of your rangatira Te Rangihīroa and others, and the devastation and grief Hineuru suffered through loss of life and exile. You suffered further prejudice when the Crown plundered your kāinga, detained your ancestors without trial, and carried out dishonourable summary executions at Ngātapa. For its actions, and the immense hurt the Crown has caused you and your tīpuna, the Crown apologises.
 - (d) The Crown deeply regrets the enduring prejudice it caused by confiscating so much of your ancestral whenua. For the confiscation, and for the decades of title disruption, dislocation, and lost opportunities Hineuru have experienced as a result of the Crown’s actions in relation to Tarawera and Tataraakina, the Crown also apologises.
 - (e) Since the confiscation, the Crown compounded the prejudice to Hineuru by purchasing significant parts of your remaining lands. The Crown unreservedly apologises for its policies, acts, and omissions that have left Hineuru virtually landless, and undermined your tribal structures, your capacity for economic and social development, and your physical, emotional, and spiritual well-being.
 - (f) The Crown pays tribute to the resilience and the mana of Hineuru, and your long pursuit of justice over many generations.
-- (g) Through this settlement, the Crown seeks to atone for its past wrongs, and to assist Hineuru in lifting the burden of grievance and restoring the well-being of your people and cultural heritage. The Crown looks forward to building a new relationship with Hineuru based on mutual trust, co-operation, and respect for the Treaty of Waitangi and its principles.”
+- (g) Through this settlement, the Crown seeks to atone for its past wrongs, and to assist Hineuru in lifting the burden of grievance and restoring the well-being of your people and cultural heritage. The Crown looks forward to building a new relationship with Hineuru based on mutual trust, co-operation, and respect for the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.”
 
 ### Interpretation provisions
 
@@ -470,10 +470,16 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day:
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day:
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday:
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 - (d) the days observed as the anniversaries of the provinces of Hawke’s Bay and Wellington.
+
+<details><summary>Amendment history</summary>
+
+- Section 12 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
+
+</details>
 
 <a id="DLM6491718"></a>
 
@@ -2760,6 +2766,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
