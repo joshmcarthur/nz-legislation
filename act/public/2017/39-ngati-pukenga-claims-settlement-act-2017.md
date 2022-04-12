@@ -9,9 +9,9 @@ assent: "2017-08-14"
 
 # Ngāti Pūkenga Claims Settlement Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/39-ngati-pukenga-claims-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/39-ngati-pukenga-claims-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/39-ngati-pukenga-claims-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/39/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/39-ngati-pukenga-claims-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/39-ngati-pukenga-claims-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/39-ngati-pukenga-claims-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/39/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 14 August 2017
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -130,11 +130,11 @@ This Act binds the Crown.
 
 **General acknowledgements**
 
-(1) The Crown acknowledges that the Ngāti Pūkenga rangatira Te Kou o Rehua made a commitment to te Tiriti o Waitangi/the Treaty of Waitangi and the relationship with the Crown that flowed from it. The Crown further acknowledges that Ngāti Pūkenga have always maintained this commitment through to the present day.
+(1) The Crown acknowledges that the Ngāti Pūkenga rangatira Te Kou o Rehua made a commitment to [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and the relationship with the Crown that flowed from it. The Crown further acknowledges that Ngāti Pūkenga have always maintained this commitment through to the present day.
 
 (2) The Crown acknowledges—
 
-- (a) that, despite the promise of te Tiriti o Waitangi/the Treaty of Waitangi, many Crown actions created long-standing grievances for Ngāti Pūkenga; and
+- (a) that, despite the promise of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009), many Crown actions created long-standing grievances for Ngāti Pūkenga; and
 - (b) that the Crown failed to deal in an appropriate way with grievances raised by successive generations of Ngāti Pūkenga; and
 - (c) that recognition of Ngāti Pūkenga grievances is long overdue.
 
@@ -142,12 +142,12 @@ This Act binds the Crown.
 
 (3) The Crown acknowledges that—
 
-- (a) Ngāti Pūkenga, as an iwi, did not take part in the war in Tauranga because they were committed to upholding te Tiriti o Waitangi/the Treaty of Waitangi; and
-- (b) the Crown was ultimately responsible for the outbreak of war in Tauranga in 1864 and its actions were a breach of te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+- (a) Ngāti Pūkenga, as an iwi, did not take part in the war in Tauranga because they were committed to upholding [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009); and
+- (b) the Crown was ultimately responsible for the outbreak of war in Tauranga in 1864 and its actions were a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Tauranga confiscation/raupatu**
 
-(4) The Crown acknowledges that, despite leading Te Tāwera and Ngāti Pūkenga to believe their interests would be scrupulously respected, the confiscation/raupatu at Tauranga Moana and the Tauranga District Lands Acts 1867 and 1868 unjustly extinguished the customary title of Te Tāwera and Ngāti Pūkenga in the land within the confiscation district, and breached Te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+(4) The Crown acknowledges that, despite leading Te Tāwera and Ngāti Pūkenga to believe their interests would be scrupulously respected, the confiscation/raupatu at Tauranga Moana and the Tauranga District Lands Acts 1867 and 1868 unjustly extinguished the customary title of Te Tāwera and Ngāti Pūkenga in the land within the confiscation district, and breached [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (5) The Crown acknowledges that its confiscation/raupatu at Tauranga Moana left Ngāti Pūkenga increasingly dependent on tuku whenua lands (lands received through customary transfer) outside of Tauranga for their support, and that the wish Te Kou o Rehua expressed in his ōhākī for all Ngāti Pūkenga at Manaia to return to Tauranga Moana has not been realised.
 
@@ -165,22 +165,22 @@ This Act binds the Crown.
 
 **Te Puna-Katikati purchase**
 
-(8) The Crown acknowledges that it failed to actively protect Ngāti Pūkenga interests in lands that Ngāti Pūkenga wished to retain when the Crown initiated the purchase of Te Puna and Katikati blocks in 1864 without investigating the rights of Ngāti Pūkenga or involving Ngāti Pūkenga in purchase negotiations and completed the purchase despite Ngāti Pūkenga opposition, and this failure was a breach of te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+(8) The Crown acknowledges that it failed to actively protect Ngāti Pūkenga interests in lands that Ngāti Pūkenga wished to retain when the Crown initiated the purchase of Te Puna and Katikati blocks in 1864 without investigating the rights of Ngāti Pūkenga or involving Ngāti Pūkenga in purchase negotiations and completed the purchase despite Ngāti Pūkenga opposition, and this failure was a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Native land laws**
 
 (9) The Crown acknowledges that—
 
-- (a) the operation and impact of the native land laws at Tauranga Moana, Manaia, Maketū, and Pakikaikutu, in particular, the awarding of land to individual Ngāti Pūkenga rather than to iwi or hapū, made those lands more susceptible to partition, fragmentation, and alienation. This contributed to the further erosion of the traditional tribal structures of Ngāti Pūkenga, which were based on collective tribal and hapū custodianship of land. This had a prejudicial effect on Ngāti Pūkenga and was a breach of te Tiriti o Waitangi/the Treaty of Waitangi and its principles; and
+- (a) the operation and impact of the native land laws at Tauranga Moana, Manaia, Maketū, and Pakikaikutu, in particular, the awarding of land to individual Ngāti Pūkenga rather than to iwi or hapū, made those lands more susceptible to partition, fragmentation, and alienation. This contributed to the further erosion of the traditional tribal structures of Ngāti Pūkenga, which were based on collective tribal and hapū custodianship of land. This had a prejudicial effect on Ngāti Pūkenga and was a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles; and
 - (b) it did not, until 1894, provide any means in the native land law legislation for a form of collective title enabling Ngāti Pūkenga to administer and utilise their lands, but by that time title to much Ngāti Pūkenga land had been awarded to individual Ngāti Pūkenga; and
-- (c) the failure to provide a legal means for the collective administration of Ngāti Pūkenga land was a breach of te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+- (c) the failure to provide a legal means for the collective administration of Ngāti Pūkenga land was a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (10) The Crown acknowledges that—
 
 - (a) Ngāti Pūkenga reasonably believed that the 8 individuals to whom the Native Land Court awarded title of Manaia 1 and 2 in 1871 were representatives of the hapū of Ngāti Pūkenga; and
 - (b) the Native Land Court awarded the lands of Ngāti Whakina at Manaia 1 and 2 in 1889 to a successor of one of the individual owners despite the opposition to this award by Ngāti Pūkenga; and
 - (c) the Crown purchased Manaia 1 and 2 in 1891 from the individual owner recognised under the native land laws, leaving Ngāti Whakina landless; and
-- (d) by allowing that individual owner to sell hapū lands, the native land legislation did not reflect the Crown's obligation to actively protect the interests of Ngāti Whakina in Manaia 1 and 2, and this was a breach of te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+- (d) by allowing that individual owner to sell hapū lands, the native land legislation did not reflect the Crown's obligation to actively protect the interests of Ngāti Whakina in Manaia 1 and 2, and this was a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (11) The Crown acknowledges that between 1921 and 1932 it purchased a large area of land at Manaia from individual owners despite 2 meetings of the assembled owners of that land refusing to even consider the Crown's offer.
 
@@ -190,7 +190,7 @@ This Act binds the Crown.
 
 **Surveys at Manaia**
 
-(13) The Crown acknowledges that Ngāti Pūkenga were deprived of nearly 320 acres of their land at Manaia when the Crown took this land to pay for surveys. The Crown further acknowledges that the 320 acres included approximately 35 acres for surveys that were never carried out, and this was a breach of te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+(13) The Crown acknowledges that Ngāti Pūkenga were deprived of nearly 320 acres of their land at Manaia when the Crown took this land to pay for surveys. The Crown further acknowledges that the 320 acres included approximately 35 acres for surveys that were never carried out, and this was a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Maketū consolidation scheme**
 
@@ -202,7 +202,7 @@ This Act binds the Crown.
 
 **Uneconomic interests**
 
-(16) The Crown acknowledges that, between 1953 and 1974, legislation empowered the Māori Trustee to compulsorily acquire Ngāti Pūkenga land interests that the Crown considered uneconomic. The Crown acknowledges that this was in breach of te Tiriti o Waitangi/the Treaty of Waitangi and its principles and deprived Ngāti Pūkenga of a direct link to their turangawaewae.
+(16) The Crown acknowledges that, between 1953 and 1974, legislation empowered the Māori Trustee to compulsorily acquire Ngāti Pūkenga land interests that the Crown considered uneconomic. The Crown acknowledges that this was in breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles and deprived Ngāti Pūkenga of a direct link to their turangawaewae.
 
 **Land status changes**
 
@@ -210,7 +210,7 @@ This Act binds the Crown.
 
 **Insufficiency of land**
 
-(18) The Crown acknowledges that it failed to ensure that Ngāti Pūkenga were left with sufficient land at Tauranga for their present and future needs and that this failure was a breach of te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+(18) The Crown acknowledges that it failed to ensure that Ngāti Pūkenga were left with sufficient land at Tauranga for their present and future needs and that this failure was a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Environment**
 
@@ -233,7 +233,7 @@ The text of the apology offered by the Crown to Ngāti Pūkenga, as set out in t
 - (“(a) The Crown makes this apology to Ngāti Pūkenga and their ancestors and descendants.
 - (b) The Crown unreservedly apologises for bringing war to Tauranga Moana and unjustly extinguishing all customary title to land within the Tauranga Moana confiscation district. The Crown is sorry that Ngāti Pūkenga did not receive the same opportunity as others to protect and nurture their interests in Tauranga Moana after the raupatu, and that Ngāti Pūkenga were left increasingly dependent on lands outside Tauranga Moana for their support. For the Crown, the marginalisation of Ngāti Pūkenga in Tauranga Moana, and the harm this caused, are sources of profound regret.
 - (c) The Crown apologises for exacerbating this harm by consistently failing to respect the rangatiratanga of Ngāti Pūkenga in their remaining lands.
-- (d) The Crown acknowledges the suffering it caused Ngāti Pūkenga through its breaches of te Tiriti o Waitangi/the Treaty of Waitangi. This settlement will, the Crown sincerely hopes, mark the beginning of a new relationship between the Crown and Ngāti Pūkenga that is founded on respect for te Tiriti o Waitangi/the Treaty of Waitangi and its principles.”
+- (d) The Crown acknowledges the suffering it caused Ngāti Pūkenga through its breaches of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009). This settlement will, the Crown sincerely hopes, mark the beginning of a new relationship between the Crown and Ngāti Pūkenga that is founded on respect for te Tiriti o Waitangi/the Treaty of Waitangi and its principles.”
 
 ### Interpretation provisions
 
@@ -328,7 +328,7 @@ It is the intention of Parliament that the provisions of this Act are interprete
 
 **working day** means a day other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day:
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day:
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday:
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 - (d) the days observed as the anniversaries of the provinces of Auckland and Wellington.
@@ -345,6 +345,7 @@ Section 11(2), (3) of this Act is repealed on the date in which the Land Transfe
 
 <details><summary>Amendment history</summary>
 
+- Section 11(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 11(2): repealed, on 12 November 2018, by section 11(3).
 - Section 11(3): repealed, on 12 November 2018, by section 11(3).
 
@@ -397,7 +398,7 @@ Section 11(2), (3) of this Act is repealed on the date in which the Land Transfe
 (2) The historical claims are every claim that Ngāti Pūkenga or a representative entity had on or before the settlement date, or may have after the settlement date, and that—
 
 - (a) is founded on a right arising—
-  - (i) from the Treaty of Waitangi or its principles; or
+  - (i) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) or its principles; or
   - (ii) under legislation; or
   - (iii) at common law (including aboriginal title or customary law); or
   - (iv) from a fiduciary duty; or
@@ -411,7 +412,7 @@ Section 11(2), (3) of this Act is repealed on the date in which the Land Transfe
 - (a) the use, management, or governance of Tauranga Moana:
 - (b) the effects of that use, management, or governance on the health and well-being of the people of Ngāti Pūkenga:
 - (c) the deterioration of the health and well-being of Tauranga Moana:
-- (d) any failure to recognise or provide for a right of Ngāti Pūkenga in relation to Tauranga Moana that arises from Te Tiriti o Waitangi/the Treaty of Waitangi:
+- (d) any failure to recognise or provide for a right of Ngāti Pūkenga in relation to Tauranga Moana that arises from [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009):
 - (e) any failure to recognise or provide for the rangatiratanga and kaitiakitanga of Ngāti Pūkenga in relation to Tauranga Moana.
 
 (4) The historical claims include—
@@ -1543,7 +1544,7 @@ Each joint cultural redress property vests under this subpart subject to, or tog
 
 (1) The vesting of the fee simple estate in a joint cultural redress property under this subpart is a disposition for the purposes of [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but [sections 24](../1987/65-conservation-act-1987.md#DLM104699), [24A](../1987/65-conservation-act-1987.md#DLM104910), and [24AA](../1987/65-conservation-act-1987.md#DLM104914) of that Act do not apply to the disposition.
 
-(2) If the reservation of a joint cultural redress property under [section 67(3)](#DLM6745845) or [68(3)](#DLM6745846) is revoked in relation to all or part of the property, then the vesting is no longer exempt from section 24 (except subsection (2A)) of the Conservation Act 1987 in relation to all or that part of the property.
+(2) If the reservation of a joint cultural redress property under [section 67(3)](#DLM6745845) or [68(3)](#DLM6745846) is revoked in relation to all or part of the property, then the vesting is no longer exempt from [section 24](../1987/65-conservation-act-1987.md#DLM104699) (except subsection (2A)) of the Conservation Act 1987 in relation to all or that part of the property.
 
 <a id="DLM6745857"></a>
 
@@ -1609,7 +1610,7 @@ The registered proprietors of a joint cultural redress property must not mortgag
 
 (1) A joint cultural redress property is not a Crown protected area.
 
-(2) The Minister must not change the name of a joint cultural redress property under [section 16(10)](../1977/66-reserves-act-1977.md#DLM444492) of the Reserves Act 1977 without the written consent of the administering body of the property, and [section 16(10A)](../1977/66-reserves-act-1977.md#DLM444492) of that Act does not apply to the proposed change.
+(2) The Minister must not change the name of a joint cultural redress property under [section 16(10)](../1977/66-reserves-act-1977.md#DLM444492) of the Reserves Act 1977 without the written consent of the administering body of the property, and section 16(10A) of that Act does not apply to the proposed change.
 
 (3) In this section, **Crown protected area** has the meaning given in [section 4](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065420) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008.
 
@@ -2276,6 +2277,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
