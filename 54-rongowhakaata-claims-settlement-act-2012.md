@@ -9,19 +9,19 @@ assent: "2012-07-31"
 
 # Rongowhakaata Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/54-rongowhakaata-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/54-rongowhakaata-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/54-rongowhakaata-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/54/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/54-rongowhakaata-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/54-rongowhakaata-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/54-rongowhakaata-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/54/en/2022-04-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 31 July 2012
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -135,7 +135,7 @@ This Act binds the Crown.
 - (b) when war broke out in other regions before 1865, Rongowhakaata adopted a policy of neutrality; and
 - (c) the Crown used military force in Tūranga in November 1865 when there was no need to do so; and
 - (d) the Crown did not pursue all reasonable possibilities for preserving peace in Tūranga after it issued an ultimatum to the occupants of Waerenga a Hika in November 1865; and
-- (e) the Crown's attack on Waerenga a Hika, whose occupants included women and children, was unwarranted and unjust, caused severe and long-term prejudice to Rongowhakaata, and breached the Treaty of Waitangi and its principles.
+- (e) the Crown's attack on Waerenga a Hika, whose occupants included women and children, was unwarranted and unjust, caused severe and long-term prejudice to Rongowhakaata, and breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (3) The Crown acknowledges that looting by its military forces in the aftermath of the Waerenga a Hika attack contributed to acute food shortages, which caused some loss of life among Tūranga Māori.
 
@@ -145,7 +145,7 @@ This Act binds the Crown.
 - (b) inflicted unwarranted hardships on them and their whānau and hapū; and
 - (c) also inflicted severe hardship on Rongowhakaata who remained in Tūranga; and
 - (d) could not be legally challenged because of several indemnity acts; and
-- (e) was wrongful, contrary to natural justice, and a breach of the Treaty of Waitangi and its principles.
+- (e) was wrongful, contrary to natural justice, and a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (5) The Crown acknowledges that, after being held for more than 2 years with no indication of when they might be released, the prisoners were justified in finally escaping from the Chatham Islands in July 1868, and that they had reason to distrust the Crown when it asked them to lay down their arms after their return to the mainland.
 
@@ -154,7 +154,7 @@ This Act binds the Crown.
 - (a) the Crown’s senior military officers at Ngatapa were aware that men captured during the Crown’s pursuit of those who fled from the Whakarau Pa were being summarily executed; and
 - (b) some Rongowhakaata who were prisoners of the Whakarau at Ngatapa were very likely to have been killed during the fighting, or to have been summarily executed by Crown forces after the pa was captured; and
 - (c) the Crown did not investigate the events at Ngatapa in 1869, despite newspaper reports of a large number of summary executions by Crown forces after the battle; and
-- (d) the summary executions at Ngatapa by Crown forces in January 1869 breached the Treaty of Waitangi and its principles, and tarnished the honour of the Crown.
+- (d) the summary executions at Ngatapa by Crown forces in January 1869 breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles, and tarnished the honour of the Crown.
 
 (7) The Crown acknowledges that the deaths of many Rongowhakaata at Ngatapa in January 1869 had a severe long-term impact on Rongowhakaata.
 
@@ -162,30 +162,30 @@ This Act binds the Crown.
 
 - (a) it did not obtain, or even seek, the consent of many Rongowhakaata for the 1868 deed of cession; and
 - (b) the consent to the deed by its Rongowhakaata signatories was given under duress; and
-- (c) the pressure applied by the Crown when negotiating for the cession, and the resulting extinguishment of all Rongowhakaata’s customary land interests, breached the Treaty of Waitangi and its principles.
+- (c) the pressure applied by the Crown when negotiating for the cession, and the resulting extinguishment of all Rongowhakaata’s customary land interests, breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(9) The Crown acknowledges that it did not secure Rongowhakaata’s agreement to the boundaries of the land retained by the Crown out of the area Rongowhakaata ceded under duress in 1868, and that the Crown’s effective confiscation of all Rongowhakaata interests in the more than 50 000 acres the Crown retained at Patutahi was wrongful and a breach of the Treaty of Waitangi and its principles.
+(9) The Crown acknowledges that it did not secure Rongowhakaata’s agreement to the boundaries of the land retained by the Crown out of the area Rongowhakaata ceded under duress in 1868, and that the Crown’s effective confiscation of all Rongowhakaata interests in the more than 50 000 acres the Crown retained at Patutahi was wrongful and a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(10) The Crown acknowledges that it broke its promise in the 1868 deed to compensate loyal Māori for their interests in any land retained by the Crown, and this was a breach of the Treaty of Waitangi and its principles.
+(10) The Crown acknowledges that it broke its promise in the 1868 deed to compensate loyal Māori for their interests in any land retained by the Crown, and this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (11) The Crown acknowledges that—
 
 - (a) the Crown directed the Poverty Bay Commission to exclude those whom the Commission considered rebels from the titles it awarded for land ceded to the Crown in 1868 which was returned to Rongowhakaata between 1869 and 1873; and
 - (b) the Crown arranged the preparation of a list naming many Rongowhakaata as rebels before the Commission sat, and this led to the exclusion of many Rongowhakaata from titles that the Poverty Bay Commission awarded for Rongowhakaata lands without adequate consideration by the Commission of whether they were actually rebels; and
-- (c) the effective confiscation from many Rongowhakaata of land interests by their exclusion from titles awarded by the Poverty Bay Commission, and the Crown’s failure to provide reserves for these Rongowhakaata, was wrongful and breached the Treaty of Waitangi and its principles.
+- (c) the effective confiscation from many Rongowhakaata of land interests by their exclusion from titles awarded by the Poverty Bay Commission, and the Crown’s failure to provide reserves for these Rongowhakaata, was wrongful and breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (12) The Crown acknowledges that—
 
 - (a) the Crown did not consult Rongowhakaata about the individualisation of titles by the Poverty Bay Commission, or the introduction of the native land legislation; and
 - (b) the awarding of titles to individuals by the Poverty Bay Commission and the Native Land Court made Rongowhakaata lands more susceptible to partition, fragmentation, and alienation; and
-- (c) this had a prejudicial effect on Rongowhakaata because they contributed to the erosion of traditional tribal structures, which were based on collective tribal and hapū custodianship of land. The Crown failed to take adequate steps to protect those structures and this was a breach of the Treaty of Waitangi and its principles.
+- (c) this had a prejudicial effect on Rongowhakaata because they contributed to the erosion of traditional tribal structures, which were based on collective tribal and hapū custodianship of land. The Crown failed to take adequate steps to protect those structures and this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(13) The Crown acknowledges that it failed to enact legislation before 1894 that facilitated the administration of Rongowhakaata land subject to the native land laws on a community basis and this was a breach of the Treaty of Waitangi and its principles.
+(13) The Crown acknowledges that it failed to enact legislation before 1894 that facilitated the administration of Rongowhakaata land subject to the native land laws on a community basis and this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (14) The Crown acknowledges that—
 
 - (a) some Rongowhakaata land became vested in the East Coast Trust; and
-- (b) its failure to provide for Rongowhakaata beneficial owners to be involved in the development of policy for the administration of their land once it became clear that this Trust would have a long-term existence was a breach of the Treaty of Waitangi and its principles.
+- (b) its failure to provide for Rongowhakaata beneficial owners to be involved in the development of policy for the administration of their land once it became clear that this Trust would have a long-term existence was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (15) The Crown acknowledges that—
 
@@ -202,7 +202,7 @@ This Act binds the Crown.
 - (b) the pollution of Tūranga waterways by Gisborne’s sewerage system and industrial waste has had a severe effect on Rongowhakaata, including the loss of many traditional sources of kai moana; and
 - (c) Rongowhakaata have lost control over many of their significant sites, including wāhi tapu, and that this has had an ongoing impact on their physical and spiritual relationship with their land.
 
-(18) The Crown acknowledges that the cumulative effect of the Crown’s actions and omissions, including the effective confiscation of land at Patutahi, and the individualisation of Rongowhakaata’s land tenure through the operation of the Poverty Bay Commission and native land laws, left Rongowhakaata virtually landless and had a devastating effect on their economic, social, and cultural development. The Crown’s failure to ensure that Rongowhakaata retained sufficient lands for its present and future needs was a breach of the Treaty of Waitangi and its principles.
+(18) The Crown acknowledges that the cumulative effect of the Crown’s actions and omissions, including the effective confiscation of land at Patutahi, and the individualisation of Rongowhakaata’s land tenure through the operation of the Poverty Bay Commission and native land laws, left Rongowhakaata virtually landless and had a devastating effect on their economic, social, and cultural development. The Crown’s failure to ensure that Rongowhakaata retained sufficient lands for its present and future needs was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (19) The Crown acknowledges the harmful effects of a State education system that for too long did not value Māori cultural understanding, discouraged the use of te reo Māori, and held generally low expectations for Māori academic achievement.
 
@@ -211,13 +211,13 @@ This Act binds the Crown.
 (21) The Crown acknowledges that—
 
 - (a) Rongowhakaata have made a significant contribution to the wealth and development of the nation; and
-- (b) Rongowhakaata have honoured their obligations and responsibilities under the Treaty of Waitangi in many ways, including their contribution to New Zealand's war efforts overseas. The Crown pays tribute to the contribution made by Rongowhakaata to the defence of the nation.
+- (b) Rongowhakaata have honoured their obligations and responsibilities under the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) in many ways, including their contribution to New Zealand's war efforts overseas. The Crown pays tribute to the contribution made by Rongowhakaata to the defence of the nation.
 
 <a id="DLM4321628"></a>
 
 #### 8 The Crown's apology to Rongowhakaata
 
-(1) The Crown profoundly regrets its breaches of the Treaty of Waitangi and its principles, and the devastating impact these have had on Rongowhakaata.
+(1) The Crown profoundly regrets its breaches of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles, and the devastating impact these have had on Rongowhakaata.
 
 (2) The Crown acknowledges that its relationship with Rongowhakaata has involved some of the darkest episodes in our country’s history. The Crown recognises that Rongowhakaata have long sought to right the injustices they have suffered at the hands of the Crown, and is deeply sorry that it has failed until now to address the injustices in an appropriate manner.
 
@@ -227,7 +227,7 @@ This Act binds the Crown.
 
 (5) The Crown is deeply sorry and unreservedly apologises for the destructive impact and demoralising effects of its actions, which have caused significant damage to the cultural, spiritual, and physical wellbeing of Rongowhakaata, as well as their economic development.
 
-(6) The Crown seeks to restore its tarnished honour with this settlement. The Crown hopes that this settlement will mark the beginning of a new relationship with Rongowhakaata founded on the Treaty of Waitangi and its principles.
+(6) The Crown seeks to restore its tarnished honour with this settlement. The Crown hopes that this settlement will mark the beginning of a new relationship with Rongowhakaata founded on the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 <a id="DLM4321629"></a>
 
@@ -296,7 +296,7 @@ In this Act, unless the context requires another meaning,—
 
 **business day** means a day other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; or
+- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; or
 - (b) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; or
 - (ba) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (c) the days observed as the anniversaries of the provinces of Auckland and Wellington
@@ -490,6 +490,7 @@ In this Act, unless the context requires another meaning,—
 
 <details><summary>Amendment history</summary>
 
+- Section 12 **business day** paragraph (a): amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 12 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 12 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 12 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
@@ -542,7 +543,7 @@ In this Act, unless the context requires another meaning,—
 
 - (a) means every claim (whether or not the claim has arisen or been considered, researched, notified, or made by or on the settlement date) that Rongowhakaata (or a representative entity) had at, or at any time before, the settlement date, or may have at any time after the settlement date, and that—
   - (i) is founded on a right arising—
-    - (A) from the Treaty of Waitangi or its principles; or
+    - (A) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) or its principles; or
     - (B) under legislation; or
     - (C) at common law (including aboriginal title or customary law); or
     - (D) from fiduciary duty; or
@@ -1827,7 +1828,7 @@ The Crown may dispose of RFR land that was held—
 
 (2) The chief executive must provide a copy of each certificate to the trustees as soon as is reasonably practicable after issuing the certificate.
 
-(3) If the Registrar-General receives a certificate issued under this section, he or she must remove any memorial recorded under section 91 from the computer register identified in the certificate before registering the transfer or vesting described in the certificate.
+(3) If the Registrar-General receives a certificate issued under this section, he or she must remove any memorial recorded under [section 91](#DLM4321950) from the computer register identified in the certificate before registering the transfer or vesting described in the certificate.
 
 <a id="DLM4321952"></a>
 
@@ -1891,11 +1892,11 @@ This subpart does not limit the ability of the Crown, or a Crown body, to sell o
 | **Name of site** | **Description (All Gisborne Land District—Gisborne District)** | **Encumbrances** |
 | --- | --- | --- |
 | Part AML site | 1.9285 hectares, more or less, being Lot 1 DP 6263. All Computer Freehold Register GS 4B/409. | 226828.1 *Gazette* Notice declaring part adjoining road to be a limited access road. |
-| 75 Birrell Street | 0.0783 hectares, more or less, being Lot 5 DP 7625. All Computer Freehold Register GS 5B/25. | Subject to a right (in gross) to transmit electric current over part marked F on DP 7625 in favour of the Poverty Bay Electric Power Board created by Transfer 173576.3. Subject to section 309(1)(a) of the Local Government Act 1974. |
+| 75 Birrell Street | 0.0783 hectares, more or less, being Lot 5 DP 7625. All Computer Freehold Register GS 5B/25. | Subject to a right (in gross) to transmit electric current over part marked F on DP 7625 in favour of the Poverty Bay Electric Power Board created by Transfer 173576.3. Subject to [section 309(1)(a)](../1974/66-local-government-act-1974.md#DLM420306) of the Local Government Act 1974. |
 | London Street site | 0.1361 hectares, more or less, being Lot 3 DP 5589. All GN 103173. |  |
-| Matawhero site B | 1.3775 hectares, more or less, being Section 50, Block I, Turanganui Survey District. All Computer Interest Register 69502. | 5427983.1 *Gazette* Notice declaring the adjoining State highway No 2 to be a limited access road.<br>5399552.1 Notice pursuant to section 91 of the Government Roading Powers Act 1989.<br>Subject to an unregistered lease with Concession (lease) number ECHB-17568-OTH dated 27/8/2007 to Ecoworks (NZ) Ltd. Subject to the right of way easement in gross referred to in section 49(3). |
+| Matawhero site B | 1.3775 hectares, more or less, being Section 50, Block I, Turanganui Survey District. All Computer Interest Register 69502. | 5427983.1 *Gazette* Notice declaring the adjoining State highway No 2 to be a limited access road.<br>5399552.1 Notice pursuant to [section 91](../1989/75-transit-new-zealand-act-1989.md#DLM175469) of the Government Roading Powers Act 1989.<br>Subject to an unregistered lease with Concession (lease) number ECHB-17568-OTH dated 27/8/2007 to Ecoworks (NZ) Ltd. Subject to the right of way easement in gross referred to in [section 49(3)](#DLM4321858). |
 | 295 Palmerston Road, Gisborne | 0.0891 hectares, more or less, being Part Section 219 Town of Gisborne. Balance Computer Freehold Register GS 2B/1022. |  |
-| Ex-Railway land | 1.2772 hectares, more or less, being Lot 1 DP 9549. All Computer Freehold Register GS 6C/1000. | 226426.3 Consent notice pursuant to section 221(1) of the Resource Management Act 1991.<br>Together with a right to drain sewage specified in Easement Certificate 230659.3 subject to section 243(a) of the Resource Management Act 1991.<br>Subject to development plans for archaeological sites and to conditions relating to any new vehicle crossings in consent notice G.226426.3.<br>Subject to an unregistered Lease No. 55190 of Railway premises at Gisborne, HM the Queen to Gisborne Village Railway Society. |
+| Ex-Railway land | 1.2772 hectares, more or less, being Lot 1 DP 9549. All Computer Freehold Register GS 6C/1000. | 226426.3 Consent notice pursuant to [section 221(1)](../1991/69-resource-management-act-1991.md#DLM237203) of the Resource Management Act 1991.<br>Together with a right to drain sewage specified in Easement Certificate 230659.3 subject to [section 243(a)](../1991/69-resource-management-act-1991.md#DLM237620) of the Resource Management Act 1991.<br>Subject to development plans for archaeological sites and to conditions relating to any new vehicle crossings in consent notice G.226426.3.<br>Subject to an unregistered Lease No. 55190 of Railway premises at Gisborne, HM the Queen to Gisborne Village Railway Society. |
 
 <a id="DLM4321961"></a>
 
@@ -1903,9 +1904,9 @@ This subpart does not limit the ability of the Crown, or a Crown body, to sell o
 
 | **Name of site** | **Description (All Gisborne Land District—Gisborne District)** | **Encumbrances** |
 | --- | --- | --- |
-| Matawhero site A | 1.5327 hectares, more or less, being Lots 3 and 4 DP 4751. All GN 146886.1.<br>46.5927 hectares, more or less, being Section 23, Block I, Turanganui Survey District and Lots 2, 5, 6, and 7 DP 4751. All GN 114343.4. | Recreation Reserve subject to section 17 of the Reserves Act 1977. |
-| Rakaukaka | 5.6922 hectares, more or less, being Section 26, Block VIII, Patutahi Survey District. All *Gazette* 1956 p 1228. | Scenic Reserve subject to section 19(1)(a) of the Reserves Act 1977. |
-| Waikanae Creek site | 3.6900 hectares, more or less, being Sections 48, 50, and 57, Block II, Turanganui Survey District. | Recreation Reserve subject to section 17 of the Reserves Act 1977. |
+| Matawhero site A | 1.5327 hectares, more or less, being Lots 3 and 4 DP 4751. All GN 146886.1.<br>46.5927 hectares, more or less, being Section 23, Block I, Turanganui Survey District and Lots 2, 5, 6, and 7 DP 4751. All GN 114343.4. | Recreation Reserve subject to [section 17](../1977/66-reserves-act-1977.md#DLM444605) of the Reserves Act 1977. |
+| Rakaukaka | 5.6922 hectares, more or less, being Section 26, Block VIII, Patutahi Survey District. All *Gazette* 1956 p 1228. | Scenic Reserve subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977. |
+| Waikanae Creek site | 3.6900 hectares, more or less, being Sections 48, 50, and 57, Block II, Turanganui Survey District. | Recreation Reserve subject to [section 17](../1977/66-reserves-act-1977.md#DLM444605) of the Reserves Act 1977. |
 
 <a id="DLM4321963"></a>
 
@@ -1954,21 +1955,25 @@ A notice by or to an RFR landowner, or the trustees, under [subpart 2](#DLM43218
 - (a) after 5 pm on a business day; or
 - (b) on a day that is not a business day.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Rongowhakaata Claims Settlement Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Rongowhakaata Claims Settlement Act 2012 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
