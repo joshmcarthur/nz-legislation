@@ -9,11 +9,19 @@ assent: "2020-07-24"
 
 # New Zealand Māori Arts and Crafts Institute Vesting Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/37/en/2020-07-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/37/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 April 2022
 
 **Assent:** 24 July 2020
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by Te Puni Kokiri.
 
 <a id="LMS118953"></a>
 
@@ -79,7 +87,7 @@ In this Act, unless the context otherwise requires,—
 **business day** means a day that is not—
 
 - (a) a Saturday or Sunday; or
-- (b) Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, or Labour Day; or
+- (b) Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, or Labour Day; or
 - (c) if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday; or
 - (d) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; or
 - (e) the day observed as Anniversary Day in Auckland
@@ -168,6 +176,12 @@ In this Act, unless the context otherwise requires,—
 **Whakarewarewa Thermal Springs Reserve** means the land described by that name in [Schedule 1](../2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md#DLM1370344) of the Whakarewarewa and Roto-a-Tamaheke Vesting Act 2009
 
 **Whakarewarewa Valley Land** means the Whakarewarewa Thermal Springs Reserve and the Southern Arikikapakapa Reserve.
+
+<details><summary>Amendment history</summary>
+
+- Section 3 **business day** paragraph (b): amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
+
+</details>
 
 <a id="LMS119032"></a>
 
@@ -526,18 +540,22 @@ where—
 
 (2) The Partnership must, on request, make any parts of the catalogue that contain details of NZMACI taonga available for public inspection free of charge during its usual business hours.
 
-**Legislative history**
+**Notes**
 
-2018-11-08 Introduction (Bill 111–1)
+### 1 General
 
-2018-12-19 First reading and referral to Māori Affairs Committee
+This is a consolidation of the New Zealand Māori Arts and Crafts Institute Vesting Act 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2019-09-23 Reported from Māori Affairs Committee (Bill 111–2)
+### 2 Legal status
 
-2019-11-14 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2020-07-22 Committee of the whole House, third reading
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2020-07-24 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by Te Puni Kokiri.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
