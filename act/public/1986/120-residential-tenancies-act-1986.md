@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2021-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 November 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 17 December 1986
 
@@ -230,7 +230,7 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 
 **working day** means any day other than—
 
-- (a) a Saturday, a Sunday, Waitangi Day, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Anzac Day, the Sovereign's birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (c) the day observed in the appropriate area as the anniversary of the province of which the area forms part; and
 - (d) a day in the period commencing with Good Friday and expiring with the Tuesday after Easter; and
@@ -327,6 +327,7 @@ If A commits an infringement offence in relation to one of A’s tenancies, A is
 - Section 2(1) **work order** paragraph (b): amended, on 27 August 2019, by [section 4(3)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247520) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 2(1) **work order** paragraph (c): inserted, on 27 August 2019, by [section 4(4)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247520) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 2(1) **working day** paragraph (a): replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 2(1) **working day** paragraph (a): amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2(1) **working day** paragraph (b): replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(2A): inserted, on 11 February 2021, by [section 4(4)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS295618) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 2(2B): inserted, on 11 February 2021, by [section 4(4)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS295618) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
@@ -8025,11 +8026,11 @@ Residential Tenancies Act 1978–1981 s 95 (SA)
 
 (2) This section and [Schedule 5](#LMS328971) are repealed on the repeal of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md).
 
-2022-07-01
+2023-01-01
 
 [Residential Tenancies Act 1986](#DLM94277)
 
-See section 145(2) — section 145 and Schedule 5 repealed on repeal of COVID-19 Public Health Response Act 2020 (on 8 December 2021 Parliament agreed to motion that relevant period under section 3(2)(b) of that Act is the period ending on 30 June 2022. (so 1 July 2022 is expiry of relevant period). https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20211208\_20211209\_04).
+See section 145(2) — section 145 and Schedule 5 repealed on repeal of COVID-19 Public Health Response Act 2020 (on 28 June 2022 Parliament agreed to motion that relevant period under section 3(2)(b) of that Act is the period ending on 31 December 2022. (so 1 January 2023 is expiry of relevant period). https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20220628\_20220628\_36).
 
 <details><summary>Amendment history</summary>
 
@@ -9527,24 +9528,6 @@ This Act amends the Residential Tenancies Act 1986.
 
 (4) This section overrides section 89.
 
-<a id="LMS137596"></a>
-
-#### 91 Application of certain provisions to existing tenancies deferred
-
-(1) During the period of 6 months after the commencement of section 13 of this Act, section 16A of the principal Act (which requires a landlord to have an agent if out of New Zealand for longer than 21 consecutive days) does not apply to existing tenancies, but applies to those tenancies after the expiry of that period.
-
-(2) During the period of 12 months after the commencement of section 42 of this Act, sections 60A to 60C of the principal Act (which relate to the circumstances in which fixed-term tenancies become periodic tenancies) do not apply to existing tenancies, but apply to those tenancies after the expiry of that period.
-
-(3) This section overrides section 89.
-
-<a id="LMS137597"></a>
-
-#### 92 Goods abandoned in case of tenancies terminated before relevant commencement
-
-(1) This section applies to goods left on the premises by a tenant under a tenancy that is terminated before the commencement of section 44 of this Act.
-
-(2) The principal Act applies to the goods as if sections 24 and 44 of this Act had not been enacted.
-
 <a id="LMS137598"></a>
 
 #### 93 Boarding house tenancies
@@ -9561,28 +9544,6 @@ This Act amends the Residential Tenancies Act 1986.
 (4) Section 66E of the principal Act (which relates to outgoings) does not apply to existing tenancies.
 
 (5) Section 9(2) and (3) of the principal Act (which are transitional provisions) apply to existing tenancies as if the references in those provisions to the commencement of this Act were references to the commencement of Part 2A of the principal Act.
-
-<a id="LMS137599"></a>
-
-#### 94 References to Part 2A to be disregarded before its commencement
-
-(1) Until the commencement of Part 2A of the principal Act, section 50(ab) of the principal Act must be read as if it did not refer to a sole tenant under a boarding house tenancy agreement or to section 66W of the principal Act.
-
-(2) Until the commencement of Part 2A of the principal Act, Schedule 1A of the principal Act must be read as if it did not contain the items that relate to sections located in Part 2A of the principal Act.
-
-<a id="LMS137600"></a>
-
-#### 95 References to Unit Titles Act 2010 before operation of that Act
-
-(1) Until the commencement of the Unit Titles Act 2010, the references in sections 16B(1), 25(2A), and 66(4) of the principal Act to a stratum estate under the Unit Titles Act 2010 must be read as references to a stratum estate under the Unit Titles Act 1972.
-
-(2) Until section 37 of the Unit Titles Act 1972 ceases, by operation of sections 218, 220, and 221 of the Unit Titles Act 2010, to be in force in respect of any premises held in a stratum estate, the references in sections 16B(2), 25(2A), and 66(4) of the principal Act to body corporate operational rules must be read as references to rules prescribed by or under section 37 of the Unit Titles Act 1972.
-
-<a id="LMS137601"></a>
-
-#### 96 Bond refund applications
-
-If an application for payment of a bond under section 22 of the principal Act (as in force before the commencement of this section) is received by the chief executive and appears to have been posted or lodged before that commencement, then the application must be dealt with under the principal Act as in force before that commencement.
 
 <a id="LMS137602"></a>
 
@@ -9617,6 +9578,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 5 [clauses 2–4](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558190)
 
