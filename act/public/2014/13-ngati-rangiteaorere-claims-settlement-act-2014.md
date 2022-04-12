@@ -9,19 +9,19 @@ assent: "2014-04-16"
 
 # Ngāti Rangiteaorere Claims Settlement Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/13-ngati-rangiteaorere-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/13-ngati-rangiteaorere-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/13-ngati-rangiteaorere-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/13/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/13-ngati-rangiteaorere-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/13-ngati-rangiteaorere-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/13-ngati-rangiteaorere-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/13/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 16 April 2014
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -129,7 +129,7 @@ This Act binds the Crown.
 
 #### 8 Summary of historical account
 
-(1) Ngāti Rangiteaorere is an iwi of the Te Arawa confederation of tribes, based on the eastern shores of Lake Rotorua. They also share interests with other iwi on Mokoia Island and in coastal lands near Maketu. Although Ngāti Rangiteaorere did not sign the Treaty of Waitangi, from the 1840s to the early 1860s, they sought to work with the Crown in the administration of their district. During this time, Māori customary law largely continued to prevail in the Ngāti Rangiteaorere rohe.
+(1) Ngāti Rangiteaorere is an iwi of the Te Arawa confederation of tribes, based on the eastern shores of Lake Rotorua. They also share interests with other iwi on Mokoia Island and in coastal lands near Maketu. Although Ngāti Rangiteaorere did not sign the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), from the 1840s to the early 1860s, they sought to work with the Crown in the administration of their district. During this time, Māori customary law largely continued to prevail in the Ngāti Rangiteaorere rohe.
 
 (2) Ngāti Rangiteaorere were drawn into the New Zealand wars from the mid-1860s. Those Ngāti Rangiteaorere who supported the Crown during the wars did so at considerable cost to themselves.
 
@@ -154,13 +154,13 @@ This Act binds the Crown.
 - (a) it introduced the native land laws without consulting with Ngāti Rangiteaorere and the individualisation of title provided for by the native land laws was inconsistent with tikanga Ngāti Rangiteaorere; and
 - (b) some key Crown goals in introducing the native land laws were to make the lands of Ngāti Rangiteaorere and other iwi available for European settlement, and eventually to detribalise Māori, including Ngāti Rangiteaorere, and assimilate them to European culture; and
 - (c) Ngāti Rangiteaorere were required to engage with the Native Land Court if they wanted to participate in the modern economy and the court’s processes had a disruptive effect on Ngāti Rangiteaorere and carried significant costs for them which contributed to the alienation of land; and
-- (d) the individualised titles awarded by the court made the lands of Ngāti Rangiteaorere, including Whakapoungakau, more susceptible to partition, fragmentation, and alienation and this contributed to the erosion of the traditional social structures, mana, and rangatiratanga of Ngāti Rangiteaorere. The Crown acknowledges it failed to take adequate steps to protect these structures, and this was a breach of Te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+- (d) the individualised titles awarded by the court made the lands of Ngāti Rangiteaorere, including Whakapoungakau, more susceptible to partition, fragmentation, and alienation and this contributed to the erosion of the traditional social structures, mana, and rangatiratanga of Ngāti Rangiteaorere. The Crown acknowledges it failed to take adequate steps to protect these structures, and this was a breach of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (4) The Crown acknowledges that—
 
 - (a) Ngāti Rangiteaorere sought to retain tribal authority over their lands but the Crown failed to provide an effective form of corporate title until 1894; and
 - (b) by 1894 the great bulk of Ngāti Rangiteaorere lands, including Whakapoungakau, had passed through the Native Land Court and were held under individualised title; and
-- (c) the Crown’s failure to provide an effective means in the native land legislation for the collective administration of Ngāti Rangiteaorere lands before 1894 was a breach of Te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+- (c) the Crown’s failure to provide an effective means in the native land legislation for the collective administration of Ngāti Rangiteaorere lands before 1894 was a breach of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (5) The Crown acknowledges that—
 
@@ -180,13 +180,13 @@ This Act binds the Crown.
 
 (1) To the iwi of Ngāti Rangiteaorere, to the tūpuna and the descendants, the Crown now makes this apology.
 
-(2) The Crown recognises that while Ngāti Rangiteaorere has consistently honoured their responsibilities under the Treaty of Waitangi, the Crown has not lived up to its Treaty obligations to Ngāti Rangiteaorere. For this, the Crown is deeply sorry.
+(2) The Crown recognises that while Ngāti Rangiteaorere has consistently honoured their responsibilities under the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009), the Crown has not lived up to its Treaty obligations to Ngāti Rangiteaorere. For this, the Crown is deeply sorry.
 
 (3) The Crown accepts that Ngāti Rangiteaorere wished to retain long-established tribal authority over their lands and resources, but, from the 1860s, the Crown introduced native land laws which worked directly against this objective and undermined the mana and the rangatiratanga of Ngāti Rangiteaorere. For this, the Crown unreservedly apologises to Ngāti Rangiteaorere.
 
 (4) Through the native land laws, the actions of Crown purchase agents, and the extension of the Lake Okataina Scenic Reserve, the Crown facilitated the estrangement of Ngāti Rangiteaorere from some of the most cherished parts of their rohe, including their sacred maunga, Whakapoungakau. The Crown profoundly regrets the loss and the trauma Ngāti Rangiteaorere thereby experienced.
 
-(5) The Crown now seeks to forge a new relationship with the people of Ngāti Rangiteaorere. The Crown sincerely hopes that this relationship will be based on mutual trust and co-operation, and grounded in respect for the Treaty of Waitangi and its principles.
+(5) The Crown now seeks to forge a new relationship with the people of Ngāti Rangiteaorere. The Crown sincerely hopes that this relationship will be based on mutual trust and co-operation, and grounded in respect for the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 <a id="DLM5324150"></a>
 
@@ -267,7 +267,7 @@ In this Act, unless the context otherwise requires,—
 
 **freshwater fisheries management plan** has the meaning given in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987
 
-**Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by [section 9](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005508) of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **historical claims** has the meaning given in [section 15](#DLM5324239)
 
@@ -315,7 +315,7 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day:
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day:
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday:
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 - (d) the days observed as the anniversaries of the provinces of Auckland and Wellington.
@@ -324,6 +324,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 13 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 13 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 13 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 
 </details>
 
@@ -372,7 +373,7 @@ In this Act, unless the context otherwise requires,—
 (2) The historical claims are every claim that Ngāti Rangiteaorere or a representative entity had on or before the settlement date, or may have after the settlement date, and that—
 
 - (a) is founded on a right arising—
-  - (i) from the Treaty of Waitangi or its principles; or
+  - (i) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) or its principles; or
   - (ii) under legislation; or
   - (iii) at common law (including aboriginal title or customary law); or
   - (iv) from a fiduciary duty; or
@@ -991,7 +992,7 @@ The fee simple estate in the Waiohewa site vests in the trustees.
 
 #### 49 Properties vest subject to or together with interests
 
-Each cultural redress property vested under this subpart is subject to, or has the benefit of, any interests listed for the property in the third column of the table in Schedule 2.
+Each cultural redress property vested under this subpart is subject to, or has the benefit of, any interests listed for the property in the third column of the table in [Schedule 2](#DLM5325307).
 
 <a id="DLM5324328"></a>
 
@@ -1189,7 +1190,7 @@ The owners of a reserve property must not mortgage, or give a security interest 
 
 #### 62 Interpretation
 
-In this Part and Schedule 3,—
+In this Part and [Schedule 3](#DLM5325312),—
 
 **control**, for the purposes of paragraph (d) of the definition of Crown body, means,—
 
@@ -1688,7 +1689,7 @@ This Part does not limit the ability of the Crown, or a Crown body, to sell or d
 | **Name of property** | **Description** | **Interests** |
 | Rangiteaorere site | 0.3505 hectares, approximately, being Part Whakapoungakau 1B3J. Balance *Gazette* notice H055473. Subject to survey.<br>0.7290 hectares, approximately, being Part Whakapoungakau 2D4D. Balance computer freehold register SA1108/232. Subject to survey.<br>1.3127 hectares, more or less, being Whakapoungakau 2D1A. All computer freehold register SA922/85.<br>As shown on OTS-209-52. | Recreation reserve subject to [section 17](../1977/66-reserves-act-1977.md#DLM444605) of the Reserves Act 1977.<br>Subject to a limited access road created by Certificate S547091.<br>Subject to a drainage easement created by Transfer S67603 (affecting Part Whakapoungakau 1B3J).<br>Subject to a management agreement for weed control to K. Vuletic with permission record number BP-30472-OTH (dated 1/10/2010).<br>Subject to a right to drain sewage in gross in favour of the Rotorua District Council with concession number BP-31910-OTH (dated 1/8/2005). |
 |  |  |  |
-| Whakapoungakau | 310 hectares, approximately, being Part Section 2 SO 389001. Part computer freehold register 356274. Subject to survey.<br>10.3460 hectares, more or less, being Lot 1 DP 379374. All computer freehold register 318524.<br>As shown on OTS-209-51. | Scenic reserve subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977.<br>Subject to a walkway easement referred to in section 48.<br>Subject to a walkway easement created by *Gazette* notice H275924. |
+| Whakapoungakau | 310 hectares, approximately, being Part Section 2 SO 389001. Part computer freehold register 356274. Subject to survey.<br>10.3460 hectares, more or less, being Lot 1 DP 379374. All computer freehold register 318524.<br>As shown on OTS-209-51. | Scenic reserve subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977.<br>Subject to a walkway easement referred to in [section 48](#DLM5324325).<br>Subject to a walkway easement created by *Gazette* notice H275924. |
 
 <a id="DLM5325312"></a>
 
@@ -1700,7 +1701,7 @@ This Part does not limit the ability of the Crown, or a Crown body, to sell or d
 
 #### 1 Requirements for giving notice
 
-A notice by or to an RFR landowner or the trustees under Part 3 must be—
+A notice by or to an RFR landowner or the trustees under [Part 3](#DLM5324348) must be—
 
 - (a) in writing and signed by—
   - (i) the person giving it; or
@@ -1736,21 +1737,25 @@ Despite [clause 1](#DLM5325313), notices given under [sections 65](#DLM5324376),
 - (a) after 5 pm on a working day; or
 - (b) on a day that is not a working day.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Ngāti Rangiteaorere Claims Settlement Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Ngāti Rangiteaorere Claims Settlement Act 2014 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
