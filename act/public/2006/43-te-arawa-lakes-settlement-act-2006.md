@@ -9,9 +9,9 @@ assent: "2006-09-25"
 
 # Te Arawa Lakes Settlement Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/43/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/43/en/2022-04-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 25 September 2006
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 <a id="DLM381600"></a>
 
@@ -201,15 +201,15 @@ The text of the acknowledgements, as set out in the deed of settlement, is as fo
 - (a) the introduction of exotic fish species significantly depleted the indigenous species upon which Te Arawa depended for food, hospitality, trade, and koha; and
 - (b) Te Arawa petitioned the Crown for several years concerning the depletion of the indigenous species and access to the new species; and
 - (c) some Te Arawa were prosecuted for fishing without a licence in the lakes during this time; and
-- (d) its failure to legislate for a sufficient number of licences for Te Arawa in 1908 (when it promoted legislation to address the problem of hardship) was in breach of [te Tiriti o Waitangi (the Treaty of Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) and its principles.
+- (d) its failure to legislate for a sufficient number of licences for Te Arawa in 1908 (when it promoted legislation to address the problem of hardship) was in breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) (the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009)) and its principles.
 
 (3) The Crown acknowledges that its deliberate delays in providing survey plans and public maps to Te Arawa for the Native Land Court hearings caused a sense of grievance within Te Arawa that is still held today.
 
-(4) The Crown further acknowledges that it failed to review the annuity paid to Te Arawa as part of the 1922 agreement regarding the lakes when it materially lost value as a result of inflation and this was a breach of [te Tiriti o Waitangi (the Treaty of Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) and its principles.
+(4) The Crown further acknowledges that it failed to review the annuity paid to Te Arawa as part of the 1922 agreement regarding the lakes when it materially lost value as a result of inflation and this was a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) (the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009)) and its principles.
 
 (5) The Crown acknowledges that—
 
-- (a) Te Arawa has honoured its obligations and responsibilities under [te Tiriti o Waitangi (the Treaty of Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367), especially, but not exclusively, in its war service overseas and the gifting of portions of the annuity for the national good in the 1930s and 1940s; and
+- (a) Te Arawa has honoured its obligations and responsibilities under [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) (the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009)), especially, but not exclusively, in its war service overseas and the gifting of portions of the annuity for the national good in the 1930s and 1940s; and
 - (b) Te Arawa has demonstrated a record of co-operation with the Crown in relation to the lakes, but the benefits that Te Arawa expected to flow from its relationship with the Crown were not always realised; and
 - (c) past Crown actions in relation to the Te Arawa lakes have had a negative impact on Te Arawa’s tino rangatiratanga over the lakes and their usage of the resources of the lakes; and
 - (d) the pollution and degradation of several of the lakes have caused a sense of grievance within Te Arawa.
@@ -226,7 +226,7 @@ The text of the acknowledgements, as set out in the deed of settlement, is as fo
 
 E tuku ana e te Karauna i tēnei kupu pouri ki a Te Arawa nui tonu, ki ō rātau tūpuna, ki ngā whakatupuranga, ki ngā iwi me ngā hapū hoki o Te Arawa:
 
-E arohanuitia ana e te Karauna me te tuku kupu pouri kāore nei he aukati o te kōrero, ki a Te Arawa, mō ngā takahanga i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) tae atu ki ōna mātāpono kua mihia i runga ake nei.
+E arohanuitia ana e te Karauna me te tuku kupu pouri kāore nei he aukati o te kōrero, ki a Te Arawa, mō ngā takahanga i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) tae atu ki ōna mātāpono kua mihia i runga ake nei.
 
 E arohanuitia ana te Karauna mō āna mahi i runga i ngā moana i papā kino ai ki te rangatiratanga o Te Arawa, ki ō rātau moana me ngā taonga o roto, e mapu tonu nei a Te Arawa i roto i te hinengaro.
 
@@ -238,7 +238,7 @@ Nō reira, ka wawata te Karauna, mā tēnei kupu pouri ka mahea aua hē, ā, kia
 
 The Crown makes this apology to Te Arawa, to their ancestors, to their descendants and to the people and hapū of Te Arawa:
 
-The Crown profoundly regrets and unreservedly apologises to Te Arawa for the breaches of [te Tiriti o Waitangi (the Treaty of Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) and its principles acknowledged above.
+The Crown profoundly regrets and unreservedly apologises to Te Arawa for the breaches of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) (the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009)) and its principles acknowledged above.
 
 The Crown profoundly regrets that past Crown actions in relation to the lakes have had a negative impact on Te Arawa’s rangatiratanga over the lakes and their use of lake resources, and have caused significant grievance within Te Arawa.
 
@@ -275,7 +275,7 @@ In this Act, unless the context otherwise requires,—
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Labour Day, and Waitangi Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (b) a day in the period commencing on 25 December in any year and ending with the close of 15 January in the following year; and
 - (ba) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (c) the days observed as the anniversaries of the provinces of Wellington and Auckland
@@ -480,6 +480,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 11 **business day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 11 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 11 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 11 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
@@ -518,7 +519,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) every claim (whether or not the claim has arisen or been considered, researched, registered, made, or notified on or before the settlement date) that Te Arawa (or a representative entity) had at, or at any time before the settlement date, or may have at any time after the settlement date, and that—
   - (i) is founded on a right arising—
-    - (A) from [te Tiriti o Waitangi (the Treaty of Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) or its principles; or
+    - (A) from [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) (the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009)) or its principles; or
     - (B) under legislation or at common law (including aboriginal title and customary law); or
     - (C) from fiduciary duty; or
     - (D) otherwise; and
@@ -563,7 +564,7 @@ In this Act, **Te Arawa lakes remaining annuity issues**—
 
 - (a) means every claim (whether or not the claim has arisen or been considered, researched, registered, made, or notified on or before the date of the deed of settlement) that Te Arawa (or a representative entity) had at the date of the deed or at any time before that date, or may have at any time after that date, and that—
   - (i) is founded on a right arising—
-    - (A) from [te Tiriti o Waitangi (the Treaty of Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) or its principles; or
+    - (A) from [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) (the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009)) or its principles; or
     - (B) under legislation or at common law (including aboriginal title and customary law); or
     - (C) from fiduciary duty; or
     - (D) otherwise; and
@@ -988,13 +989,14 @@ The Trustees of the Te Arawa Lakes Trust are not liable for an existing structur
 - (d) navigation aids and any activity of or on behalf of the Crown, a local authority, or a statutory body that is necessary for the purpose of assisting or improving the navigation of vessels over the Te Arawa lakebeds; and
 - (e) public works, including reclamations, carried out by or on behalf of the Crown or a local authority; and
 - (f) structures made, or activities or works carried on, by or on behalf of a local authority for the control of water levels and the avoidance and control of flooding; and
-- (g) structures and activities of the Department of Conservation, the Institute of Geological and Nuclear Sciences Limited, and the National Institute of Water and Atmospheric Research Limited.
+- (g) structures and activities of the Department of Conservation and the New Zealand Institute for Earth Science Limited.
 
 (2) In [sections 38](#DLM381913), [39](#DLM381914), and [46](#DLM381924), **public utility authority** means a person that places, installs, or performs a public utility in or on a Te Arawa lakebed.
 
 <details><summary>Amendment history</summary>
 
 - Section 37(1)(c): amended, on 23 October 2013, by [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 37(1)(g): editorial change made by the PCO, on 24 September 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(c)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -1030,11 +1032,18 @@ If a public utility authority has a right or authorisation by or under an enactm
 (1) [Sections 38](#DLM381913) and [39](#DLM381914) do not apply to a public utility that is also—
 
 - (a) an existing structure (to the extent that a structure is an existing structure):
-- (b) an existing commercial activity of a kind described in item 7 of subpart C of Part 1 of the Cultural Redress Schedule (other than an activity of the Department of Conservation, the Institute of Geological and Nuclear Sciences Limited, or the National Institute of Water and Atmospheric Research Limited).
+- (b) an existing commercial activity of a kind described in item 7 of subpart C of Part 1 of the Cultural Redress Schedule (other than an activity of the Department of Conservation or the New Zealand Institute for Earth Science Limited).
 
 (2) The common law right of navigation provided for by [section 31](#DLM381897) and the right to undertake a recreational activity provided for by [section 32](#DLM381899) do not apply in the case of a public utility.
 
-(3) [Section 36(3)](#DLM381907) does not apply in the case of an existing commercial activity that is also a public utility, unless that existing commercial activity is of a kind described in item 7 of subpart C of Part 1 of the Cultural Redress Schedule (other than an activity of the Department of Conservation, the Institute of Geological and Nuclear Sciences Limited, or the National Institute of Water and Atmospheric Research Limited).
+(3) [Section 36(3)](#DLM381907) does not apply in the case of an existing commercial activity that is also a public utility, unless that existing commercial activity is of a kind described in item 7 of subpart C of Part 1 of the Cultural Redress Schedule (other than an activity of the Department of Conservation or the New Zealand Institute for Earth Science Limited).
+
+<details><summary>Amendment history</summary>
+
+- Section 40(1)(b): editorial change made by the PCO, on 24 September 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(c)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 40(3): editorial change made by the PCO, on 24 September 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(c)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 ### New commercial activities and new structures
 
@@ -1828,7 +1837,7 @@ The chief executive of the Ministry of Justice must make copies of the deed of s
 
 **Inland Revenue Acts** has the same meaning as in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
-**market value interest** and **voting interest** have the same meanings as in section YA 1 of the Income Tax Act 2007.
+**market value interest** and **voting interest** have the same meanings as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
@@ -2276,6 +2285,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
