@@ -9,9 +9,9 @@ assent: "2016-12-12"
 
 # Rangitāne o Manawatu Claims Settlement Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/100/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/100/en/2022-04-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 12 December 2016
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -197,10 +197,10 @@ This Act binds the Crown.
 The text of the apology offered by the Crown to Rangitāne o Manawatu, as set out in the deed of settlement, is as follows:
 
 - (“(a) The Crown recognises the struggles of the ancestors of Rangitāne o Manawatu in pursuit of redress and justice for the Crown’s wrongs and makes this apology to Rangitāne o Manawatu, to their ancestors, and to their descendants.
-- (b) The Crown is deeply sorry that it has not always lived up to its obligations under the Treaty of Waitangi in its dealings with Rangitāne o Manawatu and unreservedly apologises to Rangitāne o Manawatu for its breaches of the Treaty of Waitangi and its principles.
+- (b) The Crown is deeply sorry that it has not always lived up to its obligations under the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) in its dealings with Rangitāne o Manawatu and unreservedly apologises to Rangitāne o Manawatu for its breaches of the Treaty of Waitangi and its principles.
 - (c) The Crown sincerely apologises for the cumulative effect of its acts and omissions, which left Rangitāne o Manawatu virtually landless. The Crown greatly regrets that on a number of occasions it failed to protect Rangitāne o Manawatu interests when purchasing land in their rohe. By 1866 Rangitāne o Manawatu had been alienated from many of their traditional kainga, taonga, and wāhi tapu, and were left with insufficient reserves. Despite the efforts of Rangitāne o Manawatu to retain and reacquire these lands, many have been lost forever. The Crown is deeply remorseful about the lasting sense of grievance its acts and omissions have caused Rangitāne o Manawatu.
-- (d) The Crown profoundly and deeply regrets that over the generations the Crown’s breaches of the Treaty of Waitangi undermined the social and traditional structures of Rangitāne o Manawatu and compromised the autonomy and ability of Rangitāne o Manawatu to exercise its customary rights and responsibilities.
-- (e) The Crown deeply regrets its failure to appropriately acknowledge the mana and rangatiratanga of Rangitāne o Manawatu. Through this apology and by this settlement, the Crown seeks to atone for its wrongs and begin the process of healing. The Crown looks forward to re-establishing its relationship with Rangitāne o Manawatu based on mutual trust, co-operation, and respect for the Treaty of Waitangi and its principles.”
+- (d) The Crown profoundly and deeply regrets that over the generations the Crown’s breaches of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) undermined the social and traditional structures of Rangitāne o Manawatu and compromised the autonomy and ability of Rangitāne o Manawatu to exercise its customary rights and responsibilities.
+- (e) The Crown deeply regrets its failure to appropriately acknowledge the mana and rangatiratanga of Rangitāne o Manawatu. Through this apology and by this settlement, the Crown seeks to atone for its wrongs and begin the process of healing. The Crown looks forward to re-establishing its relationship with Rangitāne o Manawatu based on mutual trust, co-operation, and respect for the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.”
 
 ### Interpretation provisions
 
@@ -321,10 +321,16 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day:
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day:
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday:
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 - (d) the day observed as the anniversary of the province of Wellington.
+
+<details><summary>Amendment history</summary>
+
+- Section 12 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
+
+</details>
 
 <a id="DLM6680016"></a>
 
@@ -2561,6 +2567,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
