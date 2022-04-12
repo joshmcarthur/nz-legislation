@@ -9,19 +9,19 @@ assent: "2013-06-12"
 
 # Ngāti Whātua o Kaipara Claims Settlement Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/37/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/37/en/2022-04-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 12 June 2013
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 <a id="DLM4653014"></a>
 
@@ -220,13 +220,13 @@ This Act binds the Crown.
 
 (3) The Crown acknowledges that it took approximately 24 000 acres of the lands of Ngāti Whātua o Kaipara claimed by settlers as a result of pre-emption waiver transactions (“surplus lands”), rather than returning these lands to Ngāti Whātua o Kaipara, and this has long been a source of grievance to Ngāti Whātua o Kaipara. The Crown acknowledges that its policy of taking surplus land from pre-emption waiver purchases breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles when it failed to ensure any assessment of whether Ngāti Whātua o Kaipara retained adequate lands for their needs. The Crown also acknowledges that this failure was compounded by flaws in the way the Crown implemented the policy in further breach of the Treaty of Waitangi and its principles.
 
-(4) The Crown acknowledges that by failing to set aside one tenth of the lands transacted during the pre-emption waiver period for public purposes, especially the establishment of schools and hospitals for the future benefit of Māori (including Ngāti Whātua o Kaipara), it breached the Treaty of Waitangi and its principles.
+(4) The Crown acknowledges that by failing to set aside one tenth of the lands transacted during the pre-emption waiver period for public purposes, especially the establishment of schools and hospitals for the future benefit of Māori (including Ngāti Whātua o Kaipara), it breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
 
-(5) The Crown acknowledges that, in purchasing a large amount of land from Ngāti Whātua o Kaipara between 1848 and 1868, it failed to ensure that Ngāti Whātua o Kaipara were reserved sufficient lands for their future use or benefit, and that that failure was in breach of the Treaty of Waitangi and its principles. The Crown also acknowledges that it did not take adequate steps to prevent the alienation of the few reserves that were made.
+(5) The Crown acknowledges that, in purchasing a large amount of land from Ngāti Whātua o Kaipara between 1848 and 1868, it failed to ensure that Ngāti Whātua o Kaipara were reserved sufficient lands for their future use or benefit, and that that failure was in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles. The Crown also acknowledges that it did not take adequate steps to prevent the alienation of the few reserves that were made.
 
 (6) The Crown acknowledges that it purchased lands at low prices from Ngāti Whātua o Kaipara on the understanding that European settlement would bring benefits to Ngāti Whātua o Kaipara and that their remaining lands would increase in value. The Crown also acknowledges that the benefits Ngāti Whātua o Kaipara were led to expect from European settlement, such as schools, hospitals and roads, were slow to arrive or were not always realised, and that this has remained a significant grievance for Ngāti Whātua o Kaipara.
 
-(7) The Crown acknowledges that the operation and impact of the Native land laws since 1864, in particular the awarding of land to individual Ngāti Whātua o Kaipara rather than to iwi and hapū, made those lands more susceptible to partition, fragmentation, and alienation. This contributed to the erosion of the traditional tribal structures of Ngāti Whātua o Kaipara which were based on collective tribal and hapū custodianship of land. The Crown failed to take steps to adequately protect those structures. This had a prejudicial effect on Ngāti Whātua o Kaipara, and was a breach of the Treaty of Waitangi and its principles.
+(7) The Crown acknowledges that the operation and impact of the Native land laws since 1864, in particular the awarding of land to individual Ngāti Whātua o Kaipara rather than to iwi and hapū, made those lands more susceptible to partition, fragmentation, and alienation. This contributed to the erosion of the traditional tribal structures of Ngāti Whātua o Kaipara which were based on collective tribal and hapū custodianship of land. The Crown failed to take steps to adequately protect those structures. This had a prejudicial effect on Ngāti Whātua o Kaipara, and was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
 
 (8) The Crown acknowledges that the Native Land Court title determination process carried significant costs for Ngāti Whātua o Kaipara. These costs included survey and court costs, which could and did lead to further alienations of land.
 
@@ -248,7 +248,7 @@ This Act binds the Crown.
 
 (17) The Crown acknowledges that from the 1940s a state of virtual landlessness was a significant factor contributing to high levels of migration of Ngāti Whātua o Kaipara and that most Ngāti Whātua o Kaipara now live outside their rōhe. The Crown further acknowledges that Ngāti Whātua o Kaipara communities have endured social deprivation for too long.
 
-(18) The Crown acknowledges that the cumulative effect of the Crown’s breaches of the Treaty of Waitangi and its principles significantly undermined the tino rangatiratanga of Ngāti Whātua o Kaipara, their economic and social development, and physical, cultural and spiritual well-being with effects that continue to be felt to the present day.
+(18) The Crown acknowledges that the cumulative effect of the Crown’s breaches of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles significantly undermined the tino rangatiratanga of Ngāti Whātua o Kaipara, their economic and social development, and physical, cultural and spiritual well-being with effects that continue to be felt to the present day.
 
 (19) The Crown acknowledges that it failed to deal in an appropriate way with grievances raised by successive generations of Ngāti Whātua o Kaipara and that resolution of these grievances is long overdue.
 
@@ -256,7 +256,7 @@ This Act binds the Crown.
 
 #### 9 Apology
 
-(1) The Crown recognises that, from the signing of the Treaty of Waitangi, Ngāti Whātua o Kaipara committed themselves to a close and positive relationship with the Crown and, through sales and other means, provided lands for European settlement. The Crown deeply regrets that the benefits Ngāti Whātua o Kaipara were led to expect from the relationship, including benefits from the sale of land, were slow to arrive or were not always realised.
+(1) The Crown recognises that, from the signing of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), Ngāti Whātua o Kaipara committed themselves to a close and positive relationship with the Crown and, through sales and other means, provided lands for European settlement. The Crown deeply regrets that the benefits Ngāti Whātua o Kaipara were led to expect from the relationship, including benefits from the sale of land, were slow to arrive or were not always realised.
 
 (2) The Crown profoundly regrets and unreservedly apologises for its actions, which have resulted in the virtual landlessness of Ngāti Whātua o Kaipara. This state of landlessness has had devastating consequences for the social, cultural, economic, spiritual, and physical well-being of Ngāti Whātua o Kaipara that continue to be felt today.
 
@@ -323,7 +323,7 @@ In this Act, unless the context otherwise requires,—
 **deed of settlement**—
 
 - (a) means the deed of settlement dated 9 September 2011 and signed by—
-  - (i) the Honourable Christopher Finlayson, Minister for [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) Negotiations, and the Honourable Simon William English, Minister of Finance, for and on behalf of the Crown; and
+  - (i) the Honourable Christopher Finlayson, Minister for Treaty of Waitangi Negotiations, and the Honourable Simon William English, Minister of Finance, for and on behalf of the Crown; and
   - (ii) Rhys Charles Freeman, Rangimarie Naida Glavish, Margaret Anne Kawharu, Te Kahui-iti Morehu, Waata Herewini Richards, Gloria May Timoti, Haahi Rangi Walker, and Takutaimoana Wikiriwhi, trustees of Ngā Maunga Whakahii o Kaipara Development Trust, for and on behalf of Ngāti Whātua o Kaipara; and
 - (b) includes—
   - (i) the schedules and attachments to the deed; and
@@ -407,7 +407,7 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; or
+- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; or
 - (b) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; or
 - (c) the days observed as the anniversaries of the provinces of Auckland and Wellington.
 
@@ -415,6 +415,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 11 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 11 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 11 **working day** paragraph (a): amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 
 </details>
 
@@ -965,7 +966,7 @@ Each cultural redress property vests under this subpart subject to, or together 
 
 (1) The trustees of the Tari Pupuritaonga Trust are the administering body of a reserve property for the purposes of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
 
-(2) [Sections 48A](../1977/66-reserves-act-1977.md#DLM444702), [114](../1977/66-reserves-act-1977.md#DLM445052), and [115](../1977/66-reserves-act-1977.md#DLM445059) of the Reserves Act 1977 apply to a reserve property, despite [sections 48A(6)](../1977/66-reserves-act-1977.md#DLM444702), [114(5)](../1977/66-reserves-act-1977.md#DLM445052), and [115(6)](../1977/66-reserves-act-1977.md#DLM445059) of that Act.
+(2) [Sections 48A](../1977/66-reserves-act-1977.md#DLM444702), [114](../1977/66-reserves-act-1977.md#DLM445052), and [115](../1977/66-reserves-act-1977.md#DLM445059) of the Reserves Act 1977 apply to a reserve property, despite sections 48A(6), 114(5), and 115(6) of that Act.
 
 (3) [Sections 78(1)(a)](../1977/66-reserves-act-1977.md#DLM444920), [79 to 81](../1977/66-reserves-act-1977.md#DLM444929), and [88](../1977/66-reserves-act-1977.md#DLM444949) of the Reserves Act 1977 do not apply in relation to a reserve site.
 
@@ -976,7 +977,7 @@ Each cultural redress property vests under this subpart subject to, or together 
 
 (5) A reserve property is not a Crown protected area, despite anything in the [New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065400).
 
-(6) The Minister must not change the name of a reserve property under [section 16(10)](../1977/66-reserves-act-1977.md#DLM444492) of the Reserves Act 1977 without the written consent of the administering body of the property, and [section 16(10A)](../1977/66-reserves-act-1977.md#DLM444492) of that Act does not apply to the proposed change.
+(6) The Minister must not change the name of a reserve property under [section 16(10)](../1977/66-reserves-act-1977.md#DLM444492) of the Reserves Act 1977 without the written consent of the administering body of the property, and section 16(10A) of that Act does not apply to the proposed change.
 
 <a id="DLM4653198"></a>
 
@@ -1200,7 +1201,7 @@ A bylaw or prohibition or restriction on the use of, or access to or over, the P
   - (i) [section 25](../1977/66-reserves-act-1977.md#DLM444648) of that Act applies; and
   - (ii) the affected land becomes Crown land available for disposal under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
 
-(3) However, if the Minister of Conservation cancels the deemed vesting of the affected land under [section 27](../1977/66-reserves-act-1977.md#DLM444654) of the Reserves Act 1977, the land revests in the Crown in accordance with [section 27(1) or (4)](../1977/66-reserves-act-1977.md#DLM444654) of that Act.
+(3) However, if the Minister of Conservation cancels the deemed vesting of the affected land under [section 27](../1977/66-reserves-act-1977.md#DLM444654) of the Reserves Act 1977, the land revests in the Crown in accordance with section 27(1) or (4) of that Act.
 
 (4) In this section, **affected land** means the whole or any part of the Parakai Recreation Reserve in respect of which the reservation is revoked.
 
@@ -2812,7 +2813,7 @@ A notice by or to an RFR landowner or a governance entity under [subpart 4](#DLM
   - (iv) in the case of the Marutūāhu governance entity, the persons specified in the approving Marutūāhu settlement legislation; and
 - (b) addressed to the recipient at that person's current street address, postal address, fax number, or other electronic address,—
   - (i) in the case of a notice to a governance entity, as specified in whichever is the later of the relevant deed of settlement and a notice of change of address for service signed for and on behalf of the governance entity:
-  - (ii) in the case of a notice to the RFR landowner, as specified by the RFR landowner in an offer made under section 100:
+  - (ii) in the case of a notice to the RFR landowner, as specified by the RFR landowner in an offer made under [section 100](#DLM4653435):
   - (iii) in the case of a notice given to the chief executive of LINZ under [section 117](#DLM4653459) or [120](#DLM4653462), the Wellington office of LINZ; and
 - (c) given by—
   - (i) delivering it by hand to the recipient’s street address; or
@@ -2843,21 +2844,25 @@ Notices given under [sections 100](#DLM4653435), [103](#DLM4653438), and [104](#
 - (a) after 5 pm on a working day; or
 - (b) on a day that is not a working day.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Ngāti Whātua o Kaipara Claims Settlement Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Ngāti Whātua o Kaipara Claims Settlement Act 2013 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
