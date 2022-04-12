@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # Senior Courts Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 17 October 2016
 
@@ -120,7 +120,7 @@ This Act is the Senior Courts Act 2016.
 
 **working day** means a day that is not—
 
-- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, or Labour Day; or
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, or Labour Day; or
 - (b) the day observed as the anniversary day of the province in which the court is located; or
 - (c) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; or
 - (d) a day in the period commencing on 25 December in one year and ending with 15 January in the next year.
@@ -128,6 +128,12 @@ This Act is the Senior Courts Act 2016.
 (2) A reference in any enactment to a senior court in New Zealand must, unless the context otherwise requires, be read as a reference to the High Court, the Court of Appeal, or the Supreme Court.
 
 (3) A reference in any enactment to a senior court of a country other than New Zealand must, unless the context otherwise requires, be read as a reference to a court that has jurisdiction comparable to the jurisdiction of a senior court in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **working day** paragraph (a): amended, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
+
+</details>
 
 <a id="DLM5759309"></a>
 
@@ -5037,6 +5043,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
