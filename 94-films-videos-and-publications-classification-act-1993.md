@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Films, Videos, and Publications Classification Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2022-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2022
+**Version as at:** 12 April 2022
 
 **Assent:** 26 August 1993
 
@@ -244,7 +244,7 @@ and **public supply** has a corresponding meaning
 
 **working day** means any day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
@@ -267,6 +267,7 @@ and **public supply** has a corresponding meaning
 - Section 2 **search warrant**: amended, on 22 February 2005, by [section 23(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333288) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2 **specified CVoD provider**: inserted, on 10 August 2020, by [section 4(1)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294269) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
 - Section 2 **video on-demand content**: inserted, on 10 August 2020, by [section 4(1)](../2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md#LMS294269) of the Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020 (2020 No 49).
+- Section 2 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2 **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
@@ -3207,7 +3208,7 @@ No action shall lie against any person for any act done in good faith in pursuan
 
 #### 119A Definitions for Part 7A
 
-(1) In this Part, [section 149(1)(ab)](#DLM314419), and any regulations made under section 149(1)(ab),—
+(1) In this Part, [section 149(1)(ab)](#DLM314419), and any regulations made under [section 149(1)(ab)](#DLM314419),—
 
 **livestream** means to transmit over the Internet or any other electronic medium images or sounds as they happen
 
@@ -3845,7 +3846,7 @@ Nothing in [section 123](#DLM314143) or [section 124](#DLM314148) applies to the
 - (c) for the purpose of giving legal advice in relation to the publication; or
 - (d) for the purposes of giving legal advice, or making representations, in relation to any proceedings; or
 - (e) in accordance with, or for the purpose of, complying with any decision or order made in relation to the publication by the Chief Censor, the Classification Office, the Board, or any court, Judge, Justice, or Community Magistrate; or
-- (f) in connection with the delivery of the publication to the National Librarian in accordance with [Part 4](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192233) of the National Library of New Zealand (Te Puna Matāuranga o Aotearoa) Act 2003; or
+- (f) in connection with the delivery of the publication to the National Librarian in accordance with [Part 4](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192233) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003; or
 - (g) for the purposes of rating and labelling the publication, if—
   - (i) the publication is video on-demand content; and
   - (ii) the defendant is a specified CVoD provider; and
@@ -5683,6 +5684,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 [Films, Videos, and Publications Classification (Urgent Interim Classification of Publications and Prevention of Online Harm) Amendment Act 2021](../2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md#LMS294549) (2021 No 43)
 
