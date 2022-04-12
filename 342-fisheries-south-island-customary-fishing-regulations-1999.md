@@ -10,9 +10,9 @@ gazetted: "1999-10-14"
 
 # Fisheries (South Island Customary Fishing) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/342/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/342/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 Michael Hardie Boys, Governor-General
 
@@ -85,7 +85,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **working day** means any day except—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 20 December in any year and ending with 15 January in the following year.
 
@@ -101,6 +101,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - Regulation 2(1) **mātaitai reserve**: amended, on 1 January 2020, by [regulation 4(2)(b)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS45871) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
 - Regulation 2(1) **Tangata Tiaki/Kaitiaki**: replaced, on 1 January 2020, by [regulation 4(3)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS45871) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
 - Regulation 2(1) **tāngata whenua**: replaced, on 1 January 2020, by [regulation 4(4)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS45871) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
+- Regulation 2(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Regulation 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Regulation 2(2): amended, on 1 January 2020, by [regulation 4(5)](../2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md#LMS45871) of the Fisheries (South Island Customary Fishing) Amendment Regulations 2019 (LI 2019/293).
 
@@ -1458,6 +1459,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 55](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473702)
 
