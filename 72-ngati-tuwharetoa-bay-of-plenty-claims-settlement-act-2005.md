@@ -9,9 +9,9 @@ assent: "2005-05-23"
 
 # Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/72/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/72/en/2022-04-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 23 May 2005
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 <a id="DLM349704"></a>
 
@@ -29,7 +29,7 @@ This Act is administered by the Ministry of Justice.
 
 **Kupu Whakataki**
 
-(1) Kua whakatakotoria te Tiriti o Waitangi, tauira reo Māori, tauira reo Pākehā hoki, i roto i te Wāhanga Tuatahi o te Ture Tiriti o Waitangi 1975. I hainatia te Tiriti nei i te tau 1840:
+(1) Kua whakatakotoria te Tiriti o Waitangi, tauira reo Māori, tauira reo Pākehā hoki, i roto i [te Wāhanga Tuatahi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) o te Ture Tiriti o Waitangi 1975. I hainatia te Tiriti nei i te tau 1840:
 
 (2) Mā ngā whiti (3) ki (44) o tēnei Kupu Whakataki ka kitea he whakarāpopototanga o ngā kōrero o muri i te kerēme o neherā o Ngāti Tuwharetoa (Bay of Plenty) kua whakatakotoria ki roto i te whakaaetanga whakataunga i whakamanahia i waenga i a Ngāti Tuwharetoa (Bay of Plenty) rāua ko te Karauna:
 
@@ -119,9 +119,9 @@ Ko Pūtauaki te Maunga, Ko Te Takanga i ō Apa te Awa, Ko Te Aotahi te Tangata, 
 
 #### Ngā Kerēme o Ngāti Tuwharetoa (Bay of Plenty) me ngā Whakaritenga mō te Whakataunga
 
-(37) Ki tā Ngāti Tuwharetoa (Bay of Plenty), i takahia e te Karauna te Tiriti o Waitangi, me te aha, kua pā mai ngā whakawhiunga ki te iwi. Mai anō i te wā o te raupatu, kua rapu a Ngāti Tuwharetoa (Bay of Plenty) i te tika mō ēnei takahitanga o te Tiriti kei te whakapaetia. Puta noa i ngā rau tau 19 me te 20, kua pīkauria e Ngāti Tuwharetoa (Bay of Plenty) tana whakamau ki te Karauna, mā ngā petihana me ngā hui me ngā āpiha a te Karauna i Kawerau, i Matatā, me Te Whanganui-a-Tara. Kāore tonu i aro mai te Karauna ki ēnei tono; kua noho tēnei hei whakamau nui mā Ngāti Tuwharetoa (Bay of Plenty):
+(37) Ki tā Ngāti Tuwharetoa (Bay of Plenty), i takahia e te Karauna [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013), me te aha, kua pā mai ngā whakawhiunga ki te iwi. Mai anō i te wā o te raupatu, kua rapu a Ngāti Tuwharetoa (Bay of Plenty) i te tika mō ēnei takahitanga o te Tiriti kei te whakapaetia. Puta noa i ngā rau tau 19 me te 20, kua pīkauria e Ngāti Tuwharetoa (Bay of Plenty) tana whakamau ki te Karauna, mā ngā petihana me ngā hui me ngā āpiha a te Karauna i Kawerau, i Matatā, me Te Whanganui-a-Tara. Kāore tonu i aro mai te Karauna ki ēnei tono; kua noho tēnei hei whakamau nui mā Ngāti Tuwharetoa (Bay of Plenty):
 
-(38) Nō te tau 1988 rehitatia ai e Ngāti Tuwharetoa (Bay of Plenty) tana kerēme raupatu (Wai 62), whai muri o tētahi whakahōunga o Te Ture mō [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) e aha ai, e tareka ai te tirohia o ngā kerēme hoki rā anō ki te tau 1840. I te tau 1994 me te tau 1995 i rongohia e Te Rōpu Whakamana i te Tiriti te kerēme a Ngāti Tuwharetoa (Bay of Plenty) i te marae i Hāhuru me ētahi atu wāhi; hei wāhanga noa ēnei noho o ngā noho a Te Rōpu Whakamana i te Tiriti i te rohe o Te Waiariki ki te rāwhiti. I taua wā i aro nui Te Rōpu Whakamana i te Tiriti ki te tūranga o Ngāti Tuwharetoa (Bay of Plenty) hei rōpu motuhake me “ana kerēme nui, whai kiko hoki” i te rohe o Te Waiariki ki te rāwhiti. Nō te marama o Oketopa o te tau 1999 whākina ai ngā putanga a Te Rōpu Whakamana i te Tiriti e pā ana ki ana noho i Te Waiariki ki te rāwhiti:
+(38) Nō te tau 1988 rehitatia ai e Ngāti Tuwharetoa (Bay of Plenty) tana kerēme raupatu (Wai 62), whai muri o tētahi whakahōunga o [Te Ture mō Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) e aha ai, e tareka ai te tirohia o ngā kerēme hoki rā anō ki te tau 1840. I te tau 1994 me te tau 1995 i rongohia e Te Rōpu Whakamana i te Tiriti te kerēme a Ngāti Tuwharetoa (Bay of Plenty) i te marae i Hāhuru me ētahi atu wāhi; hei wāhanga noa ēnei noho o ngā noho a Te Rōpu Whakamana i te Tiriti i te rohe o Te Waiariki ki te rāwhiti. I taua wā i aro nui Te Rōpu Whakamana i te Tiriti ki te tūranga o Ngāti Tuwharetoa (Bay of Plenty) hei rōpu motuhake me “ana kerēme nui, whai kiko hoki” i te rohe o Te Waiariki ki te rāwhiti. Nō te marama o Oketopa o te tau 1999 whākina ai ngā putanga a Te Rōpu Whakamana i te Tiriti e pā ana ki ana noho i Te Waiariki ki te rāwhiti:
 
 (39) Nō te marama o Hānuere o te tau 1998 tukuna ai e Ngāti Tuwharetoa (Bay of Plenty) tētahi Whakaaetanga Mana Kōkiri ki te Karauna ā, nō te marama o Maehe o te tau 1998 mana ai te mana kōkiri, ki ta te Karauna titiro. Ka whakamanatia e ngā kaiwhakarite i tētahi hui-a-iwi i tū ki te marae o Ngāti Umutahi, ā, tīmata ana ngā whakarite me te Karauna:
 
@@ -137,7 +137,7 @@ Ko Pūtauaki te Maunga, Ko Te Takanga i ō Apa te Awa, Ko Te Aotahi te Tangata, 
 
 **Background**
 
-(1) The [Treaty of Waitangi (Te Tiriti o Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), as set out in English and in Māori in Schedule 1 of the Treaty of Waitangi Act 1975, was signed in 1840:
+(1) The Treaty of Waitangi (Te Tiriti o Waitangi), as set out in English and in Māori in [Schedule 1](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) of the Treaty of Waitangi Act 1975, was signed in 1840:
 
 (2) Recitals (3) to (44) of this Preamble present, in summary form, the background to the Ngāti Tuwharetoa (Bay of Plenty) historical claims that is set out in the deed of settlement entered into by Ngāti Tuwharetoa (Bay of Plenty) and the Crown:
 
@@ -227,7 +227,7 @@ Ko Pūtauaki te Maunga, Ko Te Takanga i ō Apa te Awa, Ko Te Aotahi te Tangata, 
 
 #### The claims of Ngāti Tuwharetoa (Bay of Plenty) and settlement negotiations
 
-(37) Ngāti Tuwharetoa (Bay of Plenty) considers that the Crown has breached the [Treaty of Waitangi (Te Tiriti o Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and caused significant prejudice to the iwi. Ngāti Tuwharetoa (Bay of Plenty) have sought justice for these alleged Treaty breaches since the raupatu. Throughout the 19th and 20th centuries a number of Ngāti Tuwharetoa (Bay of Plenty) tangata have carried their grievance to the Crown through petitions and in meetings with Crown officials in Kawerau, Matatā, and in Wellington. The failure of the Crown to redress these wrongs has also become a significant grievance for Ngāti Tuwharetoa (Bay of Plenty):
+(37) Ngāti Tuwharetoa (Bay of Plenty) considers that the Crown has breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)) and caused significant prejudice to the iwi. Ngāti Tuwharetoa (Bay of Plenty) have sought justice for these alleged Treaty breaches since the raupatu. Throughout the 19th and 20th centuries a number of Ngāti Tuwharetoa (Bay of Plenty) tangata have carried their grievance to the Crown through petitions and in meetings with Crown officials in Kawerau, Matatā, and in Wellington. The failure of the Crown to redress these wrongs has also become a significant grievance for Ngāti Tuwharetoa (Bay of Plenty):
 
 (38) Ngāti Tuwharetoa (Bay of Plenty) registered their raupatu claim (Wai 62) in 1988, following a 1985 amendment to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) to allow the hearing of claims back to 1840. The Ngāti Tuwharetoa (Bay of Plenty) claim was heard by the Waitangi Tribunal at Hāhuru marae and at other venues as part of the Eastern Bay of Plenty hearings during the course of 1994 and 1995. At that time the Waitangi Tribunal recognised the status of Ngāti Tuwharetoa (Bay of Plenty) as an independent group with “significant and compelling claims” in the eastern Bay of Plenty area. The findings of the Waitangi Tribunal in relation to the Eastern Bay of Plenty hearings were released in October 1999:
 
@@ -280,7 +280,7 @@ This Act binds the Crown.
 
 (1) This section is a guide to the overall scheme and effect of this Act, but does not affect the interpretation or application of the other provisions of this Act or of the deed of settlement.
 
-(2) Part 1 includes the preliminary provisions relating to the commencement and purpose of the Act and records the acknowledgements and apology given by the Crown to Ngāti Tuwharetoa (Bay of Plenty) in the deed of settlement.
+(2) [Part 1](#DLM349742) includes the preliminary provisions relating to the commencement and purpose of the Act and records the acknowledgements and apology given by the Crown to Ngāti Tuwharetoa (Bay of Plenty) in the deed of settlement.
 
 (3) [Part 2](#DLM349751) defines terms used in this Act, including key terms such as Ngāti Tuwharetoa (Bay of Plenty) and Ngāti Tuwharetoa (Bay of Plenty) historical claims.
 
@@ -334,7 +334,7 @@ The text of the acknowledgements in Māori as set out in the deed of settlement 
 
 - (a) na tana raupatu i ngā whenua o Ngāti Tuwharetoa (Bay of Plenty) i te Waiariki-ki-te-rāwhiti i raro i Te Ture Whakatau Manene ki Niu Tireni 1863, i tineia te mana tuku iho a te Māori ki runga i te whenua, a, riro tonu atu ngā whenua me ngā rawa o Ngāti Tuwharetoa (Bay of Plenty); a
 - (b) na te raupatu o ngā whenua o Ngāti Tuwharetoa (Bay of Plenty) ka pa te kino ki runga i te noho, te ohanga me te whakapakaritanga o Ngāti Tuwharetoa (Bay of Plenty), ka aukatia te iwi ki ona rawa taiao me ona wāhi tapu, ka whai wāhi hoki ki te noho wehe me te marara o te iwi; a
-- (c) kaore i te tika tana raupatu i ngā whenua o Ngāti Tuwharetoa (Bay of Plenty), i tua atu, he takahitanga tenei o te Tiriti o Waitangi me ona matapono.
+- (c) kaore i te tika tana raupatu i ngā whenua o Ngāti Tuwharetoa (Bay of Plenty), i tua atu, he takahitanga tenei o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ona matapono.
 
 (3) E whakaae ana te Karauna:
 
@@ -343,9 +343,9 @@ The text of the acknowledgements in Māori as set out in the deed of settlement 
 - (c) i whakawhiwhia etahi whenua o Ngāti Tuwharetoa (Bay of Plenty) ki iwi ke. Ko te otinga atu o tenei, i wehe mai etahi o te iwi o Ngāti Tuwharetoa (Bay of Plenty) i ngā whenua kua roa nei e nohia ana e ratou, e whakatipuria ana ki te kai mai ra ano; a
 - (d) na ngā whakawhiti whenua i raro i ngā ture whenua Māori, penei i ngā hoko whenua a te Karauna, ka iti haere te korahi o ngā whenua o Ngāti Tuwharetoa (Bay of Plenty); a
 - (e) i whakawhiwhia e Te Kōti Pāremata me Te Kōti Whenua Māori ngā whenua ki ngā tangata takitahi, apa ngā hapū, te iwi ranei. Kaore tenei i te tika i raro i ngā whakahaere whenua a te Māori, me te mea ano na tenei mahi, ka noho morearea ngā whenua nei, kei wehea, kei hokona; a
-- (f) na enei mahi i raru te noho a-hapori, te mana me te rangatiratanga o Ngāti Tuwharetoa (Bay of Plenty). Kaore i eke te tiaki a te Karauna i a Ngāti Tuwharetoa (Bay of Plenty) i ngā whakawhiunga o enei mahi, na reira he takahitanga tenei o [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me ona matapono.
+- (f) na enei mahi i raru te noho a-hapori, te mana me te rangatiratanga o Ngāti Tuwharetoa (Bay of Plenty). Kaore i eke te tiaki a te Karauna i a Ngāti Tuwharetoa (Bay of Plenty) i ngā whakawhiunga o enei mahi, na reira he takahitanga tenei o [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ona matapono.
 
-(4) E whakaae ana te Karauna, ko te pūtanga o te kore nganā a te Karauna ki te tiaki i ngā pānga a Ngāti Tuwharetoa (Bay of Plenty) ki ngā whenua i hiahia te iwi ki te pupūri, kua tata kore nei ngā whenua o te iwi inaianei. I takahi te Karauna i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), i tana kore ngāna kia toe mai he whenua ki a Ngāti Tuwharetoa (Bay of Plenty), e tutuki ai ona hiahia mo tenei wa, mo ngā ra hoki kei te tu.
+(4) E whakaae ana te Karauna, ko te pūtanga o te kore nganā a te Karauna ki te tiaki i ngā pānga a Ngāti Tuwharetoa (Bay of Plenty) ki ngā whenua i hiahia te iwi ki te pupūri, kua tata kore nei ngā whenua o te iwi inaianei. I takahi te Karauna i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013), i tana kore ngāna kia toe mai he whenua ki a Ngāti Tuwharetoa (Bay of Plenty), e tutuki ai ona hiahia mo tenei wa, mo ngā ra hoki kei te tu.
 
 (5) E whakaae ana te Karauna na:
 
@@ -357,7 +357,7 @@ The text of the acknowledgements in Māori as set out in the deed of settlement 
 
 - (a) i whiwhi, i whai hua a Niu Tireni mai i ngā whenua o Ngāti Tuwharetoa (Bay of Plenty) i raupatutia; a
 - (b) ko etahi atu o ngā rawa penei i ngā ngāwhā, i tangohia me te kore whakaae o Ngāti Tuwharetoa (Bay of Plenty); whiwhi katoa a Niu Tireni, mo tānā ora me tānā whanaketanga, i ngā rawa a Ngāti Tuwharetoa (Bay of Plenty); a
-- (c) mai ano i te tau 1840, kua whakaatu mai te nuinga o ngā tangata o Ngāti Tuwharetoa (Bay of Plenty) i te pai o ta ratou noho me te Kāwanatanga. Kua tutuki e Ngāti Tuwharetoa (Bay of Plenty) ona kawenga i raro i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), ko tetahi wāhi o enei kawenga me ki, ko te haere ki ngā pakānga o Aotearoa ki tāwāhi. E mihi ana te Karauna ki te wāhi a Ngāti Tuwharetoa (Bay of Plenty) i roto i te tiaki me te arai i te whenua nei o Niu Tireni.
+- (c) mai ano i te tau 1840, kua whakaatu mai te nuinga o ngā tangata o Ngāti Tuwharetoa (Bay of Plenty) i te pai o ta ratou noho me te Kāwanatanga. Kua tutuki e Ngāti Tuwharetoa (Bay of Plenty) ona kawenga i raro i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013), ko tetahi wāhi o enei kawenga me ki, ko te haere ki ngā pakānga o Aotearoa ki tāwāhi. E mihi ana te Karauna ki te wāhi a Ngāti Tuwharetoa (Bay of Plenty) i roto i te tiaki me te arai i te whenua nei o Niu Tireni.
 
 <a id="DLM349748"></a>
 
@@ -371,7 +371,7 @@ The text of the acknowledgements in English as set out in the deed of settlement
 
 - (a) its confiscation of Ngāti Tuwharetoa (Bay of Plenty) lands in the Eastern Bay of Plenty by means of the New Zealand Settlements Act 1863 extinguished Māori customary title to land and deprived Ngāti Tuwharetoa (Bay of Plenty) of tribal lands and resources; and
 - (b) the confiscation of Ngāti Tuwharetoa (Bay of Plenty) lands had a damaging effect on the welfare, economy, and development of Ngāti Tuwharetoa (Bay of Plenty), deprived the iwi of access to its traditional natural resources and wāhi tapu, and contributed significantly to the subsequent dislocation and fragmentation of the iwi; and
-- (c) its confiscation of Ngāti Tuwharetoa (Bay of Plenty) lands was unjust and a breach of the [Treaty of Waitangi (Te Tiriti o Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+- (c) its confiscation of Ngāti Tuwharetoa (Bay of Plenty) lands was unjust and a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)) and its principles.
 
 (3) The Crown acknowledges that:
 
@@ -380,9 +380,9 @@ The text of the acknowledgements in English as set out in the deed of settlement
 - (c) some Ngāti Tuwharetoa (Bay of Plenty) land was awarded to other iwi. As a result some Ngāti Tuwharetoa (Bay of Plenty) tangata were dislocated from the lands they traditionally occupied and cultivated; and
 - (d) Ngāti Tuwharetoa (Bay of Plenty)’s traditional tribal estate was further reduced by transfer under the native land laws, including Crown purchases; and
 - (e) the Compensation Court and the Native Land Court awarded land to individuals rather than iwi or hapū. This was not consistent with customary tenure and made those lands more susceptible to partition and alienation; and
-- (f) these actions eroded the traditional social structures, mana, and rangatiratanga of Ngāti Tuwharetoa (Bay of Plenty). The Crown failed to adequately protect Ngāti Tuwharetoa (Bay of Plenty) from the impact of these actions and this was a breach of the [Treaty of Waitangi (Te Tiriti o Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+- (f) these actions eroded the traditional social structures, mana, and rangatiratanga of Ngāti Tuwharetoa (Bay of Plenty). The Crown failed to adequately protect Ngāti Tuwharetoa (Bay of Plenty) from the impact of these actions and this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)) and its principles.
 
-(4) The Crown acknowledges that the cumulative effect of the Crown’s actions, particularly its failure to actively protect Ngāti Tuwharetoa (Bay of Plenty) interests in the land they wished to retain has left the iwi virtually landless. The Crown breached the [Treaty of Waitangi (Te Tiriti o Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) by failing to ensure that Ngāti Tuwharetoa (Bay of Plenty) were left with sufficient land for their present and future needs.
+(4) The Crown acknowledges that the cumulative effect of the Crown’s actions, particularly its failure to actively protect Ngāti Tuwharetoa (Bay of Plenty) interests in the land they wished to retain has left the iwi virtually landless. The Crown breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)) by failing to ensure that Ngāti Tuwharetoa (Bay of Plenty) were left with sufficient land for their present and future needs.
 
 (5) The Crown acknowledges that the following matters have caused a sense of grievance within Ngāti Tuwharetoa (Bay of Plenty) that is still held today:
 
@@ -394,7 +394,7 @@ The text of the acknowledgements in English as set out in the deed of settlement
 
 - (a) the lands confiscated from Ngāti Tuwharetoa (Bay of Plenty) have made a valuable contribution to the wealth and development of the nation; and
 - (b) the other resources, such as the geothermal resource, taken without the consent of Ngāti Tuwharetoa (Bay of Plenty), have made a valuable contribution to the wealth and development of the nation; and
-- (c) most Ngāti Tuwharetoa (Bay of Plenty) people have demonstrated a record of co-operation with the Government from 1840. Ngāti Tuwharetoa (Bay of Plenty) has honoured its obligations and responsibilities under the [Treaty of Waitangi (Te Tiriti o Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), especially, but not exclusively, in its contribution to New Zealand’s war effort overseas. The Crown pays tribute to the contribution made by Ngāti Tuwharetoa (Bay of Plenty) to the defence of the nation.
+- (c) most Ngāti Tuwharetoa (Bay of Plenty) people have demonstrated a record of co-operation with the Government from 1840. Ngāti Tuwharetoa (Bay of Plenty) has honoured its obligations and responsibilities under the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)), especially, but not exclusively, in its contribution to New Zealand’s war effort overseas. The Crown pays tribute to the contribution made by Ngāti Tuwharetoa (Bay of Plenty) to the defence of the nation.
 
 <a id="DLM349749"></a>
 
@@ -404,7 +404,7 @@ The text of the apology in Māori as set out in the deed of settlement is as fol
 
 (1) E aro ana te Karauna ki ngā okeoke a ngā tīpuna o Ngāti Tuwharetoa (Bay of Plenty) i a ratou ka whai i a ratou kereme mo te tika ki te Karauna mai i te wā o te raupatu. I tua atu ka tuku whakapaha te Karauna ki a Ngāti Tuwharetoa (Bay of Plenty), ki o ratou tīpuna me o ratou uri whakaheke.
 
-(2) E tino awhitu ana, e tino whakapaha ana te Karauna mo ana takahitanga i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me ona matapono, e whakamaramatia ana i runga ake nei.
+(2) E tino awhitu ana, e tino whakapaha ana te Karauna mo ana takahitanga i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ona matapono, e whakamaramatia ana i runga ake nei.
 
 (3) Ko te mea nui, e tino awhitu ana, e tino whakapaha ana te Karauna mo tana raupatu i ngā whenua o Ngāti Tuwharetoa (Bay of Plenty), me ngā whakawhiunga mai i ana mahi i pa ki ngā whakatipūranga, tapae atu ko ngā putanga kino ki te hapori, te ohanga, te taiao me te whakapakaritanga o Ngāti Tuwharetoa (Bay of Plenty).
 
@@ -420,7 +420,7 @@ The text of the apology in English as set out in the deed of settlement is as fo
 
 (1) The Crown recognises the struggles of the ancestors of Ngāti Tuwharetoa (Bay of Plenty) in pursuit of their claims for justice against the Crown since the raupatu and hereby makes this apology to Ngāti Tuwharetoa (Bay of Plenty), to their ancestors, and to their descendants.
 
-(2) The Crown profoundly regrets and unreservedly apologises for the breaches of the [Treaty of Waitangi (Te Tiriti o Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+(2) The Crown profoundly regrets and unreservedly apologises for the breaches of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)) and its principles.
 
 (3) In particular, the Crown profoundly regrets and unreservedly apologises for its confiscation of Ngāti Tuwharetoa (Bay of Plenty) lands and for the cumulative effect of its actions over the generations, which have had a damaging effect on the welfare, economy, environment, and development of Ngāti Tuwharetoa (Bay of Plenty).
 
@@ -448,7 +448,7 @@ In this Act, unless the context otherwise requires,—
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Labour Day, and Waitangi Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (b) a day in the period commencing with 25 December in a year and ending with the close of 15 January in the following year; and
 - (ba) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (c) the days observed as the anniversaries of Wellington and Auckland
@@ -587,6 +587,7 @@ In this Act, unless the context otherwise requires,—
 - Section 12 **antiquities protocol**: repealed, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 12 **antiquities protocol area**: repealed, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 12 **archaeological site**: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 12 **business day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 12 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 12 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 12 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
@@ -649,7 +650,7 @@ In this Act, **Ngāti Tuwharetoa (Bay of Plenty) historical claims**—
 
 - (a) means every claim (whether or not the claim has arisen or been considered, researched, registered, notified, or made on or before the settlement date) that Ngāti Tuwharetoa (Bay of Plenty) (or a representative entity) had at, or at any time before, the settlement date, or may have at any time after the settlement date, that—
   - (i) is, or is founded on, a right arising—
-    - (A) from the [Treaty of Waitangi (Te Tiriti o Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) or the principles of the Treaty of Waitangi (Te Tiriti o Waitangi); or
+    - (A) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)) or the principles of the Treaty of Waitangi (Te Tiriti o Waitangi); or
     - (B) under legislation or at common law (including in relation to aboriginal title or customary law); or
     - (C) from fiduciary duty; or
     - (D) otherwise; and
@@ -958,7 +959,7 @@ In this Act,—
 
 (4) Despite [section 16(10)](../1977/66-reserves-act-1977.md#DLM444492) of the Reserves Act 1977, the scenic reserve created under subsection (3) is named Te Kaukahiwi o Tirotirowhetu Scenic Reserve.
 
-(5) The governance entity is the administering body of Te Kaukahiwi o Tirotirowhetu Scenic Reserve for the purposes of the Reserves Act 1977.
+(5) The governance entity is the administering body of Te Kaukahiwi o Tirotirowhetu Scenic Reserve for the purposes of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
 
 <a id="DLM350209"></a>
 
@@ -2139,7 +2140,7 @@ The redress licensed land ceases to be Crown forest land immediately on registra
 (2) An amendment to a Crown forestry licence, or the grant of a new licence, is of no effect to the extent that it purports to—
 
 - (a) delay the date from which a person who has a right of access under [section 125](#DLM350552) may exercise that right; or
-- (b) otherwise adversely affect the right conferred by section 125.
+- (b) otherwise adversely affect the right conferred by [section 125](#DLM350552).
 
 <a id="DLM350555"></a>
 
@@ -2656,6 +2657,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
