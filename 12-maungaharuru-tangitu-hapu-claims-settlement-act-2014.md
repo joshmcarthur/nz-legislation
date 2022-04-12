@@ -9,9 +9,9 @@ assent: "2014-04-16"
 
 # Maungaharuru-Tangitū Hapū Claims Settlement Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/12-maungaharuru-tangitu-hapu-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/12-maungaharuru-tangitu-hapu-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/12-maungaharuru-tangitu-hapu-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/12/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/12-maungaharuru-tangitu-hapu-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/12-maungaharuru-tangitu-hapu-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/12-maungaharuru-tangitu-hapu-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/12/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 16 April 2014
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -149,30 +149,30 @@ This Act binds the Crown.
 - (a) Kāore i uiui atu ki te Hapū i te tīmatanga o ngā whiriwhiri; ā
 - (b) I tahuri ake te Karauna ki te hoko i taua whenua mō te utu iti rawa e whakaaehia ai e Ngāi Māori ā i āta mōhio kāore rawa i rata atu te Hapū ki te wāhanga i whakawhiwhia ai rātau mō te utunga; ā
 - (c) Kīhai ngā Māori o Tangoio i whiwhi ki te katoa o ngā hua ka toko ake i ngā take ohaoha o te urunga mai o te hunga noho whenua Tauiwi i kī ake ai te Karauna ka whiwhi rātau mena ka whakaae atu kia hokona mō te utu i tukua atu e te Karauna; ā
-- (d) Kāore te Karauna i āta whakarite kia rāhuihia he whenua mai i te hokonga o Ahuriri i haumaruhia e te mana pupuri o te Hapū ā he takahanga hoki i te Tiriti o Waitangi me ōna mātāpono.
+- (d) Kāore te Karauna i āta whakarite kia rāhuihia he whenua mai i te hokonga o Ahuriri i haumaruhia e te mana pupuri o te Hapū ā he takahanga hoki i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
 
 (3) E whāki ake ana te Karauna arā i te wā i hokona ai e ia te rohe whenua o Mōhaka i te tau 1851—
 
 - (a) He iti noa tana utu ā kāore hoki a Ngāi Tahu i whiwhi i te katoa o ngā hua putaputa noa mai te nohonga whenua a Tauiwi i pōhēhē ai rātau ka whiwhi mā te whakaaenga ki te utu iti rawa; ā
-- (b) He takahanga hoki i te Tiriti o Waitangi mā te kore e āta whakarite whenua rāhuiā mō Ngāi Tahu.
+- (b) He takahanga hoki i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) mā te kore e āta whakarite whenua rāhuiā mō Ngāi Tahu.
 
-(4) E whāki ana te Karauna i te tau 1866 tua atu i te whai tonu i te rongomau ki Ōmarunui ka tahi kē ka tukua tana tono whakamutunga kia tuku ki raro te hunga i roto i te pā. Mai i tēnei ka huri ngā hōia o te Karauna ki te whakaeke me te mōrearea noa o te oranga o ngā tāne o ngā wāhine o ngā tamariki i roto o te pā. Rua tekau ngā tāngata i mate i a rātau e wawao ana i a rātau ake mai i ngā tira pakanga a te Karauna i Ōmarunui i Petane hoki. E whāki ana te Karauna he takahĪ mana ēnei whakaeke he takahanga hoki i te Tiriti o Waitangi me ōna mātāpono.
+(4) E whāki ana te Karauna i te tau 1866 tua atu i te whai tonu i te rongomau ki Ōmarunui ka tahi kē ka tukua tana tono whakamutunga kia tuku ki raro te hunga i roto i te pā. Mai i tēnei ka huri ngā hōia o te Karauna ki te whakaeke me te mōrearea noa o te oranga o ngā tāne o ngā wāhine o ngā tamariki i roto o te pā. Rua tekau ngā tāngata i mate i a rātau e wawao ana i a rātau ake mai i ngā tira pakanga a te Karauna i Ōmarunui i Petane hoki. E whāki ana te Karauna he takahĪ mana ēnei whakaeke he takahanga hoki i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
 
-(5) E whāki ana te Karauna ko te mauherenga me te kore whakawā ki ngā tūmomo āhua matangerengere rawa atu i runga o ngā motu o Wharekauri tata ki te rua tau o ngā uri tekau mā toru o te Hapū i muri i tō rātau uiuinga i Ōmarunui he tino takahi mana he takahanga hoki i te Tiriti o Waitangi me ōna mātāpono.
+(5) E whāki ana te Karauna ko te mauherenga me te kore whakawā ki ngā tūmomo āhua matangerengere rawa atu i runga o ngā motu o Wharekauri tata ki te rua tau o ngā uri tekau mā toru o te Hapū i muri i tō rātau uiuinga i Ōmarunui he tino takahi mana he takahanga hoki i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
 
-(6) E whāki ana te Karauna kō ngā mahi whakamate o ana tira whawhai i Ngātapa i te Kohi-tātea o te tau 1869 he takahanga hoki i te Tiriti o Waitangi me ōna mātāpono i pokea ai te mana o te Karauna.
+(6) E whāki ana te Karauna kō ngā mahi whakamate o ana tira whawhai i Ngātapa i te Kohi-tātea o te tau 1869 he takahanga hoki i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono i pokea ai te mana o te Karauna.
 
 (7) E whāki ana te Karauna ā—
 
 - (a) I te tau 1867 i pānuihia he takiwā raupatu tata kia pou katoa atu te takiwā o te Hapū; ā
-- (b) Whai ake ana ngā hua tuku iho katoa o te Hapū ki ō rātau whenua ki tēnei takiwā i wetoa ā ka puritia e te Karauna te rohe whenua o Tangoio ki te Raki kō atu i te 9000 eka ā he takahanga hoki i te Tiriti o Waitangi me ōna mātāpono.
+- (b) Whai ake ana ngā hua tuku iho katoa o te Hapū ki ō rātau whenua ki tēnei takiwā i wetoa ā ka puritia e te Karauna te rohe whenua o Tangoio ki te Raki kō atu i te 9000 eka ā he takahanga hoki i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
 
 (8) Ka whāki atu anō te Karauna arā ko te nuinga o ngā whenua i roto i te rohe raupatu i whakaae ai ia ki te whakahoki ki a Ngāi Māori te mana pupuri i te tau 1870 ka puritia tonu e te Karauna te mana kō atu i te whā tekau tau tae noa atu ki te tukunga o ngā tohanga a te Karauna i ngā mana pupuri ki a Ngāi Māori i noho pū ki aua whenua.
 
 (9) Ka whāki te Karauna kāore rawa ia i whakarite i tētahi tirotiro motuhake i ngā hua tuku iho o te Hapū ki ngā rohe whenua i whakaae ia kia whakahokia atu ki a Ngāi Māori te mana pupuri i te tau 1870 ā—
 
 - (a) I te tau 1870 i tukua e ia kō atu i te 30 000 eka ki Kaiwaka hei tākoha atu ki tētahi kūpapa a te Karauna; ā
-- (b) I parea e te Karauna ngā uri o te Hapū mai i ngā mana pupuri mō Kaiwaka ā he takahanga hoki i te Tiriti o Waitangi me ōna mātāpono.
+- (b) I parea e te Karauna ngā uri o te Hapū mai i ngā mana pupuri mō Kaiwaka ā he takahanga hoki i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
 
 (10) E whāki ake ana te Karauna nā tana kore e rongo i ngā tono maha a te Hapū kia tirotirohia ō rātau tika ki Kaiwaka i kino atu ai te whakatoihara a te takahanga nei. I amohia e te Hapū ngā tūmomo utu teitei mō ngā raru ture i tā rātau whai i ō rātau tika ki Kaiwaka.
 
@@ -180,9 +180,9 @@ This Act binds the Crown.
 
 - (a) Kāore ia i uiui atu ki te Hapū i mua i te tukunga o ngā ture whenua taketake i te rautau tekau mā iwa i puta ai te tikanga kia tū ko ia tangata noa hei mana pupuri whenua i riro ai taua mana pupuri ki te iwi katoa i mua atu; ā
 - (b) I te tau 1866 i tukua e te Kōti Whenua Taketake te mana pupuri mō te whenua rāhui o Moeangiangi me ngā rohe whenua o Petane o Te Pāhou hoki ki ngā tāngata tokoiti iho i te tekau a tae rawa atu ki te tau 1873 kua hokona kē e ia mana pupuri te katoa o ngā rohe whenua a te Hapū; ā
-- (c) Mā te tuku i aua tāngata ki te hoko noa i ngā whenua rāhui ki Moeangiangi me ngā rohe whenua o Petane me Te Pāhou nā te Hapū kē kāore te ture whenua taketake i whai i ngā ōati a te Karauna kia haumaruhia ngā hua a te Hapū ki aua rohe whenua ā he takahanga hoki i te Tiriti o Waitangi me ōna mātāpono.
+- (c) Mā te tuku i aua tāngata ki te hoko noa i ngā whenua rāhui ki Moeangiangi me ngā rohe whenua o Petane me Te Pāhou nā te Hapū kē kāore te ture whenua taketake i whai i ngā ōati a te Karauna kia haumaruhia ngā hua a te Hapū ki aua rohe whenua ā he takahanga hoki i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
 
-(12) E whāki ana te Karauna ko te tukunga here o te Tonga o Tangoio ki te Poari Whenua Māori o te Takiwā o Ikaroa i te tau 1907 he takahanga hoki i te Tiriti o Waitangi me ōna mātāpono.
+(12) E whāki ana te Karauna ko te tukunga here o te Tonga o Tangoio ki te Poari Whenua Māori o te Takiwā o Ikaroa i te tau 1907 he takahanga hoki i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
 
 (13) E whāki ana te Karauna mai i te tau 1911 ki te tau 1930 i hokona tata ki te katoa o ngā whenua i whakahokia atu ki ia uri o te Hapū i te tau 1870. E whāki ake ana hoki te Karauna nāna pū—
 
@@ -190,11 +190,11 @@ This Act binds the Crown.
 - (b) Kāhore i hāngai pū ngā mahi a te Karauna i tōna mana apunga nā tana ārai i ētahi mana pupuri whenua o te Hapū ki te whakaoti ake i ā rātau whiriwhiri me ngā hunga motuhake ki te kawe i ngā rīhi mō ō rātau whenua kia wātea ai te Karauna ki te hoko; ā
 - (c) I kō kē atu ana mahi tinihanga i tōnā mana apunga mā te tuku kia tārewa noa mō te wā roa nei ki runga ki ētahi o aua hunga kīhai nei i hiahia ki te hoko atu ki te Karauna i te mutunga i pērā nā tō rātau whai kia puta he hua mai i ō rātau whenua; ā
 - (d) I huri te Karauna ki āna mahi nanakia mō ētahi o ngā mana pupuri i hiahia ai ki te hoko ā kia whiwhi ai ia i te maha o ngā whenua ā maenga ake kō rātau kāore nei i hoko atu ka raru i te itiiti noa o ngā whenua hei pūtake mō rātau i waenga o te takiwā; ā
-- (e) Ko ngā mahi a te Karauna he mahi tinihanga he mahi takatakahi ā kāore hoki i tae ki te taumata o te pono o te whakaaro pai e kī mai rā i roto i Te Tiriti o Waitangi me ōna mātāpono.
+- (e) Ko ngā mahi a te Karauna he mahi tinihanga he mahi takatakahi ā kāore hoki i tae ki te taumata o te pono o te whakaaro pai e kī mai rā i roto i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
 
 (14) Ka whāki ake te Karauna nā tana kore e haumaru i te Hapū mai i te noho kore whenua mō ō rātau hiahia o aua wā me ngā wā ō muri mai ā tae rawa atu ki ngā tau o ngā 1930s—
 
-- (a) I tino murua te oranga ohaoha, te oranga hāpori tae atu ki te tikanga-ā-iwi me tō rātau tairanga ake ā he takahanga i te Tiriti o Waitangi me ōna mātāpono; ā
+- (a) I tino murua te oranga ohaoha, te oranga hāpori tae atu ki te tikanga-ā-iwi me tō rātau tairanga ake ā he takahanga i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono; ā
 - (b) He tino pānga hoki ki te hekenga o te tatau tāngata o ngā uri o te Hapū i mua atu i te tau 1930 ā he roa rawa te noho o ngā uri o te Hapū e tāmia ana e te rawa kore, te māuiui noa, te hauarea noa o ngā kāinga me ngā taumata mātauranga pāpaku noa iho.
 
 (15) E whāki ana te Karauna nā te turaki haere i ngā ngahere me ngā kaupapa ahuwhenua i ngā tau mutunga o te rautau tekau mā iwa me te tīmatanga o te rautau rua tekau i tāpiri atu ki ngā tino takahuringa o te taiao i te takiwā o te Hapū pērā i te pikinga ake o te horoa whenua me te waipuke hoki. Ka whāki ake anō te Karauna—
@@ -213,30 +213,30 @@ This Act binds the Crown.
 - (a) it failed to consult the Hapū in the first stage of the negotiations; and
 - (b) the Crown sought to purchase this land for the lowest price Māori would accept, and was aware that the Hapū were discontented with their share of the purchase price; and
 - (c) Tangoio Māori did not receive the full, ongoing economic benefits from European settlement the Crown led them to expect if they agreed to sell for the price offered by the Crown; and
-- (d) the Crown did not ensure that adequate reserves of land from the Ahuriri purchase were protected in Hapū ownership, and this was a breach of the Treaty of Waitangi and its principles.
+- (d) the Crown did not ensure that adequate reserves of land from the Ahuriri purchase were protected in Hapū ownership, and this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (3) The Crown acknowledges that when it acquired the Mohaka block in 1851—
 
 - (a) it paid a low price, and Ngāi Tahu did not receive the full, ongoing benefits from European settlement they were led to expect in accepting a low price; and
-- (b) it breached the Treaty of Waitangi by failing to ensure that adequate reserves were set aside for Ngāi Tahu.
+- (b) it breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) by failing to ensure that adequate reserves were set aside for Ngāi Tahu.
 
-(4) The Crown acknowledges that in 1866, rather than continue negotiations to preserve the peace at Omarunui, it issued an unreasonable ultimatum demanding the surrender of all those inside the pā. This led to a Crown military attack, which endangered the lives of all men, women, and children inside the pā. The Crown’s forces killed more than 20 people defending themselves at Omarunui and Petane. The Crown acknowledges that these attacks were an injustice and breached the Treaty of Waitangi and its principles.
+(4) The Crown acknowledges that in 1866, rather than continue negotiations to preserve the peace at Omarunui, it issued an unreasonable ultimatum demanding the surrender of all those inside the pā. This led to a Crown military attack, which endangered the lives of all men, women, and children inside the pā. The Crown’s forces killed more than 20 people defending themselves at Omarunui and Petane. The Crown acknowledges that these attacks were an injustice and breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(5) The Crown acknowledges that the detention without trial in harsh conditions on the Chatham Islands for nearly 2 years of at least 13 members of the Hapū after they were interrogated at Omarunui was an injustice and a breach of the Treaty of Waitangi and its principles.
+(5) The Crown acknowledges that the detention without trial in harsh conditions on the Chatham Islands for nearly 2 years of at least 13 members of the Hapū after they were interrogated at Omarunui was an injustice and a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(6) The Crown acknowledges that the summary executions by Crown forces at Ngatapa in January 1869 breached the Treaty of Waitangi and its principles and tarnished the honour of the Crown.
+(6) The Crown acknowledges that the summary executions by Crown forces at Ngatapa in January 1869 breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles and tarnished the honour of the Crown.
 
 (7) The Crown acknowledges that—
 
 - (a) in 1867 it proclaimed a confiscation district which included most of the takiwā of the Hapū; and
-- (b) subsequently, all the customary interests of the Hapū in their land in this district were extinguished and the Crown retained the Tangoio North block of more than 9 000 acres and these actions breached the Treaty of Waitangi and its principles.
+- (b) subsequently, all the customary interests of the Hapū in their land in this district were extinguished and the Crown retained the Tangoio North block of more than 9 000 acres and these actions breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (8) The Crown further acknowledges that most of the land in the confiscation district, which it agreed to return to Māori ownership in 1870, remained in Crown title for more than 40 years until Crown grants were issued to the Māori owners who had been occupying it.
 
 (9) The Crown acknowledges that it never provided for any independent investigation of the customary interests of the Hapū in the blocks it agreed to return to Māori ownership in 1870 and that—
 
 - (a) in 1870 it used more than 30 000 acres at Kaiwaka to reward a Crown ally; and
-- (b) the Crown excluded Hapū members from the ownership of Kaiwaka and this was a breach of the Treaty of Waitangi and its principles.
+- (b) the Crown excluded Hapū members from the ownership of Kaiwaka and this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (10) The Crown further acknowledges that it made the prejudice arising from this breach worse by declining repeated requests from the Hapū to allow an investigation into their rights in Kaiwaka. The Hapū bore crippling legal expenses as a result of trying to establish their legal rights to Kaiwaka.
 
@@ -244,9 +244,9 @@ This Act binds the Crown.
 
 - (a) it did not consult the Hapū before introducing native land laws in the 19th century, which provided for the individualisation of Māori land holdings that had previously been held in tribal tenure; and
 - (b) in 1866 the Native Land Court awarded ownership of the Moeangiangi Reserve and the Petane and Te Pahou blocks to fewer than 10 individuals, and by 1873, individual owners had sold all the Hapū land in these blocks; and
-- (c) by allowing these individuals to sell Hapū land in the Moeangiangi Reserve and the Petane and Te Pahou blocks, the native land legislation did not reflect the Crown’s obligation to actively protect the interests of the Hapū in these blocks, and this was a breach of the Treaty of Waitangi and its principles.
+- (c) by allowing these individuals to sell Hapū land in the Moeangiangi Reserve and the Petane and Te Pahou blocks, the native land legislation did not reflect the Crown’s obligation to actively protect the interests of the Hapū in these blocks, and this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(12) The Crown acknowledges that the compulsory vesting of Tangoio South in the Ikaroa District Māori Land Board in 1907 breached the Treaty of Waitangi and its principles.
+(12) The Crown acknowledges that the compulsory vesting of Tangoio South in the Ikaroa District Māori Land Board in 1907 breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (13) The Crown acknowledges that between 1911 and 1930 it purchased nearly all of the land returned to Hapū individuals in 1870. The Crown further acknowledges that—
 
@@ -254,11 +254,11 @@ This Act binds the Crown.
 - (b) the Crown misused its monopoly powers by preventing some land owners of the Hapū from completing negotiations with private parties to lease their land so the Crown could purchase it; and
 - (c) it further misused its monopoly powers by imposing them for long periods on some owners who had shown no inclination to sell to the Crown and were left with little choice but to sell to the Crown if they wished to derive economic benefits from their land; and
 - (d) the Crown exploited the willingness of some owners to sell, to acquire so much land that those who did not wish to sell were left with too little land to maintain a viable presence in the region; and
-- (e) the Crown's actions were unfair, oppressive, and did not live up to the standards of good faith and fair dealing, which are expressed in the Treaty of Waitangi and its principles.
+- (e) the Crown's actions were unfair, oppressive, and did not live up to the standards of good faith and fair dealing, which are expressed in the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (14) The Crown acknowledges that its failure to protect the Hapū from being left with insufficient land for their present and future needs by the 1930s—
 
-- (a) had a devastating impact on their economic, social, and cultural well-being and on their development and was a breach of the Treaty of Waitangi and its principles; and
+- (a) had a devastating impact on their economic, social, and cultural well-being and on their development and was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles; and
 - (b) contributed to significant population losses suffered by the Hapū before 1930, and that for too long Hapū members have endured poverty, poor health, poor housing, and low educational standards.
 
 (15) The Crown acknowledges that extensive deforestation and pastoral farming in the late 19th and early 20th centuries has contributed to significant environmental change in the Hapū takiwā with increased erosion and flooding. The Crown further acknowledges—
@@ -276,7 +276,7 @@ This Act binds the Crown.
 
 (1) E tuku ana te Karauna i tēnei whakapāha ki te Hapū, ki ō rātau tīpuna ki o rātau uri hoki.
 
-(2) E tino pouri ana te Karauna mō tana kore e hāpai i ana ōati mai i te Tiriti o Waitangi ā i ana takahanga hoki i te Tiriti o Waitangi me ōna mātāpono i roto i ana kōkiri me te Hapū. E aronui ana te Karauna i te puku mahi i ngā piki i ngā heke o ngā tīpuna o te Hapū i ā rātau whai i ngā tono atu ki te Karauna tērā kia noho tōtika aua take i raro i te ture.
+(2) E tino pouri ana te Karauna mō tana kore e hāpai i ana ōati mai i te Tiriti o Waitangi ā i ana takahanga hoki i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono i roto i ana kōkiri me te Hapū. E aronui ana te Karauna i te puku mahi i ngā piki i ngā heke o ngā tīpuna o te Hapū i ā rātau whai i ngā tono atu ki te Karauna tērā kia noho tōtika aua take i raro i te ture.
 
 (3) Ka nui te tino pāpouri o te Karauna mō ana whakaeke poka noa ki runga o Ōmarunui me Petane hoki i te tau 1866, ngā hunga i parekurahia tae atu hoki ki ērā o koutou i riro kia mauherehia. E tino whakapāha ana te Karauna mō ana mahi parahako ki te Hapū mai i ana pānuitanga i tētahi takiwā raupatu, te murunga o te Raki o Tangoio me te ārai i te Hapū mai i te mana pupuri ō Kaiwaka.
 
@@ -284,13 +284,13 @@ This Act binds the Crown.
 
 (5) E whāki ake ana te Karauna he maha ngā reanga hono o ngā whānau kua mate oti atu. E tino pāpouri ana ia mō te noho rawa kore me te māuiui noa i pā ki ō uri. Ka nui tana pouri mō ana mahi mō ana warewarenga hoki i raru ai tō pūkaha kia whakatairanga ake i tō noho ā-hāpori ā-ohaoha me tō oranga tinana oranga ahurea oranga wairua hoki.
 
-(6) Mā roto mai i tēnei whakataunga e rapu ana te Karauna i te huarahi hei tāpae ake i ana mahi hē ki te Hapū ki te whakaū i te mana ki tōna taumata me te tīmata ake i te hātepe whakaora. E manako ana te Karauna mā te whakapāha nei e toko ake ai he hononga hōu i waenga i te Karauna me te Hapū mai i te piripono ki te Tiriti o Waitangi me ōna mātāpono.
+(6) Mā roto mai i tēnei whakataunga e rapu ana te Karauna i te huarahi hei tāpae ake i ana mahi hē ki te Hapū ki te whakaū i te mana ki tōna taumata me te tīmata ake i te hātepe whakaora. E manako ana te Karauna mā te whakapāha nei e toko ake ai he hononga hōu i waenga i te Karauna me te Hapū mai i te piripono ki [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
 
 **Apology**
 
 (1) The Crown makes this apology to the Hapū, their ancestors, and their descendants.
 
-(2) The Crown is deeply sorry that it has not always lived up to its Treaty of Waitangi obligations and that it has breached the Treaty of Waitangi, and its principles, in its dealings with the Hapū. The Crown recognises the tireless efforts and struggles of the ancestors of the Hapū in the pursuit of their longstanding claims for justice and redress from the Crown.
+(2) The Crown is deeply sorry that it has not always lived up to its Treaty of Waitangi obligations and that it has breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009), and its principles, in its dealings with the Hapū. The Crown recognises the tireless efforts and struggles of the ancestors of the Hapū in the pursuit of their longstanding claims for justice and redress from the Crown.
 
 (3) The Crown is deeply remorseful for its unjust attacks on Omarunui and Petane in 1866, the deaths that were caused, and the subsequent imprisonment of some of your people. The Crown sincerely apologises for the immense prejudice it inflicted on the Hapū by the proclamation of a confiscation district, the loss of Tangoio North, and the exclusion of the Hapū from the ownership of Kaiwaka.
 
@@ -298,7 +298,7 @@ This Act binds the Crown.
 
 (5) The Crown acknowledges that many family lines have died out and cannot be brought back. It profoundly regrets the poverty and poor health which have long afflicted your people. It deeply regrets its acts and omissions which have affected your capacity for social and economic development and your physical, cultural, and spiritual well-being.
 
-(6) Through this settlement the Crown is seeking to atone for its past wrongs towards the Hapū, to restore its tarnished honour, and to begin the process of healing. The Crown hopes that this apology will mark the beginning of a new relationship between the Crown and the Hapū based on respect for the Treaty of Waitangi and its principles.
+(6) Through this settlement the Crown is seeking to atone for its past wrongs towards the Hapū, to restore its tarnished honour, and to begin the process of healing. The Crown hopes that this apology will mark the beginning of a new relationship between the Crown and the Hapū based on respect for the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 ### Interpretation
 
@@ -428,7 +428,7 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday; and
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 - (d) the days observed as the anniversaries of the provinces of Hawke's Bay and Wellington.
@@ -437,6 +437,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 11 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 11 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 11 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 
 </details>
 
@@ -492,7 +493,7 @@ In this Act, unless the context otherwise requires,—
 (2) The historical claims are every claim that the Maungaharuru-Tangitū Hapū or a representative entity had on or before the settlement date, or may have after the settlement date, and that—
 
 - (a) is founded on a right arising—
-  - (i) from the Treaty of Waitangi or its principles; or
+  - (i) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) or its principles; or
   - (ii) under legislation; or
   - (iii) at common law (including aboriginal title or customary law); or
   - (iv) from a fiduciary duty; or
@@ -657,7 +658,7 @@ In this subpart,—
 
 **reserve fund** means the fund administered by the Council that relates to the income derived from, and expenses incurred in relation to, the reserve and the commercial forest on the reserve from time to time
 
-**Tangoio Soil Conservation Reserve** or **reserve** means the land described in Schedule 1 that is controlled and managed by the Council under [section 16](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230711) of the Soil Conservation and Rivers Control Act 1941.
+**Tangoio Soil Conservation Reserve** or **reserve** means the land described in [Schedule 1](#DLM5323366) that is controlled and managed by the Council under [section 16](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230711) of the Soil Conservation and Rivers Control Act 1941.
 
 <a id="DLM5323065"></a>
 
@@ -747,7 +748,7 @@ Not later than the settlement date, the Minister of Conservation, the Director-G
 (2) The noting of the summary—
 
 - (a) is for the purpose of public notice only; and
-- (b) does not amend a conservation document for the purposes of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the National Parks Act 1980.
+- (b) does not amend a conservation document for the purposes of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962).
 
 <a id="DLM5323080"></a>
 
@@ -1062,7 +1063,7 @@ The only purposes of the statutory acknowledgement are to—
 
 #### 46 Issuing and amending deeds of recognition
 
-(1) This section applies in respect of the statutory areas listed in Part 2 of Schedule 2.
+(1) This section applies in respect of the statutory areas listed in [Part 2](#DLM5323370) of Schedule 2.
 
 (2) The Minister of Conservation and the Director-General must issue a deed of recognition in the form set out in part 4 of the documents schedule for the statutory areas administered by the Department of Conservation.
 
@@ -1772,7 +1773,7 @@ Each cultural redress property vested under this subpart is subject to, or has t
 
 #### 93 Interests that are not interests in land
 
-(1) This section applies if a cultural redress property is subject to an interest (other than an interest in land) listed for the property in Schedule 4 for which there is a grantor, whether or not the interest also applies to land outside the cultural redress property.
+(1) This section applies if a cultural redress property is subject to an interest (other than an interest in land) listed for the property in [Schedule 4](#DLM5323374) for which there is a grantor, whether or not the interest also applies to land outside the cultural redress property.
 
 (2) The interest applies as if the owners of the cultural redress property were the grantor of the interest in respect of the property, except to the extent that subsection (3) applies.
 
@@ -1895,7 +1896,7 @@ Each cultural redress property vested under this subpart is subject to, or has t
 
 (3) [Sections 78(1)(a)](../1977/66-reserves-act-1977.md#DLM444920), [79 to 81](../1977/66-reserves-act-1977.md#DLM444929), and [88](../1977/66-reserves-act-1977.md#DLM444949) of the Reserves Act 1977 do not apply in relation to a reserve property.
 
-(4) If the reservation of a reserve property under this subpart is revoked under [section 24](../1977/66-reserves-act-1977.md#DLM444632) of the Reserves Act 1977 for all or part of the property, [section 25(2](../1977/66-reserves-act-1977.md#DLM444648)) of that Act applies to the revocation, but not the rest of [section 25](../1977/66-reserves-act-1977.md#DLM444648) of that Act.
+(4) If the reservation of a reserve property under this subpart is revoked under [section 24](../1977/66-reserves-act-1977.md#DLM444632) of the Reserves Act 1977 for all or part of the property, [section 25(2)](../1977/66-reserves-act-1977.md#DLM444648) of that Act applies to the revocation, but not the rest of section 25 of that Act.
 
 (5) To avoid doubt, subsection (4) does not apply to—
 
@@ -1906,7 +1907,7 @@ Each cultural redress property vested under this subpart is subject to, or has t
 
 (6) A reserve property is not a Crown protected area under the [New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065400), despite anything in that Act.
 
-(7) The name of a reserve property must not be changed or a name assigned to it under [section 16(10)](../1977/66-reserves-act-1977.md#DLM444492) of the Reserves Act 1977 without the written consent of the owners of the property, and [section 16(10A)](../1977/66-reserves-act-1977.md#DLM444492) of that Act does not apply to the proposed change.
+(7) The name of a reserve property must not be changed or a name assigned to it under [section 16(10)](../1977/66-reserves-act-1977.md#DLM444492) of the Reserves Act 1977 without the written consent of the owners of the property, and section 16(10A) of that Act does not apply to the proposed change.
 
 <a id="DLM5323240"></a>
 
@@ -2008,7 +2009,7 @@ The owners of reserve land must not mortgage, or give a security interest in, th
 - (c) to the extent that the statutory acknowledgement or the Tātai Tūāpapa applies to a gifting-back property immediately before the vesting date, it continues to apply to that property; and
 - (d) the Crown retains all liability for a gifting-back property.
 
-(4) The vestings are not affected by [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, section 11 or Part 10 of the Resource Management Act 1991, or any other enactment.
+(4) The vestings are not affected by [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, [section 11](../1991/69-resource-management-act-1991.md#DLM231942) or [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991, or any other enactment.
 
 (5) In this section,—
 
@@ -2126,7 +2127,7 @@ In [subparts 1 to 3](#DLM5323286),—
 
 #### 112 Computer freehold register for licensed land subject to single Crown forestry licence
 
-(1) This section applies to licensed land that is subject to a single Crown forestry licence and is to be transferred to the trustees under section 109.
+(1) This section applies to licensed land that is subject to a single Crown forestry licence and is to be transferred to the trustees under [section 109](#DLM5323287).
 
 (2) The Registrar-General must, in accordance with a written application by an authorised person,—
 
@@ -2162,9 +2163,9 @@ In [subparts 1 to 3](#DLM5323286),—
 
 (4) The permission of a council under [section 348](../1974/66-local-government-act-1974.md#DLM420676) of the Local Government Act 1974 is not required for laying out, forming, granting, or reserving a private road, private way, or right of way required to fulfil the terms of the deed of settlement in relation to the transfer.
 
-(5) Section 11 and Part 10 of the Resource Management Act 1991 do not apply to the transfer or to any matter incidental to, or required for the purpose of, the transfer.
+(5) [Section 11](../1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 do not apply to the transfer or to any matter incidental to, or required for the purpose of, the transfer.
 
-(6) In exercising the powers conferred by section 109, the Crown is not required to comply with any other enactment that would otherwise regulate or apply to the transfer.
+(6) In exercising the powers conferred by [section 109](#DLM5323287), the Crown is not required to comply with any other enactment that would otherwise regulate or apply to the transfer.
 
 (7) Subsection (6) is subject to subsections (2) and (3).
 
@@ -2178,7 +2179,7 @@ In [subparts 1 to 3](#DLM5323286),—
 
 (1) The licensed land ceases to be Crown forest land upon the registration of the transfer of the fee simple estate in the land to the trustees.
 
-(2) However, the Crown, courts, and tribunals must not do or omit to do anything if that act or omission would, between the settlement date and the date of registration, be permitted by the Crown Forest Assets Act 1989 but be inconsistent with this subpart, part 6 of the deed of settlement, or part 4 of the property redress schedule.
+(2) However, the Crown, courts, and tribunals must not do or omit to do anything if that act or omission would, between the settlement date and the date of registration, be permitted by the [Crown Forest Assets Act 1989](../1989/99-crown-forest-assets-act-1989.md#DLM191768) but be inconsistent with this subpart, part 6 of the deed of settlement, or part 4 of the property redress schedule.
 
 <a id="DLM5323296"></a>
 
@@ -2191,7 +2192,7 @@ In [subparts 1 to 3](#DLM5323286),—
 - (a) the trustees are entitled to the rental proceeds payable for the licensed land to the trustees of the Crown forestry rental trust under a Crown forestry licence since the commencement of the licence; and
 - (b) all the provisions of the Crown forestry rental trust deed apply on the basis that the trustees are the confirmed beneficiaries in relation to the licensed land.
 
-(3) The Crown must give notice under section 17(4)(b) of the Crown Forest Assets Act 1989 in respect of a Crown forestry licence, even though the Waitangi Tribunal has not made a recommendation under [section 8HB(1)(a)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435597) of the Treaty of Waitangi Act 1975 for the return of the licensed land.
+(3) The Crown must give notice under [section 17(4)(b)](../1989/99-crown-forest-assets-act-1989.md#DLM192331) of the Crown Forest Assets Act 1989 in respect of a Crown forestry licence, even though the Waitangi Tribunal has not made a recommendation under [section 8HB(1)(a)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435597) of the Treaty of Waitangi Act 1975 for the return of the licensed land.
 
 (4) Notice given by the Crown under subsection (3) has effect as if—
 
@@ -2209,7 +2210,7 @@ In [subparts 1 to 3](#DLM5323286),—
 
 #### 117 Effect of transfer of licensed land
 
-(1) Section 116 applies whether or not—
+(1) [Section 116](#DLM5323296) applies whether or not—
 
 - (a) the transfer of the fee simple estate in the licensed land has been registered; or
 - (b) the processes described in clause 17.4 of the Crown forestry licence have been completed.
@@ -2345,7 +2346,7 @@ In this subpart and [Schedule 6](#DLM5323381),—
 (3) Land ceases to be RFR land if—
 
 - (a) the fee simple estate in the land transfers from the RFR landowner to—
-  - (i) the trustees or their nominee (for example, under a contract formed under section 128); or
+  - (i) the trustees or their nominee (for example, under a contract formed under [section 128](#DLM5323333)); or
   - (ii) any other person (including the Crown or a Crown body) under [section 123(c)](#DLM5323327); or
 - (b) the fee simple estate in the land transfers or vests from the RFR landowner to or in a person other than the Crown or a Crown body—
   - (i) under any of [sections 132 to 138](#DLM5323340) (which relate to permitted disposals of RFR land); or
@@ -2720,7 +2721,7 @@ This subpart does not limit the ability of the Crown, or a Crown body, to sell o
 - (c) specifying the names of the assignees and, if they are the trustees of a trust, the name of the trust; and
 - (d) specifying the street address, postal address, or fax number for notices to the assignees.
 
-(3) This subpart and Schedule 6 apply to the assignees (instead of to the RFR holder) as if the assignees were the trustees, with any necessary modifications.
+(3) This subpart and [Schedule 6](#DLM5323381) apply to the assignees (instead of to the RFR holder) as if the assignees were the trustees, with any necessary modifications.
 
 (4) In this section,—
 
@@ -2848,7 +2849,7 @@ Total area: 549.6262 hectares
 
 | **Name of property** | Description<br>*Hawke's Bay Land District—Hastings District* | **Interests** |
 | --- | --- | --- |
-| Part Opouahi Scenic Reserve | 28.3900 hectares, more or less, being Section 5 SO 465245. Part computer freehold register 419234. | Subject to section 3 of the Geothermal Energy Act 1953.<br>Subject to section 8 of the Atomic Energy Act 1945.<br>Together with rights of way and a right to convey water and electricity created by Certificate 572627.2.<br>Subject to a right of way (in gross) in favour of Landcorp Farming Limited (shown as C and D on DP 405468) created by Easement Instrument 7922111.3.<br>Subject to a right to convey water (shown as C on DP 405468) created by Easement Instrument 7922111.4.<br>Subject to a right of way easement specified in section 72(3).<br>Subject to an unregistered concession to ECOED with concession number WE-29952-INS.<br>Subject to an unregistered guiding concession to Kiwi Adventure Trust with concession number WE-24985-GUI. |
+| Part Opouahi Scenic Reserve | 28.3900 hectares, more or less, being Section 5 SO 465245. Part computer freehold register 419234. | Subject to section 3 of the Geothermal Energy Act 1953.<br>Subject to [section 8](../1945/41-atomic-energy-act-1945.md#DLM239272) of the Atomic Energy Act 1945.<br>Together with rights of way and a right to convey water and electricity created by Certificate 572627.2.<br>Subject to a right of way (in gross) in favour of Landcorp Farming Limited (shown as C and D on DP 405468) created by Easement Instrument 7922111.3.<br>Subject to a right to convey water (shown as C on DP 405468) created by Easement Instrument 7922111.4.<br>Subject to a right of way easement specified in [section 72(3)](#DLM5323204).<br>Subject to an unregistered concession to ECOED with concession number WE-29952-INS.<br>Subject to an unregistered guiding concession to Kiwi Adventure Trust with concession number WE-24985-GUI. |
 
 <a id="DLM5323377"></a>
 
@@ -2861,14 +2862,14 @@ Total area: 549.6262 hectares
 | Lake Opouahi property | *Bed of Lake Opouahi*<br>6.2630 hectares, more or less, being Section 1 SO 465245. Part computer freehold register HBK4/1278. | Subject to being a scenic reserve as referred to in<br>section 79(3)(a)<br>.<br>Subject to a right to convey water created by computer interest register HBH4/596.<br>Together with a right of way easement specified in<br>section 79(6)<br>. |
 |  | *Stratum above bed of Lake Opouahi*<br>6.2630 hectares, more or less, being Section 2 SO 465245. Part computer freehold register HBK4/1278. | Subject to being a scenic reserve as referred to in [section 79(4)](#DLM5323214).<br>Subject to an unregistered research and collection permit with concession number ECHB-23012-FAU.<br>Subject to a right to convey water created by computer interest register HBH4/596.<br>Together with a right of way easement specified in [section 79(6)](#DLM5323214). |
 |  |  |  |
-| Lake Orakai property | *Bed of Lake Orakai*<br>4.1260 hectares, more or less, being Section 1 SO 465244. Part *Gazette* Notice 189845. | Subject to being a recreation reserve as referred to in [section 80(3)(a)](#DLM5323215).<br>Subject to Lakes Orakai, Tutira and Waikopiro Wildlife Refuge Order 1973 (SR 1973/274).<br>Together with a right of way easement specified in [section 80(6)](#DLM5323215). |
-|  | *Stratum above bed of Lake Orakai*<br>4.1260 hectares, more or less, being Section 2 SO 465244. Part *Gazette* Notice 189845. | Subject to being a recreation reserve as referred to in [section 80(4)](#DLM5323215).<br>Subject to Lakes Orakai, Tutira and Waikopiro Wildlife Refuge Order 1973 (SR 1973/274).<br>Together with a right of way easement specified in [section 80(6)](#DLM5323215). |
+| Lake Orakai property | *Bed of Lake Orakai*<br>4.1260 hectares, more or less, being Section 1 SO 465244. Part *Gazette* Notice 189845. | Subject to being a recreation reserve as referred to in [section 80(3)(a)](#DLM5323215).<br>Subject to [Lakes Orakai, Tutira and Waikopiro Wildlife Refuge Order 1973](../../../secondary-legislation/pco-drafted/1973/274-lakes-orakai-tutira-and-waikopiro-wildlife-refuge-order-1973.md#DLM41514) (SR 1973/274).<br>Together with a right of way easement specified in [section 80(6)](#DLM5323215). |
+|  | *Stratum above bed of Lake Orakai*<br>4.1260 hectares, more or less, being Section 2 SO 465244. Part *Gazette* Notice 189845. | Subject to being a recreation reserve as referred to in [section 80(4)](#DLM5323215).<br>Subject to [Lakes Orakai, Tutira and Waikopiro Wildlife Refuge Order 1973](../../../secondary-legislation/pco-drafted/1973/274-lakes-orakai-tutira-and-waikopiro-wildlife-refuge-order-1973.md#DLM41514) (SR 1973/274).<br>Together with a right of way easement specified in [section 80(6)](#DLM5323215). |
 |  |  |  |
-| Part Lake Tūtira property | *Part bed of Lake Tūtira*<br>166.2800 hectares, more or less, being Section 1 SO 465246. Part *Gazette* Notice 189845. | Subject to being a recreation reserve as referred to in [section 81(3)(a)](#DLM5323216).<br>Subject to Lakes Orakai, Tutira and Waikopiro Wildlife Refuge Order 1973 (SR 1973/274).<br>Together with a right of way easement specified in [section 81(6)](#DLM5323216). |
-|  | *Stratum above part bed of Lake Tūtira*<br>166.2800 hectares, more or less, being Section 2 SO 465246. Part *Gazette* Notice 189845. | Subject to being a recreation reserve as referred to in [section 81(4)](#DLM5323216).<br>Subject to an unregistered research and collection permit with concession number ECHB-23012-FAU.<br>Subject to an unregistered guiding concession to M A Skeet T/A One Cast Adventures with concession number WE-27667-GUI.<br>Subject to Lakes Orakai, Tutira, and Waikopiro Wildlife Refuge Order 1973 (SR 1973/274).<br>Together with a right of way easement specified in [section 81(6)](#DLM5323216). |
+| Part Lake Tūtira property | *Part bed of Lake Tūtira*<br>166.2800 hectares, more or less, being Section 1 SO 465246. Part *Gazette* Notice 189845. | Subject to being a recreation reserve as referred to in [section 81(3)(a)](#DLM5323216).<br>Subject to [Lakes Orakai, Tutira and Waikopiro Wildlife Refuge Order 1973](../../../secondary-legislation/pco-drafted/1973/274-lakes-orakai-tutira-and-waikopiro-wildlife-refuge-order-1973.md#DLM41514) (SR 1973/274).<br>Together with a right of way easement specified in [section 81(6)](#DLM5323216). |
+|  | *Stratum above part bed of Lake Tūtira*<br>166.2800 hectares, more or less, being Section 2 SO 465246. Part *Gazette* Notice 189845. | Subject to being a recreation reserve as referred to in [section 81(4)](#DLM5323216).<br>Subject to an unregistered research and collection permit with concession number ECHB-23012-FAU.<br>Subject to an unregistered guiding concession to M A Skeet T/A One Cast Adventures with concession number WE-27667-GUI.<br>Subject to [Lakes Orakai, Tutira, and Waikopiro Wildlife Refuge Order 1973](../../../secondary-legislation/pco-drafted/1973/274-lakes-orakai-tutira-and-waikopiro-wildlife-refuge-order-1973.md#DLM41514) (SR 1973/274).<br>Together with a right of way easement specified in [section 81(6)](#DLM5323216). |
 |  |  |  |
-| Lake Waikopiro property | *Bed of Lake Waikopiro*<br>11.6800 hectares, more or less, being Section 1 SO 465247. Part *Gazette* Notice 189845. | Subject to being a recreation reserve as referred to in [section 82(3)(a)](#DLM5323217).<br>Subject to Lakes Orakai, Tutira, and Waikopiro Wildlife Refuge Order 1973 (SR 1973/274).<br>Together with a right of way easement specified in [section 82(6)](#DLM5323217). |
-|  | *Stratum above bed of Lake Waikopiro*<br>11.6800 hectares, more or less, being Section 2 SO 465247. Part *Gazette* Notice 189845. | Subject to being a recreation reserve as referred to in [section 82(4)](#DLM5323217).<br>Subject to an unregistered research and collection permit with concession number ECHB-23012-FAU.<br>Subject to an unregistered guiding concession to M A Skeet T/A One Cast Adventures with concession number WE-27667-GUI.<br>Subject to Lakes Orakai, Tutira, and Waikopiro Wildlife Refuge Order 1973 (SR 1973/274).<br>Together with a right of way easement specified in [section 82(6)](#DLM5323217). |
+| Lake Waikopiro property | *Bed of Lake Waikopiro*<br>11.6800 hectares, more or less, being Section 1 SO 465247. Part *Gazette* Notice 189845. | Subject to being a recreation reserve as referred to in [section 82(3)(a)](#DLM5323217).<br>Subject to [Lakes Orakai, Tutira, and Waikopiro Wildlife Refuge Order 1973](../../../secondary-legislation/pco-drafted/1973/274-lakes-orakai-tutira-and-waikopiro-wildlife-refuge-order-1973.md#DLM41514) (SR 1973/274).<br>Together with a right of way easement specified in [section 82(6)](#DLM5323217). |
+|  | *Stratum above bed of Lake Waikopiro*<br>11.6800 hectares, more or less, being Section 2 SO 465247. Part *Gazette* Notice 189845. | Subject to being a recreation reserve as referred to in [section 82(4)](#DLM5323217).<br>Subject to an unregistered research and collection permit with concession number ECHB-23012-FAU.<br>Subject to an unregistered guiding concession to M A Skeet T/A One Cast Adventures with concession number WE-27667-GUI.<br>Subject to [Lakes Orakai, Tutira, and Waikopiro Wildlife Refuge Order 1973](../../../secondary-legislation/pco-drafted/1973/274-lakes-orakai-tutira-and-waikopiro-wildlife-refuge-order-1973.md#DLM41514) (SR 1973/274).<br>Together with a right of way easement specified in [section 82(6)](#DLM5323217). |
 
 <a id="DLM5323379"></a>
 
@@ -2950,6 +2951,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
