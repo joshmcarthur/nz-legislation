@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Te Uri o Hau Claims Settlement Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/36-te-uri-o-hau-claims-settlement-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/36-te-uri-o-hau-claims-settlement-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/36-te-uri-o-hau-claims-settlement-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/36/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/36-te-uri-o-hau-claims-settlement-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/36-te-uri-o-hau-claims-settlement-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/36-te-uri-o-hau-claims-settlement-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/36/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 17 October 2002
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 <a id="DLM154885"></a>
 
@@ -205,13 +205,13 @@ This Act binds the Crown.
 
 The text in Maori of the acknowledgements is as follows:
 
-> E whakaae ana Te Karauna ki nga Tono Mai o-Mua a Te Uri o Hau ki nga takahi hoki a te Karauna ki [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me ona matapono, e whai panga ana ki nga Tono Mai o-Mua a Te Uri o Hau na enei e whai aka nei:
+> E whakaae ana Te Karauna ki nga Tono Mai o-Mua a Te Uri o Hau ki nga takahi hoki a te Karauna ki [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ona matapono, e whai panga ana ki nga Tono Mai o-Mua a Te Uri o Hau na enei e whai aka nei:
 >
 > - (a) E mohio ana te Karauna i tohea e Te Uri o Hau ki te tohuhanga me te whakapakari ake i to ratou hononga tahi me te Karauna. Ko te tino take, ko nga hokonga whenua tomua mo nga take nohonga tangata i pa atu ki te whakahiatonga o Aotearoa, a, e whakatau ana hoki i te piringa o Te Uri o Hau ki te Karauna:
 > - (b) E whakaae ana te Karauna kihei i tino tutuki nga huanga i tumanakotia e Te Uri o Hau mai i tenei hononga. Kihei nga hokonga whenua tomua me nga hiatonga whenua o nga rautau rua tekau i whakaputa i nga whiwhinga me nga hua a-ohaoha kia rite ki era i tumanakohia ai e Te Uri o Hau. I pera ano hoki nga kaupapa a te Poari Whenua a-Rohe Maori o Te Tai Tokerau me te Tari Maori mo te hiatonga:
-> - (c) E whakaae ana te Karauna ko te hatepe i whakamahia hei whakatau i te paremata mo te murunga o tetahi taohoko, i whakahau ai nga rangatira o Te Uri o Hau me etahi atu ki te tuku whenua i Te Kopuru hei whiutanga mo te murunga, he haukoti ki a Te Uri o Hau. E whakaae ana te Karauna tera pea na ana mahi i huri ai Te Uri o Hau ki te tuku i nga whenua i hiahia ke ratou ki te pupuri, a, he takahi hoki tenei i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me ona matapono:
-> - (d) E whakaae ana te Karauna he nui te rarangi whenua i tukuna mai i 1840, a, kihei ia i whakarite i nga whenua rahui kia tau mo nga tangata o Te Uri o Hau. E whakaae ana ano te Karauna kihei ia i whakapumau mena kua whakaritea kia tau te aukati mai i te rironga o nga whenua rahui torutoru i whakaritea. Ko tenei hapa a te Karauna ki te whakaritea i nga whenua rahui me te tiaki whenua hei whakamahi ma Te Uri o Hau amuri ake, he takahi i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me ona matapono:
-> - (e) E whakaae ana te Karauna ko te whakahaere me te rara o nga ture whenua Maori (me era ture e here ana i te whakahaere o te Koti Whakaritetanga) i pa he whakawhiutanga ki era o Te Uri o Hau i hiahia ke ki te pupuri i o ratou whenua, a, he takahi tenei i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me ana matapono. E whakaae ana ano te Karauna na te whakawhiwhinga o nga whenua rahui matua ki nga hunga takitahi o Te Uri o Hau ka whakaritea aua whenua rahui kia pa atu ki te whakawehe, te tukunga me te haehaetanga, i pa ai he whakawhiutanga ki runga i a Te Uri o Hau; a
+> - (c) E whakaae ana te Karauna ko te hatepe i whakamahia hei whakatau i te paremata mo te murunga o tetahi taohoko, i whakahau ai nga rangatira o Te Uri o Hau me etahi atu ki te tuku whenua i Te Kopuru hei whiutanga mo te murunga, he haukoti ki a Te Uri o Hau. E whakaae ana te Karauna tera pea na ana mahi i huri ai Te Uri o Hau ki te tuku i nga whenua i hiahia ke ratou ki te pupuri, a, he takahi hoki tenei i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ona matapono:
+> - (d) E whakaae ana te Karauna he nui te rarangi whenua i tukuna mai i 1840, a, kihei ia i whakarite i nga whenua rahui kia tau mo nga tangata o Te Uri o Hau. E whakaae ana ano te Karauna kihei ia i whakapumau mena kua whakaritea kia tau te aukati mai i te rironga o nga whenua rahui torutoru i whakaritea. Ko tenei hapa a te Karauna ki te whakaritea i nga whenua rahui me te tiaki whenua hei whakamahi ma Te Uri o Hau amuri ake, he takahi i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ona matapono:
+> - (e) E whakaae ana te Karauna ko te whakahaere me te rara o nga ture whenua Maori (me era ture e here ana i te whakahaere o te Koti Whakaritetanga) i pa he whakawhiutanga ki era o Te Uri o Hau i hiahia ke ki te pupuri i o ratou whenua, a, he takahi tenei i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ana matapono. E whakaae ana ano te Karauna na te whakawhiwhinga o nga whenua rahui matua ki nga hunga takitahi o Te Uri o Hau ka whakaritea aua whenua rahui kia pa atu ki te whakawehe, te tukunga me te haehaetanga, i pa ai he whakawhiutanga ki runga i a Te Uri o Hau; a
 > - (f) E whakaae ana te Karauna na tenei rironga o te mana whakahaere mo te whenua i whakawhiuhia ai a Te Uri o Hau, a, i whakararuhia te whakahiatotanga ohanga, papori me te ahureanga o Te Uri o Hau. I whakararu ano hoki tenei i to ratou mana ki te whakarite mana whakahaere mo a ratou taonga, nga wahi tapu me te pupuri hei whakau i to ratou hononga a-wairua ki o ratou whenua tuku iho.
 
 <a id="DLM154895"></a>
@@ -220,13 +220,13 @@ The text in Maori of the acknowledgements is as follows:
 
 The text in English of the acknowledgements is as follows:
 
-> The Crown acknowledges the historical claims and the breaches of [Te Tiriti o Waitangi/the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles by the Crown in relation to Te Uri o Hau historical claims as follows:
+> The Crown acknowledges the historical claims and the breaches of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles by the Crown in relation to Te Uri o Hau historical claims as follows:
 >
 > - (a) The Crown recognises that Te Uri o Hau endeavoured to preserve and strengthen their relationship with the Crown. In particular, the early land transactions for settlement purposes contributed to development of New Zealand and affirmed the loyalty of Te Uri o Hau to the Crown:
 > - (b) The Crown acknowledges that the benefits that Te Uri o Hau expected to flow from this relationship were not always realised. Early land transactions and twentieth century land development, including the Tai Tokerau Maori District Land Board and the Maori Affairs development schemes initiated in the 1930s, did not provide the economic opportunities and benefits that Te Uri o Hau expected:
-> - (c) The Crown acknowledges that the process used to determine the reparation for the plunder of a store, which led Te Uri o Hau chiefs and others to cede land at Te Kopuru as punishment for the plunder, was prejudicial to Te Uri o Hau. The Crown acknowledges that its actions may have caused Te Uri o Hau to alienate lands that they wished to retain and that this was a breach of [Te Tiriti o Waitangi/the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles:
-> - (d) The Crown acknowledges that a large amount of Te Uri o Hau land has been alienated since 1840 and that it failed to provide adequate reserves for the people of Te Uri o Hau. The Crown also acknowledges that it did not ensure that there was sufficient protection from alienation for the few reserves that were provided. This failure by the Crown to set aside reserves and protect lands for the future use of Te Uri o Hau was a breach of [Te Tiriti o Waitangi/the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles:
-> - (e) The Crown acknowledges that the operation and impact of the Native land laws (including the laws governing the operation of the Validation Court) had a prejudicial effect on those of Te Uri o Hau who wished to retain their land and that this was a breach of [Te Tiriti o Waitangi/the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles. The Crown also acknowledges that the awarding of reserves exclusively to individual Te Uri o Hau made those reserves subject to partition, succession and fragmentation, which had a prejudicial effect on Te Uri o Hau; and
+> - (c) The Crown acknowledges that the process used to determine the reparation for the plunder of a store, which led Te Uri o Hau chiefs and others to cede land at Te Kopuru as punishment for the plunder, was prejudicial to Te Uri o Hau. The Crown acknowledges that its actions may have caused Te Uri o Hau to alienate lands that they wished to retain and that this was a breach of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles:
+> - (d) The Crown acknowledges that a large amount of Te Uri o Hau land has been alienated since 1840 and that it failed to provide adequate reserves for the people of Te Uri o Hau. The Crown also acknowledges that it did not ensure that there was sufficient protection from alienation for the few reserves that were provided. This failure by the Crown to set aside reserves and protect lands for the future use of Te Uri o Hau was a breach of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles:
+> - (e) The Crown acknowledges that the operation and impact of the Native land laws (including the laws governing the operation of the Validation Court) had a prejudicial effect on those of Te Uri o Hau who wished to retain their land and that this was a breach of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles. The Crown also acknowledges that the awarding of reserves exclusively to individual Te Uri o Hau made those reserves subject to partition, succession and fragmentation, which had a prejudicial effect on Te Uri o Hau; and
 > - (f) The Crown acknowledges that this loss of control over land has prejudiced Te Uri o Hau and hindered the economic, social, and cultural development of Te Uri o Hau. It has also impeded their ability to exercise control over their taonga and wahi tapu and maintain and foster spiritual connections to their ancestral lands.
 
 <a id="DLM154896"></a>
@@ -235,7 +235,7 @@ The text in English of the acknowledgements is as follows:
 
 The text in Maori of the apology is as follows:
 
-> E tapae ana te Karauna i tona he ki nga tupuna o Te Uri o Hau me o ratou uri mo enei takahinga i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me ona matapono i tirohia i runga ake nei.
+> E tapae ana te Karauna i tona he ki nga tupuna o Te Uri o Hau me o ratou uri mo enei takahinga i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ona matapono i tirohia i runga ake nei.
 >
 > E tino whakamomori ake ana te Karauna ki te tapae i tona he me te kaniawhea tonu ki ana mahi ki te kore e tohu kia tau nga whenua mo Te Uri o Hau, i pa ai te awenga me te tukunga iho waroa, ko te huanga mai ki te rarutanga o te mana whakahaere a Te Uri o Hau mo te nuinga o ona whenua.
 
@@ -245,7 +245,7 @@ The text in Maori of the apology is as follows:
 
 The text in English of the apology is as follows:
 
-> The Crown apologises to the ancestors of Te Uri o Hau and to their descendants for the breaches of [Te Tiriti o Waitangi/the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles acknowledged above.
+> The Crown apologises to the ancestors of Te Uri o Hau and to their descendants for the breaches of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles acknowledged above.
 >
 > The Crown unreservedly apologises and profoundly regrets that its actions, in failing to preserve sufficient lands for Te Uri o Hau, have had pervasive and enduring consequences, resulting in Te Uri o Hau losing control over the majority of their lands.
 
@@ -267,7 +267,7 @@ In this Act, unless the context otherwise requires,—
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Labour Day, and Waitangi Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (b) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 - (ba) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (c) the days observed as the anniversaries of the provinces of Wellington and Northland
@@ -319,6 +319,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 12 **business day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 12 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
@@ -367,7 +368,7 @@ In this Act, unless the context otherwise requires,—
 (1) In this Act, **Te Uri o Hau historical claims** means—
 
 - (a) all claims (whether or not researched, registered, or notified) made at any time by a Te Uri o Hau claimant and—
-  - (i) founded on rights arising from [Te Tiriti o Waitangi (the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834)), the principles of Te Tiriti o Waitangi (the Treaty of Waitangi), legislation, common law (including customary law and aboriginal title), fiduciary duty, or otherwise; and
+  - (i) founded on rights arising from [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) (the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009)), the principles of Te Tiriti o Waitangi (the Treaty of Waitangi), legislation, common law (including customary law and aboriginal title), fiduciary duty, or otherwise; and
   - (ii) arising from or relating to acts or omissions before 21 September 1992—
     - (A) by or on behalf of the Crown; or
     - (B) by or under legislation; and
@@ -2725,7 +2726,7 @@ Te Uri o Hau governance entity is liable to pay rates, charges, and fees payable
 - (a) the Crown alienates the entitlement land; or
 - (b) the entitlement land is destroyed or permanently detrimentally affected by any natural cause; or
 - (c) it is a condition of this Nohoanga entitlement set out in *[clause 7](#DLM2476258)* that the entitlement land is reserve land which may be required by the Crown for the specific purpose for which it was originally set apart as a reserve and it becomes so required, or it is unformed legal road which becomes formed; or
-- (d) subject to *clause 4.12*, if lawful access to the entitlement land no longer exists.
+- (d) subject to *[clause 4.12](#DLM2476255)*, if lawful access to the entitlement land no longer exists.
 
 (5.2.2) Te Uri o Hau governance entity and the Crown may terminate this Nohoanga entitlement by agreement in writing.
 
@@ -2801,6 +2802,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
