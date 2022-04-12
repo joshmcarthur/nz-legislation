@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2022-03-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 March 2022
+**Version as at:** 12 April 2022
 
 **Assent:** 26 July 1989
 
@@ -365,7 +365,7 @@ Title
 
 **working day** means any day except—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, Waitangi Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) the day observed as anniversary day in Wellington; and
 - (c) a day in the period commencing on 25 December in one year and ending on 15 January in the next year.
@@ -485,6 +485,7 @@ Title
 - Section 2(1) **Vote**: substituted, on 25 January 2005, by [section 5(28)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Vote**: amended, on 7 August 2020, by [section 5(6)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 2(1) **working day**: added, on 25 January 2005, by [section 5(29)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(2): inserted, on 7 August 2020, by [section 5(7)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 2(2): repealed, on 25 January 2005, by [section 5(30)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -6811,6 +6812,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Ngāti Rangitihi Claims Settlement Act 2022 (2022 No 7): [section 119(2)](../2022/7-ngati-rangitihi-claims-settlement-act-2022.md#LMS466484)
 
