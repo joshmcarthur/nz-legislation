@@ -9,9 +9,9 @@ assent: "2001-12-19"
 
 # Telecommunications Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2022
+**Version as at:** 12 April 2022
 
 **Assent:** 19 December 2001
 
@@ -400,7 +400,7 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and Waitangi Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (b) the day observed in the appropriate area as the anniversary of the province of which the area forms part; and
 - (c) a day in the period commencing with 25 December in any year and ending with 2 January in the following year; and
 - (d) if 1 January in any year falls on a Friday, the following Monday; and
@@ -486,6 +486,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **TSP** or **telecommunications service provider**: repealed, on 22 December 2006, by [section 5(11)](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM401952) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 5 **UFB initiative**: inserted, on 13 November 2018, by [section 4(1)](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111362) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 5 **wireless works**: inserted, on 1 July 2011, by [section 26(3)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629142) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 5 **working day** paragraph (e): replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 5 **working day** paragraph (f): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
@@ -14176,7 +14177,7 @@ where—
 
 ## Schedule 3C Dispute resolution scheme
 
-ss 155ZG, 155ZH
+[ss 155ZG](#DLM7314765), [155ZH](#DLM7314767)
 
 <details><summary>Amendment history</summary>
 
@@ -14188,7 +14189,7 @@ ss 155ZG, 155ZH
 
 #### 1 Purpose of dispute resolution scheme
 
-(1) The purpose of the dispute resolution scheme is to ensure that, if 2 or more persons have a dispute within section 155ZI in relation to an installation, they have access to a dispute resolution scheme for resolving that dispute.
+(1) The purpose of the dispute resolution scheme is to ensure that, if 2 or more persons have a dispute within [section 155ZI](#DLM7314768) in relation to an installation, they have access to a dispute resolution scheme for resolving that dispute.
 
 (2) To achieve the purpose, a scheme is to be established that—
 
@@ -15224,6 +15225,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (SL 2021/247): [regulation 67](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS526040)
 
