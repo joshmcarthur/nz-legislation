@@ -9,9 +9,9 @@ assent: "2012-11-19"
 
 # Ngāti Whātua Ōrākei Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/91/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/91/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 19 November 2012
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -147,17 +147,17 @@ The text of the Crown's acknowledgements set out in the deed of settlement is se
 
 (2) E whakaae ana te Karauna, kāore i puta ngā hua me te whakamarumarutanga i ngā wā katoa, e ai ki tērā i mana nei e Ngāti Whātua Ōrākei ka riro ki a rātou, nā runga i te hononga.
 
-(3) E whakaae ana te Karauna, mai i te tau 1840, nui tonu ngā whenua ō Ngāti Whātua Ōrākei i wehea, i whakawhiti whenua hoki mā te whakatahanga a te Karauna i tōna mana hoko whenua, tae noa ki ngā tangohanga “whenua tuwhene” a te Karauna. He takahitanga o te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me ōna mātāpono te kore eke a te Karauna ki te tiaki i ngā whenua, me te hoatu he rawa matua, kia rawaka tonu, hei whakamahi, hei huanga hoki mā Ngāti Whātua Ōrākei mō ngā rā kei te tū.
+(3) E whakaae ana te Karauna, mai i te tau 1840, nui tonu ngā whenua ō Ngāti Whātua Ōrākei i wehea, i whakawhiti whenua hoki mā te whakatahanga a te Karauna i tōna mana hoko whenua, tae noa ki ngā tangohanga “whenua tuwhene” a te Karauna. He takahitanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono te kore eke a te Karauna ki te tiaki i ngā whenua, me te hoatu he rawa matua, kia rawaka tonu, hei whakamahi, hei huanga hoki mā Ngāti Whātua Ōrākei mō ngā rā kei te tū.
 
 (4) E whakaae ana te Karauna, kua kāwetoweto te āheitanga o Ngāti Whātua Ōrākei ki te whakahaere i tōna mana motuhake, nā runga i ngā mahi whakawehe i ngā hapū ō Ngāti Whātua i ōna whenua.
 
 (5) E whakaae ana te Karauna, kāore i tika te whakahāngai a te Karauna i ētahi ture i te wā o te whakatahanga whakawāteatanga, hei tiaki i ngā pānga Māori.
 
-(6) E whakaae ana te Karauna, takarepa ana ngā mahi ki te tiaki tika i ngā pā, i ngā urupā hoki, tae noa ki a Maungakiekie, tētahi wāhi tāpua o nehe ā-wairua hoki, i te wā o te whakatahanga whakawāteatanga ā, he takahitanga o te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me ōna mātāpono tēnei hapa ki te tiaki kia tika.
+(6) E whakaae ana te Karauna, takarepa ana ngā mahi ki te tiaki tika i ngā pā, i ngā urupā hoki, tae noa ki a Maungakiekie, tētahi wāhi tāpua o nehe ā-wairua hoki, i te wā o te whakatahanga whakawāteatanga ā, he takahitanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono tēnei hapa ki te tiaki kia tika.
 
-(7) E whakaae ana te Karauna, he takahitanga o te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me ōna mātāpono tōna kore nganā ki te tāpui (ki te hoatu ki tētahi poari, komiti rānei hei tautiaki) i te hautekau o ngā whenua i whakawhitia i te wā o te whakatahanga whakawāteatanga, hei whakamahi i ngā rā kei te tū, hei hua motuhake rānei mā ngā hunga taketake o taua whenua me ō rātou uri whakatupu ā Ngāti Whātua Ōrākei.
+(7) E whakaae ana te Karauna, he takahitanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono tōna kore nganā ki te tāpui (ki te hoatu ki tētahi poari, komiti rānei hei tautiaki) i te hautekau o ngā whenua i whakawhitia i te wā o te whakatahanga whakawāteatanga, hei whakamahi i ngā rā kei te tū, hei hua motuhake rānei mā ngā hunga taketake o taua whenua me ō rātou uri whakatupu ā Ngāti Whātua Ōrākei.
 
-(8) E whakaae ana te Karauna, he takahitanga o te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me ōna mātāpono tōna kaupapahere tango “Whenua Tuwhene” mai i ngā hokona whakatahanga whakawateatanga i whakakorea, nā tōna hē ki te kore whakarite i tētahi rautaki ki te aromatawai kia rawaka te pupuri a Ngāti Whātua i ētahi whenua mā rātou ake. Ka whakaae anō hoki te Karauna, i kaha ake te hē nā runga i ngā tōrōkiri i roto i te āhua whakatinana a te Karauna i te kaupapahere, he takahitanga anō o te Tiriti o Waitangi me ōna mātāpono.
+(8) E whakaae ana te Karauna, he takahitanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono tōna kaupapahere tango “Whenua Tuwhene” mai i ngā hokona whakatahanga whakawateatanga i whakakorea, nā tōna hē ki te kore whakarite i tētahi rautaki ki te aromatawai kia rawaka te pupuri a Ngāti Whātua i ētahi whenua mā rātou ake. Ka whakaae anō hoki te Karauna, i kaha ake te hē nā runga i ngā tōrōkiri i roto i te āhua whakatinana a te Karauna i te kaupapahere, he takahitanga anō o te Tiriti o Waitangi me ōna mātāpono.
 
 (9) E whakaae ana te Karauna, i puta he momo whakamau ki a Ngāti Whātua Ōrākei, ā, whakamau tonu nei i ēnei rangi, i ngā mahi whakawhenua anō, me ētahi atu momo mahi whanaketanga ki ngā whanga o Waitematā me Manuka i pā ai te kino ki runga i ngā taunga ika me ētahi atu rawa o ngā whanga nei.
 
@@ -167,17 +167,17 @@ The text of the Crown's acknowledgements set out in the deed of settlement is se
 
 (11) The Crown acknowledges that the benefits and protection that Ngāti Whātua Ōrākei expected to flow from its relationship with the Crown were not always realised.
 
-(12) The Crown acknowledges that a large amount of Ngāti Whātua Ōrākei land was alienated from 1840 by way of Crown purchase and pre-emption waiver transactions, including the acquisition of “surplus lands” by the Crown. The Crown’s failure to protect lands and provide adequate endowments for the future use or benefit of Ngāti Whātua Ōrākei was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+(12) The Crown acknowledges that a large amount of Ngāti Whātua Ōrākei land was alienated from 1840 by way of Crown purchase and pre-emption waiver transactions, including the acquisition of “surplus lands” by the Crown. The Crown’s failure to protect lands and provide adequate endowments for the future use or benefit of Ngāti Whātua Ōrākei was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (13) The Crown acknowledges that land alienation has diminished the ability of Ngāti Whātua Ōrākei to exercise mana whenua.
 
 (14) The Crown acknowledges that certain regulations to protect Māori interests in the pre-emption waiver period were not applied correctly by the Crown.
 
-(15) The Crown acknowledges that inadequate protections were applied to pā and urupā in the pre-emption waiver period, including Maungakiekie, a site of historical and spiritual significance to Ngāti Whātua Ōrākei, and that this failure of active protection was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+(15) The Crown acknowledges that inadequate protections were applied to pā and urupā in the pre-emption waiver period, including Maungakiekie, a site of historical and spiritual significance to Ngāti Whātua Ōrākei, and that this failure of active protection was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(16) The Crown acknowledges that its failure to set aside (entrusted to a board or committee) one-tenth of the lands transferred during the pre-emption waiver period for the future use or special benefit of the original owners of that land and their descendants (including Ngāti Whātua Ōrākei) was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+(16) The Crown acknowledges that its failure to set aside (entrusted to a board or committee) one-tenth of the lands transferred during the pre-emption waiver period for the future use or special benefit of the original owners of that land and their descendants (including Ngāti Whātua Ōrākei) was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(17) The Crown acknowledges that its policy of taking “surplus lands” from disallowed pre-emption waiver purchases breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles when it failed to ensure any assessment of whether Ngāti Whātua Ōrākei retained adequate lands for their needs. The Crown also acknowledges that this failure was compounded by flaws in the way the Crown implemented the policy in further breach of the Treaty of Waitangi and its principles.
+(17) The Crown acknowledges that its policy of taking “surplus lands” from disallowed pre-emption waiver purchases breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles when it failed to ensure any assessment of whether Ngāti Whātua Ōrākei retained adequate lands for their needs. The Crown also acknowledges that this failure was compounded by flaws in the way the Crown implemented the policy in further breach of the Treaty of Waitangi and its principles.
 
 (18) The Crown acknowledges that reclamations and other forms of development of the Waitematā and Manukau Harbours, which had a damaging effect upon fisheries and other harbour resources, caused a sense of grievance for Ngāti Whātua Ōrākei that is still held today.
 
@@ -195,7 +195,7 @@ The text of the Crown's apology set out in the deed of settlement is set out in 
 
 (3) E tino āwhiti ana, e kaha pouri ana hoki te Karauna mō āna mahi tango whenua, i tata whenua kore ai a Ngāti Whātua Ōrākei i te tau 1855. Ka kino kē ngā putanga o te noho whenua kore kua puta ake mō te oranga pāpori, oranga ōhanga me te oranga wairua ō Ngāti Whātua Ōrākei, ā, e rangona tonutia ana te pānga o aua pehitanga i ēnei rangi.
 
-(4) E tino whakapāha ana te Karauna mō tana kore whakahōnore i ōna here ki a Ngāti Whātua Ōrākei i raro i te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834). Mā tēnei whakataunga, e hiahia ana te Karauna ki te whakahāngai ēnei hara ōna, inā rā te taea i nāianei, me tana tīmata i te hohau te rongo. E rika ana te Karauna ki te whakapai i tōna hononga me Ngāti Whātua Ōrākei i runga i te ngākau whakawhirinaki, mahi ngātahi, me te aro tuturu mō te Tiriti o Waitangi me ōna mātāpono.
+(4) E tino whakapāha ana te Karauna mō tana kore whakahōnore i ōna here ki a Ngāti Whātua Ōrākei i raro i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013). Mā tēnei whakataunga, e hiahia ana te Karauna ki te whakahāngai ēnei hara ōna, inā rā te taea i nāianei, me tana tīmata i te hohau te rongo. E rika ana te Karauna ki te whakapai i tōna hononga me Ngāti Whātua Ōrākei i runga i te ngākau whakawhirinaki, mahi ngātahi, me te aro tuturu mō te Tiriti o Waitangi me ōna mātāpono.
 
 **Apology**
 
@@ -205,7 +205,7 @@ The text of the Crown's apology set out in the deed of settlement is set out in 
 
 (7) The Crown profoundly regrets and is deeply sorry for its actions which left Ngāti Whātua Ōrākei virtually landless by 1855. This state of landlessness has had devastating consequences for the social, economic and spiritual well-being of Ngāti Whātua Ōrākei that continue to be felt today.
 
-(8) The Crown unreservedly apologises for not having honoured its obligations to Ngāti Whātua Ōrākei under the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834). By this settlement the Crown seeks to atone for its wrongs, so far as that is now possible, and begin the process of healing. The Crown looks forward to repairing its relationship with Ngāti Whātua Ōrākei based on mutual trust, co-operation and respect for the Treaty of Waitangi and its principles.
+(8) The Crown unreservedly apologises for not having honoured its obligations to Ngāti Whātua Ōrākei under the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009). By this settlement the Crown seeks to atone for its wrongs, so far as that is now possible, and begin the process of healing. The Crown looks forward to repairing its relationship with Ngāti Whātua Ōrākei based on mutual trust, co-operation and respect for the Treaty of Waitangi and its principles.
 
 <a id="DLM4324832"></a>
 
@@ -235,7 +235,7 @@ In this Act, unless the context requires another meaning,—
 
 **business day** means a day of the week other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, and Labour Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (b) a day in the period starting on 25 December in a year and ending on 15 January in the following year; and
 - (ba) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (c) the day observed as the anniversary of the province of Auckland or the province of Wellington
@@ -348,6 +348,7 @@ In this Act, unless the context requires another meaning,—
 
 <details><summary>Amendment history</summary>
 
+- Section 10 **business day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 10 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 10 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 10 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
@@ -670,7 +671,7 @@ Protocols do not restrict—
 
 (1) The Crown must comply with a protocol while it is in force.
 
-(2) If the Crown fails, without good cause, to comply with a protocol, the trustee may, subject to the Crown Proceedings Act 1950, enforce the protocol.
+(2) If the Crown fails, without good cause, to comply with a protocol, the trustee may, subject to the [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466), enforce the protocol.
 
 (3) Despite subsection (2), damages or any form of monetary compensation are not available as a remedy for a failure by the Crown to comply with a protocol.
 
@@ -2062,6 +2063,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
