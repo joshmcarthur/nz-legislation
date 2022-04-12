@@ -9,9 +9,9 @@ assent: "2015-09-14"
 
 # Te Kawerau ā Maki Claims Settlement Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/75-te-kawerau-a-maki-claims-settlement-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/75-te-kawerau-a-maki-claims-settlement-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/75-te-kawerau-a-maki-claims-settlement-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/75/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/75-te-kawerau-a-maki-claims-settlement-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/75-te-kawerau-a-maki-claims-settlement-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/75-te-kawerau-a-maki-claims-settlement-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/75/en/2022-04-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 14 September 2015
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -187,16 +187,16 @@ This Act binds the Crown.
 
 (1) E whakaae ana te Karauna, mohoa noa nei, nōna i hē ai ki te whakatikatika i ngā aureretanga nō mai rā anō o Te Kawerau ā Maki i runga i te tika me te pono ā, kua roa rawa te wā e noho tārewa tonu ana ēnei nawe.
 
-(2) E whakaae ana te Karauna, e te mau tonu a Te Kawerau ā Maki ki ōna here ki raro i Te Tiriti o Waitangi mai i te tau 1840.
+(2) E whakaae ana te Karauna, e te mau tonu a Te Kawerau ā Maki ki ōna here ki raro i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) mai i te tau 1840.
 
-(3) E whakaae ana te Karauna, nā te whakatau i ngā whakawhitinga whenua nō mua i te Tiriti me ngā hokonga ā-unu mana hoko mō ngā whenua i whai pānga atu ai a Te Kawerau ā Maki, he takahitanga tērā i te Tiriti o Waitangi me ōna mātāpono inā—
+(3) E whakaae ana te Karauna, nā te whakatau i ngā whakawhitinga whenua nō mua i te Tiriti me ngā hokonga ā-unu mana hoko mō ngā whenua i whai pānga atu ai a Te Kawerau ā Maki, he takahitanga tērā i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono inā—
 
 - (a) kāore i āta whakaarohia ngā pānga tuku iho o Te Kaweau ā Maki i mua i te whakaaetanga atu o ēnei whakawhitinga; ā
 - (b) ka whakahaeretia he kaupapahere e hāngai ana ki te tango i ngā whenua e toe ana i ēnei whakawhitinga me te kore aro atu ki te hāngaitanga o ngā whenua i pupurutia tonutia ai e Te Kawerau ā Maki.
 
 (4) E whakaae ana te Karauna, kāore ia i āta whakarite here e pā ana ki ngā whakawhitinga ā-unu mana hoko, tae atu ki ngā whenua i Tāmaki Makaurau ki te Uru me ngā rohe o te Whanga o Waitematā ki runga. E whakaae hoki ana te Karauna, kāore i āta tiakina e ia ngā pānga Māori i ngā wā katoa i te wā o ngā uiuitanga i ēnei whakawhitinga.
 
-(5) E whakaae ana te Karauna, nā tana hokonga i te whenua rarahi nei e kīia ana, ko “Mahurangi me Ōmaha” i te tau 1841, he takahitanga tērā i Te Tiriti o Waitangi me ōna mātāpono inā—
+(5) E whakaae ana te Karauna, nā tana hokonga i te whenua rarahi nei e kīia ana, ko “Mahurangi me Ōmaha” i te tau 1841, he takahitanga tērā i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono inā—
 
 - (a) kāore i whakahaeretia he āta uiuitanga e pā ana ki ngā mana tuku iho i te wā tonu o taua hokonga whenua; ā
 - (b) ka riro whenua atu ki a ia me te kore mōhiotanga me te kore whakaaetanga o Te Kāwerau ā Maki; ā
@@ -207,7 +207,7 @@ This Act binds the Crown.
 - (a) kāore i āta rūrihia, kāore hoki i āta tūtohua e ia te hokonga o “Mahurangi me Ōmaha” ā, nā konā i tau ai te pōnānātanga me te kaha āwangawanga ki a Te Kawerau ā Maki; ā
 - (b) nā te tikanga whakahaere i taea ai e te Karauna te whakaae whenua atu ki a Tauiwi ki roto i te rohe hoko o “Mahurangi me Ōmaha”, ka muramura te kiriwetitanga i tupu ake ai i te whakawhitinga i te tau 1841.
 
-(7) E whakaae ana te Karauna, ko te hokonga o te whenua rarahi tonu e kīia ana ko “Hikurangi” i te tau 1853 ki te tau 1854, he takahitanga tērā i Te Tiriti o Waitangi me ōna mātāpono inā—
+(7) E whakaae ana te Karauna, ko te hokonga o te whenua rarahi tonu e kīia ana ko “Hikurangi” i te tau 1853 ki te tau 1854, he takahitanga tērā i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono inā—
 
 - (a) kāore i whakahaeretia he āta uiuitanga e pā ana ki ngā mana tuku iho i te wā tonu o te hokonga o tēnei whenua; ā
 - (b) ka riro atu ki a ia te whenua me te kore mōhiotanga atu me te kore whakaaetanga atu o Te Kawerau ā Maki; ā
@@ -215,16 +215,16 @@ This Act binds the Crown.
 
 (8) E whakaae ana te Karauna, kei roto i ngā whakaaetanga hoko o te tau 1853 me te tau 1854 mō Hikurangi, mō Paeōterangi me Puatainga, ētahi whakaritenga kia whakapaungia te tekau ōrau o ngā pūtea moni hei oranga mō te Māori ā, kia utua tōtika atu hoki he moni ki ngā kaihoko o te whenua. Kāore te Karauna i tiaki pūrongo e tika ana i muri i te tau 1874 ā, kāore ngā kaihoko, tae atu ki a Te Kawerau ā Maki, i whiwhi painga ake i muri mai i raro i te whakaritenga o “te tekau ōrau”.
 
-(9) E whakaae ana te Karauna, i te wā o tana hokonga i te whānui o ngā whenua i te rohe o Waitākere i waenganui i te tau 1853 me te tau 1856, kāore i āta whakamarumarutia e ia a Te Kawerau ā Maki, mā te whakarato whenua rāhui e tika ana mai i te hokonga, he whenua e kore rawa e whakawehea ai ā, he takahitanga tērā i Te Tiriti o Waitangi me ōna mātāpono.
+(9) E whakaae ana te Karauna, i te wā o tana hokonga i te whānui o ngā whenua i te rohe o Waitākere i waenganui i te tau 1853 me te tau 1856, kāore i āta whakamarumarutia e ia a Te Kawerau ā Maki, mā te whakarato whenua rāhui e tika ana mai i te hokonga, he whenua e kore rawa e whakawehea ai ā, he takahitanga tērā i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
 
 (10) E whakaae ana te Karauna—
 
 - (a) ka whakaturea e ia ngā ture whenua Māori me te kore whiriwhiri kōrero atu ki a Te Kawerau ā Maki ā, ko te whakatakitahitanga ā-taitara i whakaritea e ēnei ture, he taupatupatu tērā i ngā tikanga o Te Kawerau ā Maki; ā
 - (b) kāore he putanga atu ki a Te Kawerau ā Maki ā, ka mate ki te whaiwāhi ki ngā tikanga whakahaere o Te Kooti Whenua Māori hei whakamarumaru i ō rātou ake pānga ki ō rātou ake whenua ā, mā reira e uru pai ai rātou ki roto i te ōhanga o nāianei; ā
 - (c) he taumaha hoki ngā utunga i puta mai i te tikanga whakahaere mō te whakatau taitara a Te Kooti Whenua Māori, tae atu ki ngā utu rūri, ngā utu whakawā hoki ā, i ētahi wā, ko te whakawehewehe whenua o Te Kawerau ā Maki te papa; ā
-- (d) nā te whakahaeretanga me te papānga o ngā ture whenua Māori ka noho mōrearea ngā whenua o Te Kawerau ā Maki kei wāwāhia, kei whakarohea, kei whakawehea tonu. Ka whai anō, ko te turakitanga o ngā hanganga ā-iwi o Te Kawerau ā Maki, he mea i takea mai i tō rātou rangatiratanga ā-ohu ki te whenua. Kāore i āta tiakina e te Karauna ēnei hanganga ā-iwi. Ka pā te kiriweti ki a Te Kawerau ā Maki ā, i tua atu, he takahitanga tērā i Te Tiriti o Waitangi me ōna mātāpono.
+- (d) nā te whakahaeretanga me te papānga o ngā ture whenua Māori ka noho mōrearea ngā whenua o Te Kawerau ā Maki kei wāwāhia, kei whakarohea, kei whakawehea tonu. Ka whai anō, ko te turakitanga o ngā hanganga ā-iwi o Te Kawerau ā Maki, he mea i takea mai i tō rātou rangatiratanga ā-ohu ki te whenua. Kāore i āta tiakina e te Karauna ēnei hanganga ā-iwi. Ka pā te kiriweti ki a Te Kawerau ā Maki ā, i tua atu, he takahitanga tērā i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
 
-(11) E whakaae ana te Karauna, kāore ia i whakawātea mai he huarahi i roto i ngā hanganga ture whenua mō tētahi momo taitara ā-ohu e taea ai e Te Kawerau ā Maki te whakahaere, te whakamahi hoki ō rātou whenua kia tae rā anō ki te tau 1894. Ā, ko te mate kē, kua tukuna kētia te taitara o te nuinga o ngā whenua o Te Kawerau ā Maki ki ngā tāngata takitahi. Ko te kore whakatū huarahi ā-ture e taea ai te whakahaeretanga ā-ohu mō ngā whenua o Te Kawerau ā Maki, he takahitanga tērā i Te Tiriti o Waitangi me ōna mātāpono.
+(11) E whakaae ana te Karauna, kāore ia i whakawātea mai he huarahi i roto i ngā hanganga ture whenua mō tētahi momo taitara ā-ohu e taea ai e Te Kawerau ā Maki te whakahaere, te whakamahi hoki ō rātou whenua kia tae rā anō ki te tau 1894. Ā, ko te mate kē, kua tukuna kētia te taitara o te nuinga o ngā whenua o Te Kawerau ā Maki ki ngā tāngata takitahi. Ko te kore whakatū huarahi ā-ture e taea ai te whakahaeretanga ā-ohu mō ngā whenua o Te Kawerau ā Maki, he takahitanga tērā i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono.
 
 (12) E whakaae ana te Karauna, ka riro atu ki a ia ngā whenua nui whakaharahara ki a Te Kawerau ā Maki i Kōpironui me ētahi atu wāhi hei mahinga tāmata whenua oneone i waenganui i te tau 1920 me te tau 1951 ā, i ētahi wā, nā te here o te ture. E whakaae ana te Karauna, kāore ia i mahi ngātahi ai me Te Kawerau ā Maki ki te kimi huarahi kē i tua atu i te rironga noa ā, nā te whakangaronga atu o ēnei whenua ka aukatingia te āta āheinga atu ki ngā urupā, ki ngā wāhi kaimoana me ērā atu rawa tūpuna ā, ko te otinga o tēnei hokonga, e ngau kino tonu nei i te manawa o Te Kawerau ā Maki.
 
@@ -232,7 +232,7 @@ This Act binds the Crown.
 
 (14) E whakaae ana te Karuna, he riterite tonu ngā taumahatanga e pā ana ki a Te Kawerau ā Maki mō te whakaāheinga atu me te whakahaeretanga o ō rātou whenua e toe tonu ana.
 
-(15) E whakaae ana te Karauna, ko te otinga atu o ngā hokonga a te Karauna, ngā rirotanga atu mō ngā mahinga tūmatanui tae atu ki ngā hokonga ā-tangata tūmataiti, kua tata noho whenua kore a Te Kawerau ā Maki. Nā te kore whakaū a te Karauna kia whakarāhuitia ngā whenua e tika ana hei whakatutukitanga i ō rātou wawata mō nāianei, mō ngā rā kei mua hoki, he takahitanga tērā i Te Tiriti o Waitangi me ōna mātāpono. Nā ēnei mahi ka whakapōreareatia te whakawhanaketanga ā-papori, ā-ōhanga, ā-tikanga anō hoki o Te Kawerau ā Maki hei iwi tonu ā, kua whakamemehatia te kaha o Te Kawerau ā Maki ki te whakamarumaru, ki te whakahaere i ō rātou taonga me ō rātou wāhi tapu ā, ki te mau tonu ki ngā hononga ā-wairua ki ō rātou whenua. E whakaae anō ana te Karauna, kua pā kino mai ēnei āhuatanga ki te oranga o Te Kawerau ā Maki i ēnei rā.
+(15) E whakaae ana te Karauna, ko te otinga atu o ngā hokonga a te Karauna, ngā rirotanga atu mō ngā mahinga tūmatanui tae atu ki ngā hokonga ā-tangata tūmataiti, kua tata noho whenua kore a Te Kawerau ā Maki. Nā te kore whakaū a te Karauna kia whakarāhuitia ngā whenua e tika ana hei whakatutukitanga i ō rātou wawata mō nāianei, mō ngā rā kei mua hoki, he takahitanga tērā i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono. Nā ēnei mahi ka whakapōreareatia te whakawhanaketanga ā-papori, ā-ōhanga, ā-tikanga anō hoki o Te Kawerau ā Maki hei iwi tonu ā, kua whakamemehatia te kaha o Te Kawerau ā Maki ki te whakamarumaru, ki te whakahaere i ō rātou taonga me ō rātou wāhi tapu ā, ki te mau tonu ki ngā hononga ā-wairua ki ō rātou whenua. E whakaae anō ana te Karauna, kua pā kino mai ēnei āhuatanga ki te oranga o Te Kawerau ā Maki i ēnei rā.
 
 <a id="DLM6055226"></a>
 
@@ -248,9 +248,9 @@ This Act binds the Crown.
 
 (1) E whakaae ana te Karauna, e ngau kino tonu ana ngā mamaetanga o Te Kawerau ā Maki mai rā anō. E Te Kawerau ā Maki, kua roa rawa te Karauna e kōroiroi ana kia tika te urupare atu ki a koutou, e Te Kawerau ā Maki, hei whakatika hē, hei whakatau tikanga. Ko tēnei te whakapāhatanga atu a Te Karauna ki a Te Kawerau ā Maki, ki ō koutou tūpuna, ki ō koutou uri anō hoki.
 
-(2) E kaha pōuri ana te Karauna mō ōna takahitanga i Te Tiriti o Waitangi me ōna mātāpono i whakangarongaro atu ai te nui o ngā whenua o Te Kawerau ā Maki tae noa mai ki te tau 1856. E ngākau pōuri ana te Karauna ki tōna kore e aro atu, i muri mai, ki te whakamarumaru i ērā whenua i whakarāhuitia ai mō Te Kawerau ā Maki. Nō te whakawehewehetanga atu o te katoa o ēnei whenua rāhui, me ō koutou whenua taketake anō hoki, ka patua te oranga ā-wairua, ā-tikanga, ā-ōhanga, ā-tinana hoki o Te Kawerau ā Maki. Ka ngaua tonutia ēnei āhuatanga i ēnei rā tonu.
+(2) E kaha pōuri ana te Karauna mō ōna takahitanga i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ōna mātāpono i whakangarongaro atu ai te nui o ngā whenua o Te Kawerau ā Maki tae noa mai ki te tau 1856. E ngākau pōuri ana te Karauna ki tōna kore e aro atu, i muri mai, ki te whakamarumaru i ērā whenua i whakarāhuitia ai mō Te Kawerau ā Maki. Nō te whakawehewehetanga atu o te katoa o ēnei whenua rāhui, me ō koutou whenua taketake anō hoki, ka patua te oranga ā-wairua, ā-tikanga, ā-ōhanga, ā-tinana hoki o Te Kawerau ā Maki. Ka ngaua tonutia ēnei āhuatanga i ēnei rā tonu.
 
-(3) E whakapāha ana te Karauna me te kore here, mō te kore whakatutuki i ōna here ki a Te Kawerau ā Maki i raro i Te Tiriti o Waitangi. Mā tēnei whakapāhatanga me tēnei whakataunga e rīpenetā ana ia mō ōna mahi hē ā, mā konā e hiki ai te kawenga o te mamae kia tīmata ai he wā hei whakaoratanga anō. Mā reira hoki e hanga hononga hou me ngā tāngata o Te Kawerau ā Maki nā runga i te pono tahitanga, te mahi tahitanga me te aronui mō Te Tiriti o Waitangi me ōna mātāpono.
+(3) E whakapāha ana te Karauna me te kore here, mō te kore whakatutuki i ōna here ki a Te Kawerau ā Maki i raro i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013). Mā tēnei whakapāhatanga me tēnei whakataunga e rīpenetā ana ia mō ōna mahi hē ā, mā konā e hiki ai te kawenga o te mamae kia tīmata ai he wā hei whakaoratanga anō. Mā reira hoki e hanga hononga hou me ngā tāngata o Te Kawerau ā Maki nā runga i te pono tahitanga, te mahi tahitanga me te aronui mō Te Tiriti o Waitangi me ōna mātāpono.
 
 ### Interpretation provisions
 
@@ -274,7 +274,7 @@ In this Act, unless the context otherwise requires,—
 
 **Auckland Prison Housing Block** and **Housing Block** have the meaning given in [section 95](#DLM6055515)
 
-**commercial redress property** has the meaning given in section 95
+**commercial redress property** has the meaning given in [section 95](#DLM6055515)
 
 **computer register**—
 
@@ -368,10 +368,16 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day:
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day:
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday:
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 - (d) the days observed as the anniversaries of the provinces of Auckland and Wellington.
+
+<details><summary>Amendment history</summary>
+
+- Section 11 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
+
+</details>
 
 <a id="DLM6055317"></a>
 
@@ -1602,7 +1608,7 @@ In [sections 72 to 79](#DLM6055479) and 84,—
 
 (7) The Chief Judge of the Māori Land Court, before appointing a person under subsection (5), must consult the relevant trustees and the Ministers about the knowledge and experience any such person should have.
 
-(8) The following provisions of Te Ture Whenua Maori Act 1993 apply, with any necessary modification, if an additional member is appointed under subsection (5):
+(8) The following provisions of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) apply, with any necessary modification, if an additional member is appointed under subsection (5):
 
 - (a) [section 34](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290790) (which requires an oath to be taken by additional members):
 - (b) [section 35](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290793) (which makes provision for the payment of fees and allowances to additional members):
@@ -2892,7 +2898,7 @@ This subpart does not limit the ability of the Crown, or a Crown body, to sell o
 - (c) specifying the names of the assignees and, if they are the trustees of a trust, the name of the trust; and
 - (d) specifying the street address, postal address, and fax number or electronic address for notices to the assignees.
 
-(3) This subpart and Schedule 4 apply to the assignees (instead of to the RFR holder) as if the assignees were the trustees, with any necessary modifications.
+(3) This subpart and [Schedule 4](#DLM6055705) apply to the assignees (instead of to the RFR holder) as if the assignees were the trustees, with any necessary modifications.
 
 (4) In this section,—
 
@@ -2966,7 +2972,7 @@ This subpart does not limit the ability of the Crown, or a Crown body, to sell o
 
 | **Name of property** | **Description** | **Interest** |
 | --- | --- | --- |
-| Te Onekiritea Point property | *North Auckland Land District—Auckland Council* <br>0.2975 hectares, more or less, being Section 1 SO 476963. Part computer freehold register 612355. <br> | Subject to being a Māori reservation, as referred to in section 63(2). |
+| Te Onekiritea Point property | *North Auckland Land District—Auckland Council* <br>0.2975 hectares, more or less, being Section 1 SO 476963. Part computer freehold register 612355. <br> | Subject to being a Māori reservation, as referred to in [section 63(2)](#DLM6055457). |
 
 <a id="DLM6455803"></a>
 
@@ -3068,6 +3074,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
