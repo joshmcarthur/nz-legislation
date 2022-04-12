@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2022-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 March 2022
+**Version as at:** 12 April 2022
 
 **Assent:** 28 September 1993
 
@@ -231,7 +231,7 @@ in relation to shares held by that shareholder, and whether by means of a purcha
 
 **working day** means a day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and Waitangi Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 25 December in any year and ending with 2 January in the following year; and
 - (c) if 1 January in any year falls on a Friday, the following Monday; and
@@ -302,6 +302,7 @@ and **related company** has a corresponding meaning.
 - Section 2(1) **stock exchange**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **ultimate holding company**: inserted, on 1 May 2015, by [section 8](../2014/46-companies-amendment-act-2014.md#DLM4094924) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 2(1) **ultimate holding company information**: inserted, on 1 May 2015, by [section 8](../2014/46-companies-amendment-act-2014.md#DLM4094924) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 2(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(3)(b): amended, on 15 April 2004, by [section 3](../2004/24-companies-amendment-act-no-2-2004.md#DLM244126) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 - Section 2(4): repealed, on 5 December 2013, by [section 4](../2013/111-companies-amendment-act-2013.md#DLM5620807) of the Companies Amendment Act 2013 (2013 No 111).
@@ -12590,7 +12591,7 @@ Nothing in this Part limits or affects the recovery of—
 <details><summary>Amendment history</summary>
 
 - Section 309(1): amended, on 26 April 1999, by [section 13](../1999/19-companies-amendment-act-1999.md#DLM22780) of the Companies Amendment Act 1999 (1999 No 19).
-- Section 309(2): amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 6](../2016/51-interest-on-money-claims-act-2016.md#DLM6943381)) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 309(2): amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see Schedule 1 [clause 6](../2016/51-interest-on-money-claims-act-2016.md#DLM6943381)) of the Interest on Money Claims Act 2016 (2016 No 51).
 
 </details>
 
@@ -12960,10 +12961,10 @@ The variation or revocation of a declaration under [section 310K](#DLM322392) do
 <details><summary>Amendment history</summary>
 
 - Section 311(1): amended, on 26 April 1999, by [section 16](../1999/19-companies-amendment-act-1999.md#DLM22783) of the Companies Amendment Act 1999 (1999 No 19).
-- Section 311(1)(b): amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 6](../2016/51-interest-on-money-claims-act-2016.md#DLM6943381)) of the Interest on Money Claims Act 2016 (2016 No 51).
-- Section 311(2): amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 6](../2016/51-interest-on-money-claims-act-2016.md#DLM6943381)) of the Interest on Money Claims Act 2016 (2016 No 51).
-- Section 311(3): replaced, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 6](../2016/51-interest-on-money-claims-act-2016.md#DLM6943381)) of the Interest on Money Claims Act 2016 (2016 No 51).
-- Section 311(4): replaced, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see [Schedule 1 clause 6](../2016/51-interest-on-money-claims-act-2016.md#DLM6943381)) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 311(1)(b): amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see Schedule 1 [clause 6](../2016/51-interest-on-money-claims-act-2016.md#DLM6943381)) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 311(2): amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see Schedule 1 [clause 6](../2016/51-interest-on-money-claims-act-2016.md#DLM6943381)) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 311(3): replaced, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see Schedule 1 [clause 6](../2016/51-interest-on-money-claims-act-2016.md#DLM6943381)) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Section 311(4): replaced, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) (transitional provision applies, see Schedule 1 [clause 6](../2016/51-interest-on-money-claims-act-2016.md#DLM6943381)) of the Interest on Money Claims Act 2016 (2016 No 51).
 
 </details>
 
@@ -19557,6 +19558,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
+
 Russia Sanctions Act 2022 (2022 No 6): [section 34](../2022/6-russia-sanctions-act-2022.md#LMS655363)
 
 Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307): [regulation 9](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549141)
@@ -19583,7 +19586,7 @@ Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 7](../2019/56-statutes-amendment-act-2019.md#LMS58913)
 
-Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): [Part 1 subpart 2](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158563)
+Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): Part 1 [subpart 2](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158563)
 
 Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
@@ -19597,11 +19600,11 @@ Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Reme
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
-Electronic Interactions Reform Act 2017 (2017 No 50): [Part 3 subpart 2](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962186)
+Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 2](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962186)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
-Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 3](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971648)
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): Part 1 [subpart 3](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971648)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
