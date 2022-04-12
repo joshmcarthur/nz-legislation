@@ -9,9 +9,9 @@ assent: "2014-04-16"
 
 # Tapuika Claims Settlement Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/15-tapuika-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/15-tapuika-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/15-tapuika-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/15/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/15-tapuika-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/15-tapuika-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/15-tapuika-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/15/en/2022-04-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 16 April 2014
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -149,7 +149,7 @@ This Act binds the Crown.
 
 #### 8 Summary of historical account
 
-(1) Although Tapuika did not sign the Treaty of Waitangi (Te Tiriti o Waitangi), from the 1840s to the early 1860s they sought to work with the Crown in the administration of their district. During this time, Māori customary law largely continued to prevail.
+(1) Although Tapuika did not sign the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)), from the 1840s to the early 1860s they sought to work with the Crown in the administration of their district. During this time, Māori customary law largely continued to prevail.
 
 (2) In 1864, Crown forces and Māori allies blocked a Kīngitanga taua at Matatā that was intent on reaching the Waikato. At the ensuing battle of Kaokoaroa in April 1864, some Tapuika opposed the Crown. Tapuika were also among the warriors that defeated Crown troops at Gate Pā in April 1864 and they participated in the battle of Te Ranga in June 1864.
 
@@ -179,11 +179,11 @@ This Act binds the Crown.
 
 - (a) in the 1860s, Tapuika were drawn into wars that were not of their making. These conflicts had a divisive effect as individuals within Tapuika were compelled to align themselves with different sides in the conflict, as evidenced by their participation on both sides of the battle of Kaokaoroa in April 1864; and
 - (b) members of Tapuika were attacked by Crown troops at Pukehinahina in April 1864, and suffered loss of life at Te Ranga in June 1864; and
-- (c) the Crown was ultimately responsible for the outbreak of war in Tauranga in 1864 and the resulting loss of life, and thus breached the Treaty of Waitangi (Te Tiriti o Waitangi) and its principles.
+- (c) the Crown was ultimately responsible for the outbreak of war in Tauranga in 1864 and the resulting loss of life, and thus breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)) and its principles.
 
 **Raupatu**
 
-(3) The Crown acknowledges that its 1868 extension of the Tauranga confiscation boundary compulsorily extinguished any customary interests in that land, including those of Tapuika, and this was a breach of the Treaty of Waitangi (Te Tiriti o Waitangi) and its principles.
+(3) The Crown acknowledges that its 1868 extension of the Tauranga confiscation boundary compulsorily extinguished any customary interests in that land, including those of Tapuika, and this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)) and its principles.
 
 (4) The Crown also acknowledges that—
 
@@ -194,7 +194,7 @@ This Act binds the Crown.
 (5) The Crown acknowledges that—
 
 - (a) it inflicted a scorched-earth policy in its assaults on the Tapuika settlements of Kenana and Rangiuru near Te Puke during the 1867 bush campaign; and
-- (b) the destruction of these settlements had a devastating and unnecessary impact on Tapuika and was a breach of the Treaty of Waitangi (Te Tiriti o Waitangi) and its principles.
+- (b) the destruction of these settlements had a devastating and unnecessary impact on Tapuika and was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)) and its principles.
 
 **Native land laws**
 
@@ -202,7 +202,7 @@ This Act binds the Crown.
 
 - (a) it did not consult with Tapuika about the introduction of the native land laws in the 1860s; and
 - (b) the title determination process carried significant costs for Tapuika, including survey and court costs. These costs were a particularly heavy burden for Tapuika, given the length and number of hearings into blocks near Maketū and that some of these hearings took place outside the Tapuika rohe; and
-- (c) the workings of the native land laws, in particular the awarding of land to individuals rather than to iwi or hapū and the enabling of individuals to deal with that land without reference to iwi or hapū, made the lands of Tapuika more susceptible to alienation. As a result, the traditional tribal structures, mana, and rangatiratanga of Tapuika were eroded. The Crown acknowledges that it failed to take adequate steps to protect these structures, and this was a breach of the Treaty of Waitangi (Te Tiriti o Waitangi) and its principles.
+- (c) the workings of the native land laws, in particular the awarding of land to individuals rather than to iwi or hapū and the enabling of individuals to deal with that land without reference to iwi or hapū, made the lands of Tapuika more susceptible to alienation. As a result, the traditional tribal structures, mana, and rangatiratanga of Tapuika were eroded. The Crown acknowledges that it failed to take adequate steps to protect these structures, and this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)) and its principles.
 
 **Toa claims**
 
@@ -221,7 +221,7 @@ This Act binds the Crown.
 - (b) it used outstanding debts to pressure Tapuika into selling land at Paengaroa; and
 - (c) it used lease agreements and monopoly purchasing powers to facilitate the purchase of Tapuika land, and refused to accept Tapuika’s 1876 request to withdraw from a lease for Rangiuru while maintaining monopoly purchasing powers over the block; and
 - (d) its monopoly purchasing powers prevented Tapuika selling Rangiuru for a significantly higher price to private parties than the price paid by the Crown; and
-- (e) the combined effect of these aggressive purchase techniques meant that the Crown failed to act in good faith or protect actively the interests of Tapuika in land they wished to retain and this was a breach of the Treaty of Waitangi (Te Tiriti o Waitangi) and its principles.
+- (e) the combined effect of these aggressive purchase techniques meant that the Crown failed to act in good faith or protect actively the interests of Tapuika in land they wished to retain and this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)) and its principles.
 
 **Public works takings**
 
@@ -232,7 +232,7 @@ This Act binds the Crown.
 - (a) the Crown took land from within the Tapuika urupā at Kenana 3 times between 1917 and 1971 and that the urupā was in use by Tapuika when each of the takings occurred; and
 - (b) Tapuika did not consent to any of these takings and were deeply distressed by them; and
 - (c) the urupā, which is still in use today, is now divided in two by a highway and an adjacent railway line; and
-- (d) the third taking, in 1971, was found by the Māori Land Court to be in breach of the Public Works Act 1928. The Crown acknowledges that the 1971 taking was also made in breach of the Treaty of Waitangi (Te Tiriti o Waitangi) and its principles.
+- (d) the third taking, in 1971, was found by the Māori Land Court to be in breach of the Public Works Act 1928. The Crown acknowledges that the 1971 taking was also made in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)) and its principles.
 
 **Waterways**
 
@@ -249,7 +249,7 @@ This Act binds the Crown.
 
 (1) To the iwi of Tapuika, to the tūpuna, the descendants, the hapū and the whānau, the Crown now makes this apology. It is long overdue. Your grievances are acutely felt, and they go back generations. For too long the Crown has failed to find a way to respond to them appropriately.
 
-(2) The Crown is deeply sorry that it has not lived up to its obligations to Tapuika under Te Tiriti o Waitangi/the Treaty of Waitangi.
+(2) The Crown is deeply sorry that it has not lived up to its obligations to Tapuika under [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009).
 
 (3) Beginning in the 1860s and continuing well into the twentieth century, the Crown’s dealings with Tapuika have dishonoured the Treaty and its spirit.
 
@@ -261,15 +261,15 @@ This Act binds the Crown.
 
 (7) Despite all these challenges, Tapuika have survived by holding fast to their whenua and their awa, their traditions and their identity. The Crown acknowledges the resilience and the unextinguished mana of Tapuika.
 
-(8) Through this apology, and this settlement, the Crown hopes to honestly confront the past and relieve the burden of grievance Tapuika has carried all these years. By the same means, the Crown hopes to forge a new relationship with the people of Tapuika, a relationship firmly founded on mutual trust, co-operation and respect for the Treaty of Waitangi (Te Tiriti o Waitangi).
+(8) Through this apology, and this settlement, the Crown hopes to honestly confront the past and relieve the burden of grievance Tapuika has carried all these years. By the same means, the Crown hopes to forge a new relationship with the people of Tapuika, a relationship firmly founded on mutual trust, co-operation and respect for the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)).
 
 **Tā te Karauna Whakapāha ki a Tapuika**
 
 (1) Kei te iwi o Tapuika, kei ngā tūpuna, kei ngā uri, kei ngā hapū me ngā whānau, tēnei te Karauna te whakapāha atu nei. Kua takaroa rawa. E kai kinikini ana ō koutou mamae, ā, e hia kē whakatupuranga te roa. Kua roa ukauka kē te Karauna e kimi urupare tōtika ana, kihai i kitea.
 
-(2) Kāore te pāpōuri o te Karauna i te korenga ōna e whakaea i ngā herenga ki a Tapuika i raro i te Tiriti o Waitangi.
+(2) Kāore te pāpōuri o te Karauna i te korenga ōna e whakaea i ngā herenga ki a Tapuika i raro i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013).
 
-(3) Kua takahia te Tiriti me tōna wairua e te Karauna me āna mahi ki a Tapuika mai anō i ngā tau 1860, ā, tae rawa ake ki te takapū o te rautau rua ngahuru.
+(3) Kua takahia [te Tiriti](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me tōna wairua e te Karauna me āna mahi ki a Tapuika mai anō i ngā tau 1860, ā, tae rawa ake ki te takapū o te rautau rua ngahuru.
 
 (4) I ngā tau 1860, i whawhati mai ki runga i a Tapuika te tai tūāuri o te matawhāura, o te murunga whenua me te urupatu. Mai anō i ngā tau 1870, i turakina tō koutou rangatiratanga e ngā ture whenua Māori me ngā mahi hoko whenua a te Karauna. Nā konei hoki te Karauna i huawaere te hokonga o te nuinga o tō koutou rohe, o Te Takapū o Tapuika. He kaha te pā o te rārangi i tuhia e te Karauna i te tau 1875 ki ā te Kōti Whenua Māori whakatau i whai iho, ā, ko tōna otinga atu ko te ngaromanga i a Tapuika o te mana ki ō koutou whenua kura i ngā pāpāringa o te moana, me ngā wāhi tapu hoki.
 
@@ -279,7 +279,7 @@ This Act binds the Crown.
 
 (7) Ahakoa ngā mātātaki huhua nei, nā te pūpuri pūmau ki tōna whenua, ki ōna awa, ki āna tikanga, ki tōna whakapapa hoki a Tapuika i takatū tonu ai i te mata o te whenua. E aumihi ana te Karauna ki te pūtohe me te mana tūmau o Tapuika.
 
-(8) Mā roto i tēnei whakapāha, e tūmanako ana te Karauna kia ea ngā mahi o mua, kia māriri hoki te mamae kua roa nei e ngaukino ana i a Tapuika. Mā konei anō hoki, e tūmanako ana te Karauna ki te whakawhirikoka i te taukaea hou i waenga i ngā uri o Tapuika, he taukaea e takea mai ana i te whakapono o tētehi ki tētehi, i te mahi ngātahi, i te whai koha ki Te Tiriti o Waitangi hoki.
+(8) Mā roto i tēnei whakapāha, e tūmanako ana te Karauna kia ea ngā mahi o mua, kia māriri hoki te mamae kua roa nei e ngaukino ana i a Tapuika. Mā konei anō hoki, e tūmanako ana te Karauna ki te whakawhirikoka i te taukaea hou i waenga i ngā uri o Tapuika, he taukaea e takea mai ana i te whakapono o tētehi ki tētehi, i te mahi ngātahi, i te whai koha ki [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) hoki.
 
 ### Interpretation provisions
 
@@ -423,7 +423,7 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day:
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day:
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday:
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 - (d) the days observed as the anniversaries of the provinces of Auckland and Wellington.
@@ -432,6 +432,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 12 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 12 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 12 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 
 </details>
 
@@ -483,7 +484,7 @@ In this Act, unless the context otherwise requires,—
 (2) The historical claims are every claim that Tapuika or a representative entity had on or before the settlement date, or may have after the settlement date, and that—
 
 - (a) is founded on a right arising—
-  - (i) from the Treaty of Waitangi or its principles; or
+  - (i) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) or its principles; or
   - (ii) under legislation; or
   - (iii) at common law (including aboriginal title or customary law); or
   - (iv) from a fiduciary duty; or
@@ -1624,7 +1625,7 @@ The fee simple estate in Otukawa vests in the trustees.
 
 (3) Any interest in land that affects the reserve land must be dealt with for the purposes of registration as if the administering body were the registered proprietor of the reserve land.
 
-(4) Subsections (2) and (3) continue to apply despite any subsequent transfer of the reserve land under section 91.
+(4) Subsections (2) and (3) continue to apply despite any subsequent transfer of the reserve land under [section 91](#DLM5993060).
 
 ### General provisions applying to vesting of cultural redress properties
 
@@ -1767,7 +1768,7 @@ In [sections 85 to 93](#DLM5993051), a reference to the vesting of a cultural re
 
 (1) The trustees are the administering body of a reserve property, except as provided for in [section 79](#DLM5993043).
 
-(2) [Sections 48A](../1977/66-reserves-act-1977.md#DLM444702), [114](../1977/66-reserves-act-1977.md#DLM445052), and [115](../1977/66-reserves-act-1977.md#DLM445059) of the Reserves Act 1977 apply to a reserve property, despite [sections 48A(6)](../1977/66-reserves-act-1977.md#DLM444702), [114(5)](../1977/66-reserves-act-1977.md#DLM445052), and [115(6)](../1977/66-reserves-act-1977.md#DLM445059) of that Act.
+(2) [Sections 48A](../1977/66-reserves-act-1977.md#DLM444702), [114](../1977/66-reserves-act-1977.md#DLM445052), and [115](../1977/66-reserves-act-1977.md#DLM445059) of the Reserves Act 1977 apply to a reserve property, despite sections 48A(6), 114(5), and 115(6) of that Act.
 
 (3) [Sections 78(1)(a)](../1977/66-reserves-act-1977.md#DLM444920), [79 to 81](../1977/66-reserves-act-1977.md#DLM444929), and [88](../1977/66-reserves-act-1977.md#DLM444949) of the Reserves Act 1977 do not apply in relation to a reserve property.
 
@@ -1775,7 +1776,7 @@ In [sections 85 to 93](#DLM5993051), a reference to the vesting of a cultural re
 
 (5) A reserve property is not a Crown protected area under the [New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065400), despite anything in that Act.
 
-(6) The name of a reserve property must not be changed under [section 16(10)](../1977/66-reserves-act-1977.md#DLM444492) of the Reserves Act 1977 without the written consent of the registered proprietor of the property, and [section 16(10A)](../1977/66-reserves-act-1977.md#DLM444492) of that Act does not apply to the proposed change.
+(6) The name of a reserve property must not be changed under [section 16(10)](../1977/66-reserves-act-1977.md#DLM444492) of the Reserves Act 1977 without the written consent of the registered proprietor of the property, and section 16(10A) of that Act does not apply to the proposed change.
 
 <a id="DLM5993058"></a>
 
@@ -3291,9 +3292,8 @@ This subpart does not limit the ability of the Crown, or a Crown body, to sell o
 
 ### Part 2 Areas also subject to deed of recognition
 
-|  |  |
-| --- | --- |
 | **Statutory area** | **Location** |
+| --- | --- |
 | Part Taumata Scenic Reserve (Ngatokaturua) | As shown on OTS-209-16 |
 | Kiwi Stream Conservation Area | As shown on OTS-209-17 |
 | Maketū Conservation Area | As shown on OTS-209-19 |
@@ -3338,17 +3338,16 @@ This subpart does not limit the ability of the Crown, or a Crown body, to sell o
 
 ##### Properties vested in fee simple to be administered as reserves
 
-|  |  |  |
-| --- | --- | --- |
 | **Name of property** | **Description** | **Interests** |
-| Omawake Pā | 5.0 hectares, approximately, being Part Sections 10, 19, and 21 Block VIII Otanewainuku Survey District. Part Crown land, part *Gazette* notice S482850 and part *Gazette* notice H301888. Subject to survey.<br>As shown on OTS-209-10. | Historic reserve subject to [section 18](../1977/66-reserves-act-1977.md#DLM444607) of the Reserves Act 1977.<br>Subject to a guiding permit to Black Sheep Touring Ltd with concession number PAC 10-06-229 (dated 1/10/2012).<br>Subject to an easement in gross referred to in section 69. |
+| --- | --- | --- |
+| Omawake Pā | 5.0 hectares, approximately, being Part Sections 10, 19, and 21 Block VIII Otanewainuku Survey District. Part Crown land, part *Gazette* notice S482850 and part *Gazette* notice H301888. Subject to survey.<br>As shown on OTS-209-10. | Historic reserve subject to [section 18](../1977/66-reserves-act-1977.md#DLM444607) of the Reserves Act 1977.<br>Subject to a guiding permit to Black Sheep Touring Ltd with concession number PAC 10-06-229 (dated 1/10/2012).<br>Subject to an easement in gross referred to in [section 69](#DLM5993032). |
 | Te Kainga Onaumoko | 5.0 hectares, approximately, being Part Section 13 Block XVI Otanewainuku Survey District. Part *Gazette* 1920 page 2116 amended by part *Gazette* 1967 page 1064. Subject to survey.<br>As shown on OTS-209-06. | Historic reserve subject to [section 18](../1977/66-reserves-act-1977.md#DLM444607) of the Reserves Act 1977.<br>Subject to an unregistered lease to OTPP New Zealand Forest Investments Ltd (dated 19/9/1978). |
 | Te Manga o Ngakohua | 3.0 hectares, approximately, being Part Section 7 Block XV Otanewainuku Survey District and Part Section 11 SO 331223. Part Computer Freehold Register 298730. Subject to survey.<br>As shown on OTS-209-09. | Scenic reserve subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977.<br>Subject to silage making with concession number PAC 04-01-52 (dated 4/8/2010). |
-| Te Paieka | 1.0 hectares, approximately, being Part Section 13 Block III Rotorua Survey District. Part *Gazette* 1983 page 866. Subject to survey.<br>As shown on OTS-209-08. | Historic reserve subject to section 18 of the Reserves Act 1977. |
+| Te Paieka | 1.0 hectares, approximately, being Part Section 13 Block III Rotorua Survey District. Part *Gazette* 1983 page 866. Subject to survey.<br>As shown on OTS-209-08. | Historic reserve subject to [section 18](../1977/66-reserves-act-1977.md#DLM444607) of the Reserves Act 1977. |
 | Te Pehu Pā | 34.64 hectares, approximately, being Part Section 1 Block XIV Maketu Survey District. Part *Gazette* 1985 page 251. Subject to survey.<br>3.37 hectares, approximately, being Crown land (SO 56416). Subject to survey.<br>0.25 hectares, approximately, being part Crown land (SO 15719). Subject to survey.<br>As shown on OTS-209-03. | Historic reserve subject to [section 18](../1977/66-reserves-act-1977.md#DLM444607) of the Reserves Act 1977.<br>Subject to Memorandum of Understanding with the Kaharoa Kokako Trust (dated 21/7/2009). |
 | Te Weta Pā | 1.2 hectares, approximately, being Part Section 1 Block XIV Maketu Survey District. Part *Gazette* 1985 page 251. Subject to survey.<br>As shown on OTS-209-68. | Subject to a memorandum of understanding with the Kaharoa Kokako Trust (dated 21/7/2009). |
 | Te Whaititiri Pā | 5.0 hectares, approximately, being Part Section 8 Block IV Rotorua Survey District. Part *Gazette* 1920 page 2116 amended by part *Gazette* 1967 page 1064. Subject to survey.<br>As shown on OTS-209-07. | Historic reserve subject to [section 18](../1977/66-reserves-act-1977.md#DLM444607) of the Reserves Act 1977.<br>Subject to an unregistered lease to OTPP New Zealand Forest Investments Ltd (dated 19/9/1978). |
-| Wai Paepae | 103.3350 hectares, more or less, being Part Section 6 Block II Rotoiti Survey District. All Computer Freehold Register 555659. | Scenic reserve subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977.<br>Together with the easement right of way referred to in section 78. |
+| Wai Paepae | 103.3350 hectares, more or less, being Part Section 6 Block II Rotoiti Survey District. All Computer Freehold Register 555659. | Scenic reserve subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977.<br>Together with the easement right of way referred to in [section 78](#DLM5993041). |
 | Waiari Stream site | 28.8 hectares, approximately, being Parts Te Puke. Part *Gazette* 1879 page 781. Subject to survey.<br>As shown on deed plan OTS-209-78. | Scenic reserve subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977. |
 
 <a id="DLM5993283"></a>
@@ -3369,7 +3368,7 @@ This subpart does not limit the ability of the Crown, or a Crown body, to sell o
 |  |  |  |
 | --- | --- | --- |
 | **Name of property** | **Description** | **Interests** |
-| Ōtanewainuku | 35.5 hectares, approximately, being Part Section 3 Block XVI Otanewainuku Survey District. Part *Gazette* 1947 page 481. Subject to survey.<br>52.5 hectares, approximately, being Part Section 4 Block XVI Otanewainuku Survey District. Part *Gazette* 1920 page 2119. Subject to survey.<br>27.0 hectares, approximately, being Part Te Puke Block. Part *Gazette* 1879 page 781. Subject to survey.<br>5.0 hectares, approximately, being Part Waitaha 1. Part *Gazette* 1884 page 238.<br>As shown on deed plan OTS-209-82. | Scenic reserve subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977.<br>Subject to an unregistered guiding permit with concession number PAC 04-06-40 to Golden Fern Trust (dated 22/9/2010).<br>Subject to an unregistered guiding permit with concession number PAC 10-06-229 to Black Sheep Touring Company Limited (dated 1/10/2012).<br>Subject to the right of way easement in gross referred to in section 98.<br>Subject to a memorandum of understanding with the Otanewainuku Kiwi Trust (dated 21/5/2009). |
+| Ōtanewainuku | 35.5 hectares, approximately, being Part Section 3 Block XVI Otanewainuku Survey District. Part *Gazette* 1947 page 481. Subject to survey.<br>52.5 hectares, approximately, being Part Section 4 Block XVI Otanewainuku Survey District. Part *Gazette* 1920 page 2119. Subject to survey.<br>27.0 hectares, approximately, being Part Te Puke Block. Part *Gazette* 1879 page 781. Subject to survey.<br>5.0 hectares, approximately, being Part Waitaha 1. Part *Gazette* 1884 page 238.<br>As shown on deed plan OTS-209-82. | Scenic reserve subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977.<br>Subject to an unregistered guiding permit with concession number PAC 04-06-40 to Golden Fern Trust (dated 22/9/2010).<br>Subject to an unregistered guiding permit with concession number PAC 10-06-229 to Black Sheep Touring Company Limited (dated 1/10/2012).<br>Subject to the right of way easement in gross referred to in [section 98](#DLM5993081).<br>Subject to a memorandum of understanding with the Otanewainuku Kiwi Trust (dated 21/5/2009). |
 | Pūwhenua | 52.0 hectares, approximately, being Part Lot 4 DPS 85782. Part computer freehold register SA68A/371. Subject to survey.<br>15.5 hectares, approximately, being Part Section 5 Block XIV Otanewainuku Survey District. Part *Gazette* 1940 page 1059. Subject to survey.<br>As shown on deed plan OTS-209-83. | Scenic reserve subject to [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977. |
 
 <a id="DLM5993287"></a>
@@ -3624,6 +3623,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
