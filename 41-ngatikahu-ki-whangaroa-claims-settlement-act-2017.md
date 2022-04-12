@@ -9,9 +9,9 @@ assent: "2017-08-21"
 
 # Ngatikahu ki Whangaroa Claims Settlement Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/41-ngatikahu-ki-whangaroa-claims-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/41-ngatikahu-ki-whangaroa-claims-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/41-ngatikahu-ki-whangaroa-claims-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/41/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/41-ngatikahu-ki-whangaroa-claims-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/41-ngatikahu-ki-whangaroa-claims-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/41-ngatikahu-ki-whangaroa-claims-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/41/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 21 August 2017
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -176,7 +176,7 @@ This Act binds the Crown.
 - (b) failed to assess the impact of the alienation of these lands on Ngatikahu ki Whangaroa; and
 - (c) failed to survey most of these lands.
 
-The Crown acknowledges that these failures breached Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) and its principles.
+The Crown acknowledges that these failures breached [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (3) The Crown acknowledges that—
 
@@ -184,24 +184,24 @@ The Crown acknowledges that these failures breached Te Tiriti o Waitangi/the [Tr
 - (b) the Crown did not challenge the Native Land Court’s 1870 award to Māori of nearly 4 000 acres at Taemaro within the period provided in the native land laws for appealing court decisions; and
 - (c) the Māori owners of Taemaro subsequently protested that the Crown coerced them into surrendering the title for the block in return for reserves of approximately 750 acres at Taemaro and Waimahana; and
 - (d) the Taemaro Reserve did not include all areas occupied and cultivated by Ngatikahu ki Whangaroa; and
-- (e) the Crown’s failure to ensure Ngatikahu ki Whangaroa retained adequate reserves within the boundaries of the Mangonui purchase breached Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) and its principles.
+- (e) the Crown’s failure to ensure Ngatikahu ki Whangaroa retained adequate reserves within the boundaries of the Mangonui purchase breached [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (4) The Crown acknowledges that—
 
 - (a) the operation and impact of the native land laws, in particular the awarding of the important Ngatikahu ki Whangaroa blocks of Taemaro, Taupo, Matakaraka B, and Motukahakaha to individuals rather than iwi or hapū, made Ngatikahu ki Whangaroa lands more susceptible to partition, fragmentation, and alienation; and
-- (b) this contributed to the erosion of Ngatikahu ki Whangaroa tribal structures, which were based on collective tribal custodianship of land. The Crown’s failure to protect the tribal structures of Ngatikahu ki Whangaroa was a breach of Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) and its principles.
+- (b) this contributed to the erosion of Ngatikahu ki Whangaroa tribal structures, which were based on collective tribal custodianship of land. The Crown’s failure to protect the tribal structures of Ngatikahu ki Whangaroa was a breach of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (5) The Crown acknowledges that the compulsory taking of more than 700 acres for a scenic reserve at Ranfurly Bay in 1919—
 
 - (a) caused Ngāti Kaitangata to lose many sites of significance and important urupā and wāhi tapu sites, including an urupā which was partitioned from the surrounding land by the Native Land Court in 1917; and
 - (b) deprived the owners of the significant income they had expected to receive from a 30-year lease of this land; and
-- (c) was excessive and therefore a breach of Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) and its principles.
+- (c) was excessive and therefore a breach of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (6) The Crown acknowledges that it took 6 acres at Matakaraka in 1946 for public works, which it retained long after the land was no longer used for the purpose for which it was acquired, and only returned the land in 1990 following appeals from descendants of the block’s former owners.
 
 (7) The Crown acknowledges that it continued negotiations to purchase Matakaraka B despite a meeting of assembled owners informing the Crown in 1949 that they wished to retain this land. In 1958, the majority of Matakaraka B was declared Crown land after a small number of owners had approved a Crown offer at an assembled owners’ meeting in 1952.
 
-(8) The Crown acknowledges that the cumulative effect of its acts and omissions, including Crown purchases, public works takings, and the operation and impact of the native land laws, left Ngatikahu ki Whangaroa virtually landless. The Crown’s failure to ensure that Ngatikahu ki Whangaroa retained sufficient land for their present and future needs was a breach of Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) and its principles.
+(8) The Crown acknowledges that the cumulative effect of its acts and omissions, including Crown purchases, public works takings, and the operation and impact of the native land laws, left Ngatikahu ki Whangaroa virtually landless. The Crown’s failure to ensure that Ngatikahu ki Whangaroa retained sufficient land for their present and future needs was a breach of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Ngā Whakaaetanga a te Karuna**
 
@@ -213,7 +213,7 @@ The Crown acknowledges that these failures breached Te Tiriti o Waitangi/the [Tr
 - (b) horekau i aromatawai i te pānga o te makeretanga o aua whenua ki a Ngatikahu ki Whangaroa; ā
 - (c) horekau i rūri i te nuinga o aua whenua.
 
-E whakaae ana te Karauna i takahi aua rahunga i te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) me ōna mātāpono.
+E whakaae ana te Karauna i takahi aua rahunga i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) me ōna mātāpono.
 
 (3) E whakaae ana te Karauna—
 
@@ -221,24 +221,24 @@ E whakaae ana te Karauna i takahi aua rahunga i te Tiriti o Waitangi/the [Treaty
 - (b) horekau te Karauna i tautohe i te tukunga a te Kōti Whakawā Whenua Māori i te tau 1870 tata ki te 4 000 eka i Taemaro i roto i te wā e whakaaetia ana i ngā ture whenua Māori mō te pīra i ngā whakatau a te kōti; ā
 - (c) i tautohe ngā rangatira Māori o Taemaro i muri atu ka uruhina rātou e te Karauna kia tuku atu i te kokoraho o te poraka hei utu mō te 750 eka pea te rahi i Taemaro me Waimahana; ā
 - (d) horekau i kapi i te Rāhuitanga Taemaro ngā wāhi katoa e nohoia ana, e tāmatangia ana e Ngatikahu ki Whangaroa; ā
-- (e) i takahia te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) me ōna mātāpono e te kore whakarite a te Karauna kia puritia e Ngatikahu ki Whangaroa ngā rāhuitanga rawaka i roto i ngā rohenga o te hokonga o Mangōnui.
+- (e) i takahia [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) me ōna mātāpono e te kore whakarite a te Karauna kia puritia e Ngatikahu ki Whangaroa ngā rāhuitanga rawaka i roto i ngā rohenga o te hokonga o Mangōnui.
 
 (4) E whakaae ana te Karauna—
 
 - (a) he mea whakarite e te mahinga me te pānga o ngā ture whenua Māori, ina koa te tuku i ngā poraka hira o Taemaro, Taupō, Matakaraka B me Motukahakaha ki ngā tāngata takitahi, kaua ki te iwi, ngā hapū rānei, kia kaha ake te pā o te roherohe, te whakawehewehe me te makeretanga ki ngā whenua o Ngatikahu ki Whangaroa; ā
-- (b) i whai wāhi tēnei ki te memeha haere o ngā hanganga ā-iwi o Ngatikahu ki Whangaroa, tērā e ahu mai ana i tō te iwi kaitiakitanga tōpū o te whenua. Ko tā te Karauna rahunga ki te tiaki i ngā hanganga ā-iwi o Ngatikahu ki Whangaroa he takahitanga o te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) me ōna mātāpono.
+- (b) i whai wāhi tēnei ki te memeha haere o ngā hanganga ā-iwi o Ngatikahu ki Whangaroa, tērā e ahu mai ana i tō te iwi kaitiakitanga tōpū o te whenua. Ko tā te Karauna rahunga ki te tiaki i ngā hanganga ā-iwi o Ngatikahu ki Whangaroa he takahitanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) me ōna mātāpono.
 
 (5) E whakaae ana te Karauna ko te tangohanga whakature o neke atu i te 700 eka mō tētahi rāhuitanga tirohanga i Ranfurly Bay i te tau 1919—
 
 - (a) te pūtake i ngaro ai i a Ngāti Kaitangata te maha o ngā pae hira, ngā urupā me ngā wāhi tapu whakahirahira, tae atu ki tētahi urupā i wāwāhia i te whenua huri rauna nā te Kōti Whakawā Whenua Māori i te tau 1917; ā
 - (b) i whakakore i te whiwhinga a ngā rangatira o ngā whenua i ngā moni whiwhi nunui e ai ki te tūmanako kua whiwhi rātou mai i tētahi rīhi 30 tau te roa i runga i taua whenua; ā
-- (c) he inati, nā reira he takahitanga o te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) me ōna mātāpono.
+- (c) he inati, nā reira he takahitanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) me ōna mātāpono.
 
 (6) E whakaae ana te Karauna nāna i tango e ono ngā eka i Matakaraka i te tau 1946 mō ngā mahi nunui me te pupuri tonu i taua whenua mō te wā tino roa ake i muri i te whakamahinga mō te pūtake i riro ai, ā, i whakahoki i te whenua i te tau 1990 i muri anake i ngā pīra nā ngā uri o ngā rangatira tōmua o te poraka.
 
 (7) E whakaae ana te Karauna nāna i whakarite kia haere tonu ngā whakaritenga ki te hoko i te Matakaraka B ahakoa te hui o ngā rangatira tōpū tērā i kī atu ki te Karauna i te tau 1949 i hiahia rātou ki te pupuri tonu i taua whenua. I te tau 1958, he mea kī ko te nuinga o Matakaraka B he whenua nō te Karauna e tētahi rōpū tokoiti o ngā rangatira o te whenua i muri i te whakaae ki tētahi hui o ngā rangatira tōpū i te tau 1952.
 
-(8) E whakaae ana te Karauna nā te pānga tāpiripiri o āna mahi me āna whakarerenga, tae atu ki ngā hokonga a te Karauna, o te tango whenua mō ngā mahi nunui, me te papātanga o ngā ture whakawā whenua Māori i kore tata nei ai ngā whenua o Ngatikahu ki Whangaroa. Ko tā te Karauna rahunga ki te whakarite kia puritia e Ngatikahu ki Whangaroa te rahi o te whenua e rawaka ana mō ō ratou hiahia o nāianei me āpōpō he takahitanga o te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) me ōna mātāpono.
+(8) E whakaae ana te Karauna nā te pānga tāpiripiri o āna mahi me āna whakarerenga, tae atu ki ngā hokonga a te Karauna, o te tango whenua mō ngā mahi nunui, me te papātanga o ngā ture whakawā whenua Māori i kore tata nei ai ngā whenua o Ngatikahu ki Whangaroa. Ko tā te Karauna rahunga ki te whakarite kia puritia e Ngatikahu ki Whangaroa te rahi o te whenua e rawaka ana mō ō ratou hiahia o nāianei me āpōpō he takahitanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) me ōna mātāpono.
 
 <a id="DLM6774824"></a>
 
@@ -247,18 +247,18 @@ E whakaae ana te Karauna i takahi aua rahunga i te Tiriti o Waitangi/the [Treaty
 The text of the apology offered by the Crown to Ngatikahu ki Whangaroa, as set out in the deed of settlement, is as follows:
 
 - (a) The Crown makes the following apology to the whānau, hapū, and iwi of Ngatikahu ki Whangaroa, to your tūpuna, and to your mokopuna:
-- (b) The Crown apologises for its failure to honour its obligations to Ngatikahu ki Whangaroa under Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367). The Crown has taken too long to address appropriately your long-standing and acutely felt grievances, and recognises that this failure has adversely affected generations of Ngatikahu ki Whangaroa:
+- (b) The Crown apologises for its failure to honour its obligations to Ngatikahu ki Whangaroa under [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009). The Crown has taken too long to address appropriately your long-standing and acutely felt grievances, and recognises that this failure has adversely affected generations of Ngatikahu ki Whangaroa:
 - (c) The Crown profoundly apologises for the hurt and ongoing grievance it caused Ngatikahu ki Whangaroa by taking surplus lands and its prolonged investigation of pre-Treaty land transactions, the adverse impact of native land laws on Ngatikahu ki Whangaroa lands and the Crown’s taking of lands from Ngatikahu ki Whangaroa for public works and scenery preservation. The Crown is deeply sorry that the cumulative effects of its actions have deprived Ngatikahu ki Whangaroa of important sites, wāhi tapu and urupā of your tūpuna and left you virtually landless:
 - (d) The Crown has promoted injurious laws and policies that undermined Ngatikahu ki Whangaroa wellbeing, and disrespected Ngatikahu ki Whangaroa rangatiratanga. For its acts which contributed to the loss of Ngatikahu ki Whangaroa autonomy and damaged Ngatikahu ki Whangaroa’s tribal structures the Crown is deeply sorry:
-- (e) The Crown seeks to atone for past injustices it has inflicted upon you. Through this settlement, the Crown hopes to restore its honour and relieve Ngatikahu ki Whangaroa’s justified sense of grievance. The Crown looks forward to forging a new and enduring relationship with Ngatikahu ki Whangaroa based on good faith, mutual respect, partnership and the principles of Te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367).
+- (e) The Crown seeks to atone for past injustices it has inflicted upon you. Through this settlement, the Crown hopes to restore its honour and relieve Ngatikahu ki Whangaroa’s justified sense of grievance. The Crown looks forward to forging a new and enduring relationship with Ngatikahu ki Whangaroa based on good faith, mutual respect, partnership and the principles of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009).
 
 **Te Whakapāna**
 
 - (a) Tēnei te whakapāha atu a te Karauna ki ngā whānau, ngā hapū me te iwi o Ngatikahu ki Whangaroa, ki ō koutou tūpuna me ā koutou mokopuna:
-- (b) E tuku whakapāha ana te Karauna mō tāna kore whakatutuki i ōna herenga ki a Ngatikahu ki Whangaroa i raro i te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367). He tino roa rawa te wā i pau i te Karauna hei whakatutuki i runga i te tika i ō koutou whakamau mauroa, tino ngau kino hoki. E āhukahuka ana te Karauna he kino te pānga o taua hapa ki ngā whakatupuranga maha o Ngatikahu ki Whangaroa:
+- (b) E tuku whakapāha ana te Karauna mō tāna kore whakatutuki i ōna herenga ki a Ngatikahu ki Whangaroa i raro i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009). He tino roa rawa te wā i pau i te Karauna hei whakatutuki i runga i te tika i ō koutou whakamau mauroa, tino ngau kino hoki. E āhukahuka ana te Karauna he kino te pānga o taua hapa ki ngā whakatupuranga maha o Ngatikahu ki Whangaroa:
 - (c) E kaha whakapāha ana te Karauna mō te mamae me te whakamau haere tonu ki a Ngatikahu ki Whangaroa e pupū mai ana i tā te Karauna tango i ngā whenua tuwhene me tāna whakatewhatewha auroa i ngā tauwhitinga whenua i mua i te Tiriti o Waitangi. E whakapāha hoki ana mō te pānga kino o ngā ture whenua Māori ki ngā whenua o Ngatikahu ki Whangaroa, me tā te Karauna tango whenua mai i a Ngatikahu ki Whangaroa mō ngā mahi nunui me te tohu i te tirohanga whenua. E kaha pōuri ana te Karauna mō ngā pānga tāpiripiri o āna mahi tērā i tango i a Ngatikahu ki Whangaroa ōna pae hira, wāhitapu me ngā urupā o ō koutou tūpuna, ā, ko te mutunga iho tata kore nei ō koutou whenua:
 - (d) I whakaturea e te Karauna ngā ture me ngā kaupapahere takakino i tukituki i te oranga o Ngatikahu ki Whangaroa, i tīkai hoki i te rangatiratanga o Ngatikahu ki Whangaroa. E kaha pōuri ana anō hoki te Karauna mō āna mahi tērā i whai takoha atu ki te ngaromanga o te tino rangatiratanga o Ngatikahu ki Whangaroa, i tūkino rā hoki i ngā hanganga ā-iwi o Ngatikahu ki Whangaroa:
-- (e) E rīpenetā ana te Karauna mō āna tūkino o mua i whakawhiua ki runga i a koutou. Mā tēnei whakataunga e tūmanako ana te Karauna ki te whakaora i tōna hōnore me te hiki i te wairua whakamau tika o Ngatikahu ki Whangaroa. E tāria ana e te Karauna te hanga i tētahi whanaungatanga hou, mauroa tonu ki a Ngatikahu ki Whangaroa, ko te ngākau pono, te wairua whakaute tētahi i tētahi, te kōtuinga me ngā mātāpono o te Tiriti o Waitangi/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) ngā pūtake.
+- (e) E rīpenetā ana te Karauna mō āna tūkino o mua i whakawhiua ki runga i a koutou. Mā tēnei whakataunga e tūmanako ana te Karauna ki te whakaora i tōna hōnore me te hiki i te wairua whakamau tika o Ngatikahu ki Whangaroa. E tāria ana e te Karauna te hanga i tētahi whanaungatanga hou, mauroa tonu ki a Ngatikahu ki Whangaroa, ko te ngākau pono, te wairua whakaute tētahi i tētahi, te kōtuinga me ngā mātāpono o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ngā pūtake.
 
 ### Interpretation provisions
 
@@ -369,10 +369,16 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day:
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day:
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday:
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 - (d) the days observed as the anniversaries of the provinces of Auckland and Wellington.
+
+<details><summary>Amendment history</summary>
+
+- Section 12 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
+
+</details>
 
 <a id="DLM6774901"></a>
 
@@ -426,7 +432,7 @@ In this Act, unless the context otherwise requires,—
 (2) The historical claims are every claim that Ngatikahu ki Whangaroa or a representative entity had on or before the settlement date, or may have after the settlement date, and that—
 
 - (a) is founded on a right arising—
-  - (i) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) or its principles; or
+  - (i) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) or its principles; or
   - (ii) under legislation; or
   - (iii) at common law (including aboriginal title or customary law); or
   - (iv) from a fiduciary duty; or
@@ -507,7 +513,7 @@ In this Act, unless the context otherwise requires,—
 
 (1) This section amends the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367).
 
-(2) In Schedule 3, insert in its appropriate alphabetical order “Ngatikahu ki Whangaroa Claims Settlement Act 2017, section 15(4) to (6)”.
+(2) In [Schedule 3](../1975/114-treaty-of-waitangi-act-1975.md#DLM1347539), insert in its appropriate alphabetical order “Ngatikahu ki Whangaroa Claims Settlement Act 2017, section 15(4) to (6)”.
 
 2017-08-22
 
@@ -717,7 +723,7 @@ In this subpart,—
 
 **statutory acknowledgement** means the acknowledgement made by the Crown in [section 28](#DLM6774956) in respect of the statutory areas, on the terms set out in this subpart
 
-**statutory area** means an area described in Schedule 1, the general location of which is indicated on the deed plan for that area
+**statutory area** means an area described in [Schedule 1](#DLM6775061), the general location of which is indicated on the deed plan for that area
 
 **statutory plan**—
 
@@ -1531,7 +1537,7 @@ Each cultural redress property vested under this subpart is subject to, or has t
 
 (2) The official geographic name of the Crown protected area is discontinued in respect of the land, or the part of the land, and the Board must amend the Gazetteer accordingly.
 
-(3) In this section, **Board**, **Crown protected area**, **Gazetteer**, and **official geographic name** have the meanings given in section 4 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008.
+(3) In this section, **Board**, **Crown protected area**, **Gazetteer**, and **official geographic name** have the meanings given in [section 4](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065420) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008.
 
 ### Further provisions applying to reserve properties
 
@@ -1767,6 +1773,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
