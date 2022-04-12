@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Maori Commercial Aquaculture Claims Settlement Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/107/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/107/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 21 December 2004
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry for Primary Industries .
+This Act is administered by the Ministry for Primary Industries.
 
 <a id="DLM324352"></a>
 
@@ -101,6 +101,8 @@ In this Act, unless the context otherwise requires,—
 
 **regional council** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
+**relevant iwi**, in relation to an allocation of assets, means those iwi in a region who, in the trustee's opinion, are directly affected by the allocation
+
 **reservation** has the same meaning as in [section 186C](../1996/88-fisheries-act-1996.md#DLM397982) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
 
 **sale** includes—
@@ -128,6 +130,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **region**: inserted, on 1 October 2011, by [section 4(2)](../2011/69-maori-commercial-aquaculture-claims-settlement-amendment-act-2011.md#DLM3960640) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
 - Section 4 **regional agreement**: inserted, on 30 March 2010, by [section 5](../2010/8-maori-commercial-aquaculture-claims-settlement-regional-agreements-amendment.md#DLM2015612) of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
 - Section 4 **regional council**: inserted, on 28 September 2008, by [section 4(6)](../2008/94-maori-commercial-aquaculture-claims-settlement-amendment-act-2008.md#DLM1629401) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
+- Section 4 **relevant iwi**: inserted, on 12 April 2022, by [section 4](../2022/15-maori-commercial-aquaculture-claims-settlement-amendment-act-2022.md#LMS383898) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2022 (2022 No 15).
 
 </details>
 
@@ -438,7 +441,7 @@ The Crown’s obligations under [sections 9 to 18](#DLM324399) apply and must be
 (2) However, a settlement asset that is an authorisation does lapse if—
 
 - (a) a resource consent application for aquaculture activities has been declined in respect of the space that is subject to the authorisation; or
-- (b) a resource consent has been cancelled under section 116A(3) or (7) of the Resource Management Act 1991.
+- (b) a resource consent has been cancelled under [section 116A(3) or (7)](../1991/69-resource-management-act-1991.md#DLM4119044) of the Resource Management Act 1991.
 
 (3) If an authorisation that is a settlement asset is transferred and (as a result of the transfer) it ceases to be a settlement asset, the authorisation lapses 2 years after the date on which the holder gives a notice of transfer of the authorisation to the regional council under [section 165S](../1991/69-resource-management-act-1991.md#DLM236063) of the Resource Management Act 1991.
 
@@ -962,7 +965,7 @@ The iwi aquaculture register must be available for access upon request by—
 - (a) only to iwi whose territory abuts the coastline of the region in which the assets are situated; and
 - (b) in accordance with settlement assets allocation entitlements determined and registered under [section 31](#DLM324532).
 
-(3) The trustee must not determine settlement assets allocation entitlements in relation to a region until all iwi entitled to make a claim for assets in the region have had iwi aquaculture organisations recognised by the trustee.
+(3) The trustee must not determine settlement assets allocation entitlements in relation to a region until all iwi entitled to make a claim for assets in the region have had iwi aquaculture organisations recognised by the trustee, except in circumstances where the trustee exercises the discretion under [section 49B](#LMS679584).
 
 (4) During the period specified in subsection (4A), the trustee may determine settlement assets allocation entitlements only on the basis of a written agreement of all the iwi aquaculture organisations for the region.
 
@@ -976,6 +979,7 @@ The iwi aquaculture register must be available for access upon request by—
 <details><summary>Amendment history</summary>
 
 - Section 45(1): substituted, on 1 October 2011, by [section 15(1)](../2011/69-maori-commercial-aquaculture-claims-settlement-amendment-act-2011.md#DLM3960661) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
+- Section 45(3): amended, on 12 April 2022, by [section 5](../2022/15-maori-commercial-aquaculture-claims-settlement-amendment-act-2022.md#LMS383899) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2022 (2022 No 15).
 - Section 45(4): amended, on 1 October 2011, by [section 15(2)](../2011/69-maori-commercial-aquaculture-claims-settlement-amendment-act-2011.md#DLM3960661) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
 - Section 45(4A): inserted, on 1 October 2011, by [section 15(3)](../2011/69-maori-commercial-aquaculture-claims-settlement-amendment-act-2011.md#DLM3960661) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
 
@@ -1025,29 +1029,156 @@ In reaching an agreement for the purposes of [sections 48](#DLM324553) and [49](
 (2) A settlement asset may be allocated only in accordance with—
 
 - (a) an agreement of the iwi aquaculture organisations of all the relevant iwi; or
-- (b) failing that agreement, a determination made under [sections 52 to 55](#DLM324564).
+- (b) failing that agreement,—
+  - (i) a determination under [sections 52 to 55](#DLM324564); or
+  - (ii) an exercise of the trustee’s discretion under [section 49B](#LMS679584).
 
-(3) After the allocation of a settlement asset under subsection (2), the trustee must transfer the settlement assets to the iwi aquaculture organisations concerned in accordance with the agreement or determination, as the case may be.
+(3) After the allocation of a settlement asset under subsection (2), the trustee must transfer the settlement assets to the iwi aquaculture organisations concerned in accordance with the agreement, determination, or exercise of discretion, as the case may be.
 
 (4) However, subsection (3) does not prevent the trustee from transferring a settlement asset in accordance with [section 50](#DLM324555).
+
+<details><summary>Amendment history</summary>
+
+- Section 48(2)(b): replaced, on 12 April 2022, by [section 6(1)](../2022/15-maori-commercial-aquaculture-claims-settlement-amendment-act-2022.md#LMS383900) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2022 (2022 No 15).
+- Section 48(3): amended, on 12 April 2022, by [section 6(2)](../2022/15-maori-commercial-aquaculture-claims-settlement-amendment-act-2022.md#LMS383900) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2022 (2022 No 15).
+
+</details>
 
 <a id="DLM324554"></a>
 
 #### 49 Partial allocation of settlement assets
 
-(1) An iwi aquaculture organisation may request the trustee to make a partial allocation of settlement assets if the iwi's allocation entitlement for the settlement assets has been determined, but the entitlement of 1 or more other iwi to the settlement assets is yet to be determined.
+(1) An iwi aquaculture organisation may request the trustee to make a partial allocation of settlement assets if—
+
+- (a) the iwi’s allocation entitlement for the settlement assets has been determined, but the entitlement of 1 or more other iwi to the settlement assets is yet to be determined; or
+- (b) the iwi’s allocation entitlement to a portion, but not all, of the settlement assets has been determined; or
+- (c) the trustee has earlier made an allocation and transfer under [section 49B(1)](#LMS679584) and subsequently the relevant iwi aquaculture organisations have reached agreement on allocation of the residual assets.
 
 (2) The trustee may make a partial allocation of settlement assets only in accordance with—
 
 - (a) an agreement of the iwi aquaculture organisations of all the relevant iwi; or
-- (b) failing that agreement, a determination under [sections 52 to 55](#DLM324564).
+- (b) failing that agreement,—
+  - (i) a determination under [sections 52 to 55](#DLM324564); or
+  - (ii) an exercise of the trustee’s discretion under [section 49B](#LMS679584).
 
 (3) If the trustee makes a partial allocation of settlement assets under this section, the trustee—
 
-- (a) must transfer settlement assets to the iwi aquaculture organisations whose entitlement to the assets has been determined; but
-- (b) must not transfer settlement assets to the iwi aquaculture organisations whose entitlement to the assets has not been determined.
+- (a) must transfer settlement assets to any iwi aquaculture organisation—
+  - (i) whose entitlement to the assets has been determined; or
+  - (ii) in respect of which the trustee’s discretion has been exercised in accordance with [section 49B](#LMS679584) and who has requested in writing that the trustee do so; but
+- (b) must not transfer settlement assets in respect of which the conditions set out in paragraph (a)(i) or (ii) have not been met.
 
 (4) However, subsection (3) does not prevent the trustee from transferring a settlement asset in accordance with [section 50](#DLM324555).
+
+(5) A partial allocation under subsection (2) must specify the relevant iwi aquaculture organisations with respect to the residual assets.
+
+<details><summary>Amendment history</summary>
+
+- Section 49: replaced, on 12 April 2022, by [section 7](../2022/15-maori-commercial-aquaculture-claims-settlement-amendment-act-2022.md#LMS383907) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2022 (2022 No 15).
+
+</details>
+
+<a id="LMS679582"></a>
+
+#### 49A Circumstances in which trustee has discretion to allocate and transfer assets
+
+The discretion provided to the trustee in [section 49B](#LMS679584) may be exercised—
+
+- (a) when the period specified in [section 45(4A)](#DLM324550)—
+  - (i) has expired at least 12 months earlier; or
+  - (ii) has not commenced because—
+    - (A) the trustee has not recognised an iwi aquaculture organisation for 1 or more iwi of the region; and
+    - (B) 24 months have passed since the first of the settlement assets for the region was allocated to the trustee; and
+- (b) if any iwi aquaculture organisation does not hold the registered settlement assets allocation entitlements—
+  - (i) that are determined and registered under [section 31](#DLM324532), as referred to in [section 45(2)(b)](#DLM324550); or
+  - (ii) that are determined in accordance with [section 49B](#LMS679584), as referred to in [section 48(2)(b)(ii)](#DLM324553); or
+  - (iii) that are determined in accordance with [sections 52 to 55](#DLM324564), as referred to in [section 49(2)(b)(i)](#DLM324554); or
+  - (iv) by the agreement of the iwi aquaculture organisations of all the relevant iwi in respect of the allocation of the settlement assets.
+
+<details><summary>Amendment history</summary>
+
+- Section 49A: inserted, on 12 April 2022, by [section 7](../2022/15-maori-commercial-aquaculture-claims-settlement-amendment-act-2022.md#LMS383907) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2022 (2022 No 15).
+
+</details>
+
+<a id="LMS679584"></a>
+
+#### 49B Discretion to allocate and transfer assets
+
+(1) In the circumstances specified in [section 49A](#LMS679582), the trustee may, in accordance with [section 48(3)](#DLM324553), allocate and transfer any settlement assets to any iwi aquaculture organisation.
+
+(2) However, a transfer of settlement assets under subsection (1) must be made in proportion to the length of coastline of the relevant iwi who agree on a partial allocation and that the trustee is satisfied is unlikely to be disputed.
+
+(3) This section overrides anything to the contrary in [sections 44 to 49](#DLM324549).
+
+<details><summary>Amendment history</summary>
+
+- Section 49B: inserted, on 12 April 2022, by [section 7](../2022/15-maori-commercial-aquaculture-claims-settlement-amendment-act-2022.md#LMS383907) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2022 (2022 No 15).
+
+</details>
+
+<a id="LMS679585"></a>
+
+#### 49C Limitations applying if iwi aquaculture organisation receives settlement assets under section 49B
+
+(1) An iwi aquaculture organisation, or a new organisation recognised in place of that organisation under [section 33(2)](#DLM324535), to which settlement assets in the form of authorisations or coastal permits are transferred under [section 49B](#LMS679584)—
+
+- (a) must not sell, exchange, or otherwise transfer the assets until it holds registered settlement assets allocation entitlements for the assets; and
+- (b) must transfer the relevant portion of those assets to another iwi aquaculture organisation that becomes entitled to any portion of the assets, as a result of holding a registered settlement assets allocation entitlement,—
+  - (i) without consideration or compensation; and
+  - (ii) within 12 months after being notified of the entitlement.
+
+(2) This section applies in addition to, and does not limit, [section 50](#DLM324555).
+
+<details><summary>Amendment history</summary>
+
+- Section 49C: inserted, on 12 April 2022, by [section 7](../2022/15-maori-commercial-aquaculture-claims-settlement-amendment-act-2022.md#LMS383907) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2022 (2022 No 15).
+
+</details>
+
+<a id="LMS679586"></a>
+
+#### 49D Notification of determination to allocate and transfer assets under section 49B
+
+When the trustee has determined to allocate and transfer assets in accordance with [section 49B](#LMS679584), the trustee must notify, in writing, the iwi aquaculture organisations of the relevant iwi and, if a relevant iwi does not have an iwi aquaculture organisation, any recognised iwi organisation of the iwi, of—
+
+- (a) the nature of the determination that has been made; and
+- (b) the principal reasons for the determination; and
+- (c) the right to dispute the determination under [section 49E](#LMS679587).
+
+<details><summary>Amendment history</summary>
+
+- Section 49D: inserted, on 12 April 2022, by [section 7](../2022/15-maori-commercial-aquaculture-claims-settlement-amendment-act-2022.md#LMS383907) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2022 (2022 No 15).
+
+</details>
+
+<a id="LMS679587"></a>
+
+#### 49E Implementation of determination
+
+(1) The trustee must not implement a determination made under [section 49B](#LMS679584) unless—
+
+- (a) 30 working days have passed since notice of the determination was given under [section 49D](#LMS679586); and
+- (b) within that time, no iwi aquaculture organisation of a relevant iwi or recognised iwi organisation (for a relevant iwi that does not have an iwi aquaculture organisation) has initiated the dispute resolution process under [sections 53 to 55](#DLM324565).
+
+(2) A dispute under [section 52(ca)](#DLM324564) must be notified within the period referred to in subsection (1)(a) to—
+
+- (a) the trustee; and
+- (b) the iwi aquaculture organisations of all relevant iwi; and
+- (c) the recognised iwi organisation of a relevant iwi that does not have an iwi aquaculture organisation.
+
+(3) Despite subsection (1), the trustee may implement a determination under [section 49B](#LMS679584) at any time—
+
+- (a) to the extent that it can be implemented without depriving an iwi aquaculture organisation of a relevant iwi or recognised iwi organisation (for a relevant iwi that does not have an iwi aquaculture organisation) that disputes the determination of the benefit of the dispute resolution process under [sections 53 to 55](#DLM324565) or any remedy available under the process; or
+- (b) if the iwi aquaculture organisation of each relevant iwi or each recognised iwi organisation (for relevant iwi that do not have an iwi aquaculture organisation) notifies the trustee in writing within the period referred to in subsection (1)(a) that the organisation does not intend to invoke the dispute resolution process.
+
+(4) A waiver notified in accordance with subsection (3)(b) is binding on the iwi aquaculture organisation or recognised iwi organisation that issues it.
+
+<details><summary>Amendment history</summary>
+
+- Section 49E: inserted, on 12 April 2022, by [section 7](../2022/15-maori-commercial-aquaculture-claims-settlement-amendment-act-2022.md#LMS383907) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2022 (2022 No 15).
+
+</details>
 
 <a id="DLM324555"></a>
 
@@ -1119,9 +1250,16 @@ In reaching an agreement for the purposes of [sections 48](#DLM324553) and [49](
 - (a) between the trustee and an iwi over whether an organisation should be recognised or continue to be recognised by the trustee as an iwi aquaculture organisation:
 - (b) between iwi aquaculture organisations over information to be used to support a claim under [Schedule 1](#DLM324574):
 - (c) between the trustee and 1 or more iwi aquaculture organisations over a determination of settlement assets allocation entitlements under [section 45(4)](#DLM324550) or of a coastline or harbour settlement assets allocation entitlement under [Schedule 1](#DLM324574):
+- (ca) between the trustee and 1 or more iwi aquaculture organisations or a recognised iwi organisation (for a relevant iwi that does not have an iwi aquaculture organisation) over an exercise of the trustee’s discretion under [section 49B](#LMS679584) (including, with respect to a partial allocation under [section 49](#DLM324554), the trustee’s specification of which iwi aquaculture organisations are relevant iwi aquaculture organisations under section 49(5)):
 - (d) between iwi aquaculture organisations over the proportional allocation of entitlements to be attributed to iwi in relation to a harbour listed in [Schedule 2](#DLM324702):
 - (e) between iwi aquaculture organisations over the allocation of settlement assets under [section 48](#DLM324553) or [section 49](#DLM324554):
 - (f) between an adult member of an iwi and the iwi over whether, in relation to a matter within the scope of this Act, a decision, act, or omission of the iwi's aquaculture organisation complies or is consistent with this Act or the constitutional documents or policies of the iwi aquaculture organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 52(ca): inserted, on 12 April 2022, by [section 8](../2022/15-maori-commercial-aquaculture-claims-settlement-amendment-act-2022.md#LMS383908) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2022 (2022 No 15).
+
+</details>
 
 <a id="DLM324565"></a>
 
@@ -1590,39 +1728,6 @@ The calculation of coastline lengths must be based on the following decision rul
 
 </details>
 
-**Maori Commercial Aquaculture Claims Settlement Amendment Act 2011**
-
-2011-09-12
-
-see section 2
-
-<a id="DLM4116222"></a>
-
-#### 1 Title
-
-This Act is the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011.
-
-<a id="DLM4116223"></a>
-
-#### 2 Commencement
-
-(1) Section 7(2) and (3) come into force on the day on which this Act receives the Royal assent.
-
-(2) The rest of this Act comes into force on 1 October 2011.
-
-<a id="DLM4116228"></a>
-
-#### 7 New heading and sections 7 to 16A substituted
-
-(1) *Amendment(s) incorporated in the Act(s)*.
-
-(2) On and from the commencement of this subsection until the commencement of subsection (1), the Minister may by notice in the *Gazette* declare space in the coastal marine area to be an aquaculture settlement area as if section 12, as inserted by subsection (1), were in force.
-
-(3) However, no notice in the *Gazette* under subsection (2) comes into force until—
-
-- (a) the commencement of subsection (1); or
-- (b) any later date that is specified in the notice.
-
 **Notes**
 
 ### 1 General
@@ -1640,6 +1745,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Maori Commercial Aquaculture Claims Settlement Amendment Act 2022](../2022/15-maori-commercial-aquaculture-claims-settlement-amendment-act-2022.md#LMS383888) (2022 No 15)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
