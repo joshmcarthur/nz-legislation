@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/98/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/98/en/2022-04-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 29 September 2008
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 <a id="DLM1375530"></a>
 
@@ -114,7 +114,7 @@ This Act binds the Crown.
 - (b) defines terms used in this Act, including key terms such as Affiliate and Affiliate historical claims; and
 - (c) provides that the settlement of the Affiliate historical claims is final, and deals with related issues, including—
   - (i) a statement of the effect of the settlement on the jurisdiction of a court, tribunal, or other judicial body in considering the Affiliate historical claims; and
-  - (ii) provision for consequential amendments to the Treaty of Waitangi Act 1975; and
+  - (ii) provision for consequential amendments to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367); and
   - (iii) a statement of the effect of the settlement on certain memorials; and
   - (iv) miscellaneous matters relating to the settlement, namely, the exclusion of the limit on the duration of a trust, the timing of actions or matters provided for in this Act, and access to the deed of settlement.
 
@@ -171,9 +171,9 @@ The text of the acknowledgements, as set out in the deed of settlement, is as fo
 
 - (a) it did not consult with the Affiliate on native land legislation prior to its enactment; and
 - (b) the operation and impact of the native land laws, in particular the awarding of land to individuals and the enabling of individuals to deal with that land without reference to the iwi and hapu, made the lands of the Affiliate more susceptible to partition, fragmentation, and alienation. This contributed to the erosion of the traditional tribal structures of the Affiliate, which were based on collective tribal and hapu custodianship of land; and
-- (c) it failed to take steps to adequately protect the traditional tribal structures of the Affiliate, and this had a prejudicial effect on the Affiliate and was a breach of the Treaty of Waitangi and its principles.
+- (c) it failed to take steps to adequately protect the traditional tribal structures of the Affiliate, and this had a prejudicial effect on the Affiliate and was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
-(3) The Crown acknowledges that the combined effect of certain Crown actions meant that the Crown failed to actively protect the interests of the Affiliate in the land they wished to retain, and that this was a breach of the Treaty of Waitangi and its principles. The actions include—
+(3) The Crown acknowledges that the combined effect of certain Crown actions meant that the Crown failed to actively protect the interests of the Affiliate in the land they wished to retain, and that this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles. The actions include—
 
 - (a) the Crown’s use of payments for land before title to the land was determined by the Native Land Court:
 - (b) the aggressive purchase techniques employed on occasion by the Crown:
@@ -183,7 +183,7 @@ The text of the acknowledgements, as set out in the deed of settlement, is as fo
 
 - (a) a large amount of Affiliate land has been alienated since 1840; and
 - (b) the combined effect of the Crown’s actions and omissions has left some of the Affiliate virtually landless; and
-- (c) its failure to ensure that all members of the Affiliate were left with sufficient land for their present and future needs was a breach of the Treaty of Waitangi and its principles.
+- (c) its failure to ensure that all members of the Affiliate were left with sufficient land for their present and future needs was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (5) The Crown acknowledges that lands of particular significance to the Affiliate, including land at Te Ariki, Okere Falls, and lands with geothermal surface features at Orakei Korako and Rotorua Airport, were taken under public works legislation. The Crown acknowledges that these takings have impeded the ability of the Affiliate to exercise control over its taonga and wahi tapu and maintain and foster spiritual connections with those ancestral lands. This has resulted in a sense of grievance among the Affiliate that still exists today.
 
@@ -202,7 +202,7 @@ The text of the acknowledgements, as set out in the deed of settlement, is as fo
 - (a) Affiliate expectations of an ongoing and mutually beneficial relationship with the Crown were not always realised; and
 - (b) twentieth-century land development did not always provide the economic opportunities and benefits that the Affiliate expected.
 
-(9) The Crown acknowledges that the Affiliate has been loyal to the Crown in honouring its obligations and responsibilities under the Treaty of Waitangi, especially, but not exclusively, in war service overseas by some of its members. The Crown pays tribute to the contribution made by the Affiliate to the defence of the nation.
+(9) The Crown acknowledges that the Affiliate has been loyal to the Crown in honouring its obligations and responsibilities under the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009), especially, but not exclusively, in war service overseas by some of its members. The Crown pays tribute to the contribution made by the Affiliate to the defence of the nation.
 
 <a id="DLM1375543"></a>
 
@@ -212,7 +212,7 @@ The text of the apology, as set out in the deed of settlement, is as follows:
 
 (1) The Crown recognises the efforts and struggles of the ancestors of the Affiliate in pursuit of their claims for redress, justice, and compensation and makes this apology to the members of the Affiliate, to their ancestors, and to their descendants.
 
-(2) The Crown profoundly regrets and unreservedly apologises to the Affiliate for the breaches of the Treaty of Waitangi and its principles, acknowledged in [section 7](#DLM1375542).
+(2) The Crown profoundly regrets and unreservedly apologises to the Affiliate for the breaches of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles, acknowledged in [section 7](#DLM1375542).
 
 (3) The Crown profoundly regrets and unreservedly apologises for the cumulative effect of its actions over the generations, which have undermined tribal structures and had a damaging impact on the landholdings and development of the Affiliate.
 
@@ -264,7 +264,7 @@ In this Act, unless the context otherwise requires,—
 
 **business day** means the period from 9 am to 5 pm on any day of the week other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, ANZAC Day, the Sovereign’s Birthday, and Labour Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (b) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 - (ba) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (c) the days observed as the anniversaries of the provinces of Wellington and Auckland
@@ -272,7 +272,7 @@ In this Act, unless the context otherwise requires,—
 **collective group** means any group that is—
 
 - (a) listed in [section 11(1)(a)](#DLM1375717); and
-- (b) defined in Part 1 of [Schedule 1](#DLM1375957)
+- (b) defined in [Part 1](#DLM1375958) of Schedule 1
 
 **commercial redress property** means—
 
@@ -348,7 +348,7 @@ In this Act, unless the context otherwise requires,—
 - (a) means the geothermal energy and geothermal water (within the meaning given to them in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991) located in the Rotorua region geothermal system; but
 - (b) does not include any geothermal energy or geothermal water above the ground on land that is not owned by the Crown
 
-**geothermal statutory acknowledgement** means the acknowledgement made by the Crown under [section 36](#DLM1375768) in relation to a geothermal resource, on the terms set out in [sections 36](#DLM1375768) to 42 and [44](#DLM1375780) to 46
+**geothermal statutory acknowledgement** means the acknowledgement made by the Crown under [section 36](#DLM1375768) in relation to a geothermal resource, on the terms set out in [sections 36 to 42](#DLM1375768) and [44 to 46](#DLM1375780)
 
 **Heritage New Zealand Pouhere Taonga** means the Crown entity established by [section 9](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005508) of the Heritage New Zealand Pouhere Taonga Act 2014
 
@@ -437,7 +437,7 @@ In this Act, unless the context otherwise requires,—
 
 **Rotorua region geothermal system** means the geothermal system within the boundary generally indicated on SO 364723, including the areas set out in Part 2 of [Schedule 3](#DLM1376017)(but which is not intended to establish the precise boundary of the geothermal system)
 
-**school site** means the fee simple estate in a property described in Part 5 of [Schedule 6](#DLM1376026)
+**school site** means the fee simple estate in a property described in [Part 5](#DLM1622409) of Schedule 6
 
 **settlement date** means the date that is 20 business days after the date specified in the Order in Council made under [section 2(2)](#DLM1375535)
 
@@ -445,9 +445,9 @@ In this Act, unless the context otherwise requires,—
 
 **statements of association** means the statements referred to in [sections 27](#DLM1375754) and [36](#DLM1375768)
 
-**statutory acknowledgement** means the acknowledgement made by the Crown in [section 27](#DLM1375754) in respect of a statutory area, on the terms set out in [sections 28](#DLM1375756) to 32, [34](#DLM1375763), and [35](#DLM1375765)
+**statutory acknowledgement** means the acknowledgement made by the Crown in [section 27](#DLM1375754) in respect of a statutory area, on the terms set out in [sections 28 to 32](#DLM1375756), [34](#DLM1375763), and [35](#DLM1375765)
 
-**statutory area** means an area described in Part 1 of [Schedule 3](#DLM1376017), the general location of which is indicated on the SO plan referred to in relation to that area in that part of that schedule (but which is not intended to establish the precise boundary of the statutory area)
+**statutory area** means an area described in [Part 1](#DLM1622403) of Schedule 3, the general location of which is indicated on the SO plan referred to in relation to that area in that part of that schedule (but which is not intended to establish the precise boundary of the statutory area)
 
 **statutory plan**—
 
@@ -457,7 +457,7 @@ In this Act, unless the context otherwise requires,—
 **taonga tūturu**—
 
 - (a) has the meaning given to it in [section 2(1)](../1975/41-antiquities-act-1975.md#DLM432125) of the Protected Objects Act 1975; and
-- (b) includes ngā taonga tūturu (which has the meaning given to it in section 2(1) of that Act)
+- (b) includes ngā taonga tūturu (which has the meaning given to it in [section 2(1)](../1975/41-antiquities-act-1975.md#DLM432125) of that Act)
 
 **taonga tūturu protocol** means a protocol issued by the Minister for Arts, Culture and Heritage under [section 21(1)(a)](#DLM1375744) that—
 
@@ -483,6 +483,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 10 **business day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 10 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 10 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 10 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
@@ -495,7 +496,7 @@ In this Act, unless the context otherwise requires,—
 
 (1) In this Act, **Affiliate**—
 
-- (a) means the Iwi and Hapu of Te Arawa affiliated to the Te Pumautanga o Te Arawa trust, comprising the following collective groups (each of whom is defined in Part 1 of [Schedule 1](#DLM1375957)):
+- (a) means the Iwi and Hapu of Te Arawa affiliated to the Te Pumautanga o Te Arawa trust, comprising the following collective groups (each of whom is defined in [Part 1](#DLM1375958) of Schedule 1):
   - (i) Ngati Ngararanui (including Ngati Tamahika and Ngati Tuteaiti); and
   - (ii) Ngati Kearoa Ngati Tuara; and
   - (iii) Ngati Tura–Ngati Te Ngakau; and
@@ -509,7 +510,7 @@ In this Act, unless the context otherwise requires,—
   - (xi) Ngati Tarawhai; and
 - (b) includes every individual in a collective group.
 
-(2) In this Act, **Affiliate Ancestor** means any of the following individuals (each of whom is defined in Part 2 of [Schedule 1](#DLM1375957)):
+(2) In this Act, **Affiliate Ancestor** means any of the following individuals (each of whom is defined in [Part 2](#DLM1375981) of Schedule 1):
 
 - (a) Ngati Ngararanui Ancestor:
 - (b) Ngati Kearoa Ngati Tuara Ancestor:
@@ -523,7 +524,7 @@ In this Act, unless the context otherwise requires,—
 - (j) Ngati Rongomai Ancestor:
 - (k) Ngati Tarawhai Ancestor.
 
-(3) For the purposes of Part 2 of [Schedule 1](#DLM1375957), **customary rights** means rights according to the Affiliate tikanga, including rights—
+(3) For the purposes of [Part 2](#DLM1375981) of Schedule 1, **customary rights** means rights according to the Affiliate tikanga, including rights—
 
 - (a) to occupy land in the area of interest; and
 - (b) in relation to the use of—
@@ -544,7 +545,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) means every claim (whether or not the claim has arisen or been considered, researched, registered, notified, or made by or on the settlement date) that the Affiliate (or a representative entity) had at, or at any time before, the settlement date, or may have at any time after the settlement date, and that—
   - (i) is founded on a right arising—
-    - (A) from the Treaty of Waitangi or its principles; or
+    - (A) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) or its principles; or
     - (B) under legislation; or
     - (C) at common law (including aboriginal title and customary law); or
     - (D) from fiduciary duty; or
@@ -553,19 +554,19 @@ In this Act, unless the context otherwise requires,—
     - (A) by, or on behalf of, the Crown; or
     - (B) by or under legislation; and
 - (b) includes every claim to the Waitangi Tribunal to which paragraph (a) applies, including—
-  - (i) all claims that relate exclusively to the Affiliate (or a representative entity), including those listed in Part 1 of [Schedule 2](#DLM1376004); and
-  - (ii) in the case of claims that relate both to the Affiliate (or a representative entity) and others, the claims listed in Part 2 of [Schedule 2](#DLM1376004).
+  - (i) all claims that relate exclusively to the Affiliate (or a representative entity), including those listed in [Part 1](#DLM1622400) of Schedule 2; and
+  - (ii) in the case of claims that relate both to the Affiliate (or a representative entity) and others, the claims listed in [Part 2](#DLM1622401) of Schedule 2.
 
-(2) However, **Affiliate historical claims** does not include the claims listed in Part 3 of [Schedule 2](#DLM1376004).
+(2) However, **Affiliate historical claims** does not include the claims listed in [Part 3](#DLM1622402) of Schedule 2.
 
 (3) Subsection (1)(a) is not limited by subsection (1)(b).
 
 (4) To avoid doubt, **Affiliate historical claims** includes Wai 32 and Wai 94, but only the parts of those claims that—
 
 - (a) relate to the Affiliate (or a representative entity); and
-- (b) have not been settled by the deeds or agreements referred to in clauses 4 and 5 of Part 3 of [Schedule 2](#DLM1376004).
+- (b) have not been settled by the deeds or agreements referred to in clauses 4 and 5 of [Part 3](#DLM1622402) of Schedule 2.
 
-(5) To avoid doubt, **Affiliate historical claims** does not include any claim submitted to the Waitangi Tribunal in accordance with the Treaty of Waitangi Act 1975 in respect of the airspace over, or the flight paths to, Rotorua airport.
+(5) To avoid doubt, **Affiliate historical claims** does not include any claim submitted to the Waitangi Tribunal in accordance with the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) in respect of the airspace over, or the flight paths to, Rotorua airport.
 
 <a id="DLM1375725"></a>
 
@@ -596,13 +597,13 @@ In this Act, unless the context otherwise requires,—
 
 #### 14 Amendment to Treaty of Waitangi Act 1975
 
-[Section 15](#DLM1375730) amends the Treaty of Waitangi Act 1975.
+[Section 15](#DLM1375730) amends the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367).
 
 <a id="DLM1375730"></a>
 
 #### 15 Schedule 3 amended
 
-[Schedule 3](../1975/114-treaty-of-waitangi-act-1975.md#DLM1347539) of the Treaty of Waitangi Act 1975 is amended by inserting the following item in its appropriate alphabetical order: “Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008, [section 13(3)](#DLM1375727) and (4).”
+[Schedule 3](../1975/114-treaty-of-waitangi-act-1975.md#DLM1347539) of the Treaty of Waitangi Act 1975 is amended by inserting the following item in its appropriate alphabetical order: “Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008, section 13(3) and (4).”
 
 OIC SR 2009/115 2009-06-04
 
@@ -771,7 +772,7 @@ Protocols do not restrict—
 
 (1) The Crown must comply with a protocol while it is in force.
 
-(2) If the Crown fails, without good cause, to comply with a protocol, the trustees may, subject to the Crown Proceedings Act 1950, enforce the protocol.
+(2) If the Crown fails, without good cause, to comply with a protocol, the trustees may, subject to the [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466), enforce the protocol.
 
 (3) Despite subsection (2), damages or any form of monetary compensation are not available as a remedy for failure by the Crown to comply with a protocol.
 
@@ -786,10 +787,10 @@ Protocols do not restrict—
 
 (1) The DOC protocol does not have the effect of granting, creating, or providing evidence of an estate or interest in, or rights relating to, land held, managed, or administered, or flora or fauna managed or administered, under the—
 
-- (a) Conservation Act 1987; or
-- (b) other statutes listed in Schedule 1 of that Act.
+- (a) [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609); or
+- (b) other statutes listed in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act.
 
-(2) The fisheries protocol does not have the effect of granting, creating, or providing evidence of an estate or interest in, or rights relating to, assets or other property rights (including in respect of fish, aquatic life, and seaweed) held, managed, or administered under the Fisheries Act 1996, the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992, the Maori Commercial Aquaculture Claims Settlement Act 2004, the Maori Fisheries Act 2004, or the Te Arawa Lakes Settlement Act 2006.
+(2) The fisheries protocol does not have the effect of granting, creating, or providing evidence of an estate or interest in, or rights relating to, assets or other property rights (including in respect of fish, aquatic life, and seaweed) held, managed, or administered under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191), the [Treaty of Waitangi (Fisheries Claims) Settlement Act 1992](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281432), the [Maori Commercial Aquaculture Claims Settlement Act 2004](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348), the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463), or the [Te Arawa Lakes Settlement Act 2006](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381397).
 
 (3) The taonga tūturu protocol does not have the effect of granting, creating, or providing evidence of an estate or interest in, or rights relating to, taonga tūturu.
 
@@ -842,11 +843,11 @@ Protocols do not restrict—
 
 (1) The only purposes of the statutory acknowledgement are to—
 
-- (a) require relevant consent authorities, the Environment Court, and Heritage New Zealand Pouhere Taonga to have regard to the statutory acknowledgement, as provided for in [sections 29](#DLM1375757) to 31; and
+- (a) require relevant consent authorities, the Environment Court, and Heritage New Zealand Pouhere Taonga to have regard to the statutory acknowledgement, as provided for in [sections 29 to 31](#DLM1375757); and
 - (b) require relevant consent authorities to forward summaries of resource consent applications to the trustees, as provided for in [section 33](#DLM1375762); and
 - (c) enable the trustees and a member of the Affiliate to cite the statutory acknowledgement as evidence of the association of the Affiliate with the relevant statutory areas, as provided for in [section 34](#DLM1375763).
 
-(2) This section does not limit [sections 44](#DLM1375780) to 46.
+(2) This section does not limit [sections 44 to 46](#DLM1375780).
 
 <details><summary>Amendment history</summary>
 
@@ -858,9 +859,9 @@ Protocols do not restrict—
 
 #### 29 Relevant consent authorities to have regard to statutory acknowledgement
 
-(1) On and from the effective date, a relevant consent authority must have regard to the statutory acknowledgement relating to a statutory area in forming an opinion in accordance with [sections 93](../1991/69-resource-management-act-1991.md#DLM234301) to 94C of the Resource Management Act 1991 as to whether the trustees are persons who may be adversely affected by the granting of a resource consent for activities within, adjacent to, or directly affecting the statutory area.
+(1) On and from the effective date, a relevant consent authority must have regard to the statutory acknowledgement relating to a statutory area in forming an opinion in accordance with [sections 93 to 94C](../1991/69-resource-management-act-1991.md#DLM234301) of the Resource Management Act 1991 as to whether the trustees are persons who may be adversely affected by the granting of a resource consent for activities within, adjacent to, or directly affecting the statutory area.
 
-(2) Subsection (1) does not limit the obligations of a relevant consent authority under the Resource Management Act 1991.
+(2) Subsection (1) does not limit the obligations of a relevant consent authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <a id="DLM1375758"></a>
 
@@ -868,7 +869,7 @@ Protocols do not restrict—
 
 (1) On and from the effective date, the Environment Court must have regard to the statutory acknowledgement relating to a statutory area in determining under [section 274](../1991/69-resource-management-act-1991.md#DLM237755) of the Resource Management Act 1991 whether the trustees are persons having an interest in proceedings greater than the public generally in respect of an application for a resource consent for activities within, adjacent to, or directly affecting the statutory area.
 
-(2) Subsection (1) does not limit the obligations of the Environment Court under the Resource Management Act 1991.
+(2) Subsection (1) does not limit the obligations of the Environment Court under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <a id="DLM1375759"></a>
 
@@ -895,7 +896,7 @@ Protocols do not restrict—
 
 (2) The attachment of information under subsection (1) to a statutory plan—
 
-- (a) must include the relevant provisions of [sections 27](#DLM1375754) to 34 in full, the description of the statutory areas, and the statements of association; and
+- (a) must include the relevant provisions of [sections 27 to 34](#DLM1375754) in full, the description of the statutory areas, and the statements of association; and
 - (b) is for the purpose of public information only, and the information is not—
   - (i) part of the statutory plan, unless adopted by the relevant consent authority; or
   - (ii) subject to the provisions of [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991, unless adopted as part of the statutory plan under subparagraph (i).
@@ -909,7 +910,7 @@ Protocols do not restrict—
 (2) The information provided under subsection (1) must be—
 
 - (a) the same as would be given under [section 93](../1991/69-resource-management-act-1991.md#DLM234301) of the Resource Management Act 1991 to persons likely to be adversely affected, or as may be agreed between the trustees and the relevant consent authority; and
-- (b) provided as soon as is reasonably practicable after the application is received, and before a determination is made in accordance with [sections 93](../1991/69-resource-management-act-1991.md#DLM234301) to 94C of the Resource Management Act 1991.
+- (b) provided as soon as is reasonably practicable after the application is received, and before a determination is made in accordance with [sections 93 to 94C](../1991/69-resource-management-act-1991.md#DLM234301) of the Resource Management Act 1991.
 
 (3) The trustees may, by notice in writing to a relevant consent authority,—
 
@@ -920,7 +921,7 @@ Protocols do not restrict—
 
 (5) This section does not affect the obligation of a relevant consent authority to—
 
-- (a) notify an application in accordance with [sections 93](../1991/69-resource-management-act-1991.md#DLM234301) to 94C of the Resource Management Act 1991:
+- (a) notify an application in accordance with [sections 93 to 94C](../1991/69-resource-management-act-1991.md#DLM234301) of the Resource Management Act 1991:
 - (b) form an opinion as to whether the trustees are persons who may be adversely affected under those sections.
 
 <a id="DLM1375763"></a>
@@ -990,15 +991,15 @@ If a statutory acknowledgement relates to a river, the **river**—
 - (b) require relevant consent authorities to forward summaries of certain kinds of resource consent applications to the trustees, as provided for in [section 41](#DLM1375774); and
 - (c) enable the trustees and a member of the Affiliate to cite the geothermal statutory acknowledgement as evidence of the association of the Affiliate with the relevant geothermal resource, as provided for in [section 42](#DLM1375775).
 
-(2) This section does not limit [sections 44](#DLM1375780) to 46.
+(2) This section does not limit [sections 44 to 46](#DLM1375780).
 
 <a id="DLM1375771"></a>
 
 #### 38 Relevant consent authorities to have regard to geothermal statutory acknowledgement
 
-(1) On and from the effective date, a relevant consent authority must have regard to the geothermal statutory acknowledgement in forming an opinion in accordance with [sections 93](../1991/69-resource-management-act-1991.md#DLM234301) to 94C of the Resource Management Act 1991 as to whether the trustees are persons who may be adversely affected by the granting of a resource consent under [section 14](../1991/69-resource-management-act-1991.md#DLM231974) of the Resource Management Act 1991 in respect of the geothermal resource.
+(1) On and from the effective date, a relevant consent authority must have regard to the geothermal statutory acknowledgement in forming an opinion in accordance with [sections 93 to 94C](../1991/69-resource-management-act-1991.md#DLM234301) of the Resource Management Act 1991 as to whether the trustees are persons who may be adversely affected by the granting of a resource consent under [section 14](../1991/69-resource-management-act-1991.md#DLM231974) of the Resource Management Act 1991 in respect of the geothermal resource.
 
-(2) Subsection (1) does not limit the obligations of a relevant consent authority under the Resource Management Act 1991.
+(2) Subsection (1) does not limit the obligations of a relevant consent authority under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <a id="DLM1375772"></a>
 
@@ -1006,7 +1007,7 @@ If a statutory acknowledgement relates to a river, the **river**—
 
 (1) On and from the effective date, the Environment Court must have regard to the geothermal statutory acknowledgement in determining under [section 274](../1991/69-resource-management-act-1991.md#DLM237755) of the Resource Management Act 1991 whether the trustees are persons having an interest in proceedings greater than the public generally in respect of an application for a resource consent under [section 14](../1991/69-resource-management-act-1991.md#DLM231974) of the Resource Management Act 1991 in respect of the geothermal resource.
 
-(2) Subsection (1) does not limit the obligations of the Environment Court under the Resource Management Act 1991.
+(2) Subsection (1) does not limit the obligations of the Environment Court under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <a id="DLM1375773"></a>
 
@@ -1016,7 +1017,7 @@ If a statutory acknowledgement relates to a river, the **river**—
 
 (2) The attachment of information under subsection (1) to a statutory plan—
 
-- (a) must include the relevant provisions of [sections 36](#DLM1375768) to 42 in full, a description of the Rotorua region geothermal system, and the statement of association; and
+- (a) must include the relevant provisions of [sections 36 to 42](#DLM1375768) in full, a description of the Rotorua region geothermal system, and the statement of association; and
 - (b) is for the purpose of public information only, and the information is not—
   - (i) part of the statutory plan, unless adopted by the relevant consent authority; or
   - (ii) subject to the provisions of [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991, unless adopted as part of the statutory plan under subparagraph (i).
@@ -1030,7 +1031,7 @@ If a statutory acknowledgement relates to a river, the **river**—
 (2) The information provided under subsection (1) must be—
 
 - (a) the same as would be given under [section 93](../1991/69-resource-management-act-1991.md#DLM234301) of the Resource Management Act 1991 to persons likely to be adversely affected, or as may be agreed between the trustees and the relevant consent authority; and
-- (b) provided as soon as is reasonably practicable after the application is received, and before a determination is made in accordance with [sections 93](../1991/69-resource-management-act-1991.md#DLM234301) to 94C of the Resource Management Act 1991.
+- (b) provided as soon as is reasonably practicable after the application is received, and before a determination is made in accordance with [sections 93 to 94C](../1991/69-resource-management-act-1991.md#DLM234301) of the Resource Management Act 1991.
 
 (3) The trustees may, by notice in writing to a relevant consent authority,—
 
@@ -1041,7 +1042,7 @@ If a statutory acknowledgement relates to a river, the **river**—
 
 (5) This section does not affect the obligation of a relevant consent authority to—
 
-- (a) notify an application in accordance with [sections 93](../1991/69-resource-management-act-1991.md#DLM234301) to 94C of the Resource Management Act 1991:
+- (a) notify an application in accordance with [sections 93 to 94C](../1991/69-resource-management-act-1991.md#DLM234301) of the Resource Management Act 1991:
 - (b) form an opinion as to whether the trustees are persons who may be adversely affected under those sections.
 
 <a id="DLM1375775"></a>
@@ -1110,7 +1111,7 @@ Except as expressly provided in this subpart, the statutory acknowledgement, geo
 
 #### 47 Amendment to Resource Management Act 1991
 
-[Section 48](#DLM1375785) amends the Resource Management Act 1991.
+[Section 48](#DLM1375785) amends the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <a id="DLM1375785"></a>
 
@@ -1165,9 +1166,9 @@ The Crown acknowledges the Affiliate values in relation to each of the whenua ra
 
 - (a) require the New Zealand Conservation Authority and relevant Conservation Boards to have regard to the Affiliate values and the protection principles, as provided for in [section 54](#DLM1375802); and
 - (b) require the New Zealand Conservation Authority to give the trustees an opportunity to make submissions, as provided for in [section 56](#DLM1375804); and
-- (c) enable the taking of action under [sections 58](#DLM1375806) to 62.
+- (c) enable the taking of action under [sections 58 to 62](#DLM1375806).
 
-(2) This section does not limit [sections 65](#DLM1375813) to 67.
+(2) This section does not limit [sections 65 to 67](#DLM1375813).
 
 <a id="DLM1375801"></a>
 
@@ -1229,7 +1230,7 @@ If the trustees advise the New Zealand Conservation Authority in writing that th
 - (b) the protection principles as soon as practicable after the settlement date; and
 - (c) any changes to the protection principles agreed under [section 53(3)](#DLM1375801) as soon as practicable after the amendment has been effected.
 
-(2) The Director-General may notify in the *Gazette* any action (including any action set out in paragraph 5 in each of the whenua rahui in Part 5 of Schedule 3 of the deed of settlement) taken or intended to be taken under any of [sections 59](#DLM1375807) to 61.
+(2) The Director-General may notify in the *Gazette* any action (including any action set out in paragraph 5 in each of the whenua rahui in Part 5 of Schedule 3 of the deed of settlement) taken or intended to be taken under any of [sections 59 to 61](#DLM1375807).
 
 (3) The Director-General must notify in the *Gazette* any action taken or intended to be taken under [section 62](#DLM1375810).
 
@@ -1421,9 +1422,9 @@ The Crown acknowledges the Affiliate values in relation to the specially classif
 
 - (a) require the Rotorua District Council to have regard to the protection principles, as provided for in [section 73](#DLM1375828); and
 - (b) require the Rotorua District Council to consult with the trustees, as provided for in [section 74](#DLM1375829); and
-- (c) enable the taking of action under [sections 73](#DLM1375828) to 76.
+- (c) enable the taking of action under [sections 73 to 76](#DLM1375828).
 
-(2) This section does not limit [sections 72](#DLM1375827) to 81.
+(2) This section does not limit [sections 72 to 81](#DLM1375827).
 
 <a id="DLM1375827"></a>
 
@@ -1474,7 +1475,7 @@ The Minister of Conservation must notify in the *Gazette*—
 
 #### 77 Existing classification of specially classified reserve
 
-The purpose or classification of an area under the Reserves Act 1977 is not affected by the fact that the area is, or is within, a specially classified reserve.
+The purpose or classification of an area under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) is not affected by the fact that the area is, or is within, a specially classified reserve.
 
 <a id="DLM1375833"></a>
 
@@ -1639,7 +1640,7 @@ In this Act, **cultural redress property** means any of the following sites, and
 
 #### 89 Pateko Island
 
-(1) The reservation of Pateko Island under the Reserves Act 1977 is revoked.
+(1) The reservation of Pateko Island under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) is revoked.
 
 (2) The fee simple estate in Pateko Island vests in the trustees.
 
@@ -1647,7 +1648,7 @@ In this Act, **cultural redress property** means any of the following sites, and
 
 #### 90 Te Koutu Pa
 
-(1) The reservation of Te Koutu Pa under the Reserves Act 1977 is revoked.
+(1) The reservation of Te Koutu Pa under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) is revoked.
 
 (2) The fee simple estate in Te Koutu Pa vests in the trustees.
 
@@ -1655,7 +1656,7 @@ In this Act, **cultural redress property** means any of the following sites, and
 
 #### 91 Okataina Lodge site
 
-(1) The reservation of the Okataina Lodge site under the Reserves Act 1977 is revoked.
+(1) The reservation of the Okataina Lodge site under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) is revoked.
 
 (2) The fee simple estate in the Okataina Lodge site vests in the trustees.
 
@@ -1667,7 +1668,7 @@ In this Act, **cultural redress property** means any of the following sites, and
 
 #### 92 Okataina Outdoor Education Centre site
 
-(1) The reservation of the Okataina Outdoor Education Centre site under the Reserves Act 1977 is revoked.
+(1) The reservation of the Okataina Outdoor Education Centre site under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) is revoked.
 
 (2) The fee simple estate in the Okataina Outdoor Education Centre site vests in the trustees.
 
@@ -1685,7 +1686,7 @@ In this Act, **cultural redress property** means any of the following sites, and
 
 (3) [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544) of the Public Finance Act 1989 is amended by inserting the following item in its appropriate alphabetical order: “Te Ariki trust”.
 
-(4) To avoid doubt, the obligations of the Te Ariki trust under the Public Finance Act 1989 are the responsibility of the trustees of the Te Ariki trust.
+(4) To avoid doubt, the obligations of the Te Ariki trust under the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) are the responsibility of the trustees of the Te Ariki trust.
 
 (5) The Te Ariki trust is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
 
@@ -1695,7 +1696,7 @@ In this Act, **cultural redress property** means any of the following sites, and
 
 #### 94 Te Ariki site
 
-(1) The reservation of the Te Ariki site under the Reserves Act 1977 is revoked.
+(1) The reservation of the Te Ariki site under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) is revoked.
 
 (2) An undivided half share of the fee simple estate in the Te Ariki site vests in the trustees of the Te Pumautanga o Te Arawa trust and an undivided half share of the fee simple estate in the Te Ariki site vests in the trustees of the Te Ariki trust as tenants in common.
 
@@ -1708,7 +1709,7 @@ In this Act, **cultural redress property** means any of the following sites, and
 
 #### 95 Punaromia site
 
-(1) The reservation of the Punaromia site under the Reserves Act 1977 is revoked.
+(1) The reservation of the Punaromia site under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) is revoked.
 
 (2) The fee simple estate in the Punaromia site vests in the trustees.
 
@@ -1718,7 +1719,7 @@ In this Act, **cultural redress property** means any of the following sites, and
 
 #### 96 Site on Horohoro Bluff
 
-(1) The site on Horohoro Bluff ceases to be a conservation area under the Conservation Act 1987.
+(1) The site on Horohoro Bluff ceases to be a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
 
 (2) The fee simple estate in the site on Horohoro Bluff vests in the trustees.
 
@@ -1750,7 +1751,7 @@ In this Act, **cultural redress property** means any of the following sites, and
 
 #### 99 Te Wairoa
 
-(1) The reservation of Te Wairoa under the Reserves Act 1977 is revoked.
+(1) The reservation of Te Wairoa under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) is revoked.
 
 (2) The fee simple estate in Te Wairoa vests in the trustees.
 
@@ -1785,7 +1786,7 @@ In this Act, **cultural redress property** means any of the following sites, and
 
 #### 101 Beds of Lakes Rotongata (Mirror Lake) and Rotoatua
 
-(1) The reservation of the beds of Lakes Rotongata (Mirror Lake) and Rotoatua under the Reserves Act 1977 is revoked.
+(1) The reservation of the beds of Lakes Rotongata (Mirror Lake) and Rotoatua under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) is revoked.
 
 (2) The fee simple estate in the beds of Lakes Rotongata (Mirror Lake) and Rotoatua vests in the trustees.
 
@@ -1809,7 +1810,7 @@ In this Act, **cultural redress property** means any of the following sites, and
 
 (1) [Section 23](../1989/99-crown-forest-assets-act-1989.md#DLM192338) of the Crown Forest Assets Act 1989 applies in relation to the Moerangi site, at all times (including before the settlement date),—
 
-- (a) despite the site not being Crown forest land and not being returned to Maori ownership in accordance with section 36 of that Act; and
+- (a) despite the site not being Crown forest land and not being returned to Maori ownership in accordance with [section 36](../1989/99-crown-forest-assets-act-1989.md#DLM192358) of that Act; and
 - (b) as if references to the licensor were references to the owner of the fee simple estate in the site.
 
 (2) The fee simple estate in the Moerangi site vests in the trustees.
@@ -1827,7 +1828,7 @@ In this Act, **cultural redress property** means any of the following sites, and
 
 (1) [Section 23](../1989/99-crown-forest-assets-act-1989.md#DLM192338) of the Crown Forest Assets Act 1989 applies in relation to Kakapiko, at all times (including before the settlement date),—
 
-- (a) despite the site not being Crown forest land and not being returned to Maori ownership in accordance with section 36 of that Act; and
+- (a) despite the site not being Crown forest land and not being returned to Maori ownership in accordance with [section 36](../1989/99-crown-forest-assets-act-1989.md#DLM192358) of that Act; and
 - (b) as if references to the licensor were references to the owner of the fee simple estate in the site.
 
 (2) The fee simple estate in Kakapiko vests in the trustees.
@@ -1878,7 +1879,7 @@ In this Act, **cultural redress property** means any of the following sites, and
 
 (6) An easement granted in accordance with subsection (5) is—
 
-- (a) enforceable in accordance with its terms, despite the provisions of the Reserves Act 1977; and
+- (a) enforceable in accordance with its terms, despite the provisions of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304); and
 - (b) to be treated as having been granted in accordance with that Act.
 
 (7) In the lease of the Wai-o-Tapu site dated 22 October 1969, the terms of which are incorporated into the deed of renewal of that lease dated 25 September 2000 between the Crown and Waiotapu Thermal Tourist Park Limited, references to the District Manager of the Tourist Department, the General Manager, the Minister of Tourist and Health Resorts, and the Governor-General are to be read as references to the Lessor.
@@ -1891,7 +1892,7 @@ In this Act, **cultural redress property** means any of the following sites, and
 
 (1) This section takes effect on the date specified in the Order in Council made under [section 2(1)](#DLM1375535).
 
-(2) The Tourist and Health Resorts Control Act 1908 ceases to apply to Roto-a-Tamaheke Reserve.
+(2) The [Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060) ceases to apply to Roto-a-Tamaheke Reserve.
 
 (3) The reservation of Roto-a-Tamaheke Reserve as a recreation reserve subject to [section 17](../1977/66-reserves-act-1977.md#DLM444605) of the Reserves Act 1977 is revoked.
 
@@ -1907,7 +1908,7 @@ In this Act, **cultural redress property** means any of the following sites, and
 
 (1) This section takes effect on the date specified in the Order in Council made under [section 2(1)](#DLM1375535).
 
-(2) The Tourist and Health Resorts Control Act 1908 ceases to apply to Whakarewarewa Thermal Springs Reserve.
+(2) The [Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060) ceases to apply to Whakarewarewa Thermal Springs Reserve.
 
 (3) [Schedule 2](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175096) of the Tourist and Health Resorts Control Act 1908 is amended by omitting the item “Whakarewarewa Thermal Springs Reserve”.
 
@@ -1921,7 +1922,7 @@ In this Act, **cultural redress property** means any of the following sites, and
 
 (8) Subsections (4) to (7) are subject to the trustees granting to the New Zealand Maori Arts and Crafts Institute a registrable lease of Whakarewarewa Thermal Springs Reserve in the form set out in Part 7 of Schedule 2 of the deed of settlement.
 
-(9) The following documents are enforceable in accordance with their terms, despite the provisions of the Reserves Act 1977 and the Tourist and Health Resorts Control Act 1908, and are to be treated as having been granted in accordance with those Acts:
+(9) The following documents are enforceable in accordance with their terms, despite the provisions of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) and the [Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060), and are to be treated as having been granted in accordance with those Acts:
 
 - (a) a registrable lease of Whakarewarewa Thermal Springs Reserve granted in accordance with subsection (8):
 - (b) a registrable variation of lease—
@@ -1929,11 +1930,11 @@ In this Act, **cultural redress property** means any of the following sites, and
   - (ii) entered into by the Crown and the New Zealand Maori Arts and Crafts Institute in the form set out in Part 6 of Schedule 2 of the deed of settlement:
 - (c) a registrable lease of Section 101 Block I Tarawera Survey District granted by the Crown to the New Zealand Maori Arts and Crafts Institute in the form set out in Part 8 of Schedule 2 of the deed of settlement.
 
-(10) The lessor of the lease referred to in subsection (8) is entitled to receive and use the annual rent payable under the lease for any purpose, despite the provisions of the Reserves Act 1977.
+(10) The lessor of the lease referred to in subsection (8) is entitled to receive and use the annual rent payable under the lease for any purpose, despite the provisions of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
 
 (11) The Minister of Tourism may execute any or all of the documents referred to in subsection (9) on behalf of the New Zealand Maori Arts and Crafts Institute as lessee.
 
-(12) A document executed under subsection (11) has effect as if it were properly executed by the New Zealand Maori Arts and Crafts Institute as lessee in accordance with the New Zealand Maori Arts and Crafts Institute Act 1963 and any rules made under that Act.
+(12) A document executed under subsection (11) has effect as if it were properly executed by the New Zealand Maori Arts and Crafts Institute as lessee in accordance with the [New Zealand Maori Arts and Crafts Institute Act 1963](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) and any rules made under that Act.
 
 OIC SR 2010/364 2010-11-18
 
@@ -2020,7 +2021,7 @@ The vesting of each cultural redress property is subject to any encumbrances lis
 - (d) Roto-a-Tamaheke Reserve:
 - (e) Whakarewarewa Thermal Springs Reserve.
 
-(2) The vesting of the fee simple estate in a cultural redress property under this Part is a disposition for the purposes of [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but sections 24(2A), 24A, and 24AA of that Act do not apply to the disposition.
+(2) The vesting of the fee simple estate in a cultural redress property under this Part is a disposition for the purposes of [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but [sections 24(2A)](../1987/65-conservation-act-1987.md#DLM104699), [24A](../1987/65-conservation-act-1987.md#DLM104910), and [24AA](../1987/65-conservation-act-1987.md#DLM104914) of that Act do not apply to the disposition.
 
 (3) Despite subsection (2),—
 
@@ -2044,18 +2045,18 @@ The vesting of each cultural redress property is subject to any encumbrances lis
 
 (1) The Registrar-General must record on the computer freehold register for—
 
-- (a) each of the following properties that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but that section 24 of that Act does not apply:
+- (a) each of the following properties that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but that [section 24](../1987/65-conservation-act-1987.md#DLM104699) of that Act does not apply:
   - (i) Pateko Island; and
   - (ii) Te Koutu Pa; and
   - (iii) the Te Ariki site; and
-- (b) the Lake Rotokawa site that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but that section 24 of that Act does not apply to Sections 1 and 2 SO 384463; and
-- (c) a reserve site that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but that section 24 of that Act does not apply, and that the land is subject to [sections 112(4)](#DLM1375888) and [117](#DLM1375895) of this Act; and
-- (d) a school site that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but that section 24 of that Act does not apply, and that the land is subject to [section 112(5)](#DLM1375888) of this Act; and
+- (b) the Lake Rotokawa site that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but that [section 24](../1987/65-conservation-act-1987.md#DLM104699) of that Act does not apply to Sections 1 and 2 SO 384463; and
+- (c) a reserve site that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but that [section 24](../1987/65-conservation-act-1987.md#DLM104699) of that Act does not apply, and that the land is subject to [sections 112(4)](#DLM1375888) and [117](#DLM1375895) of this Act; and
+- (d) a school site that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but that [section 24](../1987/65-conservation-act-1987.md#DLM104699) of that Act does not apply, and that the land is subject to [section 112(5)](#DLM1375888) of this Act; and
 - (e) the Punaromia site that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but that the marginal strip is reduced to a width of 10 metres; and
 - (f) the beds of Lakes Rotongata (Mirror Lake) and Rotoatua that [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 does not apply; and
 - (g) any other cultural redress property that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987.
 
-(2) A notification made under subsection (1) that land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 is to be treated as having been made in compliance with section 24D(1) of that Act.
+(2) A notification made under subsection (1) that land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 is to be treated as having been made in compliance with [section 24D(1)](../1987/65-conservation-act-1987.md#DLM104928) of that Act.
 
 (3) If the reservation, under this Part, of a reserve site is revoked in relation to—
 
@@ -2079,7 +2080,7 @@ The vesting of each cultural redress property is subject to any encumbrances lis
 
 #### 114 Application of Reserves Act 1977 to reserve sites
 
-(1) The trustees of the Te Pumautanga o Te Arawa trust are the administering body of a reserve site for the purposes of the Reserves Act 1977.
+(1) The trustees of the Te Pumautanga o Te Arawa trust are the administering body of a reserve site for the purposes of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
 
 (2) [Sections 48A](../1977/66-reserves-act-1977.md#DLM444702), [114](../1977/66-reserves-act-1977.md#DLM445052), and [115](../1977/66-reserves-act-1977.md#DLM445059) of the Reserves Act 1977 apply to a reserve site, despite sections 48A(6), 114(5), and 115(6) of that Act.
 
@@ -2133,13 +2134,13 @@ The vesting of each cultural redress property is subject to any encumbrances lis
 
 #### 117 Subsequent transfer of reserve land
 
-(1) This section applies to all, or the part, of a reserve site that, at any time after vesting under this Part in the trustees of the Te Pumautanga o Te Arawa trust, remains a reserve under the Reserves Act 1977 (the **reserve land**).
+(1) This section applies to all, or the part, of a reserve site that, at any time after vesting under this Part in the trustees of the Te Pumautanga o Te Arawa trust, remains a reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) (the **reserve land**).
 
 (2) The fee simple estate in the reserve land may be transferred to any other person only in accordance with this section, despite any other enactment or rule of law.
 
 (3) The Minister of Conservation must give written consent to the transfer of the fee simple estate in the reserve land to another person or persons (the **new owners**) if, upon written application, the registered proprietors of the reserve land satisfy the Minister that the new owners are able to—
 
-- (a) comply with the requirements of the Reserves Act 1977; and
+- (a) comply with the requirements of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304); and
 - (b) perform the duties of an administering body under that Act.
 
 (4) The Registrar-General must, upon receiving the documents specified in subsection (5), register the new owners as the proprietors of the fee simple estate in the reserve land.
@@ -2152,7 +2153,7 @@ The vesting of each cultural redress property is subject to any encumbrances lis
 
 (6) The new owners, from the time of registration under subsection (4),—
 
-- (a) are the administering body of the reserve land for the purposes of the Reserves Act 1977; and
+- (a) are the administering body of the reserve land for the purposes of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304); and
 - (b) hold the reserve land for the same reserve purposes as it was held by the administering body immediately before the transfer.
 
 (7) Despite subsections (1) and (2), this section does not apply to the transfer of the fee simple estate in reserve land if—
@@ -2197,7 +2198,7 @@ In this Act,—
 
 (1) This section takes effect on the Pikiao vesting date.
 
-(2) The reservation of Matawhaura (part of the Lake Rotoiti Scenic Reserve) as a scenic reserve subject to section 19 of the Reserves Act 1977 is revoked.
+(2) The reservation of Matawhaura (part of the Lake Rotoiti Scenic Reserve) as a scenic reserve subject to [section 19](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977 is revoked.
 
 (3) The fee simple estate in Matawhaura (part of the Lake Rotoiti Scenic Reserve) vests in the Pikiao entity.
 
@@ -2209,7 +2210,7 @@ In this Act,—
 
 (7) The vesting of Matawhaura (part of the Lake Rotoiti Scenic Reserve) and Otari Pa is subject to any encumbrances that affect each property on the Pikiao vesting date.
 
-(8) [Sections 111](#DLM1375886) to 115 and [117](#DLM1375895) apply to Matawhaura (part of the Lake Rotoiti Scenic Reserve) and Otari Pa as if—
+(8) [Sections 111 to 115](#DLM1375886) and [117](#DLM1375895) apply to Matawhaura (part of the Lake Rotoiti Scenic Reserve) and Otari Pa as if—
 
 - (a) each site were a cultural redress property; and
 - (b) references to the trustees of the Te Pumautanga o Te Arawa trust were references to the Pikiao entity; and
@@ -2227,7 +2228,7 @@ In this Act,—
 
 #### 120 Interpretation
 
-In [sections 121](#DLM1375923) to 123,—
+In [sections 121 to 123](#DLM1375923),—
 
 **airport land** means the land described by that name in [Schedule 7](#DLM1376037)
 
@@ -2246,10 +2247,10 @@ In [sections 121](#DLM1375923) to 123,—
 - (a) the day after the airport lease is surrendered or terminated in respect of the Karamuramu Baths land and the esplanade land; or
 - (b) the day after the airport lease expires.
 
-(2) The Karamuramu Baths land and the esplanade land are set aside as an esplanade reserve under the Resource Management Act 1991, in that—
+(2) The Karamuramu Baths land and the esplanade land are set aside as an esplanade reserve under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), in that—
 
-- (a) the land is set aside as a local purpose reserve for esplanade purposes under the Reserves Act 1977; and
-- (b) the Rotorua District Council is the administering body of the reserve for the purposes of the Reserves Act 1977.
+- (a) the land is set aside as a local purpose reserve for esplanade purposes under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304); and
+- (b) the Rotorua District Council is the administering body of the reserve for the purposes of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
 
 (3) The special classification and acknowledgement applied by [sections 69](#DLM1375824) and [70](#DLM1375825) to the reserve described in [Schedule 5](#DLM1376024) as the recreation reserve at Hannah’s Bay (including Otauira Swamp), apply also to the Karamuramu Baths land and the esplanade land, as if those 2 areas of land were part of that reserve.
 
@@ -2266,7 +2267,7 @@ In [sections 121](#DLM1375923) to 123,—
 
 #### 122 Karamuramu Baths land vests in trustees in fee simple
 
-(1) If the Karamuramu Baths land is set aside under [section 121(2)](#DLM1375923) on the day specified in [section 121(1)(a)](#DLM1375923), then the chief executive of the Rotorua District Council may, at any time, give written notice to the Director-General—
+(1) If the Karamuramu Baths land is set aside under [section 121(2)](#DLM1375923) on the day specified in section 121(1)(a), then the chief executive of the Rotorua District Council may, at any time, give written notice to the Director-General—
 
 - (a) that the Karamuramu Baths land is to vest in fee simple in the trustees; and
 - (b) specifying the date of the vesting in the trustees, which must be 5 business days after the date that the notice is given.
@@ -2296,7 +2297,7 @@ In [sections 121](#DLM1375923) to 123,—
 - (b) the cessation of the special classification of the Karamuramu Baths land; and
 - (c) the vesting of the Karamuramu Baths land in the trustees.
 
-(9) Subsection (8)(a) and (b) does not apply if the Karamuramu Baths land is set aside under [section 121(2)](#DLM1375923) on the day specified in [section 121(1)(b)](#DLM1375923).
+(9) Subsection (8)(a) and (b) does not apply if the Karamuramu Baths land is set aside under [section 121(2)](#DLM1375923) on the day specified in section 121(1)(b).
 
 (10) To avoid doubt, [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 does not apply to the vesting of the Karamuramu Baths land under subsection (5).
 
@@ -2331,7 +2332,7 @@ In [sections 121](#DLM1375923) to 123,—
 
 #### 124 The Crown authorised to do certain acts
 
-(1) To give effect to Part 12 of the deed of settlement, the Crown (acting by and through the Commissioner of Crown Lands in respect of land held under the Land Act 1948 and the chief executive of LINZ in all other cases) is authorised to do 1 or both of the following:
+(1) To give effect to Part 12 of the deed of settlement, the Crown (acting by and through the Commissioner of Crown Lands in respect of land held under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) and the chief executive of LINZ in all other cases) is authorised to do 1 or both of the following:
 
 - (a) transfer the fee simple estate in a commercial redress property to the trustees:
 - (b) sign a transfer instrument or other document, or do any other thing to effect a transfer.
@@ -2347,8 +2348,8 @@ In [sections 121](#DLM1375923) to 123,—
 (2) An easement granted in accordance with subsection (1) is—
 
 - (a) enforceable in accordance with its terms, despite [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987; and
-- (b) to be treated as having been granted in accordance with Part 3B of that Act; and
-- (c) registrable under section 17ZA(2) of that Act, as if it were a deed to which that provision applied.
+- (b) to be treated as having been granted in accordance with [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of that Act; and
+- (c) registrable under [section 17ZA(2)](../1987/65-conservation-act-1987.md#DLM104660) of that Act, as if it were a deed to which that provision applied.
 
 <a id="DLM1375931"></a>
 
@@ -2363,9 +2364,9 @@ In [sections 121](#DLM1375923) to 123,—
 
 (3) The authorised person may grant a covenant to arrange for the later creation of a computer freehold register for any land that is to be transferred to the trustees under Part 12 of the deed of settlement.
 
-(4) Despite the provisions of the Land Transfer Act 1952,—
+(4) Despite the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md),—
 
-- (a) the authorised person may request the Registrar-General to register a covenant (as referred to in subsection (3)) under the Land Transfer Act 1952 by creating a computer interest register; and
+- (a) the authorised person may request the Registrar-General to register a covenant (as referred to in subsection (3)) under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) by creating a computer interest register; and
 - (b) the Registrar-General must register the covenant in accordance with paragraph (a).
 
 (5) In this section, **authorised person** means a person authorised by the chief executive of the land holding agency.
@@ -2383,9 +2384,9 @@ In [sections 121](#DLM1375923) to 123,—
 
 - (a) limit [section 10](../1991/70-crown-minerals-act-1991.md#DLM246310) or [11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991; or
 - (b) affect other rights to subsurface minerals; or
-- (c) limit the rights and obligations of the Crown or a local authority in respect of geothermal resources under the Resource Management Act 1991 or any other enactment or rule of law.
+- (c) limit the rights and obligations of the Crown or a local authority in respect of geothermal resources under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or any other enactment or rule of law.
 
-(3) The transfer of a commercial redress property to the trustees is a disposition for the purposes of [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but sections 24(2A), 24A, and 24AA of that Act do not apply to the disposition.
+(3) The transfer of a commercial redress property to the trustees is a disposition for the purposes of [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but [sections 24(2A)](../1987/65-conservation-act-1987.md#DLM104699), [24A](../1987/65-conservation-act-1987.md#DLM104910), and [24AA](../1987/65-conservation-act-1987.md#DLM104914) of that Act do not apply to the disposition.
 
 (4) In exercising the powers conferred by [sections 124](#DLM1375929) and [133](#DLM1375940), the Crown is not required to comply with any other enactment that would otherwise regulate or apply to the transfer of a commercial redress property.
 
@@ -2407,7 +2408,7 @@ In [sections 121](#DLM1375923) to 123,—
 
 (2) However, although the licensed land does not cease to be Crown forest land until the fee simple estate in the land is registered in the trustees, neither the Crown nor any court or tribunal may do any thing or omit to do any thing if that act or omission would, between the settlement date and the date of registration, be—
 
-- (a) permitted by the Crown Forest Assets Act 1989; but
+- (a) permitted by the [Crown Forest Assets Act 1989](../1989/99-crown-forest-assets-act-1989.md#DLM191768); but
 - (b) inconsistent with Part 12 of the deed of settlement.
 
 <a id="DLM1375937"></a>
@@ -2470,7 +2471,7 @@ In [sections 121](#DLM1375923) to 123,—
 
 (1) A public right of way easement may be granted under [section 8](../1989/99-crown-forest-assets-act-1989.md#DLM192313) of the Crown Forest Assets Act 1989, and is enforceable in accordance with its terms, despite its subject matter.
 
-(2) [Sections 26](../1989/99-crown-forest-assets-act-1989.md#DLM192341) and [27](../1989/99-crown-forest-assets-act-1989.md#DLM192342) of the Crown Forest Assets Act 1989 apply, subject to any necessary modifications, to any variation, renewal, or cancellation under section 8(b) of that Act of a public right of way easement.
+(2) [Sections 26](../1989/99-crown-forest-assets-act-1989.md#DLM192341) and [27](../1989/99-crown-forest-assets-act-1989.md#DLM192342) of the Crown Forest Assets Act 1989 apply, subject to any necessary modifications, to any variation, renewal, or cancellation under [section 8(b)](../1989/99-crown-forest-assets-act-1989.md#DLM192313) of that Act of a public right of way easement.
 
 (3) The permission of a council under [section 348](../1974/66-local-government-act-1974.md#DLM420676) of the Local Government Act 1974 is not required for laying out, forming, granting, or reserving a private road, private way, or right of way under this section.
 
@@ -2486,7 +2487,7 @@ In [sections 121](#DLM1375923) to 123,—
 
 (2) On the actual deferred settlement date, the MAF forest land ceases to be Crown forest land and any Crown forestry assets associated with that land cease to be Crown forestry assets.
 
-(3) Despite the provisions of the Crown Forest Assets Act 1989, and to give effect to Part 12 of the deed of settlement in relation to the MAF forest land, the Crown (acting through the responsible Ministers) is authorised to do 1 or both of the following:
+(3) Despite the provisions of the [Crown Forest Assets Act 1989](../1989/99-crown-forest-assets-act-1989.md#DLM191768), and to give effect to Part 12 of the deed of settlement in relation to the MAF forest land, the Crown (acting through the responsible Ministers) is authorised to do 1 or both of the following:
 
 - (a) transfer the fee simple estate in the MAF forest land to the trustees:
 - (b) sign a transfer instrument or other document, or do any other thing to effect a transfer.
@@ -2958,7 +2959,7 @@ Wai 1357 (Rukingi Te Wharetutaki Haupapa claim).
 
 #### 1
 
-A claim that a member of the Affiliate, or an iwi, hapu, whanau, or subgroup referred to in any of the definitions of collective groups in Part 1 of [Schedule 1](#DLM1375957), may have that is, or is founded on, a right arising as a result of being descended from an ancestor who is not an Affiliate Ancestor.
+A claim that a member of the Affiliate, or an iwi, hapu, whanau, or subgroup referred to in any of the definitions of collective groups in [Part 1](#DLM1375958) of Schedule 1, may have that is, or is founded on, a right arising as a result of being descended from an ancestor who is not an Affiliate Ancestor.
 
 <a id="DLM1376009"></a>
 
@@ -3170,6 +3171,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
