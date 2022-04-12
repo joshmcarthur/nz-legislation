@@ -9,9 +9,9 @@ assent: "2018-09-13"
 
 # Iwi and Hapū of Te Rohe o Te Wairoa Claims Settlement Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/28-iwi-and-hapu-of-te-rohe-o-te-wairoa-claims-settlement-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/28-iwi-and-hapu-of-te-rohe-o-te-wairoa-claims-settlement-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/28-iwi-and-hapu-of-te-rohe-o-te-wairoa-claims-settlement-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/28/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/28-iwi-and-hapu-of-te-rohe-o-te-wairoa-claims-settlement-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/28-iwi-and-hapu-of-te-rohe-o-te-wairoa-claims-settlement-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/28-iwi-and-hapu-of-te-rohe-o-te-wairoa-claims-settlement-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/28/en/2022-04-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 13 September 2018
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -136,7 +136,7 @@ This Act binds the Crown.
 
 #### 8 Summary of historical account
 
-(1) The Crown did not take Te Tiriti o Waitangi/the Treaty of Waitangi to Te Rohe o Te Wairoa, so the iwi and hapū of Te Rohe o Te Wairoa had no opportunity to consider whether to sign it.
+(1) The Crown did not take [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) to Te Rohe o Te Wairoa, so the iwi and hapū of Te Rohe o Te Wairoa had no opportunity to consider whether to sign it.
 
 (2) Between 1864 and 1868, the Crown purchased about 83 000 acres in Te Rohe o Te Wairoa. It did not always adequately survey the blocks it purchased, or fully investigate who had customary rights in them; nor did it set aside adequate reserves.
 
@@ -169,26 +169,26 @@ This Act binds the Crown.
 - (a) it failed to investigate customary rights fully before completing the Mahia and Nuhaka purchases; and
 - (b) it failed to survey adequately the Mahia and Nuhaka blocks; and
 - (c) it failed to ensure adequate reserves were set aside for those with customary interests in the blocks the Crown purchased in 1864 and 1865; and
-- (d) its acts and omissions when purchasing land from the iwi and hapū of Te Rohe o Te Wairoa breached the Treaty of Waitangi and its principles.
+- (d) its acts and omissions when purchasing land from the iwi and hapū of Te Rohe o Te Wairoa breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Outbreak of war in 1865**
 
-(3) The Crown acknowledges that it was ultimately responsible for the outbreak of the war that began with the Crown attack on the Omaruhakeke kāinga on Christmas Day 1865, and the resulting loss of life and property. The Crown acknowledges that its actions were a breach of the Treaty of Waitangi and its principles. The Crown further acknowledges that those from the iwi and hapū of Te Rohe o Te Wairoa who opposed the Crown in this war were unfairly labelled as rebels.
+(3) The Crown acknowledges that it was ultimately responsible for the outbreak of the war that began with the Crown attack on the Omaruhakeke kāinga on Christmas Day 1865, and the resulting loss of life and property. The Crown acknowledges that its actions were a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles. The Crown further acknowledges that those from the iwi and hapū of Te Rohe o Te Wairoa who opposed the Crown in this war were unfairly labelled as rebels.
 
 **Confiscation and cession of land in 1867**
 
 (4) The Crown acknowledges that—
 
-- (a) some people from the iwi and hapū of Te Rohe o Te Wairoa with customary interests in the cession block did not give any consent to the 1867 deed of cession, and the effective confiscation of the interests of these people was wrongful and a breach of the Treaty of Waitangi and its principles; and
-- (b) those people from the iwi and hapū of Te Rohe o Te Wairoa who agreed to the 1867 deed of cession did so under duress, and the pressure applied by the Crown to secure this cession, and the resulting extinguishment of the customary interests of these people in the cession block, was a breach of the Treaty of Waitangi and its principles.
+- (a) some people from the iwi and hapū of Te Rohe o Te Wairoa with customary interests in the cession block did not give any consent to the 1867 deed of cession, and the effective confiscation of the interests of these people was wrongful and a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles; and
+- (b) those people from the iwi and hapū of Te Rohe o Te Wairoa who agreed to the 1867 deed of cession did so under duress, and the pressure applied by the Crown to secure this cession, and the resulting extinguishment of the customary interests of these people in the cession block, was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Summary executions of prisoners**
 
-(5) The Crown acknowledges that the summary executions by Crown forces of prisoners including Te Tuatini Tamaionarangi and Te Matenga Nehunehu in 1866 and Nama in 1868 during fighting in Te Rohe o Te Wairoa breached the Treaty of Waitangi and its principles and tarnished the honour of the Crown.
+(5) The Crown acknowledges that the summary executions by Crown forces of prisoners including Te Tuatini Tamaionarangi and Te Matenga Nehunehu in 1866 and Nama in 1868 during fighting in Te Rohe o Te Wairoa breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles and tarnished the honour of the Crown.
 
 **Detention without trial on the Chatham Islands**
 
-(6) The Crown acknowledges that the detention without trial of Moururangi of Ngāi Tamaterangi and at least 8 other individuals from the iwi and hapū of Te Rohe o Te Wairoa who suffered in harsh conditions on the Chatham Islands between 1866 and 1868 was an injustice and a breach of the Treaty of Waitangi and its principles.
+(6) The Crown acknowledges that the detention without trial of Moururangi of Ngāi Tamaterangi and at least 8 other individuals from the iwi and hapū of Te Rohe o Te Wairoa who suffered in harsh conditions on the Chatham Islands between 1866 and 1868 was an injustice and a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **The “4 southern blocks”**
 
@@ -197,15 +197,15 @@ This Act binds the Crown.
 - (a) urging the iwi and hapū of Te Rohe o Te Wairoa to sell this land to alleviate a boundary dispute that the Crown had significantly worsened by making arrangements about the “4 southern blocks” on the basis of an incorrect claim that they had been confiscated; and
 - (b) completing the purchase before seeking the consent or paying for the interests of Te Waru Tamatea and those with him in exile in the Bay of Plenty.
 
-(8) These acts and omissions meant that the Crown failed adequately to protect the interests of the iwi and hapū of Te Rohe o Te Wairoa and this was a breach of the Treaty of Waitangi and its principles.
+(8) These acts and omissions meant that the Crown failed adequately to protect the interests of the iwi and hapū of Te Rohe o Te Wairoa and this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Native land laws**
 
 (9) The Crown acknowledges that—
 
 - (a) it did not consult the iwi and hapū of Te Rohe o Te Wairoa about the introduction of the native land laws and the individualisation of title for which the native land laws provided; and
-- (b) in 1867 and 1868, the Native Land Court awarded ownership of numerous blocks in which the iwi and hapū of Te Rohe o Te Wairoa had interests to a maximum of 10 individual owners and, by allowing these owners to dispose of this land as their absolute property, the native land legislation did not reflect the Crown’s duty actively to protect the interests of the iwi and hapū of Te Rohe o Te Wairoa in these blocks, and this was a breach of the Treaty of Waitangi and its principles; and
-- (c) its failure to provide a means for the collective administration of the land of the iwi and hapū of Te Rohe o Te Wairoa in the native land legislation until 1894 was a breach of the Treaty of Waitangi and its principles.
+- (b) in 1867 and 1868, the Native Land Court awarded ownership of numerous blocks in which the iwi and hapū of Te Rohe o Te Wairoa had interests to a maximum of 10 individual owners and, by allowing these owners to dispose of this land as their absolute property, the native land legislation did not reflect the Crown’s duty actively to protect the interests of the iwi and hapū of Te Rohe o Te Wairoa in these blocks, and this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles; and
+- (c) its failure to provide a means for the collective administration of the land of the iwi and hapū of Te Rohe o Te Wairoa in the native land legislation until 1894 was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Tahora 2 secret survey**
 
@@ -214,19 +214,19 @@ This Act binds the Crown.
 - (a) it retrospectively authorised the secret survey of Tahora 2, which had been conducted without approval and contrary to survey regulations; and
 - (b) it was aware of significant opposition from Ngāti Kahungunu ki Te Wairoa to the survey, its authorisation, and subsequent court hearings; and
 - (c) Ngāti Hingānga then had to sell land they wished to retain to meet the resulting survey costs; and
-- (d) its failure to act with utmost good faith and honesty, and actively protect interests of Ngāti Hingānga in land they wished to retain, was in breach of the Treaty of Waitangi and its principles.
+- (d) its failure to act with utmost good faith and honesty, and actively protect interests of Ngāti Hingānga in land they wished to retain, was in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Tahora 2F2 Survey**
 
-(11) The Crown acknowledges that when it became aware that, because of a survey error, it had obtained 803 acres more land than it should have in Tahora 2F1, at the expense of the beneficial owners of Tahora 2F2, it refused to transfer this land to the beneficial owners of Tahora 2F2, and this was a breach of the Treaty of Waitangi and its principles.
+(11) The Crown acknowledges that when it became aware that, because of a survey error, it had obtained 803 acres more land than it should have in Tahora 2F1, at the expense of the beneficial owners of Tahora 2F2, it refused to transfer this land to the beneficial owners of Tahora 2F2, and this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Administration of the East Coast Native Trust**
 
-(12) The Crown acknowledges that it failed to provide for beneficial owners from the iwi and hapū of Te Rohe o Te Wairoa to be involved in the development of policy for the administration of their land vested in the East Coast Native Trust once it became clear that this Trust would have a long-term existence, and that this was a breach of the Treaty of Waitangi and its principles.
+(12) The Crown acknowledges that it failed to provide for beneficial owners from the iwi and hapū of Te Rohe o Te Wairoa to be involved in the development of policy for the administration of their land vested in the East Coast Native Trust once it became clear that this Trust would have a long-term existence, and that this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Compulsory vesting of Waipaoa 5**
 
-(13) The Crown acknowledges that the compulsory vesting of Waipaoa 5 in the Tairawhiti District Māori Land Board in 1906 was a breach of the Treaty of Waitangi and its principles.
+(13) The Crown acknowledges that the compulsory vesting of Waipaoa 5 in the Tairawhiti District Māori Land Board in 1906 was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Early twentieth century Crown purchases**
 
@@ -235,7 +235,7 @@ This Act binds the Crown.
 - (a) it made a sham of a provision in the native land laws for Māori to make land alienation decisions collectively, through meetings of assembled owners, by purchasing substantial quantities of land from individual owners after the owners had collectively decided not to sell; and
 - (b) it misused its monopoly powers by preventing some owners from completing negotiations to lease their land so that the Crown could purchase it; and
 - (c) it unilaterally reduced the price the owners of Waipaoa 5 had agreed to accept at a meeting of the assembled owners in 1910, and the impoverished owners had little choice but to accept the reduced price offered by the Crown in 1913; and
-- (d) the Crown’s actions were a breach of the Treaty of Waitangi and its principles.
+- (d) the Crown’s actions were a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (15) The Crown acknowledges that some of the iwi and hapū of Te Rohe o Te Wairoa are aggrieved today about the use of its monopoly powers during World War I to try to acquire land in Hereheretau blocks that had some owners serving overseas.
 
@@ -246,7 +246,7 @@ This Act binds the Crown.
 - (a) notwithstanding Ngāti Kahungunu ki Te Wairoa’s interest in the lakebed, the Crown did not consult Ngāti Kahungunu ki Te Wairoa before commencing the construction of Kaitawa power station, which ultimately led to some of the lakebed becoming dry land and the degradation of fishing stocks; and
 - (b) it constructed roads and significant structures on the exposed lakebed without the consent of its owners; and
 - (c) it did not pay Ngāti Kahungunu ki Te Wairoa rent for this land until 1971, and has never paid Ngāti Kahungunu ki Te Wairoa for its use of the lakebed before 1967; and
-- (d) in its administration of the lakebed, the Crown failed for many years to respect the mana motuhake of Ngāti Kahungunu ki Te Wairoa and breached the Treaty of Waitangi and its principles.
+- (d) in its administration of the lakebed, the Crown failed for many years to respect the mana motuhake of Ngāti Kahungunu ki Te Wairoa and breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Te Urewera consolidation**
 
@@ -256,11 +256,11 @@ This Act binds the Crown.
 - (b) it acquired the interests of these Waikaremoana owners for 15 shillings an acre despite the owners having agreed to sell at a price of 16 shillings; and
 - (c) it caused considerable hardship to the Ngāti Kahungunu ki Te Wairoa individuals from whom it acquired these interests by not ensuring that they were paid the interest due on the debentures they accepted; and
 - (d) it did not finally pay off the capital value of the debentures until 25 years after it first became due; and
-- (e) by these acts and omissions, the Crown breached the Treaty of Waitangi and its principles.
+- (e) by these acts and omissions, the Crown breached the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Te Urewera National Park**
 
-(18) The Crown acknowledges that it included Ngāti Kahungunu ki Te Wairoa interests in the Waikaremoana lakebed in Te Urewera National Park without their agreement and without payment until the 1971 lease, and this was a breach of the Treaty of Waitangi and its principles.
+(18) The Crown acknowledges that it included Ngāti Kahungunu ki Te Wairoa interests in the Waikaremoana lakebed in Te Urewera National Park without their agreement and without payment until the 1971 lease, and this was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Public works takings**
 
@@ -268,7 +268,7 @@ This Act binds the Crown.
 
 (20) The Crown acknowledges that—
 
-- (a) it discriminated against Māori owners by taking land from them for the Opoutama landing field at Mahanga while leasing adjacent land required from a European owner, and this discrimination was a breach of the Treaty of Waitangi and its principles; and
+- (a) it discriminated against Māori owners by taking land from them for the Opoutama landing field at Mahanga while leasing adjacent land required from a European owner, and this discrimination was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles; and
 - (b) it disposed of this land to a third party rather than to the former Māori owners, and this has caused a sense of grievance that is still strongly held.
 
 **The environment**
@@ -309,10 +309,10 @@ The text of the apology offered by the Crown to the iwi and hapū of Te Rohe o T
 
 - (“(a) The Crown makes this apology to the iwi and hapū of Te Rohe o Te Wairoa, to the tipuna/tupuna, whānau, and descendants.
 - (b) The Crown recognises that the iwi and hapū of Te Rohe o Te Wairoa have long sought to right the injustices they have suffered at the hands of the Crown, and is deeply sorry that it has failed until now to address the injustices appropriately.
-- (c) For too long, the Crown has failed to respect the mana motuhake of the iwi and hapū of Te Rohe o Te Wairoa, and it unreservedly apologises for its failure to honour its obligations to the iwi and hapū under te Tiriti o Waitangi/the Treaty of Waitangi and its principles.
+- (c) For too long, the Crown has failed to respect the mana motuhake of the iwi and hapū of Te Rohe o Te Wairoa, and it unreservedly apologises for its failure to honour its obligations to the iwi and hapū under [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 - (d) The Crown apologises for the war it fought against members of the iwi and hapū it deemed to be rebels. In particular, the Crown profoundly regrets its unjust 1865 attack on the kāinga Omaruhakeke, which occurred on Christmas Day, and dishonourable summary executions and detention without trial of some of those who opposed the Crown during or after fighting in the rohe. The Crown is deeply sorry for the lasting division between hapū and the loss of life and property sustained by the iwi and hapū of Te Rohe o Te Wairoa as a result of this fighting.
 - (e) The Crown apologises for effectively confiscating a large area of land in 1867 through the Te Hatepe forced cession. It is profoundly sorry for the way its on-going land purchasing has compounded the destructive impact and demoralising effect of its actions in fighting a war and confiscating land. The Crown admits that the cumulative effect of its Treaty breaches has been very significant damage to the cultural, spiritual, and physical well-being of the iwi and hapū of Te Rohe o Te Wairoa, as well as to their economic development.
-- (f) The Crown seeks to restore its tarnished honour and to atone for its past failures to uphold the Treaty of Waitangi and its principles with this apology and settlement. The Crown hopes to build a new relationship with the iwi and hapū of Te Rohe o Te Wairoa based on the Treaty of Waitangi that will endure for current and future generations.”
+- (f) The Crown seeks to restore its tarnished honour and to atone for its past failures to uphold the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles with this apology and settlement. The Crown hopes to build a new relationship with the iwi and hapū of Te Rohe o Te Wairoa based on the Treaty of Waitangi that will endure for current and future generations.”
 
 ### Interpretation provisions
 
@@ -429,10 +429,16 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day:
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day:
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday:
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 - (d) the days observed as the anniversaries of the provinces of Hawke’s Bay and Wellington.
+
+<details><summary>Amendment history</summary>
+
+- Section 12 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
+
+</details>
 
 <a id="DLM7072415"></a>
 
@@ -480,7 +486,7 @@ In this Act, unless the context otherwise requires,—
 (2) The historical claims are every claim that the iwi and hapū of Te Rohe o Te Wairoa or a representative entity had on or before the settlement date, or may have after the settlement date, and that—
 
 - (a) is founded on a right arising—
-  - (i) from the Treaty of Waitangi or its principles; or
+  - (i) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) or its principles; or
   - (ii) under legislation; or
   - (iii) at common law (including aboriginal title or customary law); or
   - (iv) from a fiduciary duty; or
@@ -955,7 +961,7 @@ The only purposes of the statutory acknowledgement are—
 
 #### 36 Issuing and amending deeds of recognition
 
-(1) This section applies in respect of the statutory areas listed in Part 2 of [Schedule 2](#DLM7072709).
+(1) This section applies in respect of the statutory areas listed in [Part 2](#DLM7072712) of Schedule 2.
 
 (2) The Minister of Conservation and the Director-General must issue a deed of recognition in the form set out in part 3 of the documents schedule for the statutory areas administered by the Department of Conservation.
 
@@ -1815,7 +1821,7 @@ In [subparts 1 to 4](#DLM7072605),—
 
 (1) The licensed land ceases to be Crown forest land upon the registration of the transfer of the fee simple estate in the land to the licensed land entity.
 
-(2) However, the Crown, courts, and tribunals must not do or omit to do anything if that act or omission would, between the settlement date and the date of registration, be permitted by the Crown Forest Assets Act 1989 but be inconsistent with this subpart, part 6 of the deed of settlement, or part 5 of the property redress schedule.
+(2) However, the Crown, courts, and tribunals must not do or omit to do anything if that act or omission would, between the settlement date and the date of registration, be permitted by the [Crown Forest Assets Act 1989](../1989/99-crown-forest-assets-act-1989.md#DLM191768) but be inconsistent with this subpart, part 6 of the deed of settlement, or part 5 of the property redress schedule.
 
 (3) Despite subsection (1), [section 15](#DLM7072428) does not exclude the jurisdiction of the Waitangi Tribunal in relation to the transfer of any portion of the Crown interest to any other Patunamu claimant, as provided for by [sections 90 to 93](#DLM7072632).
 
@@ -1842,7 +1848,7 @@ In [subparts 1 to 4](#DLM7072605),—
 (6) The licensed land entity is the licensor under the Crown forestry licence as if the licensed land were returned to Māori ownership—
 
 - (a) on the settlement date; and
-- (b) under section 36 of the [Crown Forest Assets Act 1989](../1989/99-crown-forest-assets-act-1989.md#DLM191768).
+- (b) under [section 36](../1989/99-crown-forest-assets-act-1989.md#DLM192358) of the Crown Forest Assets Act 1989.
 
 (7) However, [section 36(1)(b)](../1989/99-crown-forest-assets-act-1989.md#DLM192358) of the Crown Forest Assets Act 1989 does not apply to the licensed land.
 
@@ -2441,7 +2447,7 @@ This subpart does not limit the ability of the Crown, or a Crown body, to sell o
 - (c) specify the names of the assignees and, if they are the trustees of a trust, the name of the trust; and
 - (d) specify the street address, postal address, and fax number or electronic address for notices to the assignees.
 
-(3) This subpart and Schedule 6 apply to the assignees (instead of to the RFR holder) as if the assignees were the trustees, with any necessary modifications.
+(3) This subpart and [Schedule 6](#DLM7072720) apply to the assignees (instead of to the RFR holder) as if the assignees were the trustees, with any necessary modifications.
 
 (4) In this section,—
 
@@ -2666,6 +2672,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
