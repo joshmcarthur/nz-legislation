@@ -9,9 +9,9 @@ assent: "2005-06-27"
 
 # Ngaa Rauru Kiitahi Claims Settlement Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/84/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/84/en/2022-04-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 27 June 2005
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 <a id="DLM359213"></a>
 
@@ -29,7 +29,7 @@ This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 **Kupu Whakataki**
 
-(1) I hainatia [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), teeraa e whakaatahia ana i roto i te reo Paakehaa me te reo Maaori i te Waahanga Tuatahi o te Ture Tiriti o Waitangi 1975, i te tau 1840:
+(1) I hainatia te Tiriti o Waitangi, teeraa e whakaatahia ana i roto i te reo Paakehaa me te reo Maaori i [te Waahanga Tuatahi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) o te Ture Tiriti o Waitangi 1975, i te tau 1840:
 
 (2) Kei ngaa whiti (3) ki te (21) o teenei Kupu Whakataki ka kitea he whakaraapopototanga o ngaa koorero o muri i ngaa kereeme o nehe o Ngaa Rauru Kiitahi, kua whakatakotoria ki roto i te whakaaetanga whakataunga i uru tahi ai a Ngaa Rauru Kiitahi me te Karauna:
 
@@ -104,7 +104,7 @@ This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 **Background**
 
-(1) The [Treaty of Waitangi (Te Tiriti o Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), as set out in English and Maori in Schedule 1 of the Treaty of Waitangi Act 1975, was signed in 1840:
+(1) The Treaty of Waitangi (Te Tiriti o Waitangi), as set out in English and Maori in [Schedule 1](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) of the Treaty of Waitangi Act 1975, was signed in 1840:
 
 (2) Recitals (3) to (21) of this Preamble present, in summary form, the background to the Ngaa Rauru Kiitahi historical claims that is set out in the deed of settlement entered into by Ngaa Rauru Kiitahi and the Crown:
 
@@ -130,7 +130,7 @@ This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 (10) Ngaa Rauru Kiitahi has longstanding claims against the Crown. Claims against the Crown have been expressed through petitions and protests made by Taranaki Maori, including Ngaa Rauru Kiitahi. Those petitions and protests contributed to the establishment, in the 19th and 20th centuries, of various commissions of inquiry into lands confiscated from Taranaki Maori (including Ngaa Rauru Kiitahi):
 
-(11) [Section 6](../1975/114-treaty-of-waitangi-act-1975.md#DLM435515) of the Treaty of Waitangi Act 1975 enabled Maori (including Ngaa Rauru Kiitahi) to submit claims to the Waitangi Tribunal in respect of acts or omissions on or after 6 February 1840 by or on behalf of the Crown that were inconsistent with the principles of the [Treaty of Waitangi (Te Tiriti o Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834):
+(11) [Section 6](../1975/114-treaty-of-waitangi-act-1975.md#DLM435515) of the Treaty of Waitangi Act 1975 enabled Maori (including Ngaa Rauru Kiitahi) to submit claims to the Waitangi Tribunal in respect of acts or omissions on or after 6 February 1840 by or on behalf of the Crown that were inconsistent with the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)):
 
 (12) The Waitangi Tribunal between 1990 and 1995 investigated 21 claims concerning Taranaki made to the Waitangi Tribunal under [section 6](../1975/114-treaty-of-waitangi-act-1975.md#DLM435515) of the Treaty of Waitangi Act 1975 (the **Taranaki Claims**). The Taranaki Claims included claims of Ngaa Rauru Kiitahi. A considerable number of submissions and research reports were filed by Taranaki Maori (including Ngaa Rauru Kiitahi) with the Waitangi Tribunal in relation to the claims of Taranaki Maori (including Ngaa Rauru Kiitahi):
 
@@ -142,11 +142,11 @@ This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 (15) The Crown acknowledged to the Waitangi Tribunal in its Interim Response that—
 
-- (a) the Waitara purchase and the wars that followed constituted an injustice and were, therefore, in breach of the [Treaty of Waitangi (Te Tiriti o Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles; and
-- (b) the confiscation of land, as it occurred in Taranaki, also constituted an injustice and was, therefore, in breach of the [Treaty of Waitangi (Te Tiriti o Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles; and
+- (a) the Waitara purchase and the wars that followed constituted an injustice and were, therefore, in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)) and its principles; and
+- (b) the confiscation of land, as it occurred in Taranaki, also constituted an injustice and was, therefore, in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)) and its principles; and
 - (c) the confiscation had a severe impact upon the welfare, economy, and development of the iwi of Taranaki; and
 - (d) in general terms, the delays in setting aside reserves contributed to the adverse effects of the confiscation; and
-- (e) events relating to the implementation of the confiscation leading to the invasion of Parihaka in 1881, the invasion itself, and its aftermath constituted a breach of the [Treaty of Waitangi (Te Tiriti o Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles:
+- (e) events relating to the implementation of the confiscation leading to the invasion of Parihaka in 1881, the invasion itself, and its aftermath constituted a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) ([Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)) and its principles:
 
 #### Interim Taranaki Report of Waitangi Tribunal
 
@@ -263,13 +263,13 @@ This Act binds the Crown.
 
 The text of the acknowledgments in Maori as set out in the deed of settlement is as follows:
 
-(1) E whaaki ana te Karauna naa te whakaputu haere a ngaa mahi whati i ngaa paiaka o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me ngaa maataapono e whakaraarangitia mai ana o raro iho nei, koia i puta te tuuraki haere i te Ngaa Raurutanga, i te tangotango haere o ngaa whenua o Ngaa Rauru Kiitahi, i te whakanguutanga mai o te reo ake o Ngaa Rauru Kiitahi, i ngaa hanganga maaori katoa. I te rautau tekau ma waru, tae atu ki te rau tau tekau ma iwa, naa taua aahua hoki i ngau kino ki ngaa whai hua o te iwi, ki te taha kikokiko, ki te taha mana motuhake, ki te taha wairua o Ngaa Rauru Kiitahi. E whaaki ana te Karauna kiihai i aata whakaaronui atu, kiihai i aata manaaki i a Ngaa Rauru Kiitahi i roto i ngaa herenga e oati ana, ko te hoatu i te Ngaa Raurutanga i raro i te Uupoko tuarua o Te Tiriti o Waitangi.
+(1) E whaaki ana te Karauna naa te whakaputu haere a ngaa mahi whati i ngaa paiaka o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me ngaa maataapono e whakaraarangitia mai ana o raro iho nei, koia i puta te tuuraki haere i te Ngaa Raurutanga, i te tangotango haere o ngaa whenua o Ngaa Rauru Kiitahi, i te whakanguutanga mai o te reo ake o Ngaa Rauru Kiitahi, i ngaa hanganga maaori katoa. I te rautau tekau ma waru, tae atu ki te rau tau tekau ma iwa, naa taua aahua hoki i ngau kino ki ngaa whai hua o te iwi, ki te taha kikokiko, ki te taha mana motuhake, ki te taha wairua o Ngaa Rauru Kiitahi. E whaaki ana te Karauna kiihai i aata whakaaronui atu, kiihai i aata manaaki i a Ngaa Rauru Kiitahi i roto i ngaa herenga e oati ana, ko te hoatu i te Ngaa Raurutanga i raro i te Uupoko tuarua o Te Tiriti o Waitangi.
 
 (2) E whaaki ana te Karauna:
 
 - (a) ko ngaa mahi hokohoko a te Karauna, inaa peenei i te hokonga ki Waitootara i timata i te tau 1859, na, ka tuputupu te kaarangi, koia i tautoo haere tonu ai ngaa pakanga o Taranaki i uru tahi ai a Ngaa Rauru Kiitahi; aa
 - (b) kiihai ngaa whakatuunga hokohoko haere i tika ki Waitootara i te waa tonu o ngaa pakanga, koia i kino ake ngaa wehewehenga o roto tonu o Ngaa Rauru Kiitahi; aa
-- (c) naa te mau tonu mai o ngaa aahuatanga i Taranaki i ngaa tau 1859 ki 1863 i ara mai ngaa takahii o ngaa hokohoko ki Waitootara e whati ana i te tino koorero o [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me aoona maataapono.
+- (c) naa te mau tonu mai o ngaa aahuatanga i Taranaki i ngaa tau 1859 ki 1863 i ara mai ngaa takahii o ngaa hokohoko ki Waitootara e whati ana i te tino koorero o [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me aoona maataapono.
 
 (3) E whaaki ana te Karauna:
 
@@ -279,7 +279,7 @@ The text of the acknowledgments in Maori as set out in the deed of settlement is
 - (d) ko eeraa Uki o Ngaa Rauru Kiitahi i panaia i oo raatou whenua, i whirinakitia ki te ngaakau o iwi kee atu hei whai nohoanga; aa
 - (e) ka kaawhakina ngaa uki a Ngaa Rauru Kiitahi, ka noho manene te iwi i toona rohe, kua kore oona whare mai i ngaa tau 1869 tae noa atu ki 1873. Ka tokatuu teenei aahua kaaore oo raatou kaainga tae atu ki te waa i riro ngaa whenua raahui e tika ana hei hoatu ki a raatou. I puta eenei whainga moo ngaa whenua raahui i ngaa uiuitanga o te Komihana o te tai hauauru i te tau 1880 ki 1881; aa
 - (f) he mea whakawiri te mauheretanga o Ngaa Rauru Kiitahi i ngaa pakanga o 1860 neke atu, peenei i eeraa Maaori i Weraroa i te tau 1865, ka noho whakawiringa eeraa Maaori me oo raatou whaanau, hapuu hoki i 1879–1880 anoo hoki; aa
-- (g) naa ngaa pakanga te tuukino i whakauu, aa, i whati i ngaa tikanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me oona maataapono.
+- (g) naa ngaa pakanga te tuukino i whakauu, aa, i whati i ngaa tikanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me oona maataapono.
 
 (4) E whaaki ana te Karauna:
 
@@ -288,10 +288,10 @@ The text of the acknowledgments in Maori as set out in the deed of settlement is
 - (c) naa ngaa mahi murunga i te tau 1865 i rawakore ai a Ngaa Rauru Kiitahi i ngaa whenua, i ngaa rawa, aa, kiihai i taea oona Ngaa Raurutanga te whakatangata moo eeraa aahua, koia i peehia ai te rawakore hei korowai taratara ki runga ki a raatou, ki toona mutunga ake, i taawewehe ai te nohotahi, te oranga mai oo ngaa tikanga ake o Ngaa Rauru Kiitahi; aa
 - (d) naa te ngoikore whakahaeretanga a te Kooti Kamupeneheihana i kite ai i ngaa mahinga whakawaa wawe moo te murunga i ngaa whenua, koia aua whenua raahui i whakaritea hei hoatu ki a Ngaa Rauru Kiitahi; aa
 - (e) i takamori mai ngaa whakahaeretanga a te Kooti Kamupeneheihana moo ngaa taakoha, me te hopuhopu haere a te Karauna i ngaa rawa a Ngaa Rauru Kiitahi. Koia, o 17 000 eka te nui e tika ana me whiwhi, e 3 000 anake ngaa eka i riro mai i te Kooti Kamupeneheihana ki ngaa Maaori kei te whakatonga o Taranaki; aa
-- (f) i te whakahokitanga mai o ngaa whenua, kua whakakorengia te mana whenua o Ngaa Rauru Kiitahi e ngaa mahi murunga a te Karauna, noo reira e whati ana i ngaa tikanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me oona maataapono; aa
-- (g) kiihai ngaa mahi murunga i tuutika, i whakakorengia te mana motuhake o Ngaa Rauru Kiitahi moo toona whenua, kaati e whati ana i ngaa tikanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me oona maataapono.
+- (f) i te whakahokitanga mai o ngaa whenua, kua whakakorengia te mana whenua o Ngaa Rauru Kiitahi e ngaa mahi murunga a te Karauna, noo reira e whati ana i ngaa tikanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me oona maataapono; aa
+- (g) kiihai ngaa mahi murunga i tuutika, i whakakorengia te mana motuhake o Ngaa Rauru Kiitahi moo toona whenua, kaati e whati ana i ngaa tikanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me oona maataapono.
 
-(5) E whaaki ana te Karauna naa ngaa mahi herehere i ngaa uki o Ngaa Rauru Kiitahi me Taranaki, kia noho manene, koiraa i ahu mai i te whakatuunga o te kaupapa o te maungarongo i nga tau 1879 huri atu ki 1880, noo aua aahuatanga i tuuraki i te mana motuhake o aua iwi. I uutaina mai ngaa uauatanga ki runga ki a raatou, ki ngaa whaanau, ki ngaa hapuu, naa i whati ngaa tikanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me oona maataapono.
+(5) E whaaki ana te Karauna naa ngaa mahi herehere i ngaa uki o Ngaa Rauru Kiitahi me Taranaki, kia noho manene, koiraa i ahu mai i te whakatuunga o te kaupapa o te maungarongo i nga tau 1879 huri atu ki 1880, noo aua aahuatanga i tuuraki i te mana motuhake o aua iwi. I uutaina mai ngaa uauatanga ki runga ki a raatou, ki ngaa whaanau, ki ngaa hapuu, naa i whati ngaa tikanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me oona maataapono.
 
 (6) E whaaki ana te Karauna:
 
@@ -299,16 +299,16 @@ The text of the acknowledgments in Maori as set out in the deed of settlement is
 - (b) ko ngaa whenua i raahuitia e te Komihana, kiihai i tau ngahuetia mai moo ngaa hiahiatanga o ngaa uki o Ngaa Rauru Kiitahi ki roto ki ngaa waahi whenua i raahuitia; aa
 - (c) i runga i aana mahi e paa ana ki ngaa whakatikatikatanga a ngaa whenua raahui o te Tai Hauauru, me ngaa kawenga o teetehi tikanga whakahaere. Naa teeraa aahua i puta ai ngaa whenua riihi whakapuumau, i puta ai te hokonga atu o ngaa whenua ki te tangata ki te Kaitiaki Tumatanui me ngaa Kaitiaki Maaori i te rau tau rua tekau:
   - (i) kua unuhia te mana whakahaere, te mana whenua o ngaa hapuu katoa o Ngaa Rauru Kiitahi moo ngaa whenua pakupaku i whakaritea moo raatou; aa
-  - (ii) naa eenei whakatoopuutanga, i whati mai i ngaa tikanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me oona maataapono.
+  - (ii) naa eenei whakatoopuutanga, i whati mai i ngaa tikanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me oona maataapono.
 
 (7) E whaaki ana te Karauna:
 
 - (a) ko eetehi o ngaa kaupapa o te Karauna e paa ana ki ngaa whenua Maaori, kua noho whakararuraru ki eeraa uki o Ngaa Rauru Kiitahi e hiahia ana ki te puriti tonu ki ngaa whenua. I whakaitia te kaha kia whakauu i too raatou Ngaa Raurutanga moo aua whenua; aa
 - (b) i ngaa raa o mua, ko te taaone o Wairoaiti, ko te rohe o Nukumaru, ko ngaa waahi whakakitekite, me eetehi atu waahi e noho ana hei papa atawhai, koinei ngaa waahi i te noho i raro i te taumarumaru o Ngaa Rauru Kiitahi, ko ia tonu te Kaitiaki moo aua whenua; aa
 - (c) kua noho whaihua ngaa taangata kee o Taranaki me Aotearoa puta noa, ki ngaa whenua ki ngaa rawa hoki i murua i a Ngaa Rauru Kiitahi. Kua noho raawaho a Ngaa Rauru Kiitahi i toona ake whenua. Waihoki ko te whakahuinga o eenei aahua kua noho whenua kore a Ngaa Rauru Kiitahi; aa
-- (d) kiihai te Karauna i aronui atu moo Ngaa Rauru Kiitahi kia taea e taua iwi te pupuri ki ngaa whenua rawe hei whaawhaatanga moo naianei, moo aapoopoo hoki. Koia e whawhati mai i ngaa tikanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me oona maataapono.
+- (d) kiihai te Karauna i aronui atu moo Ngaa Rauru Kiitahi kia taea e taua iwi te pupuri ki ngaa whenua rawe hei whaawhaatanga moo naianei, moo aapoopoo hoki. Koia e whawhati mai i ngaa tikanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me oona maataapono.
 
-(8) E whaaki ana te Karauna kia whaia ngaa take e Ngaa Rauru Kiitahi e paa ana ki ngaa mahi takahii a te Karauna i ngaa rautau tekau ma iwa, rua tekau anoo hoki. Ina hoki ko taa te Karauna kua whaaki mai kua whawhati mai i ngaa tikanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me oona maataapono. E whai utu ana a Ngaa Rauru Kiitahi moo ngaa takahiitanga i takaia ki runga ki a raatou i ngaa tau 150 kua paahure nei. Ahakoa te whakapou kaha a te Karauna ki te maatoro ki eenei nawe ki teenei rautau, kua kore mai aana aro ki ngaa take a Ngaa Rauru Kiitahi naa, kaaore i uu kia tika. Kua roa te waa te whaakinga mai o eenei whatinga. E ngaua tonu nei a Ngaa Rauru Kiitahi ki ngaa poouri, ki ngaa mokemoke aa takoto tonu ki eenei rangi.
+(8) E whaaki ana te Karauna kia whaia ngaa take e Ngaa Rauru Kiitahi e paa ana ki ngaa mahi takahii a te Karauna i ngaa rautau tekau ma iwa, rua tekau anoo hoki. Ina hoki ko taa te Karauna kua whaaki mai kua whawhati mai i ngaa tikanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me oona maataapono. E whai utu ana a Ngaa Rauru Kiitahi moo ngaa takahiitanga i takaia ki runga ki a raatou i ngaa tau 150 kua paahure nei. Ahakoa te whakapou kaha a te Karauna ki te maatoro ki eenei nawe ki teenei rautau, kua kore mai aana aro ki ngaa take a Ngaa Rauru Kiitahi naa, kaaore i uu kia tika. Kua roa te waa te whaakinga mai o eenei whatinga. E ngaua tonu nei a Ngaa Rauru Kiitahi ki ngaa poouri, ki ngaa mokemoke aa takoto tonu ki eenei rangi.
 
 <a id="DLM359246"></a>
 
@@ -379,9 +379,9 @@ The text of the apology in Maori as set out in the deed of settlement is as foll
 
 (5) E tino poouri ana te Karauna moo tana kore aro ki te mana, ki te Ngaa Raurutanga o Ngaa Rauru Kiitahi.
 
-(6) E tino poouri ana, e tuku whakapaaha herekore ana te Karauna ki a Ngaa Rauru Kiitahi moo ana takahitanga e raarangi nei i runga ake o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me oona maataapono.
+(6) E tino poouri ana, e tuku whakapaaha herekore ana te Karauna ki a Ngaa Rauru Kiitahi moo ana takahitanga e raarangi nei i runga ake o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me oona maataapono.
 
-(7) Naa reira e ngana ana te Karauna ki te whakatika i oona hee, ki te whakatuu i teetahi hononga kaha ake ki a Ngaa Rauru Kiitahi i runga hoki i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me oona maataapono.
+(7) Naa reira e ngana ana te Karauna ki te whakatika i oona hee, ki te whakatuu i teetahi hononga kaha ake ki a Ngaa Rauru Kiitahi i runga hoki i [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013) me oona maataapono.
 
 <a id="DLM359248"></a>
 
@@ -423,7 +423,7 @@ In this Act, unless the context otherwise requires,—
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, ANZAC Day, the Sovereign’s birthday, and Labour Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (b) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 - (ba) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (c) the days observed as the anniversaries of the provinces of Wellington and Taranaki
@@ -575,6 +575,7 @@ In this Act, unless the context otherwise requires,—
 - Section 12 **antiquities protocol**: repealed, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 12 **antiquities protocol area**: repealed, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 12 **archaeological site**: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 12 **business day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 12 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 12 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 12 **Historic Places Trust**: repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
@@ -2403,6 +2404,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
