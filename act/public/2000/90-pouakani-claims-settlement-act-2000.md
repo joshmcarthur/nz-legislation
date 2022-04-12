@@ -9,9 +9,9 @@ assent: "2000-12-12"
 
 # Pouakani Claims Settlement Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/90/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/90/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 12 December 2000
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 <a id="DLM79576"></a>
 
@@ -29,7 +29,7 @@ This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 **He kōrero tāhuhu**
 
-(1) E mau ake nei te Rārangi Tāpiri Tuatahi mō tēnei ture, e whakaūpoko ana i roto i te reo Māori me te reo Pākehā i ngā tikanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834):
+(1) E mau ake nei [te Rārangi Tāpiri Tuatahi](#DLM80025) mō tēnei ture, e whakaūpoko ana i roto i te reo Māori me te reo Pākehā i ngā tikanga o te Tiriti o Waitangi:
 
 #### Te tono i raro i te Ture o te Tiriti o Waitangi 1975
 
@@ -67,7 +67,7 @@ This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 **Background in English**
 
-(1) The [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) is set out, in Māori and English, in [Schedule 1](#DLM80025):
+(1) The Treaty of Waitangi is set out, in Māori and English, in [Schedule 1](#DLM80025):
 
 #### Claim under the Treaty of Waitangi Act 1975
 
@@ -169,7 +169,7 @@ The text of the acknowledgements and apology in Māori is as follows:
 > - (2) E whakaae ana a te Karauna i hē te mahi me te pā mai o ngā Ture Whenua Māori ki ngā tāngata o Pouakani. Ko ēnei hē, e pā ana ki te āhua o te whakatakoto, o te whakatikatika me te hoko i ngā taitara ki ō rātou whenua, ā, e hāngai ana ki—
 >   - (a) *Te Ripa Tauārai Whakateuru o te Poraka Whenua o Pouakani:* Ko te whakatoihara i kitea i te whakataunga e te Kōti Whenua Māori i te tau 1891, i te ripa tauārai whakateuru o te Poraka o Pouakani. Ko te tukunga iho o tēnei, he rahi tonu te whenua i mahue ki waho o te Poraka o Pouakani, ahakoa i whakaurua katoatia i te roherohenga e te Ture Whakarerekē i te Kōti Whenua Māori 1889.
 >   - (b) *Te Hē o Ngā Rūri:* Ko te whakatoihara i pupū ake i te hē o ngāmahi rūri o ngā wāhanga o te Poraka o Pouakani. Ko te tukunga iho o ēnei mahi, ko te riro pokanoa o ngā whenua o ētahi o ngā tāngata whai pānga, me te kore riro mai o ngā taitara o ētahi o ngā whenua.
-> - (3) E whakaae ana te Karauna, nā runga i te mea kāore i tiakina e ia ngāpānga whenua e hiahiatia ana e ngā tāngata o Pouakani kia pupuritia, i takahia e ia ngā mātāpono o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
+> - (3) E whakaae ana te Karauna, nā runga i te mea kāore i tiakina e ia ngāpānga whenua e hiahiatia ana e ngā tāngata o Pouakani kia pupuritia, i takahia e ia ngā mātāpono o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013).
 > - (4) E mea ana te Karauna, kāore he ārikarika o tōna pōuri mō tana kore tiaki pai i ngā pānga whenua i hiahia nei ngā tāngata kāinga kia pupuritia.
 > - (5) Ka noho pōuri te Karauna mō ngā mahi hē e whakaaetia ana i mahia, ka mutu, ka whakataungia te take i waenganui i a ia me ngā tāngata o Pouakani, kia pai ai te ahu atu ki tētahi wā mahi tahi, mahi pai, tētahi ki tētahi.
 
@@ -183,7 +183,7 @@ The text of the acknowledgements and apology in English is as follows:
 > - (2) The Crown acknowledges that the operation and impact of the Native Land Laws caused the Pouakani people to suffer prejudice in their rohe, including through the manner in which the title to their lands was defined, rearranged and purchased, and in particular,—
 >   - (a) *Western Boundary of Pouakani Block:* The prejudice which arose from the definition of the western boundary of the Pouakani Block in 1891 by the Native Land Court, resulting in a significant area being excluded from the Pouakani Block, contrary to the boundary defined by the Native Land Court Acts Amendment Act 1889.
 >   - (b) *Inaccuracies of Survey:* The prejudice which arose from inaccuracies in the surveys of subdivisions of the Pouakani Block, resulting in some cases in a loss of land to owners and in others, an inability to obtain title to some of their land.
-> - (3) The Crown acknowledges that because it failed to protect the interests of the Pouakani people in the lands they wished to retain, that it has breached the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
+> - (3) The Crown acknowledges that because it failed to protect the interests of the Pouakani people in the lands they wished to retain, that it has breached the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009).
 > - (4) The Crown expresses its profound regret and apologises unreservedly to the Pouakani people for failing to protect their interests in the lands they wished to retain.
 > - (5) The Crown apologises for the acknowledged injustices so far as that is now possible and accordingly settles with the Pouakani people in order to enter into a new age of co-operation.
 
@@ -207,7 +207,7 @@ In this Act, unless the context otherwise requires,—
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Labour Day, and Waitangi Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (b) a day in the period commencing with 25 December in any year, and ending with the close of 15 January in the following year; and
 - (ba) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (c) the days observed as the anniversaries of the provinces of Wellington and Auckland
@@ -284,6 +284,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 9 **business day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 9 **business day** paragraph (ba): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 9 **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
@@ -691,7 +692,7 @@ The permission of a council (within the meaning of [Part 21](../1974/66-local-go
 
 **statement of joint aspirations** means the statement made by the Pouakani people and the Crown contained in [Schedule 2](#DLM80037)
 
-**statutory acknowledgement** means the acknowledgement made by the Crown under [section 35](#DLM80000) in respect of the Crown-owned area of Titiraupenga, and on the terms set out in sections 35 to 42 and [48 to 50](#DLM80020)
+**statutory acknowledgement** means the acknowledgement made by the Crown under section 35 in respect of the Crown-owned area of Titiraupenga, and on the terms set out in [sections 35 to 42](#DLM80000) and [48 to 50](#DLM80020)
 
 **Titiraupenga** means the area identified as Titiraupenga on the map attached to the memorandum of understanding.
 
@@ -1196,6 +1197,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
