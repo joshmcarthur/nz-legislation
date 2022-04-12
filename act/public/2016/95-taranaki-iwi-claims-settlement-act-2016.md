@@ -9,19 +9,19 @@ assent: "2016-12-05"
 
 # Taranaki Iwi Claims Settlement Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/95-taranaki-iwi-claims-settlement-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/95-taranaki-iwi-claims-settlement-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/95-taranaki-iwi-claims-settlement-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/95/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/95-taranaki-iwi-claims-settlement-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/95-taranaki-iwi-claims-settlement-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/95-taranaki-iwi-claims-settlement-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/95/en/2022-04-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 5 December 2016
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -157,7 +157,7 @@ This Act binds the Crown.
 - (b) Taranaki Iwi suffered the destruction of their homes, property, and cultivations as a result of Crown actions during the wars, which included the shelling of a number of coastal Taranaki Iwi kainga and the use of “scorched earth” tactics in the Taranaki Iwi rohe during the second Taranaki War; and
 - (c) the Crown built military fortifications on Taranaki Iwi land; and
 - (d) Taranaki Iwi suffered loss of life and severe hardship during the Taranaki wars; and
-- (e) the Taranaki wars constituted an injustice and were in breach of the Treaty of Waitangi and its principles.
+- (e) the Taranaki wars constituted an injustice and were in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (4) The Crown acknowledges that in 1866 it forced Taranaki Iwi rangatira including Wiremu Kingi Matakatea and Te Ua Haumene to swear oaths of allegiance to the Crown, and then detained Te Ua for 4 months in an attempt to undermine his mana and reduce the influence of the Paimārire movement.
 
@@ -166,7 +166,7 @@ This Act binds the Crown.
 - (a) Taranaki Iwi as a whole were not in rebellion, and the Crown unfairly treated them as being in rebellion when it proclaimed all of their land confiscated in 1865; and
 - (b) the confiscations had a devastating effect on the mana, welfare, economy, culture, and social development of Taranaki Iwi; and
 - (c) as a result of the confiscations, many Taranaki Iwi were displaced and deprived of access to their wāhi tapu and sites of ancestral significance, traditional sources of food, and other resources on that land; and
-- (d) the confiscations were indiscriminate in extent and application, wrongful and unjust, and were in breach of the Treaty of Waitangi and its principles.
+- (d) the confiscations were indiscriminate in extent and application, wrongful and unjust, and were in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (6) The Crown acknowledges that the prejudicial effects of the war and confiscations were compounded by the inadequacies in the compensation process, including—
 
@@ -192,7 +192,7 @@ This Act binds the Crown.
 - (d) the imprisonment of 405 men of Taranaki Iwi and other iwi in South Island gaols for political reasons inflicted unwarranted hardships on them and on members of their whānau and hapū, including the women who sustained Parihaka in their absence; and
 - (e) the treatment of these political prisoners—
   - (i) was wrongful, a breach of natural justice, and deprived them of basic human rights; and
-  - (ii) was a breach of the Treaty of Waitangi and its principles.
+  - (ii) was a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (10) The Crown acknowledges that—
 
@@ -201,7 +201,7 @@ This Act binds the Crown.
 - (c) it arrested and detained Te Whiti o Rongomai and Tohu Kākahi without trial for 16 months in the South Island; and
 - (d) it imposed a system of passes to regulate entry into Parihaka; and
 - (e) its actions were a complete denial of the Māori right to develop and sustain autonomous communities in a peaceful manner, and had a devastating and enduring effect on the mana, social structure, and well-being of Taranaki Iwi; and
-- (f) its treatment of Taranaki Iwi people at Parihaka was unconscionable and unjust, and that these actions constituted a breach of the Treaty of Waitangi and its principles.
+- (f) its treatment of Taranaki Iwi people at Parihaka was unconscionable and unjust, and that these actions constituted a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (11) The Crown acknowledges that—
 
@@ -212,19 +212,19 @@ This Act binds the Crown.
 - (c) the Crown’s actions with respect to the West Coast Settlement Reserves, considered cumulatively, (including the imposition of a regime of perpetually renewable leases and the sale of large quantities of Taranaki Iwi land by the Public and Māori Trustee)—
   - (i) ultimately deprived Taranaki Iwi of the control and ownership of the lands reserved for them in Taranaki; and
   - (ii) contributed to the impoverishment of Taranaki Iwi; and
-  - (iii) were in breach of the Treaty of Waitangi and its principles.
+  - (iii) were in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (12) The Crown recognises the efforts and struggles of Taranaki Iwi in pursuit of their claims for redress and compensation against the Crown for 140 years. The Crown further acknowledges that,—
 
 - (a) despite numerous petitions and protests about the confiscations, it was not until 1926 that a commission (the Sim Commission) was established to investigate the confiscations; and
-- (b) the Sim Commission could not consider the lawfulness of the confiscations or assess them in terms of the Treaty of Waitangi; and
+- (b) the Sim Commission could not consider the lawfulness of the confiscations or assess them in terms of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009); and
 - (c) the payments made under the Taranaki Maori Claims Settlement Act 1944 did not sufficiently address the grievances of Taranaki Iwi.
 
 (13) The Crown acknowledges that its efforts to deal with the grievances of Taranaki Iwi in the twentieth century failed to do so in an appropriate way.
 
 (14) The Crown acknowledges that the lands and other resources confiscated from Taranaki Iwi have made a significant contribution to the wealth and development of New Zealand.
 
-(15) The Crown acknowledges that its breaches of the Treaty of Waitangi and its principles during the nineteenth and twentieth centuries have together significantly undermined the traditional systems of authority and economic capacity of Taranaki Iwi, and the physical, cultural, and spiritual well-being of its people. The Crown acknowledges that it has failed to protect the rangatiratanga of Taranaki Iwi, in breach of its obligations under Article 2 of the Treaty of Waitangi.
+(15) The Crown acknowledges that its breaches of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles during the nineteenth and twentieth centuries have together significantly undermined the traditional systems of authority and economic capacity of Taranaki Iwi, and the physical, cultural, and spiritual well-being of its people. The Crown acknowledges that it has failed to protect the rangatiratanga of Taranaki Iwi, in breach of its obligations under Article 2 of the Treaty of Waitangi.
 
 <a id="DLM6684840"></a>
 
@@ -232,11 +232,11 @@ This Act binds the Crown.
 
 The text of the apology offered by the Crown to the tūpuna, to ngā uri o Taranaki Iwi, to the hapū and the whānau of Taranaki Iwi, as set out in the deed of settlement, is as follows:
 
-- (“(a) The Crown unreservedly apologises for its failure to honour its obligations to Taranaki Iwi under Te Tiriti o Waitangi/the Treaty of Waitangi, and for failing to give appropriate respect to the mana and rangatiratanga of Taranaki Iwi.
+- (“(a) The Crown unreservedly apologises for its failure to honour its obligations to Taranaki Iwi under [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009), and for failing to give appropriate respect to the mana and rangatiratanga of Taranaki Iwi.
 - (b) The Crown deeply regrets its actions that led to the outbreak of war in Taranaki, and the lasting impact those wars have had on its relationship with Taranaki Iwi. The Crown unreservedly apologises for the many injustices carried out against Taranaki Iwi during those wars, including the shelling of settlements and the use of scorched earth tactics, and for the severe distress, hardship and death that those actions caused.
 - (c) The Crown is deeply sorry for the immense prejudice it caused by confiscating the land that had supported Taranaki Iwi for centuries. The raupatu was indiscriminate, unjust, and unconscionable. The Crown deeply regrets the serious damage that the raupatu and its subsequent actions with respect to your remaining lands has caused to the social structure, economy, welfare, and development of Taranaki Iwi. The Crown deeply regrets the actions it took to suspend the ordinary course of law and imprison Taranaki Iwi people without trial for participating in campaigns of non-violent resistance. The Crown sincerely apologises to those tūpuna who it imprisoned far from their homes for political reasons, to the whānau who grieved and struggled to survive in the absence of their loved ones, to their uri, and to Taranaki Iwi.
-- (d) The Crown unreservedly apologises to Taranaki Iwi, and to the Taranaki Iwi people of Parihaka past and present, for its unconscionable actions at Parihaka; for invading their settlement, for systematically dismantling their community, for destroying their ability to sustain themselves, and for assaulting their human rights. The Crown deeply regrets the immense and enduring harm that these actions caused to Parihaka and its people. Over several generations, the Crown’s breaches of Te Tiriti o Waitangi/the Treaty of Waitangi have undermined your leadership and your communities, your ability to exercise long-held rights and responsibilities, and your ability to maintain your cultural and spiritual heritage, your language, and your Taranakitanga.
-- (e) Through this settlement and this apology, the Crown hopes to ease the heavy burden of grievance and sorrow that Taranaki Iwi has carried for so many years, and to assist Taranaki Iwi in its pursuit of a better future. To this end, the Crown looks forward to building a relationship with Taranaki Iwi based on mutual trust, co-operation, and respect for Te Tiriti o Waitangi/the Treaty of Waitangi and its principles.”
+- (d) The Crown unreservedly apologises to Taranaki Iwi, and to the Taranaki Iwi people of Parihaka past and present, for its unconscionable actions at Parihaka; for invading their settlement, for systematically dismantling their community, for destroying their ability to sustain themselves, and for assaulting their human rights. The Crown deeply regrets the immense and enduring harm that these actions caused to Parihaka and its people. Over several generations, the Crown’s breaches of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) have undermined your leadership and your communities, your ability to exercise long-held rights and responsibilities, and your ability to maintain your cultural and spiritual heritage, your language, and your Taranakitanga.
+- (e) Through this settlement and this apology, the Crown hopes to ease the heavy burden of grievance and sorrow that Taranaki Iwi has carried for so many years, and to assist Taranaki Iwi in its pursuit of a better future. To this end, the Crown looks forward to building a relationship with Taranaki Iwi based on mutual trust, co-operation, and respect for [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.”
 
 ### Interpretation provisions
 
@@ -366,10 +366,16 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, and Labour Day:
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day:
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday:
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 - (d) the days observed as the anniversaries of the provinces of Taranaki and Wellington.
+
+<details><summary>Amendment history</summary>
+
+- Section 12 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
+
+</details>
 
 <a id="DLM6684935"></a>
 
@@ -453,7 +459,7 @@ In this Act, unless the context otherwise requires,—
 (2) The historical claims are every claim that Taranaki Iwi or a representative entity had on or before the settlement date, or may have after the settlement date, and that—
 
 - (a) is founded on a right arising—
-  - (i) from the Treaty of Waitangi or its principles; or
+  - (i) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) or its principles; or
   - (ii) under legislation; or
   - (iii) at common law (including aboriginal title or customary law); or
   - (iv) from a fiduciary duty; or
@@ -1634,7 +1640,7 @@ The owners of reserve land must not mortgage, or give a security interest in, th
 
 (2) The Registrar-General must remove the following notifications from the computer freehold register for each Ngā Motu property:
 
-- (a) the notification placed on the register under [section 71(2)(b)](94-te-atiawa-claims-settlement-act-2016.md#DLM6460249) of the Te Atiawa Claims Settlement Act 2016 that the land is subject to [section 74](94-te-atiawa-claims-settlement-act-2016.md#DLM6460256)of that Act; and
+- (a) the notification placed on the register under [section 71(2)(b)](94-te-atiawa-claims-settlement-act-2016.md#DLM6460249) of the Te Atiawa Claims Settlement Act 2016 that the land is subject to [section 74](94-te-atiawa-claims-settlement-act-2016.md#DLM6460256) of that Act; and
 - (b) the notification placed on the register under [section 71(3)(d)](94-te-atiawa-claims-settlement-act-2016.md#DLM6460249) of the Te Atiawa Claims Settlement Act 2016 that the property is vested in the trustees of Te Kotahitanga o Te Atiawa Trust to be held in trust for the trustees of Te Kāhui o Taranaki.
 
 (3) The Registrar-General must record on each computer freehold register for the Ngā Motu properties that the land is subject to [section 94](#DLM6685094).
@@ -1806,7 +1812,7 @@ In this subpart,—
 
 (1) If an agreement for sale and purchase specifies that a property is to transfer subject to the property being a reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the transfer instrument for the property must state—
 
-- (a) the classification of the property and, if relevant, the purpose for which the property is classified under the Reserves Act 1977, as specified in the agreement; and
+- (a) the classification of the property and, if relevant, the purpose for which the property is classified under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), as specified in the agreement; and
 - (b) that the property is to be subject to [section 88](#DLM6685085).
 
 (2) Upon the transfer of a property to which subsection (1) applies, the property—
@@ -2431,7 +2437,7 @@ The Crown may dispose of RFR land—
 (1) This section applies if land contained in a computer register is to cease being RFR land because—
 
 - (a) the fee simple estate in the land is to transfer from the RFR landowner to—
-  - (i) the trustees of a recipient trust or their nominee (for example, under [section 109](#DLM6685137) in the case of a deferred selection property, or under a contract formed under section 125); or
+  - (i) the trustees of a recipient trust or their nominee (for example, under [section 109](#DLM6685137) in the case of a deferred selection property, or under a contract formed under [section 125](#DLM6685203)); or
   - (ii) any other person (including the Crown or a Crown body) under [section 120(d)](#DLM6685197); or
 - (b) the fee simple estate in the land is to transfer or vest from the RFR landowner to or in a person other than the Crown or a Crown body—
   - (i) under any of [sections 129 to 135](#DLM6685210); or
@@ -3119,21 +3125,25 @@ Despite [clause 1](#DLM6685287), a notice given in accordance with clause 1(a) m
 - (a) after 5 pm on a working day; or
 - (b) on a day that is not a working day.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Taranaki Iwi Claims Settlement Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Taranaki Iwi Claims Settlement Act 2016 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
