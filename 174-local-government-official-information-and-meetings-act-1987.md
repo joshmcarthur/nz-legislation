@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2021
+**Version as at:** 12 April 2022
 
 **Assent:** 17 July 1987
 
@@ -108,7 +108,7 @@ and, in both cases, includes—
 
 **working day** means any day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
 - (c) a day in the period commencing with 20 December in any year and ending with 10 January in the following year.
@@ -131,6 +131,7 @@ and, in both cases, includes—
 - Section 2(1) **official information** paragraph (c): added, on 1 July 1993, by [section 2(2)](../1993/37-local-government-official-information-and-meetings-amendment-act-1993.md#DLM300503) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(1) **official information** paragraph (c): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 2(1) **publicly notified**: replaced, on 21 March 2019, by [section 29(2)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49085) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 2(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) **working day** paragraph (b): replaced, on 21 March 2019, by [section 29(3)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49085) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 2(1) **working day** paragraph (c): inserted, on 21 March 2019, by [section 29(3)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49085) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
@@ -1331,11 +1332,11 @@ The only provisions of this Part that apply to the following local authorities a
 
 (3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2022-06-17
+2022-10-20
 
 [Local Government Official Information and Meetings Act 1987](#DLM122241)
 
-Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368, renewed by 2022-sl842) expires on 17 June 2022, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Section 46B: is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2022 (https://gazette.govt.nz/notice/id/2022-sl3849) comes into force on 15 September 2022 and sets a new expiry date of 20 October 2022. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless an earlier expiry date is notified; or the notice is renewed under section 7 of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -1366,11 +1367,11 @@ Except as otherwise provided by this Part, every meeting of a local authority sh
 
 (3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2022-06-17
+2022-10-20
 
 [Local Government Official Information and Meetings Act 1987](#DLM122241)
 
-Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368, renewed by 2022-sl842) expires on 17 June 2022, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Section 47A: is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2022 (https://gazette.govt.nz/notice/id/2022-sl3849) comes into force on 15 September 2022 and sets a new expiry date of 20 October 2022. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless an earlier expiry date is notified; or the notice is renewed under section 7 of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -1478,11 +1479,11 @@ and shall be dealt with by that local authority accordingly.
 
 (3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2022-06-17
+2022-10-20
 
 [Local Government Official Information and Meetings Act 1987](#DLM122241)
 
-Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368, renewed by 2022-sl842) expires on 17 June 2022, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Section 51AA: is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2022 (https://gazette.govt.nz/notice/id/2022-sl3849) comes into force on 15 September 2022 and sets a new expiry date of 20 October 2022. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless an earlier expiry date is notified; or the notice is renewed under section 7 of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -2112,6 +2113,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Water Services Act 2021 (2021 No 36): [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952)
 
