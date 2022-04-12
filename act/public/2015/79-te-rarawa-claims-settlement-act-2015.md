@@ -9,9 +9,9 @@ assent: "2015-09-22"
 
 # Te Rarawa Claims Settlement Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/79/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/79/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 12 April 2022
 
 **Former title:** Te Hiku Claims Settlement Bill
 
@@ -19,11 +19,11 @@ assent: "2015-09-22"
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -148,7 +148,7 @@ This Act binds the Crown.
 
 (2) Te Rarawa began to foster relationships with European sawyers, traders, and missionaries from the early 1800s. In an attempt to expand their own economic activities and take advantage of developing technological opportunities, Te Rarawa allowed a number of settlers to live on their land.
 
-(3) By the 1830s, political engagement between Te Rarawa and the Crown had begun, and the iwi supported the idea of Māori taking a united approach to engagement with British officials. In 1835, Te Rarawa rangatira signed He Whakaputanga o te Rangatiratanga o Nū Tīreni (the Declaration of Independence); this was followed by the signing of te Tiriti o Waitangi/ the Treaty of Waitangi in 1840.
+(3) By the 1830s, political engagement between Te Rarawa and the Crown had begun, and the iwi supported the idea of Māori taking a united approach to engagement with British officials. In 1835, Te Rarawa rangatira signed He Whakaputanga o te Rangatiratanga o Nū Tīreni (the Declaration of Independence); this was followed by the signing of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) in 1840.
 
 (4) Prior to the signing of the Treaty, Te Rarawa had entered into over 20 transactions with settlers, for land around the Kaitāia plains and the coastal fringe of the northern Hokianga Harbour along to the western arm of the Mangamuka River. While these transactions introduced Te Rarawa to British ideas of land ownership, the iwi maintained their traditional approach towards land dealings with an expectation of ongoing rights and obligations, often continuing to occupy and cultivate land.
 
@@ -172,9 +172,9 @@ This Act binds the Crown.
 
 (2) Mai i ngā tau tōmua o te rautau tekau mā iwa, i tīmata ai te whakaratarata atu a Te Rarawa ki ngā kaikani rākau, ki ngā kaihokohoko, tae atu ki ngā mihingare. Mā te whakaae a Te Rarawa kia noho mai a Tauiwi ki runga i ō rātou ake whenua, ka whakaarohia kia whānui ā rātou ake mahi ōhanga me te hopu anō i ngā huarahi whakawhanake ā-hangarau.
 
-(3) Tae rawa ki ngā tau 1830, kua tīmata kē ngā whakawhitiwhitinga tōrangapū ki waenganui i a Te Rarawa me te Karauana ā, ka tautokona e te iwi kia kotahi tonu te whakapā ki ngā apiha o Peretānia. I te tau 1835, ka waitohungia e Te Rarawa “He Whakaputanga o te Rangatiratanga o Nu Tireni”. Nō muri mai i te tau 1840, ka waitohungia te Tiriti o Waitangi.
+(3) Tae rawa ki ngā tau 1830, kua tīmata kē ngā whakawhitiwhitinga tōrangapū ki waenganui i a Te Rarawa me te Karauana ā, ka tautokona e te iwi kia kotahi tonu te whakapā ki ngā apiha o Peretānia. I te tau 1835, ka waitohungia e Te Rarawa “He Whakaputanga o te Rangatiratanga o Nu Tireni”. Nō muri mai i te tau 1840, ka waitohungia [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013).
 
-(4) I mua i te waitohutanga o te Tiriti o Waitangi, kua uru kē a Te Rarawa ki te 20 whakawhitinga whenua me Tauiwi mō ngā whenua e takoto atu ana ki ngā mania o Kaitāia, tae atu ki te takutai moana o te Whanga o Hokianga ki te raki, ki te taha matau o te Awa o Mangamuka.
+(4) I mua i te waitohutanga o [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013), kua uru kē a Te Rarawa ki te 20 whakawhitinga whenua me Tauiwi mō ngā whenua e takoto atu ana ki ngā mania o Kaitāia, tae atu ki te takutai moana o te Whanga o Hokianga ki te raki, ki te taha matau o te Awa o Mangamuka.
 
 (5) I muri i te waitohutanga o te tau 1840, ka mātaitia e te Karauna ngā hokonga whenua i mua i te Tiriti ki roto i te rohe o Te Rarawa, tae atu ki ngā kāinga, ngā māra kai hoki. E tata ana ki te 21 500 eka whenua i riro atu ki te Karauna hei whenua toenga.
 
@@ -194,24 +194,24 @@ This Act binds the Crown.
 
 #### 9 Acknowledgements
 
-(1) The Crown acknowledges that, prior to te Tiriti o Waitangi/the Treaty of Waitangi, Te Rarawa sought a good relationship with the Crown and to benefit from contact with settlers while maintaining control over their affairs.
+(1) The Crown acknowledges that, prior to [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009), Te Rarawa sought a good relationship with the Crown and to benefit from contact with settlers while maintaining control over their affairs.
 
 (2) The Crown also acknowledges that,—
 
-- (a) despite the promise of te Tiriti o Waitangi/the Treaty of Waitangi, many Crown actions created long-standing grievances for the hapū of Te Rarawa; and
+- (a) despite the promise of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009), many Crown actions created long-standing grievances for the hapū of Te Rarawa; and
 - (b) over the generations, Te Rarawa have sought to have their grievances addressed and have petitioned the Crown; and
 - (c) the work of pursuing justice for these grievances has placed a heavy burden on the whānau and hapū of Te Rarawa and impacted on the physical, mental, spiritual, and economic health of the people; and
 - (d) the Crown has never properly addressed these historical grievances and recognition is long overdue.
 
 **Surplus lands**
 
-(3) The Crown acknowledges that flaws in its investigation of pre-Treaty land transactions breached te Tiriti o Waitangi/the Treaty of Waitangi and its principles and resulted in the hapū of Te Rarawa losing land including vital kainga and cultivation areas at Tangonge, Motukaraka, Awanui, Ōkiore, Kerekere, Pukepoto, Mangamuka River, and elsewhere. These flaws included—
+(3) The Crown acknowledges that flaws in its investigation of pre-Treaty land transactions breached [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles and resulted in the hapū of Te Rarawa losing land including vital kainga and cultivation areas at Tangonge, Motukaraka, Awanui, Ōkiore, Kerekere, Pukepoto, Mangamuka River, and elsewhere. These flaws included—
 
 - (a) failure to investigate transactions for which “scrip” was given; and
 - (b) failure to ensure the preservation of occupation and use rights agreed in the pre-Treaty deeds for Awanui, Ōkiore, Ōhotu, and Pukepoto lands; and
 - (c) taking decades to settle title or assert its own claim to these lands.
 
-(4) The Crown acknowledges that it breached [te Tiriti o Waitangi/the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles when it established its surplus lands policy and failed to ensure any assessment of whether Te Rarawa retained adequate lands for their needs. The Crown acknowledges that it took approximately 21 500 acres of land claimed by settlers as a result of pre-Treaty transactions (“surplus lands”), rather than return these lands to Te Rarawa, and this has long been a source of grievance to Te Rarawa.
+(4) The Crown acknowledges that it breached [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles when it established its surplus lands policy and failed to ensure any assessment of whether Te Rarawa retained adequate lands for their needs. The Crown acknowledges that it took approximately 21 500 acres of land claimed by settlers as a result of pre-Treaty transactions (“surplus lands”), rather than return these lands to Te Rarawa, and this has long been a source of grievance to Te Rarawa.
 
 **Pre-1865 Crown purchasing**
 
@@ -219,7 +219,7 @@ This Act binds the Crown.
 
 - (a) it led Te Rarawa to believe on a number of occasions in negotiations between the 1850s and 1865 that the Crown’s acquisition of land would result in European settlement, which would create economic benefits for Te Rarawa; and
 - (b) it acquired over 100 000 acres of land for a low price without the benefit of a formal investigation into land ownership, and did not always pay for timber resources on the land it purchased; and
-- (c) it failed to actively protect Te Rarawa by ensuring adequate reserves were set aside on the lands it purchased or protecting from alienation the few reserves it set aside and this was in breach of [te Tiriti o Waitangi/the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+- (c) it failed to actively protect Te Rarawa by ensuring adequate reserves were set aside on the lands it purchased or protecting from alienation the few reserves it set aside and this was in breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Impact of native land laws**
 
@@ -232,9 +232,9 @@ This Act binds the Crown.
 
 (7) The Crown acknowledges that—
 
-- (a) the operation and impact of the native land laws, in particular the awarding of land to individuals and enabling of individuals to deal with that land without reference to iwi and hapū, made those lands more susceptible to alienation. In this way the Crown’s imposition of a new land tenure system undermined the cultural order of hapū and iwi and this was a breach of [te Tiriti o Waitangi/the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles; and
+- (a) the operation and impact of the native land laws, in particular the awarding of land to individuals and enabling of individuals to deal with that land without reference to iwi and hapū, made those lands more susceptible to alienation. In this way the Crown’s imposition of a new land tenure system undermined the cultural order of hapū and iwi and this was a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles; and
 - (b) increasing fragmentation and partition of land interests over time made it difficult for Te Rarawa to utilise their land; and
-- (c) the Crown’s failure to provide a legal means for the collective administration of Te Rarawa land until 1894 was a breach of [te Tiriti o Waitangi/the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+- (c) the Crown’s failure to provide a legal means for the collective administration of Te Rarawa land until 1894 was a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (8) The Crown acknowledges that even though there was little European settlement on lands it held at 1865, it aggressively sought to purchase more Te Rarawa land, particularly in the 1870s. The Crown acquired over 130 000 acres by 1897, but the economic benefits the Crown led Te Rarawa to expect failed to materialise. Instead many lands were retained by the Crown for scenery, conservation, and other public purposes.
 
@@ -246,7 +246,7 @@ This Act binds the Crown.
 - (d) the use of monopoly purchasing powers; and
 - (e) its failure to ensure the reserves provisions in the native land legislation were applied and Te Rarawa hapū retained sufficient good quality land for their ongoing needs—
 
-meant the Crown failed to actively protect the interests of Te Rarawa, which was in breach of [te Tiriti o Waitangi/the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+meant the Crown failed to actively protect the interests of Te Rarawa, which was in breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (10) The Crown acknowledges that as a result of its purchases many hapū lost sites of special significance including their wāhi tapu.
 
@@ -258,14 +258,14 @@ meant the Crown failed to actively protect the interests of Te Rarawa, which was
 
 (13) The Crown acknowledges that—
 
-- (a) the compulsory vesting of land in the Tokerau Māori Land Board between 1907 and 1909 without Te Rarawa consent breached [te Tiriti o Waitangi/the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles and effectively alienated Te Rarawa from those lands for over 50 years; and
+- (a) the compulsory vesting of land in the Tokerau Māori Land Board between 1907 and 1909 without Te Rarawa consent breached [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles and effectively alienated Te Rarawa from those lands for over 50 years; and
 - (b) when Te Rarawa or associated hapū did regain control of their land, it often had large debts and the landowners were liable for compensating lessees for improvements. In the case of Te Karae, the Tokerau Board made no provision to pay this compensation before it became due.
 
 (14) The Crown acknowledges that—
 
 - (a) it compulsorily vested Te Karae block in the Tokerau Māori Land Board in 1907 so it could be leased for development but remain in the ownership of Te Rarawa and its associated hapū; and
 - (b) after lobbying by lessees in 1915, the Crown purchased a large proportion of Te Karae to help lessees freehold land they were otherwise prohibited from purchasing directly despite resistance from the majority of the owners; and
-- (c) the Crown’s purchase of a large proportion of Te Karae in these circumstances breached [te Tiriti o Waitangi/the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+- (c) the Crown’s purchase of a large proportion of Te Karae in these circumstances breached [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 (15) The Crown also acknowledges that Te Karae owners effectively funded the development of the roading network for settlement of the area and provided land for public roads between Kohukohu and Broadwood and Mangamuka Bridge.
 
@@ -273,7 +273,7 @@ meant the Crown failed to actively protect the interests of Te Rarawa, which was
 
 - (a) the interests of Te Rarawa were prejudiced when the Board allowed the sale of Waireia D to be completed in 1914 despite the opposition of a majority of owners; and
 - (b) it failed to fairly value the timber on Waireia D, which Te Rarawa had agreed should be sold at Crown valuation, with the result that Te Rarawa received no payment for the considerable quantity of timber on this block; and
-- (c) its failure to adequately protect Te Rarawa interests in land they wished to retain breached [te Tiriti o Waitangi/the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles.
+- (c) its failure to adequately protect Te Rarawa interests in land they wished to retain breached [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 **Land development, title reform, and consolidation schemes**
 
@@ -291,7 +291,7 @@ meant the Crown failed to actively protect the interests of Te Rarawa, which was
 - (c) the costs of these schemes grew into large debts, which were passed on to Te Rarawa land owners when their lands were released from Crown control at the conclusion of development schemes; and
 - (d) the Crown’s administration of development schemes did not meet the positive outcomes that Te Rarawa were led to expect, and it was difficult for Te Rarawa to profitably farm some of the land returned to them.
 
-(20) The Crown acknowledges that it promoted legislation that empowered the Māori Trustee between 1953 and 1974 to compulsorily acquire Te Rarawa land interests the Crown considered uneconomic. The Crown acknowledges this was in breach of [te Tiriti o Waitangi/the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles and caused many Te Rarawa to lose their turangawaewae.
+(20) The Crown acknowledges that it promoted legislation that empowered the Māori Trustee between 1953 and 1974 to compulsorily acquire Te Rarawa land interests the Crown considered uneconomic. The Crown acknowledges this was in breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles and caused many Te Rarawa to lose their turangawaewae.
 
 **Protest by Maraea Te Awaroa Heke**
 
@@ -300,7 +300,7 @@ meant the Crown failed to actively protect the interests of Te Rarawa, which was
 - (a) it did not consult the Ngāti Torotoroa hapū before surveying a road through their land at Owhata in 1937; and
 - (b) the Crown did not fully investigate the status of the land being surveyed until 1941 and later acknowledged that the survey records gave no certainty about who owned the disputed land; and
 - (c) the Crown did not provide any compensation to Maraea Te Awaroa Heke or her whānau despite a Native Land Court recommendation to do so; and
-- (d) the Crown’s actions fell short of actively protecting the interests of the Maraea Te Awaroa Heke whānau and breached te Tiriti o Waitangi/the Treaty of Waitangi and its principles. The Crown now seeks to restore the honour of Maraea Te Awaroa Heke and ease the burden of hurt her whānau have felt for generations.
+- (d) the Crown’s actions fell short of actively protecting the interests of the Maraea Te Awaroa Heke whānau and breached [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles. The Crown now seeks to restore the honour of Maraea Te Awaroa Heke and ease the burden of hurt her whānau have felt for generations.
 
 **Natural resources**
 
@@ -336,7 +336,7 @@ meant the Crown failed to actively protect the interests of Te Rarawa, which was
 
 (28) The Crown acknowledges that over time the hapū of Te Rarawa have lacked opportunities for economic, social, and cultural development, and for too long this has had a detrimental effect on their material, cultural, and spiritual well-being.
 
-(29) The Crown acknowledges the cumulative effects of its actions and omissions has left many Te Rarawa hapū without enough suitable land for their present and future needs and this was a breach of [te Tiriti o Waitangi/the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles. The Crown also acknowledges that its policies have contributed to most Te Rarawa iwi members now living outside of the Te Rarawa rohe.
+(29) The Crown acknowledges the cumulative effects of its actions and omissions has left many Te Rarawa hapū without enough suitable land for their present and future needs and this was a breach of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles. The Crown also acknowledges that its policies have contributed to most Te Rarawa iwi members now living outside of the Te Rarawa rohe.
 
 (30) The Crown acknowledges that—
 
@@ -358,13 +358,13 @@ meant the Crown failed to actively protect the interests of Te Rarawa, which was
 
 (34) The Crown acknowledges that Te Rarawa have helped to meet the nation’s defence obligations, including service in two world wars. The Crown acknowledges the loss to Te Rarawa of those who died in the service of their country in New Zealand and overseas.
 
-(35) The Crown acknowledges that Te Rarawa has honoured its obligations and responsibilities under [te Tiriti o Waitangi/ the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles but the cumulative effect of the Crown's Treaty breaches has significantly eroded customary authority and undermined the tino rangatiratanga of Te Rarawa over land and resources, with effects that continue to be felt to the present day.
+(35) The Crown acknowledges that Te Rarawa has honoured its obligations and responsibilities under [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/ the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles but the cumulative effect of the Crown's Treaty breaches has significantly eroded customary authority and undermined the tino rangatiratanga of Te Rarawa over land and resources, with effects that continue to be felt to the present day.
 
 <a id="DLM6577216"></a>
 
 #### 10 Apology
 
-(1) The Crown makes this apology to Te Rarawa, to the hapū, to the tūpuna, and to their descendants. The Crown unreservedly apologises for not having honoured its obligations to Te Rarawa under [te Tiriti o Waitangi/the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
+(1) The Crown makes this apology to Te Rarawa, to the hapū, to the tūpuna, and to their descendants. The Crown unreservedly apologises for not having honoured its obligations to Te Rarawa under [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009).
 
 (2) For too long the Crown has failed to deal with your grievances in an appropriate way. The burden of pursuing justice and redress for the Crown’s wrongs has been borne by generations of Te Rarawa. That work has consumed the people, been the focus of hapū and iwi politics for generations, and impeded your growth and development since the nineteenth century.
 
@@ -376,11 +376,11 @@ meant the Crown failed to actively protect the interests of Te Rarawa, which was
 
 (6) The Crown apologises for its actions that affected those who sought to protect their land interests in the face of Crown actions. In particular, the Crown apologises for the wrong that was done to Maraea Te Awaroa Heke by surveying a road through whānau land at Ōwhata, and for the consequences which flowed from this. The Crown now seeks to restore the honour of Maraea Te Awaroa Heke and ease the burden of hurt her whānau have felt for generations.
 
-(7) The Crown apologises for the cumulative impact of its historical breaches of [te Tiriti o Waitangi/the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) which have marginalised you politically, socially and economically.
+(7) The Crown apologises for the cumulative impact of its historical breaches of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) which have marginalised you politically, socially and economically.
 
 (8) The Crown profoundly regrets its failure to respect Te Rarawa rangatiratanga, and that its actions over the generations to the present day have significantly eroded your landholdings and impacted on your social and traditional structures, your autonomy and ability to exercise your customary rights and responsibilities. The legacy of historical grievance has undermined your potential in ways that will never be fully understood.
 
-(9) Through this apology the Crown seeks to atone for these wrongs and relieve the burden of historical grievance so the process of healing can begin. The Crown looks forward to building a new relationship with Te Rarawa based on [te Tiriti o Waitangi/the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834)and its principles.
+(9) Through this apology the Crown seeks to atone for these wrongs and relieve the burden of historical grievance so the process of healing can begin. The Crown looks forward to building a new relationship with Te Rarawa based on [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) and its principles.
 
 ### Interpretation provisions
 
@@ -468,7 +468,7 @@ In this Act, unless the context otherwise requires,—
 
 **property redress schedule** means the property redress schedule of the deed of settlement
 
-**regional council** means the Northland Regional Council as defined in Part 1 of [Schedule 2](../2002/84-local-government-act-2002.md#DLM174258) of the Local Government Act 2002
+**regional council** means the Northland Regional Council as defined in [Part 1](../2002/84-local-government-act-2002.md#DLM174259) of Schedule 2 of the Local Government Act 2002
 
 **Registrar-General** means the Registrar-General of Land appointed in accordance with [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952
 
@@ -534,10 +534,16 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day other than—
 
-- (a) Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day:
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day:
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday:
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 - (d) the days observed as the anniversaries of the provinces of Auckland and Wellington.
+
+<details><summary>Amendment history</summary>
+
+- Section 12 **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
+
+</details>
 
 <a id="DLM6577534"></a>
 
@@ -599,7 +605,7 @@ In this Act, unless the context otherwise requires,—
 (2) The historical claims are every claim that Te Rarawa or a representative entity had on or before the settlement date, or may have after the settlement date, and that—
 
 - (a) is founded on a right arising—
-  - (i) from [te Tiriti o Waitangi/the Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) or its principles; or
+  - (i) from [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009) or its principles; or
   - (ii) under legislation; or
   - (iii) at common law (including aboriginal title or customary law); or
   - (iv) from a fiduciary duty; or
@@ -1086,7 +1092,7 @@ The fee simple estate in 12 Waiotehue Road vests in the trustees.
 
 (4) The reserve is named Te Tāpairu Hirahira o Kahakaharoa Historic Reserve.
 
-(5) The management board established by [section 64](#DLM6577631) is the administering body of the reserve, and the Reserves Act 1977 applies to the reserve as if the reserve were vested in the board (as if the board were trustees) under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
+(5) The management board established by [section 64](#DLM6577631) is the administering body of the reserve, and the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) applies to the reserve as if the reserve were vested in the board (as if the board were trustees) under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
 
 (6) Subsection (5) continues to apply despite any subsequent transfer under [section 70](#DLM6577649).
 
@@ -1105,11 +1111,11 @@ The fee simple estate in 12 Waiotehue Road vests in the trustees.
 - (c) a share vests in the trustees of the Te Rūnanga Nui o Te Aupouri Trust under [section 35](77-te-aupouri-claims-settlement-act-2015.md#DLM6576491) of the Te Aupouri Claims Settlement Act 2015; and
 - (d) a share vests in the trustees of Te Rūnanga o NgāiTakoto under [section 26](78-ngaitakoto-claims-settlement-act-2015.md#DLM6578485) of the NgāiTakoto Claims Settlement Act 2015.
 
-(4) Beach site A is declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)(a) of the Reserves Act 1977.
+(4) Beach site A is declared a reserve and classified as a scenic reserve for the purposes specified in [section 19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of the Reserves Act 1977.
 
 (5) The reserve is named Mai i Waikanae ki Waikoropūpūnoa Scenic Reserve.
 
-(6) The joint management body established by [section 68](#DLM6577646) is the administering body of the reserve, and the Reserves Act 1977 applies to the reserve as if the reserve were vested in the body (as if the body were trustees) under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
+(6) The joint management body established by [section 68](#DLM6577646) is the administering body of the reserve, and the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) applies to the reserve as if the reserve were vested in the body (as if the body were trustees) under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
 
 (7) Subsection (6) continues to apply despite any subsequent transfer under [section 70](#DLM6577649).
 
@@ -1132,7 +1138,7 @@ The fee simple estate in 12 Waiotehue Road vests in the trustees.
 
 (5) The reserve is named Mai i Hukatere ki Waimahuru Scenic Reserve.
 
-(6) The joint management body established by [section 68](#DLM6577646) is the administering body of the reserve, and the Reserves Act 1977 applies to the reserve as if the reserve were vested in the body (as if the body were trustees) under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
+(6) The joint management body established by [section 68](#DLM6577646) is the administering body of the reserve, and the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) applies to the reserve as if the reserve were vested in the body (as if the body were trustees) under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
 
 (7) Subsection (6) continues to apply despite any subsequent transfer under [section 70](#DLM6577649).
 
@@ -1155,7 +1161,7 @@ The fee simple estate in 12 Waiotehue Road vests in the trustees.
 
 (5) The reserve is named Mai i Ngāpae ki Waimoho Scenic Reserve.
 
-(6) The joint management body established by [section 68](#DLM6577646) is the administering body of the reserve, and the Reserves Act 1977 applies to the reserve as if the reserve were vested in the body (as if the body were trustees) under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
+(6) The joint management body established by [section 68](#DLM6577646) is the administering body of the reserve, and the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) applies to the reserve as if the reserve were vested in the body (as if the body were trustees) under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
 
 (7) Subsection (6) continues to apply despite any subsequent transfer under [section 70](#DLM6577649).
 
@@ -1176,7 +1182,7 @@ The fee simple estate in 12 Waiotehue Road vests in the trustees.
 
 (4) The reserve is named Mai i Waimimiha ki Ngāpae Scenic Reserve.
 
-(5) The joint management body established by [section 68](#DLM6577646) is the administering body of the reserve, and the Reserves Act 1977 applies to the reserve as if the reserve were vested in the body (as if the body were trustees) under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
+(5) The joint management body established by [section 68](#DLM6577646) is the administering body of the reserve, and the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) applies to the reserve as if the reserve were vested in the body (as if the body were trustees) under [section 26](../1977/66-reserves-act-1977.md#DLM444650) of that Act.
 
 (6) Subsection (5) continues to apply despite any subsequent transfer under [section 70](#DLM6577649).
 
@@ -1933,7 +1939,7 @@ The purpose of the Board is to provide governance and direction to all those who
 
 (1) If a Council intends to appoint a panel to hear and determine a resource consent application that relates to the Te Oneroa-a-Tohe management area, the Council concerned must give notice in writing to the Board of that intention.
 
-(2) Not later than 15 working days after the notice is received, the members of the Board appointed by the iwi appointers under [section 79](#DLM6577702) or [80](#DLM6577703) must appoint up to half of the members of the panel from the list of commissioners compiled under section 83.
+(2) Not later than 15 working days after the notice is received, the members of the Board appointed by the iwi appointers under [section 79](#DLM6577702) or [80](#DLM6577703) must appoint up to half of the members of the panel from the list of commissioners compiled under [section 83](#DLM6577709).
 
 (3) The members of the Board appointed by the Council to which the resource consent application is made must appoint—
 
@@ -2030,7 +2036,7 @@ The Board must provide guidelines to the Councils as to the information that is 
 
 #### 91 Effect of beach management plan on local government decision making
 
-The Councils must take the beach management plan into account when making decisions under the Local Government Act 2002, to the extent that the beach management plan is relevant to the local government issues in the Te Oneroa-a-Tohe management area.
+The Councils must take the beach management plan into account when making decisions under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), to the extent that the beach management plan is relevant to the local government issues in the Te Oneroa-a-Tohe management area.
 
 ### Application of other Acts
 
@@ -2159,7 +2165,7 @@ In this subpart and [Schedule 4](#DLM6578175),—
 
 **Relationship principles**
 
-- (a) giving effect to the principles of te Tiriti o Waitangi/the Treaty of Waitangi:
+- (a) giving effect to the principles of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009):
 - (b) respecting the autonomy of each party and its mandate, role, and responsibility:
 - (c) actively working together using shared knowledge and expertise:
 - (d) co-operating in partnership in a spirit of good faith, integrity, honesty, transparency, and accountability:
@@ -2279,7 +2285,7 @@ The Northland CMS consists of—
 - (a) is a conservation management strategy for the purposes of [section 17D](../1987/65-conservation-act-1987.md#DLM104299) of the Conservation Act 1987; and
 - (b) has the same effect as if it were a conservation management strategy prepared and approved under that Act.
 
-(2) [Sections 17E(8)](../1987/65-conservation-act-1987.md#DLM104603), [17F](../1987/65-conservation-act-1987.md#DLM104608), [17H](../1987/65-conservation-act-1987.md#DLM104613), and [17I](../1987/65-conservation-act-1987.md#DLM104615) of the Conservation Act 1987 do not apply to the preparation, approval, review, or amendment of the Te Hiku CMS, but in all other respects the provisions of the Conservation Act 1987 apply to the Te Hiku CMS.
+(2) [Sections 17E(8)](../1987/65-conservation-act-1987.md#DLM104603), [17F](../1987/65-conservation-act-1987.md#DLM104608), [17H](../1987/65-conservation-act-1987.md#DLM104613), and [17I](../1987/65-conservation-act-1987.md#DLM104615) of the Conservation Act 1987 do not apply to the preparation, approval, review, or amendment of the Te Hiku CMS, but in all other respects the provisions of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) apply to the Te Hiku CMS.
 
 (3) The Te Hiku CMS must—
 
@@ -2558,7 +2564,7 @@ If, at any stage in the process of preparing, approving, or amending the Te Hiku
 
 When a decision relating to the korowai area must be made under the conservation legislation that applies in the korowai area, the decision maker must,—
 
-- (a) in applying [section 4](../1987/65-conservation-act-1987.md#DLM104078) of the Conservation Act 1987, give effect to the principles of te Tiriti o Waitangi/the Treaty of Waitangi—
+- (a) in applying [section 4](../1987/65-conservation-act-1987.md#DLM104078) of the Conservation Act 1987, give effect to the principles of [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009)—
   - (i) to the extent required by the conservation legislation; and
   - (ii) in a manner commensurate with—
     - (A) the nature and degree of Te Hiku o Te Ika iwi interest in the korowai area; and
@@ -3123,7 +3129,7 @@ In this subpart, unless the context otherwise requires,—
 
 (2) It is the intention of the parties, in entering into Warawara Whenua Ngāhere i te Taiao, to—
 
-- (a) strengthen the relationship of Te Rarawa and the Crown under te Tiriti o Waitangi/the Treaty of Waitangi; and
+- (a) strengthen the relationship of Te Rarawa and the Crown under [te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356013)/the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM4356009); and
 - (b) recognise the mana and kaitiaki role of the mana whenua hapū and Te Rarawa with Warawara; and
 - (c) recognise the Crown's regulatory role; and
 - (d) promote and support conservation values; and
@@ -3516,10 +3522,10 @@ In this subpart and [subparts 2](#DLM6577980) and [3](#DLM6577985), a reference 
 
 (4) The Registrar-General must, on the registration of the transfer of the property, record on any computer freehold register for the property that—
 
-- (a) the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but that section 24 of that Act does not apply; and
+- (a) the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but that [section 24](../1987/65-conservation-act-1987.md#DLM104699) of that Act does not apply; and
 - (b) the land is subject to [section 174](#DLM6577978).
 
-(5) A notification made under subsection (4) that land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 is to be treated as having been made in compliance with section 24D(1) of that Act.
+(5) A notification made under subsection (4) that land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 is to be treated as having been made in compliance with [section 24D(1)](../1987/65-conservation-act-1987.md#DLM104928) of that Act.
 
 <a id="DLM6577978"></a>
 
@@ -4575,7 +4581,7 @@ In this subpart, unless the context otherwise requires—
 
 #### 235 Functions of Te Ohu Kai Moana Trustee Limited
 
-Te Ohu Kai Moana Trustee Limited must, in accordance with the Maori Fisheries Act 2004 (with any necessary modifications), take all actions required to provide administratively for the matters set out in [sections 233(1) to (3)](#DLM7258806) and [234](#DLM7258807), including making the appropriate changes to the iwi register.
+Te Ohu Kai Moana Trustee Limited must, in accordance with the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463) (with any necessary modifications), take all actions required to provide administratively for the matters set out in [sections 233(1) to (3)](#DLM7258806) and [234](#DLM7258807), including making the appropriate changes to the iwi register.
 
 <details><summary>Amendment history</summary>
 
@@ -4710,7 +4716,7 @@ Kohatutaka
 | Te Tāpairu Hirahira o Kahakaharoa | *North Auckland Land District—Far North District*<br>424.2000 hectares, more or less, being Section 1 SO 491216. | Subject to being a historic reserve, as referred to in [section 45(3)](#DLM6577602). |
 | Mai i Waikanae ki Waikoropūpūnoa | *North Auckland Land District—Far North District*<br>18.7500 hectares, more or less, being Section 2 SO 470146. Part *Gazette* notice C195138.1. | Subject to being a scenic reserve, as referred to in [section 46(4)](#DLM6577603).<br>Subject to the protective covenant certificate C626733.1.<br>Subject to Crown forestry licence registered as C312828.1F and held in computer interest register NA100A/1.<br>Together with a right of way easement created by D592406A.2.<br>Subject to a Notice pursuant to [section 195(2)](../2002/40-climate-change-response-act-2002.md#DLM1662799) of the Climate Change Response Act 2002 registered as Instrument 9109779.1. |
 | Mai i Hukatere ki Waimahuru | *North Auckland Land District—Far North District*<br>80.8425 hectares, more or less, being Sections 8, 9, and 10 SO 469833. Part *Gazette* notice B342446.1 and Part *Gazette* 1966, p 1435. | Subject to being a scenic reserve, as referred to in [section 47(4)](#DLM6577604).<br>Subject to the protective covenant certificate C626733.1.<br>Subject to Crown Forestry licence registered as C312828.1F and held in computer interest register NA100A/1.<br>Together with a right of way easement created by D145215.1 (affects the part formerly Lot 1 DP 136868).<br>Subject to a Notice pursuant to [section 195(2)](../2002/40-climate-change-response-act-2002.md#DLM1662799) of the Climate Change Response Act 2002 registered as Instrument 9109779.1 (affects the parts formerly Part Lot 1 DP 136869, Part Lot 1 DP 136868, and Part Lot 1 DP 137713). |
-| Mai i Ngāpae ki Waimoho | *North Auckland Land District—Far North District*<br>44.2385 hectares, more or less, being Sections 1, 2, 3, and 4 SO 469833. Part *Gazette* 1966, p 1435. | Subject to being a scenic reserve, as referred to in section 48(4).<br>Subject to the protective covenant certificate C626733.1.<br>Subject to Crown Forestry licence registered as C312828.1F and held in computer interest register NA100A/1.<br>Subject to a notice pursuant to section 91 of the Government Roading Powers Act 1989 created by Instrument D538881.1 (affects the part formerly Lot 1 DP 137714).<br>Subject to a Notice pursuant to [section 195(2)](../2002/40-climate-change-response-act-2002.md#DLM1662799) of the Climate Change Response Act 2002 registered as Instrument 9109779.1. |
+| Mai i Ngāpae ki Waimoho | *North Auckland Land District—Far North District*<br>44.2385 hectares, more or less, being Sections 1, 2, 3, and 4 SO 469833. Part *Gazette* 1966, p 1435. | Subject to being a scenic reserve, as referred to in [section 48(4)](#DLM6577605).<br>Subject to the protective covenant certificate C626733.1.<br>Subject to Crown Forestry licence registered as C312828.1F and held in computer interest register NA100A/1.<br>Subject to a notice pursuant to [section 91](../1989/75-transit-new-zealand-act-1989.md#DLM175469) of the Government Roading Powers Act 1989 created by Instrument D538881.1 (affects the part formerly Lot 1 DP 137714).<br>Subject to a Notice pursuant to [section 195(2)](../2002/40-climate-change-response-act-2002.md#DLM1662799) of the Climate Change Response Act 2002 registered as Instrument 9109779.1. |
 | Mai i Waimimiha ki Ngāpae | *North Auckland Land District—Far North District*<br>72.1300 hectares, more or less, being Section 1 SO 469396. | Subject to being a scenic reserve, as referred to in [section 49(3)](#DLM6577606). |
 
 <a id="DLM6578143"></a>
@@ -5057,7 +5063,7 @@ In this schedule,—
 
 #### 2 Application of Conservation Act 1987
 
-(1) The following provisions of the Conservation Act 1987 do not apply—
+(1) The following provisions of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) do not apply—
 
 - (a) to the Conservation Board as a whole established by [section 95](#DLM6577780):
   - (i) [section 6L(2) and (3)](../1987/65-conservation-act-1987.md#DLM104213) (relating to the name and area of a board):
@@ -5210,7 +5216,7 @@ The decision maker referred to in [clause 10(1)](#DLM6578192) must, as part of t
 
 #### 12 Stage 6 of decision-making framework
 
-The decision maker referred to in [clause 10(1)](#DLM6578192) must forward the particular decision to Te Hiku o Te Ika iwi, including the matters recorded under clause 11.
+The decision maker referred to in [clause 10(1)](#DLM6578192) must forward the particular decision to Te Hiku o Te Ika iwi, including the matters recorded under [clause 11](#DLM6578193).
 
 <a id="DLM6578195"></a>
 
@@ -5466,21 +5472,25 @@ Despite [clause 1](#DLM6578220), a notice given in accordance with subclause (1)
 - (a) after 5 pm on a working day; or
 - (b) on a day that is not a working day.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Te Rarawa Claims Settlement Act 2015 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Te Rarawa Claims Settlement Act 2015 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
