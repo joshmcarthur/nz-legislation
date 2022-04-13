@@ -10,17 +10,17 @@ gazetted: "2000-09-14"
 
 # Medicines (Approved Laboratories and Analysts in Charge) Notice 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/173-medicines-approved-laboratories-and-analysts-in-charge-notice-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/173-medicines-approved-laboratories-and-analysts-in-charge-notice-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/173-medicines-approved-laboratories-and-analysts-in-charge-notice-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/173/en/2017-02-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/173-medicines-approved-laboratories-and-analysts-in-charge-notice-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/173-medicines-approved-laboratories-and-analysts-in-charge-notice-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/173-medicines-approved-laboratories-and-analysts-in-charge-notice-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/173/en/2022-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 February 2017
+**Version as at:** 13 April 2022
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This notice is administered by the Ministry of Health.
 
-Pursuant to [section 2](../../../act/public/1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981, the Minister of Health gives the following notice.
+Pursuant to [section 2](../../../act/public/1981/118-medicines-act-1981.md#DLM53795) of the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789), the Minister of Health gives the following notice.
 
 **Notice**
 
@@ -42,9 +42,15 @@ This notice comes into force on 20 October 2000.
 
 The following laboratories are approved for the purposes of the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789):
 
-- (a) the laboratory of the Institute of Environmental Science and Research Limited situated at Hampstead Road, Auckland:
-- (b) the laboratory of the Institute of Environmental Science and Research Limited situated at Kenepuru Drive, Porirua:
-- (c) the laboratory of the Institute of Environmental Science and Research Limited situated at Creyke Road, Ilam, Christchurch.
+- (a) the laboratory of the New Zealand Institute for Public Health and Forensic Science Limited situated at Hampstead Road, Auckland:
+- (b) the laboratory of the New Zealand Institute for Public Health and Forensic Science Limited situated at Kenepuru Drive, Porirua:
+- (c) the laboratory of the New Zealand Institute for Public Health and Forensic Science Limited situated at Creyke Road, Ilam, Christchurch.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: editorial changes made by the PCO, on 4 August 2025, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(c)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM7338"></a>
 
@@ -52,14 +58,15 @@ The following laboratories are approved for the purposes of the [Medicines Act 1
 
 (1) Kevan Arthur John Walsh, MSc (Hons), is designated as the analyst in charge of the approved laboratory referred to in [clause 3(a)](#DLM7337).
 
-(2) Dr Stephen John Cordiner, BSc (Hons), PhD, is designated as the analyst in charge of the approved laboratory referred to in [clause 3(b)](#DLM7337).
+(2) Matthew Robert Hosking, BSc, is designated as the analyst in charge of the approved laboratory referred to in [clause 3(b)](#DLM7337).
 
-(3) Dr Michael Cecil Taylor, BSc (Hons), PhD, is designated as the analyst in charge of the approved laboratory referred to in [clause 3(c)](#DLM7337).
+(3) Gary Gillespie, BSc (Hons), MSc, is designated as the analyst in charge of the approved laboratory referred to in [clause 3(c)](#DLM7337).
 
 <details><summary>Amendment history</summary>
 
 - Clause 4(1): amended, on 10 February 2017, by [clause 4](../2017/7-medicines-approved-laboratories-and-analysts-in-charge-amendment-notice-2017.md#DLM7081508) of the Medicines (Approved Laboratories and Analysts in Charge) Amendment Notice 2017 (LI 2017/7).
-- Clause 4(2): amended, on 20 March 2014, by [clause 4](../2014/23-medicines-approved-laboratories-and-analysts-in-charge-amendment-notice-2014.md#DLM5894012) of the Medicines (Approved Laboratories and Analysts in Charge) Amendment Notice 2014 (LI 2014/23).
+- Clause 4(2): amended, on 13 April 2022, by [clause 4(1)](../2022/104-medicines-approved-laboratories-and-analysts-in-charge-amendment-notice-2022.md#LMS668823) of the Medicines (Approved Laboratories and Analysts in Charge) Amendment Notice 2022 (SL 2022/104).
+- Clause 4(3): amended, on 13 April 2022, by [clause 4(2)](../2022/104-medicines-approved-laboratories-and-analysts-in-charge-amendment-notice-2022.md#LMS668823) of the Medicines (Approved Laboratories and Analysts in Charge) Amendment Notice 2022 (SL 2022/104).
 
 </details>
 
@@ -83,26 +90,28 @@ Dated at Wellington this 6th day of September 2000.
 
 Annette King,<br>Minister of Health.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 14 September 2000.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Medicines (Approved Laboratories and Analysts in Charge) Notice 2000 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+This is a consolidation of the Medicines (Approved Laboratories and Analysts in Charge) Notice 2000 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Medicines (Approved Laboratories and Analysts in Charge) Amendment Notice 2022](../2022/104-medicines-approved-laboratories-and-analysts-in-charge-amendment-notice-2022.md#LMS668817) (SL 2022/104)
 
 [Medicines (Approved Laboratories and Analysts in Charge) Amendment Notice 2017](../2017/7-medicines-approved-laboratories-and-analysts-in-charge-amendment-notice-2017.md#DLM7081500) (LI 2017/7)
-
-[Medicines (Approved Laboratories and Analysts in Charge) Amendment Notice 2014](../2014/23-medicines-approved-laboratories-and-analysts-in-charge-amendment-notice-2014.md#DLM5894004) (LI 2014/23)
