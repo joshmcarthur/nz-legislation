@@ -10,9 +10,9 @@ gazetted: "2021-07-08"
 
 # Local Government Members (2021/22) Determination 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/173-local-government-members-2021-22-determination-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/173-local-government-members-2021-22-determination-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/173-local-government-members-2021-22-determination-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/173/en/2022-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/173-local-government-members-2021-22-determination-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/173-local-government-members-2021-22-determination-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/173-local-government-members-2021-22-determination-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/173/en/2022-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 February 2022
+**Version as at:** 14 April 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -838,8 +838,8 @@ Deemed to have come into force on 1 July 2021 (see clause 2)
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 84,500 |
-| Deputy Mayor | 45,675 |
-| Councillor (with no additional responsibilities) (7) | 25,423 |
+| Deputy Mayor | 49,305 |
+| Councillor (with no additional responsibilities) (6) | 29,055 |
 | Councillor (Minimum Allowable Remuneration) | 19,107 |
 
 <a id="LMS513330"></a>
@@ -1471,12 +1471,12 @@ Deemed to have come into force on 1 July 2021 (see clause 2)
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 121,000 |
-| Deputy Mayor | 49,716 |
-| Audit and Risk Committee Chairperson | 39,063 |
-| Community Development Committee Chairperson | 39,063 |
-| Hearings Committee Chairperson | 39,063 |
-| Health and Safety Governance Representative | 39,063 |
-| Councillor with no additional responsibilities (5) | 35,511 |
+| Deputy Mayor | 54,789 |
+| Audit and Risk Committee Chairperson | 43,049 |
+| Community Development Committee Chairperson | 43,049 |
+| Hearings Committee Chairperson | 43,049 |
+| Health and Safety Governance Representative | 43,049 |
+| Councillor with no additional responsibilities (4) | 39,135 |
 | Councillor (Minimum Allowable Remuneration) | 28,751 |
 
 <a id="LMS513450"></a>
@@ -2659,7 +2659,8 @@ Deemed to have come into force on 1 July 2021 (see clause 2)
 <details><summary>Amendment history</summary>
 
 - Schedule Part 2 Aotea/Great Barrier Local Board heading: replaced (with effect on 1 July 2021), on 2 September 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/235-local-government-members-2021-22-amendment-determination-2021.md) of the Local Government Members (2021/22) Amendment Determination 2021 (LI 2021/235).
-- Schedule Part 2 Manawatu District Council: replaced (with effect on 1 July 2021), on 2 September 2021, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/235-local-government-members-2021-22-amendment-determination-2021.md) of the Local Government Members (2021/22) Amendment Determination 2021 (LI 2021/235).
+- Schedule Part 2 Carterton District Council: amended (with effect on 16 December 2021), on 14 April 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/112-local-government-members-2021-22-amendment-determination-no-2-2022.md) of the Local Government Members (2021/22) Amendment Determination (No 2) 2022 (SL 2022/112).
+- Schedule Part 2 Manawatu District Council: replaced (with effect on 4 March 2022), on 14 April 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/112-local-government-members-2021-22-amendment-determination-no-2-2022.md) of the Local Government Members (2021/22) Amendment Determination (No 2) 2022 (SL 2022/112).
 - Schedule Part 2 Nelson City Council: amended (with effect on 1 July 2021), on 2 September 2021, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/235-local-government-members-2021-22-amendment-determination-2021.md) of the Local Government Members (2021/22) Amendment Determination 2021 (LI 2021/235).
 - Schedule Part 2 Nelson City Council: amended (with effect on 1 July 2021), on 2 September 2021, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/235-local-government-members-2021-22-amendment-determination-2021.md) of the Local Government Members (2021/22) Amendment Determination 2021 (LI 2021/235).
 - Schedule Part 2 Ōtorohanga District Council: replaced (with effect on 1 July 2021), on 11 November 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/363-local-government-members-2021-22-amendment-determination-no-2-2021.md) of the Local Government Members (2021/22) Amendment Determination (No 2) 2021 (SL 2021/363).
@@ -2682,9 +2683,10 @@ Geoff Summers,<br>Member.
 
 **Note: the following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
-- **Local Government Members (2021/22) Amendment Determination 2021**
-- **Local Government Members (2021/22) Amendment Determination (No 2) 2021**
+- **Local Government Members (2021/22) Amendment Determination (No 2) 2022**
 - **Local Government Members (2021/22) Amendment Determination 2022**
+- **Local Government Members (2021/22) Amendment Determination (No 2) 2021**
+- **Local Government Members (2021/22) Amendment Determination 2021**
 
 **This memorandum is not part of the determination, but is intended to indicate its general effect.**
 
@@ -2806,9 +2808,10 @@ However, if a council has delegated significant powers and functions to its comm
 
 **Note: the preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
-- **Local Government Members (2021/22) Amendment Determination 2021**
-- **Local Government Members (2021/22) Amendment Determination (No 2) 2021**
+- **Local Government Members (2021/22) Amendment Determination (No 2) 2022**
 - **Local Government Members (2021/22) Amendment Determination 2022**
+- **Local Government Members (2021/22) Amendment Determination (No 2) 2021**
+- **Local Government Members (2021/22) Amendment Determination 2021**
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
@@ -2831,6 +2834,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Local Government Members (2021/22) Amendment Determination (No 2) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/112-local-government-members-2021-22-amendment-determination-no-2-2022.md) (SL 2022/112)
 
 [Local Government Members (2021/22) Amendment Determination 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/20-local-government-members-2021-22-amendment-determination-2022.md) (SL 2022/20)
 
