@@ -10,9 +10,9 @@ gazetted: "2022-02-24"
 
 # COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/46/en/2022-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/46/en/2022-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 March 2022
+**Version as at:** 14 April 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -55,13 +55,19 @@ The purpose of this order is to limit the spread of COVID-19 by setting out requ
 
 (3) [Part 2](#LMS647772) sets out requirements that apply to a person permitted to undertake permitted work and permitted work travel under [clause 14](#LMS647738).
 
-(4) [Part 3](#LMS647776) provides for miscellaneous matters, including [clause 29](#LMS647718), which provides that a medical officer of health or a health protection officer may determine that a relevant person must be isolated and quarantined in accordance with [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Order 2020 instead of the applicable self-isolation provisions under this order in certain circumstances.
+(4) [Part 3](#LMS647776) provides for miscellaneous matters, including [clause 29](#LMS647718), which provides that the chief executive may authorise a relevant person to be isolated in an MIQF instead of in accordance with the applicable self-isolation provisions in certain circumstances.
 
 (5) [Schedule 1](#LMS647794) specifies the self-isolation provisions that apply to COVID-19 cases.
 
 (6) [Schedule 2](#LMS647915) specifies the self-isolation provisions that apply to household contacts of COVID-19 cases.
 
 (7) [Schedule 3](#LMS649730) specifies the self-isolation provisions that apply to specified close contacts.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(4): replaced, at 11.59 pm on 14 April 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022 (SL 2022/106).
+
+</details>
 
 <a id="LMS647714"></a>
 
@@ -131,11 +137,15 @@ The purpose of this order is to limit the spread of COVID-19 by setting out requ
 
 **household contact** has the meaning given by [clause 1](#LMS647907) of Schedule 2
 
+**Isolation and Quarantine Order** means the [COVID-19 Public Health Response (Isolation and Quarantine) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md)
+
 **low risk infringement offence** means the low risk class of infringement offence prescribed by [regulation 5(1)](../2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021
 
 **medium risk infringement offence** means the medium risk class of infringement offence prescribed by [regulation 5(1)](../2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021
 
 **medical officer of health** has the meaning given by [section 2(1)](../../../act/public/1956/65-health-act-1956.md#DLM305845) of the Health Act 1956
+
+**period of MIQF isolation** has the meaning given by [clause 29A(1)](#LMS680256)
 
 **period of self-isolation**, for a relevant person, has the meaning given by [clause 8](#LMS647727)
 
@@ -165,6 +175,13 @@ The purpose of this order is to limit the spread of COVID-19 by setting out requ
 - (b) an outdoor space is a **single outdoor space** if—
   - (i) there are walls (whether permanent or temporary) that substantially divide that space from other spaces; or
   - (ii) all people in that space are separated by at least 2 metres from other people who are outside that space.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(1) **Isolation and Quarantine Order**: inserted, at 11.59 pm on 14 April 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022 (SL 2022/106).
+- Clause 5(1) **period of MIQF isolation**: inserted, at 11.59 pm on 14 April 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022 (SL 2022/106).
+
+</details>
 
 <a id="LMS659075"></a>
 
@@ -280,7 +297,8 @@ A relevant person must comply with the requirements for monitoring that ensure t
 - (d) to attend any hearing of a court, a tribunal, the New Zealand Parole Board, or another judicial institution that they are required to attend by that institution; or
 - (e) to move to another place of self-isolation in order to preserve the relevant person’s own or another person’s life, health, or safety; or
 - (f) to visit a dying relative who is not expected to live beyond the relevant person’s period of self-isolation; or
-- (g) to visit the body of a relative before a funeral or tangihanga, if the relevant person will not be able to visit the body after their period of self-isolation.
+- (g) to visit the body of a relative before a funeral or tangihanga, if the relevant person will not be able to visit the body after their period of self-isolation; or
+- (h) to move to an MIQF if authorised to do so by the chief executive under [clause 29](#LMS647718).
 
 (3) However, subclause (2)(f) and (g) does not permit the relevant person to attend a funeral or tangihanga.
 
@@ -290,9 +308,18 @@ A relevant person must comply with the requirements for monitoring that ensure t
   - (i) by a private means of transport, either alone or with a fellow resident only; or
   - (ii) by walking alone; or
   - (iii) if it is not practicable for the relevant person to comply with subparagraph (i) or (ii), in a manner specified in a Director-General notice; and
-- (b) return directly to their place of self-isolation afterwards.
+- (b) return directly to their place of self-isolation—
+  - (i) after completing the essential permitted movement; or
+  - (ii) in the case of movement described in subclause (2)(h), if their period of MIQF isolation ends early.
 
 (5) The relevant person must wear a face covering at all times while undertaking essential permitted movement, except when exercising.
+
+<details><summary>Amendment history</summary>
+
+- Clause 13(2)(h): inserted, at 11.59 pm on 14 April 2022, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022 (SL 2022/106).
+- Clause 13(4)(b): replaced, at 11.59 pm on 14 April 2022, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022 (SL 2022/106).
+
+</details>
 
 <a id="LMS647738"></a>
 
@@ -636,34 +663,98 @@ A fellow resident of a relevant person must not permit anyone to enter the relev
 
 <a id="LMS648511"></a>
 
-### Subpart 3 Managed isolation or quarantine may replace self-isolation
+### Subpart 3 Chief executive may authorise isolation in MIQF
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: replaced, at 11.59 pm on 14 April 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022 (SL 2022/106).
+
+</details>
 
 <a id="LMS647718"></a>
 
-#### 29 Managed isolation or quarantine may replace self-isolation under this order
+#### 29 Chief executive may authorise relevant person to isolate in MIQF
 
-(1) A medical officer of health or a health protection officer may determine that a relevant person must be isolated or quarantined in accordance with [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Order 2020 (the **Isolation and Quarantine Order**) instead of the applicable self-isolation provisions under this order if—
+The chief executive may authorise a relevant person to be isolated in an MIQF in accordance with this subpart if—
 
-- (a) a medical officer of health or a health protection officer considers that the person does not have a suitable residence or other accommodation for the purposes of complying with the self-isolation provisions; and
-- (b) the chief executive has confirmed that there is capacity for the person to be isolated or quarantined under the Isolation and Quarantine Order.
+- (a) a medical officer of health, a health protection officer, or a suitably qualified health practitioner considers that the person does not have a suitable residence or other suitable accommodation for the purposes of complying with the applicable self-isolation provisions; and
+- (b) the chief executive is satisfied that the MIQF has capacity for the person to be isolated there; and
+- (c) the chief executive is satisfied that the person consents to be isolated in an MIQF; and
+- (d) the chief executive is satisfied that the MIQF has capability for the person to be isolated there after taking into account the health, safety, and well-being of—
+  - (i) the person; and
+  - (ii) the workers at the MIQF; and
+  - (iii) the other residents at the MIQF.
 
-(2) The person’s period of isolation or quarantine under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the Isolation and Quarantine Order is—
+<details><summary>Amendment history</summary>
 
-- (a) the period—
-  - (i) commencing at the time at which the person is transferred to their place of isolation or quarantine under the Isolation and Quarantine Order; and
-  - (ii) ending at the end of the period of self-isolation specified in the applicable self-isolation schedule if a medical officer of health or a health protection officer is satisfied that the person meets the low-risk indicators, as determined as close as is reasonably practicable to the end of that period; or
-- (b) any longer period needed to satisfy a medical officer of health or a health protection officer that the person meets the low-risk indicators, but no longer than the period ending at the same time of day as, but on the 14th day after, the person became a relevant person.
+- Clause 29: replaced, at 11.59 pm on 14 April 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022 (SL 2022/106).
 
-(3) Despite subclause (1), the applicable self-isolation provisions under this order again applies to the person instead of [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the Isolation and Quarantine Order if a medical officer of health or a health protection officer is satisfied that the circumstances described in subclause (1) no longer applies.
+</details>
 
-(4) If the applicable self-isolation provisions under this order again apply to the person, their period of self-isolation under those requirements ends when it otherwise would have if [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the Isolation and Quarantine Order had not applied.
+<a id="LMS680256"></a>
 
-(5) In this clause, **low-risk indicators**, for a relevant person, means that—
+#### 29A Period of MIQF isolation
 
-- (a) the relevant person—
-  - (i) has undergone the medical examination and testing required to assess whether they have COVID-19, with a negative result; or
-  - (ii) has been determined by a medical officer of health or health protection officer to have particular physical or other needs that make it inappropriate for them to undergo that medical examination and testing; and
-- (b) other medical tests or information relating to the person (if any) indicate that the person is at low risk of having or transmitting COVID-19.
+(1) A relevant person’s **period of MIQF isolation**—
+
+- (a) commences at the time at which the person is transferred to an MIQF under this subpart; and
+- (b) ends at the earlier of the following:
+  - (i) when the person’s period of self-isolation would end under the applicable self-isolation provisions:
+  - (ii) when the person chooses to leave the MIQF.
+
+(2) During a relevant person’s period of MIQF isolation, the applicable self-isolation provisions do not apply to the person.
+
+(3) However, if the person chooses to leave the MIQF, the applicable self-isolation provisions apply to them again for the remainder of their period of self-isolation.
+
+<details><summary>Amendment history</summary>
+
+- Clause 29A: inserted, at 11.59 pm on 14 April 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022 (SL 2022/106).
+
+</details>
+
+<a id="LMS680264"></a>
+
+#### 29B Requirements during period of MIQF isolation
+
+(1) A person who is authorised under [clause 29](#LMS647718) to be isolated in an MIQF must, during their period of MIQF isolation, be isolated in the MIQF as required by the provisions specified in subclause (2) as if—
+
+- (a) the person were a relevant person as defined in [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the Isolation and Quarantine Order; and
+- (b) all references for the purposes of those provisions to their place of isolation or quarantine were references to the MIQF in which the person is isolating.
+
+(2) The provisions are:
+
+- (a) [section 32P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act (restrictions on movement within MIQFs or other places of isolation or quarantine):
+- (b) the following clauses of the Isolation and Quarantine Order:
+  - (i) [clause 8(3) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) (requirements for isolation or quarantine):
+  - (ii) [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) (medical examination and testing), which applies as if the reference to a period of isolation or quarantine were a reference to period of MIQF isolation:
+  - (iii) [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) (leaving place of isolation or quarantine to visit fellow resident):
+  - (iv) [clause 14A(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) (designation of relevant persons as fellow residents):
+  - (v) [clause 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) (caregivers of children and other vulnerable people), which applies as if clause 15(2)(c)(i) reads “the same start time as the vulnerable person, or”.
+
+<details><summary>Amendment history</summary>
+
+- Clause 29B: inserted, at 11.59 pm on 14 April 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022 (SL 2022/106).
+
+</details>
+
+<a id="LMS680266"></a>
+
+#### 29C Essential permitted movement during period of MIQF isolation
+
+(1) The chief executive may, despite [clause 29B](#LMS680264), permit a relevant person to leave an MIQF and re-enter to undertake essential permitted movement during their period of MIQF isolation.
+
+(2) However, a person leaving their MIQF under this clause must—
+
+- (a) comply with any directions of, or conditions imposed by, the chief executive (*see* [section 32P(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act); and
+- (b) wear a face covering at all times while undertaking essential permitted movement.
+
+(3) In this clause, **essential permitted movement** means movement of a type described in [clause 13(2)(c) to (h)](#LMS647736).
+
+<details><summary>Amendment history</summary>
+
+- Clause 29C: inserted, at 11.59 pm on 14 April 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022 (SL 2022/106).
+
+</details>
 
 <a id="LMS648508"></a>
 
@@ -819,6 +910,44 @@ In this Part,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 4: inserted, at 11.59 pm on 11 March 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/63-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 2) 2022 (SL 2022/63).
+
+</details>
+
+<a id="LMS680296"></a>
+
+## Part 2 Provisions relating to COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, at 11.59 pm on 14 April 2022, by [clause 8(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022 (SL 2022/106).
+
+</details>
+
+<a id="LMS680294"></a>
+
+#### 5 Interpretation
+
+In this Part,—
+
+**Amendment Order** means the [COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md)
+
+**former clause 29** means clause 29 of the order as in force immediately before its amendment by the amendment order.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, at 11.59 pm on 14 April 2022, by [clause 8(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022 (SL 2022/106).
+
+</details>
+
+<a id="LMS680295"></a>
+
+#### 6 Order amended applies to relevant person required to be isolated or quarantined in MIQF before commencement
+
+This order (as amended by the Amendment Order) applies to a person who, before the commencement of the Amendment Order, is required by former clause 29 to be isolated or quarantined in accordance with [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the Isolation and Quarantine Order as if the person was authorised by [clause 29](#LMS647718) (as inserted by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the Amendment Order) to be isolated in an MIQF.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, at 11.59 pm on 14 April 2022, by [clause 8(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022 (SL 2022/106).
 
 </details>
 
@@ -1090,6 +1219,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022 (SL 2022/106): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md)
 
 [COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 2) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/63-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) (SL 2022/63)
 
