@@ -9,9 +9,9 @@ assent: "1981-09-03"
 
 # Juries Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2022-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 21 April 2022
 
 **Assent:** 3 September 1981
 
@@ -1486,9 +1486,97 @@ For the purposes of the first compilation of jury lists after 1 January 1982,—
 
 (2) The repeal by subsection (1) of the Juries Act 1908 shall not affect the abolition by section 176 of that Act of all attaints and inquests referred to in that section.
 
+### Temporary provisions in respect of COVID-19
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684203"></a>
+
+#### 38 Application of temporary provisions in Schedule 2
+
+**When temporary provisions apply**
+
+(1) The temporary provisions set out in [clauses 1](#LMS684216), [4 to 15](#LMS684221), [17](#LMS684238), [20](#LMS684243), [21](#LMS684244), and [23](#LMS684247) of Schedule 2 apply during the period—
+
+- (a) beginning with the commencement of this section; and
+- (b) ending with the repeal of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md).
+
+(2) The temporary provisions set out in [clauses 3(2)](#LMS684219) and [22](#LMS684245) of Schedule 2 apply during the period—
+
+- (a) beginning with the repeal of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md); and
+- (b) ending on the second anniversary of the date on which the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
+
+(3) The temporary provisions set out in [clauses 2](#LMS684218), [3(1)](#LMS684219), [16](#LMS684236), [18](#LMS684239), [19](#LMS684241), and [24](#LMS684249) of Schedule 2 apply during the period—
+
+- (a) beginning with the commencement of this section; and
+- (b) ending on the second anniversary of the date on which the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
+
+**Effect of temporary provisions**
+
+(4) The temporary provisions have the following effect while they apply:
+
+- (a) [clause 1](#LMS684216) modifies [section 2](#DLM44604) and replaces the definition of jury rules in section 2(1):
+- (b) [clause 2](#LMS684218) modifies [section 12A](#DLM44699):
+- (c) [clause 3](#LMS684219) modifies [section 13](#DLM44801):
+- (d) [clauses 4 to 12](#LMS684221) supplement the sections of this Act:
+- (e) [clause 13](#LMS684232) replaces [section 14B(2)(a)](#DLM3297211):
+- (f) [clauses 14 to 22](#LMS684233) supplement the sections of this Act:
+- (g) [clause 23](#LMS684247) modifies [section 18](#DLM44817):
+- (h) [clause 24](#LMS684249) modifies [section 33](#DLM44841):
+- (i) [clauses 25](#LMS684252) and [26](#LMS684253) are transitional, savings, and related provisions that supplement the sections of this Act.
+
+(5) If a temporary provision in [Schedule 2](#LMS684254) replaces a provision in the body of this Act,—
+
+- (a) the application of the provision in the body of this Act is suspended; and
+- (b) the provision in the body of this Act ceases to apply with respect to any relevant matter that arose before the commencement of this section.
+
+(6) If a temporary provision is inconsistent with a provision in the body of this Act, the temporary provision prevails.
+
+(7) To avoid doubt, a cross-reference in this Act or any other enactment or document to a provision in the body of this Act specified in subclause (4) is to be treated as a cross-reference to the corresponding replacement provision on or after the commencement of this section.
+
+2014 No 71 [s 4](../2014/71-passports-amendment-act-2014.md#DLM6316025)
+
+<details><summary>Amendment history</summary>
+
+- Section 38: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684205"></a>
+
+#### 39 Repeal of temporary provisions in Schedule 2 and revocation
+
+(1) [Clauses 1](#LMS684216), [4 to 15](#LMS684221), [17](#LMS684238), [20](#LMS684243), [21](#LMS684244), [23](#LMS684247), and [25](#LMS684252) of Schedule 2 are repealed on the date on which the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
+
+(2) This section, [section 38](#LMS684203) and the cross-heading above it, and the rest of [Schedule 2](#LMS684254) are repealed on the second anniversary of the date on which the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
+
+(3) A protocol made under [clause 4](#LMS684221) is revoked on the date on which the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
+
+2024-11-26
+
+[Juries Act 1981](#DLM44098)
+
+Schedule 2 clauses 1, 4 to 15, 17, 20, 21, 23, and 25 (see s 39(1)).
+
+2026-11-26
+
+[Juries Act 1981](#DLM44098)
+
+Sections 38 and 39, the cross-heading above section 38, and remainder of Schedule 2 (see s 39(2)). note: see additional text in amends note for repeal of COVID-19 Public Health Response Act 2020 (Doreen 8/12/22)
+
+<details><summary>Amendment history</summary>
+
+- Section 39: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
 <a id="DLM1924408"></a>
 
-## Schedule Enactments repealed
+## Schedule 1 Enactments repealed
 
 [s 37(1)](#DLM44849)
 
@@ -1584,6 +1672,708 @@ Section 25(3)
 
 Section 13
 
+<a id="LMS684254"></a>
+
+## Schedule 2 Temporary provisions in respect of COVID-19
+
+[ss 38](#LMS684203), [39](#LMS684205)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+### Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684216"></a>
+
+#### 1 Interpretation
+
+(1) [Section 2(1)](#DLM44604) is to be read as if it contains the following definitions:
+
+**COVID-19 jury requirements** means—
+
+- (a) requirements set out in a protocol under [clause 4](#LMS684221) of Schedule 2 for which there is no exception under [clause 5(1)](#LMS684222) of that schedule:
+- (b) any requirements under [clause 6](#LMS684223) of Schedule 2 imposed by a Judge
+
+**head of bench** means,—
+
+- (a) in relation to the High Court, the Chief High Court Judge:
+- (b) in relation to the District Court, the Chief District Court Judge.
+
+(2) In [section 2(1)](#DLM44604), the definition of **jury rules** is to be read as if it is replaced with the following:
+
+**jury rules** means—
+
+- (a) the rules made under [section 35](#DLM44843):
+- (b) any modification of those rules made under [section 24A](../2006/85-epidemic-preparedness-act-2006.md#LMS595086) of the Epidemic Preparedness Act 2006.
+
+(3) [Section 2(2)](#DLM44604) is to be read as if it contains, after “29A”, “or clause 12 or 14 of Schedule 2”.
+
+(4) [Section 2](#DLM44604) is to be read as if it contains, after subsection (2),—
+
+- (3) For the purposes of this Act, a reference to a court includes a reference to a place designated as a supplementary court location in accordance with the jury rules.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+### Jury lists and summoning of jurors
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684218"></a>
+
+#### 2 Registrar may amend jury list
+
+[Section 12A(1)](#DLM44699) is to be read as if it contains, after paragraph (da),—
+
+- (db) a person whose jury service has been deferred under [clause 9(1)](#LMS684228) or [12](#LMS684231), or [clauses 15 to 18](#LMS684235), of Schedule 2 but who has not yet been issued with a replacement summons under [clause 19(4)(b)](#LMS684241) of that schedule; or
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684219"></a>
+
+#### 3 Summoning of jurors
+
+(1) [Section 13(3A)](#DLM44801) is to be read as if it contains, after paragraph (d),—
+
+- (e) the person’s jury service has been deferred under [clause 9(1)](#LMS684228) or [12](#LMS684231), or [clauses 15 to 18](#LMS684235), of Schedule 2 and—
+  - (i) the person is summoned under a replacement summons issued under [clause 19(4)(b)](#LMS684241) of that schedule (in which case the person is liable to serve until the end of the week for which the person is summoned under the replacement summons); or
+  - (ii) the Registrar has served on the person a written notice under [clause 19(5)](#LMS684241) of that schedule (in which case the person is no longer liable to serve as a juror as a result of the summons in relation to which the powers were exercised under [clause 9(1)](#LMS684228) or [12](#LMS684231), or [clauses 15 to 18](#LMS684235), of that schedule); or
+- (f) the person has been excused from jury service under [clause 10](#LMS684229) or [clauses 14 to 18](#LMS684233) or [clause 20](#LMS684243) or [21](#LMS684244) of Schedule 2.
+
+(2) [Section 13(3A)](#DLM44801) is to be read as if it contains, after paragraph (f) as inserted by subclause (1),—
+
+- (g) the person has been excused from jury service under [clause 22](#LMS684245) of Schedule 2.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+### Powers of Judges
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684221"></a>
+
+#### 4 Head of bench may make protocol setting out additional requirements
+
+(1) A head of bench may make a protocol setting out requirements referred to in subclause (2) if they think that the requirements are reasonably necessary in the interests of justice and to protect health and safety in the courts to take account of the effects of COVID-19.
+
+(2) For the purposes of subclause (1), the requirements—
+
+- (a) may be in addition to, and apply despite, the following legislation:
+  - (i) [section 13](#DLM44801) (summoning of jurors):
+  - (ii) [section 18](#DLM44817) (selection of jurors):
+  - (iii) [section 22](#DLM44822) (discharge of juror or jury) (except section 22(1A)):
+  - (iv) the jury rules; and
+- (b) may relate to the following:
+  - (i) jury lists:
+  - (ii) summoning of jurors:
+  - (iii) selection of jurors (including, without limitation, deferrals of, or excusals from, jury service):
+  - (iv) matters that jurors must comply with during a jury trial:
+  - (v) discharge of jurors.
+
+(3) Nothing in this clause limits the application of [sections 24](../2006/85-epidemic-preparedness-act-2006.md#DLM404606) and [24A](../2006/85-epidemic-preparedness-act-2006.md#LMS595086) of the Epidemic Preparedness Act 2006 to the rules made under [section 35](#DLM44843) of this Act.
+
+(4) A protocol made under this clause—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) is not to be drafted by the PCO under [section 67(d)(ii)](../2019/58-legislation-act-2019.md#DLM7298346) of that Act.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 4: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684222"></a>
+
+#### 5 Exceptions to compliance with some requirements in protocol
+
+(1) A Judge may, in the interests of justice, permit or require a person who has not complied with a requirement specified in subclause (2) to—
+
+- (a) enter the court; and
+- (b) be eligible to serve as a juror.
+
+(2) The requirement is that which—
+
+- (a) is set out in a protocol made under [clause 4](#LMS684221); and
+- (b) relates to 1 or both of—
+  - (i) the attendance of summoned persons at court:
+  - (ii) the selection of jurors (including, without limitation, deferrals of, or excusals from, jury service).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 5: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684223"></a>
+
+#### 6 Judge may impose requirements on jurors for particular trial
+
+(1) A Judge may, on their own initiative, impose requirements on jurors for a particular trial if the Judge thinks that the requirements are reasonably necessary in the interests of justice and to protect health and safety in the courts to take account of the effects of COVID-19.
+
+(2) Nothing in this clause limits the application of [sections 24](../2006/85-epidemic-preparedness-act-2006.md#DLM404606) and [24A](../2006/85-epidemic-preparedness-act-2006.md#LMS595086) of the Epidemic Preparedness Act 2006 to the rules made under [section 35](#DLM44843) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 6: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684224"></a>
+
+#### 7 Inherent or implied powers not limited
+
+Nothing in this Act limits any inherent or implied powers of the head of bench or a presiding judge to regulate the procedure of the court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 7: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+### Information and evidence
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684226"></a>
+
+#### 8 Registrar may ask person to provide information and evidence
+
+The Registrar may ask a person summoned to attend as a juror to provide information and evidence that is relevant to the person’s ability to comply with the COVID-19 jury requirements.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 8: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+### Deferrals of, or excusals from, jury service
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684228"></a>
+
+#### 9 Registrar may defer person’s jury service if not confirmed that they meet COVID-19 jury requirements
+
+(1) The Registrar may, on their own initiative, defer the attendance of a person summoned to attend as a juror on an occasion if the person has not confirmed to the Registrar’s satisfaction that the person meets the COVID-19 jury requirements.
+
+(2) The power may be exercised—
+
+- (a) only in respect of a summons that is not—
+  - (i) a summons that has been deferred under [section 14B](#DLM3297211) or [clause 12](#LMS684231) or [clauses 15 to 18](#LMS684235); or
+  - (ii) a replacement summons issued under [section 14C(1)(c)](#DLM3297212) or [clause 19(4)(b)](#LMS684241); and
+- (b) only once in respect of each summons of that kind.
+
+(3) A deferral under this clause is to a time within a period that—
+
+- (a) starts at least 8 weeks, and ends no later than 2 years, after the date on which the person is required to attend under the summons; and
+- (b) is specified by the Registrar but lasts for at least 1 month.
+
+(4) No application is required under subclause (1).
+
+(5) The person whose jury service is deferred may request that the Registrar change the specified period.
+
+(6) A person may not appeal against the specified period unless, after a request under subclause (5), the Registrar and the person are unable to agree, after taking reasonable steps to do so, on a more convenient time.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 9: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684229"></a>
+
+#### 10 Registrar may excuse person from jury service if not confirmed that they meet COVID-19 jury requirements
+
+(1) The Registrar may, on their own initiative, excuse a person summoned to attend as a juror on an occasion from attending on that occasion if the person has not confirmed to the Registrar’s satisfaction that the person meets the COVID-19 jury requirements.
+
+(2) No application is required under subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 10: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684230"></a>
+
+#### 11 Certain persons not to serve as jurors on basis of COVID-19 jury requirements
+
+(1) A person must not serve as a juror on an occasion if the person’s jury service is deferred or the person is excused from jury service under [clause 9(1)](#LMS684228), [10](#LMS684229), [15](#LMS684235), [17](#LMS684238), or [20](#LMS684243).
+
+(2) This clause applies despite [section 6](#DLM44668) (qualification and liability for jury service).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 11: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684231"></a>
+
+#### 12 Registrar may defer person’s jury service on application on other specified COVID-19-related grounds
+
+(1) The Registrar may defer the attendance of a person summoned to attend as a juror on an occasion—
+
+- (a) in respect of a summons that is not—
+  - (i) a summons that has been deferred under [section 14B](#DLM3297211) or [clause 9(1)](#LMS684228) or [clauses 15 to 18](#LMS684235); or
+  - (ii) a replacement summons issued under [section 14C(1)(c)](#DLM3297212) or [clause 19(4)(b)](#LMS684241); and
+- (b) only once in respect of each summons of that kind; and
+- (c) if a written application is made to the Registrar by or on behalf of the person to have their jury service deferred; and
+- (d) if the Registrar is satisfied that, because of 1 or more matters specified in subclause (2), attendance on the occasion would cause or result in undue hardship or serious inconvenience to that person, any other person, or the general public.
+
+(2) The matters referred to in subclause (1)(d) are—
+
+- (a) the person, or a member of the person’s family, or a member of the person’s household, is particularly vulnerable to COVID-19:
+- (b) the person’s financial circumstances have been significantly adversely affected by the effects of COVID-19.
+
+(3) A deferral under this clause is to a time within a period that—
+
+- (a) starts at least 8 weeks, and ends no later than 2 years, after the date on which the person is required to attend under the summons; and
+- (b) is specified by the Registrar but lasts for at least 1 month; and
+- (c) the person has indicated would be a more convenient period.
+
+(4) The Registrar may ask a person to provide evidence in support of an application if the Registrar reasonably thinks that evidence of that kind is necessary in order to determine the application.
+
+(5) The jury rules may prescribe the method by which the application is made.
+
+(6) The Registrar may treat an application under [section 14B](#DLM3297211) as if it were an application under this clause and, if the Registrar does so, the application must be determined in accordance with this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 12: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684232"></a>
+
+#### 13 Deferral of jury service under section 14B of Act
+
+[Section 14B(2)(a)](#DLM3297211) is to be read as if it is replaced with the following:
+
+- (a) only in respect of a summons that is not—
+  - (i) a summons that has been deferred under [clause 9(1)](#LMS684228) or [12](#LMS684231), or [clauses 15 to 18](#LMS684235), of Schedule 2; or
+  - (ii) a replacement summons issued under [section 14C(1)(c)](#DLM3297212) or [clause 19(4)(b)](#LMS684241) of Schedule 2; and
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 13: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684233"></a>
+
+#### 14 Registrar may excuse person from jury service on application on other specified COVID-19-related grounds
+
+(1) The Registrar may excuse a person summoned to attend as a juror on an occasion from attending on that occasion if—
+
+- (a) a written application is made to the Registrar by or on behalf of the person to be excused from jury service; and
+- (b) the Registrar is satisfied that because of 1 or more matters specified in subclause (2), attendance on the occasion would cause or result in undue hardship or serious inconvenience to that person, any other person, or the general public.
+
+(2) The matters referred to in subclause (1)(b) are—
+
+- (a) the person, or a member of the person’s family, or a member of the person’s household, is particularly vulnerable to COVID-19:
+- (b) the person’s financial circumstances have been significantly adversely affected by the effects of COVID-19.
+
+(3) The Registrar may ask a person to provide evidence in support of an application if the Registrar reasonably thinks that evidence of that kind is necessary in order to determine the application.
+
+(4) The jury rules may prescribe the method by which the application is made.
+
+(5) The Registrar may treat an application under [section 14B](#DLM3297211) or [15](#DLM44805) or [clause 12](#LMS684231) as if it were an application under this clause and, if the Registrar does so, the application must be determined in accordance with this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 14: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+### Referrals to Judge
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684235"></a>
+
+#### 15 Registrar may refer matter under clause 9(1) or 10 to Judge
+
+(1) If the Registrar is unsure about the exercise of a power to defer a person’s jury service under [clause 9(1)](#LMS684228) or to excuse a person from jury service under [clause 10](#LMS684229), the Registrar may refer the matter to a Judge.
+
+(2) The Judge may—
+
+- (a) defer the person’s jury service under [clause 9(1)](#LMS684228); or
+- (b) excuse the person from jury service under [clause 10](#LMS684229); or
+- (c) decide not to defer the person’s jury service under [clause 9(1)](#LMS684228) or excuse the person from jury service under [clause 10](#LMS684229).
+
+(3) The Judge may, in the interests of justice, exercise a power under subclause (2)(c), even if the person has not confirmed to the Judge’s satisfaction that the person meets the COVID-19 jury requirements.
+
+(4) The Judge’s decision is final.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 15: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684236"></a>
+
+#### 16 Registrar may refer application under clause 12, 14, or 22 to Judge
+
+(1) If the Registrar is unsure whether to approve or decline a person’s application for a deferral under [clause 12](#LMS684231) or an excusal under [clause 14](#LMS684233) or [22](#LMS684245), the Registrar may refer the matter to a Judge.
+
+(2) The Judge may approve or decline the application.
+
+(3) The Judge’s decision is final.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 16: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+### Appeals
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684238"></a>
+
+#### 17 Appeal against Registrar’s decision under clause 9 or 10
+
+(1) A person may, in accordance with the jury rules, bring an appeal to the court before which the person is summoned to appear if—
+
+- (a) the Registrar has deferred the person’s jury service under [clause 9(1)](#LMS684228); or
+- (b) the Registrar has specified a period under [clause 9(3)(b)](#LMS684228) with which the person disagrees and clause 9(6) applies; or
+- (c) the Registrar has excused the person from jury service under [clause 10](#LMS684229).
+
+(2) The court may—
+
+- (a) confirm the Registrar’s decision; or
+- (b) vary the Registrar’s decision and make the order it considers appropriate, including (without limitation)—
+  - (i) deferring the person’s jury service under [clause 9(1)](#LMS684228) rather than excusing the person from jury service under [clause 10](#LMS684229): or
+  - (ii) excusing the person from jury service under [clause 10](#LMS684229) rather than deferring the person’s jury service under [clause 9(1)](#LMS684228); or
+- (c) set aside the Registrar’s decision and make the order it considers appropriate.
+
+(3) The court may, in the interests of justice, set aside the Registrar’s decision to defer the person’s jury service or excuse the person from jury service, even if the person has not confirmed to the court’s satisfaction that the person meets the COVID-19 jury requirements.
+
+(4) The court’s decision is final.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 17: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684239"></a>
+
+#### 18 Appeal against Registrar’s decision to decline application under clause 12, 14, or 22
+
+(1) If the Registrar declines a person’s application under [clause 12](#LMS684231), [14](#LMS684233), or [22](#LMS684245), the person may, in accordance with the jury rules, appeal against the Registrar’s decision to the court before which the person is summoned to appear.
+
+(2) The court may—
+
+- (a) confirm the decision; or
+- (b) set aside the decision and order that—
+  - (i) the person’s jury service be deferred under [clause 12](#LMS684231); or
+  - (ii) the person be excused from jury service under [clause 14](#LMS684233) or [22](#LMS684245).
+
+(3) The court’s decision under subclause (2) is final.
+
+(4) The court may, in the alternative,—
+
+- (a) treat the appeal as if it were an application under [section 14B](#DLM3297211), [15](#DLM44805), [15A](#DLM5165316), or [16](#DLM44808); and
+- (b) decide the matter under [section 14C](#DLM3297212), [15](#DLM44805), [15A](#DLM5165316), or [16](#DLM44808) instead of under this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 18: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+### Further provisions relating to deferrals
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684241"></a>
+
+#### 19 Further provisions relating to deferral under clause 9(1) or 12
+
+(1) This clause applies if a person’s jury service has been deferred under [clause 9(1)](#LMS684228) or [12](#LMS684231) or [clauses 15 to 18](#LMS684235).
+
+(2) The Registrar must—
+
+- (a) promptly record in some way the deferral; and
+- (b) promptly delete the person’s details from the panel that was—
+  - (i) compiled under [section 13(1)](#DLM44801); and
+  - (ii) the basis of the issue of the summons.
+
+(3) Subclause (4) applies to the person whose jury service was deferred if—
+
+- (a) a later panel is compiled under [section 13(1)](#DLM44801) because jury trials are to be held in the court; and
+- (b) the later panel is compiled at a time that enables the person to be summoned for jury service at a time within the period specified for the person under [clause 9(3)(b)](#LMS684228) or [12(3)(b)](#LMS684231) or after an appeal under [clause 17(1)(b)](#LMS684238).
+
+(4) The Registrar must—
+
+- (a) ensure that the person’s details are included, in accordance with the jury rules, in the later panel; and
+- (b) promptly issue under [section 13(1)](#DLM44801), on the basis of the later panel, a replacement summons that states a time within the specified period.
+
+(5) The Registrar must promptly serve on a person, in accordance with the jury rules, written notice that the person is no longer liable to serve as a juror as a result of the summons if—
+
+- (a) the Registrar is satisfied that no jury trials are to be held in the court during the period specified for the person under [clause 9(3)(b)](#LMS684228) or [12(3)(b)](#LMS684231) or after an appeal under [clause 17(1)(b)](#LMS684238); and
+- (b) the Registrar is satisfied that it is unnecessary to compile under [section 13(1)](#DLM44801) a later panel at a time that would enable the person to be summoned to attend for jury service at a time within that period.
+
+(6) The deferral of jury service does not prevent, in respect of a replacement summons issued under subclause (4)(b),—
+
+- (a) an excusal under [clause 10](#LMS684229), or [clauses 15 to 18](#LMS684235), or [clause 20](#LMS684243):
+- (b) an application under [section 15](#DLM44805), [15A](#DLM5165316), or [16](#DLM44808) or [clause 14](#LMS684233), [21](#LMS684244), or [22](#LMS684245).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 19: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+### Further excusals
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684243"></a>
+
+#### 20 Judge may excuse person from jury service if not confirmed that they meet COVID-19 jury requirements
+
+(1) A Judge may, on their own initiative, excuse a person summoned to attend as a juror on an occasion in the court in which the Judge sits from attending on that occasion if the person has not confirmed to the Judge’s satisfaction that the person meets the COVID-19 jury requirements.
+
+(2) No application is required under subclause (1).
+
+(3) This clause applies whether or not the Registrar has declined—
+
+- (a) to defer the person’s jury service under [section 14B](#DLM3297211) or [clause 9(1)](#LMS684228) or [12](#LMS684231):
+- (b) to excuse the person from jury service under [section 15](#DLM44805) or [15A](#DLM5165316) or [clause 10](#LMS684229) or [14](#LMS684233).
+
+(4) This clause is in addition to the Judge’s discretion to excuse a person from jury service on an occasion under [section 16](#DLM44808) or [clause 21](#LMS684244).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 20: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684244"></a>
+
+#### 21 Judge may excuse person from jury service on application on other specified COVID-19-related grounds
+
+(1) A Judge may under this clause excuse a person summoned to attend as a juror on an occasion in the court in which the Judge sits from attending on that occasion.
+
+(2) The person may be excused only on an application for the purpose made by or on behalf of the person.
+
+(3) The Judge may excuse the person from attending on that occasion if the Judge is satisfied that, because of 1 or more matters specified in subclause (4), attendance on the occasion would cause or result in undue hardship or serious inconvenience to that person, any other person, or the general public.
+
+(4) The matters referred to in subclause (3) are—
+
+- (a) the person, or a member of the person’s family, or a member of the person’s household, is particularly vulnerable to COVID-19:
+- (b) the person’s financial circumstances have been significantly adversely affected by the effects of COVID-19.
+
+(5) This clause applies whether or not the Registrar has declined—
+
+- (a) to defer the person’s jury service under [section 14B](#DLM3297211) or [clause 9(1)](#LMS684228) or [12](#LMS684231):
+- (b) to excuse the person from jury service under [section 15](#DLM44805) or [15A](#DLM5165316) or [clause 10](#LMS684229) or [14](#LMS684233).
+
+(6) This clause is in addition to the Judge’s discretion to excuse a person from jury service on an occasion under [section 16](#DLM44808) or [clause 20](#LMS684243).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 21: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684245"></a>
+
+#### 22 Excusal from jury service after repeal of COVID-19 Public Health Response Act 2020
+
+(1) The Registrar may excuse a person summoned to attend as a juror on an occasion from attending on that occasion if—
+
+- (a) the person’s jury service was deferred under [clause 9(1)](#LMS684228) or [12](#LMS684231), or [clauses 15 to 18](#LMS684235), before the repeal of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md); and
+- (b) the person is later issued a replacement summons under [clause 19(4)(b)](#LMS684241) after the repeal of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md); and
+- (c) a written application is made to the Registrar by or on behalf of the person to be excused from jury service; and
+- (d) the Registrar is satisfied that because of 1 or more matters specified in [section 14B(3)](#DLM3297211), attendance on the occasion would cause or result in undue hardship or serious inconvenience to that person, any other person, or the general public.
+
+(2) The Registrar may ask a person to provide evidence in support of an application if the Registrar reasonably thinks that evidence of that kind is necessary in order to determine the application.
+
+(3) The jury rules may prescribe the method by which the application is made.
+
+(4) [Section 2(2)](#DLM44604) applies to an application under this clause.
+
+(5) This clause is in addition to [section 15](#DLM44805).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 22: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+### Constitution of jury
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684247"></a>
+
+#### 23 Selection of jurors
+
+[Section 18](#DLM44817) is to be read as if it does not contain “in the precincts of the court”.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 23: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+### Informalities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684249"></a>
+
+#### 24 Verdict not affected by informalities
+
+[Section 33](#DLM44841) is to be read as if it contains, after paragraph (c),—
+
+- (d) any juror has been erroneously summoned otherwise than as required by a protocol made under [clause 4](#DLM44659) of Schedule 2:
+- (e) of any error, omission, or informality in a deferral of jury service, an excusal from jury service, the selection or swearing in of a person as a juror, or the discharge of a person as a juror under the jury rules or [Schedule 2](#LMS684254) or a protocol made under that schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 24: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+### Transitional, savings, and related provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684252"></a>
+
+#### 25 Application of schedule to summons issued before commencement date
+
+(1) In this clause, **commencement date** means the date on which this clause commences.
+
+(2) [Clauses 1](#LMS684216), [2](#LMS684218), [3(1)](#LMS684219), [4 to 21](#LMS684221), and [23](#LMS684247) apply to a summons that—
+
+- (a) is not a replacement summons under [section 14C(1)(c)](#DLM3297212); and
+- (b) was issued before the commencement date to attend court for jury service on or after the commencement date.
+
+(3) The following clauses apply to a replacement summons under [section 14C(1)(c)](#DLM3297212) that was issued before the commencement date to attend court for jury service on or after the commencement date:
+
+- (a) [clauses 1](#LMS684216), [4 to 8](#LMS684221), [10](#LMS684229), [14](#LMS684233), [20](#LMS684243), [21](#LMS684244), and [23](#LMS684247):
+- (b) [clause 3(1)](#LMS684219) in relation to an excusal described in [section 13(3A)(f)](#DLM44801):
+- (c) [clause 11](#LMS684230) in relation to an excusal under [clause 10](#LMS684229), [15](#LMS684235), [17](#LMS684238), or [20](#LMS684243):
+- (d) [clauses 15 to 18](#LMS684235) in relation to an excusal under [clause 10](#LMS684229) or [14](#LMS684233).
+
+(4) [Clause 24](#LMS684249), but only as it relates to [section 33(e)](#DLM44841), applies to a summons (including a replacement summons under [section 14C(1)(c)](#DLM3297212)) that was issued before the commencement date to attend court for jury service on or after the commencement date.
+
+(5) Nothing in this clause limits the application of—
+
+- (a) [section 14B](#DLM3297211) to a summons described in subclause (2):
+- (b) [section 15](#DLM44805), [15A](#DLM5165316), [16](#DLM44808), or [16AA](#DLM44810) to a summons described in subclause (2) or (3).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 25: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS684253"></a>
+
+#### 26 Matters that lapse on repeal
+
+(1) A referral that is made under [clause 15](#LMS684235) but not determined before clause 15 is repealed—
+
+- (a) lapses at the same time as the repeal of [clause 15](#LMS684235); and
+- (b) is considered to have been abandoned.
+
+(2) An appeal under [clause 17(1)(a) or (c)](#LMS684238) that is brought but not determined on the repeal of that clause or is brought after the repeal of that clause—
+
+- (a) lapses at the time of the repeal of [clause 17(1)(a) or (c)](#LMS684238) or when the appeal is brought, whichever is later; and
+- (b) is considered to have been abandoned.
+
+(3) If an appeal is considered to have been abandoned under subclause (2), the decision of the Registrar on which the appeal is based (whether the Registrar had deferred a person’s jury service or excused a person from jury service) ceases to have effect at the same time.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 26: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
 **Notes**
 
 ### 1 General
@@ -1601,6 +2391,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16): [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
