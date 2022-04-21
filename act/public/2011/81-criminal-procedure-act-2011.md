@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2022-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 21 April 2022
 
 **Assent:** 17 October 2011
 
@@ -8063,6 +8063,45 @@ OIC SR 2013/162 2015-07-01
 
 [Criminal Procedure Act 2011](#DLM3359902)
 
+<a id="LMS690605"></a>
+
+### Subpart 5 Temporary provisions in respect of COVID-19
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS690604"></a>
+
+#### 410A Application of temporary provisions in Schedule 1AB
+
+(1) The temporary provisions set out in [Schedule 1AB](#LMS690914) apply during the period—
+
+- (a) beginning on the commencement of this section; and
+- (b) ending with the repeal of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md).
+
+(2) The temporary provisions supplement the sections of this Act while they apply.
+
+(3) If a temporary provision is inconsistent with a section of this Act, the temporary provision prevails.
+
+(4) This section and [Schedule 1AB](#LMS690914) are repealed on the date on which the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
+
+2014 No 71 [s 4](../2014/71-passports-amendment-act-2014.md#DLM6316025)
+
+2023-01-01
+
+[Criminal Procedure Act 2011](#DLM3359902)
+
+This section and Schedule 1AB repealed; see subsection (4)
+
+<details><summary>Amendment history</summary>
+
+- Section 410A: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
 <a id="DLM3360632"></a>
 
 ## Part 9 Amendments to other enactments
@@ -8232,6 +8271,57 @@ A declaration containing the statement required by [section 82(1)(b)](#DLM336014
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 5: inserted, on 21 December 2021, by [section 52](../2021/60-sexual-violence-legislation-act-2021.md#LMS268354) of the Sexual Violence Legislation Act 2021 (2021 No 60).
+
+</details>
+
+<a id="LMS690914"></a>
+
+## Schedule 1AB Temporary provisions in respect of COVID-19
+
+[s 410A](#LMS690604)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AB: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS690904"></a>
+
+#### 1 Hearing may be conducted by audiovisual link or audio link
+
+(1) Nothing in [sections 196 to 198](#DLM3360338) limits or affects the ability of a court to conduct a hearing wholly or partly by audiovisual link (**AVL**) or audio link (**AL**) and to require some or all members of the media or the public who wish to observe the hearing to attend by AVL or AL.
+
+(2) For the purposes of subclause (1),—
+
+**audio link** or **AL**, in relation to a proceeding, means facilities that enable audio communication between, or to be received by, participants when some or all of them are not physically present at the place of hearing for all or part of the proceeding
+
+**audiovisual link** or **AVL**, in relation to a proceeding, means facilities that enable both audio and visual communication between, or to be received by, participants when some or all of them are not physically present at the place of hearing for all or part of the proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AB clause 1: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
+<a id="LMS690913"></a>
+
+#### 2 Powers relating to right of public to enter and remain in areas of court
+
+(1) Nothing in [sections 196 to 198](#DLM3360338) limits or affects—
+
+- (a) any inherent or implied powers of a judicial officer to give directions or impose requirements that must be met by persons entering and remaining in a court:
+- (b) the powers of a presiding judicial officer, the chief executive (or a person acting on their behalf), a court security officer, or a head of bench to give directions or impose requirements under [clause 1(1)](../1999/115-courts-security-act-1999.md#LMS692327) of the Schedule of the Courts Security Act 1999 that must be met by persons entering and remaining in a court.
+
+(2) In subclause (1)(b),—
+
+**chief executive**, **court security officer**, and **presiding judicial officer** have the same meanings as in [section 2](../1999/115-courts-security-act-1999.md#DLM43069) of the Courts Security Act 1999
+
+**head of bench** means a head of bench as defined in paragraphs (1) to (4) of the definition of that term in [clause 1(6)](../1999/115-courts-security-act-1999.md#LMS692327) of the Schedule of the Courts Security Act 1999.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AB clause 2: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
 
 </details>
 
@@ -17648,6 +17738,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16): [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
