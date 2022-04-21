@@ -10,9 +10,9 @@ gazetted: "2021-09-16"
 
 # Legislation (Publication) Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/246/en/2021-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/246/en/2022-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 November 2021
+**Version as at:** 21 April 2022
 
 Patsy Reddy, Governor-General
 
@@ -227,6 +227,24 @@ The provisions listed in this table are empowering provisions to which [section 
 
 (3) If secondary legislation is required to be available for inspection or purchase or both, the notification in the *Gazette* under [regulation 8(1)(a)(ii)](#LMS472251) must include details of where it is available.
 
+<a id="LMS686478"></a>
+
+#### 3 Temporary application of requirement in Part 2
+
+This clause and the requirement in [Part 2](#LMS472272) that relates to [clause 4](../../../act/public/1981/23-juries-act-1981.md#LMS684221) of Schedule 2 of the Juries Act 1981 are revoked on the date on which the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
+
+2024-11-26
+
+[Legislation (Publication) Regulations 2021](#LMS470228)
+
+Sch 3 cl 3 and Sch 3 Pt 2 item relating to Sch 2 cl 4 of Juries Act 1981. COVID-19 Public Health Response Act 2020 will be repealed on 26 November 2024. Section 3 of that Act was replaced by section 4 of the the COVID-19 Public Health Response (Extension of Act and Reduction of Powers) Amendment Act 2022 (Doreen 9/12/22)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 3: inserted, on 21 April 2022, by [section 3](../../../act/public/2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+
+</details>
+
 <a id="LMS472272"></a>
 
 ## Part 2 Customised publication requirements for secondary legislation
@@ -236,9 +254,13 @@ The provisions listed in this table are empowering provisions to which [section 
 | [Epidemic Preparedness Act 2006](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404458) |  | [s 24A](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#LMS595086) | If a modification made under this section is to be, or is, in force,— |
 | (a) | all information necessary or desirable to enable a user to access, using the legislation website (https://www.legislation.govt.nz), that modification must be forwarded, without delay, to the PCO; and |  |  |
 | (b) | the PCO must indicate that fact in a suitable place on the legislation website. |  |  |
+| [Juries Act 1981](../../../act/public/1981/23-juries-act-1981.md#DLM44098) |  | [cl 4](../../../act/public/1981/23-juries-act-1981.md#LMS684221) of Schedule 2 | If a protocol is made under this clause,— |
+| (a) | all information necessary or desirable to enable a user to access the protocol using the legislation website (https://www.legislation.govt.nz) must be forwarded, without delay, to the PCO; and |  |  |
+| (b) | the PCO must indicate that fact in a suitable place on the legislation website. |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 Part 2: amended, on 21 April 2022, by [section 3](../../../act/public/2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
 - Schedule 3 Part 2: amended, on 3 November 2021, by Schedule 6 [clause 12(1)](../../../act/public/2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS565289) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 - Schedule 3 Part 2: amended, on 3 November 2021, by Schedule 6 [clause 12(2)](../../../act/public/2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS565289) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
 
@@ -297,5 +319,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16): [section 3](../../../act/public/2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839)
 
 COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 6 [clause 12](../../../act/public/2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS565289)
