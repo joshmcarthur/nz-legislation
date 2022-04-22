@@ -10,9 +10,9 @@ gazetted: "2014-12-04"
 
 # Veterans' Support Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2022-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2022
+**Version as at:** 22 April 2022
 
 Jerry Mateparae, Governor-General
 
@@ -1605,7 +1605,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | antiphospholipid syndrome | 69/2016 | 70/2016 |
 | anxiety disorder | 102/2014 | 103/2014 |
 | aortic aneurysm and aortic wall disorders | 21/2021 | 22/2021 |
-| aortic stenosis | 21/2013 | 22/2013 |
+| aortic stenosis | 13/2022 | 14/2022 |
 | aplastic anaemia | 58/2020 | 59/2020 |
 | arachnoid cyst | 91/2015 | 92/2015 |
 | asbestosis | 59/2021 | 60/2021 |
@@ -1645,13 +1645,13 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | chronic obstructive pulmonary disease | 37/2014 | 38/2014 |
 | chronic pancreatitis | 64/2020 | 65/2020 |
 | chronic pruritus ani | 31/2019 | 32/2019 |
-| chronic solvent encephalopathy | 71/2013 | 72/2013 |
+| chronic solvent-induced neurocognitive disorder | 109/2021 | 110/2021 |
 | chronic venous insufficiency of the lower limb and varicose veins of the lower limb | 7/2021 | 8/2021 |
 | cirrhosis of the liver | 1/2017 | 2/2017 |
 | clonorchiasis | 47/2016 | 48/2016 |
 | cluster headache | 57/2018 | 58/2018 |
 | coeliac disease | 29/2020 | 30/2020 |
-| colorectal adenoma | 35/2013 | 36/2013 |
+| colorectal adenoma | 15/2022 | 16/2022 |
 | complex regional pain syndrome | 97/2016 | 98/2016 |
 | concussion | 92/2018 | 93/2018 |
 | conductive hearing loss | 81/2019 | 82/2019 |
@@ -1698,17 +1698,18 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | gastric ulcer and duodenal ulcer | 61/2015 | 62/2015 |
 | gastro-oesophageal reflux disease | 61/2021 | 62/2021 |
 | Gaucher's disease | 27/2015 | 28/2015 |
+| gender dysphoria | 113/2021 | 114/2021 |
 | giant cell arteritis | 11/2021 | 12/2021 |
-| gingivitis | 45/2013 | 46/2013 |
-| goitre | 23/2013 | 24/2013 |
+| gingivitis | 17/2022 | 18/2022 |
+| goitre | 9/2022 | 10/2022 |
 | gout | 59/2019 | 60/2019 |
-| Graves' disease | 33/2013 | 34/2013 |
+| Graves disease | 7/2022 | 8/2022 |
 | Guillain-Barre syndrome | 23/2018 | 24/2018 |
 | gunshot injury | 23/2020 | 24/2020 |
 | haemophilia | 23/2015 | 24/2015 |
 | haemorrhoids | 3/2017 | 4/2017 |
 | hallux valgus | 98/2015 | 99/2015 |
-| Hashimoto's thyroiditis | 31/2013 | 32/2013 |
+| Hashimoto thyroiditis | 1/2022 | 2/2022 |
 | heart block | 1/2014 | 2/2014 |
 | hepatitis A | 63/2015 | 64/2015 |
 | hepatitis B | 13/2017 | 14/2017 |
@@ -1729,10 +1730,10 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | hyperacusis | 27/2021 | 28/2021 |
 | hypersensitivity pneumonitis | 7/2020 | 8/2020 |
 | hypertension | 63/2013 | 64/2013 |
-| hyperthyroidism and thyrotoxicosis | 27/2013 | 28/2013 |
+| hyperthyroidism and thyrotoxicosis | 5/2022 | 6/2022 |
 | hypogonadism | 73/2021 | 74/2021 |
 | hypopituitarism | 11/2019 | 12/2019 |
-| hypothyroidism | 29/2013 | 30/2013 |
+| hypothyroidism | 3/2022 | 4/2022 |
 | IgA nephropathy | 63/2021 | 64/2021 |
 | iliotibial band syndrome | 3/2019 | 4/2019 |
 | immersion pulmonary oedema | 34/2017 | 35/2017 |
@@ -1768,7 +1769,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | malignant neoplasm of the breast | 96/2014 | 97/2014 |
 | malignant neoplasm of the cerebral meninges | 3/2018 | 4/2018 |
 | malignant neoplasm of the cervix | 80/2020 | 81/2020 |
-| malignant neoplasm of the colorectum | 37/2013 | 38/2013 |
+| malignant neoplasm of the colon and rectum | 19/2022 | 20/2022 |
 | malignant neoplasm of the endometrium | 11/2016 | 12/2016 |
 | malignant neoplasm of the eye | 27/2018 | 28/2018 |
 | malignant neoplasm of the gallbladder | 89/2015 | 90/2015 |
@@ -1802,14 +1803,14 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | moderate to severe traumatic brain injury | 94/2018 | 95/2018 |
 | morbid obesity | 5/2014 | 6/2014 |
 | Morton metatarsalgia | 77/2019 | 78/2019 |
-| motor neurone disease | 67/2013 | 68/2013 |
+| motor neurone disease | 111/2021 | 112/2021 |
 | multiple osteochondromatosis | 43/2015 | 44/2015 |
 | multiple sclerosis | 11/2020 | 12/2020 |
 | myasthenia gravis | 75/2015 | 76/2015 |
 | myelodysplastic syndrome | 73/2015 | 74/2015 |
 | myeloma | 95/2021 | 96/2021 |
 | myopia, hypermetropia and astigmatism | 9/2016 | 10/2016 |
-| narcolepsy | 7/2014 | 8/2014 |
+| narcolepsy | 11/2022 | 12/2022 |
 | neoplasm of the pituitary gland | 53/2015 | 54/2015 |
 | neurocognitive disorder with Lewy bodies | 35/2019 | 36/2019 |
 | non-aneurysmal aortic atherosclerotic disease | 52/2020 | 53/2020 |
@@ -1933,6 +1934,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 22 April 2022, by [regulation 4](../2022/80-veterans-support-amendment-regulations-no-2-2022.md#LMS657891) of Veterans’ Support Amendment Regulations (No 2) 2022 (SL 2022/80).
 - Schedule 1: amended, on 20 January 2022, by [regulation 4](../2021/437-veterans-support-amendment-regulations-no-6-2021.md#LMS614144) of the Veterans’ Support Amendment Regulations (No 6) 2021 (SL 2021/437).
 
 </details>
@@ -2028,7 +2030,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | chronic myeloid leukaemia |
 | chronic obstructive pulmonary disease |
 | chronic pancreatitis |
-| chronic solvent encephalopathy |
+| chronic solvent-induced neurocognitive disorder |
 | cirrhosis of the liver |
 | clonorchiasis |
 | coeliac disease |
@@ -2057,11 +2059,11 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | gastric ulcer and duodenal ulcer |
 | Gaucher's disease |
 | giant cell arteritis |
-| Graves' disease |
+| Graves disease |
 | Guillain-Barre syndrome |
 | gunshot injury |
 | haemophilia |
-| Hashimoto's thyroiditis |
+| Hashimoto thyroiditis |
 | heart block |
 | hepatitis A |
 | hepatitis B |
@@ -2100,7 +2102,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | malignant neoplasm of the breast |
 | malignant neoplasm of the cerebral meninges |
 | malignant neoplasm of the cervix |
-| malignant neoplasm of the colorectum |
+| malignant neoplasm of the colon and rectum |
 | malignant neoplasm of the endometrium |
 | malignant neoplasm of the eye |
 | malignant neoplasm of the gallbladder |
@@ -2194,6 +2196,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2A: amended, on 22 April 2022, by [regulation 5](../2022/80-veterans-support-amendment-regulations-no-2-2022.md#LMS657892) of Veterans’ Support Amendment Regulations (No 2) 2022 (SL 2022/80).
 - Schedule 2A: amended, on 20 January 2022, by [regulation 5](../2021/437-veterans-support-amendment-regulations-no-6-2021.md#LMS614145) of the Veterans’ Support Amendment Regulations (No 6) 2021 (SL 2021/437).
 - Schedule 2A: amended, on 14 October 2021, by [regulation 5(1)](../2021/260-veterans-support-amendment-regulations-no-5-2021.md#LMS542582) of the Veterans' Support Amendment Regulations (No 5) 2021 (LI 2021/260).
 - Schedule 2A: amended, on 14 October 2021, by [regulation 5(2)](../2021/260-veterans-support-amendment-regulations-no-5-2021.md#LMS542582) of the Veterans' Support Amendment Regulations (No 5) 2021 (LI 2021/260).
@@ -2337,6 +2340,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Veterans’ Support Amendment Regulations (No 2) 2022](../2022/80-veterans-support-amendment-regulations-no-2-2022.md#LMS657885) (SL 2022/80)
 
 [Veterans' Support Amendment Regulations 2022](../2022/72-veterans-support-amendment-regulations-2022.md#LMS653389) (SL 2022/72)
 
