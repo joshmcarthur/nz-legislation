@@ -10,9 +10,9 @@ gazetted: "2022-03-17"
 
 # Russia Sanctions Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2022-04-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2022-04-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 April 2022
+**Version as at:** 25 April 2022
 
 Cindy Kiro, Governor-General
 
@@ -412,6 +412,121 @@ For humanitarian organisations, *see* [regulation 18](#LMS681196).
 
 </details>
 
+### Prohibited exports
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 April 2022, by [regulation 16](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS676246) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+
+</details>
+
+<a id="LMS682729"></a>
+
+#### 13 Prohibited exports
+
+(1) A New Zealand person must not export to Russia or Belarus an asset that is in a class of assets the Harmonised System code for which is listed in [Schedule 3](#LMS682807).
+
+(2) In this regulation, **Harmonised System code** for a class of assets means the code by which that class of assets is identified in the Working Tariff Document (as defined in [section 2(1)](../../../act/public/1988/155-tariff-act-1988.md#DLM136773) of the Tariff Act 1988).
+
+(3) This regulation is subject to [regulation 14](#LMS682730).
+
+**Example**
+
+**Guidance note**
+
+*See* the Customs Service’s Internet site (https://www.customs.govt.nz/business/tariffs/working-tariff-document/) for the Working Tariff Document.
+
+*See* the Ministry of Foreign Affairs and Trade’s Internet site (https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions) for more information about the classes of assets that are affected by this sanction and how to seek an exemption under [section 13](../../../act/public/2022/6-russia-sanctions-act-2022.md#LMS652938) of the Russia Sanctions Act 2022.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13: inserted, on 25 April 2022, by [regulation 16](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS676246) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+
+</details>
+
+<a id="LMS682730"></a>
+
+#### 14 Export prohibition does not apply in certain circumstances
+
+A New Zealand person may export an asset if the person does so in good faith for a humanitarian purpose and doing so is consistent with the purposes of these regulations.
+
+**Example**
+
+**Guidance note**
+
+For humanitarian organisations, *see* [regulation 18](#LMS681196).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: inserted, on 25 April 2022, by [regulation 16](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS676246) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+
+</details>
+
+<a id="LMS682739"></a>
+
+## Part 5 Other legislation modified, extended, disapplied, or suspended
+
+<details><summary>Amendment history</summary>
+
+- Part 5: inserted, on 25 April 2022, by [regulation 17](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673340) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+
+</details>
+
+<a id="LMS682738"></a>
+
+### Subpart 1 Tariff Act 1988
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 25 April 2022, by [regulation 17](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673340) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+
+</details>
+
+<a id="LMS682735"></a>
+
+#### 15 Act modified
+
+This subpart modifies the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15: inserted, on 25 April 2022, by [regulation 17](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673340) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+
+</details>
+
+<a id="LMS682736"></a>
+
+#### 16 Modification of tariff on goods of Russian origin
+
+[Section 3](../../../act/public/1988/155-tariff-act-1988.md#DLM137062) of the Tariff Act 1988 is modified as if it were amended by inserting the following after section 3(4):
+
+> - (5) Despite subsection (1), duties must be levied, collected, and paid in relation to goods of Russian origin as if the rate specified in the Tariff for those goods were 35%.
+> - (6) The concessions usually applying to goods falling within concession reference numbers 94 and 99 under Part 2 of the Tariff do not apply to goods of Russian origin.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16: inserted, on 25 April 2022, by [regulation 17](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673340) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+
+</details>
+
+<a id="LMS682737"></a>
+
+#### 17 Revocation
+
+This subpart is revoked on 5 November 2022.
+
+2022-11-05
+
+[Russia Sanctions Regulations 2022](#LMS659580)
+
+Part 5 subpart 1
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17: inserted, on 25 April 2022, by [regulation 17](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673340) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+
+</details>
+
 <a id="LMS681198"></a>
 
 ## Part 6 Miscellaneous matters
@@ -497,7 +612,7 @@ For humanitarian organisations, *see* [regulation 18](#LMS681196).
 
 #### 1 Savings: new tariff rate does not apply to goods already en route
 
-Regulation 16 (as inserted by the [Russia Sanctions Amendment Regulations (No 2) 2022](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673319)) does not apply to goods that are en route to New Zealand when that regulation comes into force.
+[Regulation 16](#LMS682736) (as inserted by the [Russia Sanctions Amendment Regulations (No 2) 2022](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673319)) does not apply to goods that are en route to New Zealand when that regulation comes into force.
 
 <details><summary>Amendment history</summary>
 
@@ -769,6 +884,233 @@ Regulation 16 (as inserted by the [Russia Sanctions Amendment Regulations (No 2)
 - Schedule 2: amended, on 5 April 2022, by [regulation 5(7)](90-russia-sanctions-amendment-regulations-2022.md#LMS673055) of the Russia Sanctions Amendment Regulations 2022 (SL 2022/90).
 
 </details>
+
+<a id="LMS682807"></a>
+
+## Schedule 3 Prohibited exports
+
+[r 13](#LMS682729)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: inserted, on 25 April 2022, by [regulation 18](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673341) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+
+</details>
+
+| **Harmonised System (HS) code** |
+| --- |
+| 2801.30 |
+| 3701.30 |
+| 3701.99 |
+| 3705.00 |
+| 3707.90 |
+| 3907.99 |
+| 7002.20 |
+| 7006 |
+| 7410.21-7410.22 |
+| 8402.11-8402.12 |
+| 8402.19 |
+| 8402.90 |
+| 8407.10 |
+| 8407.21 |
+| 8407.29 |
+| 8408.10 |
+| 8408.20 |
+| 8408.90 |
+| 8409.10 |
+| 8409.99 |
+| 8411.11-8411.12 |
+| 8411.21-8411.22 |
+| 8411.81-8411.82 |
+| 8411.91 |
+| 8411.99 |
+| 8412.10 |
+| 8412.29 |
+| 8412.90 |
+| 8414.80 |
+| 8414.90 |
+| 8417.80 |
+| 8419.89-8419.90 |
+| 8420.10 |
+| 8420.91 |
+| 8420.99 |
+| 8421.39 |
+| 8424.89 |
+| 8424.90 |
+| 8442.50 |
+| 8456.11 |
+| 8456.12 |
+| 8456.50 |
+| 8456.90 |
+| 8464.10-8464.20 |
+| 8464.90 |
+| 8466.91 |
+| 8466.93 |
+| 8471.30 |
+| 8471.41 |
+| 8471.49 |
+| 8471.50-8471.80 |
+| 8471.90 |
+| 8473.30 |
+| 8473.50 |
+| 8474.39 |
+| 8474.80 |
+| 8479.89 |
+| 8483.40 |
+| 8501.71-8501.72 |
+| 8501.80 |
+| 8505.11 |
+| 8505.19 |
+| 8505.20 |
+| 8505.90 |
+| 8506.10 |
+| 8506.30-8506.60 |
+| 8506.80 |
+| 8506.90 |
+| 8507.10-8507.30 |
+| 8507.50-8507.60 |
+| 8507.80 |
+| 8507.90 |
+| 8514.11 |
+| 8514.19 |
+| 8514.20 |
+| 8514.31 |
+| 8514.32 |
+| 8514.39 |
+| 8514.40 |
+| 8514.90 |
+| 8517.13-8517.14 |
+| 8517.61-8517.62 |
+| 8517.69 |
+| 8517.71 |
+| 8517.79 |
+| 8518.40-8518.50 |
+| 8523.21 |
+| 8523.29 |
+| 8523.51-8523.52 |
+| 8523.59 |
+| 8525.50-8525.60 |
+| 8525.81 |
+| 8525.82 |
+| 8525.83 |
+| 8525.89 |
+| 8526.10 |
+| 8526.91 |
+| 8526.92 |
+| 8527.13 |
+| 8527.19 |
+| 8527.21 |
+| 8527.29 |
+| 8527.91 |
+| 8527.99 |
+| 8529.10 |
+| 8529.90 |
+| 8532.10 |
+| 8532.21-8532.25 |
+| 8532.29 |
+| 8532.30 |
+| 8532.90 |
+| 8534 |
+| 8540.20 |
+| 8540.71 |
+| 8540.81 |
+| 8540.89 |
+| 8541.42-8541.43 |
+| 8541.49 |
+| 8541.51 |
+| 8541.59 |
+| 8541.60 |
+| 8541.90 |
+| 8542.31-8542.33 |
+| 8542.39 |
+| 8542.90 |
+| 8543.70 |
+| 8543.90 |
+| 8544.20 |
+| 8544.70 |
+| 8548 |
+| 8701.10 |
+| 8701.21-8701.24 |
+| 8701.29 |
+| 8701.95 |
+| 8706 |
+| 8707.90 |
+| 87.08 |
+| 8802.11-8802.12 |
+| 8802.20-8802.40 |
+| 8802.60 |
+| 8806.10 |
+| 8807.10-8807.30 |
+| 8807.90 |
+| 8901.20 |
+| 8901.30 |
+| 8901.90 |
+| 8902.00 |
+| 8903.11 |
+| 8903.12 |
+| 8903.19 |
+| 8903.31 |
+| 8903.32 |
+| 8903.33 |
+| 8903.92 |
+| 8903.93 |
+| 8903.99 |
+| 8904.00 |
+| 8905.10 |
+| 8905.20 |
+| 8905.90 |
+| 8906.10 |
+| 8906.90 |
+| 8907.10 |
+| 8907.90 |
+| 8908.00 |
+| 9001.10 |
+| 9002.11 |
+| 9002.19 |
+| 9002.20 |
+| 9002.90 |
+| 9005.10 |
+| 9005.80-9005.90 |
+| 9006.30 |
+| 9006.53–9006.59 |
+| 9006.61-9006.69 |
+| 9006.91 |
+| 9006.99 |
+| 9007.10 |
+| 9007.91 |
+| 9011.80-9011.90 |
+| 9012.10-9012.90 |
+| 9013.20 |
+| 9013.80-9013.90 |
+| 9014.10 |
+| 9014.20 |
+| 9014.80-9014.90 |
+| 9015.80-9015.90 |
+| 9022.19 |
+| 9022.29 |
+| 9022.90 |
+| 9024.10 |
+| 9024.80-9024.90 |
+| 9026.10 |
+| 9026.20 |
+| 9026.80 |
+| 9026.90 |
+| 9027.20 |
+| 9027.30 |
+| 9027.50 |
+| 9027.81 |
+| 9030.20 |
+| 9030.31-9030.33 |
+| 9030.39 |
+| 9030.40 |
+| 9030.82 |
+| 9030.84 |
+| 9030.89 |
+| 9030.90 |
+| 9031.41 |
+| 9031.80-9031.90 |
+| 9405.42 |
+| 9405.49 |
 
 Michael Webster,<br>Clerk of the Executive Council.
 
