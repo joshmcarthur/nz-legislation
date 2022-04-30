@@ -9,9 +9,9 @@ assent: "2020-05-15"
 
 # COVID-19 Response (Requirements For Entities—Modifications and Exemptions) Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/14/en/2021-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/14/en/2022-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 November 2021
+**Version as at:** 30 April 2022
 
 **Assent:** 15 May 2020
 
@@ -298,6 +298,7 @@ Each of [sections 10A](#LMS589580) and [13A](#LMS589617) applies in relation to 
 <details><summary>Amendment history</summary>
 
 - Section 9: replaced, on 3 November 2021, by Schedule 4 [clause 6](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558150) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 9(b): in relation to all entities, the application of sections 10A and 13A is extended for a further period that starts on 1 May 2022 and ends on the close of 30 October 2022, on 30 April 2022, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/103-covid-19-response-requirements-for-entitiesmodifications-and-exemptions.md) of the COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Extension) Order 2022 (SL 2022/103).
 
 </details>
 
@@ -751,6 +752,8 @@ Every power to grant exemptions under [section 26A](#LMS589697), and the power u
 <details><summary>Amendment history</summary>
 
 - Section 25: replaced, on 3 November 2021, by Schedule 4 [clause 20](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558167) of the COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42).
+- Section 25(b): all powers to grant exemptions under section 26A are extended for a further period that starts on 1 May 2022 and ends on the close of 30 October 2022, on 30 April 2022, by [clause 4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/103-covid-19-response-requirements-for-entitiesmodifications-and-exemptions.md) of the COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Extension) Order 2022 (SL 2022/103).
+- Section 25(b): the power to grant relief under section 30A is extended for a further period that starts on 1 May 2022 and ends on the close of 30 October 2022, on 30 April 2022, by [clause 4(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/103-covid-19-response-requirements-for-entitiesmodifications-and-exemptions.md) of the COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Extension) Order 2022 (SL 2022/103).
 
 </details>
 
@@ -1285,6 +1288,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Extension) Order 2022 (SL 2022/103): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/103-covid-19-response-requirements-for-entitiesmodifications-and-exemptions.md)
 
 COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 4 [Part 2](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558181)
 
