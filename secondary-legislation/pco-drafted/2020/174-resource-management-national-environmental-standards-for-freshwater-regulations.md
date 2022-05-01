@@ -10,9 +10,9 @@ gazetted: "2020-08-05"
 
 # Resource Management (National Environmental Standards for Freshwater) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2021-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2022-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2021
+**Version as at:** 1 May 2022
 
 Patsy Reddy, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 3rd day of August 2020
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry for the Environment.
 
@@ -51,12 +51,13 @@ These regulations are the Resource Management (National Environmental Standards 
 
 - (a) [regulations 28 to 31](#LMS378629) (temporary standards for intensification of intensive winter grazing) come into force on 1 May 2021:
 - (b) [regulations 12 to 14](#LMS364220) (stockholding areas other than feedlots) and [subpart 4](#LMS364253) of Part 2 (application of synthetic nitrogen fertiliser to pastoral land) come into force on 1 July 2021:
-- (c) [regulations 26](#LMS376711) and [27](#LMS376712) (general standards for intensive winter grazing) come into force on 1 May 2022.
+- (c) [regulations 26](#LMS376711) and [27](#LMS376712) (general standards for intensive winter grazing) come into force on 1 November 2022.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2(2)(a): replaced, on 30 April 2021, by [regulation 4(1)](../2021/77-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS478216) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2021 (LI 2021/77).
 - Regulation 2(2)(c): inserted, on 30 April 2021, by [regulation 4(2)](../2021/77-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS478216) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2021 (LI 2021/77).
+- Regulation 2(2)(c): amended, on 1 May 2022, by [regulation 4](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674164) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
 
 </details>
 
@@ -72,7 +73,10 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)
 
-**annual forage crop** means a crop, other than pasture, that is grazed in the place where it is grown
+**annual forage crop** means a crop that is grazed in the place where it is grown, but does not include—
+
+- (a) pasture; or
+- (b) a crop that is grown for arable land use or horticultural land use (as those terms are defined in [section 217B](../../../act/public/1991/69-resource-management-act-1991.md#LMS375844) of the Act)
 
 **apron** means a hard (generally concrete) surface layer constructed at the entrance or outlet of a structure to protect the structure from erosion
 
@@ -83,6 +87,11 @@ In these regulations, unless the context otherwise requires,—
 **certified freshwater farm plan** has the meaning given by [section 217B](../../../act/public/1991/69-resource-management-act-1991.md#LMS375844) of the Act
 
 **certifier** has the meaning given by [section 217B](../../../act/public/1991/69-resource-management-act-1991.md#LMS375844) of the Act
+
+**critical source area** means a landscape feature such as a gully, swale, or depression that—
+
+- (a) accumulates runoff from adjacent land; and
+- (b) delivers, or has the potential to deliver, 1 or more contaminants to 1 or more rivers, lakes, wetlands, or drains, or their beds (regardless of whether there is any water in them at the time)
 
 **culvert** means a pipe, box structure, or covered or arched channel that has an inlet and outlet that is in, and that connects the water or bed of, the same river or connected area
 
@@ -113,7 +122,10 @@ In these regulations, unless the context otherwise requires,—
 - (a) means lines and associated equipment that are used for conveying electricity and are operated by a business engaged in the distribution of electricity; but
 - (b) does not include lines and associated equipment that are part of the national grid
 
-**drain** has the meaning given by the National Planning Standards 2019
+**drain**—
+
+- (a) has the meaning given by the National Planning Standards 2019; but
+- (b) in [regulation 26](#LMS376711), excludes any subsurface drain
 
 **earthworks** has the meaning given by the National Planning Standards 2019
 
@@ -143,7 +155,10 @@ In these regulations, unless the context otherwise requires,—
 
 **improved pasture** has the meaning given by the National Policy Statement for Freshwater Management
 
-**intensive winter grazing** means grazing livestock on an annual forage crop at any time in the period that begins on 1 May and ends with the close of 30 September of the same year
+**intensive winter grazing**—
+
+- (a) means the grazing of livestock on an annual forage crop at any time in the period that begins on 1 May and ends with the close of 30 September of the same year; and
+- (b) for the purpose of determining whether and how [section 20A(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM232526) of the Act applies to any requirement to obtain a resource consent under [subpart 3](#LMS376713) of Part 2 of these regulations, includes activities on a farm that support intensive winter grazing and may occur year-round, such as the preparation and sowing of land for grazing and the cultivation of annual forage crops
 
 **irrigation** means the activity of applying water to land by means of a constructed system for the purpose of assisting production of vegetation or stock on that land
 
@@ -258,6 +273,10 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **annual forage crop**: replaced, on 1 May 2022, by [regulation 5(1)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674176) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
+- Regulation 3 **critical source area**: inserted, on 1 May 2022, by [regulation 5(4)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674176) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
+- Regulation 3 **drain**: replaced, on 1 May 2022, by [regulation 5(2)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674176) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
+- Regulation 3 **intensive winter grazing**: replaced, on 1 May 2022, by [regulation 5(3)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674176) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
 - Regulation 3 **pugging**: replaced, on 28 August 2020, by [regulation 4](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS398424) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020 (LI 2020/228).
 
 </details>
@@ -649,24 +668,23 @@ This subpart is revoked on 1 January 2025.
 (4) In any other case, the conditions are that,—
 
 - (a) at all times, the area of the farm that is used for intensive winter grazing must be no greater than 50 ha or 10% of the area of the farm, whichever is greater; and
-- (b) the mean slope of a paddock that is used for intensive winter grazing must be 10 degrees or less; and
-- (c) on a paddock that is used for intensive winter grazing,—
-  - (i) pugging at any one point must not be deeper than 20 cm, other than in an area that is within 10 m of an entrance gate or a fixed water trough; and
-  - (ii) pugging of any depth must not cover more than 50% of the paddock; and
+- (b) the slope of any land under an annual forage crop that is used for intensive winter grazing must be 10 degrees or less, determined by measuring the slope over any 20 m distance of the land; and
+- (c) *\[Revoked\]*
 - (d) livestock must be kept at least 5 m away from the bed of any river, lake, wetland, or drain (regardless of whether there is any water in it at the time); and
-- (e) the land that is used for intensive winter grazing must be replanted as soon as practicable after livestock have grazed the land’s annual forage crop (but no later than 1 October of the same year).
+- (e) on and from 1 May to 30 September of any year, in relation to any critical source area that is within, or adjacent to, any area of land that is used for intensive winter grazing on a farm,—
+  - (i) the critical source area must not be grazed; and
+  - (ii) vegetation must be maintained as ground cover over all of the critical source area; and
+  - (iii) maintaining that vegetation must not include any cultivation or harvesting of annual forage crops.
 
 (5) But *see* [regulation 29](#LMS378623) (permitted activities and restricted discretionary activities: temporary further conditions).
 
 **Enforcement officer may require information**
 
-(6) A person undertaking a permitted activity under this regulation must provide any information reasonably required by a regional council enforcement officer for the purpose of monitoring compliance with the condition in subclause (4)(a), (d), or (e).
+(6) A person undertaking a permitted activity under this regulation must provide any information reasonably required by a regional council enforcement officer for the purpose of monitoring compliance with this regulation.
 
-**Temporary extension for replanting on farms in Otago and Southland**
+(7) *\[Revoked\]*
 
-(7) If the farm is in the region of the Otago Regional Council or the Southland Regional Council, the latest date by which the land must be replanted under subclause (4)(e) is 1 November of the same year (rather than 1 October).
-
-(8) This subclause, subclause (7), and the heading above subclause (7) are revoked on 1 May 2024.
+(8) *\[Revoked\]*
 
 2024-05-01
 
@@ -676,7 +694,41 @@ Regulation 26(7) heading and 26(7) and (8) are revoked on 1 May 2024.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 26(4)(c)(i): replaced, on 28 August 2020, by [regulation 6](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS398428) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020 (LI 2020/228).
+- Regulation 26(4)(b): replaced, on 1 May 2022, by [regulation 6(1)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674177) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
+- Regulation 26(4)(c): revoked, on 1 May 2022, by [regulation 6(2)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674177) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
+- Regulation 26(4)(e): replaced, on 1 May 2022, by [regulation 6(3)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674177) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
+- Regulation 26(6): amended, on 1 May 2022, by [regulation 6(4)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674177) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
+- Regulation 26(7) heading: revoked, on 1 May 2022, by [regulation 6(5)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674177) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
+- Regulation 26(7): revoked, on 1 May 2022, by [regulation 6(5)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674177) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
+- Regulation 26(8): revoked, on 1 May 2022, by [regulation 6(5)](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674177) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
+
+</details>
+
+<a id="LMS686109"></a>
+
+#### 26A Pugging standard
+
+(1) A person using land on a farm for intensive winter grazing in accordance with [regulation 26](#LMS376711) must take all reasonably practicable steps to minimise adverse effects on freshwater of any pugging that occurs on that land.
+
+(2) A person using land under this regulation must provide any information reasonably required by a regional council enforcement officer for the purpose of monitoring compliance with this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26A: inserted, on 1 May 2022, by [regulation 7](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674180) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
+
+</details>
+
+<a id="LMS686110"></a>
+
+#### 26B Ground cover standard
+
+(1) A person using land on a farm for intensive winter grazing in accordance with [regulation 26](#LMS376711) must ensure that vegetation is established as ground cover over the whole area of that land as soon as practicable after livestock have finished grazing the land.
+
+(2) A person using land under this regulation must provide any information reasonably required by a regional council enforcement officer for the purpose of monitoring compliance with this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26B: inserted, on 1 May 2022, by [regulation 7](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674180) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
 
 </details>
 
@@ -750,9 +802,9 @@ Regulation 26(7) heading and 26(7) and (8) are revoked on 1 May 2024.
 - (b) subclauses (2) and (4) of this regulation have no effect; and
 - (c) subclause (5) of this regulation applies as if it referred to a person undertaking a permitted activity under this regulation (rather than under [regulation 26](#LMS376711)).
 
-(7) This subclause, subclause (6), and the heading above subclause (6) are revoked on 1 May 2022.
+(7) This subclause, subclause (6), and the heading above subclause (6) are revoked on 1 November 2022.
 
-2022-05-01
+2022-11-01
 
 [Resource Management (National Environmental Standards for Freshwater) Regulations 2020](#LMS364098)
 
@@ -763,6 +815,7 @@ r 29(6) & (7) (and heading above r 26(6)) revoked on 1 May 2022 (see r 29(7))
 - Regulation 29(6) heading: inserted, on 30 April 2021, by [regulation 5](../2021/77-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS478217) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2021 (LI 2021/77).
 - Regulation 29(6): inserted, on 30 April 2021, by [regulation 5](../2021/77-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS478217) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2021 (LI 2021/77).
 - Regulation 29(7): inserted, on 30 April 2021, by [regulation 5](../2021/77-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS478217) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2021 (LI 2021/77).
+- Regulation 29(7): amended, on 1 May 2022, by [regulation 8](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674181) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022 (SL 2022/119).
 
 </details>
 
@@ -2151,25 +2204,29 @@ After compliance staff receive this form, they will organise a visit to the site
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 5 August 2020.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Resource Management (National Environmental Standards for Freshwater) Regulations 2020 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Resource Management (National Environmental Standards for Freshwater) Regulations 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2022](../2022/119-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS674158) (SL 2022/119)
 
 [Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2021](../2021/77-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS478210) (LI 2021/77)
 
