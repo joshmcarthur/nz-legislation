@@ -10,9 +10,9 @@ gazetted: "2021-04-28"
 
 # COVID-19 Public Health Response (Vaccinations) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2022-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2022-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2022
+**Version as at:** 2 May 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -74,7 +74,10 @@ In this order, unless the context otherwise requires,—
 
 **affected port** means a port where a ship arrives from a location outside New Zealand
 
-**affected ship** means a ship with any person or persons on board who are required to be isolated or quarantined in accordance with a COVID-19 order
+**affected ship** means a ship that arrives from a location outside New Zealand, unless—
+
+- (a) the ship is a New Zealand Government ship, a New Zealand warship, or a foreign State ship (as those terms are defined in [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020); or
+- (b) the ship’s arrival is a permitted shipping movement within the meaning of [clause 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020
 
 **aircraft** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
 
@@ -259,6 +262,7 @@ In this order, unless the context otherwise requires,—
 - Clause 4 **affected education service** paragraph (a): replaced, at 11.59 pm on 6 November 2021, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
 - Clause 4 **affected item**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
 - Clause 4 **affected person**: replaced, at 11.59 pm on 14 July 2021, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
+- Clause 4 **affected ship**: replaced, at 11.59 pm on 2 May 2022, by [clause 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 - Clause 4 **aircraft**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
 - Clause 4 **aircrew member**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
 - Clause 4 **aircrew member** paragraph (a)(ii): amended, at 11.59 pm on 7 November 2021, by [clause 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/345-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-12-2021.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 12) 2021 (SL 2021/345).
@@ -1388,6 +1392,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125): [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md)
 
 COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89): [Part 2](../../../act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544051)
 
