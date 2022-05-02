@@ -10,9 +10,9 @@ gazetted: "2021-11-30"
 
 # COVID-19 Public Health Response (Protection Framework) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/2022-04-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/2022-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 April 2022
+**Version as at:** 2 May 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -310,8 +310,6 @@ Examples of close-proximity businesses and services are massage services and hai
 
 **managers of a private school** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
 
-**Maritime Border Order** means the [COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md)
-
 **medical-grade face covering** means a covering that meets or exceeds any of the following standards (*see* subclause (3)):
 
 - (a) Type IIR of BS EN 14683:2019 Medical face masks. Requirements and test methods:
@@ -510,6 +508,7 @@ LI 2021/263 [cls 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - Clause 5(1) **high risk infringement offence**: inserted, on 4 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
 - Clause 5(1) **licensed early childhood service**: replaced, at 11.59 pm on 12 December 2021, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
 - Clause 5(1) **low risk infringement offence**: inserted, on 4 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+- Clause 5(1) **Maritime Border Order**: revoked, at 11.59 pm on 2 May 2022, by [clause 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 - Clause 5(1) **medical-grade face covering**: inserted, at 11.59 pm on 3 February 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
 - Clause 5(1) **medical-grade face covering rule**: inserted, at 11.59 pm on 4 April 2022, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
 - Clause 5(1) **medium risk infringement offence**: inserted, on 4 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
@@ -2631,7 +2630,7 @@ LI 2021/263 [cl 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 **Going home after isolation or quarantine (or arrival)**
 
 - (20) to go to the person’s home or place of residence (or intended home or place of residence) following—
-  - (a) the completion of their period of isolation or quarantine under the Isolation and Quarantine Order, the Maritime Border Order, or an order under [section 70](../../../act/public/1956/65-health-act-1956.md#DLM307083) of the Health Act 1956; or
+  - (a) the completion of their period of isolation or quarantine under the Isolation and Quarantine Order or an order under [section 70](../../../act/public/1956/65-health-act-1956.md#DLM307083) of the Health Act 1956; or
   - (b) if none of those orders apply to the person, their arrival in New Zealand:
 
 **Services for tūpāpaku or deceased person**
@@ -2663,6 +2662,12 @@ LI 2021/263 [cl 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (3) In this clause, **applicable physical distancing rule** means a physical distancing rule that a person must comply with as required by an active COVID-19 response schedule (through the specification of [clause 34](#LMS602961), [35](#LMS571475), [36](#LMS603702), or [37](#LMS570786) or any other COVID-19 provision).
 
 LI 2021/237 [cl 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/237-covid-19-public-health-response-alert-level-requirements-order-no-11-2021.md); LI 2021/263 [cl 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 87(2)(20)(a): amended, at 11.59 pm on 2 May 2022, by [clause 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+
+</details>
 
 <a id="LMS591836"></a>
 
@@ -3267,9 +3272,7 @@ LI 2021/263 [cl 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
   - (iii) Land Search and Rescue:
   - (iv) Amateur Radio Emergency Communications:
 - (n) to civil defence emergency management services provided or coordinated by the National Emergency Management Agency and Civil Defence Emergency Management Groups, except to the extent that [clause 10(m)](#LMS607377) applies in this order:
-- (o) to managed isolation or quarantine services for COVID-19 or to people while they are required to be in isolation or quarantine in accordance with either of the following:
-  - (i) the Isolation and Quarantine Order:
-  - (ii) the Maritime Border Order:
+- (o) to managed isolation or quarantine services for COVID-19 or to people while they are required to be in isolation or quarantine in accordance with the Isolation and Quarantine Order:
 - (p) to workers carrying out any business or service referred to in any of paragraphs (a) to (o):
 - (q) to Parliament and parliamentary staff in relation to parliamentary business:
 - (r) to officers of Parliament in relation to—
@@ -3285,6 +3288,7 @@ LI 2021/263 [cl 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Clause 104(1)(n): amended, at 11.59 pm on 23 December 2021, by [clause 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
+- Clause 104(1)(o): replaced, at 11.59 pm on 2 May 2022, by [clause 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 - Clause 104(2): inserted, at 11.59 pm on 3 February 2022, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
 - Clause 104(2): amended, at 11.59 pm on 4 April 2022, by [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
 
@@ -3616,7 +3620,7 @@ LI 2021/237 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 | *Emergencies* |  |  |
 | 19 | If necessary, preserve their own or any other person’s life or safety |  |
 | *Going home after isolation or quarantine (or arrival) in New Zealand* |  |  |
-| 20 | Go to the person’s principal home or place of residence (or intended principal home or place of residence) in New Zealand following—<br>- (a) the completion of their period of isolation or quarantine under the Isolation and Quarantine Order, the Maritime Border Order, or an order under [section 70](../../../act/public/1956/65-health-act-1956.md#DLM307083) of the Health Act 1956; or<br>- (b) if none of those orders apply to the person, their arrival in New Zealand | The person must comply with [clause 95](#LMS566746) (person must carry evidence of purpose). |
+| 20 | Go to the person’s principal home or place of residence (or intended principal home or place of residence) in New Zealand following—<br>- (a) the completion of their period of isolation or quarantine under the Isolation and Quarantine Order or an order under [section 70](../../../act/public/1956/65-health-act-1956.md#DLM307083) of the Health Act 1956; or<br>- (b) if none of those orders apply to the person, their arrival in New Zealand | The person must comply with [clause 95](#LMS566746) (person must carry evidence of purpose). |
 | *Caring for pets or other animals* |  |  |
 | 21 | Without limiting item 3, to provide care, or enable care to be provided, for pets or other animals, but only if—<br>- (a) a breach of the [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM49663) could result if the care were not provided; and<br>- (b) the travel between areas is necessary to provide the care or enable it to be provided | The person must comply with—<br>- (a) [clause 95](#LMS566746) (person must carry evidence of purpose); and<br>- (b) [clause 97](#LMS599292) (person must carry evidence of having had COVID-19 test (non-work activities)). |
 | *Going home* |  |  |
@@ -3634,6 +3638,7 @@ LI 2021/237 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - Schedule 3 item 1: replaced, at 11.59 pm on 12 December 2021, by [clause 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
 - Schedule 3 item 2: amended, at 11.59 pm on 23 December 2021, by [clause 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Schedule 3 item 8: amended, at 11.59 pm on 23 December 2021, by [clause 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
+- Schedule 3 item 20: amended, at 11.59 pm on 2 May 2022, by [clause 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 
 </details>
 
@@ -4358,6 +4363,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125): [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md)
 
 [COVID-19 Public Health Response (Protection Framework) Amendment Order (No 7) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/113-covid-19-public-health-response-protection-framework-amendment-order-no-7-2022.md) (SL 2022/113)
 
