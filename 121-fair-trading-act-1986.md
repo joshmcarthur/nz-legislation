@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2022-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 May 2022
 
 **Assent:** 17 December 1986
 
@@ -3776,23 +3776,13 @@ Without limiting [section 46I](#DLM6410738), the following are examples of the k
 
 #### 48A Sharing of information and documents with Financial Markets Authority or Takeovers Panel
 
-(1) The Commission may provide to the Financial Markets Authority or the Takeovers Panel any information, or a copy of any document, that the Commission—
-
-- (a) holds in relation to the exercise of the Commission's powers, or the performance of its functions and duties, in respect of this Act; and
-- (b) considers may assist the Financial Markets Authority or the Takeovers Panel in the exercise of its powers, or the performance of its functions and duties, under the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), any enactment listed in [Schedule 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of that Act, the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508), or the [Takeovers Code](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10100) in force under that Act.
-
-(2) The Commission may use any information, or a copy of any document, provided to it by the Financial Markets Authority under [section 30](../2011/5-financial-markets-authority-act-2011.md#DLM3231705) of the Financial Markets Authority Act 2011 or by the Takeovers Panel under [section 15B](../1993/107-takeovers-act-1993.md#DLM325842) of the Takeovers Act 1993 in the Commission's exercise of its powers, or the performance of its functions and duties, in respect of this Act.
-
-(3) This section applies despite anything to the contrary in any contract, deed, or document.
-
-(4) Nothing in this section limits the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
-
 <details><summary>Amendment history</summary>
 
-- Section 48A: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 48A(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 48A: repealed, on 5 May 2022, by [section 45(2)](../2022/11-commerce-amendment-act-2022.md#LMS441501) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4854605"></a>
 
@@ -4402,11 +4392,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Commerce Amendment Act 2022 (2022 No 11): [section 45](../2022/11-commerce-amendment-act-2022.md#LMS441501)
+
 Fair Trading Amendment Act 2021 (2021 No 32): [sections 10](../2021/32-fair-trading-amendment-act-2021.md#LMS297924), [11](../2021/32-fair-trading-amendment-act-2021.md#LMS297925), [13](../2021/32-fair-trading-amendment-act-2021.md#LMS297929), [14](../2021/32-fair-trading-amendment-act-2021.md#LMS297930), [20](../2021/32-fair-trading-amendment-act-2021.md#LMS297937)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
-
-Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Credit Contracts Legislation Amendment Act 2019 (2019 No 81): Part 2 [subpart 1](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184321)
 
@@ -4445,8 +4435,6 @@ Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [sections 7](.
 Search and Surveillance Act 2012 (2012 No 24): [section 316](../2012/24-search-and-surveillance-act-2012.md#DLM2137105)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
 
 [Fair Trading Amendment Act 2008](../2008/52-fair-trading-amendment-act-2008.md#DLM1448000) (2008 No 52)
 
