@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2022-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 5 May 2022
 
 **Assent:** 28 April 1986
 
@@ -63,7 +63,7 @@ The purpose of this Act is to promote competition in markets for the long-term b
 
 - (a) in relation to goods, includes obtain by way of gift, purchase, or exchange; and also includes take on lease, hire, or hire purchase:
 - (b) in relation to services, includes accept:
-- (c) in relation to interests in land, includes obtain by way of gift, purchase, exchange, lease, or licence
+- (c) in relation to goods or services that are interests in land, includes obtain by way of gift, purchase, exchange, lease, or licence
 
 **arrive at**, in relation to an understanding, includes reach, and enter into
 
@@ -78,11 +78,7 @@ The purpose of this Act is to promote competition in markets for the long-term b
 **business** means any undertaking—
 
 - (a) that is carried on for gain or reward; or
-- (b) in the course of which—
-  - (i) goods or services are acquired or supplied; or
-  - (ii) any interest in land is acquired or disposed of—
-
-  otherwise than free of charge
+- (b) in the course of which goods or services are acquired or supplied otherwise than free of charge
 
 **cartel provision** means a provision described in [section 30A(1)](#DLM7416018)
 
@@ -147,17 +143,21 @@ The purpose of this Act is to promote competition in markets for the long-term b
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
+**overseas regulator** means an overseas body that has competition law functions corresponding to those of the Commission under this Act
+
 **person**, includes a local authority, and any association of persons whether incorporated or not
 
 **place** includes any premises, building, aircraft, ship, carriage, vehicle, or receptacle
 
 **prescribed** means prescribed by regulations under this Act or by the Commission
 
-**price**, includes valuable consideration in any form, whether direct or indirect; and includes any consideration that in effect relates to the acquisition or supply of goods or services or the acquisition or disposition of any interest in land, although ostensibly relating to any other matter or thing
+**price**, includes valuable consideration in any form, whether direct or indirect; and includes any consideration that in effect relates to the acquisition or supply of goods or services, although ostensibly relating to any other matter or thing
 
 **price fixing** has the meaning given in [section 30A(2)](#DLM7416018)
 
 **provision**, in relation to an understanding or arrangement, means any matter forming part of or relating to the understanding or arrangement
+
+**public service agency** means any of the agencies listed in [section 10(a)](../2020/40-public-service-act-2020.md#LMS223340) of the Public Service Act 2020
 
 **publicly available**, in relation to making a document or information available, means that—
 
@@ -190,11 +190,10 @@ but does not include rights or benefits in the form of the supply of goods or th
 **supply**,—
 
 - (a) in relation to goods, includes supply (or resupply) by way of gift, sale, exchange, lease, hire, or hire purchase; and
-- (b) in relation to services, includes provide, grant, or confer;—
+- (b) in relation to services, includes provide, grant, or confer; and
+- (c) in relation to goods or services that are interests in land, includes disposition
 
-and **supply** as a noun, **supplied**, and **supplier** have corresponding meanings
-
-**trade** means any trade, business, industry, profession, occupation, activity of commerce, or undertaking relating to the supply or acquisition of goods or services or to the disposition or acquisition of any interest in land
+**trade** means any trade, business, industry, profession, occupation, activity of commerce, or undertaking relating to the supply or acquisition of goods or services
 
 **turnover** means the total gross revenues (exclusive of any tax required to be collected) received or receivable by a body corporate in an accounting period as a result of trading by that body corporate within New Zealand
 
@@ -277,10 +276,12 @@ and **interconnected bodies corporate** has a corresponding meaning.
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **accounting period**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) **acquire** paragraph (c): amended, on 5 May 2022, by [section 4(3)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 2(1) **acquire** paragraph (c): amended, on 15 August 2017, by [section 32(2)(d)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090094) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 2(1) **assets**: inserted, on 1 January 1991, by [section 2(1)](../1990/41-commerce-amendment-act-1990.md#DLM210454) of the Commerce Amendment Act 1990 (1990 No 41).
 - Section 2(1) **associate member**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **Authority**: inserted, on 1 November 2010, by [section 146(1)](../2010/116-electricity-industry-act-2010.md#DLM2634577) of the Electricity Industry Act 2010 (2010 No 116).
+- Section 2(1) **business** paragraph (b): replaced, on 5 May 2022, by [section 4(4)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 2(1) **cartel provision**: inserted, on 15 August 2017, by [section 4](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090016) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 2(1) **chairman**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **chairperson**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -297,14 +298,19 @@ and **interconnected bodies corporate** has a corresponding meaning.
 - Section 2(1) **member of the Commission**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **Minister**: substituted, on 26 May 2001, by [section 5](../2001/32-commerce-amendment-act-2001.md#DLM92225) of the Commerce Amendment Act 2001 (2001 No 32).
 - Section 2(1) **officer of the Commission**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 2(1) **overseas regulator**: inserted, on 5 May 2022, by [section 4(1)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 2(1) **place**: inserted, on 1 July 1990, by [section 2(2)](../1990/41-commerce-amendment-act-1990.md#DLM210454) of the Commerce Amendment Act 1990 (1990 No 41).
+- Section 2(1) **price**: amended, on 5 May 2022, by [section 4(6)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 2(1) **price fixing**: inserted, on 15 August 2017, by [section 4](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090016) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 2(1) **public service agency**: inserted, on 5 May 2022, by [section 4(1)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 2(1) **publicly available**: inserted, on 26 October 2018, by [section 17(2)](../2018/42-commerce-amendment-act-2018.md#LMS25579) of the Commerce Amendment Act 2018 (2018 No 42).
 - Section 2(1) **restricting output**: inserted, on 15 August 2017, by [section 4](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090016)of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 2(1) **services** paragraph (a)(iv): added, on 8 July 2003, by [section 3(2)](../2003/32-commerce-amendment-act-2003.md#DLM198904) of the Commerce Amendment Act 2003 (2003 No 32).
 - Section 2(1) **share**: inserted, on 1 January 1991, by [section 2(3)](../1990/41-commerce-amendment-act-1990.md#DLM210454) of the Commerce Amendment Act 1990 (1990 No 41).
 - Section 2(1) **share** paragraph (b): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2(1) **substantial**: repealed, on 1 January 1991, by [section 2(4)](../1990/41-commerce-amendment-act-1990.md#DLM210454) of the Commerce Amendment Act 1990 (1990 No 41).
+- Section 2(1) **supply**: replaced, on 5 May 2022, by [section 4(8)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 2(1) **trade**: amended, on 5 May 2022, by [section 4(9)](../2022/11-commerce-amendment-act-2022.md#LMS412134) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 2(1) **turnover**: inserted, on 26 May 2001, by [section 5](../2001/32-commerce-amendment-act-2001.md#DLM92225) of the Commerce Amendment Act 2001 (2001 No 32).
 - Section 2(1) **working day** paragraph (a): replaced, on 12 April 2022, by [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
@@ -561,9 +567,9 @@ Trade Practices Act 1974 s 4M (Aust)
 
 #### 9 Membership of Commission
 
-(1) The Commission must have no less than 4, and no more than 6, members appointed in accordance with this section, and may also have associate members appointed under [section 11(1)](#DLM87987).
+(1) The Commission must have no less than 4, and no more than 8, members appointed in accordance with this section, and may also have associate members appointed under [section 11(1)](#DLM87987).
 
-(2) No less than 3, and no more than 5, of the members, of whom at least 1 must be a barrister and solicitor of at least 5 years' standing, must be appointed by the Governor-General in accordance with [section 28(1)(b)](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004.
+(2) No less than 3, and no more than 7, of the members, of whom at least 1 must be a barrister and solicitor of at least 5 years' standing, must be appointed by the Governor-General in accordance with [section 28(1)(b)](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004.
 
 (3) One of the members must be appointed by the Governor-General as Telecommunications Commissioner under [section 9](../2001/103-telecommunications-act-2001.md#DLM125747) of the Telecommunications Act 2001.
 
@@ -577,6 +583,8 @@ Trade Practices Act 1974 s 4M (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 9: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 9(1): amended, on 5 May 2022, by [section 8(1)](../2022/11-commerce-amendment-act-2022.md#LMS412137) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 9(2): amended, on 5 May 2022, by [section 8(2)](../2022/11-commerce-amendment-act-2022.md#LMS412137) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -675,6 +683,8 @@ Trade Practices Act 1974 s 4M (Aust)
 
 (5) Subsection (4) applies despite [sections 32(3)](../2004/115-crown-entities-act-2004.md#DLM329959) and [45](../2004/115-crown-entities-act-2004.md#DLM329972) of the Crown Entities Act 2004.
 
+(6) To avoid doubt, a former member who is deemed to continue as a member under subsection (4) is not a member for the purposes of determining the number of members under [section 9(1) or (2)](#DLM87976).
+
 1975 No 113 s 4(2), (3); 1976 No 67 s 23(3); 1979 No 140 s 6
 
 <details><summary>Amendment history</summary>
@@ -683,6 +693,7 @@ Trade Practices Act 1974 s 4M (Aust)
 - Section 13(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 13(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 13(5): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(6): inserted, on 5 May 2022, by [section 9](../2022/11-commerce-amendment-act-2022.md#LMS412171) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -1787,8 +1798,6 @@ In this Part, unless the context otherwise requires,—
 
 **competition study** means a study of any factors that may affect competition for the supply or acquisition of goods or services
 
-**department** means a department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
-
 **organisation** means any of the following:
 
 - (a) an organisation named in Part 2 of [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204) of the Ombudsmen Act 1975:
@@ -1798,7 +1807,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 48: inserted, on 26 October 2018, by [section 4](../2018/42-commerce-amendment-act-2018.md#LMS25525) of the Commerce Amendment Act 2018 (2018 No 42).
-- Section 48 **department**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 48 **department**: repealed, on 5 May 2022, by [section 22](../2022/11-commerce-amendment-act-2022.md#LMS437222) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -1873,14 +1882,14 @@ The functions of the Commission under this Act include carrying out competition 
 
 (2) If the study is required by the Minister, the terms of reference may require the Commission to consult any of the following as part of the study:
 
-- (a) departments:
+- (a) public service agencies:
 - (b) organisations:
 - (c) persons:
 - (d) classes of persons.
 
 (3) If the Commission is carrying out the study on its own initiative, the terms of reference may name any of the following that it intends to consult as part of the study:
 
-- (a) departments:
+- (a) public service agencies:
 - (b) organisations:
 - (c) persons:
 - (d) classes of persons.
@@ -1893,6 +1902,8 @@ The functions of the Commission under this Act include carrying out competition 
 <details><summary>Amendment history</summary>
 
 - Section 51A: inserted, on 26 October 2018, by [section 4](../2018/42-commerce-amendment-act-2018.md#LMS25525) of the Commerce Amendment Act 2018 (2018 No 42).
+- Section 51A(2)(a): amended, on 5 May 2022, by [section 23](../2022/11-commerce-amendment-act-2022.md#LMS437224) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 51A(3)(a): amended, on 5 May 2022, by [section 23](../2022/11-commerce-amendment-act-2022.md#LMS437224) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -5820,11 +5831,17 @@ shall have effect as if it were also an authorisation in the same terms to every
 - (a) in the case of a contract to which [section 27](#DLM88263) applies, that the contract is subject to a condition that the provision does not come into force unless and until authorisation is granted to give effect to it and that an application must be made for that authorisation within 15 working days after the contract is entered into:
 - (b) in the case of a covenant to which [section 28](#DLM88264) applies, that the covenant is subject to the condition that it does not have effect unless and until authorisation is granted to give effect to it and that application must be made for that authorisation within 15 working days after the covenant is made.
 
+(3) The condition referred to in subsection (2)(a) or (b) may provide for the provision to come into force, or the covenant to have effect, as the case may be, on the basis of an interim authorisation being granted under [section 65AAA](#LMS691459), but only if the condition also provides for the provision or covenant to cease to have effect immediately if—
+
+- (a) the interim authorisation ceases to be in force; and
+- (b) the authorisation under [section 58](#DLM89031) has not been granted.
+
 <details><summary>Amendment history</summary>
 
 - Section 59: substituted, on 26 May 2001, by [section 13](../2001/32-commerce-amendment-act-2001.md#DLM92261) of the Commerce Amendment Act 2001 (2001 No 32).
 - Section 59(1)(a): amended, on 15 August 2017, by [section 32(2)(a)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090094) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 59(2)(a): replaced, on 15 August 2017, by [section 32(2)(a)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090094) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 59(3): inserted, on 5 May 2022, by [section 27(8)](../2022/11-commerce-amendment-act-2022.md#LMS412150) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -6057,6 +6074,30 @@ Trade Practices Act 1974 s 91(4) (Aust)
 
 </details>
 
+<a id="LMS691459"></a>
+
+#### 65AAA Commission may grant interim authorisation
+
+(1) The Commission may make a determination in writing granting an interim authorisation for an application under [section 58](#DLM89031) if the Commission considers it is appropriate to do so.
+
+(2) The Commission is not required to comply with [section 61(5) to (9)](#DLM89045) before granting an interim authorisation.
+
+(3) For the purposes of this section, a reference in any of [sections 58A](#DLM89033), [58B](#DLM89035), [59A](#DLM89040), [59B](#DLM89042), [61(2)](#DLM89045), [65](#DLM89056), [92](#DLM89905), [104](#DLM89955), [105](#DLM89957), and [106(10)](#DLM89961) to an authorisation must be treated as if it were a reference to an interim authorisation.
+
+(4) An interim authorisation remains in force until—
+
+- (a) the applicant withdraws its application for an authorisation; or
+- (b) the Commission revokes the interim authorisation under [section 65](#DLM89056); or
+- (c) the Commission declines or grants the application for an authorisation under [section 58](#DLM89031).
+
+(5) Subsection (4) does not limit the Commission’s ability to grant an interim authorisation for such period as the Commission sees fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 65AAA: inserted, on 5 May 2022, by [section 30](../2022/11-commerce-amendment-act-2022.md#LMS514711) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
+
 <a id="LMS348997"></a>
 
 #### 65AA Applications during epidemic period
@@ -6142,7 +6183,14 @@ as the case may be, to which the application relates, will in all the circumstan
 
 (3) The Commission is not required to comply with [section 61(5) to (6A)](#DLM89045) before granting a provisional authorisation.
 
-(4) For the purposes of this section, a reference in any of [sections 58A](#DLM89033), [58B](#DLM89035), [59(1)(a) and (2)(a)](#DLM89037), [59A](#DLM89040), [59B](#DLM89042), [61(2)](#DLM89045), [65](#DLM89056), [92](#DLM89905), [100](#DLM89944), [104](#DLM89955), [105](#DLM89957), or [106(10)](#DLM89961) to an authorisation must be treated as if it is a reference to a provisional authorisation.
+(4) For the purposes of this section, a reference in any of [sections 58A](#DLM89033), [58B](#DLM89035), [59A](#DLM89040), [59B](#DLM89042), [61(2)](#DLM89045), [65](#DLM89056), [92](#DLM89905), [100](#DLM89944), [104](#DLM89955), [105](#DLM89957), or [106(10)](#DLM89961) to an authorisation must be treated as if it is a reference to a provisional authorisation.
+
+(4A) If [section 32(1)](../2022/11-commerce-amendment-act-2022.md#LMS536649) of the Commerce Amendment Act 2022 amends subsection (4) of this section during the epidemic period,—
+
+- (a) subsection (4), as in force before that amendment was made, continues to apply for the purposes of this section (as if that amendment had not been made) in respect of contracts to which [section 59(1)(a)](#DLM89037) of this Act applies that are entered into before [section 32(1)](../2022/11-commerce-amendment-act-2022.md#LMS536649) of the Commerce Amendment Act 2022 came into force (and, for the purposes of this paragraph, section 59(3) of this Act is disregarded):
+- (b) in respect of contracts to which [section 59(1)(a)](#DLM89037) of this Act applies that are entered into on or after [section 32(1)](../2022/11-commerce-amendment-act-2022.md#LMS536649) of the Commerce Amendment Act 2022 came into force, section 59(3) of this Act applies for the purposes of this section as if the reference to—
+  - (i) an interim authorisation granted under [section 65AAA](#LMS691459) is a reference to a provisional authorisation granted under this section; and
+  - (ii) an authorisation under [section 58](#DLM89031) includes a reference to an authorisation under [section 65AA](#LMS348997).
 
 (5) A provisional authorisation remains in force until—
 
@@ -6155,6 +6203,8 @@ as the case may be, to which the application relates, will in all the circumstan
 <details><summary>Amendment history</summary>
 
 - Section 65AD: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 65AD(4): amended, on 5 May 2022, by [section 32(1)](../2022/11-commerce-amendment-act-2022.md#LMS536649) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 65AD(4A): inserted, on 5 May 2022, by [section 32(2)](../2022/11-commerce-amendment-act-2022.md#LMS536649) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -6164,11 +6214,11 @@ as the case may be, to which the application relates, will in all the circumstan
 
 This section and [sections 65AA to 65AD](#LMS348997) are repealed immediately after the expiry of the 6-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2022-12-17
+2023-03-16
 
 [Commerce Act 1986](#DLM87622)
 
-Sections 65AA to 65AE are repealed six months after the expiry or revocation of the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) (17 June 2022 (renewed by https://gazette.govt.nz/notice/id/2022-sl842)), UNLESS an earlier expiry or revocation date is notified; OR the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006))
+Sections 65AA to 65AE are repealed six months after the expiry or revocation of the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) (16 September 2022 (renewed by https://gazette.govt.nz/notice/id/2022-sl2326)), UNLESS an earlier expiry or revocation date is notified; OR the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006))
 
 <details><summary>Amendment history</summary>
 
@@ -7224,14 +7274,23 @@ Trade Practices Act 1974 s 82 (Aust)
 - (e) has been in any way, directly or indirectly, knowingly concerned in, or party to, the contravention by any other person of either of those sections; or
 - (f) has conspired with any other person to contravene either of those sections.
 
-(1A) The amount of pecuniary penalty must not, in respect of each act or omission, exceed $500,000 in the case of an individual, or $5 million in any other case.
+(1A) *\[Repealed\]*
 
-(2) In determining an appropriate penalty under this section, the court shall have regard to all relevant matters, including—
+(2) In determining an appropriate penalty under this section, the court must have regard to all relevant matters, including—
 
 - (a) the nature and extent of the act or omission:
 - (b) the nature and extent of any loss or damage suffered by any person as a result of the act or omission:
 - (c) the circumstances in which the act or omission took place:
 - (d) whether or not the person has previously been found by the court in proceedings under this Part to have engaged in any similar conduct.
+
+(3) The amount of any pecuniary penalty must not, in respect of each act or omission, exceed,—
+
+- (a) in the case of an individual, $500,000; or
+- (b) in any other case, the greater of the following:
+  - (i) $10 million:
+  - (ii) either,—
+    - (A) if it can be readily ascertained and if the court is satisfied that the contravention occurred in the course of producing a commercial gain, 3 times the value of any commercial gain resulting from the contravention; or
+    - (B) if the commercial gain cannot readily be ascertained, 10% of the turnover of the person and all its interconnected bodies corporate (if any) in each accounting period in which the contravention occurred.
 
 (3) *\[Repealed\]*
 
@@ -7246,7 +7305,9 @@ Trade Practices Act 1974 s 82 (Aust)
 - Section 83: substituted, on 1 January 1991, by [section 29](../1990/41-commerce-amendment-act-1990.md#DLM210483) of the Commerce Amendment Act 1990 (1990 No 41).
 - Section 83 heading: amended, on 15 August 2017, by [section 25(1)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090079) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 83(1): replaced, on 15 August 2017, by [section 25(2)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090079) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
-- Section 83(1A): inserted, on 15 August 2017, by [section 25(2)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090079) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 83(1A): repealed, on 5 May 2022, by [section 38(1)](../2022/11-commerce-amendment-act-2022.md#LMS412154) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 83(2): amended, on 5 May 2022, by [section 38(2)](../2022/11-commerce-amendment-act-2022.md#LMS412154) of the Commerce Amendment Act 2022 (2022 No 11).
+- Section 83(3): inserted, on 5 May 2022, by [section 38(3)](../2022/11-commerce-amendment-act-2022.md#LMS412154) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 83(3): repealed, on 14 October 2008, by [section 12(2)(d)](../2008/70-commerce-amendment-act-2008.md#DLM1432010) of the Commerce Amendment Act 2008 (2008 No 70).
 - Section 83(4): repealed, on 14 October 2008, by [section 12(2)(d)](../2008/70-commerce-amendment-act-2008.md#DLM1432010) of the Commerce Amendment Act 2008 (2008 No 70).
 
@@ -7877,6 +7938,14 @@ In determining an appeal under [section 91(1)](#DLM89498), the court may do any 
 
 ## Part 7 Miscellaneous provisions
 
+### Powers relating to evidence
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 May 2022, by [section 41](../2022/11-commerce-amendment-act-2022.md#LMS447001) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
+
 <a id="DLM89917"></a>
 
 #### 98 Commission may require person to supply information or documents or give evidence
@@ -8047,6 +8116,76 @@ The Commission may exercise any power under [sections 98](#DLM89917) and [98A](#
 
 </details>
 
+### Power to share information and documents with public service agencies, statutory entities, Reserve Bank, and New Zealand Police
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 May 2022, by [section 42](../2022/11-commerce-amendment-act-2022.md#LMS416034) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
+
+<a id="LMS691687"></a>
+
+#### 99AA Sharing of information and documents with public service agencies, statutory entities, Reserve Bank, and New Zealand Police
+
+(1) The Commission may provide to a public service agency, a statutory entity, the Reserve Bank of New Zealand, or the New Zealand Police any information, or a copy of any document, that the Commission—
+
+- (a) holds in relation to the performance or exercise of the Commission’s functions, powers, or duties under this Act or any other legislation; and
+- (b) considers may assist the public service agency, statutory entity, the Reserve Bank, or the New Zealand Police in the performance or exercise of its functions, powers, or duties under this Act or any other legislation.
+
+(2) The Commission may provide information, or a copy of a document, under this section only if the Commission is satisfied that—
+
+- (a) doing so will not substantially affect the performance of its other functions; and
+- (b) appropriate protections are or will be in place for the purpose of maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)).
+
+(3) The Commission may use any information, or a copy of any document, in the Commission’s performance or exercise of its functions, powers, or duties under any legislation if the information or copy is provided to the Commission—
+
+- (a) by a public service agency, a statutory entity, the Reserve Bank, or the New Zealand Police under any legislation; or
+- (b) by an overseas regulator.
+
+(4) In this section and [section 99AB](#LMS691690), **statutory entity** means an entity or office named in [Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113) of the Crown Entities Act 2004.
+
+(5) This section applies despite anything to the contrary in any contract, deed, or document.
+
+(6) Nothing in this section limits the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) or [section 29](../2020/60-fuel-industry-act-2020.md#LMS321713) of the Fuel Industry Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 99AA: inserted, on 5 May 2022, by [section 42](../2022/11-commerce-amendment-act-2022.md#LMS416034) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
+
+<a id="LMS691690"></a>
+
+#### 99AB Commission may impose conditions on provision of information or documents
+
+(1) The Commission may impose any conditions in relation to providing information, or a copy of a document, to a public service agency, a statutory entity, the Reserve Bank of New Zealand, or the New Zealand Police (whether provided in compliance with a request or otherwise).
+
+(2) The Commission must, in considering what conditions to impose, have regard to whether conditions are necessary or desirable in order to protect the privacy of any individual.
+
+(3) The conditions may include, without limitation, conditions relating to—
+
+- (a) maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)):
+- (b) the storing of, the use of, or access to anything provided:
+- (c) the copying, returning, or disposing of copies of documents provided:
+- (d) payment of the costs incurred by the Commission in providing anything or in generally complying with a request.
+
+(4) This section does not limit [section 100](#DLM89944).
+
+<details><summary>Amendment history</summary>
+
+- Section 99AB: inserted, on 5 May 2022, by [section 42](../2022/11-commerce-amendment-act-2022.md#LMS416034) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
+
+### Assistance to overseas regulators
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 May 2022, by [section 42](../2022/11-commerce-amendment-act-2022.md#LMS416034) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
+
 <a id="DLM89941"></a>
 
 #### 99A Commission may receive information and documents on behalf of Australian Competition and Consumer Commission
@@ -8107,13 +8246,12 @@ In [sections 99B to 99P](#DLM4854102), unless the context otherwise requires,—
 
 **investigative assistance** includes providing assistance by way of exercising any power of the Commission under, or in relation to, [section 98](#DLM89917), [98A](#DLM89919), or [98H](#DLM89934), and any powers incidental to those powers
 
-**overseas regulator** means an overseas body that has competition law functions corresponding to those of the Commission under this Act
-
 **recognised overseas regulator** means an overseas regulator that is the subject of a co-operation arrangement.
 
 <details><summary>Amendment history</summary>
 
 - Section 99C: inserted, on 24 October 2012, by [section 5](../2012/84-commerce-international-co-operation-and-fees-amendment-act-2012.md#DLM1576317) of the Commerce (International Co-operation, and Fees) Amendment Act 2012 (2012 No 84).
+- Section 99C **overseas regulator**: repealed, on 5 May 2022, by [section 43](../2022/11-commerce-amendment-act-2022.md#LMS440948) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -8364,6 +8502,14 @@ The Commission must not provide information to an overseas regulator that the Co
 <details><summary>Amendment history</summary>
 
 - Section 99P: inserted, on 24 October 2012, by [section 5](../2012/84-commerce-international-co-operation-and-fees-amendment-act-2012.md#DLM1576317) of the Commerce (International Co-operation, and Fees) Amendment Act 2012 (2012 No 84).
+
+</details>
+
+### Offences, regulations, and administrative provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 May 2022, by [section 44](../2022/11-commerce-amendment-act-2022.md#LMS416048) of the Commerce Amendment Act 2022 (2022 No 11).
 
 </details>
 
@@ -9473,13 +9619,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
-Commerce Amendment Act 2022 (2022 No 11): [section 31](../2022/11-commerce-amendment-act-2022.md#LMS534158)
+[Commerce Amendment Act 2022](../2022/11-commerce-amendment-act-2022.md#LMS412126) (2022 No 11)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulations 42](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS526016), [43](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS526018)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
-
-Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
