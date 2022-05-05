@@ -10,9 +10,9 @@ gazetted: "2013-12-12"
 
 # Fisheries (Amateur Fishing) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2022-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2022-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 March 2022
+**Version as at:** 5 May 2022
 
 Jerry Mateparae, Governor-General
 
@@ -205,6 +205,16 @@ In these regulations, unless the context otherwise requires,—
 
 **albacore** means a fish of the species *Thunnus alalunga*
 
+**baitfish** means a fish of any of the following species:
+
+- (a) *Decapterus koheru* (known as koheru) or *Decapterus muroadsi* (known as scad):
+- (b) *Engraulis australis* (known as kokowhaawhaa/anchovy):
+- (c) garfish (including fish of the species *Euleptorhamphus viridis*):
+- (d) mackerel (other than fish of the species *Scomber australasicus*):
+- (e) pilchard (other than fish of the genus *Sprattus*):
+- (f) *Sprattus antipodum* (known as kupae/slender sprat) or *Sprattus muelleri* (known as stout sprat):
+- (g) yellow-eyed mullet
+
 **barracouta** means a fish of the species *Thyrsites atun*
 
 **billfish** means a fish of any of the following species:
@@ -396,6 +406,8 @@ In these regulations, unless the context otherwise requires,—
 
 **snapper** means a fish of the species *Pagrus auratus*
 
+**southern bluefin tuna** means a fish of the species *Thunnus maccoyii*
+
 **spiny dogfish** means a fish of the species *Squalus acanthias*
 
 **spiny rock lobster** means a crustacean of the species *Jasus edwardsii* (known as red rock lobster)
@@ -440,7 +452,9 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 8 **albacore**: inserted, on 8 August 2014, by [section 29(2)](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252) of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+- Regulation 8 **baitfish**: inserted, on 5 May 2022, by [regulation 4](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666349) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 - Regulation 8 **pilchard** or **sardine**: amended, on 21 February 2014, by [regulation 4(1)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907207) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
+- Regulation 8 **southern bluefin tuna**: inserted, on 5 May 2022, by [regulation 4](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666349) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 - Regulation 8 **trevally**: amended, on 21 February 2014, by [regulation 4(2)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907207) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
 
 </details>
@@ -608,6 +622,48 @@ SR 1986/221 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 1986/221 [r 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
 
+<a id="LMS691342"></a>
+
+#### 11A Daily limit for baitfish
+
+(1) A person must not, on any day, take or possess more than 50 baitfish (the **daily limit for baitfish**).
+
+(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for baitfish, but not more than 3 times that daily limit.
+
+(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for baitfish.
+
+(4) A person who contravenes—
+
+- (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
+- (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11A: inserted, on 5 May 2022, by [regulation 5](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666355) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
+
+<a id="LMS691537"></a>
+
+#### 11B Daily limit for southern bluefin tuna
+
+(1) A person must not, on any day, take or possess more than 1 southern bluefin tuna (the **daily limit for southern bluefin tuna**).
+
+(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for southern bluefin tuna, but not more than 3 times that daily limit.
+
+(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for southern bluefin tuna.
+
+(4) A person who contravenes—
+
+- (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
+- (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11B: inserted, on 5 May 2022, by [regulation 5](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666355) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
+
 <a id="DLM3630142"></a>
 
 #### 12 Daily limits for shellfish
@@ -742,6 +798,18 @@ If there is a conflict between 2 or more provisions in these regulations that se
 <details><summary>Amendment history</summary>
 
 - Regulation 17A: inserted, on 1 July 2020, by [regulation 6](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311484) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
+
+</details>
+
+<a id="LMS691347"></a>
+
+#### 17B Combined daily limits for finfish do not apply to eels or baitfish
+
+The combined daily limits for finfish that are set by these regulations do not apply to eels or baitfish.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17B: inserted, on 5 May 2022, by [regulation 6](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666357) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 
 </details>
 
@@ -1496,128 +1564,109 @@ SR 1986/221 [r 26B](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 ### Subpart 1 Daily limits
 
-<a id="DLM5789967"></a>
+<a id="LMS691352"></a>
 
-#### 55 Combined daily limit for fish (including individual species limits) in Auckland and Kermadec FMA
+#### 55 Daily limits for finfish in Auckland and Kermadec FMA
 
 (1) A person must not, on any day,—
 
-- (a) take more than a total quantity of 20 fish of those species specified in [Schedule 6](#DLM5790142) (the **combined daily limit for fish**) from the Auckland and Kermadec FMA; or
-- (b) possess more than the combined daily limit for fish in the Auckland and Kermadec FMA; or
-- (c) possess more than the combined daily limit for fish taken from within the Auckland and Kermadec FMA.
+- (a) take more than the total quantity of finfish specified in [Part 1](#LMS691557) of Schedule 6 (the **combined daily limit for finfish**) from the Auckland and Kermadec FMA; or
+- (b) possess more than the combined daily limit for finfish in the Auckland and Kermadec FMA; or
+- (c) possess more than the combined daily limit for finfish taken from within the Auckland and Kermadec FMA.
 
 (2) A person must not, on any day,—
 
-- (a) take more than 5 bluenose (the **daily limit for bluenose**) from the Auckland FMA; or
-- (b) possess more than the daily limit for bluenose in the Auckland FMA; or
-- (c) possess more than the daily limit for bluenose taken from within the Auckland FMA.
+- (a) take more than the total quantity of hapuku/bass and kingfish specified in [Part 2](#LMS691559) of Schedule 6 (the **combined daily limit for hapuku/bass and kingfish**) from the Auckland and Kermadec FMA; or
+- (b) possess more than the combined daily limit for hapuku/bass and kingfish in the Auckland and Kermadec FMA; or
+- (c) possess more than the combined daily limit for hapuku/bass and kingfish taken from within the Auckland and Kermadec FMA.
 
-(3) A person contravenes this subclause if the person, on any day, takes or possesses more than the combined daily limit for fish or the daily limit for bluenose, but not more than 3 times that daily limit.
+(3) A person must not, on any day,—
 
-(4) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times—
+- (a) take more than the individual limit for a species of finfish specified in [Part 3](#LMS691561) of Schedule 6 (the **daily limit for a species of finfish**) from the Auckland and Kermadec FMA; or
+- (b) possess more than the daily limit for a species of finfish in the Auckland and Kermadec FMA; or
+- (c) possess more than the daily limit for a species of finfish taken from within the Auckland and Kermadec FMA.
 
-- (a) the combined daily limit for fish; or
-- (b) the daily limit for bluenose.
+(4) A person contravenes this subclause if the person, on any day, takes or possesses more than the combined daily limit for finfish, the combined daily limit for hapuku/bass and kingfish, or the daily limit for a species of finfish, but not more than 3 times that daily limit.
 
-(5) A person who contravenes—
+(5) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times—
 
-- (a) subclause (3) commits an offence and is liable on conviction to a fine not exceeding $10,000:
-- (b) subclause (4) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+- (a) the combined daily limit for finfish; or
+- (b) the combined daily limit for hapuku/bass and kingfish; or
+- (c) the daily limit for a species of finfish.
 
-SR 1986/222 [r 3A(1), (2), (2A), (8), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md)
+(6) A person who contravenes—
+
+- (a) subclause (4) commits an offence and is liable on conviction to a fine not exceeding $10,000:
+- (b) subclause (5) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+
+SR 1986/222 [r 3A(1), (2), (2A), (3)–(6), (8), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55: replaced, on 5 May 2022, by [regulation 7](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666363) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
 
 <a id="DLM5789970"></a>
 
 #### 56 Combined daily limit for hapuku/bass and kingfish
 
-(1) A person must not, on any day,—
+<details><summary>Amendment history</summary>
 
-- (a) take more than a total quantity of 5 hapuku/bass and kingfish from the Auckland and Kermadec FMA (the **combined daily limit for hapuku/bass and kingfish**); or
-- (b) possess more than the combined daily limit for hapuku/bass and kingfish in the Auckland and Kermadec FMA; or
-- (c) possess more than the combined daily limit for hapuku/bass and kingfish taken from within the Auckland and Kermadec FMA.
+- Regulation 56: revoked, on 5 May 2022, by [regulation 8](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666364) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 
-(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the combined daily limit for hapuku/bass and kingfish, but not more than 3 times that daily limit.
+</details>
 
-(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the combined daily limit for hapuku/bass and kingfish.
-
-(4) A person who contravenes—
-
-- (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
-- (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
-
-SR 1986/222 [r 3A(4), (8), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md)
+*\[Revoked\]*
 
 <a id="DLM5789972"></a>
 
 #### 57 Daily limit for kingfish
 
-(1) A person must not, on any day,—
+<details><summary>Amendment history</summary>
 
-- (a) take more than 3 kingfish (the **daily limit for kingfish**) from the Auckland and Kermadec FMA; or
-- (b) possess more than the daily limit for kingfish in the Auckland and Kermadec FMA; or
-- (c) possess more than the daily limit for kingfish taken from within the Auckland and Kermadec FMA.
+- Regulation 57: revoked, on 5 May 2022, by [regulation 8](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666364) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 
-(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for kingfish, but not more than 3 times that daily limit.
+</details>
 
-(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for kingfish.
-
-(4) A person who contravenes—
-
-- (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
-- (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
-
-SR 1986/222 [r 3A(5), (8), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md)
+*\[Revoked\]*
 
 <a id="DLM5789974"></a>
 
 #### 58 Daily limit for grey mullet
 
-(1) A person must not, on any day,—
+<details><summary>Amendment history</summary>
 
-- (a) take more than 30 grey mullet (the **daily limit for grey mullet**) from the Auckland and Kermadec FMA; or
-- (b) possess more than the daily limit for grey mullet in the Auckland and Kermadec FMA; or
-- (c) possess more than the daily limit for grey mullet taken from within the Auckland and Kermadec FMA.
+- Regulation 58: revoked, on 5 May 2022, by [regulation 8](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666364) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 
-(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for grey mullet, but not more than 3 times that daily limit.
+</details>
 
-(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for grey mullet.
-
-(4) A person who contravenes—
-
-- (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
-- (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
-
-SR 1986/222 [r 3A(3), (8), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md)
+*\[Revoked\]*
 
 <a id="DLM5789976"></a>
 
-#### 59 Daily limit for snapper
+#### 59 Daily limit for snapper in Auckland (East) FMA and Auckland (West) FMA
 
-(1) A person must not, on any day,—
+(1) The daily limits for snapper that are set by this regulation apply in the Auckland (East) FMA and the Auckland (West) FMA instead of the daily limit for snapper that is set by [regulation 55](#LMS691352).
 
-- (a) take more than 15 snapper (the **daily limit for snapper**) from the Auckland and Kermadec FMA; or
-- (b) possess more than the daily limit for snapper in the Auckland and Kermadec FMA; or
-- (c) possess more than the daily limit for snapper taken from within the Auckland and Kermadec FMA.
-
-(2) Despite subclause (1), a person must not, on any day,—
+(2) A person must not, on any day,—
 
 - (a) take more than 10 snapper (the **daily limit for snapper for the Auckland (West) FMA**) from the Auckland (West) FMA; or
 - (b) possess more than the daily limit for snapper for the Auckland (West) FMA in that area; or
 - (c) possess more than the daily limit for snapper for the Auckland (West) FMA taken from within that area.
 
-(3) Despite subclause (1), a person must not, on any day,—
+(3) A person must not, on any day,—
 
 - (a) take more than 7 snapper (the **daily limit for snapper for the Auckland (East) FMA**) from the Auckland (East) FMA; or
 - (b) possess more than the daily limit for snapper for the Auckland (East) FMA in that area; or
 - (c) possess more than the daily limit for snapper for the Auckland (East) FMA taken from within that area.
 
-(4) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for snapper, the daily limit for snapper for the Auckland (West) FMA, or the daily limit for snapper for the Auckland (East) FMA, but not more than 3 times that daily limit.
+(4) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for snapper for the Auckland (West) FMA or the daily limit for snapper for the Auckland (East) FMA, but not more than 3 times that daily limit.
 
 (5) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times—
 
-- (a) the daily limit for snapper; or
-- (b) the daily limit for snapper for the Auckland (West) FMA; or
-- (c) the daily limit for snapper for the Auckland (East) FMA.
+- (a) the daily limit for snapper for the Auckland (West) FMA; or
+- (b) the daily limit for snapper for the Auckland (East) FMA.
 
 (6) A person who contravenes—
 
@@ -1628,7 +1677,7 @@ SR 1986/222 [r 3A(6A)–(9)](https://github.com/joshmcarthur/nz-legislation/blob
 
 <details><summary>Amendment history</summary>
 
-- Regulation 59(3)(a): amended, on 1 April 2014, by [regulation 5](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907211) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
+- Regulation 59: replaced, on 5 May 2022, by [regulation 9](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666368) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 
 </details>
 
@@ -1985,103 +2034,109 @@ SR 1986/222 [r 6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM5789997"></a>
 
-#### 78 Combined daily limit for fish (including individual species limits) in Central FMA
+#### 78 Daily limits for finfish in Central FMA
 
 (1) A person must not, on any day,—
 
-- (a) take more than a total quantity of 20 fish of those species specified in [Schedule 7](#DLM5790144) (the **combined daily limit for fish**) from the Central FMA; or
-- (b) possess more than the combined daily limit for fish in the Central FMA; or
-- (c) possess more than the combined daily limit for fish taken from within the Central FMA.
+- (a) take more than the total quantity of finfish specified in [Part 1](#LMS691722) of Schedule 7 (the **combined daily limit for finfish**) from the Central FMA; or
+- (b) possess more than the combined daily limit for finfish in the Central FMA; or
+- (c) possess more than the combined daily limit for finfish taken from within the Central FMA.
 
 (2) A person must not, on any day,—
 
-- (a) take more than 5 bluenose (the **daily limit for bluenose**) from the Central FMA; or
-- (b) possess more than the daily limit for bluenose in the Central FMA; or
-- (c) possess more than the daily limit for bluenose taken from within the Central FMA.
+- (a) take more than the total quantity of hapuku/bass and kingfish specified in [Part 2](#LMS691724) of Schedule 7 (the **combined daily limit for hapuku/bass and kingfish**) from the Central FMA; or
+- (b) possess more than the combined daily limit for hapuku/bass and kingfish in the Central FMA; or
+- (c) possess more than the combined daily limit for hapuku/bass and kingfish taken from within the Central FMA.
 
 (3) A person must not, on any day,—
 
-- (a) take more than 10 blue cod (the **daily limit for blue cod**) from fishery management area 8–Central (Egmont); or
-- (b) possess more than the daily limit for blue cod in that area; or
-- (c) possess more than the daily limit for blue cod taken from within that area.
+- (a) take more than the individual limit for a species of finfish specified in [Part 3](#LMS691726) of Schedule 7 (the **daily limit for a species of finfish**) from the Central FMA; or
+- (b) possess more than the daily limit for a species of finfish in the Central FMA; or
+- (c) possess more than the daily limit for a species of finfish taken from within the Central FMA.
 
-(4) A person contravenes this subclause if the person, on any day, takes or possesses more than the combined daily limit for fish, the daily limit for bluenose, or the daily limit for blue cod, but not more than 3 times that daily limit.
+(4) A person contravenes this subclause if the person, on any day, takes or possesses more than the combined daily limit for finfish, the combined daily limit for hapuku/bass and kingfish, or the daily limit for a species of finfish, but not more than 3 times that daily limit.
 
 (5) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times—
 
-- (a) the combined daily limit for fish; or
-- (b) the daily limit for bluenose; or
-- (c) the daily limit for blue cod.
+- (a) the combined daily limit for finfish; or
+- (b) the combined daily limit for hapuku/bass and kingfish; or
+- (c) the daily limit for a species of finfish.
 
 (6) A person who contravenes—
 
 - (a) subclause (4) commits an offence and is liable on conviction to a fine not exceeding $10,000:
 - (b) subclause (5) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
 
-SR 1986/223 [r 3A(1), (2)-(2B), (6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md)
+SR 1986/223 [r 3A(1), (2), (2B)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 78: replaced, on 5 May 2022, by [regulation 10](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666374) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
 
 <a id="DLM5790001"></a>
 
 #### 79 Combined daily limit for hapuku/bass and kingfish
 
-(1) A person must not, on any day,—
+<details><summary>Amendment history</summary>
 
-- (a) take more than a total quantity of 5 hapuku/bass and kingfish (the **combined daily limit for hapuku/bass and kingfish**) from the Central FMA; or
-- (b) possess more than the combined daily limit for hapuku/bass and kingfish in the Central FMA; or
-- (c) possess more than the combined daily limit for hapuku/bass and kingfish taken from within the Central FMA.
+- Regulation 79: revoked, on 5 May 2022, by [regulation 11](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666375) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 
-(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the combined daily limit for hapuku/bass and kingfish, but not more than 3 times that daily limit.
+</details>
 
-(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the combined daily limit for hapuku/bass and kingfish.
-
-(4) A person who contravenes—
-
-- (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
-- (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
-
-SR 1986/223 [r 3A(4), (6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md)
+*\[Revoked\]*
 
 <a id="DLM5790003"></a>
 
 #### 80 Daily limit for kingfish
 
-(1) A person must not, on any day,—
+<details><summary>Amendment history</summary>
 
-- (a) take more than 3 kingfish (the **daily limit for kingfish**) from the Central FMA; or
-- (b) possess more than the daily limit for kingfish in the Central FMA; or
-- (c) possess more than the daily limit for kingfish taken from within the Central FMA.
+- Regulation 80: revoked, on 5 May 2022, by [regulation 11](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666375) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 
-(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for kingfish, but not more than 3 times that daily limit.
+</details>
 
-(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for kingfish.
-
-(4) A person who contravenes—
-
-- (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
-- (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
-
-SR 1986/223 [r 3A(5)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md)
+*\[Revoked\]*
 
 <a id="DLM5790005"></a>
 
 #### 81 Daily limit for snapper
 
+<details><summary>Amendment history</summary>
+
+- Regulation 81: revoked, on 5 May 2022, by [regulation 11](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666375) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="LMS691402"></a>
+
+#### 81A Daily limit for blue cod in fishery management area 8—Central (Egmont)
+
 (1) A person must not, on any day,—
 
-- (a) take more than 10 snapper (the **daily limit for snapper**) from the Central FMA; or
-- (b) possess more than the daily limit for snapper in the Central FMA; or
-- (c) possess more than the daily limit for snapper taken from within the Central FMA.
+- (a) take more than 10 blue cod (the **daily limit for blue cod**) from fishery management area 8—Central (Egmont); or
+- (b) possess more than the daily limit for blue cod in that area; or
+- (c) possess more than the daily limit for blue cod taken from within that area.
 
-(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for snapper, but not more than 3 times that daily limit.
+(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for blue cod, but not more than 3 times that daily limit.
 
-(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for snapper.
+(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for blue cod.
 
 (4) A person who contravenes—
 
 - (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
 - (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
 
-SR 1986/223 [r 3A(3), (6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md)
+SR 1986/223 [r 3A(2A), (6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 81A: inserted, on 5 May 2022, by [regulation 12](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666378) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
 
 <a id="DLM5790007"></a>
 
@@ -2235,54 +2290,44 @@ SR 1986/223 [r 5D](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM5790017"></a>
 
-#### 92 Combined daily limit for fish (including individual species limits) in Challenger FMA
+#### 92 Daily limits for finfish in Challenger FMA
 
 (1) A person must not, on any day,—
 
-- (a) take more than a total quantity of 20 fish of those species specified in the table in Schedule 8 (the **combined daily limit for fish**) from the Challenger FMA; or
-- (b) possess more than the combined daily limit for fish in the Challenger FMA; or
-- (c) possess more than the combined daily limit for fish taken from within the Challenger FMA.
+- (a) take more than the total quantity of finfish specified in [Part 1](#LMS691728) of Schedule 8 (the **combined daily limit for finfish**) from the Challenger FMA; or
+- (b) possess more than the combined daily limit for finfish in the Challenger FMA; or
+- (c) possess more than the combined daily limit for finfish taken from within the Challenger FMA.
 
 (2) A person must not, on any day,—
 
-- (a) take more than 5 bluenose (the **daily limit for bluenose**) from the Challenger FMA; or
-- (b) possess more than the daily limit for bluenose in the Challenger FMA; or
-- (c) possess more than the daily limit for bluenose taken from within the Challenger FMA.
+- (a) take more than the total quantity of hapuku/bass and kingfish specified in [Part 2](#LMS691730) of Schedule 8 (the **combined daily limit for hapuku/bass and kingfish**) from the Challenger FMA; or
+- (b) possess more than the combined daily limit for hapuku/bass and kingfish in the Challenger FMA; or
+- (c) possess more than the combined daily limit for hapuku/bass and kingfish taken from within the Challenger FMA.
 
 (3) A person must not, on any day,—
 
-- (a) take more than 2 blue cod (the **daily limit for blue cod for the Challenger (East) area**) from the Challenger (East) area; or
-- (b) possess more than the daily limit for blue cod for the Challenger (East) area in that area; or
-- (c) possess more than the daily limit for blue cod for the Challenger (East) area taken from within that area.
+- (a) take more than the individual limit for a species of finfish specified in [Part 3](#LMS691732) of Schedule 8 (the **daily limit for a species of finfish**) from the Challenger FMA; or
+- (b) possess more than the daily limit for a species of finfish in the Challenger FMA; or
+- (c) possess more than the daily limit for a species of finfish taken from within the Challenger FMA.
 
-(4) *\[Revoked\]*
+(4) A person contravenes this subclause if the person, on any day, takes or possesses more than the combined daily limit for finfish, the combined daily limit for hapuku/bass and kingfish, or the daily limit for a species of finfish, but not more than 3 times that daily limit.
 
-(5) A person contravenes this subclause if the person, on any day, takes or possesses more than the combined daily limit for fish, the daily limit for bluenose, or the daily limit for blue cod for the Challenger (East) area, but not more than 3 times that daily limit.
+(5) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times—
 
-(6) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times—
+- (a) the combined daily limit for finfish; or
+- (b) the combined daily limit for hapuku/bass and kingfish; or
+- (c) the daily limit for a species of finfish.
 
-- (a) the combined daily limit for fish; or
-- (b) the daily limit for bluenose; or
-- (c) the daily limit for blue cod for the Challenger (East) area.
+(6) A person who contravenes—
 
-(7) A person who contravenes—
+- (a) subclause (4) commits an offence and is liable on conviction to a fine not exceeding $10,000:
+- (b) subclause (5) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
 
-- (a) subclause (5) commits an offence and is liable on conviction to a fine not exceeding $10,000:
-- (b) subclause (6) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
-
-(8) It is a defence to a charge of contravening subclause (3)(b) or (c) if the defendant satisfies the court that—
-
-- (a) the defendant possessed no more than 4 blue cod; and
-- (b) the blue cod were not taken in breach of the regulations.
-
-SR 1986/224 [r 2B(1)–(3B), (8), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
+SR 1986/224[r 2B(1), (2), (3B), (4), (6)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 92(3)(a): amended, on 20 December 2015, by [regulation 4(1)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645848) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
-- Regulation 92(4): revoked, on 20 December 2015, by [regulation 4(2)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645848) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
-- Regulation 92(7)(b): amended, on 20 December 2015, by [regulation 4(3)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645848) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
-- Regulation 92(8)(a): amended, on 20 December 2015, by [regulation 4(4)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645848) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Regulation 92: replaced, on 5 May 2022, by [regulation 13](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666384) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 
 </details>
 
@@ -2290,64 +2335,69 @@ SR 1986/224 [r 2B(1)–(3B), (8), (9)](https://github.com/joshmcarthur/nz-legisl
 
 #### 93 Combined daily limit for hapuku/bass and kingfish
 
-(1) A person must not, on any day,—
+<details><summary>Amendment history</summary>
 
-- (a) take more than a total quantity of 5 hapuku/bass and kingfish (the **combined daily limit for hapuku/bass and kingfish**) from the Challenger FMA; or
-- (b) possess more than the combined daily limit for hapuku/bass and kingfish in the Challenger FMA; or
-- (c) possess more than the combined daily limit for hapuku/bass and kingfish taken from within the Challenger FMA.
+- Regulation 93: revoked, on 5 May 2022, by [regulation 14](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666385) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 
-(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the combined daily limit for hapuku/bass and kingfish, but not more than 3 times that daily limit.
+</details>
 
-(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the combined daily limit for hapuku/bass and kingfish.
-
-(4) A person who contravenes—
-
-- (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
-- (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
-
-SR 1986/224 [r 2B(6), (8), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
+*\[Revoked\]*
 
 <a id="DLM5790024"></a>
 
 #### 94 Daily limit for kingfish
 
-(1) A person must not, on any day,—
+<details><summary>Amendment history</summary>
 
-- (a) take more than 3 kingfish (the **daily limit for kingfish**) from the Challenger FMA; or
-- (b) possess more than the daily limit for kingfish in the Challenger FMA; or
-- (c) possess more than the daily limit for kingfish taken from within the Challenger FMA.
+- Regulation 94: revoked, on 5 May 2022, by [regulation 14](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666385) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 
-(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for kingfish, but not more than 3 times that daily limit.
+</details>
 
-(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for kingfish.
-
-(4) A person who contravenes—
-
-- (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
-- (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
-
-SR 1986/224 [r 2B(7)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
+*\[Revoked\]*
 
 <a id="DLM5790026"></a>
 
 #### 95 Daily limit for snapper
 
+<details><summary>Amendment history</summary>
+
+- Regulation 95: revoked, on 5 May 2022, by [regulation 14](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666385) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="LMS691417"></a>
+
+#### 95A Daily limit for blue cod in Challenger (East) area
+
 (1) A person must not, on any day,—
 
-- (a) take more than 10 snapper (the **daily limit for snapper**) from the Challenger FMA; or
-- (b) possess more than the daily limit for snapper in the Challenger FMA; or
-- (c) possess more than the daily limit for snapper taken from within the Challenger FMA.
+- (a) take more than 2 blue cod (the **daily limit for blue cod**) from the Challenger (East) area; or
+- (b) possess more than the daily limit for blue cod in that area; or
+- (c) possess more than the daily limit for blue cod taken from within that area.
 
-(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for snapper, but not more than 3 times that daily limit.
+(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for blue cod, but not more than 3 times that daily limit.
 
-(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for snapper.
+(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for blue cod.
 
 (4) A person who contravenes—
 
 - (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
 - (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
 
-SR 1986/224 [r 2B(4), (8), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
+(5) It is a defence to a charge of contravening subclause (2) or (3) by doing anything described in subclause (1)(b) or (c) if the defendant satisfies the court that—
+
+- (a) the defendant possessed no more than 4 blue cod; and
+- (b) the blue cod were not taken in breach of the regulations.
+
+SR 1986/224 [r 2B(3A), (8), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 95A: inserted, on 5 May 2022, by [regulation 15](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666388) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
 
 <a id="DLM5790028"></a>
 
@@ -2677,82 +2727,105 @@ SR 1986/224 [r 4AAC](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 <a id="DLM5790052"></a>
 
-#### 117 Combined daily limit for fish (including individual species limits) in South-East FMA
+#### 117 Daily limits for finfish in South-East FMA
 
 (1) A person must not, on any day,—
 
-- (a) take more than a total quantity of 30 fish of those species specified in the table in Schedule 9 (the **combined daily limit for fish**) from the South-East FMA; or
-- (b) possess more than the combined daily limit for fish in the South-East FMA; or
-- (c) possess more than the combined daily limit for fish taken from within the South-East FMA.
+- (a) take more than the total quantity of finfish specified in [Part 1](#LMS691734) of Schedule 9 (the **combined daily limit for finfish**) from the South-East FMA; or
+- (b) possess more than the combined daily limit for finfish in the South-East FMA; or
+- (c) possess more than the combined daily limit for finfish taken from within the South-East FMA.
 
 (2) A person must not, on any day,—
 
-- (a) take more than the individual limit for a species of fish specified in the table in Schedule 9 (the **daily limit for a species of fish**) from the South-East FMA; or
-- (b) possess more than the daily limit for a species of fish in the South-East FMA; or
-- (c) possess more than the daily limit for a species of fish taken from within the South-East FMA.
+- (a) take more than the total quantity of hapuku/bass and kingfish specified in [Part 2](#LMS691736) of Schedule 9 (the **combined daily limit for hapuku/bass and kingfish**) from the South-East FMA; or
+- (b) possess more than the combined daily limit for hapuku/bass and kingfish in the South-East FMA; or
+- (c) possess more than the combined daily limit for hapuku/bass and kingfish taken from within the South-East FMA.
 
 (3) A person must not, on any day,—
 
-- (a) take more than 10 blue cod (the **daily limit for blue cod for the Kaikoura–North Canterbury area**) from the Kaikoura–North Canterbury area; or
-- (b) possess more than the daily limit for blue cod for the Kaikoura–North Canterbury area in that area; or
-- (c) possess more than the daily limit for blue cod for the Kaikoura–North Canterbury area taken from within that area.
+- (a) take more than the individual limit for a species of finfish specified in [Part 3](#LMS691738) of Schedule 9 (the **daily limit for a species of finfish**) from the South-East FMA; or
+- (b) possess more than the daily limit for a species of finfish in the South-East FMA; or
+- (c) possess more than the daily limit for a species of finfish taken from within the South-East FMA.
 
-(4) A person contravenes this subclause if the person, on any day, takes or possesses more than the combined daily limit for fish, the daily limit for a species of fish, or the daily limit for blue cod for the Kaikoura–North Canterbury area, but not more than 3 times that daily limit.
+(4) A person contravenes this subclause if the person, on any day, takes or possesses more than the combined daily limit for finfish, the combined daily limit for hapuku/bass and kingfish, or the daily limit for a species of finfish, but not more than 3 times that daily limit.
 
 (5) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times—
 
-- (a) the combined daily limit for fish; or
-- (b) the daily limit for a species of fish; or
-- (c) the daily limit for blue cod for the Kaikoura–North Canterbury area.
+- (a) the combined daily limit for finfish; or
+- (b) the combined daily limit for hapuku/bass and kingfish; or
+- (c) the daily limit for a species of finfish.
 
 (6) A person who contravenes—
 
 - (a) subclause (4) commits an offence and is liable on conviction to a fine not exceeding $10,000:
 - (b) subclause (5) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
 
-SR 1986/225 [r 3A(1)–(3A), (6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
+SR 1986/225 [r 3A(1)–(3), (4)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 117: replaced, on 5 May 2022, by [regulation 16](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666394) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
 
 <a id="DLM5790055"></a>
 
 #### 118 Combined daily limit for hapuku/bass and kingfish
 
-(1) A person must not, on any day,—
+<details><summary>Amendment history</summary>
 
-- (a) take more than a total quantity of 5 hapuku/bass and kingfish (the **combined daily limit for hapku/bass and kingfish**) from the South-East FMA; or
-- (b) possess more than the combined daily limit for hapuku/bass and kingfish in the South-East FMA; or
-- (c) possess more than the combined daily limit for hapuku/bass and kingfish taken from within the South-East FMA.
+- Regulation 118: revoked, on 5 May 2022, by [regulation 17](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666395) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 
-(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the combined daily limit for hapuku/bass and kingfish, but not more than 3 times that daily limit.
+</details>
 
-(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the combined daily limit for hapuku/bass and kingfish.
-
-(4) A person who contravenes—
-
-- (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
-- (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
-
-SR 1986/225 [r 3A(4), (6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
+*\[Revoked\]*
 
 <a id="DLM5790057"></a>
 
 #### 119 Daily limit for kingfish
 
+<details><summary>Amendment history</summary>
+
+- Regulation 119: revoked, on 5 May 2022, by [regulation 17](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666395) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
+
+*\[Revoked\]*
+
+### Kaikoura–North Canterbury area
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 May 2022, by [regulation 18](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666399) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
+
+<a id="LMS691550"></a>
+
+#### 119A Daily limit for blue cod in Kaikoura–North Canterbury area
+
 (1) A person must not, on any day,—
 
-- (a) take more than 3 kingfish (the **daily limit for kingfish**) from the South-East FMA; or
-- (b) possess more than the daily limit for kingfish in the South-East FMA; or
-- (c) possess more than the daily limit for kingfish taken from within the South-East FMA.
+- (a) take more than 10 blue cod (the **daily limit for blue cod**) from the Kaikoura–North Canterbury area; or
+- (b) possess more than the daily limit for blue cod in that area; or
+- (c) possess more than the daily limit for blue cod taken from within that area.
 
-(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for kingfish, but not more than 3 times that daily limit.
+(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for blue cod, but not more than 3 times that daily limit.
 
-(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for kingfish.
+(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for blue cod.
 
 (4) A person who contravenes—
 
 - (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
 - (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
 
-SR 1986/225 [r 3A(5)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
+SR 1986/225 [r 3A(3A), (6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 119A: inserted, on 5 May 2022, by [regulation 18](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666399) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
 
 ### East Otago taiapure
 
@@ -3058,7 +3131,7 @@ SR 1986/225 [r 3B](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 127 Hand-gathering of dredge oyster
 
-Despite regulations 19 and 27, a person may, at any time,—
+Despite [regulations 19](#DLM3630131) and [27](#DLM3630182), a person may, at any time,—
 
 - (a) take dredge oysters from the South-East FMA (except the waters surrounding the Chatham Islands) by the method of hand-gathering regardless of the size of the dredge oysters; and
 - (b) possess dredge oysters taken from within that area by that method.
@@ -3372,87 +3445,70 @@ SR 1986/225 [r 6G](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM5790084"></a>
 
-#### 141 Combined daily limit for fish (including individual species limits) in Southland and Sub-Antarctic FMA
+#### 141 Daily limits for finfish in Southland and Sub-Antarctic FMA
 
-(1) Subject to subclause (2), a person must not, on any day,—
+(1) A person must not, on any day,—
 
-- (a) take more than a total quantity of 30 fish of those species specified in the table in [Schedule 11](#DLM5790149) (the **combined daily limit for fish**) from the Southland and Sub-Antarctic FMA; or
-- (b) possess more than the combined daily limit for fish in the Southland and Sub-Antarctic FMA; or
-- (c) possess more than the combined daily limit for fish taken from within the Southland and Sub-Antarctic FMA.
+- (a) take more than the total quantity of finfish specified in [Part 1](#LMS691740) of Schedule 11 (the **combined daily limit for finfish**) from the Southland and Sub-Antarctic FMA; or
+- (b) possess more than the combined daily limit for finfish in the Southland and Sub-Antarctic FMA; or
+- (c) possess more than the combined daily limit for finfish taken from within the Southland and Sub-Antarctic FMA.
 
-(2) The total quantity specified in subclause (1) includes any hapuku/bass or any sea perch taken or possessed in accordance with—
+(2) A person must not, on any day,—
 
-- (a) [regulation 146](#DLM3630410) (which specifies daily limits for the Fiordland (Te Moana o Atawhenua) marine area:
-- (b) [regulation 147](#DLM5790096) (which specifies daily limits for the internal waters of Fiordland).
+- (a) take more than the total quantity of hapuku/bass and kingfish specified in [Part 2](#LMS691742) of Schedule 11 (the **combined daily limit for hapuku/bass and kingfish**) from the Southland and Sub-Antarctic FMA; or
+- (b) possess more than the combined daily limit for hapuku/bass and kingfish in the Southland and Sub-Antarctic FMA; or
+- (c) possess more than the combined daily limit for hapuku/bass and kingfish taken from within the Southland and Sub-Antarctic FMA.
 
 (3) A person must not, on any day,—
 
-- (a) take more than the individual limit for a species of fish specified in the table in [Schedule 11](#DLM5790149) (the **daily limit for a species of fish**) from the Southland and Sub-Antarctic FMA; or
-- (b) possess more than the daily limit for a species of fish in the Southland and Sub-Antarctic FMA; or
-- (c) possess more than the daily limit for a species of fish taken from within the Southland and Sub-Antarctic FMA.
+- (a) take more than the individual limit for a species of finfish specified in [Part 3](#LMS691744) of Schedule 11 (the **daily limit for a species of finfish**) from the Southland and Sub-Antarctic FMA; or
+- (b) possess more than the daily limit for a species of finfish in the Southland and Sub-Antarctic FMA; or
+- (c) possess more than the daily limit for a species of finfish taken from within the Southland and Sub-Antarctic FMA.
 
-(4) A person must not, on any day,—
+(4) A person contravenes this subclause if the person, on any day, takes or possesses more than the combined daily limit for finfish, the combined daily limit for hapuku/bass and kingfish, or the daily limit for a species of finfish, but not more than 3 times that daily limit.
 
-- (a) take more than 15 blue cod from Paterson Inlet (Whaka a Te Wera) (the **daily limit for blue cod for Paterson Inlet (Whaka a Te Wera)**); or
-- (b) possess more than the daily limit for blue cod for Paterson Inlet (Whaka a Te Wera) in that area; or
-- (c) possess more than the daily limit for blue cod for Paterson Inlet (Whaka a Te Wera) taken from that area.
+(5) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times—
 
-(5) A person contravenes this subclause if the person, on any day, takes or possesses more than the combined daily limit for fish, the daily limit for a species of fish, or the daily limit for blue cod for Paterson Inlet (Whaka a Te Wera), but not more than 3 times that daily limit.
+- (a) the combined daily limit for finfish; or
+- (b) the combined daily limit for hapuku/bass and kingfish; or
+- (c) the daily limit for a species of finfish.
 
-(6) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times—
+(6) A person who contravenes—
 
-- (a) the combined daily limit for fish; or
-- (b) the daily limit for a species of fish; or
-- (c) the daily limit for blue cod for Paterson Inlet (Whaka a Te Wera).
+- (a) subclause (4) commits an offence and is liable on conviction to a fine not exceeding $10,000:
+- (b) subclause (5) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
 
-(7) A person who contravenes—
+SR 1991/57 [r 4(1)–(5), (7), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md)
 
-- (a) subclause (5) commits an offence and is liable on conviction to a fine not exceeding $10,000:
-- (b) subclause (6) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+<details><summary>Amendment history</summary>
 
-SR 1991/57 [r 4(1)–(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md)
+- Regulation 141: replaced, on 5 May 2022, by [regulation 19](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666405) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
 
 <a id="DLM5790088"></a>
 
 #### 142 Combined daily limit for hapuku/bass and kingfish
 
-(1) A person must not, on any day,—
+<details><summary>Amendment history</summary>
 
-- (a) take more than a total quantity of 5 hapuku/bass and kingfish (the **combined daily limit for hapuku/bass and kingfish**) from the Southland and Sub-Antarctic FMA; or
-- (b) possess more than the combined daily limit for hapuku/bass and kingfish in the Southland and Sub-Antarctic FMA; or
-- (c) possess more than the combined daily limit for hapuku/bass and kingfish taken from within the Southland and Sub-Antarctic FMA.
+- Regulation 142: revoked, on 5 May 2022, by [regulation 20](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666406) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 
-(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the combined daily limit for hapuku/bass and kingfish, but not more than 3 times that daily limit.
+</details>
 
-(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the combined daily limit for hapuku/bass and kingfish.
-
-(4) A person who contravenes—
-
-- (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
-- (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
-
-SR 1991/57 [r 4(4), (7), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md)
+*\[Revoked\]*
 
 <a id="DLM5790090"></a>
 
 #### 143 Daily limit for kingfish
 
-(1) A person must not, on any day,—
+<details><summary>Amendment history</summary>
 
-- (a) take more than 3 kingfish (the **daily limit for kingfish**) from the Southland and Sub-Antarctic FMA; or
-- (b) possess more than the daily limit for kingfish in the Southland and Sub-Antarctic FMA; or
-- (c) possess more than the daily limit for kingfish taken from within the Southland and Sub-Antarctic FMA.
+- Regulation 143: revoked, on 5 May 2022, by [regulation 20](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666406) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 
-(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for kingfish, but not more than 3 times that daily limit.
+</details>
 
-(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for kingfish.
-
-(4) A person who contravenes—
-
-- (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
-- (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
-
-SR 1991/57 [r 4(5), (7), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md)
+*\[Revoked\]*
 
 <a id="DLM3630411"></a>
 
@@ -3504,6 +3560,41 @@ SR 1991/57 [r 5B](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) subclause (3) or (6) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
 
 SR 1991/57 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md)
+
+### Paterson Inlet (Whaka a Te Wera)
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 5 May 2022, by [regulation 21](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666410) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
+
+<a id="LMS691555"></a>
+
+#### 145A Daily limit for blue cod in Paterson Inlet (Whaka a Te Wera)
+
+(1) A person must not, on any day,—
+
+- (a) take more than 15 blue cod (the **daily limit for blue cod**) from Paterson Inlet (Whaka a Te Wera); or
+- (b) possess more than the daily limit for blue cod in that area; or
+- (c) possess more than the daily limit for blue cod taken from within that area.
+
+(2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for blue cod, but not more than 3 times that daily limit.
+
+(3) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the daily limit for blue cod.
+
+(4) A person who contravenes—
+
+- (a) subclause (2) commits an offence and is liable on conviction to a fine not exceeding $10,000:
+- (b) subclause (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+
+SR 1991/57 [r 4(6)–(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 145A: inserted, on 5 May 2022, by [regulation 21](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666410) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
 
 ### Fiordland (Te Moana o Atawhenua) marine area and internal waters of Fiordland
 
@@ -4131,9 +4222,9 @@ In these regulations, the **Māui Dolphin habitat zone** means the waters within
 
 (3) The fee specified in the third column of the table in [Schedule 19](#DLM3630455) for an infringement offence is the infringement fee for that offence.
 
-(4) An infringement notice issued under section 260A(1)(b) of the Act must be in [form 1](#DLM5790282) set out in Schedule 20.
+(4) An infringement notice issued under section 260A(1)(b) of the Act must be in [form 1](#LMS667210) set out in Schedule 20.
 
-(5) An infringement offence reminder notice issued under [section 260B(1A)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399322) of the Act must be in [form 2](#DLM5790283) set out in Schedule 20.
+(5) An infringement offence reminder notice issued under [section 260B(1A)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399322) of the Act must be in [form 2](#LMS667211) set out in Schedule 20.
 
 <a id="DLM5790106"></a>
 
@@ -4691,138 +4782,239 @@ SR 1986/221 Schedule
 
 <a id="DLM5790142"></a>
 
-## Schedule 6 Auckland and Kermadec FMA: species to which combined daily limit of 20 fish applies
+## Schedule 6 Auckland and Kermadec FMA: Daily limits for finfish
 
-[r 55(1)](#DLM5789967)
+[r 55](#LMS691352)
 
-<a id="DLM5790143"></a>
+<details><summary>Amendment history</summary>
 
-###### Species
+- Schedule 6: replaced, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 
-Blue cod
+</details>
 
-Blue moki
+<a id="LMS691557"></a>
 
-Bluenose
+## Part 1 Combined daily limit for finfish
 
-Butterfish
+<details><summary>Amendment history</summary>
 
-Elephant fish
+- Schedule 6 Part 1: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 
-Flatfish
+</details>
 
-John dory
+| **Species** | **Daily limit (per person)** |
+| --- | --- |
+| Finfish | 20 |
 
-Kahawai
+<a id="LMS691559"></a>
 
-Parore
+## Part 2 Combined daily limit for hapuku/bass and kingfish
 
-Porae
+<details><summary>Amendment history</summary>
 
-Red cod
+- Schedule 6 Part 2: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 
-Red gurnard
+</details>
 
-Red moki
+| **Species** | **Daily limit (per person)** |
+| --- | --- |
+| Hapuku/bass and kingfish | 5 |
 
-Red snapper
+<a id="LMS691561"></a>
 
-Rig
+## Part 3 Daily limits for individual species of finfish
 
-School shark
+<details><summary>Amendment history</summary>
 
-Tarakihi
+- Schedule 6 Part 3: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 
-Trevally
+</details>
 
-SR 1986/222 [r 3A(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md)
+| **Species** | **Daily limit (per person)** |
+| --- | --- |
+| Bluenose | 5 |
+| Grey mullet | 20 |
+| Kingfish | 3 |
+| Snapper | 15 |
 
 <a id="DLM5790144"></a>
 
-## Schedule 7 Central FMA: species to which combined daily limit of 20 fish and individual species limits apply
+## Schedule 7 Central FMA: Daily limits for finfish
 
-[r 78(1)](#DLM5789997)
+[r 78](#DLM5789997)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7: replaced, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
+
+<a id="LMS691722"></a>
+
+## Part 1 Combined daily limit for finfish
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part 1: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
 
 | **Species** | **Daily limit (per person)** |
 | --- | --- |
-| Blue cod | — |
-| Blue moki | — |
-| Bluenose | 5 |
-| Butterfish | — |
-| Elephant fish | — |
-| Flatfish | — |
-| Grey mullet | — |
-| John dory | — |
-| Kahawai | — |
-| Parore | — |
-| Porae | — |
-| Red cod | — |
-| Red gurnard | — |
-| Red moki | — |
-| Red snapper | — |
-| Rig | — |
-| School shark | — |
-| Tarakihi | — |
-| Trevally | — |
+| Finfish | 20 |
 
-SR 1986/223 [r 3A(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md)
+<a id="LMS691724"></a>
+
+## Part 2 Combined daily limit for hapuku/bass and kingfish
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part 2: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
+
+| **Species** | **Daily limit (per person)** |
+| --- | --- |
+| Hapuku/bass and kingfish | 5 |
+
+<a id="LMS691726"></a>
+
+## Part 3 Daily limits for individual species of finfish
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part 3: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
+
+| **Species** | **Daily limit (per person)** |
+| --- | --- |
+| Bluenose | 5 |
+| Kingfish | 3 |
+| Snapper | 10 |
 
 <a id="DLM5790145"></a>
 
-## Schedule 8 Challenger FMA: species to which combined daily limit of 20 fish and individual species limits apply
+## Schedule 8 Challenger FMA: Daily limits for finfish
 
-[r 92(1)](#DLM5790017)
+[r 92](#DLM5790017)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8: replaced, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
+
+<a id="LMS691728"></a>
+
+## Part 1 Combined daily limit for finfish
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 1: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
 
 | **Species** | **Daily limit (per person)** |
 | --- | --- |
-| Blue cod | — |
-| Blue moki | — |
-| Bluenose | 5 |
-| Butterfish | — |
-| Elephant fish | — |
-| Flatfish | — |
-| Grey mullet | — |
-| John dory | — |
-| Kahawai | — |
-| Red cod | — |
-| Red gurnard | — |
-| Red moki | — |
-| Rig | — |
-| School shark | — |
-| Tarakihi | — |
-| Trevally | — |
+| Finfish | 20 |
 
-SR 1986/224 r 2B(1), (2)
+<a id="LMS691730"></a>
+
+## Part 2 Combined daily limit for hapuku/bass and kingfish
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 2: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
+
+| **Species** | **Daily limit (per person)** |
+| --- | --- |
+| Hapuku/bass and kingfish | 5 |
+
+<a id="LMS691732"></a>
+
+## Part 3 Daily limits for individual species of finfish
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 3: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
+
+| **Species** | **Daily limit (per person)** |
+| --- | --- |
+| Bluenose | 5 |
+| Kingfish | 3 |
+| Snapper | 10 |
 
 <a id="DLM5790146"></a>
 
-## Schedule 9 South-East FMA: species to which combined daily limit of 30 fish and individual species limits apply
+## Schedule 9 South-East FMA: Daily limits for finfish
 
 [r 117](#DLM5790052)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 9: replaced, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
+
+<a id="LMS691734"></a>
+
+## Part 1 Combined daily limit for finfish
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 Part 1: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
+
 | **Species** | **Daily limit (per person)** |
 | --- | --- |
-| Barracouta | — |
-| Blue cod | — |
+| Finfish | 30 |
+
+<a id="LMS691736"></a>
+
+## Part 2 Combined daily limit for hapuku/bass and kingfish
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 Part 2: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
+
+| **Species** | **Daily limit (per person)** |
+| --- | --- |
+| Hapuku/bass and kingfish | 5 |
+
+<a id="LMS691738"></a>
+
+## Part 3 Daily limits for individual species of finfish
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 Part 3: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
+
+| **Species** | **Daily limit (per person)** |
+| --- | --- |
 | Blue moki | 15 |
 | Blue shark | 1 |
 | Bluenose | 5 |
 | Bronze shark | 1 |
 | Butterfish | 15 |
 | Elephant fish | 5 |
-| Flatfish | — |
-| Grey mullet | — |
 | Hammerhead shark | 1 |
 | Kahawai | 15 |
-| Lamprey | — |
-| Ling | — |
+| Kingfish | 3 |
 | Mako shark | 1 |
-| Marblefish | — |
 | Marlin | 1 |
 | Porbeagle shark | 1 |
 | Quinnat salmon | 2 |
 | Red cod | 10 |
-| Red gurnard | — |
 | Red moki | 15 |
 | Rig | 5 |
 | School shark | 5 |
@@ -4830,15 +5022,10 @@ SR 1986/224 r 2B(1), (2)
 | Skate | 5 |
 | Snapper | 10 |
 | Spiny dogfish | 15 |
-| Stargazer | — |
 | Tarakihi | 15 |
 | Thresher shark | 1 |
-| Trevally | — |
 | Trumpeter | 15 |
 | Warehou | 15 |
-| Wrasse | — |
-
-SR 1986/225 [r 3A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
 
 <a id="DLM5790147"></a>
 
@@ -4909,13 +5096,56 @@ SR 1986/225 [r 6C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 <a id="DLM5790149"></a>
 
-## Schedule 11 Southland and Sub-Antarctic FMA: species to which combined daily limit of 30 fish and individual species limits apply
+## Schedule 11 Southland and Sub-Antarctic FMA: Daily limits for finfish
 
-[rr 141](#DLM5790084), [160](#DLM5790111)
+[r 141](#DLM5790084)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11: replaced, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
+
+<a id="LMS691740"></a>
+
+## Part 1 Combined daily limit for finfish
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 Part 1: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
 
 | **Species** | **Daily limit (per person)** |
 | --- | --- |
-| Barracouta | — |
+| Finfish | 30 |
+
+<a id="LMS691742"></a>
+
+## Part 2 Combined daily limit for hapuku/bass and kingfish
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 Part 2: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
+
+| **Species** | **Daily limit (per person)** |
+| --- | --- |
+| Hapuku/bass and kingfish | 5 |
+
+<a id="LMS691744"></a>
+
+## Part 3 Daily limits for individual species of finfish
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 Part 3: inserted, on 5 May 2022, by [regulation 22](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666412) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
+
+</details>
+
+| **Species** | **Daily limit (per person)** |
+| --- | --- |
 | Blue cod | 20 |
 | Blue moki | 15 |
 | Blue shark | 1 |
@@ -4923,35 +5153,24 @@ SR 1986/225 [r 6C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 | Bronze shark | 1 |
 | Butterfish | 15 |
 | Elephant fish | 5 |
-| Flatfish | — |
-| Grey mullet | — |
 | Hammerhead shark | 1 |
 | Kahawai | 15 |
-| Lamprey | — |
-| Ling | — |
+| Kingfish | 3 |
 | Mako shark | 1 |
-| Marblefish | — |
 | Marlin | 1 |
 | Porbeagle shark | 1 |
 | Quinnat salmon | 2 |
 | Red cod | 10 |
-| Red gurnard | — |
 | Red moki | 15 |
 | Rig | 5 |
 | School shark | 5 |
 | Seven gill shark | 1 |
 | Skate | 5 |
-| Snapper | — |
 | Spiny dogfish | 15 |
-| Stargazer | — |
 | Tarakihi | 15 |
 | Thresher shark | 1 |
-| Trevally | — |
 | Trumpeter | 15 |
 | Warehou | 15 |
-| Wrasse | — |
-
-SR 1991/57 [r 4(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md)
 
 <a id="DLM5790150"></a>
 
@@ -6161,7 +6380,11 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 | **Provision** | **Description of offence** | **Fee ($)** |
 | --- | --- | --- |
 | [r 11(2)](#DLM3630151) | Taking or possessing more than the daily limit for eels, but not more than 2 times that daily limit | 250 |
-| [r 11(2)](#DLM3630151) | Taking or possessing more than the daily limit for eels, but not more than 3 times that daily limit | 500 |
+| [r 11(2)](#DLM3630151) | Taking or possessing more than 2 times the daily limit for eels, but not more than 3 times that daily limit | 500 |
+| [r 11A(2)](#LMS691342) | Taking or possessing more than the daily limit for baitfish, but not more than 2 times that daily limit | 250 |
+| [r 11A(2)](#LMS691342) | Taking or possessing more than 2 times the daily limit for baitfish, but not more than 3 times that daily limit | 500 |
+| [r 11B(2)](#LMS691537) | Taking or possessing more than the daily limit for southern bluefin tuna, but not more than 2 times that daily limit | 250 |
+| [r 11B(2)](#LMS691537) | Taking or possessing more than 2 times the daily limit for southern bluefin tuna, but not more than 3 times that daily limit | 500 |
 | [r 12(2)](#DLM3630142) | Taking or possessing more than the daily limit for shellfish, but not more than 2 times that daily limit | 250 |
 | [r 12(2)](#DLM3630142) | Taking or possessing more than 2 times the daily limit for shellfish, but not more than 3 times that daily limit | 500 |
 | [r 13(2)](#DLM3630149) | Taking or possessing more than the daily limit for rock lobsters, but not more than 2 times that daily limit | 250 |
@@ -6212,6 +6435,7 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 19 Part 1: amended, on 5 May 2022, by [regulation 23](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666413) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 - Schedule 19 Part 1: amended, on 1 October 2020, by [regulation 16](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382940) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Schedule 19 Part 1: amended, on 1 July 2020, by [regulation 25(1)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311550) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 - Schedule 19 Part 1: amended, on 1 July 2020, by [regulation 25(2)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311550) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
@@ -6224,18 +6448,14 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 | **Provision** | **Description of offence** | **Fee ($)** |
 | --- | --- | --- |
-| [r 55(3)](#DLM5789967) | Taking or possessing more than the combined daily limit for fish specified in Schedule 6 from or in Auckland and Kermadec FMA, but not more than 2 times that daily limit | 250 |
-| [r 55(3)](#DLM5789967) | Taking or possessing more than 2 times the combined daily limit for fish specified in Schedule 6 from or in Auckland and Kermadec FMA, but not more than 3 times that daily limit | 500 |
-| [r 55(3)](#DLM5789967) | Taking or possessing more than the daily limit for bluenose in the Auckland FMA, but not more than 2 times that daily limit | 250 |
-| [r 55(3)](#DLM5789967) | Taking or possessing more than 2 times the daily limit for bluenose in the Auckland FMA, but not more than 3 times that daily limit | 500 |
-| [r 56(2)](#DLM5789970) | Taking or possessing more than the combined daily limit for hapuku/bass and kingfish from or in Auckland and Kermadec FMA, but not more than 2 times that daily limit | 250 |
-| [r 56(2)](#DLM5789970) | Taking or possessing more than 2 times the combined daily limit for hapuku/bass and kingfish from or in Auckland and Kermadec FMA, but not more than 3 times that daily limit | 500 |
-| [r 57(2)](#DLM5789972) | Taking or possessing more than the daily limit for kingfish from or in Auckland and Kermadec FMA, but not more than 2 times that daily limit | 250 |
-| [r 57(2)](#DLM5789972) | Taking or possessing more than 2 times the daily limit for kingfish from or in Auckland and Kermadec FMA, but not more than 3 times that daily limit | 500 |
-| [r 58(2)](#DLM5789974) | Taking or possessing more than the daily limit for grey mullet from or in Auckland and Kermadec FMA, but not more than 2 times that daily limit | 250 |
-| [r 58(2)](#DLM5789974) | Taking or possessing more than 2 times the daily limit for grey mullet from or in Auckland and Kermadec FMA, but not more than 3 times that daily limit | 500 |
-| [r 59(4)](#DLM5789976) | Taking or possessing more than the daily limit for snapper from or in Auckland and Kermadec FMA, Auckland (West) FMA, or Auckland (East) FMA but not more than 2 times that daily limit | 250 |
-| [r 59(4)](#DLM5789976) | Taking or possessing more than 2 times the daily limit for snapper from or in Auckland and Kermadec FMA, Auckland (West) FMA, or Auckland (East) FMA but not more than 3 times that daily limit | 500 |
+| [r 55(4)](#LMS691352) | Taking or possessing more than the combined daily limit for finfish from or in Auckland and Kermadec FMA, but not more than 2 times that daily limit | 250 |
+| [r 55(4)](#LMS691352) | Taking or possessing more than 2 times the combined daily limit for finfish from or in Auckland and Kermadec FMA, but not more than 3 times that daily limit | 500 |
+| [r 55(4)](#LMS691352) | Taking or possessing more than the combined daily limit for hapuku/bass and kingfish from or in Auckland and Kermadec FMA, but not more than 2 times that daily limit | 250 |
+| [r 55(4)](#LMS691352) | Taking or possessing more than 2 times the daily limit for hapuku/bass and kingfish from or in Auckland and Kermadec FMA, but not more than 3 times that daily limit | 500 |
+| [r 55(4)](#LMS691352) | Taking or possessing more than the daily limit for a species of finfish specified in Part 3 of Schedule 6 from or in Auckland and Kermadec FMA, but not more than 2 times that daily limit | 250 |
+| [r 55(4)](#LMS691352) | Taking or possessing more than 2 times the daily limit for a species of finfish specified in Part 3 of Schedule 6 from or in Auckland and Kermadec FMA, but not more than 3 times that daily limit | 500 |
+| [r 59(4)](#DLM5789976) | Taking or possessing more than the daily limit for snapper from or in Auckland (West) FMA or Auckland (East) FMA, but not more than 2 times that daily limit | 250 |
+| [r 59(4)](#DLM5789976) | Taking or possessing more than 2 times the daily limit for snapper from or in Auckland (West) FMA or Auckland (East) FMA, but not more than 3 times that daily limit | 500 |
 | [r 60(3)](#DLM3630236) | Taking or possessing more than the daily limit for a species of shellfish in Auckland Coromandel Area, but not more than 2 times that daily limit | 250 |
 | [r 60(3)](#DLM3630236) | Taking or possessing more than 2 times the daily limit for a species of shellfish in Auckland Coromandel Area, but not more than 3 times that daily limit | 500 |
 | [r 61(2)](#DLM5789981) | Taking or possessing more than the daily limit for green-lipped mussels in Maketu taiapure, but not more than 2 times that daily limit | 250 |
@@ -6259,6 +6479,7 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 19 Part 2: amended, on 5 May 2022, by [regulation 23](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666413) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 - Schedule 19 Part 2: amended, on 1 April 2014, by [regulation 15(1)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907232) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
 
 </details>
@@ -6269,18 +6490,14 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 | **Provision** | **Description of offence** | **Fee ($)** |
 | --- | --- | --- |
-| [r 78(4)](#DLM5789997) | Taking or possessing more than the combined daily limit for fish specified in Schedule 7 from or in Central FMA, but not more than 2 times that daily limit | 250 |
-| [r 78(4)](#DLM5789997) | Taking or possessing more than 2 times the combined daily limit for fish specified in Schedule 7 from or in Central FMA, but not more than 3 times that daily limit | 500 |
-| [r 78(4)](#DLM5789997) | Taking or possessing more than the daily limit for bluenose from or in Central FMA, but not more than 2 times that daily limit | 250 |
-| [r 78(4)](#DLM5789997) | Taking or possessing more than 2 times the daily limit for bluenose from or in Central FMA, but not more than 3 times that daily limit | 500 |
-| [r 78(4)](#DLM5789997) | Taking or possessing more than the daily limit for blue cod from or in fishery management area 8—Central (Egmont), but not more than 2 times that daily limit | 250 |
-| [r 78(4)](#DLM5789997) | Taking or possessing more than 2 times the daily limit for blue cod from or in fishery management area 8—Central (Egmont), but not more than 3 times that daily limit | 500 |
-| [r 79(2)](#DLM5790001) | Taking or possessing more than the combined daily limit for hapuku/bass and kingfish from or in Central FMA, but not more than 2 times that daily limit | 250 |
-| [r 79(2)](#DLM5790001) | Taking or possessing more than 2 times the combined daily limit for hapuku/bass and kingfish from or in Central FMA, but not more than 3 times that daily limit | 500 |
-| [r 80(2)](#DLM5790003) | Taking or possessing more than the daily limit for kingfish from or in Central FMA, but not more than 2 times that daily limit | 250 |
-| [r 80(2)](#DLM5790003) | Taking or possessing more than 2 times the daily limit for kingfish from or in Central FMA, but not more than 3 times that daily limit | 500 |
-| [r 81(2)](#DLM5790005) | Taking or possessing more than the daily limit for snapper from or in Central FMA, but not more than 2 times that daily limit | 250 |
-| [r 81(2)](#DLM5790005) | Taking or possessing more than 2 times the daily limit for snapper from or in Central FMA, but not more than 3 times that daily limit | 500 |
+| [r 78(4)](#DLM5789997) | Taking or possessing more than the combined daily limit for finfish from or in Central FMA, but not more than 2 times that daily limit | 250 |
+| [r 78(4)](#DLM5789997) | Taking or possessing more than 2 times the combined daily limit for finfish from or in Central FMA, but not more than 3 times that daily limit | 500 |
+| [r 78(4)](#DLM5789997) | Taking or possessing more than the combined daily limit for hapuku/bass and kingfish from or in Central FMA, but not more than 2 times that daily limit | 250 |
+| [r 78(4)](#DLM5789997) | Taking or possessing more than 2 times the daily limit for hapuku/bass and kingfish from or in Central FMA, but not more than 3 times that daily limit | 500 |
+| [r 78(4)](#DLM5789997) | Taking or possessing more than the daily limit for a species of finfish specified in [Part 3](#LMS691726) of Schedule 7 from or in Central FMA, but not more than 2 times that daily limit | 250 |
+| [r 78(4)](#DLM5789997) | Taking or possessing more than 2 times the daily limit for a species of finfish specified in [Part 3](#LMS691726) of Schedule 7 from or in Central FMA, but not more than 3 times that daily limit | 500 |
+| [r 81A(2)](#LMS691402) | Taking or possessing more than the daily limit for blue cod from or in fishery management area 8—Central (Egmont), but not more than 2 times that daily limit | 250 |
+| [r 81A(2)](#LMS691402) | Taking or possessing more than 2 times the daily limit for blue cod from or in fishery management area 8—Central (Egmont), but not more than 3 times that daily limit | 500 |
 | [r 82(1)](#DLM5790009) | Taking or possessing undersize snapper | 250 |
 | [r 83(1), (2), (3)](#DLM3630282) | Taking or possessing undersize ordinary paua from Amateur Taranaki Paua Fishery area | 250 |
 | [r 84(1)](#DLM5790011) | Using or possessing a set net with undersized mesh | 250 |
@@ -6292,6 +6509,7 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 19 Part 3: amended, on 5 May 2022, by [regulation 23](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666413) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 - Schedule 19 Part 3: amended, on 21 February 2014, by [regulation 15(2)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907232) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
 
 </details>
@@ -6302,18 +6520,14 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 | **Provision** | **Description of offence** | **Fee ($)** |
 | --- | --- | --- |
-| [r 92(5)](#DLM5790017) | Taking or possessing more than the combined daily limit for fish specified in Schedule 8 from or in Challenger FMA, but not more than 2 times that daily limit | 250 |
-| [r 92(5)](#DLM5790017) | Taking or possessing more than 2 times the daily limit for fish specified in Schedule 8 from or in Challenger FMA, but not more than 3 times that daily limit | 500 |
-| [r 92(5)](#DLM5790017) | Taking or possessing more than the daily limit for bluenose from or in Challenger FMA, but not more than 2 times that daily limit | 250 |
-| [r 92(5)](#DLM5790017) | Taking or possessing more than 2 times the daily limit for bluenose from or in Challenger FMA, but not more than 3 times that daily limit | 500 |
-| [r 92(5)](#DLM5790017) | Taking or possessing more than the daily limit for blue cod from or in Challenger (East) area, but not more than 2 times that daily limit | 250 |
-| [r 92(5)](#DLM5790017) | Taking or possessing more than 2 times the daily limit for blue cod from or in the Challenger (East) area, but not more than 3 times that daily limit | 500 |
-| [r 93(2)](#DLM5790022) | Taking or possessing more than the combined daily limit for hapuku/bass and kingfish from or in Challenger FMA, but not more than 2 times that daily limit | 250 |
-| [r 93(2)](#DLM5790022) | Taking or possessing more than 2 times the combined daily limit for hapuku/bass and kingfish from or in Challenger FMA, but not more than 3 times that daily limit | 500 |
-| [r 94(2)](#DLM5790024) | Taking or possessing more than the daily limit for kingfish from or in Challenger FMA, but not more than 2 times that daily limit | 250 |
-| [r 94(2)](#DLM5790024) | Taking or possessing more than 2 times the daily limit for kingfish from or in Challenger FMA, but not more than 3 times that daily limit | 500 |
-| [r 95(2)](#DLM5790026) | Taking or possessing more than the daily limit for snapper from or in Challenger FMA, but not more than 2 times that daily limit | 250 |
-| [r 95(2)](#DLM5790026) | Taking or possessing more than 2 times the daily limit for snapper from or in Challenger FMA, but not more than 3 times that daily limit | 500 |
+| [r 92(4)](#DLM5790017) | Taking or possessing more than the combined daily limit for finfish from or in Challenger FMA, but not more than 2 times that daily limit | 250 |
+| [r 92(4)](#DLM5790017) | Taking or possessing more than 2 times the combined daily limit for finfish from or in Challenger FMA, but not more than 3 times that daily limit | 500 |
+| [r 92(4)](#DLM5790017) | Taking or possessing more than the combined daily limit for hapuku/bass and kingfish from or in Challenger FMA, but not more than 2 times that daily limit | 250 |
+| [r 92(4)](#DLM5790017) | Taking or possessing more than 2 times the daily limit for hapuku/bass and kingfish from or in Challenger FMA, but not more than 3 times that daily limit | 500 |
+| [r 92(4)](#DLM5790017) | Taking or possessing more than the daily limit for a species of finfish specified in [Part 3](#LMS691732) of Schedule 8 from or in Challenger FMA, but not more than 2 times that daily limit | 250 |
+| [r 92(4)](#DLM5790017) | Taking or possessing more than 2 times the daily limit for a species of finfish specified in [Part 3](#LMS691732) of Schedule 8 from or in Challenger FMA, but not more than 3 times that daily limit | 500 |
+| [r 95A(2)](#LMS691417) | Taking or possessing more than the daily limit for blue cod from or in Challenger (East) area, but not more than 2 times that daily limit | 250 |
+| [r 95A(2)](#LMS691417) | Taking or possessing more than 2 times the daily limit for blue cod from or in the Challenger (East) area, but not more than 3 times that daily limit | 500 |
 | [r 96(2)](#DLM5790028) | Taking or possessing more than the daily limit for snapper in Marlborough Sounds area, but not more than 2 times that daily limit | 250 |
 | [r 96(2)](#DLM5790028) | Taking or possessing more than 2 times the daily limit for snapper in Marlborough Sounds area, but not more than 3 times that daily limit | 500 |
 | [r 97(2)](#DLM3630322) | Taking or possessing more than the daily limit for scallops, but not more than 2 times that daily limit | 250 |
@@ -6333,6 +6547,7 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 19 Part 4: amended, on 5 May 2022, by [regulation 23](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666413) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 - Schedule 19 Part 4: amended, on 1 July 2020, by [regulation 25(3)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311550) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 - Schedule 19 Part 4: amended, on 20 December 2015, by [regulation 18(1)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645873) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
 - Schedule 19 Part 4: amended, on 20 December 2015, by [regulation 18(2)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645873) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
@@ -6345,14 +6560,14 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 | **Provision** | **Description of offence** | **Fee ($)** |
 | --- | --- | --- |
-| [r 117(4)](#DLM5790052) | Taking or possessing more than the combined daily limit for fish or daily limit for a species of fish specified in Schedule 9 from or in South-East FMA, but not more than 2 times that daily limit | 250 |
-| [r 117(4)](#DLM5790052) | Taking or possessing more than 2 times the combined daily limit for fish or daily limit for a species of fish specified in Schedule 9 from or in South-East FMA, but not more than 3 times that daily limit | 500 |
-| [r 117(4)](#DLM5790052) | Taking or possessing more than the daily limit for blue cod from or in the Kaikoura–North Canterbury area, but not more than 2 times that daily limit | 250 |
-| [r 117(4)](#DLM5790052) | Taking or possessing more than 2 times the daily limit for blue cod from or in the Kaikoura–North Canterbury area, but not more than 3 times that daily limit | 500 |
-| [r 118(2)](#DLM5790055) | Taking or possessing more than the combined daily limit for hapuku/bass and kingfish from or in South-East FMA, but not more than 2 times that daily limit | 250 |
-| [r 118(2)](#DLM5790055) | Taking or possessing more than 2 times the combined daily limit for hapuku/bass and kingfish from or in South-East FMA, but not more than 3 times that daily limit | 500 |
-| [r 119(2)](#DLM5790057) | Taking or possessing more than the daily limit for kingfish from or in South-East FMA, but not more than 2 times that daily limit | 250 |
-| [r 119(2)](#DLM5790057) | Taking or possessing more than 2 times the daily limit for kingfish from or in South-East FMA, but not more than 3 times that daily limit | 500 |
+| [r 117(4)](#DLM5790052) | Taking or possessing more than the combined daily limit for finfish from or in South-East FMA, but not more than 2 times that daily limit | 250 |
+| [r 117(4)](#DLM5790052) | Taking or possessing more than 2 times the combined daily limit for finfish from or in South-East FMA, but not more than 3 times that daily limit | 500 |
+| [r 117(4)](#DLM5790052) | Taking or possessing more than the combined daily limit for hapuku/bass and kingfish from or in South-East FMA, but not more than 2 times that daily limit | 250 |
+| [r 117(4)](#DLM5790052) | Taking or possessing more than 2 times the daily limit for hapuku/bass and kingfish from or in South-East FMA, but not more than 3 times that daily limit | 500 |
+| [r 117(4)](#DLM5790052) | Taking or possessing more than the daily limit for a species of finfish specified in [Part 3](#LMS691738) of Schedule 9 from or in South-East FMA, but not more than 2 times that daily limit | 250 |
+| [r 117(4)](#DLM5790052) | Taking or possessing more than 2 times the daily limit for a species of finfish specified in [Part 3](#LMS691732) of Schedule 9 from or in South-East FMA, but not more than 3 times that daily limit | 500 |
+| [r 119A(2)](#LMS691550) | Taking or possessing more than the daily limit for blue cod from or in the Kaikoura–North Canterbury area, but not more than 2 times that daily limit | 250 |
+| [r 119A(2)](#LMS691550) | Taking or possessing more than 2 times the daily limit for blue cod from or in the Kaikoura–North Canterbury area, but not more than 3 times that daily limit | 500 |
 | [r 120(2)](#DLM5790060) | Taking or possessing more than the daily limit for shellfish in East Otago taiapure, but not more than 2 times that daily limit | 250 |
 | [r 120(2)](#DLM5790060) | Taking or possessing more than 2 times the daily limit for shellfish in East Otago taiapure, but not more than 3 times that daily limit | 500 |
 | [r 121(3)](#DLM5790062) | Taking or possessing more than the daily limit for kina in East Otago taiapure, but not more than 2 times that daily limit | 250 |
@@ -6395,6 +6610,7 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 19 Part 5: amended, on 5 May 2022, by [regulation 23](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666413) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 - Schedule 19 Part 5: amended, on 1 July 2020, by [regulation 25(4)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311550) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 - Schedule 19 Part 5: amended, on 1 July 2020, by [regulation 25(5)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311550) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 - Schedule 19 Part 5: amended, on 1 July 2020, by [regulation 25(6)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311550) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
@@ -6411,23 +6627,23 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 | **Provision** | **Description of offence** | **Fee ($)** |
 | --- | --- | --- |
-| [r 141(5)](#DLM5790084) | Taking or possessing more than the combined daily limit for fish or daily limit for a species of fish specified in Schedule 11 from or in Southland and Sub-Antarctic FMA, but not more than 2 times that daily limit | 250 |
-| [r 141(5)](#DLM5790084) | Taking or possessing more than 2 times the combined daily limit for fish or daily limit for a species of fish specified in Schedule 11 from or in Southland and Sub-Antarctic FMA, but not more than 3 times that daily limit | 500 |
-| [r 141(5)](#DLM5790084) | Taking or possessing more than the daily limit for blue cod from or in Paterson Inlet (Whaka a Te Wera), but not more than 2 times that daily limit | 250 |
-| [r 141(5)](#DLM5790084) | Taking or possessing more than 2 times the daily limit for blue cod from or in Paterson Inlet (Whaka a Te Wera), but not more than 3 times that daily limit | 500 |
-| [r 142(2)](#DLM5790088) | Taking or possessing more than the combined daily limit for hapuku/bass and kingfish from or in Southland and Sub-Antarctic FMA, but not more than 2 times that daily limit | 250 |
-| [r 142(2)](#DLM5790088) | Taking or possessing more than 2 times the combined daily limit for hapuku/bass and kingfish from or in Southland and Sub-Antarctic FMA, but not more than 3 times that daily limit | 500 |
-| [r 143(2)](#DLM5790090) | Taking or possessing more than the daily limit for kingfish from or in Southland and Sub-Antarctic FMA, but not more than 2 times that daily limit | 250 |
-| [r 143(2)](#DLM5790090) | Taking or possessing more than 2 times the daily limit for kingfish from or in Southland and Sub-Antarctic FMA, but not more than 3 times that daily limit | 500 |
+| [r 141(4)](#DLM5790084) | Taking or possessing more than the combined daily limit for finfish from or in Southland and Sub-Antarctic FMA, but not more than 2 times that daily limit | 250 |
+| [r 141(4)](#DLM5790084) | Taking or possessing more than 2 times the combined daily limit for finfish from or in Southland and Sub-Antarctic FMA, but not more than 3 times that daily limit | 500 |
+| [r 141(4)](#DLM5790084) | Taking or possessing more than the combined daily limit for hapuku/bass and kingfish from or in Southland and Sub-Antarctic FMA, but not more than 2 times that daily limit | 250 |
+| [r 141(4)](#DLM5790084) | Taking or possessing more than 2 times the daily limit for hapuku/bass and kingfish from or in Southland and Sub-Antarctic FMA, but not more than 3 times that daily limit | 500 |
+| [r 141(4)](#DLM5790084) | Taking or possessing more than the daily limit for a species of finfish specified in [Part 3](#LMS691744) of Schedule 11 from or in Southland and Sub-Antarctic FMA, but not more than 2 times that daily limit | 250 |
+| [r 141(4)](#DLM5790084) | Taking or possessing more than 2 times the daily limit for a species of finfish specified in [Part 3](#LMS691744) of Schedule 11 from or in Southland and Sub-Antarctic FMA, but not more than 3 times that daily limit | 500 |
 | [r 144(3)](#DLM3630411) | Taking or possessing more than the daily limit for mussels in Southland FMA, but not more than 2 times that daily limit | 250 |
 | [r 144(3)](#DLM3630411) | Taking or possessing more than 2 times the daily limit for mussels in Southland FMA, but not more than 3 times that daily limit | 500 |
 | [r 145(2)](#DLM3630412) | Taking or possessing not more than 10 scallops from or in Southland FMA during closed season | 250 |
 | [r 145(5)](#DLM3630412) | Taking or possessing more than the daily limit for scallops in Southland and Sub-Antarctic FMA, but not more than 2 times that daily limit | 250 |
 | [r 145(5)](#DLM3630412) | Taking or possessing more than 2 times the daily limit for scallops in Southland and Sub-Antarctic FMA, but not more than 3 times that daily limit | 500 |
-| [r 146(3)](#DLM3630410) | Taking or possessing more than daily limit for species of fish or shellfish specified in Schedule 12 from Fiordland (Te Moana o Atawhenua) marine area, but not more than 2 times that daily limit | 250 |
-| [r 146(3)](#DLM3630410) | Taking or possessing more than 2 times the daily limit for species of fish or shellfish specified in Schedule 12 from Fiordland (Te Moana o Atawhenua) marine area, but not more than 3 times that daily limit | 500 |
-| [r 147(3)](#DLM5790096) | Taking or possessing more than the daily limit for species of fish or shellfish specified in Schedule 13 from internal waters of Fiordland, but not more than 2 times that daily limit | 250 |
-| [r 147(3)](#DLM5790096) | Taking or possessing more than 2 times the daily limit for species of fish or shellfish specified in Schedule 13 from internal waters of Fiordland, but not more than 3 times that daily limit | 500 |
+| [r 145A(2)](#LMS691555) | Taking or possessing more than the daily limit for blue cod from or in Paterson Inlet (Whaka a Te Wera), but not more than 2 times that daily limit | 250 |
+| [r 145A(2)](#LMS691555) | Taking or possessing more than 2 times the daily limit for blue cod from or in Paterson Inlet (Whaka a Te Wera), but not more than 3 times that daily limit | 500 |
+| [r 146(3)](#DLM3630410) | Taking or possessing more than daily limit for species of fish or shellfish specified in [Schedule 12](#DLM5790150) from Fiordland (Te Moana o Atawhenua) marine area, but not more than 2 times that daily limit | 250 |
+| [r 146(3)](#DLM3630410) | Taking or possessing more than 2 times the daily limit for species of fish or shellfish specified in [Schedule 12](#DLM5790150) from Fiordland (Te Moana o Atawhenua) marine area, but not more than 3 times that daily limit | 500 |
+| [r 147(3)](#DLM5790096) | Taking or possessing more than the daily limit for species of fish or shellfish specified in [Schedule 13](#DLM5790151) from internal waters of Fiordland, but not more than 2 times that daily limit | 250 |
+| [r 147(3)](#DLM5790096) | Taking or possessing more than 2 times the daily limit for species of fish or shellfish specified in [Schedule 13](#DLM5790151) from internal waters of Fiordland, but not more than 3 times that daily limit | 500 |
 | [r 147A(2)](#DLM6702322) | Taking or possessing more than 1 but not more than 2 blue cod from the internal waters of Doubtful Sound (Patea), Thompson Sound, and Bradshaw Sound | 250 |
 | [r 147A(2)](#DLM6702322) | Taking or possessing more than 2 but not more than 3 blue cod from the internal waters of Doubtful Sound (Patea), Thompson Sound, and Bradshaw Sound | 500 |
 | [r 148(1)](#DLM5790099) | Using or possessing a set net with undersized net mesh | 250 |
@@ -6447,6 +6663,7 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 19 Part 6: amended, on 5 May 2022, by [regulation 23](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666413) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 - Schedule 19 Part 6: amended, on 20 December 2015, by [regulation 18(5)-(7)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645873) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
 
 </details>
@@ -6781,6 +6998,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666338) (SL 2022/96)
 
 [Fisheries (Amateur Fishing) Amendment Regulations 2022](../2022/42-fisheries-amateur-fishing-amendment-regulations-2022.md#LMS643069) (SL 2022/42)
 
