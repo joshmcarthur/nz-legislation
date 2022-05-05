@@ -9,9 +9,9 @@ assent: "2020-08-11"
 
 # Fuel Industry Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/60-fuel-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/60-fuel-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/60-fuel-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/60/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/60-fuel-industry-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/60-fuel-industry-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/60-fuel-industry-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/60/en/2022-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 May 2022
 
 **Assent:** 11 August 2020
 
@@ -559,7 +559,13 @@ The chief executive or the Commission may,—
 
 (4) This section applies despite anything to the contrary in any contract, deed, or document.
 
-(5) Nothing in this section limits the [Privacy Act 2020](31-privacy-act-2020.md#LMS23193).
+(5) Nothing in this section limits the [Privacy Act 2020](31-privacy-act-2020.md#LMS23193) or [section 99AA](../1986/5-commerce-act-1986.md#LMS691687) of the Commerce Act 1986.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(5): amended, on 5 May 2022, by [section 47(2)](../2022/11-commerce-amendment-act-2022.md#LMS449780) of the Commerce Amendment Act 2022 (2022 No 11).
+
+</details>
 
 <a id="LMS340572"></a>
 
@@ -1005,5 +1011,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Commerce Amendment Act 2022 (2022 No 11): [section 47](../2022/11-commerce-amendment-act-2022.md#LMS449780)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
