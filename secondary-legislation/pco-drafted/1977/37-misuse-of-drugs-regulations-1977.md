@@ -10,9 +10,9 @@ gazetted: "1977-03-09"
 
 # Misuse of Drugs Regulations 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2021-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2022-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2021
+**Version as at:** 5 May 2022
 
 Denis Blundell, Governor-General
 
@@ -942,10 +942,9 @@ provided that in cases of emergency a controlled drug may be supplied without th
 - (c) *\[Revoked\]*
 - (d) any controlled drug for the time being named or described in [Part 5](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436749) of Schedule 3 of the Act:
 - (e) a preparation of pseudoephedrine as described in paragraph (b) of the definition of partially exempted drug:
-- (f) a controlled drug that is in the possession of a drug and substance checking service provider if the service provider has possession of the controlled drug in the course of performing the service provider’s functions.
 - (f) *\[Revoked\]*
 
-(4AAA) Subclause (4)(f) is subject to the conditions of the service provider’s licence.
+(4AAA) *\[Revoked\]*
 
 (4A) This regulation does not apply in respect of the possession of a product by a person who holds a licence to operate a pharmacy under the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789) if the product—
 
@@ -973,9 +972,8 @@ provided that a room shall be deemed to be attended—
 - Regulation 28(4)(c): revoked, on 11 October 2001, by regulation 11 of the Misuse of Drugs Amendment Regulations 2001 (SR 2001/231).
 - Regulation 28(4)(d): inserted, on 19 May 1978, by regulation 3(1) of the Misuse of Drugs Regulations 1977, Amendment No 2 (SR 1978/142).
 - Regulation 28(4)(e): inserted, on 15 October 2004, by regulation 7 of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
-- Regulation 28(4)(f): inserted, on 7 December 2021, by [section 21(1)](../../../act/public/2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS533264) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
-- Regulation 28(4)(f): revoked, on 18 December 2018, by [section 12(5)](../../../act/public/2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518730) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
-- Regulation 28(4AAA): inserted, on 7 December 2021, by [section 21(2)](../../../act/public/2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS533264) of the Drug and Substance Checking Legislation Act 2021 (2021 No 50).
+- Regulation 28(4)(f): revoked, on 5 May 2022, by [regulation 21](../2022/93-misuse-of-drugs-drug-and-substance-checking-service-providers-regulations-2022.md#LMS666213) of the Misuse of Drugs (Drug and Substance Checking Service Providers) Regulations 2022 (SL 2022/93).
+- Regulation 28(4AAA): revoked, on 5 May 2022, by [regulation 21](../2022/93-misuse-of-drugs-drug-and-substance-checking-service-providers-regulations-2022.md#LMS666213) of the Misuse of Drugs (Drug and Substance Checking Service Providers) Regulations 2022 (SL 2022/93).
 - Regulation 28(4A): inserted, on 7 September 2017, by [regulation 7(2)](../2017/198-misuse-of-drugs-amendment-regulations-2017.md#DLM7371414) of the Misuse of Drugs Amendment Regulations 2017 (LI 2017/198).
 - Regulation 28(6): revoked, on 19 May 1978, by regulation 3(2) of the Misuse of Drugs Regulations 1977, Amendment No 2 (SR 1978/142).
 
@@ -1515,6 +1513,25 @@ Except in the case of an application for a licence to import a controlled drug o
 
 Every person who commits an offence against these regulations shall be liable to a fine not exceeding $500, and, where the offence is a continuing one, to a further fine not exceeding $20 for every day or part of a day during which the offence has continued.
 
+<a id="LMS691872"></a>
+
+#### 52A Application of regulations to drug and substance checking service providers and their users
+
+(1) [Regulations 23](#DLM55373), [25](#DLM55378), [28](#DLM55389), [38](#DLM55962), [47](#DLM55975), [51](#DLM55989), and [52](#DLM55991) do not apply to a drug and substance checking service provider that is acting in the course of performing the service provider’s functions.
+
+(2) [Regulations 23](#DLM55373), [25](#DLM55378), and [47](#DLM55975) do not apply to an individual who is doing 1 or both of the following:
+
+- (a) supplying a controlled drug to a service provider for the purpose of checking:
+- (b) surrendering a controlled drug to a service provider for the purpose of disposal.
+
+(3) Subclause (1) is subject to the conditions of the service provider’s licence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52A: inserted, on 5 May 2022, by [regulation 22](../2022/93-misuse-of-drugs-drug-and-substance-checking-service-providers-regulations-2022.md#LMS666215) of the Misuse of Drugs (Drug and Substance Checking Service Providers) Regulations 2022 (SL 2022/93).
+
+</details>
+
 <a id="DLM55992"></a>
 
 #### 53 Transitional
@@ -1759,7 +1776,7 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Drug and Substance Checking Legislation Act 2021 (2021 No 50): [section 21](../../../act/public/2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS533264)
+Misuse of Drugs (Drug and Substance Checking Service Providers) Regulations 2022 (SL 2022/93): [Part 3](../2022/93-misuse-of-drugs-drug-and-substance-checking-service-providers-regulations-2022.md#LMS666216)
 
 Misuse of Drugs (Medicinal Cannabis) Regulations 2019 (LI 2019/321): [regulations 87–89](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS285401)
 
