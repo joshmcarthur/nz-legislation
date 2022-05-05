@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Takeovers Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2022-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 5 May 2022
 
 **Assent:** 28 September 1993
 
@@ -616,7 +616,7 @@ The object of this Act is to—
 - (a) holds in relation to the exercise of the Panel's powers, or the performance of its functions and duties; and
 - (b) considers may assist the Commerce Commission in the exercise of the Commerce Commission's powers, or the performance of its functions and duties, in respect of the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438).
 
-(2) The Panel may use any information, or a copy of any document, provided to it by the Commerce Commission under [section 48A](../1986/121-fair-trading-act-1986.md#DLM97348) of the Fair Trading Act 1986 in the Panel's exercise of its powers, or the performance of its functions and duties.
+(2) The Panel may use any information, or a copy of any document, provided to it by the Commerce Commission under [section 99AA](../1986/5-commerce-act-1986.md#LMS691687) of the Commerce Act 1986 in the Panel's exercise of its powers, or the performance of its functions and duties.
 
 (3) This section applies despite anything to the contrary in any contract, deed, or document.
 
@@ -625,6 +625,7 @@ The object of this Act is to—
 <details><summary>Amendment history</summary>
 
 - Section 15B: replaced, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 15B(2): amended, on 5 May 2022, by [section 46(2)](../2022/11-commerce-amendment-act-2022.md#LMS446259) of the Commerce Amendment Act 2022 (2022 No 11).
 - Section 15B(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
@@ -3434,6 +3435,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Commerce Amendment Act 2022 (2022 No 11): [section 46](../2022/11-commerce-amendment-act-2022.md#LMS446259)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
