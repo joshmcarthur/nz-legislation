@@ -9,9 +9,9 @@ assent: "1953-10-30"
 
 # Wildlife Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2022-05-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 6 May 2022
 
 **Assent:** 31 October 1953
 
@@ -1762,7 +1762,7 @@ provided that it shall be lawful for any person, pursuant to the prior written a
 
 (7) Any ranger appointed under subsection (2) shall, on the expiration of the term of his appointment, or on the sooner expiry of his appointment by removal from office or resignation, surrender to the Director-General his warrant of appointment.
 
-(8) No person appointed by the Director-General under this section to be a ranger shall by virtue of that appointment be deemed to be employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+(8) No person appointed by the Director-General under this section to be a ranger shall by virtue of that appointment be deemed to be employed in the service of the Sovereign for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 (9) Every person (not being a constable) who at the commencement of this Act holds an appointment as a ranger under section 35 of the Animals Protection and Game Act 1921–22 shall be deemed to have ceased to hold that appointment as from the commencement of this Act.
 
@@ -1779,6 +1779,7 @@ provided that it shall be lawful for any person, pursuant to the prior written a
 - Section 38(5): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 38(6): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 38(7): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 38(8): editorial change made by the PCO, on 15 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 38(8): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 38(8): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 38(8): amended, on 1 November 1976, by [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
@@ -2004,7 +2005,7 @@ A ranger to whom [section 39A](#DLM7188903) applies may seize any evidential mat
 - (g) with the written consent of the occupier, and subject to the provisions of any other Act, construct and maintain on any land any roads, roadways, tracks, paths, bridges, culverts, ferries, and other means of access necessary for the purposes of this Act:
 - (h) subject to any regulations made under this Act, regulate, control, or prohibit the keeping, breeding, disposing, or farming of any wildlife specified in [Schedule 8](#DLM278701).
 
-(3) All documents that require to be executed for the purposes of this Act by or on behalf of Her Majesty may, unless otherwise provided by this Act, be executed by the Minister, and, if so executed, shall be as valid and effectual as if executed by or on behalf of Her Majesty.
+(3) All documents that require to be executed for the purposes of this Act by or on behalf of the Sovereign may, unless otherwise provided by this Act, be executed by the Minister, and, if so executed, shall be as valid and effectual as if executed by or on behalf of the Sovereign.
 
 <details><summary>Amendment history</summary>
 
@@ -2013,6 +2014,7 @@ A ranger to whom [section 39A](#DLM7188903) applies may seize any evidential mat
 - Section 41(1)(c): amended, on 10 April 1990, by [section 77(1)](../1990/31-conservation-law-reform-act-1990.md#DLM209125) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 41(1)(fa): inserted, on 10 April 1990, by [section 77(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209125) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 41(2)(h): inserted, on 6 December 1983, by section 10 of the Wildlife Amendment Act 1983 (1983 No 48).
+- Section 41(3): editorial change made by the PCO, on 15 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
 </details>
 
@@ -3353,7 +3355,7 @@ Notwithstanding anything to the contrary in [section 25](../2011/81-criminal-pro
 
 #### 70 Forfeitures
 
-(1) Any animal or any part of any animal or any egg or nest of any animal that has been unlawfully caught or killed or taken or unlawfully had in possession is hereby declared to be forfeited to Her Majesty.
+(1) Any animal or any part of any animal or any egg or nest of any animal that has been unlawfully caught or killed or taken or unlawfully had in possession is hereby declared to be forfeited to the Sovereign.
 
 (2) It shall be the duty of every ranger or constable or other authorised person who has seized or otherwise obtained possession of any such animal or part of any animal or egg or nest of any such animal to forward immediate notification thereof to the Director-General (or, in the case of any such animal or part of any animal or egg or nest seized by a fish and game ranger, to the Director), who, on the conviction of any person for unlawfully catching, hunting, killing, or taking the same or having the same in his possession, or, if no such person can be traced within 6 months after the seizure or taking possession, shall, in order to give effect to the forfeiture as aforesaid, give such orders as he thinks fit for the disposal of the thing seized, and those orders shall immediately on receipt thereof be carried out by the person to whom they are given.
 
@@ -3370,6 +3372,7 @@ Notwithstanding anything to the contrary in [section 25](../2011/81-criminal-pro
 
 <details><summary>Amendment history</summary>
 
+- Section 70(1): editorial change made by the PCO, on 15 August 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 70(2): amended, on 25 November 1994, by section 8(a) of the Wildlife Amendment Act 1994 (1994 No 109).
 - Section 70(2): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 70(2): amended, on 21 October 1959, by section 12 of the Wildlife Amendment Act 1959 (1959 No 49).
@@ -4231,12 +4234,18 @@ Silvereye (*Zosterops lateralis*)
 - (f) Tuna Nui Station (Hawke’s Bay): 927 ha, more or less, being Lot 1 DP 11019, Lots 5 and 8 DP 24213, Pt Lot 1 DP 7979, Lot 2 DP 350254, Lots 1 and 2 DP 460372, Lots 2–4 DP 24212, Lot 2 DP 307838, and Lot 1 DP 365103:
 - (g) Ngamatea Station (Waiouru): 1257 ha, more or less, being the area encompassed within a 2,000 m radius of the point of latitude 39°25′08.76″S and longitude 176°08′53.82″E:
 - (h) Wharehunga (Waipukurau): 487 ha, more or less, being Lots 2 and 3 DP 339686, and Section 13 Block VIII Takapau SD:
+- (ha) Poronui (Taharua Valley): 6,449 ha, more or less, being the land recorded in records of title SA33D/399, SA51D/718, SA61A/148, and SA72C/660:
+- (hb) Olrig and Whanakino (Maraekakaho): 1,623 ha, more or less, being Lot 2 DP 535991, Lot 3 DP 22254, Lot 5 DP 321684, Lot 1 DP 26344, Lots 3 and 4 DP 8713, and Sections 3 and 5 SO Plan 10203:
 
 **Wellington Fish and Game Region**
 
 - (i) Rathmoy (Hunterville): (a) 1531 ha, more or less, being Certificates of Title WN40B/749, WN40B/748, WN52D/111, WN432/197, WN40C/405, WN538/44, WN538/45, WN538/46, WN5D/245, WN5D/244, WN257/17, WN33D/15, WN319/55, WN188/149, WN538/43, WN50D/387, WN441/119, and WN264/131, and Pt Lot 1 DP 5613, Lot 2 DP 326478, and Lots 90–99 DP 297; and (b) adjoining land 64 ha, more or less, being Sections 125–128 Blk VII Ongo SD and Pt Lot 3 DP 2689; and (c) adjoining land 21 ha, more or less, being Pt Lot 8A DP 309, Pt Lot 2 DP 2689, and Section 102 Blk VII Ongo SD:
 - (j) Te Para Hut (Taihape): 128 ha, more or less, being Lots 1 and 2 DP 58801 Block VI Hautapu SD:
 - (k) Papanui (Wellington): 302 ha, more or less, being Lot 3 DP 423315:
+
+**Nelson/Marlborough Fish and Game Region**
+
+- (ka) Ugbrooke (Lower Dashwood): 75 ha, more or less, being Lots 1 and 2 DP 520801 and Lot 3 DP 446989:
 
 **West Coast Fish and Game Region**
 
@@ -4251,6 +4260,15 @@ Silvereye (*Zosterops lateralis*)
 **Otago Fish and Game Region**
 
 - (p) Rough Ridge (Oturehua): 841 ha, more or less, being Section 3 Block VI Poolburn SD and Section 2 Block XVII, Section 24 Block XVI, Pt Section 10 Block XVI, and Section 42 Block XVI Blackstone SD.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 2 paragraph (ha): inserted, on 6 May 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/122-wildlife-order-2022.md#LMS675894) of the Wildlife Order 2022 (SL 2022/122).
+- Schedule 3 Part 2 paragraph (hb): inserted, on 6 May 2022, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2022/122-wildlife-order-2022.md#LMS675894) of the Wildlife Order 2022 (SL 2022/122).
+- Schedule 3 Part 2 paragraph (ka) heading: inserted, on 6 May 2022, by [clause 5(2)](../../../secondary-legislation/pco-drafted/2022/122-wildlife-order-2022.md#LMS675894) of the Wildlife Order 2022 (SL 2022/122).
+- Schedule 3 Part 2 paragraph (ka): inserted, on 6 May 2022, by [clause 5(2)](../../../secondary-legislation/pco-drafted/2022/122-wildlife-order-2022.md#LMS675894) of the Wildlife Order 2022 (SL 2022/122).
+
+</details>
 
 <a id="DLM278567"></a>
 
@@ -4914,6 +4932,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Wildlife Order 2022](../../../secondary-legislation/pco-drafted/2022/122-wildlife-order-2022.md#LMS675886) (SL 2022/122)
 
 Secondary Legislation Act 2021 (2021 No 7) [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
