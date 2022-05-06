@@ -10,7 +10,9 @@ gazetted: "2020-04-15"
 
 # Epidemic Preparedness (Employment Relations Act 2000—Collective Bargaining) Immediate Modification Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/61-epidemic-preparedness-employment-relations-act-2000collective-bargaining.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/61-epidemic-preparedness-employment-relations-act-2000collective-bargaining.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/61-epidemic-preparedness-employment-relations-act-2000collective-bargaining.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/61/en/2020-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/61-epidemic-preparedness-employment-relations-act-2000collective-bargaining.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/61-epidemic-preparedness-employment-relations-act-2000collective-bargaining.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/61-epidemic-preparedness-employment-relations-act-2000collective-bargaining.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/61/en/2022-05-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 May 2022
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,18 @@ Patsy Reddy, Governor-General
 At Wellington this 14th day of April 2020
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Epidemic Preparedness (Employment Relations Act 2000—Collective Bargaining) Immediate Modification Order 2020: revoked, on 6 May 2022, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/94-epidemic-preparedness-employment-relations-act-2000collective-bargaining.md) of the Epidemic Preparedness (Employment Relations Act 2000—Collective Bargaining) Immediate Modification Order Revocation Order 2022 (SL 2022/94).
+
+</details>
 
 This order is made under [section 15](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404495) of the [Epidemic Preparedness Act 2006](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404458)—
 
@@ -187,8 +201,26 @@ Immediate modifications are required to the [Employment Relations Act 2000](../.
 - in the case of collective agreements which would otherwise have expired, but are still in force for 12 months after expiry, modify the 12-month period to exclude any period covered by the Epidemic Notice if the 12-month period would otherwise end while the Epidemic Notice is in force or up to 3 months after it expires or is revoked; and
 - allow the union to notify the other intended party or parties to a collective agreement of a new ratification procedure to ratify the collective agreement (eg, online balloting, videoconferencing or teleconferencing) if a union has committed at the outset of collective bargaining to a ratification procedure that is no longer practicable (eg, in-person ratification meetings).
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 15 April 2020.
 
-This order is administered by the Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Epidemic Preparedness (Employment Relations Act 2000—Collective Bargaining) Immediate Modification Order 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Epidemic Preparedness (Employment Relations Act 2000—Collective Bargaining) Immediate Modification Order Revocation Order 2022 (SL 2022/94): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/94-epidemic-preparedness-employment-relations-act-2000collective-bargaining.md)
