@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2022-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 10 May 2022
 
 **Assent:** 10 August 1993
 
@@ -53,6 +53,8 @@ An Act to consolidate and amend the Race Relations Act 1971 and the Human Rights
 **Commissioner** means a member of the Commission
 
 **Director of Human Rights Proceedings** or **Director** means the Director of Human Rights Proceedings or alternate Director of Human Rights Proceedings appointed under [section 20A](#DLM304432)
+
+**disability assist dog** has the same meaning as in [section 2](../1996/13-dog-control-act-1996.md#DLM374415) of the Dog Control Act 1996
 
 **dispose**, in [sections 53](#DLM304632) and [54](#DLM304633), includes sell, assign, lease, let, sublease, sublet, license, or mortgage, and agree to dispose
 
@@ -104,6 +106,7 @@ An Act to consolidate and amend the Race Relations Act 1971 and the Human Rights
 - Section 2(1) **actuary**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) **Chief Commissioner**: amended, on 15 June 2016, by [section 5(1)](../2016/28-human-rights-amendment-act-2016.md#DLM4097513) of the Human Rights Amendment Act 2016 (2016 No 28).
 - Section 2(1) **Commission**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 2(1) **disability assist dog**: inserted, on 10 May 2022, by [section 4](../2022/18-human-rights-disability-assist-dogs-non-discrimination-amendment-act-2022.md#LMS477424) of the Human Rights (Disability Assist Dogs Non-Discrimination) Amendment Act 2022 (2022 No 18).
 - Section 2(1) **Equal Employment Opportunities Commissioner**: repealed, on 15 June 2016, by [section 5(2)](../2016/28-human-rights-amendment-act-2016.md#DLM4097513) of the Human Rights Amendment Act 2016 (2016 No 28).
 - Section 2(1) **Race Relations Commissioner**: repealed, on 15 June 2016, by [section 5(2)](../2016/28-human-rights-amendment-act-2016.md#DLM4097513) of the Human Rights Amendment Act 2016 (2016 No 28).
 - Section 2(1) **relative** paragraph (a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -990,7 +993,7 @@ The purpose of this Part is to provide that, in general, an act or omission that
   - (iii) psychiatric illness:
   - (iv) intellectual or psychological disability or impairment:
   - (v) any other loss or abnormality of psychological, physiological, or anatomical structure or function:
-  - (vi) reliance on a guide dog, wheelchair, or other remedial means:
+  - (vi) reliance on a disability assist dog, wheelchair, or other remedial means:
   - (vii) the presence in the body of organisms capable of causing illness:
 - (i) age, which means,—
   - (i) for the purposes of [sections 22 to 41](#DLM304483) and [section 70](#DLM304664) and in relation to any different treatment based on age that occurs in the period beginning with 1 February 1994 and ending with the close of 31 January 1999, any age commencing with the age of 16 years and ending with the date on which persons of the age of the person whose age is in issue qualify for national superannuation under [section 7](../2001/84-new-zealand-superannuation-act-2001.md#DLM113987) of the New Zealand Superannuation and Retirement Income Act 2001 (irrespective of whether or not the particular person qualifies for national superannuation at that age or any other age):
@@ -1017,6 +1020,7 @@ The purpose of this Part is to provide that, in general, an act or omission that
 <details><summary>Amendment history</summary>
 
 - Section 21(1)(b): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 21(1)(h)(vi): amended, on 10 May 2022, by [section 5](../2022/18-human-rights-disability-assist-dogs-non-discrimination-amendment-act-2022.md#LMS477425) of the Human Rights (Disability Assist Dogs Non-Discrimination) Amendment Act 2022 (2022 No 18).
 - Section 21(1)(i)(i): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 21(1)(i)(i): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
 - Section 21(1)(k)(ii): substituted, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
@@ -5544,6 +5548,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Human Rights (Disability Assist Dogs Non-Discrimination) Amendment Act 2022](../2022/18-human-rights-disability-assist-dogs-non-discrimination-amendment-act-2022.md#LMS477414) (2022 No 18)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
