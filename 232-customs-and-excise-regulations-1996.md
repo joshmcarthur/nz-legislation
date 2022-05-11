@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2022-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2022-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 March 2022
+**Version as at:** 11 May 2022
 
 Michael Hardie Boys, Governor General
 
@@ -4745,6 +4745,75 @@ Regulation 71E revoked on 25 March 2022.
 
 *\[Revoked\]*
 
+<a id="LMS692739"></a>
+
+#### 71E Refunds and remissions of interest and penalty due to COVID-19
+
+(1) For the purposes of [section 171](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245174) of the Act, this regulation prescribes certain circumstances in which the chief executive must remit or refund any interest or penalty that is payable by a duty payer under [subpart 8](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245103) of Part 3 of the Act.
+
+(2) The chief executive must remit or refund the interest or penalty if—
+
+- (a) the payment date for the duty in respect of which the interest or penalty is (or was) payable is on or after 25 March 2022; and
+- (b) in the case of interest, the interest accrued on or after 25 March 2022; and
+- (c) the duty payer’s ability to pay the duty before the close of the payment date is (or was) significantly adversely affected by the effects of COVID-19; and
+- (d) the duty payer notifies Customs, before, on, or as soon as is reasonably practicable after the payment date, that they are or were unable to pay the duty before the close of the payment date for the reason specified in paragraph (c); and
+- (e) the chief executive is satisfied with the duty payer’s explanation; and
+- (f) either—
+  - (i) the duty payer paid the duty (after the payment date); or
+  - (ii) the chief executive is satisfied that the duty will be paid as soon as practicable.
+
+(3) In this regulation, **payment date** has the meaning given in [section 160(2), (4), or (6)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245124) of the Act (as applicable).
+
+(4) This regulation is revoked on 25 March 2024.
+
+2024-03-25
+
+[Customs and Excise (Refunds and Remissions) Amendment Regulations 2022](../2022/129-customs-and-excise-refunds-and-remissions-amendment-regulations-2022.md#LMS684423)
+
+<details><summary>Amendment history</summary>
+
+- Section 71E: inserted, on 11 May 2022, by [regulation 4](../2022/129-customs-and-excise-refunds-and-remissions-amendment-regulations-2022.md#LMS684437) of the Customs and Excise (Refunds and Remissions) Amendment Regulations 2022 (SL 2022/129).
+
+</details>
+
+<a id="LMS692751"></a>
+
+#### 71F Refunds and remissions of interest and penalty due to March 2022 reduction in fuel excise duty
+
+(1) For the purposes of [section 171](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245174) of the Act, this regulation prescribes certain circumstances in which the chief executive must remit or refund any interest or penalty that is payable by a duty payer under [subpart 8](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245103) of Part 3 of the Act.
+
+(2) The chief executive must remit or refund the interest or penalty if—
+
+- (a) the payment date for the duty in respect of which the interest or penalty is (or was) payable relates to fuel stocks of the duty payer held in New Zealand immediately before the close of 14 March 2022; and
+- (b) in the case of interest, the interest accrued on or after 15 March 2022; and
+- (c) the duty payer’s ability to pay the duty before the close of the payment date is (or was) affected by the effects of the FED reduction on their cashflow; and
+- (d) the duty payer notifies Customs, before, on, or as soon as is reasonably practicable after the payment date, that they are or were not reasonably able to pay the duty before the close of the payment date for the reason specified in paragraph (c); and
+- (e) the chief executive is satisfied with the duty payer’s explanation; and
+- (f) the duty payer provides evidence satisfactory to the chief executive that they have reduced the amount that any person must pay them in relation to the fuel stocks by the same or a substantially similar amount as the FED reduction; and
+- (g) either—
+  - (i) the duty payer paid the duty (after the payment date); or
+  - (ii) the chief executive is satisfied that the duty will be paid as soon as practicable.
+
+(3) In this regulation,—
+
+**FED reduction** means the reduction in the excise duty or excise-equivalent duty rates relating to fuel (**FED**) that came into effect on 15 March 2022
+
+**fuel** means a motor spirit as defined in [clause 23(3)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040047) of Schedule 3 of the Act
+
+**payment date** has the meaning given in [section 160(2), (4), or (6)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245124) of the Act (as applicable).
+
+(4) This regulation is revoked on 25 March 2023.
+
+2023-03-25
+
+[Customs and Excise (Refunds and Remissions) Amendment Regulations 2022](../2022/129-customs-and-excise-refunds-and-remissions-amendment-regulations-2022.md#LMS684423)
+
+<details><summary>Amendment history</summary>
+
+- Section 71F: inserted, on 11 May 2022, by [regulation 4](../2022/129-customs-and-excise-refunds-and-remissions-amendment-regulations-2022.md#LMS684437) of the Customs and Excise (Refunds and Remissions) Amendment Regulations 2022 (SL 2022/129).
+
+</details>
+
 <a id="DLM221271"></a>
 
 ## Part 9 Customs rulings
@@ -6717,6 +6786,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Customs and Excise (Refunds and Remissions) Amendment Regulations 2022](../2022/129-customs-and-excise-refunds-and-remissions-amendment-regulations-2022.md#LMS684423) (SL 2022/129)
 
 [Customs and Excise (Rules of Origin—Harmonised System and Other Matters) Amendment Regulations 2021](../2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md#LMS611052) (SL 2021/422)
 
