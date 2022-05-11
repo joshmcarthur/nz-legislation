@@ -10,9 +10,9 @@ gazetted: "2022-03-17"
 
 # Russia Sanctions Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2022-05-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2022-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 May 2022
+**Version as at:** 11 May 2022
 
 Cindy Kiro, Governor-General
 
@@ -102,6 +102,11 @@ These regulations apply to—
 
 **owns or controls** has the meaning set out in subclause (3)
 
+**relative**, in relation to a sanctioned person, means—
+
+- (a) the sanctioned person’s spouse, civil union partner, or de facto partner; or
+- (b) any child, stepchild, sibling, step-sibling, parent, or step-parent of the sanctioned person
+
 **senior manager**, in relation to an entity, has the meaning set out in subclause (4)
 
 **specified country** means—
@@ -135,6 +140,7 @@ These regulations apply to—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 5(1) **relative**: inserted, on 11 May 2022, by [regulation 4](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689658) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
 - Regulation 5(3)(b)(i): amended, on 20 April 2022, by [regulation 5](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS676245) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
 - Regulation 5(3)(b)(ii): amended, on 20 April 2022, by [regulation 5](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS676245) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
 - Regulation 5(3)(b)(iii): amended, on 20 April 2022, by [regulation 5](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS676245) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
@@ -339,14 +345,21 @@ These regulations are revoked at the close of 17 March 2025.
 
 (1) This regulation applies to a person who is, or is in a class of persons that is, listed in [Schedule 2](#LMS659655) as a person or class sanctioned by this regulation (a **sanctioned person**).
 
-(2) A New Zealand person must not deal with services that are—
+(2) A New Zealand person must not deal with a service that is—
 
 - (a) provided by a sanctioned person; or
 - (b) provided to, or for the benefit of, a sanctioned person.
 
+(3) However,—
+
+- (a) subclause (2)(b) does not apply to an online service that is available, free of charge, to the public:
+- (b) despite subclause (2)(b), a New Zealand person who is not a sanctioned person may use or receive a service that is also provided to, or for the benefit of, a sanctioned person.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 11(1): amended, on 20 April 2022, by [regulation 11](114-russia-sanctions-amendment-regulations-no-2-2022.md#LMS673329) of the Russia Sanctions Amendment Regulations (No 2) 2022 (SL 2022/114).
+- Regulation 11(2): amended, on 11 May 2022, by [regulation 5(1)](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689659) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
+- Regulation 11(3): inserted, on 11 May 2022, by [regulation 5(2)](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689659) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
 
 </details>
 
@@ -635,6 +648,7 @@ Part 5 subpart 1
 | **Persons and classes of persons who are sanctioned** | **Regulations that sanction person or class** |
 | --- | --- |
 | *Part 1: Entities* |  |
+| 85th Main Special Service Centre (GTsSS) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Alfa-Bank | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Army of the Southeast | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Bank Otkritie | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -649,11 +663,13 @@ Part 5 subpart 1
 | GenBank | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Industrial Savings Bank | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | International Union of Public Associations “Great Don Army” | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Internet Research Agency | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Joint-Stock Company Almaz-Antey Corporation | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | JSC 558 Aircraft Repair Plant | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | JSC Integral | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | JSC Research and Production Corporation UralVagonZavod | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Kronshtadt Group | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Main Centre for Special Technologies (GTsST) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Makeyev Rocket Design Bureau | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Minsk Wheeled Tractor Plant (MZKT) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Novikombank | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -689,6 +705,7 @@ Part 5 subpart 1
 | Aleksandr Vasilyevich Bortnikov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aleksandr Vladimirovich Gutsan | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aleksandr Yurievich Timofeev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Aleksei Viktorovich Pimanov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aleksey Konstantinovich Pushkov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aleksey Vladimirovich Zavizon | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aleksey Vyacheslavovich Karyakin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -746,7 +763,7 @@ Part 5 subpart 1
 | Evgeny Vladimirovich Manuilov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Fedir Dmitrievich Berezin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Galina Alekseyevna Tokareva | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
-| Galina Utyutina | [r 7](#LMS659631) |
+| Galina Ulyutina | [r 7](#LMS659631) |
 | Gennadiy Timchenko | [r 7](#LMS659631) |
 | Gennady Valeryevich Zhidko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Georgieva Elena Aleksandrovna | [r 7](#LMS659631) |
@@ -754,9 +771,11 @@ Part 5 subpart 1
 | Igor Anatolyevich Komarov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Igor Arkadyevich Rotenberg | [r 7](#LMS659631) |
 | Igor Evgenevich Kakidzyanov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Igor Evgenievich Konashenkov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Igor Ivanovich Sechin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Igor Ivanovich Shuvalov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Igor Nikolaevich Bezler | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Igor Olegovich Kostyukov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Igor Olegovich Shchegolev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Igor Vladimirovich Osipov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Igor Vsevolodovich Girkin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -780,6 +799,7 @@ Part 5 subpart 1
 | Maria Zakharova | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Maxim Alexandrovich Svidchenko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Maxim Gennadyevich Reshetnikov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Mikhail Anatolyevich Sinelin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Mikhail Maratovich Fridman | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Mikhail Vladimirovich Degtyarev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Mikhail Vladimirovich Mishustin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -790,6 +810,7 @@ Part 5 subpart 1
 | Nikolay Aleksandrovich Pankov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Nikolay Anatolyevich Yevmenov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Nikolay Patrushev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Oleg Borisovich Dobrodeev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oleg Konstantinovich Akimov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oleg Leonydovych Salyukov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oleg Vladimirovich Deripaska | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -874,13 +895,23 @@ Part 5 subpart 1
 | A member of the Federation Council of the Federal Assembly of the Russian Federation who voted in favour of the recognition of the independence of Donetsk and Luhansk on 22 February 2022 | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | A member of the State Duma of the Russian Federation who voted in favour of the recognition of the independence of Donetsk and Luhansk on 15 February 2022 | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | An associate of a person listed in Part 1 or Part 2 of this schedule as a person sanctioned by [regulation 8](#LMS659634) | [r 8](#LMS659634) |
+| A relative of a person listed in Part 2 of this schedule as a person sanctioned by [regulation 8](#LMS659634) | [r 8](#LMS659634) |
 | An associate of a person listed in Part 1 or Part 2 of this schedule as a person sanctioned by [regulation 9](#LMS659636) | [r 9](#LMS659636) |
+| A relative of a person listed in Part 2 of this schedule as a person sanctioned by [regulation 9](#LMS659636) | [r 9](#LMS659636) |
 | An associate of a person listed in Part 1 or Part 2 of this schedule as a person sanctioned by [regulation 10](#LMS659640) | [r 10](#LMS659640) |
+| A relative of a person listed in Part 2 of this schedule as a person sanctioned by [regulation 10](#LMS659640) | [r 10](#LMS659640) |
 | An associate of a person listed in Part 1 or Part 2 of this schedule as a person sanctioned by [regulation 10A](#LMS681154) | [r 10A](#LMS681154) |
+| A relative of a person listed in Part 2 of this schedule as a person sanctioned by [regulation 10A](#LMS681154) | [r 10A](#LMS681154) |
 | An associate of a person listed in Part 1 or Part 2 of this schedule as a person sanctioned by [regulation 11](#LMS659645) | [r 11](#LMS659645) |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 11 May 2022, by [regulation 6](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689660) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
+- Schedule 2: amended, on 11 May 2022, by [regulation 7](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689661) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
+- Schedule 2: amended, on 11 May 2022, by [regulation 8(1)](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689666) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
+- Schedule 2: amended, on 11 May 2022, by [regulation 8(2)](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689666) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
+- Schedule 2: amended, on 11 May 2022, by [regulation 8(3)](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689666) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
+- Schedule 2: amended, on 11 May 2022, by [regulation 8(4)](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689666) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
 - Schedule 2: amended, on 3 May 2022, by [regulation 4(1)](126-russia-sanctions-amendment-regulations-no-3-2022.md#LMS686220) of the Russia Sanctions Amendment Regulations (No 3) 2022 (SL 2022/126).
 - Schedule 2: amended, on 3 May 2022, by [regulation 4(2)](126-russia-sanctions-amendment-regulations-no-3-2022.md#LMS686220) of the Russia Sanctions Amendment Regulations (No 3) 2022 (SL 2022/126).
 - Schedule 2: amended, on 3 May 2022, by [regulation 4(3)](126-russia-sanctions-amendment-regulations-no-3-2022.md#LMS686220) of the Russia Sanctions Amendment Regulations (No 3) 2022 (SL 2022/126).
@@ -1154,6 +1185,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Russia Sanctions Amendment Regulations (No 4) 2022](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689650) (SL 2022/128)
 
 [Russia Sanctions Amendment Regulations (No 3) 2022](126-russia-sanctions-amendment-regulations-no-3-2022.md#LMS686214) (SL 2022/126)
 
