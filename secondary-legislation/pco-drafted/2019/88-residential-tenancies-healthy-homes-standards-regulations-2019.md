@@ -10,9 +10,9 @@ gazetted: "2019-05-14"
 
 # Residential Tenancies (Healthy Homes Standards) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/88/en/2021-02-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/88/en/2022-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 February 2021
+**Version as at:** 12 May 2022
 
 Patsy Reddy, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 13th day of May 2019
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Housing and Urban Development.
 
@@ -63,11 +63,17 @@ These regulations are the Residential Tenancies (Healthy Homes Standards) Regula
 
 **bathroom** means a domestic living space in which a bath or shower is installed
 
+**building consent** has the same meaning as in [section 7(1)](../../../act/public/2004/72-building-act-2004.md#DLM306054) of the Building Act 2004
+
 **building element** means a wall, floor, ceiling, window, skylight, roof, door, or other built component of any premises
+
+**conditioned space** means a space within a building that is designed or built with the intention that it may be directly or indirectly heated or cooled for occupant comfort
 
 **domestic living space** means an interior space of a building that is a space for activities normally associated with domestic living
 
 **extractor fan** means an extractor fan that vents extracted air to the outdoors
+
+**geothermal energy** has the same meaning as in [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **habitable space** means a domestic living space excluding any bathroom, laundry, toilet, pantry, walk-in wardrobe, corridor, hallway, lobby, clothes-drying room, or other space of a specialised nature occupied neither frequently nor for extended periods
 
@@ -80,6 +86,16 @@ These regulations are the Residential Tenancies (Healthy Homes Standards) Regula
 **living room** means a room that consists of, or includes, a habitable space that is for use, or could reasonably be expected to be used, for general everyday living, whether as a lounge room, dining room, sitting room, family room, or other similar use
 
 **main living room**, in relation to residential premises, has the meaning set out in [regulation 8(2) or (3)](#LMS167144)
+
+**modern dwelling**, in relation to premises or a tenancy building, means premises or a tenancy building that first received building consent—
+
+- (a) on or after the following date for its zone:
+  - (i) 30 September 2008, for zone 1:
+  - (ii) 30 June 2008, for zone 2:
+  - (iii) 31 October 2007, for zone 3; or
+- (b) before the applicable date in paragraph (a) if—
+  - (i) insulation and glazing have been installed throughout the thermal envelope of the premises or tenancy building; and
+  - (ii) the insulation and glazing meets or exceeds NZS 4218:2009 for that zone
 
 **not reasonably practicable to install** has the meaning set out in [regulation 4](#LMS173470)
 
@@ -95,9 +111,26 @@ These regulations are the Residential Tenancies (Healthy Homes Standards) Regula
 
 **qualifying underfloor insulation** has the meaning set out in [regulation 16](#LMS165844)
 
+**qualifying ventilation** means—
+
+- (a) mechanical ventilation that—
+  - (i) is designed to vent extracted air continuously from residential premises to the outdoors; and
+  - (ii) for a kitchen or bathroom, extracts the air directly from the room; and
+  - (iii) was installed in premises or a tenancy building that first received building consent on or after 1 November 2019; and
+  - (iv) was part of the original building consent for the premises or tenancy building; and
+  - (v) continues to meet the requirements of the building consent; or
+- (b) mechanical ventilation that—
+  - (i) is designed to vent extracted air continuously from residential premises to the outdoors; and
+  - (ii) for a kitchen or bathroom, extracts the air directly from the room; and
+  - (iii) is designed to provide ventilation for multiple rooms; and
+  - (iv) for a kitchen, has an exhaust capacity of at least 12 ℓ/s; and
+  - (v) for a bathroom, has an exhaust capacity of at least 10 ℓ/s
+
 **qualifying window or door** has the meaning set out in [regulation 21(3)](#LMS147230)
 
 **R-value**, in relation to insulation, means its thermal resistance (in °Cm<sup>2</sup>/W), being the air temperature difference (in °C) needed to produce unit heat flux (in W/m<sup>2</sup>) through unit area (in m<sup>2</sup>) of the material under steady conditions
+
+**relevant apartment** means premises in a tenancy building that consists of 3 storeys or more and contains 6 or more commercial or residential premises
 
 **required heating capacity** has the meaning set out in [regulation 10(1)](#LMS167168)
 
@@ -108,15 +141,41 @@ These regulations are the Residential Tenancies (Healthy Homes Standards) Regula
 
 **section 13A statement** has the meaning set out in [regulation 33](#LMS147179)
 
+**suitably qualified specialist** means—
+
+- (a) a chartered professional engineer within the meaning set out in [section 6](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144826) of the Chartered Professional Engineers of New Zealand Act 2002; or
+- (b) an International Professional Engineer registered with Engineering New Zealand; or
+- (c) a person who—
+  - (i) has completed a tertiary engineering, physics, or building science qualification at New Zealand Qualifications Framework Level 7 or above; and
+  - (ii) has at least 5 years of professional experience in heating system design
+
 **tenancy building**, in relation to residential premises, means,—
 
 - (a) if the premises are part only of a building, that building; or
-- (b) otherwise, the premises.
+- (b) otherwise, the premises
+
+**thermal envelope**, in relation to a building, means the building elements that together enclose all of the conditioned spaces within the building (being so much of the roof (if any) and all of the walls, ceilings, floors, windows, skylights, and doors that separate conditioned spaces from spaces within the building that are not conditioned spaces or from spaces outside the building)
+
+**zone 1**, **zone 2**, and **zone 3** have the same meanings as in Appendix B of NZS 4218:2009.
 
 (2) A reference to insulation being **installed** is a reference to—
 
 - (a) the original installation of the insulation; or
 - (b) if the insulation has been reinstalled on 1 or more occasions, the reinstallation on that occasion or the last of those occasions.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **building consent**: inserted, on 12 May 2022, by [regulation 4](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669816) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Regulation 3(1) **conditioned space**: inserted, on 12 May 2022, by [regulation 4](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669816) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Regulation 3(1) **geothermal energy**: inserted, on 12 May 2022, by [regulation 4](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669816) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Regulation 3(1) **modern dwelling**: inserted, on 12 May 2022, by [regulation 4](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669816) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Regulation 3(1) **qualifying ventilation**: inserted, on 12 May 2022, by [regulation 4](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669816) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Regulation 3(1) **relevant apartment**: inserted, on 12 May 2022, by [regulation 4](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669816) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Regulation 3(1) **suitably qualified specialist**: inserted, on 12 May 2022, by [regulation 4](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669816) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Regulation 3(1) **thermal envelope**: inserted, on 12 May 2022, by [regulation 4](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669816) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Regulation 3(1) **zone 1**, **zone 2**, and **zone 3**: inserted, on 12 May 2022, by [regulation 4](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669816) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+
+</details>
 
 <a id="LMS173470"></a>
 
@@ -186,7 +245,11 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS14
 
 #### 8 Main living room must have qualifying heaters
 
-(1) The main living room of the premises must be heated by 1 or more qualifying heaters with a total heating capacity of at least the required heating capacity for the main living room.
+(1) The main living room of the premises must be heated—
+
+- (a) by 1 or more qualifying heaters with a total heating capacity of at least the required heating capacity for the main living room; or
+- (b) by 1 or more qualifying heaters as assessed under [regulation 10A](#LMS693762); or
+- (c) by geothermal heating as provided in [regulation 10B](#LMS693766).
 
 (2) If the premises are not in a boarding house, the **main living room** of the premises is,—
 
@@ -197,6 +260,12 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS14
 
 - (a) if the facilities (as defined in [section 66B](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM3280887) of the Act) include 1 living room, that living room; or
 - (b) if the facilities include 2 or more living rooms, the largest of them.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(1): replaced, on 12 May 2022, by [regulation 5](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669817) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+
+</details>
 
 <a id="LMS167165"></a>
 
@@ -228,7 +297,10 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS14
 
 #### 10 Required heating capacity
 
-(1) The **required heating capacity** for a living room is the required heating capacity determined in accordance with [Schedule 2](#LMS160629).
+(1) The **required heating capacity** for a living room is—
+
+- (a) determined in accordance with [Schedule 2](#LMS160629); or
+- (b) if [regulation 10A](#LMS693762) is relied upon, as assessed by the specialist in accordance with that regulation.
 
 (2) If a heating capacity calculator is made available,—
 
@@ -242,6 +314,51 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS14
 **construction R-value** has the same meaning as in [Schedule 2](#LMS160629)
 
 **heating capacity calculator** means a tool for determining the required heating capacity of a living room in accordance with [Schedule 2](#LMS160629) that is made publicly available by, or on behalf of, the chief executive on an Internet site maintained by, or on behalf of, the department (as defined in [section 2(1)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM94283) of the Act) or any other department.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1): replaced, on 12 May 2022, by [regulation 6](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669819) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+
+</details>
+
+<a id="LMS693762"></a>
+
+#### 10A Alternative compliance pathway for heating standard
+
+(1) A main living room complies with [regulation 8](#LMS167144) if it is heated by 1 or more qualifying heaters with a total heating capacity of at least the required heating capacity determined in accordance with subclause (2).
+
+(2) For the purposes of this clause, the **required heating capacity** for a living room is the heating capacity that a suitably qualified specialist has assessed as sufficient—
+
+- (a) to heat the living room to at least 18°C; and
+- (b) to do so within 2 hours after an 8-hour period of disuse; and
+- (c) to maintain the living room at 18°C despite the expected transmission, infiltration, and ventilation heat losses of the living room, including heat losses to—
+  - (i) external air; and
+  - (ii) the ground; and
+  - (iii) other parts of the building or any adjoining structure.
+
+(3) The specialist must base the assessment on the assumed external temperature for residential premises in the relevant district set out in [clause 5](#LMS173600) of Schedule 2.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10A: inserted, on 12 May 2022, by [regulation 7](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669823) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+
+</details>
+
+<a id="LMS693766"></a>
+
+#### 10B Geothermal heating system satisfying heating standard
+
+The main living room is regarded as complying with [regulation 8](#LMS167144) if it is heated by a heater that—
+
+- (a) is powered by geothermal energy; and
+- (b) provides direct heat to the main living room; and
+- (c) does not have a stated heating capacity, and for which it is not possible to state its heating capacity.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10B: inserted, on 12 May 2022, by [regulation 7](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669823) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+
+</details>
 
 <a id="LMS167196"></a>
 
@@ -304,7 +421,13 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS14
 
 (3) If insulation was installed on different areas of the ceiling at different times, subclause (1) applies separately to the insulation in each different area.
 
-(4) In this regulation, **zone 1**, **zone 2**, and **zone 3** have the same meanings as in Appendix B of NZS 4218:2009.
+(4) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(4): revoked, on 12 May 2022, by [regulation 8](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669824) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+
+</details>
 
 <a id="LMS165841"></a>
 
@@ -437,33 +560,50 @@ A habitable space need not comply with [regulation 21](#LMS147230) if,—
 
 <a id="LMS148201"></a>
 
-#### 23 Extractor fans for kitchens and bathrooms
+#### 23 Mechanical ventilation standard for kitchens and bathrooms
 
-(1) Each kitchen and bathroom in the premises must have an extractor fan installed in it.
+(1) Each kitchen and bathroom in the premises must have installed in it—
 
-(2) For a kitchen,—
+- (a) an extractor fan; or
+- (b) qualifying ventilation.
+
+(2) For a kitchen that has an extractor fan,—
 
 - (a) the fan and all exhaust ducting must have a diameter of at least 150 mm; or
 - (b) the fan and all exhaust ducting must have an exhaust capacity of at least 50 ℓ/s.
 
-(3) For a bathroom,—
+(3) For a bathroom that has an extractor fan,—
 
 - (a) the fan and all exhaust ducting must have a diameter of at least 120 mm; or
 - (b) the fan and all exhaust ducting must have an exhaust capacity of at least 25 ℓ/s.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 23: replaced, on 12 May 2022, by [regulation 9](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669826) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+
+</details>
+
 <a id="LMS148236"></a>
 
-#### 24 Exemption from extractor fan standards if not reasonably practicable to install
+#### 24 Exemption from mechanical ventilation standard if extractor fan not reasonably practicable to install
 
 (1) A kitchen or bathroom need not comply with [regulation 23](#LMS148201) if all of the following apply:
 
 - (a) at the commencement of the tenancy,—
-  - (i) the room does not have an extractor fan:
-  - (ii) it is not reasonably practicable to install an extractor fan so as to comply with the [regulation 23](#LMS148201):
+  - (i) the room does not have an extractor fan or qualifying ventilation:
+  - (ii) it is not reasonably practicable to install an extractor fan so as to comply with the requirements of [regulation 23(2) and (3)](#LMS148201):
 - (b) when the room was built or converted into a kitchen or bathroom, not having an extractor fan was lawful:
 - (c) if not having an extractor fan was lawful only because the room met alternative ventilation requirements, at the commencement of the tenancy the room still meets those requirements.
 
-(2) This exemption ceases to apply if, during the term of the tenancy, it becomes reasonably practicable to install an extractor fan so as to comply with [regulation 23](#LMS148201).
+(2) This exemption ceases to apply if, during the term of the tenancy, it becomes reasonably practicable to install an extractor fan so as to comply with the requirements of [regulation 23(2) and (3)](#LMS148201).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24 heading: amended, on 12 May 2022, by [regulation 10(1)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669827) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Regulation 24(1)(a): replaced, on 12 May 2022, by [regulation 10(2)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669827) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Regulation 24(2): amended, on 12 May 2022, by [regulation 10(3)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669827) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+
+</details>
 
 <a id="LMS147227"></a>
 
@@ -550,9 +690,16 @@ A habitable space need not comply with [regulation 21](#LMS147230) if,—
 (1) A tenancy building need not comply with [regulation 28](#LMS154200) if, at the commencement of the tenancy,—
 
 - (a) the building does not comply with that regulation; and
-- (b) it is not reasonably practicable to install a ground moisture barrier so as to comply with that regulation.
+- (b) it is not reasonably practicable to install a ground moisture barrier so as to comply with [regulation 28(2)(a)](#LMS154200).
 
-(2) This exemption ceases to apply if, during the term of the tenancy, it becomes reasonably practicable to install a ground moisture barrier so as to comply with [regulation 28](#LMS154200).
+(2) This exemption ceases to apply if, during the term of the tenancy, it becomes reasonably practicable to install a ground moisture barrier so as to comply with [regulation 28(2)(a)](#LMS154200).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(1)(b): amended, on 12 May 2022, by [regulation 11(1)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669828) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Regulation 29(2): amended, on 12 May 2022, by [regulation 11(2)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669828) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+
+</details>
 
 <a id="LMS148392"></a>
 
@@ -636,7 +783,22 @@ Mr L is the landlord of premises that are part of a unit title development. The 
 
 Regulation 6(2)(a), as modified by this regulation, would require Mr L to take all reasonable steps to get consent from the body corporate to install the heat pump.
 
-If Mr L were not able to get consent, paragraph (ba) would require him to comply with the heating standard to the greatest extent reasonably practicable, for example, by installing a different kind of qualifying heater that does not require an external unit, even if its heating capacity is less than the required 3 kW.
+If Mr L were not able to get consent, paragraph (ba) would require him to comply with the heating standard to the greatest extent reasonably practicable, which he might do by installing a different kind of qualifying heater that has a heating capacity of at least 2 kW, such as an electric heater.
+
+(4) For the purposes of applying [regulation 6(2)](#LMS147214) as modified by subclause (3)(b) of this regulation to satisfy the requirement to take all reasonable steps to ensure that heating meets the standard to the greatest extent reasonably practicable, the landlord—
+
+- (a) must not install an unacceptable heater; and
+- (b) if the required heating capacity for the living room is greater than 2.4 kW, must install at least 1 qualifying heater that has a heating capacity of at least 2 kW.
+
+(5) An electric heater referred to in subclause (4)(b) is not an unacceptable heater, despite [regulation 9(2)(c)](#LMS167165).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32 example: amended, on 12 May 2022, by [regulation 12(2)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669829) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Regulation 32(4): inserted, on 12 May 2022, by [regulation 12(1)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669829) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Regulation 32(5): inserted, on 12 May 2022, by [regulation 12(1)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669829) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+
+</details>
 
 <a id="LMS147165"></a>
 
@@ -656,19 +818,49 @@ The statement that is required to be included in a tenancy agreement under [sect
 
 #### 34 Information about heating standard
 
-(1) In relation to [regulation 8](#LMS167144), the section 13A statement must include—
+(1) In relation to [regulation 8](#LMS167144), the section 13A statement must, (subject to subclauses (2) to (5)), include—
 
 - (a) the required heating capacity of the main living room of the premises; and
 - (b) for each qualifying heater that heats the main living room,—
   - (i) the type of heater; and
   - (ii) its heating capacity (in kW).
 
-(2) However, if the main living room does not comply with [regulation 8](#LMS167144) and the landlord relies on the exemption in [regulation 11](#LMS167196) or [12](#LMS169035), the section 13A statement—
+(2) If the main living room does not comply with [regulation 8](#LMS167144) and the landlord relies on the exemption in [regulation 11](#LMS167196) or [12](#LMS169035), the section 13A statement—
 
 - (a) need not include the information required by subclause (1); but
 - (b) must include—
   - (i) a statement to the effect that the main living room is exempt from the requirement to have qualifying heaters and stating which exemption is relied on; and
   - (ii) a brief description of the circumstances giving rise to the exemption.
+
+(3) If the landlord relies on the alternative compliance pathway provided by [regulation 10A](#LMS693762) for the heating of the main living room to comply with [regulation 8](#LMS167144), the section 13A statement—
+
+- (a) must include the information required by subclause (1); and
+- (b) must include—
+  - (i) a statement to the effect that the landlord is relying on [regulation 10A](#LMS693762); and
+  - (ii) the name and relevant qualifications of the specialist who made the assessment; and
+  - (iii) a brief description of the circumstances giving rise to the application of that regulation.
+
+(4) If the landlord relies on [regulation 10B](#LMS693766) for geothermal heating of the main living room to be regarded as complying with [regulation 8](#LMS167144), the section 13A statement—
+
+- (a) need not include the information required by subclause (1); but
+- (b) must include—
+  - (i) a statement to the effect that the landlord is relying on [regulation 10B](#LMS693766); and
+  - (ii) a brief description of the circumstances giving rise to the application of that regulation.
+
+(5) If the landlord relies on the heating capacity formula in [clause 2(2)](#LMS160645) of Schedule 2 for a living room of a modern dwelling or relevant apartment, the section 13A statement must include—
+
+- (a) the information required by subclause (1); and
+- (b) a brief description of the circumstances giving rise to the application of that formula.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34(1): amended, on 12 May 2022, by [regulation 13(1)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669830) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Regulation 34(2): amended, on 12 May 2022, by [regulation 13(2)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669830) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Regulation 34(3): inserted, on 12 May 2022, by [regulation 13(3)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669830) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Regulation 34(4): inserted, on 12 May 2022, by [regulation 13(3)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669830) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Regulation 34(5): inserted, on 12 May 2022, by [regulation 13(3)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669830) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+
+</details>
 
 <a id="LMS182881"></a>
 
@@ -695,12 +887,18 @@ The statement that is required to be included in a tenancy agreement under [sect
 
 (3) If a floor does not comply with [regulation 15](#LMS165841) and the landlord relies on the exemption in [regulation 20](#LMS169006), the section 13A statement—
 
-- (a) need not include the information required by subclause (1)(b)(iii) for that floor; but
+- (a) need not include the information required by subclause (1)(b)(ii) for that floor; but
 - (b) must include—
   - (i) a statement to the effect that the floor’s insulation is exempt from the minimum R-value requirement and compliance with NZS 4246:2016; and
   - (ii) a brief description of the circumstances giving rise to the exemption.
 
 (4) However, the section 13A statement need not include information otherwise required by this regulation if the information is included in the statement that is included in the tenancy agreement under [section 13A(1A)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95024) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35(3)(a): amended, on 12 May 2022, by [regulation 14](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669831) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+
+</details>
 
 <a id="LMS182883"></a>
 
@@ -709,7 +907,9 @@ The statement that is required to be included in a tenancy agreement under [sect
 (1) In relation to [regulations 21](#LMS147230) and [23](#LMS148201), the section 13A statement must include—
 
 - (a) a statement that each habitable space in the premises has 1 or more qualifying windows or doors as required by [regulation 21](#LMS147230); and
-- (b) for each kitchen and bathroom in the premises, the extractor fan’s diameter or exhaust capacity.
+- (b) for each kitchen and bathroom in the premises, whether it has an extractor fan or qualifying ventilation installed in it; and
+- (c) for each kitchen and bathroom in the premises, if any, that has an extractor fan installed in it, the extractor fan’s diameter or exhaust capacity; and
+- (d) for each kitchen and bathroom in the premises, if any, that has qualifying ventilation installed in it, a brief description, including its exhaust capacity, of how the qualifying ventilation meets the definition of **qualifying ventilation** in [regulation 3(1)](#LMS147048).
 
 (2) However, if a habitable space does not comply with [regulation 21](#LMS147230) and the landlord relies on the exemption in [regulation 22](#LMS148144),—
 
@@ -722,8 +922,17 @@ The statement that is required to be included in a tenancy agreement under [sect
 
 - (a) need not include the information required by subclause (1)(b) for that room; and
 - (b) must include—
-  - (i) a statement to the effect that the room is exempt from the requirement to have an extractor fan; and
+  - (i) a statement to the effect that the room is exempt from the mechanical ventilation standard; and
   - (ii) a brief description of the circumstances giving rise to the exemption.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36(1)(b): replaced, on 12 May 2022, by [regulation 15(1)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669833) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Regulation 36(1)(c): inserted, on 12 May 2022, by [regulation 15(1)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669833) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Regulation 36(1)(d): inserted, on 12 May 2022, by [regulation 15(1)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669833) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Regulation 36(3)(b)(i): amended, on 12 May 2022, by [regulation 15(2)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669833) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+
+</details>
 
 <a id="LMS182885"></a>
 
@@ -747,12 +956,18 @@ In relation to [regulations 25](#LMS154159) and [26](#LMS154197), the section 13
 - (a) the tenancy building does not have any enclosed subfloor spaces; or
 - (b) each enclosed subfloor space in the tenancy building has a ground moisture barrier.
 
-(3) However, if an enclosed subfloor space does not comply with [regulation 28](#LMS154200) and the landlord relies on the exemption in [regulation 29](#LMS154201),—
+(3) However, if an enclosed subfloor space does not comply with [regulation 28(2)(a)](#LMS154200) and the landlord relies on the exemption in [regulation 29](#LMS154201),—
 
 - (a) the statement required by subclause (2)(b) may exclude that subfloor space; and
 - (b) the section 13A statement must include—
   - (i) a statement to the effect that the subfloor space is exempt from the requirement to have a ground moisture barrier; and
   - (ii) a brief description of the circumstances giving rise to the exemption.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38(3): amended, on 12 May 2022, by [regulation 16](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669834) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+
+</details>
 
 <a id="LMS182889"></a>
 
@@ -795,7 +1010,10 @@ In relation to [regulations 25](#LMS154159) and [26](#LMS154197), the section 13
 
 - (a) reports or other records of inspections of the premises, tenancy building, or installed or provided things (whether the inspections were done during or before the commencement of the tenancy), including photographs or video recordings:
 - (b) records of any installation, maintenance or repair, or other work carried out at the premises or tenancy building (whether the work was done during or before the commencement of the tenancy):
-- (c) records of calculations of a living room’s required heating capacity (for example, results from a heating capacity calculator (as defined in [regulation 10](#LMS167168))):
+- (c) records of calculations of a living room’s required heating capacity, including the required heating capacity that resulted from the calculations, (for example, results from a heating capacity calculator (as defined in [regulation 10](#LMS167168))):
+- (ca) if the main living room complies with [regulation 8](#LMS167144) by meeting the requirements of [regulation 10A](#LMS693762),—
+  - (i) the name and relevant qualifications of the specialist who made the assessment; and
+  - (ii) a description of how the specialist calculated the required heating capacity:
 - (d) product manuals or other manufacturer’s information relating to installed or provided things:
 - (e) certificates or other documents issued under or for the purposes of an enactment or a bylaw (for example, a code compliance certificate or building warrant of fitness under the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035)):
 - (f) reports or other documents issued by a local authority (as defined in [section 5(1)](../../../act/public/2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002) in relation to the premises or tenancy building (for example, a land information memorandum (LIM) report):
@@ -805,6 +1023,8 @@ In relation to [regulations 25](#LMS154159) and [26](#LMS154197), the section 13
 
 - Regulation 40(1): amended, on 11 February 2021, by [section 82](../../../act/public/2020/59-residential-tenancies-amendment-act-2020.md#LMS298976) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Regulation 40(2)(b): amended, on 11 February 2021, by [section 82](../../../act/public/2020/59-residential-tenancies-amendment-act-2020.md#LMS298976) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Regulation 40(3) **relevant records or documents** paragraph (c): amended, on 12 May 2022, by [regulation 17(1)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669837) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Regulation 40(3) **relevant records or documents** paragraph (ca): inserted, on 12 May 2022, by [regulation 17(2)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669837) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
 
 </details>
 
@@ -939,7 +1159,7 @@ In this Part,—
 
 (1) This clause prescribes times for the purposes of [clause 12(5) and (6)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM7510403) of Schedule 1AA of the Act (which specifies when the healthy homes standards must be complied with).
 
-(2) The prescribed time for a tenancy of a type listed in the following table is the beginning of the day specified in the table as the HH start day for a tenancy of that type.
+(2) The prescribed time for a tenancy of a type listed in the following table, subject to subclause (3), is the beginning of the day specified in the table as the HH start day for a tenancy of that type.
 
 | **Type of tenancy** |  |  | **HH start day** |
 | --- | --- | --- | --- |
@@ -953,9 +1173,22 @@ In this Part,—
 | (b) | if DCT on or after 1 July 2021 but before 2 April 2024 |  | 90th day after DCT |
 | (c) | if DCT on or after 2 April 2024 |  | 1 July 2024 |
 
-(3) The prescribed time for a tenancy, as determined under subclause (2), applies in relation to all the healthy homes standards except the transitional insulation standard (for that standard *see* [clause 3](#LMS168711)).
+(3) The prescribed time for a tenancy, as determined under subclause (2), applies in relation to all the healthy homes standards except—
+
+- (a) the amendments to the heating standard made by the [Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669790) (the **amendment regulations**) in relation to certain general tenancies of modern dwellings or relevant apartments (*see* subclause (3A)); and
+- (b) the transitional insulation standard (for that standard, *see* [clause 3](#LMS168711)).
+
+(3A) Despite subclause (2), for the general tenancy of a modern dwelling or relevant apartment that has an HH start day in the period starting on the date on which the amendment regulations come into force (the **commencement date**) and ending on the date that is 9 months after the commencement date, the date for compliance with the heating standard as amended by the amendment regulations is the date that is 9 months after the commencement date.
 
 (4) In this clause, **DCT** means the date of commencement of the tenancy.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2(2): amended, on 12 May 2022, by [regulation 18(1)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669840) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Schedule 1 clause 2(3): replaced, on 12 May 2022, by [regulation 18(2)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669840) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Schedule 1 clause 2(3A): inserted, on 12 May 2022, by [regulation 18(2)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669840) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+
+</details>
 
 ### Transitional insulation standard
 
@@ -987,9 +1220,9 @@ In this Part,—
 (2) This clause applies if—
 
 - (a) the main living room of residential premises is heated by 1 or more large heaters that were installed before 1 July 2019; and
-- (b) the total heating capacity of those large heaters is at least 90% of the required heating capacity for the living room.
+- (b) the total heating capacity of those large heaters is at least 80% of the required heating capacity for the living room.
 
-(3) [Regulation 8(1)](#LMS167144) applies as if “90% of” were inserted before “the required heating capacity”.
+(3) [Regulation 8(1)](#LMS167144) applies as if “80% of” were inserted before “the required heating capacity”.
 
 (4) If a landlord relies on this clause, the section 13A statement must include—
 
@@ -997,6 +1230,13 @@ In this Part,—
 - (b) a brief description of the circumstances giving rise to the application of this clause.
 
 (5) In this clause, **large heater** means a qualifying heater with a heating capacity of more than 2.4 kW.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4(2)(b): amended, on 12 May 2022, by [regulation 18(3)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669840) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Schedule 1 clause 4(3): amended, on 12 May 2022, by [regulation 18(3)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669840) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+
+</details>
 
 <a id="LMS177949"></a>
 
@@ -1009,7 +1249,7 @@ In this Part,—
 - (a) the required heating capacity for a living room (**amount A**) is more than 2.4 kW; and
 - (b) as at 1 July 2019 there were 1 or more qualifying heaters heating the living room; and
 - (c) the total heating capacity of those heaters (**amount B**) is less than the required heating capacity for the living room; and
-- (d) the difference between amount A and amount B is less than or equal to 1.5 kW.
+- (d) the difference between amount A and amount B is less than or equal to 2.4 kW.
 
 (3) In determining whether another heater, installed on or after 1 July 2019, is an unacceptable heater, [regulation 9(2)(c)](#LMS167165) does not apply.
 
@@ -1017,6 +1257,12 @@ In this Part,—
 
 - (a) a statement to that effect; and
 - (b) a brief description of the circumstances giving rise to the application of this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5(2)(d): amended, on 12 May 2022, by [regulation 18(4)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669840) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+
+</details>
 
 <a id="LMS173277"></a>
 
@@ -1138,21 +1384,24 @@ In this Part,—
 
 **area**, in relation to a building element of a living room, means the area of the face of the building element internal to the living room (but *see also* subclause (2))
 
-**conditioned space** means a space within a building that is designed or built with the intention that it may be directly or indirectly heated or cooled for occupant comfort
-
 **construction R-value** has the same meaning as in NZS 4218:2009 (but *see also* subclause (2))
-
-**thermal envelope**, in relation to a building, means the building elements that together enclose all of the conditioned spaces within the building (being so much of the roof (if any) and all of the walls, ceilings, floors, windows, skylights, and doors that separate conditioned spaces from spaces within the building that are not conditioned spaces or from spaces outside the building)
 
 **window** includes any transparent or translucent area in a building’s thermal envelope other than a skylight.
 
 (2) For the purpose of determining its area or construction R-value, a window, skylight, or door is taken to include its frame and associated joinery.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1(1) **conditioned space**: revoked, on 12 May 2022, by [regulation 19(1)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669847) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Schedule 2 clause 1(1) **thermal envelope**: revoked, on 12 May 2022, by [regulation 19(1)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669847) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+
+</details>
+
 <a id="LMS160645"></a>
 
 #### 2 Required heating capacity
 
-The required heating capacity for a living room is to be calculated using the following formula:
+(1) The required heating capacity for a living room, other than the living room of a modern dwelling or relevant apartment, is to be calculated using the following formula:
 
 h = \[t + v + (f × 40) \] ÷ 1000
 
@@ -1166,6 +1415,25 @@ where—
 
 *f* is the area of the floor of the living room (m<sup>2</sup>).
 
+(2) The required heating capacity for a living room of a modern dwelling or relevant apartment is to be calculated using the following formula:
+
+h = (t + v )× 1.2 ÷ 1,000
+
+where—
+
+*h* is the required heating capacity for the living room (kW)
+
+*t* is the transmission heat loss of the living room (W) calculated under [clause 3](#LMS160664)
+
+*v* is the ventilation heat loss of the living room (W) calculated under [clause 4](#LMS160665).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2(1): amended, on 12 May 2022, by [regulation 19(2)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669847) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Schedule 2 clause 2(2): inserted, on 12 May 2022, by [regulation 19(3)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669847) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+
+</details>
+
 <a id="LMS160664"></a>
 
 #### 3 Transmission heat loss
@@ -1178,11 +1446,11 @@ where—
 
 *t* is the transmission heat loss of the living room (W)
 
-*d* is the transmission heat loss in respect of the living room’s building elements that are part of the tenancy building’s thermal envelope (W), calculated under subclause (2)
+*d* is the transmission heat loss in respect of the living room’s building elements that are part of the tenancy building’s thermal envelope (W/°C), calculated under subclause (2)
 
-*e* is the transmission heat loss in respect of the building elements that form the boundaries of the living room but are not part of the building’s thermal envelope (W), calculated under subclause (3)
+*e* is the transmission heat loss in respect of the building elements that form the boundaries of the living room but are not part of the building’s thermal envelope (W/°C), calculated under subclause (3)
 
-*g* is the temperature adjustment factor for building elements that are not part of the tenancy building’s thermal envelope, being 0.5
+*g* is the temperature adjustment factor for building elements that are not part of the tenancy building’s thermal envelope,—<br>- (a) for a modern dwelling or relevant apartment, being 0.25; or<br>- (b) otherwise, being 0.5
 
 *b* is the required internal temperature, being 18°C
 
@@ -1194,7 +1462,7 @@ where—
 
 where—
 
-*d* is the transmission heat loss in respect of the living room’s building elements that are part of the building’s thermal envelope (W)
+*d* is the transmission heat loss in respect of the living room’s building elements that are part of the building’s thermal envelope (W/°C)
 
 *A<sub>j</sub>* is the area of ceiling j (m<sup>2</sup>)
 
@@ -1232,7 +1500,7 @@ where—
 
 where—
 
-*e* is the transmission heat loss in respect of the building elements that form the boundaries of the living room but are not part of the building’s thermal envelope (W)
+*e* is the transmission heat loss in respect of the building elements that form the boundaries of the living room but are not part of the building’s thermal envelope (W/°C)
 
 *A<sub>q</sub>* is the area of ceiling q (m<sup>2</sup>)
 
@@ -1254,6 +1522,14 @@ where—
 
 (4) For the purposes of subclauses (2) and (3), if a ceiling, wall, or floor consists of 2 or more areas that have different construction R-values, each of those areas is taken to be a separate ceiling, wall, or floor.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3(1): replaced, on 12 May 2022, by [regulation 19(4)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669847) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Schedule 2 clause 3(2) formula item d: amended, on 12 May 2022, by [regulation 19(5)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669847) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+- Schedule 2 clause 3(3) formula item e: amended, on 12 May 2022, by [regulation 19(6)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669847) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+
+</details>
+
 <a id="LMS160665"></a>
 
 #### 4 Ventilation heat loss
@@ -1268,13 +1544,19 @@ where—
 
 *w* is the internal volume of the living room (m<sup>3</sup>)
 
-*y* is the assumed air change rate of the living room, being 1.0
+*y* is the assumed air change rate of the living room,—<br>- (a) for a modern dwelling or relevant apartment, being 0.5; or<br>- (b) otherwise, being 1.0
 
 *z* is the assumed value for the density of air multiplied by the specific heat of air, being 0.34 Wh/m<sup>3</sup>K
 
 *b* is the required internal temperature, being 18°C
 
 *c* is the assumed external temperature for the premises as set out in [clause 5](#LMS173600).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 4: replaced, on 12 May 2022, by [regulation 19(7)](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669847) of the Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022 (SL 2022/109).
+
+</details>
 
 <a id="LMS173600"></a>
 
@@ -1354,25 +1636,29 @@ The assumed external temperature for residential premises is the temperature set
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 14 May 2019.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Residential Tenancies (Healthy Homes Standards) Regulations 2019 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Residential Tenancies (Healthy Homes Standards) Regulations 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2022](../2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md#LMS669790) (SL 2022/109)
 
 Residential Tenancies Amendment Act 2020 (2020 No 59): [section 82](../../../act/public/2020/59-residential-tenancies-amendment-act-2020.md#LMS298976)
 
