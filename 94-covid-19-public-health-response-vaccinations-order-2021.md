@@ -10,9 +10,9 @@ gazetted: "2021-04-28"
 
 # COVID-19 Public Health Response (Vaccinations) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2022-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2022-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 May 2022
+**Version as at:** 15 May 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -359,6 +359,45 @@ An affected person must not carry out certain work unless they are—
 
 </details>
 
+<a id="LMS693874"></a>
+
+#### 7A Certain affected persons not vaccinated or who have not received booster dose authorised to carry out certain work
+
+(1) This clause applies to an affected person if they—
+
+- (a) test positive for COVID-19 at or after 11.59 pm on 15 May 2022 as evidenced by—
+  - (i) definitive laboratory evidence; or
+  - (ii) a positive result from an authorised rapid antigen test; and
+- (b) are not an exempt person.
+
+(2) Despite [clause 7](#LMS487894), the person may carry out certain work, for a period of 100 days after the date on which they receive the evidence specified in subclause (1)(a)(i) or (ii), without having been vaccinated or having received a booster dose.
+
+(3) In this clause,—
+
+**authorised rapid antigen test** means a point-of-care test permitted to be used under the [COVID-19 Public Health Response (Point-of-care Tests) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/66-covid-19-public-health-response-point-of-care-tests-order-2021.md)
+
+**definitive laboratory evidence** means—
+
+- (a) detection of SARS-CoV-2 from a clinical specimen using—
+  - (i) a validated nucleic acid amplification test (NAAT) for COVID-19; or
+  - (ii) a validated single target point of care nucleic acid amplification test (NAAT) for COVID-19; or
+- (b) detection of coronavirus from a clinical specimen using a pan-coronavirus nucleic acid amplification test (NAAT) for COVID-19 and confirmation as SARS-CoV-2 by sequencing; or
+- (c) detection from a clinical specimen of a significant rise in IgG antibody level to SARS-CoV-2 between paired sera; or
+- (d) detection of SARS-CoV-2 from a clinical specimen using a validated laboratory multi-target nucleic acid amplification test (NAAT) for COVID-19
+
+**nucleic acid amplification test (NAAT) for COVID-19** means a test for severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) viral ribonucleic acid using—
+
+- (a) reverse transcription polymerase chain reaction (RT-PCR); or
+- (b) transcription-mediated amplification (TMA).
+
+(4) For the purposes of paragraph (a) of the definition of definitive laboratory evidence, a very weak positive result is only definitive laboratory evidence if the result is confirmed in a second sample.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7A: inserted, at 11.59 pm on 15 May 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/131-covid-19-public-health-response-vaccinations-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2022 (SL 2022/131).
+
+</details>
+
 <a id="LMS522626"></a>
 
 #### 7A Exemption from duty under clause 7
@@ -375,7 +414,11 @@ An affected person must not carry out certain work unless they are—
 
 #### 8 Duties of relevant PCBUs in relation to vaccinations
 
-(1) A relevant PCBU must not allow an affected person (other than an exempt person) to carry out certain work unless satisfied that the affected person is vaccinated and has received a booster dose.
+(1) A relevant PCBU must not allow an affected person to carry out certain work unless satisfied that the person—
+
+- (a) is vaccinated and has received a booster dose; or
+- (b) is an exempt person; or
+- (c) is authorised under [clause 7A](#LMS693874) to carry out the work and has not previously relied on an authorisation under that clause to carry out work while engaged or employed by that PCBU.
 
 (2) A relevant PCBU—
 
@@ -389,9 +432,7 @@ An affected person must not carry out certain work unless they are—
 
 <details><summary>Amendment history</summary>
 
-- Clause 8(1): amended, at 11.59 pm on 23 January 2022, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
-- Clause 8(1): amended, at 11.59 pm on 17 October 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
-- Clause 8(1): amended, at 11.59 pm on 14 July 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
+- Clause 8(1): replaced, at 11.59 pm on 15 May 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/131-covid-19-public-health-response-vaccinations-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2022 (SL 2022/131).
 - Clause 8(2)(a): amended, at 11.59 pm on 23 January 2022, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
 - Clause 8(3): replaced, at 11.59 pm on 23 January 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
 
@@ -474,7 +515,7 @@ An affected person must not carry out certain work unless they are—
 
 (3) The Director-General may give an authorisation in respect of an affected person only if—
 
-- (a) the person has received at least 1 dose of any vaccine for COVID-19 (not being the Janssen vaccine); and
+- (a) the person has received at least 1 dose of any vaccine for COVID-19; and
 - (b) the Director-General is satisfied, taking into account the certain work to be carried out by the person, that the receipt of that vaccine adequately prevents, or limits the risk of,—
   - (i) an outbreak of COVID-19; or
   - (ii) the spread of COVID-19.
@@ -490,6 +531,7 @@ An affected person must not carry out certain work unless they are—
 - Clause 9A: inserted, at 11.59 pm on 17 October 2021, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
 - Clause 9A heading: amended, at 11.59 pm on 23 January 2022, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
 - Clause 9A(2): amended, at 11.59 pm on 23 January 2022, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
+- Clause 9A(3)(a): amended, at 11.59 pm on 15 May 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/131-covid-19-public-health-response-vaccinations-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2022 (SL 2022/131).
 - Clause 9A(3)(a): amended, at 11.59 pm on 1 December 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/384-covid-19-public-health-response-vaccinations-amendment-order-no-5-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 5) 2021 (SL 2021/384).
 - Clause 9A(4): amended, at 11.59 pm on 23 January 2022, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
 
@@ -499,12 +541,10 @@ An affected person must not carry out certain work unless they are—
 
 #### 9B Director-General may grant COVID-19 vaccination exemption
 
-(1) A suitably qualified medical practitioner or nurse practitioner (the **applicant**) may apply to the Director-General for a COVID-19 vaccination exemption on behalf of a person if—
+(1) A suitably qualified medical practitioner or nurse practitioner (the **applicant**) may apply to the Director-General for a COVID-19 vaccination exemption on behalf of an affected person if either or both of the following apply:
 
-- (a) the person belongs to a group specified in Part 6, 7, or 8 of the table in [Schedule 2](#LMS487909); and
-- (b) either or both of the following applies:
-  - (i) the person is not vaccinated:
-  - (ii) the person has not received a booster dose.
+- (a) the person is not vaccinated:
+- (b) the person has not received a booster dose.
 
 (2) An application may be made only on the ground that the person on whose behalf the application is made (the **person**) meets the specified COVID-19 vaccination exemption criteria.
 
@@ -537,7 +577,7 @@ An affected person must not carry out certain work unless they are—
 <details><summary>Amendment history</summary>
 
 - Clause 9B: inserted, at 11.59 pm on 7 November 2021, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
-- Clause 9B(1): replaced, at 11.59 pm on 4 April 2022, by [clause 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
+- Clause 9B(1): replaced, at 11.59 pm on 15 May 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/131-covid-19-public-health-response-vaccinations-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2022 (SL 2022/131).
 - Clause 9B(12): revoked, on 26 November 2021, by [section 18](../../../act/public/2021/51-covid-19-response-vaccinations-legislation-act-2021.md#LMS603438) of the COVID-19 Response (Vaccinations) Legislation Act 2021 (2021 No 51).
 
 </details>
@@ -620,11 +660,17 @@ An affected person must not carry out certain work unless they are—
 - (a) the relevant PCBU; and
 - (b) an enforcement officer on request.
 
+(4) An affected person who carries out certain work for a relevant PCBU must, if they are authorised under [clause 7A](#LMS693874) to carry out the work, provide the following to the relevant PCBU:
+
+- (a) the definitive laboratory evidence specified in [clause 7A(1)(a)(i)](#LMS693874); or
+- (a) confirmation of the positive result referred to in [clause 7A(1)(a)(ii)](#LMS693874).
+
 (4) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Clause 11: replaced, at 11.59 pm on 17 October 2021, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
+- Clause 11(4): inserted, at 11.59 pm on 15 May 2022, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/131-covid-19-public-health-response-vaccinations-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2022 (SL 2022/131).
 - Clause 11(4): revoked, at 11.59 pm on 4 April 2022, by [clause 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
 
 </details>
@@ -671,6 +717,25 @@ An affected person must not carry out certain work unless they are—
 - Clause 11A(2)(gb): inserted, at 11.59 pm on 23 January 2022, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
 - Clause 11A(2)(h): amended, at 11.59 pm on 23 January 2022, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
 - Clause 11A(2)(h): amended, at 11.59 pm on 12 November 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/366-covid-19-public-health-response-vaccinations-amendment-order-no-4-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2021 (SL 2021/366).
+
+</details>
+
+<a id="LMS693959"></a>
+
+#### 11B Duties of relevant PCBUs of certain affected persons authorised under clause 7A to carry out work
+
+(1) This clause applies to a relevant PCBU who employs or engages an affected person authorised under [clause 7A](#LMS693874) to carry out certain work.
+
+(2) The relevant PCBU must—
+
+- (a) notify the person of the date on which the period described in [clause 7A(2)](#LMS693874) ends; and
+- (b) notify the Ministry of Health before the end of each quarter of the number of persons notified during that quarter under paragraph (a).
+
+(3) In this clause, **quarter** means the 3-month period ending on 20 January, 20 April, 20 July, or 20 October.
+
+<details><summary>Amendment history</summary>
+
+- Clause 11B: inserted, at 11.59 pm on 15 May 2022, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/131-covid-19-public-health-response-vaccinations-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2022 (SL 2022/131).
 
 </details>
 
@@ -1358,14 +1423,22 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4: inserted, at 11.59 pm on 23 January 2022, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/4-covid-19-public-health-response-vaccinations-amendment-order-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2022 (SL 2022/4).
+- Schedule 4: replaced, at 11.59 pm on 15 May 2022, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/131-covid-19-public-health-response-vaccinations-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2022 (SL 2022/131).
 
 </details>
 
-| **Booster doses of COVID-19 vaccine** | **Administration requirements** |
-| --- | --- |
-| 1 dose of Pfizer/BioNTech (Comirnaty, Tozinameran, BNT162b2) | Booster dose received—<br>- (a) before carrying out certain work; or<br>- (b) within 183 days of being vaccinated |
-| 1 dose of AstraZeneca (Vaxzevria, AZD1222) | Booster dose received—<br>- (a) before carrying out certain work; or<br>- (b) within 183 days of being vaccinated |
+| **Item** | **Booster doses of COVID-19 vaccine** | **Administration requirements** |
+| --- | --- | --- |
+| 1 | 1 dose of Pfizer/BioNTech (Comirnaty, Tozinameran, BNT162b2) | Booster dose received—<br>- (a) before carrying out certain work; or<br>- (b) within 183 days of being vaccinated |
+| 2 | 1 dose of AstraZeneca (Oxford/AstraZeneca, Vaxzevria, AZD1222, ChAdOx1 nCoV-19) | Booster dose received—<br>- (a) before carrying out certain work; or<br>- (b) within 183 days of being vaccinated |
+| 3 | 1 dose of AstraZeneca (Covishield, Serum Institute India formulation) | Booster dose received—<br>- (a) before carrying out certain work; or<br>- (b) within 183 days of being vaccinated |
+| 4 | ½ (half) or 1 dose of Moderna (Spikevax, mRNA-1273) | Booster dose received—<br>- (a) before carrying out certain work; or<br>- (b) within 183 days of being vaccinated |
+| 5 | 1 dose of Sinopharm, Beijing (BBIBP-CorV, BIBP vaccine, Covilo) | Booster dose received—<br>- (a) before carrying out certain work; or<br>- (b) within 183 days of being vaccinated |
+| 6 | 1 dose of Sinovac (CoronaVac, PiCoVacc) | Booster dose received—<br>- (a) before carrying out certain work; or<br>- (b) within 183 days of being vaccinated |
+| 7 | 1 dose of Bharat Biotech (Covaxin, BBV152) | Booster dose received—<br>- (a) before carrying out certain work; or<br>- (b) within 183 days of being vaccinated |
+| 8 | 1 dose of Janssen/Johnson & Johnson (Janssen COVID-19 Vaccine, Ad26.COV2.S1, JNJ-78436735) | Booster dose received—<br>- (a) before carrying out certain work; or<br>- (b) within 183 days of being vaccinated |
+| 9 | 1 dose of Novavax (Nuvaxovid, NVX-CoC2373) | Booster dose received—<br>- (a) before carrying out certain work; or<br>- (b) within 183 days of being vaccinated |
+| 10 | 1 dose of Covovax (Serum Institute India Novavax formulation) | Booster dose received—<br>- (a) before carrying out certain work; or<br>- (b) within 183 days of being vaccinated |
 
 Dated at Wellington this 28th day of April 2021.
 
@@ -1392,6 +1465,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/131-covid-19-public-health-response-vaccinations-amendment-order-no-4-2022.md) (SL 2022/131)
 
 COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125): [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md)
 
