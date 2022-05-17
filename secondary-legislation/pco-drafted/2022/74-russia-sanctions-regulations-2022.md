@@ -10,9 +10,9 @@ gazetted: "2022-03-17"
 
 # Russia Sanctions Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2022-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2022-05-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 May 2022
+**Version as at:** 17 May 2022
 
 Cindy Kiro, Governor-General
 
@@ -669,10 +669,13 @@ Part 5 subpart 1
 | JSC Integral | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | JSC Research and Production Corporation UralVagonZavod | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Kronshtadt Group | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| LLC Synesis | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Main Centre for Special Technologies (GTsST) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Makeyev Rocket Design Bureau | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Minsk Wheeled Tractor Plant (MZKT) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Novikombank | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Oboronnye Initsiativy | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| OKB TSP Scientific Production Limited Liability Company (OKB TSP) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oplot Battalion | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Prizrak Brigade | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Promsvyazbank (PSB) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -685,6 +688,7 @@ Part 5 subpart 1
 | Somali Battalion | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Sovcombank | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Sparta Battalion | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| State Authority For Military Industry Of The Republic Of Belarus (SAMI) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Tactical Missiles Corporation Joint Stock Company | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | The entity known as “Luhansk Guard” | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | United Shipbuilding Corporation | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -700,9 +704,10 @@ Part 5 subpart 1
 | Aelita Leonidovna Mamokova | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aleksander Pavlovich Lapin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aleksandr Akimovich Karaman | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
-| Aleksandr Grigorievich Volfovich | [r 7](#LMS659631) |
+| Aleksandr Grigorievich Volfovich | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aleksandr Igorevich Kofman | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aleksandr Vasilyevich Bortnikov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Aleksandr Viktorovich Naumenko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aleksandr Vladimirovich Gutsan | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aleksandr Yurievich Timofeev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Aleksei Viktorovich Pimanov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -712,7 +717,9 @@ Part 5 subpart 1
 | Aleksey Yurevich Krivoruchko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Alexander Aleksandrovich Vedyakhin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Alexander Alexandrovich Zhuravlyov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Alexander Ivanovich Bas | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Alexander Ponomarenko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Alexander Ryhoravich Lukashenko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Alexander Sergeevich Chemezov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Alexander Sergeevich Khodakovsky | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Alexander Vasilyevich Fomin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -721,13 +728,14 @@ Part 5 subpart 1
 | Alexandr Vasilievich Shubin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Alexei Borisovich Miller | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Alexey Alexandrovits Mordaschov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
-| Aliaksander Piatrovich Vetsianevich | [r 7](#LMS659631) |
-| Aliaksandr Mikalaevich Zaitsau | [r 7](#LMS659631) |
-| Aliaksandr Yauhenavich Shatrou | [r 7](#LMS659631) |
-| Aliaksei Ivanavich Rymasheuski | [r 7](#LMS659631) |
+| Aliaksander Piatrovich Vetsianevich | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Aliaksandr Mikalaevich Zaitsau | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Aliaksandr Yauhenavich Shatrou | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Aliaksei Ivanavich Rymasheuski | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Alisher Burkhanovich Usmanov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Anatoliy Anatolievich Bulavko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Anatoly Anatolyevich Seryshev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
-| Andrei Burdyko | [r 7](#LMS659631) |
+| Andrei Burdyko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Andrei Leonidovich Kostin | [r 7](#LMS659631) |
 | Andrei Nikolaevich Rodkin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Andrei Sergeyevich Ivanayev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -736,11 +744,11 @@ Part 5 subpart 1
 | Andrey Puchkov | [r 7](#LMS659631) |
 | Andrey Vitalyevich Ilyashenko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Andrey Yurevich Pinchuk | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
-| Andrey Zhuk | [r 7](#LMS659631) |
+| Andrey Zhuk | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Andriy Yevgenovych Purgin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Anton Eduardovich Vaino | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Anton Vyacheslavovich Krasovsky | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
-| Arkady Romanovich Rotenberg | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640),  [10A](#LMS681154),[11](#LMS659645) |
+| Arkady Romanovich Rotenberg | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Arkady Viktorovich Mamontov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Boris Alekseevich Litvinov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Boris Romanovich Rotenberg | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -748,11 +756,15 @@ Part 5 subpart 1
 | Denis Aleksandrovich Bortnikov | [r 7](#LMS659631) |
 | Denis Nikolaevitch Miroshnitchenko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Denys Volodymrovych Pushylin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
-| Dmitri Alekseevich Lebedev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640),  [10A](#LMS681154),[11](#LMS659645) |
+| Dmitri Alekseevich Lebedev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Dmitri Ivanovich Surovich | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Dmitriy Sergeevich Peskov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Dmitriy Yuryevich Grigorenko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
-| Dmitry Anatolyevich Medvedev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154),[11](#LMS659645) |
-| Dmitry Pantus | [r 7](#LMS659631) |
+| Dmitry Alexandrovich Zabrotsky | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Dmitry Anatolievich Miholap | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Dmitry Anatolyevich Medvedev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Dmitry Leontievich Bekren | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Dmitry Pantus | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Dmitry Utkin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Dmitry Vitalyevich Bulgakov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Eduard Aleksandrovich Basurin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -777,10 +789,12 @@ Part 5 subpart 1
 | Igor Nikolaevich Bezler | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Igor Olegovich Kostyukov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Igor Olegovich Shchegolev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Igor Vladimirovich Mozhilovsky | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Igor Vladimirovich Osipov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Igor Vsevolodovich Girkin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Ihor Vladymyrovych Kostenok | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Ivan Igorevich Sechin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Ivan Josephovich Boguslavsky | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Karina Yurevna Rotenberg | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Kirill Aleksandrovich Dmitriev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Kirill Nikolayevich Shamalov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -788,6 +802,7 @@ Part 5 subpart 1
 | Konstantin Valerevich Malofeev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Larisa Leonidovna Airapetyan | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Leonid Ivanovitch Pasechnik | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Leonid Viktorovich Kasinsky | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Liliya Arkadievna Rotenberg | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Lyubov Prigozhina | [r 7](#LMS659631) |
 | Maiya Nikolaevna Tokareva | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -812,7 +827,9 @@ Part 5 subpart 1
 | Nikolay Patrushev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oleg Borisovich Dobrodeev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oleg Konstantinovich Akimov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Oleg Leonidovich Voinov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oleg Leonydovych Salyukov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Oleg Nikolayevich Kopyl | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oleg Vladimirovich Deripaska | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oleg Voloshĭn | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oleksandr Viktorovych Yanukovych | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -831,17 +848,19 @@ Part 5 subpart 1
 | Roman Viktorovich Lyagin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Ruslan Khadzhismelovich Tsalikov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Rustam Usmanovich Muradov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Sergei Anatolievich Sauta | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Sergei Ivanov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Sergei Kiriyenko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Sergei Kuzhugetovich Shoigu | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Sergei Pavlovich Roldugin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Sergei Sergeevich Ivanov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
-| Sergei Simonenko | [r 7](#LMS659631) |
+| Sergei Simonenko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Sergei Surovikin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Sergei Yevgenyevich Naryshkin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Sergey Aleksandrovich Kisel | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Sergey Borisovich Ryzhkov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Sergey Gennadevich Tsyplakov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Sergey Nikolayevich Grinyuk | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Sergey Sergeevich Chemezov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Sergey Victorovich Lavrov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Sergey Viktorovich Chemezov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -852,16 +871,21 @@ Part 5 subpart 1
 | Taras Kozak | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Tatiana Shevtsova | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Timur Vadimovich Ivanov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Vadim Anatolyevich Lukashevich | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Vadim Evgenievich Shadura | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Valentina Ivanovna Matviyenko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Valery Gerasimov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Valery Ivanovich Yanushkevich | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vasilii Alexandrovich Nikitin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
-| Viachaslau Yevgenyevich Rassalai | [r 7](#LMS659631) |
-| Victor Vladimirovich Gulevich | [r 7](#LMS659631) |
+| Viachaslau Yevgenyevich Rassalai | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Victor Vladimirovich Gulevich | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Victor Vladimirovich Soyko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Viktor Felixovich Vekselberg | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
-| Viktor Gennadievich Khrenin | [r 7](#LMS659631) |
+| Viktor Gennadievich Khrenin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Viktor Vasilyevich Zolotov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Viktor Vyacheslavovich Yatsenko | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Violetta Prigozhina | [r 7](#LMS659631) |
+| Vitaly Fridrikhovich Kilchevsky | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladimir Alexandrovich Kolokoltsev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladimir Anatolievitch Bidevka | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladimir Lvovich Kasatonov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -869,12 +893,14 @@ Part 5 subpart 1
 | Vladimir Roudolfovitch Soloviev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladimir Sergeevich Kiriyenko | [r 7](#LMS659631) |
 | Vladimir Sivkovich | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Vladimir Vladimirovich Kulazhin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladimir Vladimirovich Yakushev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladimir Volfovich Zhirinovsky | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladimir Yurevich Vysotkiy | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladimir Yurievich Antyufeyev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vladyslav Nykolayevych Deynego | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Volodymyr Oliynyk | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Vyacheslav Aleksandrovich Lenkevich | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vyacheslav Victorovich Volodin | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Yakov Vladimirovich Rezantsev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Yekaterina Sergeyevna Ignatova | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -883,6 +909,7 @@ Part 5 subpart 1
 | Yevgeny Prigozhin | [r 7](#LMS659631) |
 | Yunus-Bek Bamatgireyevich Eukurov | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Yuri Borisovich Slyusar | [r 7](#LMS659631) |
+| Yuri Mikhailovich Peyganovich | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Yuri Solovyov | [r 7](#LMS659631) |
 | Yuri Valentinovich Kovalchuk | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Yuriy Anatolyevich Prokofyev | [rr 7](#LMS659631), [8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -906,6 +933,9 @@ Part 5 subpart 1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 17 May 2022, by [regulation 4](137-russia-sanctions-amendment-regulations-no-5-2022.md#LMS693171) of the Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137).
+- Schedule 2: amended, on 17 May 2022, by [regulation 5(1)](137-russia-sanctions-amendment-regulations-no-5-2022.md#LMS693172) of the Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137).
+- Schedule 2: amended, on 17 May 2022, by [regulation 5(2)](137-russia-sanctions-amendment-regulations-no-5-2022.md#LMS693172) of the Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137).
 - Schedule 2: amended, on 11 May 2022, by [regulation 6](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689660) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
 - Schedule 2: amended, on 11 May 2022, by [regulation 7](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689661) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
 - Schedule 2: amended, on 11 May 2022, by [regulation 8(1)](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689666) of the Russia Sanctions Amendment Regulations (No 4) 2022 (SL 2022/128).
@@ -1102,7 +1132,6 @@ Part 5 subpart 1
 | 8903.31 |
 | 8903.32 |
 | 8903.33 |
-| 8903.92 |
 | 8903.93 |
 | 8903.99 |
 | 8904.00 |
@@ -1162,6 +1191,12 @@ Part 5 subpart 1
 | 9405.42 |
 | 9405.49 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 17 May 2022, by [regulation 6](137-russia-sanctions-amendment-regulations-no-5-2022.md#LMS693173) of the Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
@@ -1185,6 +1220,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Russia Sanctions Amendment Regulations (No 5) 2022](137-russia-sanctions-amendment-regulations-no-5-2022.md#LMS693165) (SL 2022/137)
 
 [Russia Sanctions Amendment Regulations (No 4) 2022](128-russia-sanctions-amendment-regulations-no-4-2022.md#LMS689650) (SL 2022/128)
 
