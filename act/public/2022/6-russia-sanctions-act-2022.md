@@ -9,11 +9,19 @@ assent: "2022-03-11"
 
 # Russia Sanctions Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/6-russia-sanctions-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/6-russia-sanctions-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/6-russia-sanctions-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/6/en/2022-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/6-russia-sanctions-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/6-russia-sanctions-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/6-russia-sanctions-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/6/en/2022-05-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 May 2022
 
 **Assent:** 11 March 2022
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Foreign Affairs and Trade.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -688,14 +696,16 @@ All the provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-ex
 - (g) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
 - (h) the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400):
 - (i) the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md):
+- (ia) the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191):
 - (j) the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496):
 - (k) the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034):
 - (l) the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300):
 - (m) the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100):
 - (n) [Parts 1 to 7](../2017/10-intelligence-and-security-act-2017.md#DLM6920828) of the Intelligence and Security Act 2017:
+- (na) the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371):
 - (o) the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902):
 - (p) the [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880):
-- (q) the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md):
+- (q) the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
 - (r) the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909):
 - (s) the [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900):
 - (t) the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
@@ -705,6 +715,13 @@ All the provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-ex
 - (x) any other Act prescribed by regulations made under this Act.
 
 2009 No 35 [s 140](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141044)
+
+<details><summary>Amendment history</summary>
+
+- Section 31(3)(ia): inserted, on 17 May 2022, by [regulation 8(1)](../../../secondary-legislation/pco-drafted/2022/137-russia-sanctions-amendment-regulations-no-5-2022.md#LMS693176) of the Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137).
+- Section 31(3)(na): inserted, on 17 May 2022, by [regulation 8(2)](../../../secondary-legislation/pco-drafted/2022/137-russia-sanctions-amendment-regulations-no-5-2022.md#LMS693176) of the Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137).
+
+</details>
 
 ### Other regulation-making powers
 
@@ -795,10 +812,22 @@ All the provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-ex
 
 [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
-**Legislative history**
+**Notes**
 
-2022-03-09 Introduction (Bill 111–1), first reading, second reading, committee of the whole House, third reading
+### 1 General
 
-2022-03-11 Royal assent
+This is a consolidation of the Russia Sanctions Act 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-This Act is administered by the Ministry of Foreign Affairs and Trade.
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137): [regulation 8](../../../secondary-legislation/pco-drafted/2022/137-russia-sanctions-amendment-regulations-no-5-2022.md#LMS693176)
