@@ -9,9 +9,9 @@ assent: "1998-06-23"
 
 # Crown Pastoral Land Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/65-crown-pastoral-land-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/65/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/65-crown-pastoral-land-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/65/en/2022-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 18 May 2022
 
 **Assent:** 23 June 1998
 
@@ -41,7 +41,7 @@ This Act may be cited as the Crown Pastoral Land Act 1998.
 
 Unless the context requires otherwise, in this Act,—
 
-**approved plan** means a plan returned to the Commissioner under [section 63](#DLM427065) (whether directly, or by virtue of its application by [section 90](#DLM427095))
+**approved plan** means a plan returned to the Commissioner under [section 90](#DLM427095) (by virtue of its application of former section 63)
 
 **base carrying capacity**, in relation to a pastoral lease, means the base carrying capacity of land as assessed or determined under [Part 1A](#DLM4592570) and under any regulations or rules made under Part 1A and that is expressed in stock units
 
@@ -219,6 +219,7 @@ and **natural resource** has a corresponding meaning
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **approved plan**: amended, on 18 May 2022, by [section 18](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371589) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 - Section 2 **base carrying capacity**: inserted, on 6 July 2012, by [section 4(1)](../2012/36-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-2012.md#DLM3404613) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 **Commissioner**: inserted, on 6 July 2012, by [section 4(1)](../2012/36-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-2012.md#DLM3404613) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 **Crown assessor**: inserted, on 6 July 2012, by [section 4(1)](../2012/36-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-2012.md#DLM3404613) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
@@ -1138,536 +1139,501 @@ The Valuer-General may, in accordance with [clauses 2](../2020/40-public-service
 
 ## Part 2 Tenure reviews
 
+<details><summary>Amendment history</summary>
+
+- Part 2: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
 ### General
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
 
 <a id="DLM427017"></a>
 
 #### 24 Objects of Part 2
 
-The objects of this Part are—
+<details><summary>Amendment history</summary>
 
-- (a) to—
-  - (i) promote the management of reviewable land in a way that is ecologically sustainable:
-  - (ii) subject to subparagraph (i), enable reviewable land capable of economic use to be freed from the management constraints (direct and indirect) resulting from its tenure under reviewable instrument; and
-- (b) to enable the protection of the significant inherent values of reviewable land—
-  - (i) by the creation of protective mechanisms; or (preferably)
-  - (ii) by the restoration of the land concerned to full Crown ownership and control; and
-- (c) subject to paragraphs (a) and (b), to make easier—
-  - (i) the securing of public access to and enjoyment of reviewable land; and
-  - (ii) the freehold disposal of reviewable land.
+- Section 24: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427018"></a>
 
 #### 25 Matters to be taken into account by Commissioner
 
-(1) In acting under this Part, the Commissioner must (to the extent that those matters are applicable) take into account—
+<details><summary>Amendment history</summary>
 
-- (a) the objects of this Part; and
-- (b) the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834); and
-- (c) if acting in relation to land used or intended to be used by the Crown for any particular purpose, that purpose.
+- Section 25: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-(2) In acting under this Part in relation to any part of the land held under a reviewable instrument or reviewable instruments, the Commissioner must take the objects of this Part into account in the light of—
+</details>
 
-- (a) their application to all the land held under the instrument or instruments; rather than
-- (b) their application to that part of the land alone.
+*\[Repealed\]*
 
 <a id="DLM427019"></a>
 
 #### 26 Consultation
 
-(1) Before taking any action specified in subsection (3), the Commissioner must consult the Director-General of Conservation.
+<details><summary>Amendment history</summary>
 
-(2) At any time, the Commissioner may consult any person or body the Commissioner thinks fit (including the Director-General of Conservation) about taking any action specified in subsection (3).
+- Section 26: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-(3) The actions are—
+</details>
 
-- (a) undertaking a review under [section 27](#DLM427021):
-- (b) putting a preliminary proposal to a person under [section 34(1)](#DLM427029):
-- (c) putting a substantive proposal to a person under [section 46](#DLM427042).
+*\[Repealed\]*
 
 ### Tenure reviews
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
 
 <a id="DLM427021"></a>
 
 #### 27 Commissioner may undertake reviews of land held under pastoral lease
 
-On the written invitation or with the written agreement of the holder or holders concerned, the Commissioner may undertake a review of all the land for the time being held under a reviewable lease, or under 2 or more reviewable leases of neighbouring land.
+<details><summary>Amendment history</summary>
+
+- Section 27: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427022"></a>
 
 #### 28 Inclusion of land held under occupation licence
 
-On the written invitation or with the written agreement of the licensee or licensees concerned, the Commissioner may include in the review of land held under a reviewable lease or reviewable leases all the land held under 1 or more occupation licences of neighbouring land.
+<details><summary>Amendment history</summary>
+
+- Section 28: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427023"></a>
 
 #### 29 Inclusion of unused Crown land
 
-The Commissioner may include in the review of land held under a reviewable lease or reviewable leases any neighbouring unused Crown land.
+<details><summary>Amendment history</summary>
+
+- Section 29: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427024"></a>
 
 #### 30 Inclusion of freehold land
 
-If the holder of a reviewable instrument has an estate in fee simple in any neighbouring land, the Commissioner may, with the prior written agreement of the holder, include the neighbouring land in a review of land that is or includes the land held under the instrument.
+<details><summary>Amendment history</summary>
+
+- Section 30: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427025"></a>
 
 #### 31 Inclusion of conservation area and reserve
 
-With the prior written agreement of the Minister of Conservation, the Commissioner may include in the review of land that is or includes the land held under a reviewable lease any neighbouring conservation area or reserve.
+<details><summary>Amendment history</summary>
+
+- Section 31: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427026"></a>
 
 #### 32 Administration of reviews
 
-The Commissioner may, in the Commissioner's absolute discretion, decide—
+<details><summary>Amendment history</summary>
 
-- (a) how many reviews to undertake:
-- (b) the order in which reviews are to be undertaken:
-- (c) the urgency with which any review is to be undertaken:
-- (d) the resources to be devoted to any review.
+- Section 32: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427027"></a>
 
 #### 33 Discontinuance of reviews
 
-The Commissioner may discontinue a review at any time; and must discontinue a review if asked in writing by the holder, or one of the holders, concerned.
+<details><summary>Amendment history</summary>
+
+- Section 33: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 ### Preliminary proposals
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
 
 <a id="DLM427029"></a>
 
 #### 34 Preliminary proposals may be put to holders
 
-(1) After completing a review under [section 27](#DLM427021), the Commissioner may put a preliminary proposal—
+<details><summary>Amendment history</summary>
 
-- (a) to the holder of the reviewable lease concerned; or
-- (b) to the holders of all or (as long as at least 1 is a reviewable lease) some of the reviewable instruments concerned.
+- Section 34: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-(2) A preliminary proposal—
+</details>
 
-- (a) must deal with all the land held under the reviewable instrument or instruments to which it relates; and must designate it in accordance with [section 35](#DLM427030); and
-- (b) may deal with any land included in the review concerned that is not held under a reviewable instrument, and must designate it in accordance with [sections 35 to 39](#DLM427030).
-
-(3) A preliminary proposal put to the holder of a reviewable instrument must (unless no payment is proposed) be accompanied by a notice specifying—
-
-- (a) all amounts of money proposed to be paid to or by the holder (including amounts proposed to be paid by way of equality of exchange) if land designated in the proposal is ultimately dealt with as it has been designated; and
-- (b) in respect of each sum specified, the point at which it will become payable.
+*\[Repealed\]*
 
 <a id="DLM427030"></a>
 
 #### 35 Designation of land held under reviewable instrument, freehold land, and unused Crown land
 
-(1) This section applies to—
+<details><summary>Amendment history</summary>
 
-- (a) land held under a reviewable instrument; and
-- (b) land held in fee simple; and
-- (c) unused Crown land.
+- Section 35: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-(2) A preliminary proposal may designate all or any part of any land to which this section applies as—
+</details>
 
-- (a) land to be restored to or retained in full Crown ownership and control—
-  - (i) as conservation area; or
-  - (ii) as a reserve, to be held for a purpose specified in the proposal; or
-  - (iii) for some specified Crown purpose; or
-- (b) land to be restored to or retained in Crown control—
-  - (i) as conservation area; or
-  - (ii) as a reserve, to be held for a purpose specified in the proposal; or
-  - (iii) for some specified Crown purpose; or
-  - (iv) under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585); or
-- (c) land that may be disposed of to any person.
-
-(3) A preliminary proposal may designate all or any part of any Crown land to which this section applies as land to be disposed of by freehold disposal to a person specified in the proposal.
-
-(4) A preliminary proposal may designate all or any part of any land held in fee simple as land to be kept by its owner.
+*\[Repealed\]*
 
 <a id="DLM427031"></a>
 
 #### 36 Qualified designations
 
-(1) A preliminary proposal designating land to which [section 35](#DLM427030) applies as land to be restored to or retained in Crown control must so designate it subject to 1 or more of the following things:
+<details><summary>Amendment history</summary>
 
-- (a) the granting of a specified concession to a person specified in the proposal:
-- (b) the granting of a specified special lease to a person specified in the proposal:
-- (c) the granting of a specified grazing permit to a person specified in the proposal:
-- (d) the continuation in force of an existing special lease:
-- (e) the continuation in force of an existing grazing permit.
+- Section 36: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-(2) If land to which [section 35](#DLM427030) applies will be marginal strip, a preliminary proposal may designate it as land to be restored to or retained in Crown control as conservation area, subject to the appointment as manager under [section 24H(1)](../1987/65-conservation-act-1987.md#DLM104939) of the Conservation Act 1987 of a person specified in the proposal.
+</details>
 
-(3) A preliminary proposal designating land to which [section 35](#DLM427030) applies may designate it subject to any or all of the following things:
-
-- (a) the creation of a sustainable management covenant:
-- (b) the creation of an easement, in gross, or in favour of adjacent land (whether or not included in the review out of which the proposal arises):
-- (c) the continuation in force of an existing easement.
-
-(4) Subsections (1) to (3) are cumulative.
+*\[Repealed\]*
 
 <a id="DLM427032"></a>
 
 #### 37 Designation of conservation area
 
-(1) A preliminary proposal may designate all or any part of any conservation area as—
+<details><summary>Amendment history</summary>
 
-- (a) land that is to remain conservation area; or
-- (b) land that is to remain conservation area subject to the granting to a specified person of a specified concession; or
-- (c) land to be disposed of by way of exchange with other land designated by the proposal, under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
+- Section 37: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-(2) If it is marginal strip, a preliminary proposal may designate all or any part of any conservation area as land to remain conservation area, subject to the appointment of a specified person as manager under [section 24H(1)](../1987/65-conservation-act-1987.md#DLM104939) of the Conservation Act 1987.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427033"></a>
 
 #### 38 Designation of reserves
 
-(1) A preliminary proposal may designate all or any part of any reserve as—
+<details><summary>Amendment history</summary>
 
-- (a) land that is to remain a reserve; or
-- (b) land that is to remain a reserve subject to the granting to a specified person of a specified concession; or
-- (c) land to be disposed of by way of exchange with other land designated by the proposal, under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
+- Section 38: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-(2) If (and only if) it is or is part of a recreation reserve that has no administering body, a preliminary proposal may designate all or any part of any reserve as land that is to remain a reserve subject to the granting to a specified person of a specified lease under [section 73](../1977/66-reserves-act-1977.md#DLM444792) of the Reserves Act 1977.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427034"></a>
 
 #### 39 Information to be included in respect of concessions
 
-A preliminary proposal designating land as land to be restored to or retained in Crown control, subject to the granting of a concession, or over which a concession is to be granted, must include (in respect of each concession, if more than 1 is proposed)—
+<details><summary>Amendment history</summary>
 
-- (a) a description of each proposed activity:
-- (b) a description identifying the places where each proposed activity is proposed to be carried out, and indicating the status or proposed status of each place:
-- (c) a description of the potential effects of each proposed activity, and any actions that the proposed grantee of the concession proposes to take to avoid, remedy, or mitigate any adverse effects:
-- (d) details of the proposed type of concession:
-- (e) a statement of the proposed duration of the concession and the reasons for the proposed duration:
-- (f) relevant information about the proposed grantee, including information relevant to the grantee's ability to carry out each proposed activity.
+- Section 39: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-1987 No 65 [s 17S(1)](../1987/65-conservation-act-1987.md#DLM104644)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427035"></a>
 
 #### 40 Protective mechanisms
 
-(1) A preliminary proposal may designate land as—
-
-- (a) land to be restored to or retained in Crown ownership subject to the granting of a special lease; or
-- (b) land to be disposed of to a specified person; or
-- (c) land that may be disposed of to any person,—
-
-subject (in addition to any other conditions) to the creation of 1 or more protective mechanisms, each relating to 1 or more of the matters specified in subsection (2).
-
-(2) The matters are—
-
-- (a) the protection of a significant inherent value of the land concerned:
-- (b) the management of the land concerned in a way that is ecologically sustainable:
-- (c) public access across or to the land concerned:
-- (d) public enjoyment of the land concerned.
-
-(3) A preliminary proposal may not designate land as land to be disposed of subject to the creation of a covenant under [section 22](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM9005) of the Queen Elizabeth the Second National Trust Act 1977 without the prior written consent of the Queen Elizabeth the Second National Trust.
-
-(4) A preliminary proposal may not designate land as land to be disposed of subject to the creation of a covenant under [section 77](../1977/66-reserves-act-1977.md#DLM444912) of the Reserves Act 1977 if—
-
-- (a) a local authority or other body approved by the Minister of Conservation is to be a party to the covenant; and
-- (b) the local authority or other body has not given its prior written consent to the designation.
-
-(5) A preliminary proposal may not designate land as land to be disposed of subject to the creation of a covenant under [section 39](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005548) of the Heritage New Zealand Pouhere Taonga Act 2014 without the prior written consent of Heritage New Zealand Pouhere Taonga.
-
 <details><summary>Amendment history</summary>
 
-- Section 40(5): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 40: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM427036"></a>
 
 #### 41 Provisional consent of Minister of Conservation needed for some designations
 
-(1) Without the prior written provisional consent of the Minister of Conservation, a preliminary proposal may not—
+<details><summary>Amendment history</summary>
 
-- (a) designate any land to which [section 35](#DLM427030) applies as land to be restored to or retained in Crown control as conservation area or a reserve, subject to the granting of a concession:
-- (b) designate any conservation area or reserve as land to remain conservation area or a reserve, subject to the granting of a concession:
-- (c) designate any conservation area as land to be disposed of by way of exchange:
-- (d) designate any conservation area that is marginal strip as land to remain conservation area, subject to the appointment of any person as manager under [section 24H(1)](../1987/65-conservation-act-1987.md#DLM104939) of the Conservation Act 1987:
-- (e) designate any reserve as land to be disposed of by way of exchange:
-- (f) designate any reserve that is or is part of a recreation reserve as land to be granted by lease under [section 73](../1977/66-reserves-act-1977.md#DLM444792) of the Reserves Act 1977:
-- (g) designate any land to which [section 35](#DLM427030) applies as land to be restored to or retained in Crown ownership as conservation area, subject to the appointment of any person as manager under section 24H(1) of the Conservation Act 1987:
-- (h) designate any land to which [section 35](#DLM427030) applies as land to be disposed of to a specified person, or land that may be disposed of to any person, subject to the creation of a protective mechanism.
+- Section 41: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-(2) The Minister must not consent provisionally to a designation in a preliminary proposal unless satisfied that it is reasonably likely that the Minister would consent to a substantive proposal containing the designation.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427037"></a>
 
 #### 42 Proposal may be conditional on acceptance by other holders
 
-A preliminary proposal relating to land held under 2 or more reviewable instruments may (so far as any holder is concerned) be unconditional, or conditional on its acceptance by some other holder or holders.
+<details><summary>Amendment history</summary>
+
+- Section 42: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427038"></a>
 
 #### 43 Commissioner to give notice of preliminary proposals
 
-(1) The Commissioner must give notice of every preliminary proposal put under [section 34(1)](#DLM427029),—
+<details><summary>Amendment history</summary>
 
-- (a) specifying the land, a day (no sooner than 40 working days after the publication of the last of the notices to be published), and an address; and
-- (b) describing the proposal in general terms; and
-- (c) indicating that any person or organisation may (no later than the day specified) give or send to the Commissioner at the address specified a written submission on the proposal.
+- Section 43: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-(2) The notice must not disclose any financial information.
+</details>
 
-(3) The Commissioner must have the notice published—
-
-- (a) in some newspaper circulating in the area where the land is situated; and
-- (b) at least once in a daily newspaper published in Christchurch; and
-- (c) at least once in a daily newspaper published in Dunedin.
+*\[Repealed\]*
 
 <a id="DLM427039"></a>
 
 #### 44 Consultation with iwi authority
 
-The Commissioner must—
+<details><summary>Amendment history</summary>
 
-- (a) have a copy of every notice under [section 43](#DLM427038) given to the iwi authority (within the meaning of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)) of the area where the land concerned is situated; and
-- (b) consult the authority on the proposal.
+- Section 44: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427040"></a>
 
 #### 45 Information to be given to Minister of Conservation
 
-The Commissioner must—
+<details><summary>Amendment history</summary>
 
-- (a) prepare, and give the Minister of Conservation,—
-  - (i) a summary of all matters raised by an iwi authority during consultation on a preliminary proposal under [section 44](#DLM427039); and
-  - (ii) a statement as to the extent to which objections to and comments on the proposal raised during the consultation have been allowed or accepted, or disallowed or not accepted; and
-  - (iii) a statement as to the extent to which objections to and comments on the proposal contained in the written submissions relating to the proposal received by the Commissioner (from any person or organisation) on or before the day specified in the notice given under [section 43](#DLM427038) at the address specified in the notice have been allowed or accepted, or disallowed or not accepted; and
-- (b) give the Minister of Conservation copies of all those submissions.
+- Section 45: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-1977 No 66 [s 120(1)(e)](../1977/66-reserves-act-1977.md#DLM445072)
+</details>
+
+*\[Repealed\]*
 
 ### Substantive proposals
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
 
 <a id="DLM427042"></a>
 
 #### 46 Substantive proposals may be put to holders
 
-(1) If a preliminary proposal has been put to the holder of 1 or more reviewable instruments and notified under [section 43](#DLM427038), the Commissioner may in writing put to the holder a substantive proposal that is the same as or a modified version of the preliminary proposal.
+<details><summary>Amendment history</summary>
 
-(2) If a preliminary proposal has been put to several holders of reviewable instruments and notified under [section 43](#DLM427038), the Commissioner may in writing put—
+- Section 46: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-- (a) to those holders; or
-- (b) as long as it or at least 1 of them is a reviewable lease, to the holder or holders of 1 or more of the instruments,—
+</details>
 
-a substantive proposal that is (so far as it relates to that holder or those holders) the same as or a modified version of the preliminary proposal.
-
-(3) If the substantive proposal designates any land as land that may be disposed of to any person, it must specify the day on which the surrender of the reviewable instrument concerned is to take effect.
-
-(4) A substantive proposal put to the holder of a reviewable instrument must (unless no payment is proposed) be accompanied by a notice specifying—
-
-- (a) all amounts of money proposed to be paid to or by the holder (including amounts proposed to be paid by way of equality of exchange) if land designated in the proposal is ultimately dealt with as it has been designated; and
-- (b) in respect of each sum specified, the point at which it will become payable;—
-
-and when an approved plan arising out of the proposal is registered, the notice has effect as a binding contract between the Crown and the holder, according to its tenor.
+*\[Repealed\]*
 
 <a id="DLM427043"></a>
 
 #### 47 Commissioner to consider submissions
 
-(1) The Commissioner must not put a substantive proposal to any holder of a reviewable instrument without having considered—
+<details><summary>Amendment history</summary>
 
-- (a) all matters raised by the iwi authority concerned during consultation on the preliminary proposal concerned under [section 44](#DLM427039); and
-- (b) all written submissions relating to that preliminary proposal received by the Commissioner (from any person or organisation) on or before the day specified in the notice given under [section 43](#DLM427038) at the address specified in that notice.
+- Section 47: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-(2) Nothing in subsection (1) prevents the Commissioner from considering any late or oral submission.
+</details>
+
+*\[Repealed\]*
 
 ### Duties of Minister of Conservation in relation to proposed concessions
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
 
 <a id="DLM427045"></a>
 
 #### 48 Consent of Minister of Conservation needed for proposed concessions
 
-Without the prior written consent of the Minister of Conservation, a substantive proposal must not—
+<details><summary>Amendment history</summary>
 
-- (a) designate any reviewable land as land to be restored to or retained in Crown control as conservation area or a reserve, subject to the granting of a concession; or
-- (b) designate any conservation area or reserve as land to remain conservation area or a reserve, subject to the granting of a concession.
+- Section 48: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427046"></a>
 
 #### 49 No consent to easement if other concession more appropriate
 
-The Minister of Conservation must refuse consent to a substantive proposal—
+<details><summary>Amendment history</summary>
 
-- (a) designating any reviewable land as land to be restored to or retained in Crown control as conservation area or a reserve, subject to the granting of a concession that is an easement; or
-- (b) designating any conservation area or reserve as land to remain conservation area or a reserve, subject to the granting of a concession that is an easement,—
+- Section 49: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-if the Minister considers that a lease, licence, or permit is more appropriate in that case.
+</details>
 
-1987 No 65 [s 17Q](../1987/65-conservation-act-1987.md#DLM104640)
+*\[Repealed\]*
 
 <a id="DLM427047"></a>
 
 #### 50 No consent if inadequate information provided
 
-If a substantive proposal designates any land held under a reviewable instrument as land to be restored to or retained in Crown control as conservation area or reserve, or designates any conservation area or reserve as land to remain conservation area or reserve, subject to the granting of a concession that is—
+<details><summary>Amendment history</summary>
 
-- (a) a lease; or
-- (b) a *profit à prendre*; or
-- (c) a licence granting an interest in land; or
-- (d) an easement,—
+- Section 50: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-the Minister of Conservation must refuse consent to it unless the Commissioner has given the Minister sufficient information to satisfy the Minister, in terms of [section 51](#DLM427048), that it is both appropriate to grant the concession and lawful to grant it.
+</details>
 
-1987 No 65 [s 17S(2)](../1987/65-conservation-act-1987.md#DLM104644)
+*\[Repealed\]*
 
 <a id="DLM427048"></a>
 
 #### 51 Matters to be considered
 
-(1) If satisfied that the granting of any concession concerned would not comply with or would be inconsistent with the provisions of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), or (as the case may be) the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any relevant conservation management strategy or conservation management plan, the Minister of Conservation must refuse consent to a substantive proposal containing a concession designation.
-
-(2) The Minister of Conservation may not consent to a substantive proposal containing a concession designation without having regard to—
-
-- (a) the nature of each activity proposed to be carried on, and the type of each facility (if any) proposed, under the concessions concerned:
-- (b) the effects of the activity or facility:
-- (c) any measures that can reasonably and practicably be taken to avoid, remedy, or mitigate any adverse effects of each activity:
-- (d) any relevant environmental impact assessment, including any audit or review:
-- (e) any relevant matters contained in the information sent to the Minister under [section 45(b)](#DLM427040) in relation to the preliminary proposal concerned:
-- (f) any relevant information that may be withheld from any person in accordance with the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
-
-(3) The Minister of Conservation may refuse consent to a substantive proposal containing a concession designation if the Minister considers that—
-
-- (a) the information available to the Minister is insufficient or inadequate to enable the Minister to assess the effects (including the effects of any proposed methods to avoid, remedy, or mitigate the adverse effects) of any activity proposed to be carried on, or facility proposed, under the concessions concerned; or
-- (b) there are no adequate methods or no reasonable methods for remedying, avoiding, or mitigating the adverse effects of any activity proposed to be carried on, or facility proposed, under the concessions concerned.
-
-(4) The Minister of Conservation must refuse consent to a substantive proposal containing a concession designation if any activity proposed to be carried on under the concessions concerned is contrary to the provisions of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), or (as the case may be) the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the purposes for which the land concerned is to be held.
-
-(5) The Minister of Conservation must refuse consent to a substantive proposal containing a concession designation if any concession concerned is a concession to build a structure or facility, or extend or add to an existing structure or facility, if the Minister is satisfied that any of the activities proposed to be carried on under the concession—
-
-- (a) could reasonably be undertaken in another location that—
-  - (i) is outside the conservation area or reserve (or proposed conservation area or reserve) concerned; or
-  - (ii) is in another conservation area or reserve (or proposed conservation area or reserve), or in another part of the conservation area or reserve (or proposed conservation area or reserve) concerned, where the potential adverse effects would be significantly less; or
-- (b) could reasonably use an existing structure or facility or the existing structure or facility without the extension or addition.
-
-(6) The Minister of Conservation may consent to a substantive proposal containing a concession designation providing for the granting of a concession that is a lease or licence (other than a grant of *profit à prendre*) only if—
-
-- (a) the lease or licence relates to 1 or more fixed structures and facilities (which structures and facilities do not include any track or road except where the track or road is an integral part of a larger structure or facility); and
-- (b) in any case where land over which the lease or licence is to be granted includes an area or areas around any structure or facility,—
-  - (i) either—
-    - (A) it is necessary for the purposes of the safety or security of the site, structure, or facility to include any area or areas (including any security fence) around the structure or facility; or
-    - (B) it is necessary to include any clearly defined area or areas that are an integral part of any activity proposed to be carried on under the concession concerned; and
-  - (ii) the grant of a lease or licence granting an interest in land is essential to enable any activity proposed to be carried on under the concession concerned.
-
-(7) The Minister of Conservation must refuse consent to a substantive proposal containing a concession designation providing for the granting of a concession that is a lease, unless satisfied that exclusive possession of the land concerned is necessary for—
-
-- (a) the protection of public safety; or
-- (b) the protection of the physical security of any activity proposed to be carried on under the concession; or
-- (c) the competent operation of any activity proposed to be carried on under the concession.
-
-(8) For the purposes of subsection (7), the competent operation of an activity includes the necessity for the activity to achieve adequate investment and maintenance.
-
-1987 No 65 [s 17U](../1987/65-conservation-act-1987.md#DLM104648)
-
 <details><summary>Amendment history</summary>
 
-- Section 51(2)(f): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 51: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM427049"></a>
 
 #### 52 Proposed concessions over marginal strip
 
-(1) The Minister of Conservation may refuse consent to a substantive proposal containing a concession designation relating to land that is or is to become marginal strip in any case if satisfied that it is more appropriate in that case to enter into an agreement or arrangement under [section 24H](../1987/65-conservation-act-1987.md#DLM104939) of the Conservation Act 1987.
+<details><summary>Amendment history</summary>
 
-(2) The Minister of Conservation must refuse consent to a substantive proposal containing a concession designation relating to land that is or is to become marginal strip if the concession would authorise the owner of adjoining land to use the marginal strip for farming purposes or forestry purposes or any purpose associated with or incidental to any farming or forestry carried out on the adjoining land is to be granted; but nothing in the preceding provisions of this subsection limits or affects [section 24H](../1987/65-conservation-act-1987.md#DLM104939) of the Conservation Act 1987.
+- Section 52: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-(3) The Minister of Conservation must refuse consent to a substantive proposal containing a concession designation relating to land that is or is to become marginal strip if the concession is a lease (other than a lease that formalises an occupation of the land that existed before 10 April 1990), and the Minister is not satisfied that—
+</details>
 
-- (a) the grant of a lease over the land would be permitted by [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987; and
-- (b) the activities authorised by the lease require the use of both the land and the adjacent water; and
-- (c) the land and facilities to which the lease relates are essential to the carrying out of those activities.
-
-1987 No 65 [s 17V](../1987/65-conservation-act-1987.md#DLM104650)
+*\[Repealed\]*
 
 <a id="DLM427050"></a>
 
 #### 53 Conditions generally
 
-The Minister of Conservation must refuse consent to a substantive proposal containing a concession designation if not satisfied that the concession concerned will be granted subject to conditions appropriate for any proposed activity or facility, including (but not limited to) conditions relating to or providing for any of the matters referred to in [section 17X](../1987/65-conservation-act-1987.md#DLM104654) (except for paragraph (c)) of the Conservation Act 1987.
+<details><summary>Amendment history</summary>
 
-1987 No 65 [s 17X](../1987/65-conservation-act-1987.md#DLM104654)
+- Section 53: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427051"></a>
 
 #### 54 Rents, fees, and royalties
 
-(1) The Minister of Conservation must refuse consent to a substantive proposal containing a concession designation if not satisfied that the concession concerned will be granted subject to—
+<details><summary>Amendment history</summary>
 
-- (a) the condition that the grantee must pay any specified rents, fees, and royalties to the Minister; and
-- (b) the condition that the grantee must pay any other levy or charge made on an occupier or owner of land, as the result of the grant of a lease, licence, or easement, either to the Minister or as directed by the Minister; and
-- (c) the condition that the rent, fees, and royalties for the concession must be reviewed at intervals not exceeding 3 years.
+- Section 54: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-(2) The rent, fee, or royalty may be fixed at the market value, having regard to the matters referred to in [section 17Y(2)](../1987/65-conservation-act-1987.md#DLM104656) of the Conservation Act 1987.
+</details>
 
-1987 No 65 [s 17Y](../1987/65-conservation-act-1987.md#DLM104656)
+*\[Repealed\]*
 
 <a id="DLM427052"></a>
 
 #### 55 Term
 
-(1) The Minister of Conservation must refuse consent to a substantive proposal containing a concession designation if the concession concerned is a lease or licence, and—
+<details><summary>Amendment history</summary>
 
-- (a) the term for which it is to be granted (including all renewals of the lease or licence) exceeds 60 years; or
-- (b) the term for which it is to be granted (including all renewals of the lease or licence) exceeds 30 years, and the Minister is not satisfied that there are exceptional circumstances.
+- Section 55: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-(2) The Minister of Conservation must refuse consent to a substantive proposal containing a concession designation if the concession concerned is a permit, and—
+</details>
 
-- (a) the term for which it is to be granted exceeds 5 years; or
-- (b) it is to be renewable.
-
-(3) The Minister of Conservation must refuse consent to a substantive proposal containing a concession designation if the concession concerned is an easement, and—
-
-- (a) the term for which it is to be granted exceeds 60 years, and—
-  - (i) the Minister is not satisfied that the easement provides a right of way access to a property to which there is no other practical access; or
-  - (ii) the Minister is not satisfied that the term is appropriate; or
-- (b) the term for which it is to be granted exceeds 30 years, and the Minister is not satisfied that there are exceptional circumstances.
-
-1987 No 65 [s 17Z](../1987/65-conservation-act-1987.md#DLM104658)
+*\[Repealed\]*
 
 ### Duty of Minister of Conservation in relation to proposed exchanges of conservation area
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
 
 <a id="DLM427054"></a>
 
 #### 56 Consent of Minister of Conservation needed for proposed exchanges of conservation area
 
-A substantive proposal must not designate any conservation area as land to be disposed of by way of exchange under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) without the prior written consent of the Minister of Conservation; and the Minister must not give consent unless satisfied, after consultation with the local Conservation Board (established under [section 6L](../1987/65-conservation-act-1987.md#DLM104213) of that Act), that the exchange will enhance the natural and historic resources of land managed by the Department of Conservation for conservation purposes and promote the purposes of that Act.
+<details><summary>Amendment history</summary>
 
-1987 No 65 [s 16A](../1987/65-conservation-act-1987.md#DLM104281)
+- Section 56: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 ### Proposal to appoint manager of marginal strip
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
 
 <a id="DLM427056"></a>
 
 #### 57 Consent of Minister of Conservation needed for proposed appointment of manager of marginal strip
 
-Without the prior written consent of the Minister of Conservation, a substantive proposal must not—
+<details><summary>Amendment history</summary>
 
-- (a) designate any conservation area that is marginal strip as land to remain conservation area, subject to the appointment of any person as manager under [section 24H(1)](../1987/65-conservation-act-1987.md#DLM104939) of the Conservation Act 1987:
-- (b) designate any land to which [section 35](#DLM427030) applies as land to be restored to or retained in Crown ownership as conservation area, subject to the appointment of any person as manager under [section 24H(1)](../1987/65-conservation-act-1987.md#DLM104939) of the Conservation Act 1987.
+- Section 57: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 ### Powers and duties of Minister of Conservation in relation to proposed disposal of reserves
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
 
 <a id="DLM427058"></a>
 
 #### 58 Proposed disposal of reserve otherwise than by concession
 
-(1) A substantive proposal must not designate any reserve as land to be disposed of by way of exchange under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) without the prior written consent of the Minister; and if the reserve has an administering body (within the meaning of that Act), the Minister may not give consent except pursuant to a resolution of that body requesting the exchange.
+<details><summary>Amendment history</summary>
 
-(2) A substantive proposal must not designate any reserve that is or is part of a recreation reserve as land to be granted by lease under [section 73](../1977/66-reserves-act-1977.md#DLM444792) of the Reserves Act 1977 without the prior written consent of the Minister of Conservation; and the Minister may not give consent except if it is not for the time being required for the purpose for which it was classified, or if the Minister considers it in the public interest, or if the Minister has decided under [section 53(1)(a)(ii)](../1977/66-reserves-act-1977.md#DLM444714) of that Act that it is necessary or desirable to farm, graze, or afforest the reserve.
+- Section 58: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-1977 No 66 [s 73](../1977/66-reserves-act-1977.md#DLM444792)
+</details>
+
+*\[Repealed\]*
 
 ### Powers in relation to proposed creation of certain easements and covenants
 
 <details><summary>Amendment history</summary>
 
-- Heading: amended, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
+- Heading: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
 </details>
 
@@ -1675,374 +1641,297 @@ Without the prior written consent of the Minister of Conservation, a substantive
 
 #### 59 Consent needed for some designations
 
-(1) Without the prior written consent of the Minister of Conservation, a substantive proposal may not designate any land as land to be disposed of subject to the creation of—
-
-- (a) an easement under [section 12](../1977/66-reserves-act-1977.md#DLM444476) of the Reserves Act 1977 or [section 7(2)](../1987/65-conservation-act-1987.md#DLM104251) of the Conservation Act 1987; or
-- (b) a covenant under [section 77](../1977/66-reserves-act-1977.md#DLM444912) of the Reserves Act 1977 or [section 27](../1987/65-conservation-act-1987.md#DLM106603) of the Conservation Act 1987.
-
-(2) Without the prior written consent of the New Zealand Walking Access Commission (established by [section 6](../2008/101-walking-access-act-2008.md#DLM1244105) of the Walking Access Act 2008), a substantive proposal may not designate any land as land to be disposed of subject to the creation of an easement under [sections 26 to 29](../2008/101-walking-access-act-2008.md#DLM1244135) of the Walking Access Act 2008.
-
 <details><summary>Amendment history</summary>
 
-- Section 59 heading: amended, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
-- Section 59(1)(a): amended, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
-- Section 59(2): added, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
+- Section 59: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
 </details>
 
+*\[Repealed\]*
+
 ### Acceptance of substantive proposals, and consequences of acceptance
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
 
 <a id="DLM427062"></a>
 
 #### 60 Acceptances
 
-(1) The holder of a reviewable instrument may, by written notice to the Commissioner, accept or reject a substantive proposal put to the holder under [section 46](#DLM427042).
+<details><summary>Amendment history</summary>
 
-(2) If the Commissioner does not receive an acceptance within 3 months of putting the substantive proposal to the holder, the holder is deemed to have rejected it.
+- Section 60: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-(3) If the substantive proposal—
+</details>
 
-- (a) relates to land held under 2 or more reviewable instruments; and
-- (b) is, so far as any holder is concerned, conditional on its ultimate acceptance by some other holder or holders,—
-
-its acceptance by that holder does not take effect unless it is also accepted by that other holder or those other holders.
-
-(4) If any person other than the holder of the instrument has an interest in the land, the substantive proposal's acceptance by that holder does not take effect unless the notice contains the person's written consent to the acceptance.
-
-(5) Subject to subsections (3) and (4), a holder's acceptance of a substantive proposal put to the holder under [section 46](#DLM427042) is irrevocable; and has effect as an irrevocable authority to and obligation on the Commissioner to take the appropriate actions required by this Part.
+*\[Repealed\]*
 
 <a id="DLM427063"></a>
 
 #### 61 Notice of proposal may be registered against title to protect acceptance
 
-(1) If—
-
-- (a) any person has accepted a substantive proposal; and
-- (b) that proposal relates to land held in fee simple, or land held under a lease registered under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585),—
-
-the Commissioner must sign and forward to the Registrar-General of Land a written notice of the acceptance of the proposal, describing the proposal in general terms.
-
-(2) The Registrar-General of Land must register the notice against the record of title to the land or lease.
-
-(3) In the case of a notice relating to a lease, the validity of the notice is not affected by any misdescription of the land it relates to if it—
-
-- (a) specifies the lease; and
-- (b) contains (or has attached to it) an illustrative diagram of the land showing how it has been designated.
-
-(4) Every person who, after the notice has been registered, acquires an estate or interest in any land against whose record of title it has been registered is bound by the acceptance of the proposal to which it relates to the same extent as the person who accepted the proposal; and this Act has effect accordingly.
-
-(5) If a person acquires an estate or interest in any land—
-
-- (a) after any person has accepted a proposal (put to that person under [section 46](#DLM427042)) relating to the land; and
-- (b) before a notice registered under this section against the record of title to it was lodged for registration,—
-
-this Part has effect as if the entire proposal had been rejected.
-
 <details><summary>Amendment history</summary>
 
-- Section 61(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 61(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 61(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 61(5)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 61: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM427064"></a>
 
 #### 62 Final plan to be prepared
 
-(1) Once the acceptance of a substantive proposal takes effect, the Commissioner must give the Chief Surveyor written notice of its acceptance, attaching a copy of the proposal.
+<details><summary>Amendment history</summary>
 
-(2) As soon as is practicable after receiving the notice, the Chief Surveyor must—
+- Section 62: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-- (a) determine whether any of the land needs to be surveyed before the proposal can be given effect to; and
-- (b) give the Commissioner written notice—
-  - (i) of the land that needs to be surveyed; or
-  - (ii) that none of the land needs to be surveyed.
+</details>
 
-(3) If notified that any of the land needs to be surveyed, the Commissioner must have it surveyed, and have a plan or plans of it prepared and approved, under the Survey Act 1986.
-
-(4) Once the Commissioner—
-
-- (a) has complied with subsection (3); or
-- (b) has been notified that none of the land needs to be surveyed,—
-
-the Commissioner must—
-
-- (c) have prepared a final plan of all the land to which the proposal relates, showing the various areas to which it relates, and (in respect of each) giving—
-  - (i) a legal description; and
-  - (ii) its designation by the proposal; and
-  - (iii) if it is designated as land to be restored to Crown ownership as a reserve, the purpose of the reserve; and
-- (d) submit 2 copies of the plan to the Chief Surveyor.
+*\[Repealed\]*
 
 <a id="DLM427065"></a>
 
 #### 63 Approval of plan
 
-If (and only if) satisfied that—
+<details><summary>Amendment history</summary>
 
-- (a) the boundaries of the various areas shown on a plan submitted under [section 62(4)(d)](#DLM427064) are, in the light of any discovered imprecisions in the boundaries shown or described in the accepted substantive proposal concerned, as close as may reasonably practicably be achieved to the boundaries shown or described in the proposal; and
-- (b) to the extent allowed by the position of the boundaries shown on the plan,—
-  - (i) the areas they define; and
-  - (ii) the designations of those areas,—
+- Section 63: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-  accurately reflect the proposal,—
+</details>
 
-the Chief Surveyor must sign and date on both copies of the plan a written notice approving it for the purposes of this Act, and return 1 copy to the Commissioner.
+*\[Repealed\]*
 
 <a id="DLM427066"></a>
 
 #### 64 Commissioner to register accepted proposals and approved plans
 
-On receiving an approved plan, the Commissioner must lodge it and a copy of the proposal to which it relates with the Registrar-General of Land, who must register them against every record of title to land to which they relate.
-
 <details><summary>Amendment history</summary>
 
-- Section 64: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 64: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM427067"></a>
 
 #### 65 Effect of registration of approved plan in relation to land designated to be restored to Crown ownership
 
-(1) Land that an approved plan designates as land to be restored to Crown ownership vests in the Crown when the plan is registered,—
+<details><summary>Amendment history</summary>
 
-- (a) depending on its designation in the plan,—
-  - (i) as conservation area, or for the Crown purpose specified, or without the specification of any status or purpose; or
-  - (ii) as a reserve, held for the purpose specified in the plan; and
-- (b) subject to the special leases, grazing permits, and easements (if any) whose continuation in force is provided for in the proposal; and
-- (c) subject to the special leases and grazing permits (if any) whose granting is provided for in the substantive propose concerned; and
-- (d) subject to or, as the case requires, with the benefit of any easement whose creation is provided for in the substantive proposal concerned; and
-- (e) except as provided in paragraphs (b) to (d), freed and discharged from all mortgages, charges, claims, estates, and interests.
+- Section 65: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-(2) If land vests under this section—
+</details>
 
-- (a) subject to a special lease or grazing permit whose granting is provided for in the substantive proposal concerned; or
-- (b) subject to or with the benefit of any easement whose creation is provided for in the substantive proposal concerned,—
-
-the lease, permit, or easement is deemed to have been granted or created immediately before the land vests.
+*\[Repealed\]*
 
 <a id="DLM427068"></a>
 
 #### 66 Land vesting as conservation area subject to granting of concession
 
-When land that an approved plan designates as land to be restored to Crown ownership subject to the granting of a concession vests as conservation area under [section 65](#DLM427067),—
+<details><summary>Amendment history</summary>
 
-- (a) the Commissioner must promptly give the Minister of Conservation written notice that it has vested subject to the granting of the concession; and
-- (b) the Minister must promptly, in accordance with the substantive proposal concerned, grant the concession to the person concerned; and
-- (c) [section 17ZD(1)](../1987/65-conservation-act-1987.md#DLM104666) of the Conservation Act 1987 applies to the granting of the concession as if the reference in it to any applicant for a concession who has been granted a concession were a reference to the person; but
-- (d) [sections 17Q(2)](../1987/65-conservation-act-1987.md#DLM104640), [17R to 17Z](../1987/65-conservation-act-1987.md#DLM104642), and [17ZJ](../1987/65-conservation-act-1987.md#DLM104679) of the Conservation Act 1987 do not apply to the granting of the concession.
+- Section 66: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427069"></a>
 
 #### 67 Land vesting as conservation area subject to appointment of manager of marginal strip
 
-When land that an approved plan designates as land to be restored to Crown control subject to the appointment of any person as manager under [section 24H(1)](../1987/65-conservation-act-1987.md#DLM104939) of the Conservation Act 1987 vests as conservation area under [section 65](#DLM427067),—
+<details><summary>Amendment history</summary>
 
-- (a) the Commissioner must promptly give the Minister of Conservation written notice that it has vested subject to the person's appointment as manager; and
-- (b) the Minister must promptly, in accordance with the proposal, appoint the person manager of the land.
+- Section 67: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427070"></a>
 
 #### 68 Land vesting as reserve subject to granting of concession
 
-When land that an approved plan designates as land to be restored to Crown control subject to the granting of a concession vests as a reserve under [section 65](#DLM427067),—
+<details><summary>Amendment history</summary>
 
-- (a) the Commissioner must promptly give the Minister of Conservation written notice that it has vested subject to the granting of the concession; and
-- (b) the Minister must promptly, in accordance with the proposal, grant the concession to the person concerned; and
-- (c) [section 17ZD(1)](../1987/65-conservation-act-1987.md#DLM104666) of the Conservation Act 1987 applies to the granting of the concession as if the reference in it to any applicant for a concession who has been granted a concession were a reference to the person; but
-- (d) [sections 17Q(2)](../1987/65-conservation-act-1987.md#DLM104640), [17R to 17Z](../1987/65-conservation-act-1987.md#DLM104642), and [17ZJ](../1987/65-conservation-act-1987.md#DLM104679) of the Conservation Act 1987 do not apply to the granting of the concession; and
-- (e) if the concession is a lease under [section 73](../1977/66-reserves-act-1977.md#DLM444792) of the Reserves Act 1977, the Minister does not have to comply with subsection (4) of that section.
+- Section 68: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427071"></a>
 
 #### 69 Effect of registration of approved plan in relation to reviewable land designated to be disposed of
 
-(1) When an approved plan designating land as land to be disposed of to a specified person has been registered, the Commissioner must promptly, in accordance with the plan (but subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987), dispose of it under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
-
-(2) In complying with subsection (1), the Commissioner must act as if the reviewable instrument concerned were already surrendered (and the Registrar-General of Land must act likewise); but the instrument in fact continues in force until a record of title or registered lease is issued for the land concerned, and is then deemed to have been surrendered in respect of that land.
-
-(3) When an approved plan designating land as land that may be disposed of to any person has been registered,—
-
-- (a) the instrument is deemed to have been surrendered in respect of the land; and
-- (b) the Commissioner must try to dispose of the land under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
-
 <details><summary>Amendment history</summary>
 
-- Section 69(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 69: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM427072"></a>
 
 #### 70 Effect of registration of approved plan in relation to unused Crown land designated to be conservation area subject to granting of concession
 
-When an approved plan designating unused Crown land as land to be retained in Crown control as conservation area subject to the granting of a concession has been registered,—
+<details><summary>Amendment history</summary>
 
-- (a) the Commissioner must promptly give the Minister of Conservation written notice that the land has vested subject to the granting of a concession; and
-- (b) the Minister must promptly, in accordance with the plan, grant a concession to the person concerned; and
-- (c) [section 17ZD(1)](../1987/65-conservation-act-1987.md#DLM104666) of the Conservation Act 1987 applies as if the reference in it to any applicant for a concession who has been granted a concession were a reference to the person concerned; but
-- (d) [sections 17Q(2)](../1987/65-conservation-act-1987.md#DLM104640), [17R to 17Z](../1987/65-conservation-act-1987.md#DLM104642), and [17ZJ](../1987/65-conservation-act-1987.md#DLM104679) of the Conservation Act 1987 do not apply to the granting of the concession.
+- Section 70: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427073"></a>
 
 #### 71 Effect of registration of approved plan in relation to unused Crown land designated to be conservation area subject to appointment of manager of marginal strip
 
-When an approved plan designating unused Crown land as land to be retained in Crown control as conservation area subject to the appointment of any person as manager under [section 24H(1)](../1987/65-conservation-act-1987.md#DLM104939) of the Conservation Act 1987 has been registered,—
+<details><summary>Amendment history</summary>
 
-- (a) the Commissioner must promptly give the Minister of Conservation written notice that the land has vested subject to the person's appointment as manager; and
-- (b) the Minister must promptly, in accordance with the plan, appoint the person manager of the land.
+- Section 71: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427074"></a>
 
 #### 72 Effect of registration of approved plan in relation to unused Crown land designated to be reserve subject to granting of concession
 
-When an approved plan designating unused Crown land as land to be retained in Crown control as a reserve subject to the granting of a concession has been registered,—
+<details><summary>Amendment history</summary>
 
-- (a) the Commissioner must promptly give the Minister of Conservation written notice that the land has vested subject to the granting of a concession; and
-- (b) the Minister must promptly, in accordance with the plan, grant a concession of the land to the person concerned; and
-- (c) [section 17ZD(1)](../1987/65-conservation-act-1987.md#DLM104666) of the Conservation Act 1987 applies as if the reference in it to any applicant for a concession who has been granted a concession were a reference to the person concerned; but
-- (d) [sections 17Q(2)](../1987/65-conservation-act-1987.md#DLM104640), [17R to 17Z](../1987/65-conservation-act-1987.md#DLM104642), and [17ZJ](../1987/65-conservation-act-1987.md#DLM104679) of the Conservation Act 1987 do not apply to the granting of the concession; and
-- (e) in the case of a lease under [section 73](../1977/66-reserves-act-1977.md#DLM444792) of the Reserves Act 1977, the Minister does not have to comply with subsection (4) of that section.
+- Section 72: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427075"></a>
 
 #### 73 Effect of registration of approved plan in relation to unused Crown land designated to be retained in Crown ownership subject to granting of special lease or grazing permit
 
-Promptly after an approved plan designating unused Crown land as land to be retained in Crown control subject to the granting of a lease or grazing permit under [section 67(2)](../1948/64-land-act-1948.md#DLM251778) or [section 68A](../1948/64-land-act-1948.md#DLM251789) of the Land Act 1948 has been registered, the Commissioner must, in accordance with the plan, grant the lease or permit.
+<details><summary>Amendment history</summary>
+
+- Section 73: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427076"></a>
 
 #### 74 Effect of registration of approved plan in relation to unused Crown land designated to be disposed of
 
-(1) Promptly after an approved plan designating unused Crown land as land to be disposed of has been registered, the Commissioner must, in accordance with the plan (but subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987), dispose of it under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
+<details><summary>Amendment history</summary>
 
-(2) Promptly after an approved plan designating unused Crown land as land that may be disposed of has been registered, the Commissioner must try to dispose of it under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
+- Section 74: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427077"></a>
 
 #### 75 Effect of registration of approved plan in relation to conservation area subject to granting of concession
 
-When an approved plan designating any conservation area as land over which a concession is to be granted has been registered,—
+<details><summary>Amendment history</summary>
 
-- (a) the Minister of Conservation must promptly, in accordance with the plan, grant a concession of the land to the person concerned (and [section 17ZD(1)](../1987/65-conservation-act-1987.md#DLM104666) of the Conservation Act 1987 applies as if the reference in it to any applicant for a concession who has been granted a concession were a reference to the person concerned); but
-- (b) [sections 17Q(2)](../1987/65-conservation-act-1987.md#DLM104640), [17R to 17Z](../1987/65-conservation-act-1987.md#DLM104642), and [17ZJ](../1987/65-conservation-act-1987.md#DLM104679) of the Conservation Act 1987 do not apply to the granting of the concession.
+- Section 75: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427078"></a>
 
 #### 76 Effect of registration of approved plan in relation to conservation area subject to appointment of manager of marginal strip
 
-When an approved plan designating any conservation area that is marginal strip as land of which a person is to be appointed manager under [section 24H(1)](../1987/65-conservation-act-1987.md#DLM104939) of the Conservation Act 1987 has been registered, the Minister of Conservation must promptly, in accordance with the plan, appoint the person manager of the land.
+<details><summary>Amendment history</summary>
+
+- Section 76: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427079"></a>
 
 #### 77 Effect of registration of approved plan in relation to conservation area designated to be exchanged
 
-When an approved plan designating any conservation area as land to be disposed of by way of exchange has been registered,—
+<details><summary>Amendment history</summary>
 
-- (a) the Commissioner must promptly give the Minister of Conservation a copy; and
-- (b) the Minister must promptly do all things necessary to dispose of the land in accordance with the proposal; and
-- (c) subsections (6) to (8) of [section 16A](../1987/65-conservation-act-1987.md#DLM104281) of the Conservation Act 1987 apply to the disposal as if it were part of an exchange authorised under that section.
+- Section 77: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427080"></a>
 
 #### 78 Effect of registration of approved plan in relation to reserve subject to granting of concession
 
-(1) When an approved plan designating any reserve as land over which a concession (other than a lease under [section 73](../1977/66-reserves-act-1977.md#DLM444792) of the Reserves Act 1977) is to be granted has been registered,—
+<details><summary>Amendment history</summary>
 
-- (a) the Commissioner must promptly give the Minister of Conservation a copy; and
-- (b) the Minister must promptly, in accordance with the proposal, grant a concession of the land to the person concerned; and
-- (c) [section 17ZD(1)](../1987/65-conservation-act-1987.md#DLM104666) of the Conservation Act 1987 applies as if the reference in it to any applicant for a concession who has been granted a concession were a reference to the person concerned; but
-- (d) [sections 17Q(2)](../1987/65-conservation-act-1987.md#DLM104640), [17R to 17Z](../1987/65-conservation-act-1987.md#DLM104642), and [17ZJ](../1987/65-conservation-act-1987.md#DLM104679) of the Conservation Act 1987 do not apply to the granting of the concession.
+- Section 78: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
-(2) When an approved plan designating any reserve as land to be granted by lease under [section 73](../1977/66-reserves-act-1977.md#DLM444792) of the Reserves Act 1977 has been registered,—
+</details>
 
-- (a) the Commissioner must promptly give the Minister of Conservation a copy; and
-- (b) the Minister must promptly grant the lease.
+*\[Repealed\]*
 
 <a id="DLM427081"></a>
 
 #### 79 Effect of registration of approved plan in relation to reserve designated to be exchanged
 
-When an approved plan designating any reserve as land to be disposed of by way of exchange has been registered,—
+<details><summary>Amendment history</summary>
 
-- (a) the Commissioner must promptly give the Minister of Conservation a copy; and
-- (b) the Minister must promptly do all things necessary to effect the disposal; and
-- (c) subsections (5) to (8) of [section 15](../1977/66-reserves-act-1977.md#DLM444484) of the Reserves Act 1977 apply to the disposal as if it were part of an exchange effected under that section.
+- Section 79: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427082"></a>
 
 #### 80 Creation of protective mechanisms
 
-(1) When an approved plan designating any land as land over which an easement under [section 12](../1977/66-reserves-act-1977.md#DLM444476) of the Reserves Act 1977 is to be created has been registered,—
-
-- (a) the Commissioner—
-  - (i) is deemed for the purposes of that section to be the owner of the land; and
-  - (ii) must promptly give the Minister of Conservation an easement (for a purpose specified in subsection (1) of that section) over it, on the terms and conditions specified in the substantive proposal concerned; and
-- (b) the Minister must promptly do all acts necessary to enable the acceptance of the easement.
-
-(2) When an approved plan designating any land as land over which an easement under [section 7(2)](../1987/65-conservation-act-1987.md#DLM104251) of the Conservation Act 1987 is to be created has been registered,—
-
-- (a) the Commissioner—
-  - (i) is deemed for the purposes of that section to be the owner of the land; and
-  - (ii) must promptly agree with the Minister of Conservation that the Minister should acquire an easement for conservation purposes over it, on the terms and conditions specified in the substantive proposal concerned; and
-- (b) the Minister must promptly do all acts necessary to acquire the easement.
-
-(3) When an approved plan designating any land as land over which an easement under [sections 26 to 29](../2008/101-walking-access-act-2008.md#DLM1244135) of the Walking Access Act 2008 is to be created has been registered,—
-
-- (a) the Commissioner—
-  - (i) is deemed for the purposes of that section to be the owner of the land; and
-  - (ii) must promptly give the New Zealand Walking Access Commission (established by [section 6](../2008/101-walking-access-act-2008.md#DLM1244105) of that Act) an easement over it to enable it to be used for a walkway, on the terms and conditions specified in the substantive proposal concerned; and
-- (b) the New Zealand Walking Access Commission must promptly do all acts necessary to enable the creation of the easement.
-
-(4) When an approved plan designating any land as land over which a covenant under [section 22](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM9005) of the Queen Elizabeth the Second National Trust Act 1977 is to be created has been registered,—
-
-- (a) the Commissioner is deemed for the purposes of this subsection to be the owner of the land; and
-- (b) the Commissioner must promptly execute an open space covenant in favour of the trust over it, on the terms and conditions specified in the substantive proposal concerned; and
-- (c) the board of directors of the Trust is deemed (by virtue of having given its consent under [section 40](#DLM427035)) to have agreed those terms and conditions, and must promptly do everything necessary to enable the creation of the covenant.
-
-(5) When an approved plan designating any land as land over which a covenant under [section 77](../1977/66-reserves-act-1977.md#DLM444912) of the Reserves Act 1977 or [section 27](../1987/65-conservation-act-1987.md#DLM106603) of the Conservation Act 1987 is to be created has been registered, the Commissioner—
-
-- (a) is deemed for the purposes of that section to be the owner of the land; and
-- (b) must promptly create the covenant over the land, on the terms and conditions specified in the substantive proposal concerned.
-
-(6) When an approved plan designating any land as land over which a covenant under [section 39](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005548) of the Heritage New Zealand Pouhere Taonga Act 2014 is to be created has been registered,—
-
-- (a) the Commissioner is deemed for the purposes of that section to be the owner of the land; and
-- (b) the Commissioner must promptly execute a heritage covenant over the land in favour of Heritage New Zealand Pouhere Taonga, on the terms and conditions specified in the substantive proposal concerned; and
-- (c) the Board of Trustees of the Trust is deemed (by virtue of having given its consent under [section 40](#DLM427035)) to have agreed those terms and conditions, and must promptly do everything necessary to enable the creation of the covenant.
-
 <details><summary>Amendment history</summary>
 
-- Section 80(3): amended, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
-- Section 80(3)(a)(ii): amended, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
-- Section 80(3)(b): substituted, on 30 September 2008, by [section 82](../2008/101-walking-access-act-2008.md#DLM1244216) of the Walking Access Act 2008 (2008 No 101).
-- Section 80(6): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
-- Section 80(6)(b): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 80: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM427083"></a>
 
 #### 81 Effect of registration of approved plan in relation to freehold land designated to be restored to Crown ownership
 
-When an approved plan designating land held in fee simple as land to be restored to Crown ownership has been registered, the substantive proposal concerned has effect as a binding agreement for the sale to the Crown by the holder of all land designated by the plan as—
+<details><summary>Amendment history</summary>
 
-- (a) land to be restored to full Crown ownership and control as conservation area; or
-- (b) land to be restored to Crown ownership as conservation area, subject to the granting to any specified person of a concession on terms specified in the proposal; or
-- (c) land to be restored to full Crown ownership and control as a reserve; or
-- (d) land to be restored to Crown ownership as a reserve, subject to the granting to any specified person of a concession, on terms specified in the proposal; or
-- (e) land to be restored to full Crown ownership and control for some specified Crown purpose; or
-- (f) land to be restored to Crown ownership subject to the granting to any specified person of a lease, on terms specified in the proposal, under [section 67(2)](../1948/64-land-act-1948.md#DLM251778) of the Land Act 1948; or
-- (g) land to be restored to Crown ownership subject to the granting to any specified person of a grazing permit under [section 68A](../1948/64-land-act-1948.md#DLM251789) of the Land Act 1948; or
-- (h) land that may be disposed of to any person.
+- Section 81: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427084"></a>
 
 #### 82 Payments to the Crown
 
-If an accepted substantive proposal is accompanied by a notice under [section 46(4)](#DLM427042) specifying the payment of any amount to the Crown, the Commissioner must not proceed under this Part beyond the point specified for its payment until it has been paid.
+<details><summary>Amendment history</summary>
+
+- Section 82: repealed, on 18 May 2022, by [section 9](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371558) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427085"></a>
 
@@ -2141,18 +2030,24 @@ In acting under this Part, the Commissioner must (to the extent that those matte
 
 #### 88 Certain provisions of Part 2 relating to preliminary proposals to apply
 
-The following sections apply to a preliminary proposal under this Part as if it were a preliminary proposal under [Part 2](#DLM427015):
+The following former sections set out in [Schedule 1AC](#LMS695990) apply with any necessary modifications to a preliminary proposal under this Part:
 
-- (a) [section 40](#DLM427035) (which enables designations in a preliminary proposal to be subject to the creation of a protective mechanism):
-- (b) [section 43](#DLM427038) (which requires the Commissioner to give public notice of preliminary proposals):
-- (c) [section 44](#DLM427039) (which requires the Commissioner to consult the local iwi authority about any preliminary proposal):
-- (d) [section 45](#DLM427040) (which requires the Commissioner to give the Minister of Conservation information about the results of consultations on a preliminary proposal).
+- (a) section 40 (which enables designations in a preliminary proposal to be subject to the creation of a protective mechanism):
+- (b) section 43 (which requires the Commissioner to give public notice of preliminary proposals):
+- (c) section 44 (which requires the Commissioner to consult the local iwi authority about any preliminary proposal):
+- (d) section 45 (which requires the Commissioner to give the Minister of Conservation information about the results of consultations on a preliminary proposal).
+
+<details><summary>Amendment history</summary>
+
+- Section 88: amended, on 18 May 2022, by [section 18](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371589) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
 
 <a id="DLM427094"></a>
 
 #### 89 Commissioner may adopt substantive proposals
 
-(1) The Commissioner may, by signing on it a statement to the effect that it is adopted, adopt a written substantive proposal that is (as far as the land to which it relates is concerned) the same as or a modified version of a preliminary proposal previously notified, in accordance with [section 88](#DLM427093), under [section 43](#DLM427038).
+(1) The Commissioner may, by signing on it a statement to the effect that it is adopted, adopt a written substantive proposal that is (as far as the land to which it relates is concerned) the same as or a modified version of a preliminary proposal previously notified, in accordance with [section 88](#DLM427093), under the former section 43 set out in [Schedule 1AC](#LMS695990).
 
 (2) Subject to subsection (3), the holder of any land held under an occupation licence that is dealt with by a proposal adopted under subsection (1) may apply under [section 17](../1948/64-land-act-1948.md#DLM251167) of the Land Act 1948 for a rehearing of the Commissioner's decision to adopt the proposal.
 
@@ -2177,17 +2072,30 @@ the adoption of the proposal then takes effect.
   - (ii) the altered or modified proposal takes effect immediately:
 - (c) If the Commissioner confirms the decision, it takes effect on confirmation.
 
+<details><summary>Amendment history</summary>
+
+- Section 89(1): amended, on 18 May 2022, by [section 18](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371589) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
 <a id="DLM427095"></a>
 
 #### 90 Certain provisions of Part 2 relating to substantive proposals to apply
 
-(1) [Section 47](#DLM427043) (which forbids the Commissioner to put a substantive proposal to the holder of a reviewable instrument without first considering matters arising out of the consultations on the preliminary proposal out of which the substantive proposal arises) applies to the adoption of a substantive proposal under this Part as if it were the putting of a substantive proposal under [Part 2](#DLM427015) to the holder of a reviewable instrument.
+(1) The former section 47 set out in [Schedule 1AC](#LMS695990) (which forbids the Commissioner to put a substantive proposal to the holder of a reviewable instrument without first considering matters arising out of the consultations on the preliminary proposal out of which the substantive proposal arises) applies to the adoption of a substantive proposal under this Part as if it were the putting of a substantive proposal under the former Part 2 to the holder of a reviewable instrument.
 
-(2) The following sections apply to a substantive proposal under this Part as if it were a substantive proposal under [Part 2](#DLM427015) (but as if the reference in [section 62(1)](#DLM427064) to its acceptance were a reference to its adoption):
+(2) The following former sections set out in [Schedule 1AC](#LMS695990) apply to a substantive proposal under this Part as if it were a substantive proposal under the former Part 2 (but as if the reference in section 62(1) to its acceptance were a reference to its adoption):
 
-- (a) [section 62](#DLM427064) (which requires the Commissioner to prepare a final plan of the land to which an accepted substantive proposal relates):
-- (b) [section 63](#DLM427065) (which relates to the approval of a final plan by the Chief Surveyor):
-- (c) [section 64](#DLM427066) (which relates to the registration of an approved final plan and the substantive proposal out of which the plan arises).
+- (a) section 62 (which requires the Commissioner to prepare a final plan of the land to which an accepted substantive proposal relates):
+- (b) section 63 (which relates to the approval of a final plan by the Chief Surveyor):
+- (c) section 64 (which relates to the registration of an approved final plan and the substantive proposal out of which the plan arises).
+
+<details><summary>Amendment history</summary>
+
+- Section 90(1): amended, on 18 May 2022, by [section 18](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371589) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+- Section 90(2): amended, on 18 May 2022, by [section 18](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371589) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
 
 <a id="DLM427096"></a>
 
@@ -2213,7 +2121,13 @@ Land that an approved plan designates as land to be retained by the Crown vests 
 
 #### 93 Creation of protective mechanisms
 
-[Section 80](#DLM427082) (which enables the creation of protective mechanisms provided for in an accepted substantive proposal under [Part 2](#DLM427015)) applies to an approved plan arising out of the adoption of a substantive proposal under this Part as if it were an approved plan arising out of the acceptance of a substantive proposal under Part 2.
+The former section 80 set out in [Schedule 1AC](#LMS695990) (which enabled the creation of protective mechanisms provided for in an accepted substantive proposal under the former Part 2) applies to an approved plan arising out of the adoption of a substantive proposal under this Part as if it were an approved plan arising out of the acceptance of a substantive proposal under Part 2.
+
+<details><summary>Amendment history</summary>
+
+- Section 93: amended, on 18 May 2022, by [section 18](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371589) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
 
 <a id="DLM427200"></a>
 
@@ -2235,7 +2149,7 @@ has been registered or (in the case of land held under an occupation licence) wh
 
 #### 95 Improvements on land held under occupation licence
 
-(1) A substantive proposal under [Part 2](#DLM427015) or [Part 3](#DLM427085) dealing with any land held under an occupation licence may specify 1 or more holder's improvements that are to remain on the land; and in that case—
+(1) A substantive proposal under [Part 3](#DLM427085) dealing with any land held under an occupation licence may specify 1 or more holder's improvements that are to remain on the land; and in that case—
 
 - (a) the holder must not remove any improvement specified from the land, or cause or permit it to be removed from the land; but
 - (b) if when the licence expires or is surrendered the improvement is still on the land, the holder is entitled to compensation for it (being an amount equal to the added value that it then gives the land).
@@ -2254,13 +2168,25 @@ has been registered or (in the case of land held under an occupation licence) wh
 
 1948 No 64 [s 109](../1948/64-land-act-1948.md#DLM252186)
 
+<details><summary>Amendment history</summary>
+
+- Section 95(1): amended, on 18 May 2022, by [section 18](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371589) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
 <a id="DLM427203"></a>
 
 #### 96 Implementation not subdivision
 
-(1) Taking action under [Part 2](#DLM427015) or [Part 3](#DLM427085) so that different parts of any land are dealt with in different manners is not a subdivision of the land for the purposes of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(1) Taking action under [Part 3](#DLM427085) so that different parts of any land are dealt with in different manners is not a subdivision of the land for the purposes of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (2) Subsection (1) is for the avoidance of doubt.
+
+<details><summary>Amendment history</summary>
+
+- Section 96(1): amended, on 18 May 2022, by [section 18](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371589) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
 
 <a id="DLM427204"></a>
 
@@ -2337,6 +2263,324 @@ The [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) is amended in the man
 #### 104 Consequential repeals
 
 The enactments specified in [Schedule 2](#DLM427218) are repealed.
+
+<a id="LMS695950"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+s 2A
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 18 May 2022, by [section 17(1)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371588) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+<a id="LMS695949"></a>
+
+## Part 1 Provisions relating to Crown Pastoral Land Reform Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 18 May 2022, by [section 17(1)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371588) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+<a id="LMS695940"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Crown Pastoral Land Reform Act 2022](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371477)
+
+**commencement date**,—
+
+- (a) in relation to the repeal of Part 2 (tenure review), means the day after the date on which the amendment Act receives the Royal assent:
+- (b) in relation to any other purpose of the amendment Act, means the day that is 6 months after the date on which the amendment Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 18 May 2022, by [section 17(1)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371588) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+<a id="LMS695941"></a>
+
+#### 2 Pending substantive proposals
+
+(1) This clause applies to the following substantive proposals relating to any pastoral land:
+
+- (a) every substantive proposal that any holder of a reviewable instrument accepted under section 60 of this Act before the commencement date and that is still being processed by the Commissioner as at that date:
+- (b) every substantive proposal that the Commissioner put to any holder of a reviewable instrument before the commencement date, where—
+  - (i) the holder has not accepted it before the commencement date; and
+  - (ii) the 3-month period in section 60(2) has not expired before the commencement date.
+
+(2) Part 2 of this Act, as it read immediately before the commencement date, continues to apply to the substantive proposal.
+
+(3) The Commissioner must take appropriate action in accordance with the applicable provisions of that Part.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 18 May 2022, by [section 17(1)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371588) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+<a id="LMS695942"></a>
+
+#### 3 Tenure reviews discontinued if substantive proposal not put to holder
+
+(1) This clause applies to every—
+
+- (a) substantive proposal, other than one to which [clause 2](#LMS695941) applies, in existence immediately before the commencement date; and
+- (b) preliminary proposal in existence immediately before the commencement date.
+
+(2) Every proposal to which this clause applies ceases to have any effect.
+
+(3) All related reviews under this Act in existence immediately before the commencement date are discontinued and the Commissioner must not take any action to progress any of the reviews.
+
+(4) Nothing in this clause limits or affects a right of judicial review that a person may have in respect of the proposal or related review.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 18 May 2022, by [section 17(1)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371588) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+<a id="LMS695990"></a>
+
+## Schedule 1AC Provisions of former Part 2 referred to elsewhere in this Act
+
+[ss 88](#DLM427093), [89](#DLM427094), [90](#DLM427095), [93](#DLM427099)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AC: inserted, on 18 May 2022, by [section 17(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371588) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+<a id="LMS695981"></a>
+
+#### 40 Protective mechanisms
+
+(1) A preliminary proposal may designate land as—
+
+- (a) land to be restored to or retained in Crown ownership subject to the granting of a special lease; or
+- (b) land to be disposed of to a specified person; or
+- (c) land that may be disposed of to any person,—
+
+subject (in addition to any other conditions) to the creation of 1 or more protective mechanisms, each relating to 1 or more of the matters specified in subsection (2).
+
+(2) The matters are—
+
+- (a) the protection of a significant inherent value of the land concerned:
+- (b) the management of the land concerned in a way that is ecologically sustainable:
+- (c) public access across or to the land concerned:
+- (d) public enjoyment of the land concerned.
+
+(3) A preliminary proposal may not designate land as land to be disposed of subject to the creation of a covenant under [section 22](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM9005) of the Queen Elizabeth the Second National Trust Act 1977 without the prior written consent of the Queen Elizabeth the Second National Trust.
+
+(4) A preliminary proposal may not designate land as land to be disposed of subject to the creation of a covenant under [section 77](../1977/66-reserves-act-1977.md#DLM444912) of the Reserves Act 1977 if—
+
+- (a) a local authority or other body approved by the Minister of Conservation is to be a party to the covenant; and
+- (b) the local authority or other body has not given its prior written consent to the designation.
+
+(5) A preliminary proposal may not designate land as land to be disposed of subject to the creation of a covenant under [section 39](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005548) of the Heritage New Zealand Pouhere Taonga Act 2014 without the prior written consent of Heritage New Zealand Pouhere Taonga.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AC clause 40: inserted, on 18 May 2022, by [section 17(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371588) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+<a id="LMS695982"></a>
+
+#### 43 Commissioner to give notice of preliminary proposals
+
+(1) The Commissioner must give notice of every preliminary proposal put under section 34(1),—
+
+- (a) specifying the land, a day (no sooner than 40 working days after the publication of the last of the notices to be published), and an address; and
+- (b) describing the proposal in general terms; and
+- (c) indicating that any person or organisation may (no later than the day specified) give or send to the Commissioner at the address specified a written submission on the proposal.
+
+(2) The notice must not disclose any financial information.
+
+(3) The Commissioner must have the notice published—
+
+- (a) in some newspaper circulating in the area where the land is situated; and
+- (b) at least once in a daily newspaper published in Christchurch; and
+- (c) at least once in a daily newspaper published in Dunedin.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AC clause 43: inserted, on 18 May 2022, by [section 17(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371588) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+<a id="LMS695983"></a>
+
+#### 44 Consultation with iwi authority
+
+The Commissioner must—
+
+- (a) have a copy of every notice under section 43 given to the iwi authority (within the meaning of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)) of the area where the land concerned is situated; and
+- (b) consult the authority on the proposal.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AC clause 44: inserted, on 18 May 2022, by [section 17(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371588) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+<a id="LMS695984"></a>
+
+#### 45 Information to be given to Minister of Conservation
+
+The Commissioner must—
+
+- (a) prepare, and give the Minister of Conservation,—
+  - (i) a summary of all matters raised by an iwi authority during consultation on a preliminary proposal under section 44; and
+  - (ii) a statement as to the extent to which objections to and comments on the proposal raised during the consultation have been allowed or accepted, or disallowed or not accepted; and
+  - (iii) a statement as to the extent to which objections to and comments on the proposal contained in the written submissions relating to the proposal received by the Commissioner (from any person or organisation) on or before the day specified in the notice given under section 43 at the address specified in the notice have been allowed or accepted, or disallowed or not accepted; and
+- (b) give the Minister of Conservation copies of all those submissions.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AC clause 45: inserted, on 18 May 2022, by [section 17(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371588) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+<a id="LMS695985"></a>
+
+#### 47 Commissioner to consider submissions
+
+(1) The Commissioner must not put a substantive proposal to any holder of a reviewable instrument without having considered—
+
+- (a) all matters raised by the iwi authority concerned during consultation on the preliminary proposal concerned under section 44; and
+- (b) all written submissions relating to that preliminary proposal received by the Commissioner (from any person or organisation) on or before the day specified in the notice given under section 43 at the address specified in that notice.
+
+(2) Nothing in subsection (1) prevents the Commissioner from considering any late or oral submission.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AC clause 47: inserted, on 18 May 2022, by [section 17(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371588) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+<a id="LMS695986"></a>
+
+#### 62 Final plan to be prepared
+
+(1) Once the acceptance of a substantive proposal takes effect, the Commissioner must give the Surveyor-General written notice of its acceptance, attaching a copy of the proposal.
+
+(2) As soon as is practicable after receiving the notice, the Surveyor-General must—
+
+- (a) determine whether any of the land needs to be surveyed before the proposal can be given effect to; and
+- (b) give the Commissioner written notice—
+  - (i) of the land that needs to be surveyed; or
+  - (ii) that none of the land needs to be surveyed.
+
+(3) If notified that any of the land needs to be surveyed, the Commissioner must have it surveyed, and have a plan or plans of it prepared and approved, under the [Cadastral Survey Act 2002](../2002/12-cadastral-survey-act-2002.md#DLM141994).
+
+(4) Once the Commissioner—
+
+- (a) has complied with subsection (3); or
+- (b) has been notified that none of the land needs to be surveyed,—
+
+the Commissioner must—
+
+- (c) have prepared a final plan of all the land to which the proposal relates, showing the various areas to which it relates, and (in respect of each) giving—
+  - (i) a legal description; and
+  - (ii) its designation by the proposal; and
+  - (iii) if it is designated as land to be restored to Crown ownership as a reserve, the purpose of the reserve; and
+- (d) submit 2 copies of the plan to the Surveyor-General.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AC clause 62: inserted, on 18 May 2022, by [section 17(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371588) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+<a id="LMS695987"></a>
+
+#### 63 Approval of plan
+
+If (and only if) satisfied that—
+
+- (a) the boundaries of the various areas shown on a plan submitted under section 62(4)(d) are, in the light of any discovered imprecisions in the boundaries shown or described in the accepted substantive proposal concerned, as close as may reasonably practicably be achieved to the boundaries shown or described in the proposal; and
+- (b) to the extent allowed by the position of the boundaries shown on the plan,—
+  - (i) the areas they define; and
+  - (ii) the designations of those areas,—
+
+  accurately reflect the proposal,—
+
+the Surveyor-General must sign and date on both copies of the plan a written notice approving it for the purposes of this Act, and return 1 copy to the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AC clause 63: inserted, on 18 May 2022, by [section 17(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371588) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+<a id="LMS695988"></a>
+
+#### 64 Commissioner to register accepted proposals and approved plans
+
+On receiving an approved plan, the Commissioner must lodge it and a copy of the proposal to which it relates with the Registrar-General of Land, who must register them against every record of title to land to which they relate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AC clause 64: inserted, on 18 May 2022, by [section 17(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371588) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
+
+<a id="LMS695989"></a>
+
+#### 80 Creation of protective mechanisms
+
+(1) When an approved plan designating any land as land over which an easement under [section 12](../1977/66-reserves-act-1977.md#DLM444476) of the Reserves Act 1977 is to be created has been registered,—
+
+- (a) the Commissioner—
+  - (i) is deemed for the purposes of that section to be the owner of the land; and
+  - (ii) must promptly give the Minister of Conservation an easement (for a purpose specified in subsection (1) of that section) over it, on the terms and conditions specified in the substantive proposal concerned; and
+- (b) the Minister must promptly do all acts necessary to enable the acceptance of the easement.
+
+(2) When an approved plan designating any land as land over which an easement under [section 7(2)](../1987/65-conservation-act-1987.md#DLM104251) of the Conservation Act 1987 is to be created has been registered,—
+
+- (a) the Commissioner—
+  - (i) is deemed for the purposes of that section to be the owner of the land; and
+  - (ii) must promptly agree with the Minister of Conservation that the Minister should acquire an easement for conservation purposes over it, on the terms and conditions specified in the substantive proposal concerned; and
+- (b) the Minister must promptly do all acts necessary to acquire the easement.
+
+(3) When an approved plan designating any land as land over which an easement under [sections 26 to 29](../2008/101-walking-access-act-2008.md#DLM1244135) of the Walking Access Act 2008 is to be created has been registered,—
+
+- (a) the Commissioner—
+  - (i) is deemed for the purposes of that section to be the owner of the land; and
+  - (ii) must promptly give the New Zealand Walking Access Commission (established by [section 6](../2008/101-walking-access-act-2008.md#DLM1244105) of that Act) an easement over it to enable it to be used for a walkway, on the terms and conditions specified in the substantive proposal concerned; and
+- (b) the New Zealand Walking Access Commission must promptly do all acts necessary to enable the creation of the easement.
+
+(4) When an approved plan designating any land as land over which a covenant under [section 22](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM9005) of the Queen Elizabeth the Second National Trust Act 1977 is to be created has been registered,—
+
+- (a) the Commissioner is deemed for the purposes of this subsection to be the owner of the land; and
+- (b) the Commissioner must promptly execute an open space covenant in favour of the trust over it, on the terms and conditions specified in the substantive proposal concerned; and
+- (c) the board of directors of the Trust is deemed (by virtue of having given its consent under section 40) to have agreed those terms and conditions, and must promptly do everything necessary to enable the creation of the covenant.
+
+(5) When an approved plan designating any land as land over which a covenant under [section 77](../1977/66-reserves-act-1977.md#DLM444912) of the Reserves Act 1977 or [section 27](../1987/65-conservation-act-1987.md#DLM106603) of the Conservation Act 1987 is to be created has been registered, the Commissioner—
+
+- (a) is deemed for the purposes of that section to be the owner of the land; and
+- (b) must promptly create the covenant over the land, on the terms and conditions specified in the substantive proposal concerned.
+
+(6) When an approved plan designating any land as land over which a covenant under [section 39](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005548) of the Heritage New Zealand Pouhere Taonga Act 2014 is to be created has been registered,—
+
+- (a) the Commissioner is deemed for the purposes of that section to be the owner of the land; and
+- (b) the Commissioner must promptly execute a heritage covenant over the land in favour of Heritage New Zealand Pouhere Taonga, on the terms and conditions specified in the substantive proposal concerned; and
+- (c) the Board of Trustees of the Trust is deemed (by virtue of having given its consent under section 40) to have agreed those terms and conditions, and must promptly do everything necessary to enable the creation of the covenant.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AC clause 80: inserted, on 18 May 2022, by [section 17(2)](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371588) of the Crown Pastoral Land Reform Act 2022 (2022 No 22).
+
+</details>
 
 <a id="DLM427216"></a>
 
@@ -2455,13 +2699,13 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Crown Pastoral Land Reform Act 2022 (2022 No 22): [Part 1](../2022/22-crown-pastoral-land-reform-act-2022.md#LMS371590)
+
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
-
-Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
