@@ -10,9 +10,9 @@ gazetted: "1984-06-07"
 
 # Medicines Regulations 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2022-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2021
+**Version as at:** 19 May 2022
 
 David Beattie, Governor-General
 
@@ -1298,9 +1298,55 @@ A prescription medicine may be sold or dispensed otherwise than under a prescrip
 
 </details>
 
+<a id="LMS695268"></a>
+
+#### 44AA Alternative authorisation of vaccinators
+
+(1) The Director-General or a Medical Officer of Health may authorise a person who meets the requirements of this regulation to—
+
+- (a) prepare a vaccine:
+- (b) administer a vaccine without a prescription.
+
+(2) An authorised person must, at all times while performing the tasks authorised under these regulations, work under the clinical supervision and direction of a suitably qualified health practitioner.
+
+**Application for authorisation**
+
+(3) In applying for authorisation, a person must provide evidence to satisfy the Director-General or the Medical Officer of Health, as the case may be,—
+
+- (a) that the person has successfully completed training as approved by the Director-General for either or both of the following:
+  - (i) preparing for administration the 1 or more vaccines for which the person has applied for authorisation:
+  - (ii) administering those vaccines; and
+- (b) that the person also has the following competencies:
+  - (i) the person can carry out basic emergency techniques, including resuscitation and the treatment of anaphylaxis; and
+  - (ii) the person has knowledge of the safe and effective handling of immunisation products and equipment.
+
+**Conditions, etc, of authorisation**
+
+(4) The Director-General or the Medical Officer of Health, as the case may be,—
+
+- (a) must specify in the authorisation the 1 or more vaccines that the authorised person may prepare or administer (or both):
+- (b) may, on application by the authorised person, amend the authorisation by adding or removing any vaccine.
+
+(5) An application to add a vaccine must be made in accordance with subclause (3)(a).
+
+(6) The Director-General or the Medical Officer of Health, as the case may be, may—
+
+- (a) impose conditions on an authorisation as they think fit:
+- (b) amend or revoke any condition by written notice to the authorised person.
+
+(7) An authorisation is valid for a period of 2 years, unless it is revoked earlier under subclause (8).
+
+(8) The Director-General or the Medical Officer of Health, as the case may be, may revoke an authorisation by written notice to the authorised person if satisfied that the authorised person has failed to comply with any condition on their authorisation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44AA: inserted, on 19 May 2022, by [regulation 4](../2022/116-medicines-amendment-regulations-2022.md#LMS676364) of the Medicines Amendment Regulations 2022 (SL 2022/116).
+
+</details>
+
 <a id="LMS500584"></a>
 
-#### 44AB Authorisation of vaccinators
+#### 44AB Authorisation of **COVID-19 vaccinators**
 
 (1) The Director-General or a Medical Officer of Health may authorise a person who meets the requirements of this regulation to be a COVID-19 vaccinator—
 
@@ -1318,9 +1364,22 @@ A prescription medicine may be sold or dispensed otherwise than under a prescrip
 
 (3) A person authorised as a COVID-19 vaccinator must, at all times while performing the tasks authorised under these regulations, work under the clinical supervision and direction of a suitably qualified health practitioner.
 
+(4) This regulation applies to the authorisation of COVID-19 vaccinators instead of [regulation 44AA](#LMS695268).
+
+(5) This regulation is revoked on 1 June 2023.
+
+2023-06-01
+
+[Medicines Regulations 1984](#DLM95667)
+
+see section 44AB(5)
+
 <details><summary>Amendment history</summary>
 
 - Regulation 44AB: inserted, on 28 May 2021, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/123-medicines-covid-19-vaccinators-amendment-regulations-2021.md) of the Medicines (COVID-19 Vaccinators) Amendment Regulations 2021 (LI 2021/123).
+- Regulation 44AB heading: amended, on 19 May 2022, by [regulation 5(1)](../2022/116-medicines-amendment-regulations-2022.md#LMS676365) of the Medicines Amendment Regulations 2022 (SL 2022/116).
+- Regulation 44AB(4): inserted, on 19 May 2022, by [regulation 5(2)](../2022/116-medicines-amendment-regulations-2022.md#LMS676365) of the Medicines Amendment Regulations 2022 (SL 2022/116).
+- Regulation 44AB(5): inserted, on 19 May 2022, by [regulation 5(2)](../2022/116-medicines-amendment-regulations-2022.md#LMS676365) of the Medicines Amendment Regulations 2022 (SL 2022/116).
 
 </details>
 
@@ -3203,7 +3262,7 @@ Amending or replacing this Part may affect designated prescriber regulations und
 - (1087) Indoramin
 - (1088) Infliximab
 - (1089) Influenza and coryza vaccines; for injection; for nasal use
-- (1090) Influenza vaccine; except when administered to a person 13 years of age or over by vaccinators, registered pharmacists, or registered intern pharmacists who have successfully completed the Vaccinator Foundation Course (or any equivalent training course approved by the Ministry of Health) and who comply with the immunisation standards of the Ministry of Health (but excluding vaccinators who have completed the Provisional Vaccinator Foundation Course)
+- (1090) Influenza vaccine; except when administered by vaccinators, registered pharmacists, or registered intern pharmacists who have successfully completed the Vaccinator Foundation Course (or any equivalent training course approved by the Ministry of Health) and who comply with the immunisation standards of the Ministry of Health (but excluding vaccinators who have completed the Provisional Vaccinator Foundation Course)
 - (1091) Ingenol mebutate
 - (1092) Inotuzumab ozogamicin
 - (1093) Insulin degludec
@@ -4387,6 +4446,12 @@ Amending or replacing this Part may affect designated prescriber regulations und
 - (2271) Zoster immunoglobulin, human
 - (2272) Zoxazolamine
 - (2273) Zuclopenthixol
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1, Part 1 item 1090: amended, on 19 May 2022, by [regulation 7](../2022/116-medicines-amendment-regulations-2022.md#LMS676367) of the Medicines Amendment Regulations 2022 (SL 2022/116).
+
+</details>
 
 <a id="LMS542063"></a>
 
@@ -5626,6 +5691,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Medicines Amendment Regulations 2022](../2022/116-medicines-amendment-regulations-2022.md#LMS676357) (SL 2022/116)
 
 Water Services Act 2021 (2021 No 36): [section 206(2)](../../../act/public/2021/36-water-services-act-2021.md#LMS374952)
 
