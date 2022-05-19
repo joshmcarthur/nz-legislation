@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2022-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 19 May 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -691,7 +691,7 @@ SR 1976/227 [rr 3A(4)](../1976/227-traffic-regulations-1976.md#DLM50827), [36(1)
 
 <details><summary>Amendment history</summary>
 
-- Clause 1.8(3)(a): amended, on 1 May 2021, by [rule 7](../2021/93-land-transport-road-user-amendment-rule-2021.md#LMS459916) of the Land Transport (Road User) Amendment Rule 2021 (LI 2021/93).
+- Clause 1.8(3)(a): amended, on 1 May 2021, by [clause 7](../2021/93-land-transport-road-user-amendment-rule-2021.md#LMS459916) of the Land Transport (Road User) Amendment Rule 2021 (LI 2021/93).
 
 </details>
 
@@ -1143,7 +1143,7 @@ SR 1976/227 [r 18(5)(k)–(m)](../1976/227-traffic-regulations-1976.md#DLM50879)
 - Clause 3.6(1): amended, on 1 June 2019, by [clause 8](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136244) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
 - Clause 3.6(2): amended, on 1 June 2019, by [clause 8](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136244) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
 - Clause 3.6(4): amended, on 1 June 2019, by [clause 8](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136244) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
-- Clause 3.6(5): replaced, on 1 September 2017, by [clause 7](../2017/171-land-transport-road-user-amendment-rule-2017.md#DLM7359826) of the  Land Transport (Road User) Amendment Rule 2017 (LI 2017/171).
+- Clause 3.6(5): replaced, on 1 September 2017, by [clause 7](../2017/171-land-transport-road-user-amendment-rule-2017.md#DLM7359826) of the Land Transport (Road User) Amendment Rule 2017 (LI 2017/171).
 
 </details>
 
@@ -1435,7 +1435,7 @@ SR 1976/227 [r 5(3)](../1976/227-traffic-regulations-1976.md#DLM50832)
 
 #### 5.1 Drivers must not exceed speed limits
 
-(1) A driver must not drive a vehicle at a speed exceeding the applicable speed limit (being a permanent, variable, seasonal, urban, rural, temporary, or other speed limit).
+(1) A driver must not drive a vehicle at a speed exceeding the applicable speed limit.
 
 (2) The fact that a vehicle is driven at a speed that does not exceed the applicable speed limit does not excuse an alleged breach of a provision of any other Part of this rule.
 
@@ -1445,11 +1445,17 @@ SR 1976/227 [r 5(3)](../1976/227-traffic-regulations-1976.md#DLM50832)
 - (b) the vehicle was an emergency vehicle being used in an emergency and was operating a red beacon or a siren, or both; or
 - (c) the vehicle was being used (on a road subject to a speed limit of 60 km per hour or more) to convey a member of the Executive Council engaged on urgent public business, or to convey any other person authorised for the purpose by the Minister and engaged on urgent public business in the execution of the person's functions.
 
+(4) In this clause, **applicable speed limit** means—
+
+- (a) the applicable speed limit for the road according to clause 2.1 of the Land Transport Rule: Setting of Speed Limits 2022; or
+- (b) any other speed limit (for example, the limit applying because a load is being towed or the limit applying to the particular vehicle being driven).
+
 SR 1976/227 [r 21(11)](../1976/227-traffic-regulations-1976.md#DLM50898)
 
 <details><summary>Amendment history</summary>
 
-- Clause 5.1(1): amended, on 1 June 2019, by [clause 11](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136248) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
+- Clause 5.1(1): replaced, on 19 May 2022, by [clause 6(1)](../2022/123-land-transport-road-user-amendment-rule-2022.md#LMS675724) of the Land Transport (Road User) Amendment Rule 2022 (SL 2022/123).
+- Clause 5.1(3): inserted, on 19 May 2022, by [clause 6(2)](../2022/123-land-transport-road-user-amendment-rule-2022.md#LMS675724) of the Land Transport (Road User) Amendment Rule 2022 (SL 2022/123).
 
 </details>
 
@@ -3230,6 +3236,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Land Transport (Road User) Amendment Rule 2022](../2022/123-land-transport-road-user-amendment-rule-2022.md#LMS675717) (SL 2022/123)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
