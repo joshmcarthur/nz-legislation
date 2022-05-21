@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2022-05-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 21 May 2022
 
 **Assent:** 13 August 1996
 
@@ -10079,11 +10079,14 @@ the chief executive may direct that a caveat be registered under this Act in res
 - (b) is in fresh pursuit of, or has freshly pursued, the vessel; and
 - (c) commenced that pursuit in New Zealand fisheries waters.
 
+(4) In this section, **freshly pursued** has the same meaning as **pursued without interruption** in [section 6](../2022/23-maritime-powers-act-2022.md#LMS424567) of the Maritime Powers Act 2022, and **fresh pursuit** has a corresponding meaning.
+
 1983 No 14 [s 79(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 215(2)(c): amended, on 1 October 2001, by [section 20](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427254) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 215(4): inserted, on 21 May 2022, by [section 54](../2022/23-maritime-powers-act-2022.md#LMS424642) of the Maritime Powers Act 2022 (2022 No 23).
 
 </details>
 
@@ -19889,6 +19892,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Maritime Powers Act 2022 (2022 No 23): [section 54](../2022/23-maritime-powers-act-2022.md#LMS424642)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
