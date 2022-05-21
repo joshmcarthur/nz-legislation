@@ -9,9 +9,9 @@ assent: "1983-11-29"
 
 # Arms Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2022-05-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 21 May 2022
 
 **Assent:** 29 November 1983
 
@@ -432,6 +432,7 @@ In this Act, **prohibited ammunition** means any ammunition declared by the Gove
   - (vi) an employee of the body that, immediately before the commencement of the [Arms Amendment Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/53-arms-amendment-act-2000.md) was known as the Institute of Environmental Science and Research Ltd; or
   - (vii) a person working in any forensic laboratory or facility that provides forensic services to the Police:
 - (ab) by a member of the New Zealand Defence Force or a member of the Police in the course of exercising any power or performing any function under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920):
+- (ac) by a member of the New Zealand Defence Force or a constable who is an enforcement officer as defined in [section 4(1)](../2022/23-maritime-powers-act-2022.md#LMS424564) of the Maritime Powers Act 2022 in the course of exercising any power or performing any function under that Act:
 - (b) by any other person authorised pursuant to regulations made under this Act to carry or possess arms items, ammunition, or explosives belonging to the Crown.
 
 (3) Nothing in this Act renders unlawful—
@@ -472,6 +473,7 @@ In this Act, **prohibited ammunition** means any ammunition declared by the Gove
 - Section 3(2)(a)(va): inserted, on 25 June 2020, by [section 9(3)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 3(2)(a)(vb): inserted, on 25 June 2020, by [section 9(3)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 3(2)(ab): inserted, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 3(2)(ac): inserted, on 21 May 2022, by [section 48](../2022/23-maritime-powers-act-2022.md#LMS424635) of the Maritime Powers Act 2022 (2022 No 23).
 - Section 3(2)(b): amended, on 25 June 2020, by [section 9(4)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 3(3)(a): amended, on 25 June 2020, by [section 9(5)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 3(3)(aa): inserted, on 25 June 2020, by [section 9(6)](../2020/23-arms-legislation-act-2020.md#LMS256615) of the Arms Legislation Act 2020 (2020 No 23).
@@ -5753,6 +5755,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Maritime Powers Act 2022 (2022 No 23): [section 48](../2022/23-maritime-powers-act-2022.md#LMS424635)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
