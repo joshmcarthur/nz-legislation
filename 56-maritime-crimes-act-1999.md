@@ -9,17 +9,17 @@ assent: "1999-05-20"
 
 # Maritime Crimes Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/56-maritime-crimes-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/56-maritime-crimes-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/56-maritime-crimes-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/56/en/2018-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/56-maritime-crimes-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/56-maritime-crimes-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/56-maritime-crimes-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/56/en/2022-05-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2018
+**Version as at:** 21 May 2022
 
 **Assent:** 20 May 1999
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -85,8 +85,6 @@ In this Act, unless the context otherwise requires,—
 - (c) equipment designed for use directly in connection with the use of chemical weapons (within the meaning of paragraph (b))
 
 **continental shelf** has the same meaning as in [section 2(1)](../1964/28-continental-shelf-act-1964.md#DLM351644) of the Continental Shelf Act 1964
-
-**enforcement officer** means a person who is designated as an enforcement officer under [section 10G](#LMS46967)
 
 **exclusive economic zone**, in relation to New Zealand, has the meaning given in [section 9](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442682) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
@@ -167,7 +165,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **BCN weapon**: inserted, on 27 May 2018, by [section 6(1)](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831122) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 - Section 2 **biological weapon**: inserted, on 27 May 2018, by [section 6(1)](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831122) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 - Section 2 **chemical weapon**: inserted, on 27 May 2018, by [section 6(1)](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831122) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
-- Section 2 **enforcement officer**: inserted, on 27 May 2018, by [section 6(1)](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831122) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Section 2 **enforcement officer**: repealed, on 21 May 2022, by [section 56](../2022/23-maritime-powers-act-2022.md#LMS424645) of the Maritime Powers Act 2022 (2022 No 23).
 - Section 2 **exclusive economic zone**: inserted, on 27 May 2018, by [section 6(1)](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831122) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 - Section 2 **flag State**: inserted, on 27 May 2018, by [section 6(1)](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831122) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 - Section 2 **foreign ship**: inserted, on 27 May 2018, by [section 6(1)](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831122) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
@@ -519,7 +517,7 @@ Rome Convention, Art 6; Rome Protocol, Art 3
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 27 May 2018, by [section 15](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831190) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Heading: repealed, on 21 May 2022, by [section 57](../2022/23-maritime-powers-act-2022.md#LMS503486) of the Maritime Powers Act 2022 (2022 No 23).
 
 </details>
 
@@ -527,158 +525,85 @@ Rome Convention, Art 6; Rome Protocol, Art 3
 
 #### 10A Exercise of enforcement officers’ powers in relation to ships
 
-(1) An enforcement officer may exercise the powers specified in [section 10B](#LMS46905) in relation to a ship if the officer has reasonable grounds to suspect that—
-
-- (a) a person on board the ship has committed, is committing, or is about to commit an offence against this Act; or
-- (b) the ship has been, is, or is about to be used in the commission of an offence against this Act.
-
-**Exercise of powers in relation to New Zealand ships**
-
-(2) Subsection (1) applies to a New Zealand ship whether the ship is in New Zealand’s internal waters, territorial sea, or exclusive economic zone, or on the high seas or in the exclusive economic zone of another State.
-
-**Exercise of powers in relation to foreign ships**
-
-(3) Subsection (1) applies to a foreign ship only if—
-
-- (a) the foreign ship is in New Zealand’s internal waters or territorial sea and the officer has reasonable grounds to suspect the offence has been, is, or is about to be committed in New Zealand’s internal waters or territorial sea; or
-- (b) in every other case, the flag State of the foreign ship has consented to the exercise of the powers in relation to the foreign ship.
-
-(4) If an enforcement officer exercises his or her power to board a foreign ship described in subsection (3)(a) and the officer is the first person to board the ship on that occasion, the officer must, at the time he or she boards the ship, arrange for notice of the boarding to be given to the authorities of the flag State of the foreign ship.
-
-(5) An enforcement officer must exercise his or her powers in relation to a foreign ship described in subsection (3)(b) in accordance with any conditions that the flag State attaches to its consent.
-
-Rome Convention, Art 8*bis*
-
 <details><summary>Amendment history</summary>
 
-- Section 10A: inserted, on 27 May 2018, by [section 15](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831190) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Section 10A: repealed, on 21 May 2022, by [section 57](../2022/23-maritime-powers-act-2022.md#LMS503486) of the Maritime Powers Act 2022 (2022 No 23).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS46905"></a>
 
 #### 10B Powers to board and search ship
 
-(1) An enforcement officer has the power to—
-
-- (a) stop and board a ship:
-- (b) search a ship.
-
-(2) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply in respect of the powers conferred by subsection (1) in the circumstances described in [section 10A](#LMS46903).
-
-(3) In relation to a ship that fails to stop when signalled or required to do so, an enforcement officer may—
-
-- (a) chase the ship:
-- (b) if the ship continues to fail to stop, fire a warning shot:
-- (c) as a last resort, after having fired a warning shot, fire at or onto the ship to compel it to stop.
-
-(4) An enforcement officer must not interfere with any attempt by the master of a foreign ship to communicate with the authorities of the flag State of the ship during the boarding and search.
-
 <details><summary>Amendment history</summary>
 
-- Section 10B: inserted, on 27 May 2018, by [section 15](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831190) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Section 10B: repealed, on 21 May 2022, by [section 57](../2022/23-maritime-powers-act-2022.md#LMS503486) of the Maritime Powers Act 2022 (2022 No 23).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS46951"></a>
 
 #### 10C Enforcement officers’ powers in relation to fixed platforms
 
-(1) An enforcement officer may enter and search a fixed platform if the enforcement officer has reasonable grounds to suspect that—
-
-- (a) a person on board the fixed platform has committed, is committing, or is about to commit an offence against this Act; or
-- (b) the fixed platform has been, is, or is about to be used in the commission of an offence against this Act.
-
-(2) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply in respect of the powers conferred by subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 10C: inserted, on 27 May 2018, by [section 15](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831190) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Section 10C: repealed, on 21 May 2022, by [section 57](../2022/23-maritime-powers-act-2022.md#LMS503486) of the Maritime Powers Act 2022 (2022 No 23).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS46953"></a>
 
 #### 10D Power of arrest
 
-(1) If an enforcement officer has reasonable grounds to suspect that any person has committed an offence against this Act, the officer may arrest the person without warrant—
-
-- (a) on board a ship to which [section 10A](#LMS46903) applies:
-- (b) on board a fixed platform to which [section 10C](#LMS46951) applies:
-- (c) if the person has left a ship or platform referred to in paragraph (a) or (b) and the enforcement officer is freshly pursuing the person.
-
-(2) However, an enforcement officer must not arrest a person on board a foreign ship described in [section 10A(3)(b)](#LMS46903) (or a person who has left such a ship and whom the enforcement officer is freshly pursuing) unless the flag State of the foreign ship has consented to the person's arrest.
-
-(3) If an enforcement officer (not being a constable) arrests a person under subsection (1), the officer must arrange for the person to be delivered into the custody of a constable as soon as practicable.
-
-(4) Nothing in this section limits the application of [section 315](../1961/43-crimes-act-1961.md#DLM331230) of the Crimes Act 1961.
-
 <details><summary>Amendment history</summary>
 
-- Section 10D: inserted, on 27 May 2018, by [section 15](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831190) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Section 10D: repealed, on 21 May 2022, by [section 57](../2022/23-maritime-powers-act-2022.md#LMS503486) of the Maritime Powers Act 2022 (2022 No 23).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS46963"></a>
 
 #### 10E Use of force
 
-(1) An enforcement officer may use reasonable force for the purpose of exercising his or her powers under this Act.
-
-(2) In exercising his or her powers in relation to a foreign ship, an enforcement officer must not use any force that exceeds the minimum degree of force that is necessary in the circumstances.
-
-(3) Every reference to the use of force in [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (as applied by [section 10B(2)](#LMS46905)) is, in relation to the use of force for the purpose of exercising powers under this Act in relation to a foreign ship, subject to subsection (2).
-
-Rome Convention, Art 8*bis*, 9
-
 <details><summary>Amendment history</summary>
 
-- Section 10E: inserted, on 27 May 2018, by [section 15](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831190) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Section 10E: repealed, on 21 May 2022, by [section 57](../2022/23-maritime-powers-act-2022.md#LMS503486) of the Maritime Powers Act 2022 (2022 No 23).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS46965"></a>
 
 #### 10F Offence to obstruct or to fail to comply
 
-(1) A person commits an offence if—
-
-- (a) he or she intentionally hinders or obstructs an enforcement officer exercising a power under this Act; and
-- (b) he or she knows or ought reasonably to know that the person exercising the power is an enforcement officer.
-
-(2) A person who commits an offence against subsection (1) is liable on conviction to a term of imprisonment not exceeding 12 months.
-
-(3) A person commits an offence if—
-
-- (a) he or she, without reasonable excuse, fails to comply with a lawful direction of an enforcement officer exercising a power under this Act; and
-- (b) he or she knows or ought reasonably to know that the person exercising the power is an enforcement officer.
-
-(4) A person who commits an offence against subsection (3) is liable on conviction to a term of imprisonment not exceeding 3 months.
-
 <details><summary>Amendment history</summary>
 
-- Section 10F: inserted, on 27 May 2018, by section 15 of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Section 10F: repealed, on 21 May 2022, by [section 57](../2022/23-maritime-powers-act-2022.md#LMS503486) of the Maritime Powers Act 2022 (2022 No 23).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS46967"></a>
 
 #### 10G Enforcement officers designated
 
-(1) The following are designated as enforcement officers for the purposes of this Act:
-
-- (a) every constable:
-- (b) every officer in command of a ship or an aircraft of the Defence Force.
-
-(2) An officer in command of a ship or an aircraft of the Defence Force may direct a person under his or her command to exercise the powers of an enforcement officer to any extent and for any period that the officer thinks necessary.
-
-(3) The person may exercise the powers as if he or she were an enforcement officer.
-
 <details><summary>Amendment history</summary>
 
-- Section 10G: inserted, on 27 May 2018, by [section 15](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831190) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Section 10G: repealed, on 21 May 2022, by [section 57](../2022/23-maritime-powers-act-2022.md#LMS503486) of the Maritime Powers Act 2022 (2022 No 23).
 
 </details>
+
+*\[Repealed\]*
 
 ### Powers of masters
 
@@ -1514,21 +1439,25 @@ DONE AT LONDON this fourteenth day of October two thousand and five.
 
 IN WITNESS WHEREOF the undersigned, being duly authorized by their respective Governments for that purpose, have signed this Protocol.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Maritime Crimes Act 1999 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Maritime Crimes Act 1999 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Maritime Powers Act 2022 (2022 No 23): [sections 56–57](../2022/23-maritime-powers-act-2022.md#LMS424645)
 
 Family Violence (Amendments) Act 2018 (2018 No 47): [section 41](../2018/47-family-violence-amendments-act-2018.md#LMS113519)
 
