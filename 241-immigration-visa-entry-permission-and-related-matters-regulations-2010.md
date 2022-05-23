@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2022-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2022-05-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2022
+**Version as at:** 23 May 2022
 
 Anand Satyanand, Governor-General
 
@@ -1526,7 +1526,11 @@ A prescribed fee is imposed for the following matters:
 - (k) an agreement to recruit under Recognised Seasonal Employer work immigration instructions:
 - (l) a request by an employer or organisation, under COVID-19 immigration instructions, for approval in principle for a person (and any spouse, partner, or dependent child of the person) to travel to New Zealand:
 - (l) *\[Revoked\]*
-- (m) a request by a person, under COVID-19 immigration instructions, for agreement to the person applying for variation of conditions imposed on their residence class visa or temporary entry class visa.
+- (m) a request by a person, under COVID-19 immigration instructions, for agreement to the person applying for variation of conditions imposed on their residence class visa or temporary entry class visa:
+- (n) an application for employer accreditation under Accredited Employer immigration instructions:
+- (o) a request for reconsideration of an application for employer accreditation under Accredited Employer immigration instructions:
+- (p) a job check under Accredited Employer immigration instructions:
+- (q) a request for reconsideration of a job check under Accredited Employer immigration instructions.
 
 <details><summary>Amendment history</summary>
 
@@ -1541,6 +1545,10 @@ A prescribed fee is imposed for the following matters:
 - Regulation 26AA(l): inserted, on 10 August 2020, by [regulation 8](../2020/173-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS376157) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations 2020 (LI 2020/173).
 - Regulation 26AA(l): revoked, on 19 September 2014, by [regulation 8](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233618) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
 - Regulation 26AA(m): inserted, on 10 August 2020, by [regulation 8](../2020/173-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS376157) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations 2020 (LI 2020/173).
+- Regulation 26AA(n): inserted, on 23 May 2022, by [regulation 4(2)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666631) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
+- Regulation 26AA(o): inserted, on 23 May 2022, by [regulation 4(2)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666631) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
+- Regulation 26AA(p): inserted, on 23 May 2022, by [regulation 4(2)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666631) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
+- Regulation 26AA(q): inserted, on 23 May 2022, by [regulation 4(2)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666631) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
 
 </details>
 
@@ -2096,6 +2104,32 @@ A person who is required to hold an ETA on or after 1 October 2019 under [regula
 
 </details>
 
+<a id="LMS696799"></a>
+
+## Part 3 Provisions relating to Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 23 May 2022, by [regulation 6(a)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666633) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
+
+</details>
+
+<a id="LMS696798"></a>
+
+#### 5 Exemption from accreditation fees for employers accredited under previous scheme
+
+A person applying for employer accreditation under Accredited Employer immigration instructions is exempt from paying the prescribed fee under [regulation 26AA(n)](#DLM3463812) if—
+
+- (a) the application is the person’s first application for employer accreditation under Accredited Employer immigration instructions; and
+- (b) at the start of 23 May 2022, the person held an employer accreditation under Talent (Accredited Employers) Work immigration instructions with at least 6 months’ validity remaining; and
+- (c) the application is submitted before the end of those 6 months.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 23 May 2022, by [regulation 6(a)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666633) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
+
+</details>
+
 <a id="LMS261948"></a>
 
 ## Schedule 1 People to whom waiver of requirement for transit visa applies
@@ -2584,6 +2618,14 @@ Citizens of the following countries, but only if the person concerned is seeking
 | [26AA(ia)](#DLM3463812) | Entertainment industry accreditation (under specific purpose or events immigration instructions)—first year of accreditation | 1,960 | - | - |
 |  | Entertainment industry accreditation (under specific purpose or events immigration instructions)—subsequent year accreditation | 550 | - | - |
 | [26AA(l)](#DLM3463812) | Request, under COVID-19 immigration instructions, for approval in principle for a person (and any spouse, partner, or dependent child of the person) to travel to New Zealand | 380 | 380 | 380 |
+| [26AA(n)](#DLM3463812) | Application for employer accreditation under Accredited Employer immigration instructions—standard | 740 | - | - |
+| [26AA(n)](#DLM3463812) | Application for employer accreditation under Accredited Employer immigration instructions—upgrade from standard to high volume | 480 | - | - |
+| [26AA(n)](#DLM3463812) | Application for employer accreditation under Accredited Employer immigration instructions—high volume | 1,220 | - | - |
+| [26AA(n)](#DLM3463812) | Application for employer accreditation under Accredited Employer immigration instructions—triangular employment | 3,870 | - | - |
+| [26AA(n)](#DLM3463812) | Application for employer accreditation under Accredited Employer immigration instructions—franchisee | 1,980 | - | - |
+| [26AA(o)](#DLM3463812) | Request for reconsideration of application for employer accreditation under Accredited Employer immigration instructions | 240 | - | - |
+| [26AA(p)](#DLM3463812) | Job check under Accredited Employer immigration instructions | 610 | - | - |
+| [26AA(q)](#DLM3463812) | Request for reconsideration of job check under Accredited Employer immigration instructions | 240 | - | - |
 | *Other matters—general* |  |  |  |  |
 | [26AA(a)](#DLM3463812) | Request for special direction | 220 | 220 | 220 |
 | [26AA(b)](#DLM3463812) | Residence class visa granted under [section 61](../../../act/public/2009/51-immigration-act-2009.md#DLM1440673) of Act | 960 | - | - |
@@ -2599,6 +2641,7 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 23 May 2022, by [regulation 7(4)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666636) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
 - Schedule 4: amended, on 1 December 2021, by [regulation 10](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594912) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021 (SL 2021/377).
 - Schedule 4: amended, on 15 July 2021, by [regulation 8(1)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503653) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
 - Schedule 4: amended, on 15 July 2021, by [regulation 8(2)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503653) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
@@ -2807,6 +2850,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666625) (SL 2022/100)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 2) 2022](../2022/136-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS683241) (SL 2022/136)
 
