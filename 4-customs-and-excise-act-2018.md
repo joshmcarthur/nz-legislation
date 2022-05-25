@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Customs and Excise Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2022-05-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2022-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 May 2022
+**Version as at:** 25 May 2022
 
 **Assent:** 29 March 2018
 
@@ -2377,7 +2377,7 @@ No person may interfere with a Customs-approved export seal that has been applie
 
 - (a) cigars:
 - (b) cigarillos:
-- (c) water-pipe tobacco:
+- (c) *\[Repealed\]*
 - (d) chewing tobacco:
 - (e) snuff:
 - (f) snus.
@@ -2395,6 +2395,7 @@ No person may interfere with a Customs-approved export seal that has been applie
 <details><summary>Amendment history</summary>
 
 - Section 95A: inserted, on 1 July 2020, by [section 6](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344527) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+- Section 95A(2)(c): repealed, on 25 May 2022, by [section 4](../2022/28-customs-and-excise-tobacco-products-amendment-act-2022.md#LMS694773) of the Customs and Excise (Tobacco Products) Amendment Act 2022 (2022 No 28).
 
 </details>
 
@@ -11323,6 +11324,67 @@ In this Part,—
 
 </details>
 
+<a id="LMS700377"></a>
+
+## Part 4 Provisions relating to Customs and Excise (Tobacco Products) Amendment Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 4: inserted, on 25 May 2022, by [section 5(a)](../2022/28-customs-and-excise-tobacco-products-amendment-act-2022.md#LMS694774) of the Customs and Excise (Tobacco Products) Amendment Act 2022 (2022 No 28).
+
+</details>
+
+<a id="LMS700392"></a>
+
+#### 41 Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Customs and Excise (Tobacco Products) Amendment Act 2022](../2022/28-customs-and-excise-tobacco-products-amendment-act-2022.md#LMS694756)
+
+**commencement** means the start of the day on which the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 41: inserted, on 25 May 2022, by [section 5(a)](../2022/28-customs-and-excise-tobacco-products-amendment-act-2022.md#LMS694774) of the Customs and Excise (Tobacco Products) Amendment Act 2022 (2022 No 28).
+
+</details>
+
+<a id="LMS700393"></a>
+
+#### 42 Water-pipe tobacco imported as at commencement
+
+(1) This clause applies to water-pipe tobacco that is prohibited from import by [section 95A](#LMS373879) and that, as at commencement, has been imported into New Zealand.
+
+(2) This Act applies to the water-pipe tobacco as if the amendment Act had not come into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 42: inserted, on 25 May 2022, by [section 5(a)](../2022/28-customs-and-excise-tobacco-products-amendment-act-2022.md#LMS694774) of the Customs and Excise (Tobacco Products) Amendment Act 2022 (2022 No 28).
+
+</details>
+
+<a id="LMS700394"></a>
+
+#### 43 Water-pipe tobacco en route to New Zealand as at commencement
+
+(1) This clause applies to water-pipe tobacco that, as at commencement, is en route to New Zealand.
+
+(2) This Act applies to the water-pipe tobacco as if the amendment Act had not come into force.
+
+(3) The excise-equivalent duty levied in respect of the water-pipe tobacco is at the rate and unit of measurement that applied immediately before commencement.
+
+(4) Subclause (3) applies despite—
+
+- (a) [section 141](#DLM7039411); and
+- (b) the amendments made to the Excise and Excise-equivalent Duties Table by the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 43: inserted, on 25 May 2022, by [section 5(a)](../2022/28-customs-and-excise-tobacco-products-amendment-act-2022.md#LMS694774) of the Customs and Excise (Tobacco Products) Amendment Act 2022 (2022 No 28).
+
+</details>
+
 <a id="DLM7039980"></a>
 
 ## Schedule 2 Application of Act to Defence Force
@@ -11838,8 +11900,8 @@ where—
 
 **tobacco product** means any goods specified in—
 
-- (a) item 99.60 or 99.65 in Part A of the Excise and Excise-equivalent Duties Table; or
-- (b) item 24.02 or 24.03 in Part B of that table.
+- (a) item 99.60, 99.65, or 99.67 in Part A of the Excise and Excise-equivalent Duties Table; or
+- (b) item 24.02, 24.03, or 24.04 in Part B of that table.
 
 1996 No 27 [s 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
@@ -11847,6 +11909,8 @@ where—
 
 - Schedule 3 clause 21(5): repealed, on 1 January 2020 (but without affecting any new rates imposed before or on that date by any Orders in Council to which it applies), by Schedule 1 [clause 33(1)](#DLM7039977).
 - Schedule 3 clause 21(5A): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 3 clause 21(6) **tobacco product** paragraph (a): amended, on 25 May 2022, by [section 6(1)](../2022/28-customs-and-excise-tobacco-products-amendment-act-2022.md#LMS694777) of the Customs and Excise (Tobacco Products) Amendment Act 2022 (2022 No 28).
+- Schedule 3 clause 21(6) **tobacco product** paragraph (b): amended, on 25 May 2022, by [section 6(2)](../2022/28-customs-and-excise-tobacco-products-amendment-act-2022.md#LMS694777) of the Customs and Excise (Tobacco Products) Amendment Act 2022 (2022 No 28).
 
 </details>
 
@@ -16281,6 +16345,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Customs and Excise (Tobacco Products) Amendment Act 2022 (2022 No 28): [Part 1](../2022/28-customs-and-excise-tobacco-products-amendment-act-2022.md#LMS694778)
 
 Maritime Powers Act 2022 (2022 No 23): [sections 50–52](../2022/23-maritime-powers-act-2022.md#LMS424637)
 
