@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2022-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 25 May 2022
 
 **Assent:** 1 November 2007
 
@@ -11285,6 +11285,7 @@ exempt income, pay
   - (v) a childcare payment:
 - (ba) a payment under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316), [386AAG](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS223421), or [386B](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Oranga Tamariki Act 1989:
 - (c) a participation allowance under regulations made under [section 429](../2018/32-social-security-act-2018.md#DLM6784000) of the Social Security Act 2018:
+- (cb) a payment under the cost of living payments scheme, as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994:
 - (d) a disabled workshop payment:
 - (e) an amount derived by a trustee of a trust created for the benefit of persons harmed by thalidomide, or a distribution to a beneficiary from the trust:
 - (f) an amount derived by a trustee of the New Zealand Agent Orange Trust that represents the settlement fund and income attributable to the fund, or a distribution to a beneficiary from the trust.
@@ -11304,6 +11305,7 @@ amount, disabled workshop payment, exempt income, income, main benefit, New Zeal
 - Section CW 33(1)(b): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CW 33(1)(ba): replaced, on 1 July 2019, by [section 47](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175794) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section CW 33(1)(c): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section CW 33(1)(cb): inserted, on 25 May 2022, by [section 8](../2022/25-taxation-cost-of-living-payments-act-2022.md#LMS695019) of the Taxation (Cost of Living Payments) Act 2022 (2022 No 25).
 - Section CW 33 list of defined terms **income-tested benefit**: repealed, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CW 33 list of defined terms **main benefit**: inserted, on 30 March 2021, by [section 141](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352695) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section CW 33 list of defined terms **New Zealand superannuation equivalent assistance**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 4(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340893) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
@@ -85141,7 +85143,7 @@ amount, beneficiary income, Commissioner, family scheme income, income year, pay
 - (kc) a payment under [section 386AAG](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS223421) or [386B](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Oranga Tamariki Act 1989:
 - (l) a monetary benefit under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) that is exempt income:
 - (m) a pension or allowance under the [Veterans’ Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) that is exempt income:
-- (n) a payment that is exempt income under [section CW 33(1)(c), (e), or (f)](#DLM1513240) (Allowances and benefits):
+- (n) a payment that is exempt income under [section CW 33(1)(c), (cb), (e), or (f)](#DLM1513240) (Allowances and benefits):
 - (o) an amount that is declared not to be income for the purposes of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) by regulations made under [section 422](../2018/32-social-security-act-2018.md#DLM6783992) of that Act:
 - (p) included in the family scheme income of the person under another section:
 - (q) expressly excluded from the family scheme income of the person under another section:
@@ -85173,6 +85175,7 @@ assessable income, dispose, exempt income, family scheme income, income, income 
 - Section MB 13(2)(kc): inserted, on 1 July 2019, by [section 70](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175805) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section MB 13(2)(l): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section MB 13(2)(m): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
+- Section MB 13(2)(n): amended, on 25 May 2022, by [section 9](../2022/25-taxation-cost-of-living-payments-act-2022.md#LMS695020) of the Taxation (Cost of Living Payments) Act 2022 (2022 No 25).
 - Section MB 13(2)(o): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section MB 13(2)(q): amended (with effect on 1 April 2011), on 24 May 2011, by [section 7](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691722) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 - Section MB 13(2)(r): added (with effect on 1 April 2011), on 24 May 2011, by [section 7](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691722) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
@@ -139448,6 +139451,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Taxation (Cost of Living Payments) Act 2022 (2022 No 25): [Part 2](../2022/25-taxation-cost-of-living-payments-act-2022.md#LMS695021)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
