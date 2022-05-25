@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2021-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2022-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 November 2021
+**Version as at:** 25 May 2022
 
 **Assent:** 29 August 2006
 
@@ -684,11 +684,11 @@ A coroner is not required to view any body.
 
 (3) This section is repealed immediately after the expiry of the 30-day period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2022-07-17
+2022-11-20
 
 [Coroners Act 2006](#DLM377056)
 
-Section 21B is repealed by subsection (3) 30 days after notice expires or is revoked; currently 17 June 2022 after being renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice 2022 (https://gazette.govt.nz/notice/id/2022-sl842) (can be further renewed under section 7 of Epidemic Preparedness Act 2006).
+Section 21B is repealed by subsection (3) 30 days after notice expires or is revoked; currently 20 October 2022 after being renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2022 (https://gazette.govt.nz/notice/id/2022-sl3849) (can be further renewed under section 7 of Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -2605,7 +2605,7 @@ The chief coroner must, after consulting the Attorney-General, develop and publi
 
 #### 109 Maximum number of coroners
 
-(1) The maximum number of coroners is 20.
+(1) The maximum number of coroners is 22.
 
 (2) For the purposes of subsection (1),—
 
@@ -2613,13 +2613,15 @@ The chief coroner must, after consulting the Attorney-General, develop and publi
 - (b) a person who is a relief coroner does not count:
 - (c) a coroner who is acting on a full-time basis counts as 1:
 - (d) a coroner who is acting on a part-time basis counts as an appropriate fraction of 1:
-- (e) the aggregate number (for example, 13.5) must not exceed the maximum number of coroners that is for the time being permitted by subsection (1).
+- (e) the aggregate number (for example, 21.5) must not exceed the maximum number of coroners that is for the time being permitted by subsection (1).
 
 1947 No 16 [s 5(2), (2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 109(1): amended, on 25 May 2022, by [section 4(1)](../2022/29-coroners-coronial-cap-amendment-act-2022.md#LMS694266) of the Coroners (Coronial Cap) Amendment Act 2022 (2022 No 29).
 - Section 109(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 109(2)(e): amended, on 25 May 2022, by [section 4(2)](../2022/29-coroners-coronial-cap-amendment-act-2022.md#LMS694266) of the Coroners (Coronial Cap) Amendment Act 2022 (2022 No 29).
 
 </details>
 
@@ -3876,6 +3878,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Coroners (Coronial Cap) Amendment Act 2022](../2022/29-coroners-coronial-cap-amendment-act-2022.md#LMS694259) (2022 No 29)
 
 COVID-19 Response (Management Measures) Legislation Act 2021 (2021 No 42): Schedule 6 [Part 1](../2021/42-covid-19-response-management-measures-legislation-act-2021.md#LMS558243)
 
