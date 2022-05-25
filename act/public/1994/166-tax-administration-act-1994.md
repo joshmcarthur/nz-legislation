@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2022-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2022
+**Version as at:** 25 May 2022
 
 **Assent:** 20 December 1994
 
@@ -241,6 +241,8 @@ as the context requires
 
 **correct tax position** means the correct tax position established under 1 or more tax laws
 
+**cost of living payments scheme** means the Cost of Living Payments Scheme established and administered by the Crown to provide financial support to certain low- and middle-income persons affected by an increase in the cost of living
+
 **COVID-19 resurgence support payments scheme** means the COVID-19 Resurgence Support Payments Scheme established and administered by the Crown to provide support to businesses in the circumstances of a resurgence in New Zealand of COVID-19
 
 **COVID-19 support payments scheme** means a scheme that is—
@@ -314,6 +316,7 @@ as the context requires
   - (iii) that cannot be challenged under [Part 8A](#DLM355922); or
   - (iv) to issue a Commissioner's notice of proposed adjustment under [section 89B](#DLM353143), a Commissioner's disclosure notice or statement of position under [section 89M](#DLM353308), or a challenge notice; or
   - (v) to issue, or to decline to issue, a Commissioner’s COVID-19 response variation under [section 6I](#LMS345516); or
+  - (vb) to make, or to decline to make, a grant under the cost of living payments scheme under [section 7AAA](#LMS697923); or
   - (vi) to grant, or to decline to grant, a loan under the small business cashflow scheme under [section 7AA](#LMS345772); or
   - (vii) to make, or to decline to make, a grant under the COVID-19 resurgence support payments scheme, or another COVID-19 support payments scheme, under [section 7AAB](#LMS455011)
 
@@ -838,6 +841,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 - (cb) for the purposes of [sections 156 to 165](#DLM356978), includes a combined tax and earner-related payment:
 - (cc) for the purposes of [Part 10B](#DLM357953), and [sections 6](#DLM350134), [6A](#DLM350137), [6B](#DLM350139), [156 to 165](#DLM356978), [174AA](#DLM358323), [176](#DLM358332), [177](#DLM358340), and [177A to 177CA](#DLM358350), includes an amount payable in relation to a loan made under the small business cashflow scheme:
 - (cd) for the purposes of [sections 6 to 6B](#DLM350134), [156 to 165](#DLM356978), [173L](#DLM357958), [173M](#DLM357961), [173S](#DLM358311), [173T](#DLM358313), [174AA](#DLM358323), and [176 to 177CA](#DLM358332), includes an amount payable in relation to a grant made under the COVID-19 resurgence support payments scheme or another COVID-19 support payments scheme:
+- (ce) for the purposes of [sections 6 to 6B](#DLM350134), [156 to 165](#DLM356978), [174AA](#DLM358323), and [176 to 177CA](#DLM358332), includes an amount payable in relation to a grant made under the cost of living payments scheme:
 - (d) for the purpose of [sections 176](#DLM358332), [177](#DLM358340), and [177A to 177D](#DLM358350), means—
   - (i) a tax, levy or duty of any type imposed by a tax law, regardless of how the tax, levy or duty is described:
   - (ii) an amount deemed by a tax law to be a tax, levy or duty:
@@ -1076,6 +1080,7 @@ under the tax law
 - Section 3(1) **co-operative company**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **Corporation**: replaced, on 18 March 2019, by [section 5(14)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **correct tax position**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(10)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **cost of living payments scheme**: inserted, on 25 May 2022, by [section 4(2)](../2022/25-taxation-cost-of-living-payments-act-2022.md#LMS695012) of the Taxation (Cost of Living Payments) Act 2022 (2022 No 25).
 - Section 3(1) **COVID-19 resurgence support payments scheme**: inserted, on 18 February 2021, by [section 4(2)](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452942) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
 - Section 3(1) **COVID-19 support payments scheme**: inserted, on 25 November 2021, by [section 4(2)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602684) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
 - Section 3(1) **CRS applied standard**: inserted, on 1 July 2017, by [section 9(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
@@ -1114,6 +1119,7 @@ under the tax law
 - Section 3(1) **disputable decision** paragraph (b)(iv): replaced, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by [section 142(7)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) **disputable decision** paragraph (b)(iv): amended (with effect on 17 March 2020), on 30 April 2020, by [section 17](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340940) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 3(1) **disputable decision** paragraph (b)(v): inserted (with effect on 17 March 2020), on 30 April 2020, by [section 17](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340940) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 3(1) **disputable decision** paragraph (b)(vb): inserted, on 25 May 2022, by [section 4(3)](../2022/25-taxation-cost-of-living-payments-act-2022.md#LMS695012) of the Taxation (Cost of Living Payments) Act 2022 (2022 No 25).
 - Section 3(1) **disputable decision** paragraph (b)(vi): inserted (with effect on 17 March 2020), on 30 April 2020, by [section 17](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340940) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 3(1) **disputable decision** paragraph (b)(vi): amended, on 18 February 2021, by [section 4(3)(a)](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452942) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
 - Section 3(1) **disputable decision** paragraph (b)(vii): inserted, on 18 February 2021, by [section 4(3)(b)](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452942) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
@@ -1403,6 +1409,7 @@ under the tax law
 - Section 3(1) **tax** paragraph (cc): amended, on 30 March 2021, by [section 144(4)(e)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352703) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 3(1) **tax** paragraph (cd): inserted, on 18 February 2021, by [section 4(4)](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452942) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
 - Section 3(1) **tax** paragraph (cd): amended, on 25 November 2021, by [section 4(5)](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602684) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
+- Section 3(1) **tax** paragraph (ce): inserted, on 25 May 2022, by [section 4(4)](../2022/25-taxation-cost-of-living-payments-act-2022.md#LMS695012) of the Taxation (Cost of Living Payments) Act 2022 (2022 No 25).
 - Section 3(1) **tax** paragraph (d): inserted, on 10 October 2000 (applying to 2001–2002 and subsequent income years), by [section 60(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70818) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 3(1) **tax** paragraph (d): amended, on 17 October 2002 (applying on or after 1 December 2002), by [section 73(7)(b)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149586) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) **tax** paragraph (d)(iii)(A): repealed (with effect on 30 June 2009 and applying for all income years beginning on or after 1 July 2009), on 6 October 2009, by [section 596(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -2159,6 +2166,22 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 - Section 7(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 7(2)(a): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 7(3): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
+<a id="LMS697923"></a>
+
+#### 7AAA Administration of cost of living payments scheme
+
+(1) It is a function of the Commissioner to administer the cost of living payments scheme (the **scheme**) on behalf of the Crown.
+
+(2) If a person who receives a grant under the scheme from the Commissioner does not qualify for the grant under the eligibility requirements of the scheme, the person must immediately repay to the Commissioner the total amount of the grant.
+
+(3) The Commissioner must publish, on an internet site administered by the Commissioner, the eligibility requirements referred to in subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 7AAA: inserted, on 25 May 2022, by [section 5](../2022/25-taxation-cost-of-living-payments-act-2022.md#LMS695014) of the Taxation (Cost of Living Payments) Act 2022 (2022 No 25).
 
 </details>
 
@@ -22802,6 +22825,7 @@ but does not include money deposited in any account that is—
 - (i) an amount of compulsory employer contributions unpaid, specified in a notice under [section 141(5)](../2006/40-kiwisaver-act-2006.md#DLM379160) of the KiwiSaver Act 2006:
 - (j) an amount payable in relation to a loan made under the small business cashflow scheme:
 - (k) an amount payable in relation to a grant made under the COVID-19 resurgence support payments scheme or another COVID-19 support payments scheme:
+- (kb) an amount payable in relation to a grant made under the cost of living payments scheme:
 - (l) [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) employer contributions
 
 **taxpayer**—
@@ -22860,6 +22884,7 @@ but does not include money deposited in any account that is—
 - Section 157(10) **income tax** paragraph (j): inserted (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section 157(10) **income tax** paragraph (k): inserted, on 18 February 2021, by [section 6](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452947) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
 - Section 157(10) **income tax** paragraph (k): amended, on 25 November 2021, by [section 6](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602690) of the Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52).
+- Section 157(10) **income tax** paragraph (kb): inserted, on 25 May 2022, by [section 6](../2022/25-taxation-cost-of-living-payments-act-2022.md#LMS695016) of the Taxation (Cost of Living Payments) Act 2022 (2022 No 25).
 - Section 157(10) **income tax** paragraph (l): inserted, on 1 April 2021, by [section 173(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352719) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 157(10) **penalty**: repealed, on 26 July 1996, by [section 45(2)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392998) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 157(10) **taxpayer**: replaced, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 140(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186787) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
@@ -28363,6 +28388,27 @@ This schedule contains the following parts:
 
 </details>
 
+<a id="LMS698122"></a>
+
+#### 42B Accident Compensation Corporation: income insurance scheme
+
+(1) [Section 18](#DLM350412) does not prevent the Commissioner communicating information to a person who is an officer, employee, or agent of the Accident Compensation Corporation if—
+
+- (a) the person is authorised by the Corporation to receive the information; and
+- (b) the Corporation has reasonable grounds to believe that the disclosure of the information is necessary for the development of systems and processes for the implementation of the income insurance scheme; and
+- (c) the Commissioner considers that—
+  - (i) it is reasonable and practicable to communicate the information; and
+  - (ii) the information is readily available; and
+  - (iii) it is not undesirable to disclose the information.
+
+(2) For the purposes of this clause, **income insurance scheme** means a scheme intended to be established under legislation to provide temporary income replacement to certain persons who suffer loss of employment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 42B: inserted, on 25 May 2022, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/26-income-insurance-scheme-enabling-development-act-2022.md) of the Income Insurance Scheme (Enabling Development) Act 2022 (2022 No 26).
+
+</details>
+
 <a id="LMS185685"></a>
 
 #### 43 Justice: fines defaulters
@@ -29724,6 +29770,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Income Insurance Scheme (Enabling Development) Act 2022 (SL 2022 No 26): [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/26-income-insurance-scheme-enabling-development-act-2022.md)
+
+Taxation (Cost of Living Payments) Act 2022 (2022 No 25): [Part 1](../2022/25-taxation-cost-of-living-payments-act-2022.md#LMS695017)
 
 Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): [sections 180–232](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544210)
 
