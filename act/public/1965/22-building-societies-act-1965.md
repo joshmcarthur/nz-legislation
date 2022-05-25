@@ -9,9 +9,9 @@ assent: "1965-09-17"
 
 # Building Societies Act 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2022-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 25 May 2022
 
 **Assent:** 17 September 1965
 
@@ -3934,6 +3934,81 @@ The District Court has jurisdiction in relation to—
 
 </details>
 
+<a id="LMS698210"></a>
+
+#### 137A Validation of fees used to recover costs of other Companies Office registers, etc
+
+(1) This section applies to a fee—
+
+- (a) that—
+  - (i) is or was payable or purportedly payable on or before 30 June 2022 under any of the Acts listed in subsection (4) or any regulations made under any of those Acts; and
+  - (ii) was (or is or will be) used in whole or in part to recover the costs or a share of the costs of the Registrar in operating 1 or more registers under this Act or in exercising or performing any other powers, functions, and duties of the Registrar under this Act or any regulations made under this Act; or
+- (b) that—
+  - (i) is or was payable or purportedly payable on or before 30 June 2022 under this Act or any regulations made under this Act; and
+  - (ii) was (or is or will be) used in whole or in part to recover the costs or a share of the costs of 1 or more registers operated under any of the Acts listed in subsection (5) or in exercising or performing the powers, functions, and duties of a Registrar under any of those Acts or any regulations made under any of those Acts.
+
+(2) The fee is and always has been validly imposed.
+
+(3) Money received by the Registrar of any register maintained by the Companies Office in payment of the fee—
+
+- (a) is and always has been lawfully collected and applied; and
+- (b) may continue to be applied on and after 1 July 2022 to recover costs referred to in subsection (1)(a)(ii) and (b)(ii).
+
+(4) The Acts are—
+
+- (a) the [Auditor Regulation Act 2011](../2011/21-auditor-regulation-act-2011.md#DLM3230554):
+- (b) the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
+- (c) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
+- (d) the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
+- (e) the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400):
+- (f) the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731):
+- (g) the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
+- (h) the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513):
+- (i) the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100):
+- (j) the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599):
+- (k) the [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364):
+- (l) the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
+
+(5) The Acts are—
+
+- (a) the [Auditor Regulation Act 2011](../2011/21-auditor-regulation-act-2011.md#DLM3230554):
+- (b) the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795):
+- (c) the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
+- (d) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
+- (e) the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
+- (f) the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802):
+- (g) the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400):
+- (h) the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731):
+- (i) the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
+- (j) the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807):
+- (k) the [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405):
+- (l) the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513):
+- (m) the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100):
+- (n) the [New Zealand Business Number Act 2016](../2016/16-new-zealand-business-number-act-2016.md#DLM6431501):
+- (o) the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599):
+- (p) the [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364):
+- (q) the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
+
+(6) In this section,—
+
+**Companies Office** means the division or part of each of the following departments (formerly or currently in existence) that collected or collects fees under this Act or any of the Acts listed in subsections (4) and (5):
+
+- (a) the former Department of Justice:
+- (b) the former Ministry of Commerce:
+- (c) the former Ministry of Economic Development:
+- (d) the Ministry of Business, Innovation, and Employment
+
+**fee**—
+
+- (a) includes any penalty or overdue fee imposed, or interest charged, in respect of an unpaid or overdue fee; and
+- (b) in relation to the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513), includes a levy imposed under [section 81](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205687) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 137A: inserted, on 25 May 2022, by [section 7](../2022/27-companies-office-registers-funding-validation-act-2022.md#LMS694856) of the Companies Office Registers Funding Validation Act 2022 (2022 No 27).
+
+</details>
+
 <a id="DLM372509"></a>
 
 #### 138 Filing of rules of existing societies with District Registrars of Companies
@@ -4292,6 +4367,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Companies Office Registers Funding Validation Act 2022 (2022 No 27): [section 7](../2022/27-companies-office-registers-funding-validation-act-2022.md#LMS694856)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
