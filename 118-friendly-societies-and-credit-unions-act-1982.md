@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2022-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2022-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2022
+**Version as at:** 25 May 2022
 
 **Assent:** 1 December 1982
 
@@ -4505,6 +4505,81 @@ the person for whom the appeal is provided or the person aggrieved shall have a 
 
 </details>
 
+<a id="LMS699492"></a>
+
+#### 152A Validation of fees used to recover costs of other Companies Office registers, etc
+
+(1) This section applies to a fee—
+
+- (a) that—
+  - (i) is or was payable or purportedly payable on or before 30 June 2022 under any of the Acts listed in subsection (4) or any regulations made under any of those Acts; and
+  - (ii) was (or is or will be) used in whole or in part to recover the costs or a share of the costs of the Registrar in operating 1 or more registers under this Act or in exercising or performing any other powers, functions, and duties of the Registrar under this Act or any regulations made under this Act; or
+- (b) that—
+  - (i) is or was payable or purportedly payable on or before 30 June 2022 under this Act or any regulations made under this Act; and
+  - (ii) was (or is or will be) used in whole or in part to recover the costs or a share of the costs of 1 or more registers operated under any of the Acts listed in subsection (5) or in exercising or performing the powers, functions, and duties of a Registrar under any of those Acts or any regulations made under any of those Acts.
+
+(2) The fee is and always has been validly imposed.
+
+(3) Money received by the Registrar of any register maintained by the Companies Office in payment of the fee—
+
+- (a) is and always has been lawfully collected and applied; and
+- (b) may continue to be applied on and after 1 July 2022 to recover costs referred to in subsection (1)(a)(ii) and (b)(ii).
+
+(4) The Acts are—
+
+- (a) the [Auditor Regulation Act 2011](../2011/21-auditor-regulation-act-2011.md#DLM3230554):
+- (b) the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767):
+- (c) the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
+- (d) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
+- (e) the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
+- (f) the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400):
+- (g) the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
+- (h) the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513):
+- (i) the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100):
+- (j) the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599):
+- (k) the [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364):
+- (l) the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
+
+(5) The Acts are—
+
+- (a) the [Auditor Regulation Act 2011](../2011/21-auditor-regulation-act-2011.md#DLM3230554):
+- (b) the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767):
+- (c) the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795):
+- (d) the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
+- (e) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
+- (f) the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md):
+- (g) the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802):
+- (h) the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400):
+- (i) the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
+- (j) the [Incorporated Societies Act 2022](../2022/12-incorporated-societies-act-2022.md#LMS100807):
+- (k) the [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405):
+- (l) the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513):
+- (m) the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100):
+- (n) the [New Zealand Business Number Act 2016](../2016/16-new-zealand-business-number-act-2016.md#DLM6431501):
+- (o) the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599):
+- (p) the [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364):
+- (q) the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
+
+(6) In this section,—
+
+**Companies Office** means the division or part of each of the following departments (formerly or currently in existence) that collected or collects fees under this Act or any of the Acts listed in subsections (4) and (5):
+
+- (a) the former Department of Justice:
+- (b) the former Ministry of Commerce:
+- (c) the former Ministry of Economic Development:
+- (d) the Ministry of Business, Innovation, and Employment
+
+**fee**—
+
+- (a) includes any penalty or overdue fee imposed, or interest charged, in relation to an unpaid or overdue fee; and
+- (b) in relation to the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513), includes a levy imposed under [section 81](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205687) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 152A: inserted, on 25 May 2022, by [section 15](../2022/27-companies-office-registers-funding-validation-act-2022.md#LMS694888) of the Companies Office Registers Funding Validation Act 2022 (2022 No 27).
+
+</details>
+
 <a id="DLM61300"></a>
 
 #### 153 Offences and penalties
@@ -5320,89 +5395,6 @@ The Consumers' Co-operative Society (Manawatu) Limited
 
 *Amendment(s) incorporated in the Act(s).*
 
-**Friendly Societies and Credit Unions Amendment Act 2006**
-
-2006-11-21
-
-see section 2
-
-<a id="DLM4020000"></a>
-
-#### 1 Title
-
-This Act is the [Friendly Societies and Credit Unions Amendment Act 2006](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392473).
-
-<a id="DLM4020001"></a>
-
-#### 2 Commencement
-
-This Act comes into force on the day after the date on which it receives the Royal assent.
-
-### Transitional provision
-
-<a id="DLM4020004"></a>
-
-#### 13 Proceedings in relation to section 135(4)(b), 138(c), or 140(1)(c)(ii)
-
-Every application, investigation, proceeding, action, or other matter concerning a common bond that was commenced under section 135(4)(b), 138(c), or 140(1)(c)(ii) before the commencement of this Act may continue as if this Act had not been passed.
-
-**Financial Reporting (Amendments to Other Enactments) Act 2013**
-
-2013-12-03
-
-see section 2
-
-<a id="LMS8781"></a>
-
-#### 1 Title
-
-This Act is the [Financial Reporting (Amendments to Other Enactments) Act 2013](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739901).
-
-<a id="LMS8782"></a>
-
-#### 2 Commencement
-
-(1) This Act comes into force on a date appointed by the Governor-General by Order in Council; and 1 or more orders may be made appointing different dates for different provisions and for different purposes.
-
-(2) To the extent that it is not previously brought into force under subsection (1), the rest of this Act comes into force on 1 April 2017.
-
-(3) In this section, **provision** includes any item, or any part of an item, in any of the schedules.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(1): sections 18–22 brought into force, on 1 April 2015, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927506) of the Financial Reporting Legislation Commencement Order 2014 (LI 2014/52).
-- Section 2(1): this Act (other than sections 18–22) brought into force, on 1 April 2014, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927506) of the Financial Reporting Legislation Commencement Order 2014 (LI 2014/52).
-
-</details>
-
-### Amendments to Friendly Societies and Credit Unions Act 1982
-
-<a id="LMS8784"></a>
-
-#### 63 Principal Act
-
-Sections 64 to 85 amend the Friendly Societies and Credit Unions Act 1982 (the principal Act).
-
-<a id="LMS8785"></a>
-
-#### 86 Transitional provision for registered societies and branches
-
-(1) The Friendly Societies and Credit Unions Act 1982, as amended by sections 64 to 85, applies to a registered society or branch in relation to financial years that commence on or after the commencement of this section.
-
-(2) The Friendly Societies and Credit Unions Act 1982, as in force before the commencement of this section, continues to apply to a registered society or branch in relation to financial years that commenced before the commencement of this section as if this Act and the Financial Reporting Act 2013 had not been enacted.
-
-(3) This section is subject to sections 55 and 56 of the Financial Reporting Act 2013 (which require issuers, on a transitional basis, to continue complying with the Financial Reporting Act 1993 and provide transitional rules for FMC reporting entities).
-
-<a id="LMS8786"></a>
-
-#### 87 Transitional provision for credit unions
-
-(1) The Friendly Societies and Credit Unions Act 1982, as amended by sections 64 to 85, applies to a credit union in relation to financial years that commence on or after the commencement of this section.
-
-(2) The Friendly Societies and Credit Unions Act 1982, as in force before the commencement of this section, continues to apply to a credit union in relation to financial years that commenced before the commencement of this section as if this Act and the Financial Reporting Act 2013 had not been enacted.
-
-(3) This section is subject to sections 55 and 56 of the Financial Reporting Act 2013 (which require issuers, on a transitional basis, to continue complying with the Financial Reporting Act 1993 and provide transitional rules for FMC reporting entities).
-
 **Notes**
 
 ### 1 General
@@ -5421,6 +5413,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Companies Office Registers Funding Validation Act 2022 (2022 No 27): [section 15](../2022/27-companies-office-registers-funding-validation-act-2022.md#LMS694888)
+
 Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307): [regulation 11](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549144)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
@@ -5437,11 +5431,11 @@ Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM738
 
 [Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223306) (2018 No 17)
 
-Electronic Interactions Reform Act 2017 (2017 No 50): [Part 3 subpart 8](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962218)
+Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 8](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962218)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
-Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 9](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971805)
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): Part 1 [subpart 9](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971805)
 
 Burial and Cremation Amendment Act 2016 (2016 No 74): [section 11](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832)
 
