@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2022-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2022-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 May 2022
+**Version as at:** 27 May 2022
 
 **Assent:** 1 November 2007
 
@@ -25293,8 +25293,8 @@ amount, assessable income, capital limitation, deduction, general limitation, ge
 
 - Section DV 4(1B) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400274) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4(1B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400274) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DV 4(2) heading: repealed, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the Kiwisaver Amendment Act 2011 (2011 No 8).
-- Section DV 4(2): repealed, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the Kiwisaver Amendment Act 2011 (2011 No 8).
+- Section DV 4(2) heading: repealed, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section DV 4(2): repealed, on 1 May 2011, by [section 56](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638451) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section DV 4 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 103(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400274) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 103(4)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400274) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -46670,10 +46670,10 @@ amount, attributing interest, calculation method, deemed rate of return method, 
 
 <details><summary>Amendment history</summary>
 
+- Section EX 55(4)(b): 6.01% is the deemed rate applying for the 2021–22 income year, on 27 May 2022, by [clause 3](../../../secondary-legislation/pco-drafted/2022/151-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS690194) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2021–22 Income Year) Order 2022 (SL 2022/151).
 - Section EX 55(4)(b): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section EX 55(4)(b): 4.43% is the deemed rate applying for the 2020–21 income year, on 18 June 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/154-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS496546) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2020–21 Income Year) Order 2021 (LI 2021/154).
+- Section EX 55(6)(c): 6.01% is the deemed rate applying for the 2021–22 income year, on 27 May 2022, by [clause 3](../../../secondary-legislation/pco-drafted/2021/154-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS496546) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2020–21 Income Year) Order 2021 (LI 2022/151).
 - Section EX 55(6)(c): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
-- Section EX 55(6)(c): 4.43% is the deemed rate applying for the 2020–21 income year, on 18 June 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/154-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS496546) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2020–21 Income Year) Order 2021 (LI 2021/154).
 - Section EX 55(8)(e): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 55(15) heading: inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section EX 55(15): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -139452,6 +139452,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+[Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2021–22 Income Year) Order 2022](../../../secondary-legislation/pco-drafted/2022/151-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS690189) (SL 2022/151)
+
 Taxation (Cost of Living Payments) Act 2022 (2022 No 25): [Part 2](../2022/25-taxation-cost-of-living-payments-act-2022.md#LMS695021)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
@@ -139465,8 +139467,6 @@ Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): [sections 26](..
 Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52): [Part 2](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602702)
 
 [Income Tax (Crown Regional Holdings Limited) Order 2021](../../../secondary-legislation/pco-drafted/2021/178-income-tax-crown-regional-holdings-limited-order-2021.md#LMS511590) (LI 2021/178)
-
-[Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2020–21 Income Year) Order 2021](../../../secondary-legislation/pco-drafted/2021/154-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS496541) (LI 2021/154)
 
 Taxation (Budget 2021 and Remedial Measures) Act 2021 (2021 No 19): [Part 1](../2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md#LMS496042)
 
