@@ -10,9 +10,9 @@ gazetted: "2021-11-30"
 
 # COVID-19 Public Health Response (Protection Framework) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/2022-05-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/2022-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 May 2022
+**Version as at:** 30 May 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -681,12 +681,17 @@ In this order, **designated premises** means—
 - (i) in an emergency (*see* [clause 102](#LMS591833)); or
 - (j) when exercising or playing sport; or
 - (ja) when at a voting place to vote in an election; or
-- (k) when removal of, or not wearing, the face covering is otherwise required or authorised by law.
+- (k) when removal of, or not wearing, the face covering is otherwise required or authorised by law; or
+- (l) if the person has an exemption pass issued to them under [clause 106A](#LMS699504).
+
+(4) To avoid doubt, a person does not need an exemption pass to rely on subclause (3)(a)(ii).
 
 <details><summary>Amendment history</summary>
 
 - Clause 11: replaced, at 11.59 pm on 4 April 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
 - Clause 11(3)(ja): inserted, at 11.59 pm on 21 May 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/143-covid-19-public-health-response-protection-framework-amendment-order-no-8-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 8) 2022 (SL 2022/143).
+- Clause 11(3)(l): inserted, at 11.59 pm on 30 May 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/165-covid-19-public-health-response-protection-framework-amendment-order-no-9-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 9) 2022 (SL 2022/165).
+- Clause 11(4): inserted, at 11.59 pm on 30 May 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/165-covid-19-public-health-response-protection-framework-amendment-order-no-9-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 9) 2022 (SL 2022/165).
 
 </details>
 
@@ -931,7 +936,7 @@ LI 2021/263 [cls 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (2) However, subclause (1) does not apply to the following workers:
 
-- (a) an entertainer performing at those premises or in those circumstances, provided that they are complying with the 2-metre physical distancing rule in relation to all persons other than entertainers they are performing with:
+- (a) an entertainer performing at those premises or in those circumstances, provided that they are complying with the 2-metre physical distancing rule in relation to the audience:
 - (b) a person presenting to an audience at those premises or in those circumstances (for example, a person presiding over, or assisting in leading, a faith-based gathering or a person presenting at tertiary education premises), provided that they are complying with the 2-metre physical distancing rule.
 
 (3) A breach of subclause (1) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
@@ -939,6 +944,7 @@ LI 2021/263 [cls 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 <details><summary>Amendment history</summary>
 
 - Clause 23(2): replaced, at 11.59 pm on 21 May 2022, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/143-covid-19-public-health-response-protection-framework-amendment-order-no-8-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 8) 2022 (SL 2022/143).
+- Clause 23(2)(a): amended, at 11.59 pm on 30 May 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/165-covid-19-public-health-response-protection-framework-amendment-order-no-9-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 9) 2022 (SL 2022/165).
 - Clause 23(3): amended, on 4 December 2021, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
 
 </details>
@@ -954,7 +960,7 @@ LI 2021/263 [cls 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (2) However, subclause (1) does not apply to the following workers:
 
-- (a) a worker performing as an entertainer, provided that they are complying with the 2-metre physical distancing rule in relation to all persons other than entertainers they are performing with:
+- (a) a worker performing as an entertainer, provided that they are complying with the 2-metre physical distancing rule in relation to the audience:
 - (b) a person presenting to an audience, provided that they are complying with the 2-metre physical distancing rule.
 
 (3) If an active COVID-19 response schedule requires a person to comply with both the face covering rule and the medical-grade face covering rule, the person must comply with the medical-grade face covering rule.
@@ -963,6 +969,7 @@ LI 2021/263 [cls 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 - Clause 23A: inserted, at 11.59 pm on 4 April 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
 - Clause 23A(2): replaced, at 11.59 pm on 21 May 2022, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/143-covid-19-public-health-response-protection-framework-amendment-order-no-8-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 8) 2022 (SL 2022/143).
+- Clause 23A(2)(a): amended, at 11.59 pm on 30 May 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/165-covid-19-public-health-response-protection-framework-amendment-order-no-9-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 9) 2022 (SL 2022/165).
 
 </details>
 
@@ -3402,6 +3409,86 @@ LI 2021/263 [cl 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 | **Disallowance** | It may be disallowed by the House of Representatives, unless it is excluded by [section 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431) of the Legislation Act 2019 | LA19 [ss 115](../../../act/public/2019/58-legislation-act-2019.md#DLM7298431), [116](../../../act/public/2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the order.* |  |  |
 
+<a id="LMS699508"></a>
+
+### Subpart 3 Exemption passes for face covering rules
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: inserted, at 11.59 pm on 30 May 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/165-covid-19-public-health-response-protection-framework-amendment-order-no-9-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 9) 2022 (SL 2022/165).
+
+</details>
+
+<a id="LMS699504"></a>
+
+#### 106A Exemption passes for face covering rules
+
+(1) An exemption pass exempts a person from the face covering rule and medical-grade face covering rule.
+
+(2) The Director-General must issue an exemption pass to a person who applies for one in accordance with this clause.
+
+(3) The Director-General may determine the form of the application for an exemption pass.
+
+(4) A person’s application must include—
+
+- (a) a declaration by the person that they have a physical or mental illness or condition or disability that makes wearing a face covering unsuitable; and
+- (b) the following information about the person:
+  - (i) name and address; and
+  - (ii) date of birth; and
+  - (iii) National Health Index number (if known); and
+  - (iv) contact details (for example, their email address).
+
+(5) However, if a person’s representative applies on their behalf,—
+
+- (a) the representative may make the declaration about the person that is required by subclause (4)(a); and
+- (b) the Director-General may require the representative to provide about themselves the details that are specified in subclause (4)(b).
+
+(6) The Director-General must not require any person to provide—
+
+- (a) evidence, grounds, or further information as to the nature of a person’s physical or mental illness or condition or disability; or
+- (b) any additional personal information.
+
+(7) When applying for an exemption pass, a person must not provide or produce any information that they know is false or misleading in any material particular.
+
+<details><summary>Amendment history</summary>
+
+- Clause 106A: inserted, at 11.59 pm on 30 May 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/165-covid-19-public-health-response-protection-framework-amendment-order-no-9-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 9) 2022 (SL 2022/165).
+
+</details>
+
+<a id="LMS699505"></a>
+
+#### 106B Form and content of exemption pass
+
+(1) An exemption pass may be issued in any form that the Director-General decides.
+
+(2) An exemption pass—
+
+- (a) must show the person’s name; and
+- (b) must not show any other personal information.
+
+<details><summary>Amendment history</summary>
+
+- Clause 106B: inserted, at 11.59 pm on 30 May 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/165-covid-19-public-health-response-protection-framework-amendment-order-no-9-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 9) 2022 (SL 2022/165).
+
+</details>
+
+<a id="LMS699507"></a>
+
+#### 106C Misuse of exemption passes
+
+A person (**person A**) must not—
+
+- (a) produce or pass off an exemption pass as relating to person A when it relates to another person; or
+- (b) produce or pass off an exemption pass that is forged, is altered, or has been obtained fraudulently; or
+- (c) facilitate the use by another person of an exemption pass relating to person A.
+
+<details><summary>Amendment history</summary>
+
+- Clause 106C: inserted, at 11.59 pm on 30 May 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/165-covid-19-public-health-response-protection-framework-amendment-order-no-9-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 9) 2022 (SL 2022/165).
+
+</details>
+
 <a id="LMS574547"></a>
 
 ## Part 5 Revocation and consequential amendments
@@ -4439,6 +4526,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Protection Framework) Amendment Order (No 9) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/165-covid-19-public-health-response-protection-framework-amendment-order-no-9-2022.md) (SL 2022/165)
 
 [COVID-19 Public Health Response (Protection Framework) Amendment Order (No 8) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/143-covid-19-public-health-response-protection-framework-amendment-order-no-8-2022.md) (SL 2022/143)
 
