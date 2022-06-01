@@ -9,9 +9,9 @@ assent: "1908-09-15"
 
 # Incorporated Societies Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/212/en/2022-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/212/en/2022-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 May 2022
+**Version as at:** 1 June 2022
 
 **Assent:** 15 September 1908
 
@@ -415,10 +415,6 @@ provided that a person shall not be liable under this subsection if that person 
 
 #### 23C COVID-19 business debt hibernation may apply
 
-(1) [Section 395A](../1993/105-companies-act-1993.md#LMS349139) and [Schedule 13](../1993/105-companies-act-1993.md#LMS349296) of the Companies Act 1993 (which establish a COVID-19 business debt hibernation regime) may apply to a society under [clause 3](../1993/105-companies-act-1993.md#LMS349146) of that schedule.
-
-(2) This section is repealed on the close of 31 May 2022.
-
 2022-06-01
 
 [Incorporated Societies Act 1908](#DLM175774)
@@ -427,9 +423,11 @@ Section 23C is repealed on the close of 31 May 2022.
 
 <details><summary>Amendment history</summary>
 
-- Section 23C: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 23C: repealed, on the close of 31 May 2022, by section 23C(2).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM176139"></a>
 
@@ -1102,8 +1100,6 @@ Companies Office Registers Funding Validation Act 2022 (2022 No 27): [section 17
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
@@ -1143,3 +1139,5 @@ Incorporated Societies Amendment Act 1971 (1971 No 43)
 Incorporated Societies Amendment Act 1951 (1951 No 38)
 
 [Incorporated Societies Amendment Act 1922](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1922/27-incorporated-societies-amendment-act-1922.md) (1922 No 27)
+
+Incorporated Societies Act 1908 (1908 No 212): [section 23C(2)](#LMS350009)
