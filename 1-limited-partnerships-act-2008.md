@@ -9,9 +9,9 @@ assent: "2008-03-13"
 
 # Limited Partnerships Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2022-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2022-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 May 2022
+**Version as at:** 1 June 2022
 
 **Assent:** 13 March 2008
 
@@ -2066,10 +2066,6 @@ For the purposes of [section 90(1)(h)](#DLM1139254), a limited partnership is un
 
 #### 92A COVID-19 business debt hibernation may apply
 
-(1) [Section 395A](../1993/105-companies-act-1993.md#LMS349139) and [Schedule 13](../1993/105-companies-act-1993.md#LMS349296) of the Companies Act 1993 (which establish a COVID-19 business debt hibernation regime) may apply to a limited partnership under clause 3 of that schedule.
-
-(2) This section is repealed on the close of 31 May 2022.
-
 2022-06-01
 
 [Limited Partnerships Act 2008](#DLM1139100)
@@ -2078,9 +2074,11 @@ Section 92A is repealed on the close of 31 May 2022.
 
 <details><summary>Amendment history</summary>
 
-- Section 92A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 92A: repealed, on the close of 31 May 2022, by section 92A(2).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1139257"></a>
 
@@ -3118,8 +3116,6 @@ Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legi
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [sections 100–103](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85708)
 
 Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-act-2019.md#LMS206107)
@@ -3143,3 +3139,5 @@ Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financi
 [Limited Partnerships Act Amendment Order 2008](../../../secondary-legislation/pco-drafted/2008/172-limited-partnerships-act-amendment-order-2008.md#DLM1390600) (SR 2008/172)
 
 [Limited Partnerships Act 2008 Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/92-limited-partnerships-act-2008-commencement-order-2008.md#DLM1218600) (SR 2008/92)
+
+Limited Partnerships Act 2008 (2008 No 1): [section 92A(2)](#LMS350291)
