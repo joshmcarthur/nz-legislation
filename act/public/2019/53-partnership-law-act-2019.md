@@ -9,17 +9,17 @@ assent: "2019-10-21"
 
 # Partnership Law Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/53-partnership-law-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/53-partnership-law-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/53-partnership-law-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/53/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/53-partnership-law-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/53-partnership-law-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/53-partnership-law-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/53/en/2022-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 1 June 2022
 
 **Assent:** 21 October 2019
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -485,10 +485,6 @@ If a person (**A**) becomes a partner of an existing firm, that does not make A 
 
 #### 34A COVID-19 business debt hibernation may apply
 
-(1) [Section 395A](../1993/105-companies-act-1993.md#LMS349139) and [Schedule 13](../1993/105-companies-act-1993.md#LMS349296) of the Companies Act 1993 (which establish a COVID-19 business debt hibernation regime) may apply to a partnership under [clause 3](../1993/105-companies-act-1993.md#LMS349146) of that schedule.
-
-(2) This section is repealed on the close of 31 May 2022.
-
 2022-06-01
 
 [Partnership Law Act 2019](#LMS205946)
@@ -497,9 +493,11 @@ Section 34A is repealed on the close of 31 May 2022.
 
 <details><summary>Amendment history</summary>
 
-- Section 34A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 34A: repealed, on the close of 31 May 2022, by [section 34A(2)](#LMS350772).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS206058"></a>
 
@@ -1425,20 +1423,22 @@ In [section 6(1)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188116), definit
 
 In [section 5](../2016/16-new-zealand-business-number-act-2016.md#DLM6431515), definition of **entity**, paragraph (e), replace “section 4(1) of the Partnership Act 1908” with “section 8(1) of the Partnership Law Act 2019”.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Partnership Law Act 2019 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Partnership Law Act 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
+Partnership Law Act 2019 (2019 No 53): [section 34A](#LMS350772)
