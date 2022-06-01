@@ -10,9 +10,9 @@ gazetted: "1996-05-09"
 
 # Electoral Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2022-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 1 June 2022
 
 Michael Hardie Boys, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 6th day of May 1996
 
 Present:<br>The Right Hon Don McKinnon presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -59,6 +59,8 @@ Pursuant to the [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1
 - (a) means any person, whether in New Zealand or overseas, who is authorised to issue ballot papers to special voters; and
 - (b) includes an issuing officer within the meaning of [section 3(1)](../../../act/public/1993/87-electoral-act-1993.md#DLM307525) of the Act
 
+**MIQF** means a managed isolation or quarantine facility as defined by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020
+
 **Overseas Issuing Officer**, wherever it appears in [Part 3](#DLM210510),—
 
 - (a) means a person appointed under [regulation 43](#DLM210511) to be an Overseas Issuing Officer; and
@@ -80,6 +82,7 @@ Pursuant to the [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1
 
 - Regulation 2(1) **electronic**: inserted, on 1 February 2014, by [regulation 4](../2013/41-electoral-amendment-regulations-2013.md#DLM5093236) of the Electoral Amendment Regulations 2013 (SR 2013/41).
 - Regulation 2(1) **Issuing Officer**: substituted, on 16 May 2002, by [regulation 3(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120212) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 2(1) **MIQF**: inserted, on 1 June 2022, by [regulation 4](../2022/141-electoral-amendment-regulations-2022.md#LMS688926) of the Electoral Amendment Regulations 2022 (SL 2022/141).
 - Regulation 2(1) **Overseas Deputy Returning Officer** or **Deputy Returning Officer**: revoked, on 16 May 2002, by [regulation 3(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120212) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 2(1) **Overseas Issuing Officer**: inserted, on 16 May 2002, by [regulation 3(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120212) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 
@@ -412,9 +415,16 @@ The Returning Officer's advice to the Electoral Commission under [section 147](.
 An application for a special vote may be made—
 
 - (a) in person by the elector:
-- (b) by a written application signed by the elector:
-- (c) by a written application signed on behalf of the elector pursuant to an authority signed by the elector:
-- (d) in any other manner, if the person issuing the ballot paper is satisfied that the application is made in good faith and that it is not practicable to make it in a manner prescribed by paragraphs (a) to (c).
+- (b) by a written application—
+  - (i) signed by the elector; or
+  - (ii) signed on behalf of the elector under an authority signed by the elector:
+- (c) in any other manner approved by the Electoral Commission (for example, by telephone).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20: replaced, on 1 June 2022, by [regulation 5](../2022/141-electoral-amendment-regulations-2022.md#LMS688928) of the Electoral Amendment Regulations 2022 (SL 2022/141).
+
+</details>
 
 <a id="DLM210048"></a>
 
@@ -792,6 +802,47 @@ An application for a special vote may be made—
 
 </details>
 
+<a id="LMS700666"></a>
+
+#### 24C Special vote by person in MIQF or place of self-isolation
+
+(1) This regulation applies to any person in New Zealand who is qualified to vote at an election in a district as a special voter because the person—
+
+- (a) intends to be absent, or is absent, from the district on polling day by reason of—
+  - (i) being in an MIQF in accordance with the requirements of a COVID-19 order or other enactment; or
+  - (ii) being in an MIQF under an authorisation to undergo isolation or quarantine in that facility; or
+  - (iii) being in a place in which they are self-isolating in accordance with the requirements of a COVID-19 order or other enactment; or
+- (b) satisfies the Returning Officer or issuing officer that it will not be practicable to vote at a polling place in the district without incurring hardship or serious inconvenience on the ground that the person is—
+  - (i) in an MIQF in accordance with the requirements of a COVID-19 order or other enactment; or
+  - (ii) in an MIQF under an authorisation to undergo isolation or quarantine in that facility; or
+  - (iii) in a place in which they are self-isolating in accordance with the requirements of a COVID-19 order or other enactment.
+
+(2) A person to whom this regulation applies may make a request to the Electoral Commission to vote by dictation.
+
+(3) A request under subclause (2) may be made during the period—
+
+- (a) beginning 14 days before polling day; and
+- (b) ending at 5 pm on polling day.
+
+(4) If the Electoral Commission grants a request under subclause (2) and allows a person to vote by dictation, [regulation 23A(5) to (7)](#DLM6141803) applies with all necessary modifications.
+
+(5) In this regulation,—
+
+**authorisation** means an authorisation given by the chief executive of the Ministry of Business, Innovation, and Employment under a COVID-19 order
+
+**COVID-19 order** has the meaning given to it by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020
+
+**election** means—
+
+- (a) a general election; or
+- (b) a by-election.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24C: inserted, on 1 June 2022, by [regulation 6](../2022/141-electoral-amendment-regulations-2022.md#LMS688936) of the Electoral Amendment Regulations 2022 (SL 2022/141).
+
+</details>
+
 <a id="LMS406305"></a>
 
 #### 24C Special vote by person in isolation or quarantine
@@ -812,16 +863,25 @@ An application for a special vote may be made—
 
 #### 25 Declaration by special voter
 
-(1) Every person who makes a declaration under this Part or [Part 3](#DLM210510) must indicate on the declaration the ground or grounds on which that person is claiming a special vote.
+(1) Every person who makes a declaration as a special voter must indicate in the declaration the ground or grounds on which they are claiming a special vote.
 
-(2) The declaration must—
+(2) A declaration must—
 
-- (a) be in a form that the Electoral Commission has approved; and
+- (a) be in a form approved by the Electoral Commission; and
 - (b) be witnessed as specified in the form.
+
+(3) However, a declaration that is made by a person as a special voter in New Zealand need not be witnessed if—
+
+- (a) the person is making the declaration in a place other than—
+  - (i) a polling place:
+  - (ii) a hospital, a maternity home, or an institution referred to in [regulation 19(4)](#DLM210042):
+  - (iii) a prison:
+  - (iv) an MIQF; and
+- (b) the person has satisfied the Electoral Commission that, because of the person’s circumstances, it is not reasonable to require that their declaration be witnessed.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 25: replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 25: replaced, on 1 June 2022, by [regulation 7](../2022/141-electoral-amendment-regulations-2022.md#LMS688938) of the Electoral Amendment Regulations 2022 (SL 2022/141).
 
 </details>
 
@@ -889,10 +949,10 @@ An application for a special vote may be made—
 
 (7A) An envelope delivered by hand under subclause (7)(a) must be received before the close of the poll.
 
-(7B) An envelope delivered by post under subclause (7)(b) must be—
+(7B) An envelope delivered by post under subclause (7)(b) must be received—
 
-- (a) postmarked or date-stamped by any New Zealand Post outlet or agency before polling day; and
-- (b) received not later than noon on the fourth day following polling day.
+- (a) on or before polling day; or
+- (b) no later than noon on the fourth day following polling day if postmarked or date-stamped by any New Zealand Post outlet or agency before polling day.
 
 (8) If the elector—
 
@@ -923,7 +983,7 @@ he or she may vote in accordance with subclause (9) or subclause (10).
 - Regulation 27(6): amended, on 16 May 2002, by [regulation 12(4)(b)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120227) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 27(7): replaced, on 1 June 2014, by [regulation 9(3)](../2014/122-electoral-amendment-regulations-2014.md#DLM6042564) of the Electoral Amendment Regulations 2014 (LI 2014/122).
 - Regulation 27(7A): inserted, on 1 June 2014, by [regulation 9(3)](../2014/122-electoral-amendment-regulations-2014.md#DLM6042564) of the Electoral Amendment Regulations 2014 (LI 2014/122).
-- Regulation 27(7B): inserted, on 1 June 2014, by [regulation 9(3)](../2014/122-electoral-amendment-regulations-2014.md#DLM6042564) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 27(7B): replaced, on 1 June 2022, by [regulation 8](../2022/141-electoral-amendment-regulations-2022.md#LMS688939) of the Electoral Amendment Regulations 2022 (SL 2022/141).
 - Regulation 27(9): amended, on 16 May 2002, by [regulation 12(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120227) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 27(10): amended, on 16 May 2002, by [regulation 12(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120227) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 
@@ -1106,25 +1166,18 @@ The Electoral Commission must—
 
 (1) Where the words “Not qualified” are shown on a declaration, the Returning Officer shall disallow the vote of the elector stated in the declaration form.
 
-(1A) If the words “Party vote qualified” are shown on a declaration, the Returning Officer must allow the party vote, but disallow the electorate vote, of the elector stated in the declaration form unless the Returning Officer is required to disallow the party vote in accordance with subclause (3) or subclause (4).
+(1A) If the words “Party vote qualified” are shown on a declaration, the Returning Officer must allow the party vote, but disallow the electorate vote, of the elector stated in the declaration form unless the Returning Officer is required to disallow the party vote in accordance with subclause (3), (4), or (4A).
 
-(2) If the word “Qualified” is shown on a declaration, the Returning Officer shall allow the vote of the elector named in the declaration unless the Returning Officer is required to disallow the vote in accordance with subclause (3) or subclause (4).
+(2) If the word “Qualified” is shown on a declaration, the Returning Officer shall allow the vote of the elector named in the declaration unless the Returning Officer is required to disallow the vote in accordance with subclause (3), (4), or (4A).
 
 (3) If a declaration of the kind mentioned in subclause (1A) or subclause (2) does not indicate the ground or grounds on which a special vote is claimed, the Returning Officer shall disallow the vote of the elector stated in the declaration except in any case where—
 
 - (a) the elector's name does not appear on the main roll or any supplementary roll for the district or has been wrongly deleted from any such roll; or
 - (b) the official mark of the Issuing Officer witnessing the declaration and the date shown on the declaration indicate that the declaration was made on polling day outside the electoral district.
 
-(4) If a declaration of the kind mentioned in subclause (1A) or subclause (2) is not signed both by the declarant and by a witness authorised by or under these regulations to witness the declaration, the Returning Officer shall disallow the vote of the elector stated in the declaration:
+(4) If a declaration referred to in subclause (2) or (3) is not signed by the elector named in the declaration form, the Returning Officer must disallow the vote of the elector.
 
-provided that where—
-
-- (a) the declaration is signed by the declarant; and
-- (b) either—
-  - (i) no person has signed the declaration form as a witness; or
-  - (ii) a person other than a person authorised by or under these regulations to witness the declaration has signed the declaration as a witness,—
-
-the Returning Officer shall not disallow the vote if the Returning Officer is satisfied that the declarant signed the declaration in the presence of a person authorised by or under these regulations to witness the declaration.
+(4A) If a declaration referred to in subclause (2) or (3) is required to be witnessed but the declaration form has not been signed by a witness authorised by or under these regulations to witness the declaration (an **authorised witness**), the Returning Officer must disallow the vote unless satisfied that the declaration was made in the presence of an authorised witness.
 
 (5) Where a Returning Officer disallows a vote under this regulation, the Returning Officer shall endorse on the envelope and on the declaration form the words “Disallowed, not qualified”, or on the declaration the words “Disallowed, declaration not in order”, as the case may require.
 
@@ -1135,11 +1188,14 @@ the Returning Officer shall not disallow the vote if the Returning Officer is sa
 - Regulation 37(1): amended, on 23 June 2017, by [regulation 4(1)](../2017/83-electoral-amendment-regulations-2017.md#DLM7238908) of the Electoral Amendment Regulations 2017 (LI 2017/83).
 - Regulation 37(1): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Regulation 37(1A): inserted, on 16 May 2002, by [regulation 17(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120232) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 37(1A): amended, on 1 June 2022, by [regulation 9(1)](../2022/141-electoral-amendment-regulations-2022.md#LMS688941) of the Electoral Amendment Regulations 2022 (SL 2022/141).
 - Regulation 37(1A): amended, on 23 June 2017, by [regulation 4(1)](../2017/83-electoral-amendment-regulations-2017.md#DLM7238908) of the Electoral Amendment Regulations 2017 (LI 2017/83).
 - Regulation 37(1A): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 37(2): amended, on 1 June 2022, by [regulation 9(1)](../2022/141-electoral-amendment-regulations-2022.md#LMS688941) of the Electoral Amendment Regulations 2022 (SL 2022/141).
 - Regulation 37(2): amended, on 23 June 2017, by [regulation 4(2)](../2017/83-electoral-amendment-regulations-2017.md#DLM7238908) of the Electoral Amendment Regulations 2017 (LI 2017/83).
 - Regulation 37(3): amended, on 16 May 2002, by [regulation 17(2)(a)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120232) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 37(4): amended, on 16 May 2002, by [regulation 17(2)(b)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120232) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 37(4): replaced, on 1 June 2022, by [regulation 9(2)](../2022/141-electoral-amendment-regulations-2022.md#LMS688941) of the Electoral Amendment Regulations 2022 (SL 2022/141).
+- Regulation 37(4A): inserted, on 1 June 2022, by [regulation 9(2)](../2022/141-electoral-amendment-regulations-2022.md#LMS688941) of the Electoral Amendment Regulations 2022 (SL 2022/141).
 
 </details>
 
@@ -2641,25 +2697,29 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 9 May 1996.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Electoral Regulations 1996 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Electoral Regulations 1996 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Electoral Amendment Regulations 2022](../2022/141-electoral-amendment-regulations-2022.md#LMS688918) (SL 2022/141)
 
 [Electoral Amendment Regulations 2020](../2020/122-electoral-amendment-regulations-2020.md#LMS356289) (LI 2020/122)
 
