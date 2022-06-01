@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Early Childhood Services) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2022-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2022-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2022
+**Version as at:** 1 June 2022
 
 Anand Satyanand, Governor-General
 
@@ -73,6 +73,20 @@ In these regulations, unless the context otherwise requires,—
 - (a) provides education and care and comfort directly to children in his or her care; and
 - (b) attends to the health and safety of those children
 
+**home-based service qualification** means, for the purposes of [regulation 44(1)(a)(i)](#DLM1412611) and [Schedule 1A](#LMS700530),—
+
+- (a) for a person responsible at a licensed home-based education and care service, an early childhood teaching qualification recognised by the Teaching Council of Aotearoa New Zealand for registration purposes:
+- (b) for an educator at a licensed home-based education and care service, any of the following qualifications:
+  - (i) an early childhood education qualification that is—
+    - (A) at level 4 or above on the Qualifications Framework; or
+    - (B) recognised by the Teaching Council of Aotearoa New Zealand for registration purposes:
+  - (ii) an early childhood education qualification at level 3 on the Qualifications Framework, completed prior to 1 June 2022:
+  - (iii) a qualification developed by Te Kōhanga Reo National Trust Board at level 5 or above on the Qualifications Framework:
+  - (iv) a primary teaching qualification that is—
+    - (A) listed in the Qualifications Framework; or
+    - (B) recognised by the Teaching Council of Aotearoa New Zealand for registration purposes:
+  - (v) an early childhood education qualification obtained overseas but recognised by NZQA as comparable to a qualification described in subparagraphs (i) and (ii)
+
 **licence** means a licence granted under these regulations
 
 **licensed early childhood service** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
@@ -108,11 +122,11 @@ In these regulations, unless the context otherwise requires,—
 
 **recognised qualification** means,—
 
-- (a) in relation to a licensed service that is teacher led and the requirement under [regulation 44(1)(a)](#DLM1412611) and item 1 of [Schedule 1](#DLM1412635) that a person responsible for a licensed service must hold a recognised qualification,—
+- (a) in relation to a licensed service that is teacher led and the requirement under [regulation 44(1)(a)(ii)](#DLM1412611) and item 1 of [Schedule 1](#DLM1412635) that a person responsible for a licensed service must hold a recognised qualification,—
   - (i) for a person responsible at a licensed centre that is teacher led, a primary or early childhood teaching qualification recognised by the Teaching Council of Aotearoa New Zealand for registration purposes:
   - (ii) for a person responsible at a licensed hospital-based education and care service, an early childhood teaching qualification recognised by the Teaching Council of Aotearoa New Zealand for registration purposes:
-  - (iii) for a person responsible at a licensed home-based education and care service, an early childhood teaching qualification recognised by the Teaching Council of Aotearoa New Zealand for registration purposes:
-- (ab) in relation to a licensed service recognised as a teacher led service (as defined in [regulation 44(4)](#DLM1412611)) and the requirement under regulation 44(1)(a) and item 2 of [Schedule 1](#DLM1412635) that 50% of required staff must hold a recognised qualification, an early childhood teaching qualification recognised by the Teaching Council of Aotearoa New Zealand for registration purposes:
+  - (iii) *\[Revoked\]*
+- (ab) in relation to a licensed service recognised as a teacher led service (as defined in [regulation 44(4)](#DLM1412611)) and the requirement under regulation 44(1)(a)(ii) and item 2 of [Schedule 1](#DLM1412635) that 50% of required staff must hold a recognised qualification, an early childhood teaching qualification recognised by the Teaching Council of Aotearoa New Zealand for registration purposes:
 - (b) in relation to any other licensed service or any other licensed service of a kind specified by the Secretary, a qualification held by an adult providing education and care as part of that service which is recognised by the Secretary as a qualification for this purpose by notice in the *Gazette*
 
 **Secretary** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
@@ -127,6 +141,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **centre**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 3 **early childhood service**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 3 **existing service**: revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 3 **home-based service qualification**: inserted, on 1 June 2022, by [regulation 4(1)](../2021/420-education-early-childhood-services-amendment-regulations-no-2-2021.md#LMS524893) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2021 (SL 2021/420).
 - Regulation 3 **licensed early childhood service**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 3 **licensed home-based education and care service**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 3 **licensed hospital-based education and care service**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -138,7 +153,10 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **person responsible** paragraph (b)(i): amended, on 1 July 2011, by [regulation 4(2)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773552) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 - Regulation 3 **person responsible** paragraph (b)(ii): amended, on 1 July 2011, by [regulation 4(3)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773552) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 - Regulation 3 **recognised qualification** paragraph (a): replaced, on 9 January 2020, by [regulation 4](../2019/306-education-early-childhood-services-amendment-regulations-2019.md#LMS288081) of the Education (Early Childhood Services) Amendment Regulations 2019 (LI 2019/306).
+- Regulation 3 **recognised qualification** paragraph (a): amended, on 1 June 2022, by [regulation 4(2)(a)](../2021/420-education-early-childhood-services-amendment-regulations-no-2-2021.md#LMS524893) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2021 (SL 2021/420).
+- Regulation 3 **recognised qualification** paragraph (a)(iii): revoked, on 1 June 2022, by [regulation 4(2)(b)](../2021/420-education-early-childhood-services-amendment-regulations-no-2-2021.md#LMS524893) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2021 (SL 2021/420).
 - Regulation 3 **recognised qualification** paragraph (ab): inserted, on 9 January 2020, by [regulation 4](../2019/306-education-early-childhood-services-amendment-regulations-2019.md#LMS288081) of the Education (Early Childhood Services) Amendment Regulations 2019 (LI 2019/306).
+- Regulation 3 **recognised qualification** paragraph (ab): amended, on 1 June 2022, by [regulation 4(2)(c)](../2021/420-education-early-childhood-services-amendment-regulations-no-2-2021.md#LMS524893) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2021 (SL 2021/420).
 - Regulation 3 **Secretary**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 3 **service provider**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 3 **supervisor**: revoked, on 1 February 2009, by [regulation 4(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808307) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
@@ -755,7 +773,8 @@ Every licence must be—
 - (a) maintain a list of the homes used in connection with the service and make it available on request to the Secretary; and
 - (b) ensure that the requirements of these regulations are being complied with in respect of each home used in connection with the service; and
 - (c) ensure that he, she, or it can cease to provide the service at any home in respect of which the requirements of these regulations are not being satisfied; and
-- (d) ensure that he, she, or it has access to all premises while children are participating in the service at those premises.
+- (d) ensure that he, she, or it has access to all premises while children are participating in the service at those premises; and
+- (e) for each of the service provider’s licences, maintain a list of educators engaged by the service provider and evidence of each educator’s home-based service qualification(s).
 
 (2) The person responsible for a licensed home-based education and care service must—
 
@@ -764,6 +783,12 @@ Every licence must be—
 - (c) take all reasonable steps each month to observe each child participating in the service while that child is receiving education and care.
 
 (3) Subclause (2) does not apply in respect of a home-based education and care service during any period when the service is closed for a fortnight or longer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28(1)(e): inserted, on 1 June 2022, by [regulation 5](../2021/420-education-early-childhood-services-amendment-regulations-no-2-2021.md#LMS524894) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2021 (SL 2021/420).
+
+</details>
 
 <a id="DLM1412590"></a>
 
@@ -1145,7 +1170,9 @@ This subpart applies to each licensed service provider.
 
 (1) The qualifications, ratios, and service-size standard: general is the standard that requires every licensed service provider to whom this regulation applies—
 
-- (a) to comply with the applicable requirements of [Schedule 1](#DLM1412635) (which relates to qualification requirements for adults); and
+- (a) to comply with,—
+  - (i) for licensed home-based education and care services, the applicable requirements of [Schedule 1A](#LMS700530) (which relates to qualification requirements for persons responsible at, and educators working at, home-based education and care services); or
+  - (ii) for every other licensed service provider to whom this regulation applies, the applicable requirements of [Schedule 1](#DLM1412635) (which relates to qualification requirements for adults working at early childhood education and care centres or hospital-based education and care services); and
 - (b) to comply with the applicable requirements of [Schedule 2](#DLM1412637) (which relates to adult-to-child ratios); and
 - (c) to comply with the applicable requirements of [Schedule 3](#DLM1412642) (which relate to service-sizes); and
 - (d) to ensure that, at all times while children attend the service,—
@@ -1161,26 +1188,38 @@ This subpart applies to each licensed service provider.
 - (c) if the application of Schedule 1 results in a number of required staff who must hold a recognised qualification that is less than a whole number, the number must be rounded up to the next whole number:
 - (d) a person responsible may be counted for the 50% requirement if they hold an early childhood teaching qualification recognised by the Teaching Council of Aotearoa New Zealand for registration purposes.
 
+(3A) For the purposes of applying the percentage-based requirements in [Schedule 1A](#LMS700530),—
+
+- (a) for every licensed home-based education and care service, percentages are assessed on a month-by-month basis (starting on the first day of each month and ending on the last day of each month):
+- (b) in any given month, educators can only count towards the required percentage if they provide a home-based education and care service on at least 4 days in that month:
+- (c) in any given month, educators can only count towards 1 licence of a service provider that they work for in that month:
+- (d) for the purpose of calculating percentages to determine compliance with [regulation 11(1)(a)](#DLM1412567), paragraph (b) does not apply:
+- (e) if the application of this schedule results in a number of educators who must hold a home-based service qualification that is not a whole number, the number of educators required is determined as follows:
+  - (i) any number of educators that includes a fraction of 0.5 or more must be rounded up to the nearest whole number; and
+  - (ii) any number of educators that includes a fraction of less than 0.5 must be rounded down to the nearest whole number.
+
 (4) In this regulation and in [Schedule 1](#DLM1412635),—
 
-**excluded service** means,—
-
-- (a) a kōhanga reo affiliated to Te Kōhanga Reo National Trust or a playcentre affiliated to the New Zealand Playcentre Federation (other than a kōhanga reo or playcentre that has been approved by the Secretary, after consultation with Te Kōhanga Reo National Trust or the relevant playcentre association, as a centre that is to comply with the qualification requirements for a teacher led centre); and
-- (b) *\[Revoked\]*
-- (c) a home-based education and care service
+**excluded service** means a kōhanga reo affiliated to Te Kōhanga Reo National Trust Board or a playcentre affiliated to Te Whānau Tupu Ngātahi o Aotearoa — Playcentre Aotearoa (other than a kōhanga reo or playcentre that has been approved by the Secretary, after consultation with Te Kōhanga Reo National Trust Board or Te Whānau Tupu Ngātahi o Aotearoa — Playcentre Aotearoa, as a centre that is to comply with the qualification requirements for a teacher led centre)
 
 **required staff** means,—
 
 - (a) in relation to a teacher led early childhood service (other than an early childhood service in respect of which a probationary licence is in force), the total number of adults required to satisfy the minimum adult-to-child ratios in [Schedule 2](#DLM1412637) that apply in respect of the maximum number of children who may attend or participate in the early childhood service at any one time (as specified in the licence for the centre):
-- (b) in relation to a teacher led early childhood service in respect of which a probationary licence is in force, the total number of adults necessary to satisfy the minimum adult-to-child ratios in Schedule 2 that apply in respect of the maximum number of children for the time being enrolled to attend or participate in the early childhood service at any one time
+- (b) in relation to a teacher led early childhood service in respect of which a probationary licence is in force, the total number of adults necessary to satisfy the minimum adult-to-child ratios in [Schedule 2](#DLM1412637) that apply in respect of the maximum number of children for the time being enrolled to attend or participate in the early childhood service at any one time
 
-**teacher led service** means any early childhood service that is not an excluded service.
+**teacher led service** means any early childhood service that is not—
+
+- (a) a home-based education and care service; or
+- (b) an excluded service.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 44(1)(a): replaced, on 1 June 2022, by [regulation 6(1)](../2021/420-education-early-childhood-services-amendment-regulations-no-2-2021.md#LMS530813) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2021 (SL 2021/420).
 - Regulation 44(1)(d): substituted, on 1 July 2011, by [regulation 13](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773542) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 - Regulation 44(3)(d): inserted, on 9 January 2020, by [regulation 5](../2019/306-education-early-childhood-services-amendment-regulations-2019.md#LMS288082) of the Education (Early Childhood Services) Amendment Regulations 2019 (LI 2019/306).
-- Regulation 44(4) **excluded service** paragraph (b): revoked, on 1 February 2009, by [regulation 22](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808325) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Regulation 44(3A): inserted, on 1 June 2022, by [regulation 6(2)](../2021/420-education-early-childhood-services-amendment-regulations-no-2-2021.md#LMS530813) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2021 (SL 2021/420).
+- Regulation 44(4) **excluded service**: replaced, on 1 June 2022, by [regulation 6(3)](../2021/420-education-early-childhood-services-amendment-regulations-no-2-2021.md#LMS530813) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2021 (SL 2021/420).
+- Regulation 44(4) **teacher led service**: replaced, on 1 June 2022, by [regulation 6(4)](../2021/420-education-early-childhood-services-amendment-regulations-no-2-2021.md#LMS530813) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2021 (SL 2021/420).
 
 </details>
 
@@ -1471,22 +1510,53 @@ The service provider for a licensed hospital-based education and care service mu
 
 <a id="DLM1412635"></a>
 
-## Schedule 1 Qualification requirements
+## Schedule 1 Qualification requirements: early childhood education and care centres and hospital-based education and care services
 
-[r 44(1)(a)](#DLM1412611)
+[r 44(1)(a)(ii)](#DLM1412611)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1: replaced, on 30 July 2021, by [regulation 15](../2021/169-education-early-childhood-services-amendment-regulations-2021.md#LMS510077) of the Education (Early Childhood Services) Amendment Regulations 2021 (LI 2021/169).
+- Schedule 1 heading: replaced, on 1 June 2022, by [regulation 7(1)](../2021/420-education-early-childhood-services-amendment-regulations-no-2-2021.md#LMS530874) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2021 (SL 2021/420).
+- Schedule 1 heading: amended, on 1 June 2022, by [regulation 7(2)](../2021/420-education-early-childhood-services-amendment-regulations-no-2-2021.md#LMS530874) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2021 (SL 2021/420).
 
 </details>
 
 |  |  |
 | --- | --- |
 | **Service** | **Requirement** |
-| Licensed education and care centres affiliated with Te Whānau Tupu Ngātahi o Aotearoa — Playcentre Aotearoa<br>Licensed education and care centres affiliated with Te Kōhanga Reo National Trust | Person responsible must hold recognised qualification |
-| Licensed home-based education and care services<br>Licensed hospital-based education and care services<br>Licensed education and care centres not affiliated with either of the following:<br>- Te Whānau Tupu Ngātahi o Aotearoa — Playcentre Aotearoa:<br>- Te Kōhanga Reo National Trust | Person responsible must hold recognised qualification and practising certificate |
+| Licensed education and care centres affiliated with Te Whānau Tupu Ngātahi o Aotearoa — Playcentre Aotearoa<br>Licensed education and care centres affiliated with Te Kōhanga Reo National Trust Board | Person responsible must hold recognised qualification |
+| Licensed hospital-based education and care services<br>Licensed education and care centres not affiliated with either of the following:<br>- Te Whānau Tupu Ngātahi o Aotearoa — Playcentre Aotearoa:<br>- Te Kōhanga Reo National Trust Board | Person responsible must hold recognised qualification and practising certificate |
 | All services recognised as a teacher led service (as defined in [regulation 44(4)](#DLM1412611)) | Fifty percent of required staff must hold recognised qualification |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 1 June 2022, by [regulation 7(3)](../2021/420-education-early-childhood-services-amendment-regulations-no-2-2021.md#LMS530874) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2021 (SL 2021/420).
+- Schedule 1: amended, on 1 June 2022, by [regulation 7(4)](../2021/420-education-early-childhood-services-amendment-regulations-no-2-2021.md#LMS530874) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2021 (SL 2021/420).
+
+</details>
+
+<a id="LMS700530"></a>
+
+## Schedule 1A Qualification requirements: home-based education and care services
+
+[r 44(1)(a)(i)](#DLM1412611)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: inserted, on 1 June 2022, by [regulation 8](../2021/420-education-early-childhood-services-amendment-regulations-no-2-2021.md#LMS524898) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2021 (SL 2021/420).
+
+</details>
+
+| **Applicable dates** | **Requirement** |
+| --- | --- |
+| From 1 June 2022 | Person responsible must hold home-based service qualification and practising certificate |
+| From 1 June 2022 | Ten percent of educators must hold home-based service qualification |
+| From 1 January 2023 | Thirty percent of educators must hold home-based service qualification |
+| From 1 January 2024 | Sixty percent of educators must hold home-based service qualification |
+| From 1 January 2025 | Eighty percent of educators must hold home-based service qualification |
+| From 1 January 2025 | Within 6 months of joining a licensed home-based education and care service, educators without a home-based service qualification must be enrolled in a course offering a home-based service qualification and they must complete the qualification—<br>- (a) within 4 years of enrolment, if the qualification is an early childhood teaching qualification at level 7 or above on the Qualifications Framework; or<br>- (b) within 2 years of enrolment, for any other qualification |
+|  |  |
 
 <a id="DLM1412637"></a>
 
@@ -1703,6 +1773,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Education (Early Childhood Services) Amendment Regulations (No 2) 2021](../2021/420-education-early-childhood-services-amendment-regulations-no-2-2021.md#LMS524882) (SL 2021/420)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 100](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473430)
 
