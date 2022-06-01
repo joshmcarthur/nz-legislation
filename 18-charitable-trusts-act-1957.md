@@ -9,9 +9,9 @@ assent: "1957-10-04"
 
 # Charitable Trusts Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/18-charitable-trusts-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/18/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/18-charitable-trusts-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/18/en/2022-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 June 2022
 
 **Assent:** 4 October 1957
 
@@ -410,19 +410,17 @@ provided that no board incorporated under this Part shall be incorporated under 
 
 #### 25A COVID-19 business debt hibernation may apply
 
-(1) [Section 395A](../1993/105-companies-act-1993.md#LMS349139) and [Schedule 13](../1993/105-companies-act-1993.md#LMS349296) of the Companies Act 1993 (which establish a COVID-19 business debt hibernation regime) may apply to a board under clause 3 of that schedule.
-
-(2) This section is repealed on the close of 31 May 2022.
-
 2022-06-01
 
 [Charitable Trusts Act 1957](#DLM308795)
 
 <details><summary>Amendment history</summary>
 
-- Section 25A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 25A: repealed, on the close of 31 May 2022, by section 25A(2).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM309946"></a>
 
@@ -1187,8 +1185,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
 Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
@@ -1222,3 +1218,5 @@ Stamp and Cheque Duties Act 1971 (1971 No 51): [section 101(1)](../1971/51-stamp
 Charitable Trusts Amendment Act 1963 (1963 No 21)
 
 Hospitals Act 1957 (1957 No 40): section 158(1)
+
+Charitable Trusts Act 1957 (1957 No 18): [section 25A(2)](#LMS348948)
