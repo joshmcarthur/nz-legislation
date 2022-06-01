@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2022-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2022-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 May 2022
+**Version as at:** 1 June 2022
 
 **Assent:** 1 December 1982
 
@@ -2195,19 +2195,17 @@ or of his own volition in respect of any particular registered society or branch
 
 #### 90A COVID-19 business debt hibernation may apply
 
-(1) [Section 395A](../1993/105-companies-act-1993.md#LMS349139) and [Schedule 13](../1993/105-companies-act-1993.md#LMS349296) of the Companies Act 1993 (which establish a COVID-19 business debt hibernation regime) may apply to a society under clause 3 of that schedule.
-
-(2) This section is repealed on the close of 31 May 2022.
-
 2022-06-01
 
 [Friendly Societies and Credit Unions Act 1982](#DLM59731)
 
 <details><summary>Amendment history</summary>
 
-- Section 90A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 90A: repealed, on the close of 31 May 2022, by section 90A(2).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM60268"></a>
 
@@ -3887,19 +3885,17 @@ Credit Unions Act 1979 s 18 (UK)
 
 #### 138A COVID-19 business debt hibernation may apply
 
-(1) [Section 395A](../1993/105-companies-act-1993.md#LMS349139) and [Schedule 13](../1993/105-companies-act-1993.md#LMS349296) of the Companies Act 1993 (which establish a COVID-19 business debt hibernation regime) may apply to a credit union under clause 3 of that schedule.
-
-(2) This section is repealed on the close of 31 May 2022.
-
 2022-06-01
 
 [Friendly Societies and Credit Unions Act 1982](#DLM59731)
 
 <details><summary>Amendment history</summary>
 
-- Section 138A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 138A: repealed, on the close of 31 May 2022, by section 138A(2).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM60877"></a>
 
@@ -5421,8 +5417,6 @@ Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legi
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
 Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-act-2019.md#LMS206107)
 
 Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
@@ -5504,3 +5498,5 @@ Official Information Amendment Act 1987 (1987 No 8): [section 25(1)](../1987/8-o
 Friendly Societies and Credit Unions Amendment Act (No 2) 1985 (1985 No 177)
 
 Friendly Societies and Credit Unions Amendment Act 1985 (1985 No 118)
+
+Friendly Societies and Credit Unions Act 1982 (1982 No 118): [sections 90A(2)](#LMS349001), [138A(2)](#LMS349008)
