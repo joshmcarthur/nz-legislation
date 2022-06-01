@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Industrial and Provident Societies Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2022-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 June 2022
 
 **Assent:** 4 August 1908
 
@@ -991,10 +991,6 @@ Where a society is registered as a company, or amalgamates with, or transfers al
 
 #### 15A COVID-19 business debt hibernation may apply
 
-(1) [Section 395A](../1993/105-companies-act-1993.md#LMS349139) and [Schedule 13](../1993/105-companies-act-1993.md#LMS349296) of the Companies Act 1993 (which establish a COVID-19 business debt hibernation regime) may apply to a registered society under clause 3 of that schedule.
-
-(2) This section is repealed on the close of 31 May 2022.
-
 2022-06-01
 
 [Industrial and Provident Societies Act 1908](#DLM144405)
@@ -1003,9 +999,11 @@ Section 15A is repealed on the close of 31 May 2022.
 
 <details><summary>Amendment history</summary>
 
-- Section 15A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 15A: repealed, on the close of 31 May 2022, by section 15A(2).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM144639"></a>
 
@@ -1435,8 +1433,6 @@ Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legi
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
@@ -1454,3 +1450,5 @@ Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financi
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
 [Industrial and Provident Societies Amendment Act 2007](../2007/65-industrial-and-provident-societies-amendment-act-2007.md#DLM968357) (2007 No 65)
+
+Industrial and Provident Societies Act 1908 (1908 No 81): [section 15A(2)](#LMS350250)
