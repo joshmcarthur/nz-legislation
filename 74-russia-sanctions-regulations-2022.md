@@ -10,9 +10,9 @@ gazetted: "2022-03-17"
 
 # Russia Sanctions Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2022-05-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/74/en/2022-06-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 May 2022
+**Version as at:** 8 June 2022
 
 Cindy Kiro, Governor-General
 
@@ -649,48 +649,92 @@ Part 5 subpart 1
 | --- | --- |
 | *Part 1: Entities* |  |
 | 85th Main Special Service Centre (GTsSS) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| 140 Repair Plant JSC | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Admiralty Shipyards JSC | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Agat-Electromechanical Plant OJSC | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Aleksandrov Scientific Research Technological Institute (NITI) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Alfa-Bank | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Alrosa | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Army of the Southeast | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Bank Otkritie | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Bank Rossiya | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Belspetsvneshtechnika SFTUE | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| BelTechExport | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Black Sea Bank for Development and Reconstruction | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Central Bank of the Russian Federation | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Cossack National Guard | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Credit Bank of Moscow | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Death Battalion | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Donbass People's Militia | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Federal Research Center Boreskov Institute of Catalysis | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Federal State Unitary Enterprise Dukhov Automatics Research Institute (VNIIA) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Gazprombank | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Gazprom PJSC | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Gazpromneft | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | GenBank | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Industrial Savings Bank | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | International Union of Public Associations “Great Don Army” | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Internet Research Agency | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Irkut Corporation | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Joint-Stock Company Almaz-Antey Corporation | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Joint Stock Company Scientific Research Institute of Computing Machinery | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | JSC 558 Aircraft Repair Plant | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| JSC Central Research Institute of Machine Building (JSC TsNIIMash) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | JSC Integral | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| JSC Kazan Helicopter Plant | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | JSC Research and Production Corporation UralVagonZavod | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| JSC Rocket and Space Centre - Progress | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Kamaz | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Kronshtadt Group | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | LLC Synesis | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Main Centre for Special Technologies (GTsST) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Makeyev Rocket Design Bureau | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Minotor-Service | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Minsk Wheeled Tractor Plant (MZKT) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Moscow Institute of Physics and Technology | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Novikombank | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| NPO High Precision Systems JSC | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| NPO Splav JSC | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oboronnye Initsiativy | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Oboronprom | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | OKB TSP Scientific Production Limited Liability Company (OKB TSP) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Oplot Battalion | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Peleng JSC | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| PJSC Beriev Aircraft Company | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| POLYUS Research Institute of M.F. Stelmakh Joint Stock Company (Shvabe) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Prizrak Brigade | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Promsvyazbank (PSB) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Promtech-Dubna JSC | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Radiotechnical and Information Systems (RTI) Concern | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Rapart Services LLC | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Rosneft | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Rosoboronexport OJSC | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Rostec | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Roztekh-Azimuth | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Rushydro | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Russia Agricultural Bank | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Russian Aircraft Corporation MiG | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Russian Direct Investment Fund | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Russian Helicopters JSC | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Russian National Commercial Bank | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Sberbank | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | SMP Bank | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Sobol | [rr 8](#LMS659634), [9](#LMS659636), [10,](#LMS659640) [10A](#LMS681154), [11](#LMS659645) |
 | Somali Battalion | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Sovcombank | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Sovcomflot | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Sparta Battalion | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | State Authority For Military Industry Of The Republic Of Belarus (SAMI) | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Sukhoi Aviation JSC | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Sukhoi Civil Aircraft | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Tactical Missiles Corporation Joint Stock Company | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | The entity known as “Luhansk Guard” | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Transneft | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| Tupolev JSC | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| UEC-Saturn | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| United Aircraft Corporation | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| United Engine Corporation | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
+| United Instrument Manufacturing Corporation | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | United Shipbuilding Corporation | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vnesheconombank | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
 | Vostok Battalion | [rr 8](#LMS659634), [9](#LMS659636), [10](#LMS659640), [10A](#LMS681154), [11](#LMS659645) |
@@ -933,6 +977,7 @@ Part 5 subpart 1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 8 June 2022, by [regulation 4](166-russia-sanctions-amendment-regulations-no-6-2022.md#LMS702174) of the Russia Sanctions Amendment Regulations (No 6) 2022 (SL 2022/166).
 - Schedule 2: amended, on 17 May 2022, by [regulation 4](137-russia-sanctions-amendment-regulations-no-5-2022.md#LMS693171) of the Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137).
 - Schedule 2: amended, on 17 May 2022, by [regulation 5(1)](137-russia-sanctions-amendment-regulations-no-5-2022.md#LMS693172) of the Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137).
 - Schedule 2: amended, on 17 May 2022, by [regulation 5(2)](137-russia-sanctions-amendment-regulations-no-5-2022.md#LMS693172) of the Russia Sanctions Amendment Regulations (No 5) 2022 (SL 2022/137).
@@ -1220,6 +1265,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Russia Sanctions Amendment Regulations (No 6) 2022](166-russia-sanctions-amendment-regulations-no-6-2022.md#LMS702168) (SL 2022/166)
 
 [Russia Sanctions Amendment Regulations (No 5) 2022](137-russia-sanctions-amendment-regulations-no-5-2022.md#LMS693165) (SL 2022/137)
 
