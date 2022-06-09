@@ -10,7 +10,9 @@ gazetted: "2020-07-30"
 
 # Education (School Trustee Elections) Amendment Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/164/en/2020-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/164/en/2022-06-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 9 June 2022
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,18 @@ Patsy Reddy, Governor-General
 At Wellington this 27th day of July 2020
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education (School Trustee Elections) Amendment Regulations 2020: revoked, on 9 June 2022, pursuant to [regulation 29](../2022/132-education-board-elections-regulations-2022.md#LMS686077) of the Education (Board Elections) Regulations 2022 (SL 2022/132).
+
+</details>
 
 These regulations are made under [section 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) on the advice and with the consent of the Executive Council.
 
@@ -204,8 +218,26 @@ These regulations, which come into force on 1 September 2020, amend the [Educati
 - to replace the requirement in [regulation 16(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/195-education-school-trustee-elections-regulations-2000.md) for returning officers to publish election-related notices in a local newspaper with a requirement to notify the school community and any other affected parties in the wider local community in a manner that best meets the needs of the community:
 - to replace [Schedules 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/195-education-school-trustee-elections-regulations-2000.md) and [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/195-education-school-trustee-elections-regulations-2000.md), which set out the short election timetable and the long election timetable, with *new Schedules 1 and 2* that extend the time frames relating to the election process.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 30 July 2020.
 
-These regulations are administered by the Ministry of Education.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Education (School Trustee Elections) Amendment Regulations 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Education (Board Elections) Regulations 2022 (SL 2022/132): [regulation 29](../2022/132-education-board-elections-regulations-2022.md#LMS686077)
