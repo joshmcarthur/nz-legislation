@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2021-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2022-06-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 December 2021
+**Version as at:** 9 June 2022
 
 **Assent:** 25 October 1956
 
@@ -8372,6 +8372,8 @@ Measles
 
 Middle East Respiratory Syndrome
 
+Monkeypox
+
 Mumps
 
 *Neisseria meningitidis* invasive disease
@@ -8410,6 +8412,7 @@ Yellow fever
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1 Section B: amended, on 9 June 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/167-infectious-and-notifiable-diseases-order-2022.md#LMS702237) of the Infectious and Notifiable Diseases Order 2022 (SL 2022/167).
 - Schedule 1 Part 1 Section B: amended, on 11 March 2020, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2020/31-infectious-and-notifiable-diseases-order-no-2-2020.md#LMS321208) of the Infectious and Notifiable Diseases Order (No 2) 2020 (LI 2020/31).
 - Schedule 1 Part 1 Section B: amended, on 30 January 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2020/1-infectious-and-notifiable-diseases-order-2020.md#LMS306888) of the Infectious and Notifiable Diseases Order 2020 (LI 2020/1).
 - Schedule 1 Part 1 Section B: amended, on 4 January 2017, by [section 14(1)](../2016/35-health-protection-amendment-act-2016.md#DLM6223113) of the Health (Protection) Amendment Act 2016 (2016 No 35).
@@ -9078,6 +9081,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Infectious and Notifiable Diseases Order 2022](../../../secondary-legislation/pco-drafted/2022/167-infectious-and-notifiable-diseases-order-2022.md#LMS702231) (SL 2022/167)
 
 [Health (Fluoridation of Drinking Water) Amendment Act 2021](../2021/44-health-fluoridation-of-drinking-water-amendment-act-2021.md#DLM7033728) (2021 No 44)
 
