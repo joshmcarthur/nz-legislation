@@ -10,7 +10,9 @@ gazetted: "2022-03-14"
 
 # Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/64/en/2022-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/64/en/2022-06-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 June 2022
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,12 @@ Cindy Kiro, Governor-General
 At Wellington this 14th day of March 2022
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Transport.
 
 These regulations are made under [section 45](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227547) of the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229) on the advice and with the consent of the Executive Council.
 
@@ -36,7 +44,13 @@ These regulations are the Land Transport Management (Apportionment and Refund of
 
 (1) These regulations, except for [regulation 5](#LMS659514), come into force on 15 March 2022.
 
-(2) [Regulation 5](#LMS659514) comes into force on 15 June 2022.
+(2) [Regulation 5](#LMS659514) comes into force on 16 August 2022.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(2): amended, at 11.59 pm on 14 June 2022, by [regulation 4](180-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#LMS698105) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022 Amendment Regulations 2022 (SL 2022/180).
+
+</details>
 
 <a id="LMS659512"></a>
 
@@ -50,7 +64,7 @@ These regulations amend the [Land Transport Management (Apportionment and Refund
 
 Except regulation 5
 
-2022-06-15
+2022-08-16
 
 [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM276771)
 
@@ -74,22 +88,26 @@ Replace [regulation 6(a)](../2004/238-land-transport-management-apportionment-an
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS659516"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations amend the [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM276771).
-
-The Excise and Excise-equivalent Duties Table (Temporary Reduction of Motor Spirits Duty) Amendment Order 2022 temporarily decreases excise and excise-equivalent duties on motor spirits by 25 cents per litre for a period of 3 months from 15 March 2022.
-
-*[Regulation 4](#LMS659513)*, which comes into force on 15 March 2022, decreases the rate at which those duties and the related goods and services tax are refunded to align with the decrease in duties.
-
-*[Regulation 5](#LMS659514)*, which comes into force on 15 June 2022, resets the rate to the current rate after the 3-month period of the temporary reduction ends.
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 14 March 2022.
 
-These regulations are administered by the Ministry of Transport.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022 Amendment Regulations 2022](180-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#LMS698099) (SL 2022/180)
