@@ -9,7 +9,7 @@ assent: "2022-06-14"
 
 # Pae Ora (Healthy Futures) Act 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/30/en/2022-06-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/30-pae-ora-healthy-futures-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/30/en/2022-06-14B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 14 June 2022
 
@@ -2135,7 +2135,7 @@ Schedule 1 Part 1 Subpart 2 repealed on a date determined by OIC (see Schedule 1
 
 (2) A committee established by the Minister under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the former Act continues as if it were established under [section 87](#LMS575599) of this Act.
 
-(3) The national advisory committee on ethics governing health and disability support services appointed under [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the former Act continues as if it were appointed under [section 93](#LMS575606) of this Act.
+(3) The national advisory committee on ethics governing health and disability support services appointed under [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the former Act continues as if it were appointed under [section 92](#LMS575604) of this Act.
 
 (4) The pharmacology and therapeutics advisory committee established in accordance with [section 50(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the former Act continues as if it were established in accordance with [section 71(1)(a)](#LMS575564) of this Act.
 
@@ -2533,9 +2533,9 @@ In [section 302(1)](../2001/49-injury-prevention-rehabilitation-and-compensation
 
 In [section 302(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103442), replace “every Crown funding agreement” with “every funding agreement described in subsection (1)”.
 
-In [section 303(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103443), replace “district health board” with “Health New Zealand, the Māori Health Authority”.
+In [section 303(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103443), replace “a district health board” with “Health New Zealand, the Māori Health Authority”.
 
-In [section 305(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103446), replace “district health board” with “Health New Zealand”.
+In [section 305(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103446), replace “a district health board” with “Health New Zealand”.
 
 In Schedule 1, [clause 13(7)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104594), replace “Health and Disability Services Act 1993” with “Pae Ora (Healthy Futures) Act 2022”.
 
@@ -2679,7 +2679,7 @@ In [section 25A(2)(a) and (b)](../1975/122-disabled-persons-community-welfare-ac
 
 In [section 25C(3)(c)(i) and (ii)](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM437114), replace “a Crown funding agreement” with “an agreement”.
 
-In [section 25C(3)(d)](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM437114), replace “district health board” with “Health New Zealand or the Māori Health Authority”.
+In [section 25C(3)(d)](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM437114), replace “a district health board” with “Health New Zealand or the Māori Health Authority”.
 
 In [section 25C(3)(d)(i)](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM437114), replace “section 88 of the New Zealand Public Health and Disability Act 2000” with “section 94 of the Pae Ora (Healthy Futures) Act 2022”.
 
@@ -2925,7 +2925,7 @@ In [section 2(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#
 
 In [section 2(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922), replace definition of **publicly-owned health and disability organisation** with:
 
-> **publicly owned health and disability organisation**—
+> **publicly-owned health and disability organisation**—
 >
 > - (a) means Health New Zealand, the Māori Health Authority, NZBOS, HQSC, and Pharmac; and
 > - (b) includes any companies wholly or partially owned by those organisations
@@ -2989,9 +2989,9 @@ In [section 4](../2016/2-home-and-community-support-payment-for-travel-between-c
 
 > **Māori Health Authority** has the meaning in section 4 of the Pae Ora (Healthy Futures) Act 2022
 
-In [section 8(1)(b)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6693505), replace “a former HCS employer, ACC, or the Crown” with “a former HCS employer, Health New Zealand, ACC, or the Crown”.
+In [section 8(1)(b)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6693505), replace “a former HCS employer, a DHB, ACC, or the Crown” with “a former HCS employer, Health New Zealand, ACC, or the Crown”.
 
-In [section 8(3)(a) and (b)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6693505), replace “a former HCS employer, ACC, or the Crown” with “a former HCS employer, Health New Zealand, ACC, or the Crown”.
+In [section 8(3)(a) and (b)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6693505), replace “a former HCS employer, a DHB, ACC, or the Crown” with “a former HCS employer, Health New Zealand, ACC, or the Crown”.
 
 Replace the heading to [section 15](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6693017) with “**Minimum amounts payable for travel before 1 March 2016 funded by Ministry of Health or Health New Zealand**”.
 
@@ -3045,7 +3045,7 @@ In [section 300(9)](../2009/51-immigration-act-2009.md#DLM2391009), insert in it
 
 In [section CW 52B(2)](../2007/97-income-tax-act-2007.md#LMS176818), definition of **disability support services**, replace “section 6(1) of the New Zealand Public Health and Disability Act 2000” with “section 4 of the Pae Ora (Healthy Futures) Act 2022”.
 
-In section CW 53B(1), replace “the Ministry of Health or a District Health Board” with “Health New Zealand or the Māori Health Authority”.
+In [section CW 52B(1)](../2007/97-income-tax-act-2007.md#LMS176818), replace “the Ministry of Health or a District Health Board” with “Health New Zealand or the Māori Health Authority”.
 
 In [section LY 3(2)(d)(ii)](../2007/97-income-tax-act-2007.md#LMS199236), replace “a district health board” with “Health New Zealand”.
 
@@ -3288,7 +3288,7 @@ In [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 #### Psychoactive Substances Act 2013 (2013 No 53)
 
-In [section 8](../2013/53-psychoactive-substances-act-2013.md#DLM5042935), definition of **public health**, replace “section 8(1) of the New Zealand Public Health and Disability Act 2000” with “section 4 of the Pae Ora (Healthy Futures) Act 2022”.
+In [section 8](../2013/53-psychoactive-substances-act-2013.md#DLM5042935), definition of **public health**, replace “section 6(1) of the New Zealand Public Health and Disability Act 2000” with “section 4 of the Pae Ora (Healthy Futures) Act 2022”.
 
 <a id="LMS646796"></a>
 
@@ -3435,7 +3435,7 @@ In [section 5](../2017/24-care-and-support-workers-pay-equity-settlement-act-201
 
 #### Veterans’ Support Act 2014 (2014 No 56)
 
-In [section 107(b)](../2014/56-veterans-support-act-2014.md#DLM5618918), replace “New Zealand Public Health and Disability Act 2000” with “Pae Ora (Healthy Futures) Act 2022”.
+In [section 107(2)(b)](../2014/56-veterans-support-act-2014.md#DLM5618918), replace “New Zealand Public Health and Disability Act 2000” with “Pae Ora (Healthy Futures) Act 2022”.
 
 <a id="LMS575879"></a>
 
@@ -3461,7 +3461,7 @@ In [regulation 6(1)(b)(i)](../../../secondary-legislation/pco-drafted/2002/13-in
 
 In [regulation 3](../../../secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM235783), definition of **community services card**, paragraph (b), replace “section 92(3) of the New Zealand Public Health and Disability Act 2000” with “section 102(1) of the Pae Ora (Healthy Futures) Act 2022”.
 
-In [section 13(5)(a)](../../../secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM236530), replace “New Zealand Public Health and Disability Act 2000” with “Pae Ora (Healthy Futures) Act 2022”.
+In [regulation 13(5)(a)](../../../secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM236530), replace “New Zealand Public Health and Disability Act 2000” with “Pae Ora (Healthy Futures) Act 2022”.
 
 In [regulation 18(5)(a) and (6)(c)](../../../secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM236563), replace “a district health board” with “Health New Zealand”.
 
@@ -3509,7 +3509,7 @@ In [regulation 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 #### Health (Retention of Health Information) Regulations 1996 (SR 1996/343)
 
-In [regulation 2](../../../secondary-legislation/pco-drafted/1996/343-health-retention-of-health-information-regulations-1996.md#DLM225620), definition of **service**, replace “section 6(1) of the New Zealand Public Health and Disability Act 2000” with “section 4 of the Pae Ora (Healthy Futures) Act 2022”.
+In [regulation 2](../../../secondary-legislation/pco-drafted/1996/343-health-retention-of-health-information-regulations-1996.md#DLM225620), definition of **services**, replace “section 6(1) of the New Zealand Public Health and Disability Act 2000” with “section 4 of the Pae Ora (Healthy Futures) Act 2022”.
 
 <a id="LMS575906"></a>
 
