@@ -10,9 +10,9 @@ gazetted: "2021-11-30"
 
 # COVID-19 Public Health Response (Protection Framework) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/2022-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/2022-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 May 2022
+**Version as at:** 17 June 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -193,12 +193,6 @@ Examples of close-proximity businesses and services are massage services and hai
 - (a) includes any non-paying customer or client; but
 - (b) in relation to an education entity, excludes students or children attending the education entity
 
-**CVC** means a COVID-19 vaccination certificate issued under [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/382-covid-19-public-health-response-covid-19-vaccination-certificate-order-2021.md) or [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/382-covid-19-public-health-response-covid-19-vaccination-certificate-order-2021.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order 2021
-
-**CVC compliant**, in relation to a person, has the meaning given by [clause 6](#LMS595019), and **CVC compliance** has a corresponding meaning
-
-**CVC rules** has the meaning given by [clause 25(3)](#LMS600748)
-
 **defined space** has the meaning given by [clause 9](#LMS598690)
 
 **designated education and care premises** means the premises of—
@@ -335,8 +329,6 @@ Examples of close-proximity businesses and services are massage services and hai
 - (a) operated by the Ministry of Social Development to deliver services to the public; or
 - (b) premises where services are provided by the Ministry of Social Development to the public
 
-**non-CVC rules** has the meaning given by [clause 25](#LMS600748)
-
 **OSCAR programme**—
 
 - (a) means a programme for children’s out-of-school care and recreation approved under [regulation 45](../2018/202-social-security-regulations-2018.md#LMS96326) of the Social Security Regulations 2018; and
@@ -463,15 +455,13 @@ Examples of close-proximity businesses and services are massage services and hai
 
 **vaccination grounds** means the consideration of whether or not a person—
 
-- (a) holds a valid CVC; or
+- (a) *\[Revoked\]*
 - (b) holds a COVID-19 vaccination exemption or COVID-19 vaccination authorisation; or
 - (c) has been vaccinated (within the meaning of the Act) or otherwise vaccinated against COVID-19
 
 **vaccine-mandate work** means any work that is certain work as defined in [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Order 2021
 
 **Vaccinations Order** means the [COVID-19 Public Health Response (Vaccinations) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md)
-
-**valid CVC** means a CVC that has not expired
 
 **vehicle** includes a vessel, rail vehicle, ship, aircraft, motorcycle, bicycle, or low-powered vehicle
 
@@ -514,6 +504,9 @@ LI 2021/263 [cls 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - Clause 5(1) **close-proximity business or service** paragraph (c): replaced, at 11.59 pm on 12 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
 - Clause 5(1) **close-proximity business or service** paragraph (c)(i): amended, at 11.59 pm on 21 May 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/143-covid-19-public-health-response-protection-framework-amendment-order-no-8-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 8) 2022 (SL 2022/143).
 - Clause 5(1) **COVID-19 test**: inserted, at 11.59 pm on 12 December 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
+- Clause 5(1) **CVC**: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
+- Clause 5(1) **CVC compliant**: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
+- Clause 5(1) **CVC rules**: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 - Clause 5(1) **DOC visitor accommodation**: inserted, at 11.59 pm on 23 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Clause 5(1) **education outside the classroom service**: revoked, at 11.59 pm on 12 March 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
 - Clause 5(1) **election**: inserted, at 11.59 pm on 21 May 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/143-covid-19-public-health-response-protection-framework-amendment-order-no-8-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 8) 2022 (SL 2022/143).
@@ -532,13 +525,16 @@ LI 2021/263 [cls 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - Clause 5(1) **medical-grade face covering rule**: inserted, at 11.59 pm on 4 April 2022, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
 - Clause 5(1) **medium risk infringement offence**: inserted, on 4 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
 - Clause 5(1) **MSD service premises**: inserted, at 11.59 pm on 23 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
+- Clause 5(1) **non-CVC rules**: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 - Clause 5(1) **public facility** paragraph (ba): inserted, at 11.59 pm on 23 December 2021, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Clause 5(1) **specified composite class**: inserted, at 11.59 pm on 23 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Clause 5(1) **specified EOTC event**: revoked, at 11.59 pm on 12 March 2022, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
 - Clause 5(1) **specified KiwiRail service**: inserted, at 11.59 pm on 23 December 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Clause 5(1) **student participating in an extra-curricular or a curricular activity**: inserted, at 11.59 pm on 12 March 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
 - Clause 5(1) **travel condition**: revoked, at 11.59 pm on 12 December 2021, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
+- Clause 5(1) **vaccination grounds** paragraph (a): revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 - Clause 5(1) **vaccine-mandate work**: replaced, at 11.59 pm on 4 April 2022, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
+- Clause 5(1) **valid CVC**: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 - Clause 5(1) **visitor**: inserted, at 11.59 pm on 12 March 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
 - Clause 5(1) **voting place**: inserted, at 11.59 pm on 21 May 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/143-covid-19-public-health-response-protection-framework-amendment-order-no-8-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 8) 2022 (SL 2022/143).
 - Clause 5(2): inserted, on 4 December 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
@@ -550,23 +546,13 @@ LI 2021/263 [cls 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 6 When person is CVC compliant
 
-(1) In this order, a person is **CVC compliant** if the person—
-
-- (a) holds a valid CVC issued to that person; or
-- (b) is under the age of 12 years and 3 months; or
-- (c) is a student participating in an extra-curricular or a curricular activity.
-
-(2) A person who is required under an applicable COVID-19 provision to ensure or verify that a person (**person A**) is CVC compliant satisfies that requirement if the person reasonably considers that person A is,—
-
-- (a) in relation to subclause (1)(b), under the age of 12 years and 3 months; or
-- (b) in relation to subclause (1)(c), a student participating in an extra-curricular or a curricular activity.
-
 <details><summary>Amendment history</summary>
 
-- Clause 6(1)(c): inserted, at 11.59 pm on 12 March 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
-- Clause 6(2): replaced, at 11.59 pm on 12 March 2022, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
+- Clause 6: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS603682"></a>
 
@@ -992,154 +978,101 @@ LI 2021/263 [cls 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 <a id="LMS570513"></a>
 
-### Subpart 3 CVC requirements
+### Subpart 3 Access to premises
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3 heading: replaced, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
+
+</details>
 
 ### CVC requirements relating to regulated businesses and services
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
+
+</details>
 
 <a id="LMS600748"></a>
 
 #### 25 Regulated business or service must comply with CVC rules or non-CVC rules
 
-(1) A regulated business or service must, in each of its premises, operate in compliance with—
-
-- (a) all CVC rules; or
-- (b) all non-CVC rules.
-
-(2) If the premises of a regulated business or service alternate between operating under CVC rules and non-CVC rules, the business or service must have systems and processes in place (for example, regular cleaning of surfaces) to mitigate the risks of spreading COVID-19 that arise from alternating between those rules.
-
-(2A) *\[Revoked\]*
-
-(3) In this order,—
-
-**CVC rules** means the COVID-19 provisions that apply to that business or service as specified in Part 3 of the active COVID-19 response schedule
-
-**non-CVC rules** means the COVID-19 provisions that apply to that business or service as specified in Part 3 of the active COVID-19 response schedule
-
-**regulated business or service** means a business or service of a kind specified in an active COVID-19 response schedule for the purpose of this clause.
-
 <details><summary>Amendment history</summary>
 
-- Clause 25(2A): revoked, at 11.59 pm on 12 March 2022, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
-- Clause 25(3): amended, at 11.59 pm on 3 February 2022, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/6-covid-19-public-health-response-protection-framework-and-other-matters.md) of the COVID-19 Public Health Response (Protection Framework and Other Matters) Amendment Order 2022 (SL 2022/6).
+- Clause 25: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS595885"></a>
 
 #### 26 Regulated business or service must display CVC status
 
-(1) A regulated business or service must display, in a prominent place at or near the main entrance of the premises, a sign—
-
-- (a) indicating whether the premises are operating under CVC or non-CVC rules; and
-- (b) if operating under CVC rules, indicating that a person may enter the premises only if the person is CVC compliant.
-
-(2) A breach of subclause (1) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Clause 26(2): amended, on 4 December 2021, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+- Clause 26: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS582376"></a>
 
 #### 27 Regulated business or service must have systems and processes to check person carries CVC and to verify CVC compliance
 
-(1) A regulated business or service must—
-
-- (a) have systems and processes in place to check that each person (including a worker) who is at the premises is carrying a CVC; and
-- (b) have systems and processes in place to verify, so far as is reasonably practicable, CVC compliance in relation to a reasonable number of those people.
-
-(2) However, the systems and processes required by subclause (1)—
-
-- (a) do not apply in relation to an affected worker if those premises are their workplace; and
-- (b) are subject to [clause 31(4)(a) and (b) and (5)](#LMS579542); and
-- (ba) are subject to [clause 32(2) and (3)](#LMS582363); and
-- (c) do not apply to designated premises; and
-- (d) do not apply in relation to a person if it is reasonable to believe that the person is—
-  - (i) under the age of 12 years and 3 months; or
-  - (ii) a student participating in an extra-curricular or a curricular activity.
-
-(3) A breach of subclause (1)(a) is a high risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Clause 27(1)(a): replaced, at 11.59 pm on 12 March 2022, by [clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
-- Clause 27(2)(b): amended, at 11.59 pm on 16 April 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/113-covid-19-public-health-response-protection-framework-amendment-order-no-7-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 7) 2022 (SL 2022/113).
-- Clause 27(2)(ba): inserted, at 11.59 pm on 12 December 2021, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
-- Clause 27(2)(d): inserted, at 11.59 pm on 12 March 2022, by [clause 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
-- Clause 27(3): amended, on 4 December 2021, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+- Clause 27: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
 
+*\[Revoked\]*
+
 ### CVC requirements relating to individuals
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
+
+</details>
 
 <a id="LMS602807"></a>
 
 #### 28 Person who is not CVC compliant must not enter regulated premises that are CVC-only
 
-(1) A person who is not CVC compliant must not enter the premises of a regulated business or service that—
-
-- (a) is operating under CVC rules; and
-- (b) displays a sign in accordance with [clause 26(1)(b)](#LMS595885).
-
-(2) Subclause (1) does not apply to—
-
-- (a) an affected worker if those premises are their workplace; or
-- (b) a person referred to in [clause 31(4)(a)](#LMS579542).
-- (c) *\[Revoked\]*
-
 <details><summary>Amendment history</summary>
 
-- Clause 28(2): replaced, at 11.59 pm on 12 December 2021, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
-- Clause 28(2)(b): amended, at 11.59 pm on 16 April 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/113-covid-19-public-health-response-protection-framework-amendment-order-no-7-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 7) 2022 (SL 2022/113).
-- Clause 28(2)(c): revoked, at 11.59 pm on 12 March 2022, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
+- Clause 28: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS582372"></a>
 
 #### 29 Person must produce CVC when requested at regulated premises that are CVC-only
 
-(1) A person (including any worker) who enters the premises of a regulated business or service that displays a sign in accordance with [clause 26(1)(b)](#LMS595885) must produce their CVC when requested (on or after entering) by the business or service.
-
-(2) If evidence of a CVC is handed over in accordance with a request under subclause (1), the business or service must ensure that the evidence is immediately returned to the person who produced it after the evidence has been inspected.
-
-(3) However, subclause (1)—
-
-- (a) does not apply to an affected worker if those premises are their workplace; and
-- (b) does not apply to a person referred to in [clause 31(4)(a) or (b) or (5)](#LMS579542); and
-- (c) does not apply to designated premises; and
-- (d) does not apply if the person is—
-  - (i) under the age of 12 years and 3 months; or
-  - (ii) a student participating in an extra-curricular or a curricular activity.
-
-(4) A breach of subclause (1) is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Clause 29(1): replaced, at 11.59 pm on 12 March 2022, by [clause 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
-- Clause 29(3)(b): amended, at 11.59 pm on 16 April 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/113-covid-19-public-health-response-protection-framework-amendment-order-no-7-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 7) 2022 (SL 2022/113).
-- Clause 29(3)(d): inserted, at 11.59 pm on 12 March 2022, by [clause 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
-- Clause 29(4): amended, on 4 December 2021, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+- Clause 29: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS599644"></a>
 
 #### 30 Person must produce valid CVC
 
-(1) A person (**person A**) who is requested, in accordance with an applicable COVID-19 provision, to produce their CVC—
+<details><summary>Amendment history</summary>
 
-- (a) must produce a valid CVC; and
-- (b) must not produce a CVC other than the CVC that has been issued to person A.
+- Clause 30: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
-(2) A person who is requested, in accordance with an applicable COVID-19 provision, to produce a CVC on behalf of a person who is not competent to do so (**person B**)—
+</details>
 
-- (a) must produce a valid CVC; and
-- (b) must not produce a CVC other than the CVC that has been issued to person B.
-
-(3) To avoid doubt, subclause (1) does not apply to an affected worker at their workplace.
+*\[Revoked\]*
 
 ### Access must not be denied on vaccination grounds
 
@@ -1173,7 +1106,7 @@ LI 2021/263 [cls 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
   - (i) a child or student (including a person seeking to enrol at those premises); and
   - (ii) a parent or caregiver of that child or student unless they are a volunteer or worker at the premises; and
 - (b) must not deny entry on vaccination grounds to a boarder at a school hostel; but
-- (c) may require people to be CVC compliant at a visitor-inclusive event that is hosted at the designated education and care premises.
+- (c) may require people to be vaccinated or exempt persons at a visitor-inclusive event that is hosted at the designated education and care premises.
 
 **Tertiary education premises**
 
@@ -1207,6 +1140,7 @@ LI 2021/263 [cls 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - Clause 31: replaced, at 11.59 pm on 16 April 2022, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/113-covid-19-public-health-response-protection-framework-amendment-order-no-7-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 7) 2022 (SL 2022/113).
 - Clause 31(2): amended, at 11.59 pm on 21 May 2022, by [clause 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/143-covid-19-public-health-response-protection-framework-amendment-order-no-8-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 8) 2022 (SL 2022/143).
 - Clause 31(2A): inserted, at 11.59 pm on 21 May 2022, by [clause 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/143-covid-19-public-health-response-protection-framework-amendment-order-no-8-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 8) 2022 (SL 2022/143).
+- Clause 31(4)(c): amended, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
 
@@ -1252,7 +1186,7 @@ LI 2021/263 [cls 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 - (a) must allow them to enter premises A for that purpose; and
 - (b) may require them to enter premises A through identified access ways for designated premises only; and
-- (c) must not request them to produce a CVC or other evidence of being vaccinated against COVID-19, for the purpose of accessing designated premises; and
+- (c) must not request them to produce evidence of being vaccinated against COVID-19, for the purpose of accessing designated premises; and
 - (d) must have systems and processes to ensure that they are able to access other parts of premises A only in compliance with all applicable COVID-19 provisions.
 
 (1A) However, in relation to MSD service premises, subclause (1) applies only to persons referred to in [clause 31(2)(a) to (c)](#LMS579542).
@@ -1266,6 +1200,7 @@ LI 2021/263 [cls 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 <details><summary>Amendment history</summary>
 
+- Clause 33(1)(c): amended, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 - Clause 33(1)(d): inserted, at 11.59 pm on 23 December 2021, by [clause 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Clause 33(1A): inserted, at 11.59 pm on 23 December 2021, by [clause 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
 - Clause 33(1A): amended, at 11.59 pm on 16 April 2022, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/113-covid-19-public-health-response-protection-framework-amendment-order-no-7-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 7) 2022 (SL 2022/113).
@@ -1281,7 +1216,7 @@ LI 2021/263 [cls 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 - (a) must allow them to enter premises A for that purpose; and
 - (b) may require them to enter premises A through identified access ways for accessing premises B only; and
-- (c) must not require them to produce a CVC or other evidence of being vaccinated against COVID-19; and
+- (c) must not require them to produce evidence of being vaccinated against COVID-19; and
 - (d) must have systems and processes in place to ensure that they are able to access other parts of premises A only in compliance with all applicable COVID-19 provisions.
 
 (2) In subclause (1),—
@@ -1298,6 +1233,7 @@ LI 2021/263 [cls 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 <details><summary>Amendment history</summary>
 
 - Clause 33A: inserted, at 11.59 pm on 12 March 2022, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
+- Clause 33A(1)(c): amended, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
 
@@ -1460,195 +1396,79 @@ LI 2021/263 [cls 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 ### Types of CVC compliant permitted gatherings
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
+
+</details>
+
 <a id="LMS587010"></a>
 
 #### 43 Gathering of CVC compliant people permitted
 
-(1) A gathering that complies with the requirements in subclauses (2) to (4) is permitted.
-
-(2) A person must produce their CVC when requested by a person responsible for a gathering unless the person is—
-
-- (a) under the age of 12 years and 3 months; or
-- (b) a student participating in an extra-curricular or a curricular activity at the gathering.
-
-(3) A person responsible for the gathering must have systems and processes in place to ensure, so far as is reasonably practicable, that the only people (including workers) who attend the gathering are people who are CVC compliant.
-
-(4) A person responsible for the gathering—
-
-- (a) must ensure that there are systems and processes in place to ensure that, so far as is reasonably practicable, each person aged 12 years or older who attends the gathering—
-  - (i) scans the QR code for the gathering or otherwise makes their own contact record; or
-  - (ii) provides a contact record that is kept by one of the people responsible for or attending the gathering; but
-- (b) need not comply with paragraph (a) if every person aged 12 years or older at the gathering knows, and can identify for the purposes of contact tracing, every other person aged 12 years or older who is attending the gathering.
-
-(5) *\[Revoked\]*
-
-(6) A breach of subclause (2) is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Clause 43(1): amended, at 11.59 pm on 23 December 2021, by [clause 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
-- Clause 43(2): replaced, at 11.59 pm on 12 March 2022, by [clause 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
-- Clause 43(5): revoked, at 11.59 pm on 23 December 2021, by [clause 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
-- Clause 43(6): replaced, on 4 December 2021, by [clause 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
-- Clause 43(6): amended, at 11.59 pm on 23 December 2021, by [clause 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
+- Clause 43: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS602522"></a>
 
 #### 44 Gathering of fixed number of CVC compliant people permitted
 
-(1) A gathering that complies with the requirements in subclauses (2) to (6) is permitted.
-
-(2) A person must produce their CVC when requested by a person responsible for a gathering unless the person is—
-
-- (a) under the age of 12 years and 3 months; or
-- (b) a student participating in an extra-curricular or a curricular activity at the gathering.
-
-(3) A person responsible for the gathering must have systems and processes in place to ensure, so far as is reasonably practicable, that the only people (including workers) who attend the gathering are people who are CVC compliant.
-
-(4) The gathering must not exceed the **number limit**, which is—
-
-- (a) the fixed number of people (excluding workers) in a defined space at any one time; or
-- (b) if the gathering is held at a private dwellinghouse, the fixed number of people (excluding workers) in the dwellinghouse at any one time.
-
-(5) A person responsible for the gathering must ensure that the number of people in a defined space or a private dwellinghouse (as applicable) at any one time does not exceed the number limit.
-
-(6) A person responsible for the gathering—
-
-- (a) must ensure that there are systems and processes in place to ensure that, so far as is reasonably practicable, each person aged 12 years or older who attends the gathering—
-  - (i) scans the QR code for the gathering or otherwise makes their own contact record; or
-  - (ii) provides a contact record that is kept by one of the people responsible for or attending the gathering; but
-- (b) need not comply with paragraph (a) if every person aged 12 years or older at the gathering knows, and can identify for the purposes of contact tracing, every other person aged 12 years or older who is attending the gathering.
-
-(7) *\[Revoked\]*
-
-(8) A breach of subclause (2) is a low risk infringement offence, and a breach of subclause (5) is a medium risk infringement offence, for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
-
-(9) In this clause, **fixed number** means the number of people specified in an active COVID-19 response schedule for the purposes of subclause (4)(a).
-
 <details><summary>Amendment history</summary>
 
-- Clause 44(1): amended, at 11.59 pm on 23 December 2021, by [clause 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
-- Clause 44(2): replaced, at 11.59 pm on 12 March 2022, by [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
-- Clause 44(7): revoked, at 11.59 pm on 23 December 2021, by [clause 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
-- Clause 44(8): replaced, on 4 December 2021, by [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
-- Clause 44(8): amended, at 11.59 pm on 23 December 2021, by [clause 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
+- Clause 44: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS587003"></a>
 
 #### 45 Gathering of CVC compliant people permitted if capacity limit met
 
-(1) A gathering that complies with the requirements in subclauses (2) to (6) is permitted.
-
-(2) A person must produce their CVC when requested by a person responsible for a gathering unless the person is—
-
-- (a) under the age of 12 years and 3 months; or
-- (b) a student participating in an extra-curricular or a curricular activity at the gathering.
-
-(3) A person responsible for the gathering must have systems and processes in place to ensure, so far as is reasonably practicable, that the only people (including workers) who attend the gathering are people who are CVC compliant.
-
-(4) The gathering must not exceed the maximum number of people who could occupy the space if each person were to comply with the 1-metre physical distancing rule (the **number limit**).
-
-(5) A person responsible for the gathering must ensure that the number of people in a defined space at any one time does not exceed the number limit.
-
-(6) A person responsible for the gathering—
-
-- (a) must ensure that there are systems and processes in place to ensure that, so far as is reasonably practicable, each person aged 12 years or older who attends the gathering—
-  - (i) scans the QR code for the gathering or otherwise makes their own contact record; or
-  - (ii) provides a contact record that is kept by one of the people responsible for or attending the gathering; but
-- (b) need not comply with paragraph (a) if every person aged 12 years or older at the gathering knows, and can identify for the purposes of contact tracing, every other person aged 12 years or older who is attending the gathering.
-
-(7) *\[Revoked\]*
-
-(8) A breach of subclause (2) is a low risk infringement offence, and a breach of subclause (5) is a medium risk infringement offence, for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Clause 45(1): amended, at 11.59 pm on 23 December 2021, by [clause 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
-- Clause 45(2): replaced, at 11.59 pm on 12 March 2022, by [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
-- Clause 45(7): revoked, at 11.59 pm on 23 December 2021, by [clause 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
-- Clause 45(8): replaced, on 4 December 2021, by [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
-- Clause 45(8): amended, at 11.59 pm on 23 December 2021, by [clause 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
+- Clause 45: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS594139"></a>
 
 #### 46 Gathering of CVC compliant people permitted if indoor capacity limit not exceeded
 
-(1) A gathering that complies with the requirements in subclauses (2) to (6) is permitted.
-
-(2) A person must produce their CVC when requested by a person responsible for a gathering unless the person is—
-
-- (a) under the age of 12 years and 3 months; or
-- (b) a student participating in an extra-curricular or a curricular activity at the gathering.
-
-(3) A person responsible for the gathering must have systems and processes in place to ensure, so far as is reasonably practicable, that the only people (including workers) who attend the gathering are people who are CVC compliant.
-
-(4) The gathering must not exceed the **number limit**, which,—
-
-- (a) in an indoor defined space (other than a private dwellinghouse), is the lesser of the following:
-  - (i) the fixed number of people (excluding workers):
-  - (ii) the maximum number of people who could occupy the space if each person were to comply with the specified physical distancing rule:
-- (b) in a private dwellinghouse, is the fixed number of people (excluding workers) in the dwellinghouse at any one time.
-
-(5) A person responsible for the gathering must ensure that the number of people in an indoor defined space or a private dwellinghouse (as applicable) at any one time does not exceed the number limit.
-
-(6) A person responsible for the gathering—
-
-- (a) must ensure that there are systems and processes in place to ensure that, so far as is reasonably practicable, each person aged 12 years or older who attends the gathering—
-  - (i) scans the QR code for the gathering or otherwise makes their own contact record; or
-  - (ii) provides a contact record that is kept by one of the people responsible for or attending the gathering; but
-- (b) need not comply with paragraph (a) if every person aged 12 years or older at the gathering knows, and can identify for the purposes of contact tracing, every other person aged 12 years or older who is attending the gathering.
-
-(7) *\[Revoked\]*
-
-(8) A breach of subclause (2) is a low risk infringement offence, and a breach of subclause (5) is a medium risk infringement offence, for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
-
-(9) In this clause,—
-
-**fixed number** means the number specified in an active COVID-19 response schedule for the purposes of subclause (4)(a) or (b)
-
-**specified physical distancing rule** means the physical distancing rule specified in an active COVID-19 response schedule for the purposes of subclause (4)(a).
-
 <details><summary>Amendment history</summary>
 
-- Clause 46 heading: amended, at 11.59 pm on 25 March 2022, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/83-covid-19-public-health-response-protection-framework-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 5) 2022 (SL 2022/83).
-- Clause 46(1): amended, at 11.59 pm on 23 December 2021, by [clause 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
-- Clause 46(2): replaced, at 11.59 pm on 12 March 2022, by [clause 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
-- Clause 46(4): replaced, at 11.59 pm on 4 April 2022, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
-- Clause 46(5): amended, at 11.59 pm on 25 March 2022, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/83-covid-19-public-health-response-protection-framework-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 5) 2022 (SL 2022/83).
-- Clause 46(7): revoked, at 11.59 pm on 23 December 2021, by [clause 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
-- Clause 46(8): replaced, on 4 December 2021, by [clause 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
-- Clause 46(8): amended, at 11.59 pm on 23 December 2021, by [clause 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
+- Clause 46: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS667586"></a>
 
 #### 46A Gathering of CVC compliant people permitted if outdoors
 
-(1) An outdoor gathering that complies with the requirements in subclauses (2) and (3) is permitted.
-
-(2) A person must produce their CVC when requested by a person responsible for a gathering unless the person is—
-
-- (a) under the age of 12 years and 3 months; or
-- (b) a student participating in an extra-curricular or a curricular activity at the gathering.
-
-(3) A person responsible for the gathering must have systems and processes in place to ensure, so far as is reasonably practicable, that the only people (including workers) who attend the gathering are people who are CVC compliant.
-
-(4) A breach of subclause (2) is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Clause 46A: inserted, at 11.59 pm on 25 March 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/83-covid-19-public-health-response-protection-framework-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 5) 2022 (SL 2022/83).
+- Clause 46A: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
 
-### Other types of permitted gatherings
+*\[Revoked\]*
+
+### Permitted gatherings
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
+
+</details>
 
 <a id="LMS587006"></a>
 
@@ -1847,97 +1667,37 @@ LI 2021/263 [cls 31(3)(ca)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 #### 52 Event permitted for CVC compliant people only
 
-(1) An event that complies with the requirements in subclauses (2) to (5) is permitted.
-
-(2) A person (including any worker) who enters the premises at which the event is held must produce their CVC when requested (on or after entering) by the organiser unless the person is—
-
-- (a) under the age of 12 years and 3 months; or
-- (b) a student participating in an extra-curricular or a curricular activity at the event.
-
-(3) The organiser of the event must have systems and processes in place to ensure, so far as is reasonably practicable, that the only people (including workers) at the event are those who are CVC compliant.
-
-(4) The organiser of the event must comply with [clauses 19](#LMS570533) and [21](#LMS571997).
-
-(5) The organiser of the event must have systems and processes in place to ensure, so far as is reasonably practicable, that each person who enters the premises where the event is held—
-
-- (a) scans the QR code for the event; or
-- (b) provides a contact record in accordance with the organiser’s alternative contact record systems and processes.
-
-(6) A breach of subclause (2) is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Clause 52(2): replaced, at 11.59 pm on 12 March 2022, by [clause 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
-- Clause 52(6): amended, on 4 December 2021, by [clause 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+- Clause 52: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS602299"></a>
 
 #### 53 Event for CVC compliant people permitted if indoor capacity limit not exceeded
 
-(1) An event that complies with the requirements in subclauses (2) to (7) is permitted.
-
-(2) A person (including any worker) who enters the premises at which the event is held must produce their CVC when requested (on or after entering) by the organiser unless the person is—
-
-- (a) under the age of 12 years and 3 months; or
-- (b) a student participating in an extra-curricular or a curricular activity at the event.
-
-(3) The organiser of the event must have systems and processes in place to ensure, so far as is reasonably practicable, that the only people (including workers) at the event are those who are CVC compliant.
-
-(4) The event must not exceed the lesser of the following (the **number limit**) in an indoor defined space:
-
-- (a) the fixed number of people (excluding workers):
-- (b) the maximum number of people who could occupy the space if each person were to comply with the specified physical distancing rule.
-
-(5) The organiser of the event must ensure that the number of people in an indoor defined space at any one time does not exceed the number limit.
-
-(6) The organiser of the event must comply with [clauses 19](#LMS570533) and [21](#LMS571997).
-
-(7) The organiser of the event must have systems and processes in place to ensure, so far as is reasonably practicable, that each person who enters the premises where the event is held—
-
-- (a) scans the QR code for the event; or
-- (b) provides a contact record in accordance with the organiser’s alternative contact record systems and processes.
-
-(8) A breach of subclause (2) is a low risk infringement offence, and a breach of subclause (5) is a medium risk infringement offence, for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
-
-(9) In this clause,—
-
-**fixed number** means the number specified in an active COVID-19 response schedule for the purposes of subclause (4)(a)
-
-**specified physical distancing rule** means the physical distancing rule specified in an active COVID-19 response schedule for the purposes of subclause (4)(b).
-
 <details><summary>Amendment history</summary>
 
-- Clause 53 heading: replaced, at 11.59 pm on 25 March 2022, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/83-covid-19-public-health-response-protection-framework-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 5) 2022 (SL 2022/83).
-- Clause 53(2): replaced, at 11.59 pm on 12 March 2022, by [clause 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/62-covid-19-public-health-response-protection-framework-amendment-order-no-4-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 4) 2022 (SL 2022/62).
-- Clause 53(4): amended, at 11.59 pm on 4 April 2022, by [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022 (SL 2022/89).
-- Clause 53(4): amended, at 11.59 pm on 25 March 2022, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/83-covid-19-public-health-response-protection-framework-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 5) 2022 (SL 2022/83).
-- Clause 53(5): amended, at 11.59 pm on 25 March 2022, by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/83-covid-19-public-health-response-protection-framework-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 5) 2022 (SL 2022/83).
-- Clause 53(8): replaced, on 4 December 2021, by [clause 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/388-covid-19-public-health-response-protection-framework-amendment-order-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order 2021 (SL 2021/388).
+- Clause 53: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS667597"></a>
 
 #### 53A Outdoor event permitted for CVC compliant people
 
-(1) An outdoor event that complies with the requirements in subclauses (2) and (3) is permitted.
-
-(2) A person (including any worker) who enters the premises at which the event is held must produce their CVC when requested (on or after entering) by the organiser unless the person is—
-
-- (a) under the age of 12 years and 3 months; or
-- (b) a student participating in an extra-curricular or a curricular activity at the event.
-
-(3) The organiser of the event must have systems and processes in place to ensure, so far as is reasonably practicable, that the only people (including workers) at the event are those who are CVC compliant.
-
-(4) A breach of subclause (2) is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Clause 53A: inserted, at 11.59 pm on 25 March 2022, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/83-covid-19-public-health-response-protection-framework-amendment-order-no-5-2022.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 5) 2022 (SL 2022/83).
+- Clause 53A: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS601605"></a>
 
@@ -2014,27 +1774,11 @@ A business or service must have systems and processes in place to ensure, so far
 - (b) involves entering a shopping mall, but not entering an individual store; or
 - (c) involves entering a building, but only to access a PO Box (including an in-person collection service at a PO Box lobby) or an in-person collection service at a Card to Call counter operated by New Zealand Post Limited.
 
-**Example**
-
-**Examples**
-
-Food and drink businesses or services must comply with CVC rules or non-CVC rules under Orange and Red (*see* Schedules 6 and 7). For the following examples, assume that clause 55 is one of the non-CVC rules that applies under Orange and Red.
-
-*Example 1: clause 55 applies to a restaurant that chooses to operate without CVCs*
-
-Business A operates a restaurant, which includes the option to dine in. If A chooses to operate without CVCs, it must comply with this clause.
-
-*Example 2: clause 55 does not apply to a business or service that sells, offers, or provides takeaways only*
-
-Business B operates a fish and chip shop offering food for takeaway only. B is not a food and drink business or service (as defined in clause 5) because it does not sell food to its customers for consumption at its premises.
-
-Clause 55 does not apply to B because it is not a food and drink business. Instead, B must comply with the rules applicable to retail businesses and services (such as clauses 23 and 40).
-
 LI 2021/263 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) item 27
 
 <details><summary>Amendment history</summary>
 
-- Clause 55 examples: inserted, at 11.59 pm on 23 December 2021, by [clause 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/426-covid-19-public-health-response-protection-framework-amendment-order-no-3-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2021 (SL 2021/426).
+- Clause 55 examples: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
 
@@ -2430,7 +2174,13 @@ LI 2021/263 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 #### 78 Tertiary education provider must have systems and processes to verify CVC compliance
 
-A tertiary education provider must have systems and processes in place to verify, so far as is reasonably practicable, CVC compliance in relation to a reasonable number of people at the tertiary education premises.
+<details><summary>Amendment history</summary>
+
+- Clause 78: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS605133"></a>
 
@@ -2871,11 +2621,11 @@ A person from another area wishes to cross the boundary to visit the area. They 
 
 </details>
 
-### Travel permissions: CVC or alternative
+### Travel permissions
 
 <details><summary>Amendment history</summary>
 
-- Heading: amended, at 11.59 pm on 12 December 2021, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
+- Heading: replaced, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
 
@@ -2883,13 +2633,13 @@ A person from another area wishes to cross the boundary to visit the area. They 
 
 #### 90A Travel out of area permitted if person is CVC compliant
 
-A person is permitted to travel out of the area if the person is CVC compliant.
-
 <details><summary>Amendment history</summary>
 
-- Clause 90A: inserted, at 11.59 pm on 12 December 2021, by [clause 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
+- Clause 90A: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS616869"></a>
 
@@ -2916,7 +2666,13 @@ A person is permitted to travel out of the area if the person is CVC compliant.
 
 #### 91 Cross-boundary travel permitted if person is CVC compliant
 
-A person is permitted to go into, out of, or through another area if the person is CVC compliant.
+<details><summary>Amendment history</summary>
+
+- Clause 91: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS599286"></a>
 
@@ -3155,20 +2911,18 @@ LI 2021/263 [cl 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 <a id="LMS616858"></a>
 
-#### 98A Person on public transport service out of area must carry CVC or evidence of negative COVID-19 test
+#### 98A Person on public transport service out of area must carry evidence of negative COVID-19 test
 
-(1) A person boarding a public transport service in the area on a route that ends out of the area must carry—
+(1) A person boarding a public transport service in the area on a route that ends out of the area must carry evidence of—
 
-- (a) a CVC; or
-- (b) evidence of—
-  - (i) a negative result from a COVID-19 test administered no more than 72 hours before their journey began; or
-  - (ii) a certificate that verifies that the person was examined by a medical practitioner no more than 72 hours before their journey began and that the person—
-    - (A) was determined to have particular physical or other needs that made it inappropriate for the person to undergo a COVID-19 test; and
-    - (B) did not exhibit symptoms of COVID-19.
+- (a) a negative result from a COVID-19 test administered no more than 72 hours before their journey began; or
+- (b) a certificate that verifies that the person was examined by a medical practitioner no more than 72 hours before their journey began and that the person—
+  - (i) was determined to have particular physical or other needs that made it inappropriate for the person to undergo a COVID-19 test; and
+  - (ii) did not exhibit symptoms of COVID-19.
 
-(2) The person must, when requested by the public transport operator or their representative, produce the CVC or evidence.
+(2) The person must, when requested by the public transport operator or their representative, produce the evidence.
 
-(3) If evidence (including evidence of a CVC) is handed over in accordance with a request under subclause (2), the public transport operator or representative must ensure that the evidence is immediately returned to the person who produced it after the evidence has been inspected.
+(3) If evidence is handed over in accordance with a request under subclause (2), the public transport operator or representative must ensure that the evidence is immediately returned to the person who produced it after the evidence has been inspected.
 
 (4) If a person fails to comply with subclause (2),—
 
@@ -3182,6 +2936,10 @@ LI 2021/263 [cl 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 <details><summary>Amendment history</summary>
 
 - Clause 98A: inserted, at 11.59 pm on 12 December 2021, by [clause 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/414-covid-19-public-health-response-protection-framework-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Protection Framework) Amendment Order (No 2) 2021 (SL 2021/414).
+- Clause 98A heading: amended, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
+- Clause 98A(1): replaced, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
+- Clause 98A(2): amended, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
+- Clause 98A(3): amended, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
 
@@ -4526,6 +4284,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md)
 
 [COVID-19 Public Health Response (Protection Framework) Amendment Order (No 9) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/165-covid-19-public-health-response-protection-framework-amendment-order-no-9-2022.md) (SL 2022/165)
 
