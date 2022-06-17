@@ -10,9 +10,9 @@ gazetted: "2021-04-28"
 
 # COVID-19 Public Health Response (Vaccinations) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2022-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/94/en/2022-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 May 2022
+**Version as at:** 17 June 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -127,8 +127,6 @@ In this order, unless the context otherwise requires,—
 **COVID-19 vaccine** means a COVID-19 vaccine specified in the second column of the table in [Schedule 3](#LMS573022)
 
 **crew** has the same meaning as in [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020
-
-**CVC** means a COVID-19 vaccination certificate issued under [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/382-covid-19-public-health-response-covid-19-vaccination-certificate-order-2021.md) or [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/382-covid-19-public-health-response-covid-19-vaccination-certificate-order-2021.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order 2021
 
 **Defence Force** has the same meaning as in [section 2(1)](../../../act/public/1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
 
@@ -279,7 +277,7 @@ In this order, unless the context otherwise requires,—
 - Clause 4 **COVID-19 vaccination record**: inserted, at 11.59 pm on 17 October 2021, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
 - Clause 4 **COVID-19 vaccine**: inserted, at 11.59 pm on 17 October 2021, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/315-covid-19-public-health-response-vaccinations-amendment-order-no-2-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 2) 2021 (LI 2021/315).
 - Clause 4 **crew**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
-- Clause 4 **CVC**: inserted, on 3 December 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/385-covid-19-public-health-response-vaccinations-amendment-order-no-6-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 6) 2021 (SL 2021/385).
+- Clause 4 **CVC**: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 - Clause 4 **Defence Force**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
 - Clause 4 **early childhood service**: revoked, at 11.59 pm on 6 November 2021, by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/358-covid-19-public-health-response-required-testing-and-vaccinations-amendment.md) of the COVID-19 Public Health Response (Required Testing and Vaccinations) Amendment Order 2021 (SL 2021/358).
 - Clause 4 **enclosed space**: inserted, at 11.59 pm on 14 July 2021, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/182-covid-19-public-health-response-vaccinations-amendment-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order 2021 (LI 2021/182).
@@ -1208,7 +1206,7 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 7: inserted, on 3 December 2021, by [clause 9(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/385-covid-19-public-health-response-vaccinations-amendment-order-no-6-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 6) 2021 (SL 2021/385).
+- Schedule 1 Part 7: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
 
@@ -1216,18 +1214,13 @@ If, on or before the commencement of this clause, an affected person has had 1 i
 
 #### 14 Transitional provision for affected persons working in settings where CVC required for persons to enter place or receive service before commencement
 
-(1) If an affected person who belongs to a group specified in Part 10 of the table in [Schedule 2](#LMS487909) is not vaccinated before the commencement of this clause, the affected person must—
-
-- (a) be treated as vaccinated on the day on which they have their first dose of a COVID-19 vaccine; and
-- (b) be treated as vaccinated until 17 January 2022 (and after that date) if they have their second dose of a COVID-19 vaccine before the close of that date.
-
-(2) If an affected person who belongs to a group specified in Part 10 of the table in [Schedule 2](#LMS487909) has received their first dose of a COVID-19 vaccine before the commencement of this clause, the affected person must be treated as vaccinated until 17 January 2022 (and after that date) if they receive their second dose of a COVID-19 vaccine before the close of that date.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 14: inserted, on 3 December 2021, by [clause 9(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/385-covid-19-public-health-response-vaccinations-amendment-order-no-6-2021.md) of the COVID-19 Public Health Response (Vaccinations) Amendment Order (No 6) 2021 (SL 2021/385).
+- Schedule 1 clause 14: revoked, on 17 June 2022, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md) of the COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS633612"></a>
 
@@ -1465,6 +1458,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (COVID-19 Vaccination Certificate) Order Revocation Order 2022 (SL 2022/179): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/179-covid-19-public-health-response-covid-19-vaccination-certificate-order.md)
 
 [COVID-19 Public Health Response (Vaccinations) Amendment Order (No 4) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/131-covid-19-public-health-response-vaccinations-amendment-order-no-4-2022.md) (SL 2022/131)
 
