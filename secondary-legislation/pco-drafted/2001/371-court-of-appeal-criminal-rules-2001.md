@@ -10,9 +10,9 @@ gazetted: "2001-12-04"
 
 # Court of Appeal (Criminal) Rules 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/371/en/2021-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/371/en/2022-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2021
+**Version as at:** 23 June 2022
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 3rd day of December 2001
 
 Present:<br>The Right Hon Helen Clark presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These rules are administered by the Ministry of Justice.
 
@@ -107,7 +107,7 @@ These rules come into force on 10 December 2001.
 
 **working day** means a day that is not—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, or Waitangi Day; or
+- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, or Waitangi Day; or
 - (ab) if Anzac Day or Waitangi Day falls on a Saturday or a Sunday, the following Monday; or
 - (b) a day in the period commencing on 25 December in one year and ending on 15 January in the next year.
 
@@ -142,6 +142,7 @@ SR 1997/168 r 2
 - Rule 3(1) **summary proceedings appeal**: revoked, on 1 July 2013, by [rule 4(13)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 - Rule 3(1) **victim**: added, on 1 May 2005, by [rule 3(6)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320370) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
 - Rule 3(1) **working day**: added, on 1 May 2005, by [rule 3(6)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320370) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
+- Rule 3(1) **working day** paragraph (a): amended, on 23 June 2022, by [rule 6](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690253) of the Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154).
 - Section 3(1) **working day** paragraph (ab): inserted, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 3(2): added, on 1 May 2005, by [rule 3(7)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320370) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
 
@@ -1938,7 +1939,7 @@ Description:
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 4 December 2001.
 
@@ -1976,21 +1977,25 @@ Diane Morcom,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 20 March 2008.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Court of Appeal (Criminal) Rules 2001 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+This is a consolidation of the Court of Appeal (Criminal) Rules 2001 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154): [rule 6](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690253)
 
 [Court of Appeal (Criminal) Amendment Rules 2021](../2021/85-court-of-appeal-criminal-amendment-rules-2021.md#LMS476433) (LI 2021/85)
 
