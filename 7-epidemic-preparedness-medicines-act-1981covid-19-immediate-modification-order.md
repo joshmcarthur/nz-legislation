@@ -10,7 +10,9 @@ gazetted: "2022-02-02"
 
 # Epidemic Preparedness (Medicines Act 1981—COVID-19) Immediate Modification Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/7-epidemic-preparedness-medicines-act-1981covid-19-immediate-modification-order.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/7-epidemic-preparedness-medicines-act-1981covid-19-immediate-modification-order.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/7-epidemic-preparedness-medicines-act-1981covid-19-immediate-modification-order.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/7/en/2022-02-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/7-epidemic-preparedness-medicines-act-1981covid-19-immediate-modification-order.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/7-epidemic-preparedness-medicines-act-1981covid-19-immediate-modification-order.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/7-epidemic-preparedness-medicines-act-1981covid-19-immediate-modification-order.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/7/en/2022-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 23 June 2022
 
 Cindy Kiro, Governor-General
 
@@ -19,6 +21,18 @@ Cindy Kiro, Governor-General
 At Wellington this 2nd day of February 2022
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Epidemic Preparedness (Medicines Act 1981—COVID-19) Immediate Modification Order 2022: revoked, on 23 June 2022, by [section 5](../../../act/public/2022/31-medicines-amendment-act-2022.md#LMS703436) of the Medicines Amendment Act 2022 (2022 No 31).
+
+</details>
 
 This order is made under [section 14](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404494) of the [Epidemic Preparedness Act 2006](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404458)—
 
@@ -102,4 +116,22 @@ Issued under the authority of the [Legislation Act 2019](../../../act/public/201
 
 Date of notification in *Gazette*: 2 February 2022.
 
-This order is administered by the Ministry of Health.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Epidemic Preparedness (Medicines Act 1981—COVID-19) Immediate Modification Order 2022 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Medicines Amendment Act 2022 (2022 No 31): [section 5](../../../act/public/2022/31-medicines-amendment-act-2022.md#LMS703436)
