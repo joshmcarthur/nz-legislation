@@ -10,9 +10,9 @@ gazetted: "2005-03-24"
 
 # Court of Appeal (Civil) Rules 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/69/en/2022-04-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/69/en/2022-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 April 2022
+**Version as at:** 23 June 2022
 
 Silvia Cartwright, Governor-General
 
@@ -163,6 +163,7 @@ SR 1997/180 r 3
 - (f) Labour Day:
 - (g) Waitangi Day:
 - (h) if Anzac Day or Waitangi Day falls on a Saturday or a Sunday, the following Monday:
+- (ha) Te Rā Aro ki a Matariki/Matariki Observance Day:
 - (i) the day observed as Wellington Anniversary Day:
 - (j) any day that in Wellington is a public holiday or a day observed by the Government as a holiday:
 - (k) any day on which the Court or the Registry, or both, are closed under an order made under [rule 4B](#LMS676487).
@@ -185,6 +186,7 @@ SR 1997/180 r 3
 <details><summary>Amendment history</summary>
 
 - Rule 4A: inserted, on 7 April 2022, by [rule 5](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649819) of the Court of Appeal (Civil) Amendment Rules 2022 (SL 2022/60).
+- Rule 4A(2)(ha): inserted, on 23 June 2022, by [rule 4](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690249) of the Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154).
 
 </details>
 
@@ -2902,6 +2904,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154): [rule 4](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690249)
 
 [Court of Appeal (Civil) Amendment Rules 2022](../2022/60-court-of-appeal-civil-amendment-rules-2022.md#LMS649802) (SL 2022/60)
 
