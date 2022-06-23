@@ -9,9 +9,9 @@ made: "2016-10-18"
 
 # High Court Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2022-04-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2022-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 April 2022
+**Version as at:** 23 June 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -170,7 +170,7 @@ to **file**, in relation to any document, means to file the document pursuant to
 
 **working day** means any day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year; and
 - (c) if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday.
 
@@ -197,6 +197,7 @@ to **file**, in relation to any document, means to file the document pursuant to
 - Rule 1.3(1) to **file**: replaced, on 9 April 2020, by [rule 4](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332622) of the High Court (COVID-19 Preparedness) Amendment Rules 2020 (LI 2020/59).
 - Rule 1.3(1) **Judge**: amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 1.3(1) **these rules**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 1.3(1) **working day** paragraph (a): replaced, on 23 June 2022, by [rule 14](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690268) of the Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154).
 - Rule 1.3(1) **working day** paragraph (b): amended, on 1 July 2015, by [rule 4(1)](../2015/102-high-court-amendment-rules-2015.md#DLM6467607) of the High Court Amendment Rules 2015 (LI 2015/102).
 - Rule 1.3(1) **working day** paragraph (c): inserted, on 1 July 2015, by [rule 4(2)](../2015/102-high-court-amendment-rules-2015.md#DLM6467607) of the High Court Amendment Rules 2015 (LI 2015/102).
 
@@ -778,6 +779,7 @@ The court’s registries must be open from 9 am to 5 pm on every day that is not
 - (f) Labour Day:
 - (g) Waitangi Day:
 - (ga) if Anzac Day or Waitangi Day falls on a Saturday or a Sunday, the following Monday:
+- (gb) Te Rā Aro ki a Matariki/Matariki Observance Day:
 - (h) the anniversary day of the region in which the court is situated:
 - (i) in each place where a registry of the court is situated, any day which is in that place—
   - (i) a public holiday; or
@@ -792,6 +794,7 @@ The court’s registries must be open from 9 am to 5 pm on every day that is not
 <details><summary>Amendment history</summary>
 
 - Rule 3.2(1)(ga): inserted, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 3.2(1)(gb): inserted, on 23 June 2022, by [rule 15](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690269) of the Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154).
 
 </details>
 
@@ -18609,7 +18612,7 @@ Unless the court otherwise directs, every application to which this Part applies
 
 (2) In this Part, **working day** means any day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (ab) if Anzac Day or Waitangi Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
@@ -18644,6 +18647,7 @@ Unless the court otherwise directs, every application to which this Part applies
 
 <details><summary>Amendment history</summary>
 
+- Rule 31.9(2)(a): replaced, on 23 June 2022, by [rule 16](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690270) of the Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154).
 - Rule 31.9(2)(ab): inserted, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 31.9(6): amended, on 1 February 2012, by [rule 10](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4048215) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
 
@@ -20202,7 +20206,7 @@ Signature:
 ###### Working days
 
 - (7) **Working day** means any day of the week other than—
-  - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+  - (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
   - (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
 Date:
@@ -20243,6 +20247,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form G 13: amended, on 23 June 2022, by [rule 17](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690272) of the Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154).
 - Schedule 1 form G 13: amended, on 11 October 2013, by [rule 26](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502029) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 - Schedule 1 form G 13: amended, on 1 July 2013, pursuant to [rule 8](../2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192055) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
 
@@ -25680,7 +25685,7 @@ Definition of working day ([Companies Act 1993](../../../act/public/1993/105-com
 
 **working day** means a day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Labour Day, and Waitangi Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (ab) if Anzac Day or Waitangi Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 25 December in any year and ending with 2 January in the following year; and
 - (c) if 1 January in any year falls on a Friday, the following Monday; and
@@ -25688,6 +25693,7 @@ Definition of working day ([Companies Act 1993](../../../act/public/1993/105-com
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form C 15: amended, on 23 June 2022, by [rule 18](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690274) of the Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154).
 - Schedule 1 form C 15: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
@@ -25749,7 +25755,7 @@ Definition of working day ([Companies Act 1993](../../../act/public/1993/105-com
 
 **working day** means a day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Labour Day, and Waitangi Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (ab) if Anzac Day or Waitangi Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 25 December in any year and ending with 2 January in the following year; and
 - (c) if 1 January in any year falls on a Friday, the following Monday; and
@@ -25757,6 +25763,7 @@ Definition of working day ([Companies Act 1993](../../../act/public/1993/105-com
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form C 16: amended, on 23 June 2022, by [rule 19](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690276) of the Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154).
 - Schedule 1 form C 16: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
@@ -27177,6 +27184,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154): [Part 5](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690277)
 
 [High Court Amendment Rules 2022](../2022/59-high-court-amendment-rules-2022.md#LMS649870) (SL 2022/59)
 
