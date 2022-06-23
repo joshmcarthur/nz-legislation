@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2021-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2022-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2021
+**Version as at:** 23 June 2022
 
 **Assent:** 23 October 1981
 
@@ -1640,6 +1640,70 @@ Notwithstanding [sections 17 to 24](#DLM55034) or anything in any licence, but s
 <details><summary>Amendment history</summary>
 
 - Section 34: substituted, on 23 February 1987, by section 3 of the Medicines Amendment Act 1987 (1987 No 9).
+
+</details>
+
+### COVID-19 vaccines
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 June 2022, by [section 4](../2022/31-medicines-amendment-act-2022.md#LMS703434) of the Medicines Amendment Act 2022 (2022 No 31).
+
+</details>
+
+<a id="LMS711105"></a>
+
+#### 34A Director-General may authorise off-label administration of COVID-19 vaccines
+
+(1) This section applies if—
+
+- (a) the Minister has given consent or provisional consent to a COVID-19 vaccine; and
+- (b) a data sheet is approved for the vaccine under the regulations.
+
+**Notice**
+
+(2) The Director-General may, by notice, authorise the administration of the vaccine other than in accordance with the data sheet.
+
+(3) The notice may specify any 1 or more of the following matters in relation to the administration of the vaccine:
+
+- (a) who it may be administered to:
+- (b) the recommended number and frequency of doses:
+- (c) the recommended manner of administration:
+- (d) any circumstances in which it may be administered.
+
+(4) Before issuing a notice under this section, the Director-General must—
+
+- (a) have regard to the likely therapeutic value of the proposed administration of the vaccine and the risk (if any) that the proposed administration of the vaccine may injuriously affect the health of any person; and
+- (b) be satisfied that the proposed administration of the vaccine is an appropriate measure to manage the risks associated with the outbreak or spread of COVID-19.
+
+**Effect of notice**
+
+(5) A COVID-19 vaccine is not a new medicine for the purpose of [section 20](#DLM55054) by reason only of—
+
+- (a) a notice made under this section in relation to the vaccine; or
+- (b) administration of the vaccine in accordance with the notice.
+
+(6) Any person or class of persons permitted by the Act or by regulations to administer the vaccine may administer the vaccine in accordance with the notice.
+
+(7) Nothing in this section limits [section 24](#DLM55089).
+
+**Status of notice**
+
+(8) A notice made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 34A: inserted, on 23 June 2022, by [section 4](../2022/31-medicines-amendment-act-2022.md#LMS703434) of the Medicines Amendment Act 2022 (2022 No 31).
 
 </details>
 
@@ -4613,6 +4677,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Medicines Amendment Act 2022](../2022/31-medicines-amendment-act-2022.md#LMS703425) (2022 No 31)
 
 Drug and Substance Checking Legislation Act 2021 (2021 No 50): [section 19](../2021/50-drug-and-substance-checking-legislation-act-2021.md#LMS577123)
 
