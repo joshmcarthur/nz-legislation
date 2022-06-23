@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # District Court Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2022-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2022
+**Version as at:** 23 June 2022
 
 **Former title:** District Courts Rules 2014
 
@@ -24,9 +24,9 @@ At Wellington this 26th day of May 2014
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These rules are administered by the Ministry of Justice.
 
@@ -176,7 +176,7 @@ to **file**, in relation to a document, means to lodge the document in the form 
 
 **working day** means any day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
 - (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year; and
 - (c) if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday.
 
@@ -197,6 +197,7 @@ to **file**, in relation to a document, means to lodge the document in the form 
 - Rule 1.4(1) **application without notice**: inserted, on 1 September 2017, by [rule 4](../2017/187-district-court-amendment-rules-2017.md#DLM7373108) of the District Court Amendment Rules 2017 (LI 2017/187).
 - Rule 1.4(1) **HCF**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 1.4(1) **High Court Rules**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 1.4(1) **working day** paragraph (a): replaced, on 23 June 2022, by [rule 10](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690261) of the Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154).
 - Rule 1.4(1) **working day** paragraph (b): amended, on 1 January 2015, by [rule 4(1)](347-district-courts-amendment-rules-2014.md#DLM6312384) of the District Courts Amendment Rules 2014 (LI 2014/347).
 - Rule 1.4(1) **working day** paragraph (c): inserted, on 1 January 2015, by [rule 4(2)](347-district-courts-amendment-rules-2014.md#DLM6312384) of the District Courts Amendment Rules 2014 (LI 2014/347).
 
@@ -599,6 +600,7 @@ When the time for doing any act at a registry of the court expires on a day on w
 - (e) Anzac Day:
 - (f) Labour Day:
 - (g) Waitangi Day:
+- (ga) Te Rā Aro ki a Matariki/Matariki Observance Day:
 - (h) the day observed as the anniversary of the province in which the court is situated:
 - (i) in each place where a registry of the court is situated, any day which in that place is—
   - (i) a public holiday; or
@@ -608,6 +610,12 @@ When the time for doing any act at a registry of the court expires on a day on w
 (2) This rule is subject to the [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md#DLM236386).
 
 [HCR 3.2](../2016/225-high-court-rules-2016.md#DLM6951245); SR 2009/257 [r 1.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.1(1)(ga): inserted, on 23 June 2022, by [rule 11](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690262) of the Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154).
+
+</details>
 
 <a id="DLM4891427"></a>
 
@@ -14225,7 +14233,7 @@ Signature:
 ###### Working days
 
 - (7) **Working day** means any day of the week other than—
-  - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+  - (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
   - (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year; and
   - (c) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday.
 
@@ -14268,6 +14276,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 2 form 35A: inserted, on 1 January 2015, by [rule 10](347-district-courts-amendment-rules-2014.md#DLM6312345) of the District Courts Amendment Rules 2014 (LI 2014/347).
+- Schedule 2 form 35A: amended, on 23 June 2022, by [rule 12](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690264) of the Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154).
 
 </details>
 
@@ -19213,25 +19222,29 @@ A joint memorandum or separate memoranda must be filed and served in accordance 
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 29 May 2014.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the District Court Rules 2014 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+This is a consolidation of the District Court Rules 2014 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154): [Part 4](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690265)
 
 [District Court Amendment Rules 2021](../2021/80-district-court-amendment-rules-2021.md#LMS476776) (LI 2021/80)
 
