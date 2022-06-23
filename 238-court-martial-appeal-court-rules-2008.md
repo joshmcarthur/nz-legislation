@@ -10,9 +10,9 @@ gazetted: "2008-08-07"
 
 # Court Martial Appeal Court Rules 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/238-court-martial-appeal-court-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/238-court-martial-appeal-court-rules-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/238-court-martial-appeal-court-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/238/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/238-court-martial-appeal-court-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/238-court-martial-appeal-court-rules-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/238-court-martial-appeal-court-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/238/en/2022-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 23 June 2022
 
 Anand Satyanand, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 4th day of August 2008
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These rules are administered by the New Zealand Defence Force.
 
-Pursuant to [section 26](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283411) of the Court Martial Appeals Act 1953 and [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
+Pursuant to [section 26](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283411) of the [Court Martial Appeals Act 1953](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM282966) and [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
 
 **Rules**
 
@@ -68,10 +68,16 @@ These rules come into force on 1 July 2009.
 
 **working day** means a day that is not—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s Birthday, or Waitangi Day; or
+- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s Birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, or Waitangi Day; or
 - (b) a day in the period commencing on 25 December in one year and ending on 15 January in the next year.
 
 (2) In any judgment, order, direction, or other document forming part of any proceeding, unless the context otherwise requires, **working day** has the meaning given by subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Rule 3(1) **working day** paragraph (a): amended, on 23 June 2022, by [rule 8](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690257) of the Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154).
+
+</details>
 
 <a id="DLM1454743"></a>
 
@@ -701,7 +707,7 @@ In any matter not expressly provided for by these rules, the court may give any 
 
 #### 53 Form of warrant to arrest appellant absconding or breaching bail condition
 
-A warrant issued pursuant to [section 20B](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283296) of the Act for the arrest of an appellant who has been released on bail must be in [form 6](#DLM1454794).
+A warrant issued pursuant to [section 20B](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM2094615) of the Act for the arrest of an appellant who has been released on bail must be in [form 6](#DLM1454794).
 
 <a id="DLM1454787"></a>
 
@@ -961,24 +967,28 @@ Signature:
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 7 August 2008.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Court Martial Appeal Court Rules 2008 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+This is a consolidation of the Court Martial Appeal Court Rules 2008 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Court Rules (Te Kāhui o Matariki Public Holiday) Amendment Rules 2022 (SL 2022/154): [rule 8](../2022/154-court-rules-te-kahui-o-matariki-public-holiday-amendment-rules-2022.md#LMS690257)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
