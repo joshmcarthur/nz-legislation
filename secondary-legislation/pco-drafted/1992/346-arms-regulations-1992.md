@@ -10,9 +10,9 @@ gazetted: "1992-12-10"
 
 # Arms Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2022-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2022-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2022
+**Version as at:** 24 June 2022
 
 Catherine A Tizard, Governor-General
 
@@ -1308,7 +1308,7 @@ An application for an endorsement in respect of a prohibited firearm or prohibit
 
 (1) Where an endorsement made under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act permits a person to have possession of a pistol in his or her capacity as a member of an incorporated pistol shooting club for the time being recognised by the Commissioner for the purposes of [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, that endorsement shall be subject to the following conditions:
 
-- (a) a condition that that person may use the pistol only for target pistol shooting on a pistol range approved by the Commissioner for the purpose:
+- (a) a condition that that person may use the pistol only for target pistol shooting on a pistol range that has been certified under [section 38P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md):
 - (b) a condition that that person participate actively in the affairs of the pistol shooting club by taking part in its activities, on the pistol range used by that club, on at least 12 days in each year.
 
 (2) Where an endorsement made under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act permits a person to have possession of a pistol or a restricted weapon in his or her capacity as—
@@ -1323,6 +1323,12 @@ An application for an endorsement in respect of a prohibited firearm or prohibit
 that endorsement shall be subject to the condition that that person shall not under any circumstances use live ammunition in the pistol or restricted weapon.
 
 (3) The conditions imposed by subclauses (1) and (2) are in addition to any other conditions imposed by or under the Act or these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(1)(a): amended, on 24 June 2022, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
 
 <a id="LMS642641"></a>
 
@@ -3148,9 +3154,9 @@ In this schedule, unless the context otherwise requires,—
 **specified part**—
 
 - (a) means a part of a specified item that cannot lawfully be used on a non-prohibited firearm; but
-- (b) does not include a part that could be used on a prohibited item to which any of [regulations 28H to 28WA](#LMS215316)applied before 25 June 2020, unless—
+- (b) does not include a part that could be used on a prohibited item to which any of [regulations 28H to 28WA](#LMS215316) applied before 25 June 2020, unless—
   - (i) the part relates specifically to a firearm that is a specified item (as defined in this clause); and
-  - (ii) that firearm was lawfully possessed before 25 June 2020 and is delivered or otherwise surrendered to a member of the Police in accordance with [clause 18 of Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act and with [Schedule 2](#LMS452465).
+  - (ii) that firearm was lawfully possessed before 25 June 2020 and is delivered or otherwise surrendered to a member of the Police in accordance with [clause 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of Schedule 1 of the Act and with [Schedule 2](#LMS452465).
 
 <details><summary>Amendment history</summary>
 
