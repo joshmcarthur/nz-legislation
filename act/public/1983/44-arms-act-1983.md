@@ -9,9 +9,9 @@ assent: "1983-11-29"
 
 # Arms Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2022-05-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2022-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 May 2022
+**Version as at:** 24 June 2022
 
 **Assent:** 29 November 1983
 
@@ -244,7 +244,7 @@ Title
 
 **senior manager**, in relation to a body corporate, means a person who occupies a position that allows the person to exercise significant influence over the management or administration of the body corporate (for example, a chief executive)
 
-**shooting club** has the meaning given in section 38A
+**shooting club** has the meaning given in [section 38A](#LMS711369)
 
 **small semi-automatic pistol** means a semi-automatic pistol that—
 
@@ -2172,7 +2172,7 @@ A holder of a firearms licence who breaches a condition that their firearms lice
 
 (2) Any person, being an applicant for a firearms licence or a holder of a firearms licence, may apply to a member of the Police for an endorsement on their firearms licence permitting that person to have possession of a pistol or a restricted weapon (other than an anti-personnel mine or a cluster munition) in his capacity as—
 
-- (a) a member of an incorporated pistol shooting club for the time being recognised by the Commissioner for the purposes of this section; or
+- (a) a member of an incorporated pistol shooting club that holds a certificate of approval issued under [section 38G](#LMS711405); or
 - (b) a bona fide collector of firearms; or
 - (c) a person to whom the pistol or restricted weapon has special significance as an heirloom or memento; or
 - (d) the Director or Curator of a bona fide museum; or
@@ -2196,6 +2196,7 @@ A holder of a firearms licence who breaches a condition that their firearms lice
 - Section 29(2): amended, on 25 June 2020, by [section 49(2)](../2020/23-arms-legislation-act-2020.md#LMS256694) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 29(2): amended, on 1 August 2010, by [section 20(6)](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171682) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
 - Section 29(2): amended, on 9 December 1998, by [section 30(3)](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17883) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
+- Section 29(2)(a): replaced, on 24 June 2022, by [section 49(3)](../2020/23-arms-legislation-act-2020.md#LMS256694) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 29(2)(e): substituted, on 1 November 1992, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
 - Section 29(2)(f): replaced, on 25 June 2020, by [section 49(4)](../2020/23-arms-legislation-act-2020.md#LMS256694) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 29(2A): inserted, on 25 June 2020, by [section 49(5)](../2020/23-arms-legislation-act-2020.md#LMS256694) of the Arms Legislation Act 2020 (2020 No 23).
@@ -2695,6 +2696,475 @@ SR 1959/5 r 20; SR 1976/143 r 5(a)–(c)
 - Section 38 heading: amended, on 12 April 2019, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 38(1): replaced, on 25 June 2020, by [section 62(1)](../2020/23-arms-legislation-act-2020.md#LMS256706) of the Arms Legislation Act 2020 (2020 No 23).
 - Section 38(2): replaced, on 25 June 2020, by [section 62(2)](../2020/23-arms-legislation-act-2020.md#LMS256706) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711367"></a>
+
+## Part 6 Shooting clubs and shooting ranges
+
+<details><summary>Amendment history</summary>
+
+- Part 6: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711369"></a>
+
+#### 38A Interpretation
+
+In this Part,—
+
+**application for approval** means an application made under [section 38D](#LMS711377) to have a shooting club approved
+
+**application for certification** means an application made under [section 38L](#LMS711448) to have a shooting range certified
+
+**certified shooting range** means a shooting range certified under [section 38P](#LMS711487)
+
+**shooting activities**—
+
+- (a) means activities that are carried out using a firearm or an airgun for the purpose of shooting at inanimate targets (whether fixed or moving); but
+- (b) excludes—
+  - (i) paintball shooting; and
+  - (ii) airsoft shooting
+
+**shooting club** means a voluntary association of people who—
+
+- (a) act in accordance with a set of written rules; and
+- (b) participate in, or intend to participate in, shooting activities on a regular basis
+
+**shooting range**—
+
+- (a) means a facility (whether indoor or outdoor), or a designated area of land, used by a shooting club or members of the public for the primary purpose of carrying out shooting activities; and
+- (b) includes any defence area (as that term is defined in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990) used by a shooting club.
+
+<details><summary>Amendment history</summary>
+
+- Section 38A: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+### Shooting clubs
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711373"></a>
+
+#### 38B Shooting club must have certificate of approval
+
+(1) A shooting club that uses a shooting range for its shooting activities must hold a certificate of approval issued by the Commissioner.
+
+(2) A pistol club that applies for a certificate of approval must be registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md).
+
+(3) A person commits an offence and is liable on conviction to a fine not exceeding $10,000 if the person, without reasonable excuse, establishes or continues to operate a shooting club without the club holding a certificate of approval.
+
+<details><summary>Amendment history</summary>
+
+- Section 38B: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711375"></a>
+
+#### 38C Shooting club must be incorporated society if ammunition or firearms sold on its behalf
+
+(1) This section applies if ammunition or firearms are sold on behalf of a shooting club.
+
+(2) A shooting club to which this section applies may not hold a certificate of approval under [section 38G](#LMS711405) unless it is registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 38C: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711377"></a>
+
+#### 38D Application to have shooting club approved
+
+(1) An application for a certificate of approval must be made,—
+
+- (a) if the shooting club is a body corporate, by a person who is authorised to make the application; or
+- (b) if the shooting club is not a body corporate, by the club’s representative who is authorised by the club to make the application.
+
+(2) An application for approval must be made to the Commissioner in the manner prescribed by regulations made under this Act, and must—
+
+- (a) be in a form approved by the Commissioner; and
+- (b) be supported by any information and documents that are prescribed; and
+- (c) be accompanied by the prescribed application fee (if any).
+
+<details><summary>Amendment history</summary>
+
+- Section 38D: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711379"></a>
+
+#### 38E Commissioner may make inquiries and request further information
+
+On receipt of an application for approval made under [section 38D](#LMS711377), the Commissioner—
+
+- (a) may make whatever inquiries the Commissioner considers necessary to determine whether the application should be granted; and
+- (b) may request the applicant to provide any further information or documents that the Commissioner considers necessary to determine whether the application should be granted.
+
+<details><summary>Amendment history</summary>
+
+- Section 38E: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711403"></a>
+
+#### 38F Decision on application for certificate of approval
+
+The Commissioner may grant an application for approval made under [section 38D](#LMS711377) if the Commissioner is satisfied that the shooting club—
+
+- (a) will be using a certified shooting range for its shooting activities; and
+- (b) has rules relating to the safe operation of firearms and promotes the safe possession and use of firearms; and
+- (c) is appropriately administered; and
+- (d) is able to safely manage its shooting activities; and
+- (e) has proper storage for any firearm or ammunition held at any of the club’s premises or at a shooting range used by the club.
+
+<details><summary>Amendment history</summary>
+
+- Section 38F: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711405"></a>
+
+#### 38G Issue of certificate of approval
+
+(1) If the Commissioner grants an application for approval, the Commissioner must issue to the shooting club a certificate of approval.
+
+(2) A certificate of approval may be granted subject to any conditions that the Commissioner considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 38G: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711407"></a>
+
+#### 38H Duration of certificate of approval
+
+A certificate of approval granted to a shooting club continues until—
+
+- (a) surrendered by the shooting club; or
+- (b) cancelled by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 38H: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711414"></a>
+
+#### 38I Cancellation of certificate of approval
+
+(1) The Commissioner must cancel a shooting club’s certificate of approval if the Commissioner is satisfied that—
+
+- (a) the shooting club is not using a certified shooting range for its shooting activities; or
+- (b) the shooting club is no longer carrying on its operations; or
+- (c) the shooting club no longer meets the requirements in [section 38C](#LMS711375) or [38F](#LMS711403); or
+- (d) the shooting club has failed to comply with an improvement notice issued under [section 38V](#LMS711582).
+
+(2) The Commissioner may cancel a shooting club’s certificate of approval if the Commissioner is satisfied that—
+
+- (a) the shooting club has failed to comply with any conditions to which its certificate of approval is subject; or
+- (b) the shooting club has failed to report any serious firearms-related safety incident; or
+- (c) any activity of the shooting club has raised any reasonable concern about the safety of its members or the public.
+
+<details><summary>Amendment history</summary>
+
+- Section 38I: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711433"></a>
+
+#### 38J Club may have to reapply for certificate of approval
+
+(1) The Commissioner may require a shooting club to reapply for a certificate of approval if—
+
+- (a) the club has amalgamated with another shooting club that has a different discipline; or
+- (b) the club is an incorporated society that has ceased to be registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) for at least 2 years.
+
+(2) [Sections 38D to 38I](#LMS711377) apply to an application as if the application were an application for a certificate of approval.
+
+<details><summary>Amendment history</summary>
+
+- Section 38J: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711442"></a>
+
+#### 38K Annual reports
+
+(1) A shooting club must, not later than 5 months after the end of its financial year, provide to the Commissioner an annual report on its operation.
+
+(2) The annual report must include the particulars prescribed in regulations made under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 38K: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+### Shooting ranges
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711448"></a>
+
+#### 38L Shooting ranges must be certified
+
+(1) A person may not operate a shooting range unless the shooting range is a certified shooting range.
+
+(2) A person commits an offence and is liable on conviction to a fine not exceeding $10,000 if the person, without reasonable excuse, contravenes subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 38L: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711465"></a>
+
+#### 38M Application to have shooting range certified
+
+(1) An application for certification of a shooting range may be made,—
+
+- (a) if the person who is proposing to operate the range is an individual, by that individual; or
+- (b) if the person who is proposing to operate the range is a body corporate, by a person who is authorised to make the application; or
+- (c) if the person who is proposing to operate the range is not an individual or a body corporate, by the person’s representative who is authorised by the person to make the application.
+
+(2) An application for certification must be made to the Commissioner in the manner prescribed by regulations made under this Act, and must—
+
+- (a) be in a form approved by the Commissioner; and
+- (b) be supported by any information and documents that are prescribed; and
+- (c) be accompanied by the prescribed application fee (if any).
+
+<details><summary>Amendment history</summary>
+
+- Section 38M: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711469"></a>
+
+#### 38N Commissioner may make inquiries and request further information
+
+On receipt of an application for certification made under [section 38M](#LMS711465), the Commissioner—
+
+- (a) may make whatever inquiries the Commissioner considers necessary to determine whether the application should be granted; and
+- (b) may request the applicant to provide any further information or documents that the Commissioner considers necessary to determine whether the application should be granted.
+
+<details><summary>Amendment history</summary>
+
+- Section 38N: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711481"></a>
+
+#### 38O Decision on application to have shooting range certified
+
+The Commissioner may grant an application for certification made under [section 38M](#LMS711465) if the Commissioner is satisfied that—
+
+- (a) the shooting range meets all required safety standards published by the Commissioner; and
+- (b) all necessary territorial authority and regional council consents to operate the shooting range have been obtained.
+
+<details><summary>Amendment history</summary>
+
+- Section 38O: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711487"></a>
+
+#### 38P Grant of certification
+
+If the Commissioner grants an application for certification in respect of a shooting range, the Commissioner must issue a certificate to the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Section 38P: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711491"></a>
+
+#### 38Q Certification granted subject to conditions
+
+(1) A certificate granted under [section 38P](#LMS711487) is subject to the condition that, at all times while the certified shooting range is in use, an officer is on duty who—
+
+- (a) holds a firearms licence; and
+- (b) is appropriately trained in shooting range safety management.
+
+(2) Certification granted under [section 38P](#LMS711487) may be made subject to any other conditions that the Commissioner considers appropriate, which may include conditions relating to—
+
+- (a) maintenance of the shooting range:
+- (b) public access to the shooting range:
+- (c) restrictions on the types of firearms and ammunition that may be used at the shooting range:
+- (d) competitions that may be conducted at the shooting range.
+
+(3) A certified shooting range must request the Commissioner to review its range certification if it is intended that the operation of the range will depart from the conditions imposed by or under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 38Q: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711498"></a>
+
+#### 38R Duration of certification
+
+A certificate issued in respect of a shooting range remains in force 5 years after the date it is issued unless the certificate is sooner surrendered or cancelled.
+
+<details><summary>Amendment history</summary>
+
+- Section 38R: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711510"></a>
+
+#### 38S Cancellation of certification
+
+The Commissioner may cancel certification in respect of a shooting range if the Commissioner is satisfied that—
+
+- (a) the shooting range is no longer being operated as a shooting range; or
+- (b) the shooting range is not being operated with proper regard to individual or public safety; or
+- (c) the operator of the shooting range is not complying with any conditions imposed under [section 38Q](#LMS711491); or
+- (d) having regard to the matters specified in [section 38O](#LMS711481), it is no longer appropriate that the shooting range be certified; or
+- (e) the operator of a shooting range has failed to comply with an improvement notice issued under [section 38V](#LMS711582).
+
+<details><summary>Amendment history</summary>
+
+- Section 38S: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711520"></a>
+
+#### 38T Renewal of certification
+
+(1) A certificate granted under [section 38P](#LMS711487) may be renewed on 1 or more occasions.
+
+(2) [Sections 38M to 38S](#LMS711465) apply to an application for renewal of certification as if the application were an application for certification, unless subsection (4) applies.
+
+(3) A renewed certificate is to be treated for all purposes as a new certification granted under [section 38P](#LMS711487).
+
+(4) If the circumstances of the shooting range have not changed significantly for 5 years, the applicant may initiate the renewal of the certification by using a form approved by the Commissioner instead of applying under [section 38M](#LMS711465).
+
+<details><summary>Amendment history</summary>
+
+- Section 38T: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+### Compliance
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711540"></a>
+
+#### 38U Inspections of shooting clubs and shooting ranges
+
+(1) For the purpose of ensuring that a shooting club or shooting range is operated in accordance with this Act, a person who is a member of the Police and authorised in writing by the Commissioner may—
+
+- (a) enter and inspect—
+  - (i) any shooting range (including any shooting club that is part of the range); and
+  - (ii) any place where the shooting club stores firearms or ammunition:
+- (b) inspect, print, copy, or remove any documents that the person believes on reasonable grounds to be those of the shooting club or shooting range.
+
+(2) A member of the Police must give at least 7 days’ notice of their intention to enter and inspect a venue of a shooting club or a shooting range.
+
+(3) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (apart from [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply.
+
+1989 No 80 [s 319B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); 2002 No 40 [s 39](../2002/40-climate-change-response-act-2002.md#DLM159588)
+
+<details><summary>Amendment history</summary>
+
+- Section 38U: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711582"></a>
+
+#### 38V Improvement notices
+
+(1) This section applies if a member of the Police reasonably believes that a shooting club or shooting range—
+
+- (a) is failing, is likely to fail, or has failed to comply with any conditions to which a certificate of approval or certification is subject; or
+- (b) is contravening, is likely to contravene, or has contravened a provision of this Act or regulations made under this Act.
+
+(2) If this section applies, the member of the Police may issue an improvement notice to the shooting club or the operator of the shooting range requiring the shooting club or shooting range, within a reasonable period of time specified in the notice, to—
+
+- (a) remedy the non-compliance or contravention; or
+- (b) prevent a likely non-compliance or contravention from occurring.
+
+2015 No 70 [s 101](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977051)
+
+<details><summary>Amendment history</summary>
+
+- Section 38V: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711587"></a>
+
+#### 38W Temporary suspension of shooting club’s operations pending possible cancellation of certificate of approval
+
+(1) A member of the Police may, by notice in writing to a shooting club, temporarily suspend the operations of the shooting club if the member is satisfied that the shooting club has failed to comply with an improvement notice issued under [section 38V](#LMS711582).
+
+(2) A notice of temporary suspension must state—
+
+- (a) the ground on which the notice is given; and
+- (b) the date on which the suspension begins; and
+- (c) that the suspension is to enable the Police to consider cancelling the shooting club’s certificate of approval on that ground; and
+- (d) that the suspension lasts until notice of the decision as to whether to cancel the certificate of approval is given to the shooting club, but, if the notice is not given within 90 days after the suspension takes effect, the suspension ends with the close of that 90-day period.
+
+<details><summary>Amendment history</summary>
+
+- Section 38W: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711611"></a>
+
+#### 38X Temporary suspension of shooting range’s operations pending possible cancellation of certification
+
+(1) A member of the Police may, by notice in writing to the operator of a shooting range, temporarily suspend the operations of the shooting range if the member is satisfied that the shooting range has failed to comply with an improvement notice issued under [section 38V](#LMS711582).
+
+(2) A notice of temporary suspension must state—
+
+- (a) the ground on which the notice is given; and
+- (b) the date on which the suspension begins; and
+- (c) that the suspension is to enable the Police to consider cancelling the shooting range’s certification on that ground; and
+- (d) that the suspension lasts until notice of the decision as to whether to cancel the certification is given to the operator of the shooting range, but, if the notice is not given within 90 days after the suspension takes effect, the suspension ends with the close of that 90-day period.
+
+<details><summary>Amendment history</summary>
+
+- Section 38X: inserted, on 24 June 2022, by [section 63](../2020/23-arms-legislation-act-2020.md#LMS256768) of the Arms Legislation Act 2020 (2020 No 23).
 
 </details>
 
@@ -3913,8 +4383,8 @@ may appeal under [section 62](#DLM73319) against the requirement, and that secti
   - (vi) a permit under [section 35](#DLM72961) to possess a pistol or restricted weapon:
   - (vii) a permit under [section 35AAA](#LMS367014) to possess a pistol carbine conversion kit:
   - (viii) a permit under [section 35A](#LMS187287) to possess a prohibited item:
-  - (ix) a certificate of approval for a shooting club under section 38G:
-  - (x) certification of a shooting range under section 38P:
+  - (ix) a certificate of approval for a shooting club under [section 38G](#LMS711405):
+  - (x) certification of a shooting range under [section 38P](#LMS711487):
 - (b) a decision to issue subject to conditions imposed by a member of the Police, or to revoke, any of the following:
   - (i) a dealer’s licence:
   - (ii) a permit for the purposes of [section 16(1)](#DLM72903):
@@ -3923,8 +4393,8 @@ may appeal under [section 62](#DLM73319) against the requirement, and that secti
   - (v) a permit under [section 35](#DLM72961) to possess a pistol or restricted weapon:
   - (vi) a permit under [section 35AAA](#LMS367014) to possess a pistol carbine conversion kit:
   - (vii) a permit under [section 35A](#LMS187287) to possess a prohibited item:
-  - (viii) a certificate of approval for a shooting club under section 38G:
-  - (ix) certification of a shooting range under section 38P:
+  - (viii) a certificate of approval for a shooting club under [section 38G](#LMS711405):
+  - (ix) certification of a shooting range under [section 38P](#LMS711487):
 - (c) a person who has been served with a notice under [section 59](#DLM73309) or [66C](#LMS368846).
 
 (2) However, in the case of a decision to which [section 62](#DLM73319) applies, a person has no right of appeal under this section unless the person has—
@@ -4438,8 +4908,8 @@ No action, claim, or demand whatsoever shall lie or be made or allowed by or in 
 - (g) prescribing forms of applications, permits, licences, endorsements, registers, notices, and other documents required for the purposes of this Act, or authorising the Commissioner to prescribe or approve such forms, and requiring the use of such forms:
 - (ga) prescribing the details that persons carrying on business are required under [section 22E](#LMS440371) to enter in the registry relating to the sale or supply of ammunition:
 - (gb) prescribing the particulars that are required to be included in annual reports of shooting clubs, including (but not limited to) finances, storage, safety, discipline, training, competitions, office holders, membership, participating non-members, attendance, and ratios of members who are licence holders, endorsement holders, or trained range officers to those who are not:
-- (gc) prescribing the information and documents required to support an application under section 38D for approval of a shooting club:
-- (gd) prescribing the information and documents required to support an application under section 38M for certification of a shooting range, including the types of firearms and ammunition for which the range is certified:
+- (gc) prescribing the information and documents required to support an application under [section 38D](#LMS711377) for approval of a shooting club:
+- (gd) prescribing the information and documents required to support an application under [section 38M](#LMS711465) for certification of a shooting range, including the types of firearms and ammunition for which the range is certified:
 - (h) prescribing the particulars to be recorded by licensed dealers:
 - (ha) making provision for the secure storage of a vital part removed from a prohibited firearm or restricted weapon to render it inoperable and prescribing precautions to be taken to prevent the theft or misuse of vital parts in the possession of any person or class of persons:
 - (i) making provision for the security of any premises at which a licensed dealer carries on business and prescribing precautions to be taken to prevent the theft or misuse of firearms, airguns, pistols, prohibited items, restricted weapons, pistol carbine conversion kits, ammunition, and explosives in the possession of licensed dealers:
@@ -5503,6 +5973,47 @@ The Minister of Police may recommend that regulations be made under [section 86]
 
 </details>
 
+<a id="LMS711709"></a>
+
+#### 12 Shooting clubs
+
+(1) Subclause (2) applies to an incorporated pistol shooting club that, immediately before the date of commencement of [Part 6](#LMS711367), was recognised by the Commissioner for the purposes of [section 29](#DLM72934) (as in force immediately before the commencement of [section 49](../2020/23-arms-legislation-act-2020.md#LMS256694) of the amendment Act).
+
+(2) On and after the commencement of [Part 6](#LMS711367), the incorporated pistol shooting club is to be treated as if the club has been issued with a certificate of approval under [section 38G](#LMS711405).
+
+(3) In the case of any other shooting club that existed as a shooting club immediately before the commencement of [Part 6](#LMS711367), an application under [section 38D](#LMS711377) must be made within 12 months after the date of commencement of Part 6.
+
+(4) If an application for certification of the club is made within that 12-month period, the club is to be treated, as from the time the Commissioner receives the application until the application has been decided, as if the club has been issued with a certificate of approval under [section 38G](#LMS711405).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: inserted, on 24 June 2022, by [section 105](../2020/23-arms-legislation-act-2020.md#LMS256864) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
+<a id="LMS711712"></a>
+
+#### 13 Shooting ranges
+
+(1) Subclause (2) applies to a pistol shooting range that at the date of commencement of [Part 6](#LMS711367) was approved by the Commissioner in accordance with [regulation 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) of the Arms Regulations 1992.
+
+(2) The pistol shooting range is to be treated as if the range has been issued with a certificate under [section 38P](#LMS711487) during the period that—
+
+- (a) commences on the date of commencement of [Part 6](#LMS711367); and
+- (b) ends on whichever of the following dates first occurs:
+  - (i) the date of cancellation of the Commissioner’s approval of the shooting range given before the commencement of [Part 6](#LMS711367):
+  - (ii) the date that is 5 years after the date of commencement of [Part 6](#LMS711367).
+
+(3) In the case of any other shooting range that existed as a shooting range immediately before the commencement of [Part 6](#LMS711367), an application under [section 38M](#LMS711465) must be made within 12 months after the commencement of Part 6.
+
+(4) If an application for certification of the range is made within that 12-month period, the range is to be treated, as from the time the Commissioner receives the application until the application has been decided, as if the range has been issued with a certificate under [section 38P](#LMS711487).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13: inserted, on 24 June 2022, by [section 105](../2020/23-arms-legislation-act-2020.md#LMS256864) of the Arms Legislation Act 2020 (2020 No 23).
+
+</details>
+
 <a id="LMS369054"></a>
 
 #### 15 Permits to import issued for purposes of section 16(1) of Act before commencement date revoked
@@ -5764,7 +6275,7 @@ Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [reg
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
-Arms Legislation Act 2020 (2020 No 23): [Part 1](../2020/23-arms-legislation-act-2020.md#LMS256865)
+[Arms Legislation Act 2020](../2020/23-arms-legislation-act-2020.md#LMS256569) (2020 No 23): [Part 1](../2020/23-arms-legislation-act-2020.md#LMS256865)
 
 Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md)
 
