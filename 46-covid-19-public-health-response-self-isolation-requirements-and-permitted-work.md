@@ -10,9 +10,9 @@ gazetted: "2022-02-24"
 
 # COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Order 2022
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/46/en/2022-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/46/en/2022-06-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 June 2022
+**Version as at:** 25 June 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
@@ -79,6 +79,8 @@ The purpose of this order is to limit the spread of COVID-19 by setting out requ
 
 **applicable self-isolation provision**, in relation to a relevant person, means a self-isolation provision listed in a self-isolation schedule that applies to the relevant person.
 
+**asymptomatic**, in relation to a person, means that the person does not have any COVID-19 symptoms
+
 **authorisation letter** has the meaning given to it in [clause 22(2)](#LMS648432)
 
 **authorised person**, in relation to a ship, means any of the following who need to board the ship in the normal course of their work:
@@ -136,7 +138,13 @@ The purpose of this order is to limit the spread of COVID-19 by setting out requ
 **critical worker** means an eligible worker—
 
 - (a) identified in an authorisation letter as a critical worker; or
-- (b) carrying out work for a health service or an emergency service referred to in [clause 24(3)](#LMS647768)
+- (b) carrying out work for a health service or an emergency service referred to in [clause 24(3)](#LMS647768); or
+- (c) carrying out work for, or in connection with, an intelligence and security agency
+
+**day zero**, in relation to a COVID-19 case, means the earlier of the following:
+
+- (a) the day on which the COVID-19 case develops any COVID-19 symptoms:
+- (b) the day on which the COVID-19 case returns a positive COVID-19 test result
 
 **defined space**—
 
@@ -144,8 +152,6 @@ The purpose of this order is to limit the spread of COVID-19 by setting out requ
 - (b) if there is more than 1 space in any premises, means a space described in paragraph (a) for which there are systems and processes in operation that ensure, so far as is reasonably practicable, that people using the space do not intermingle at a distance closer than 2 metres with other persons using, entering, or leaving the premises
 
 **Director-General notice** means a notice made under [clause 30](#LMS647775)
-
-**distribution centre** means a centre specified in a Director-General notice as a distribution centre for authorised rapid antigen tests
 
 **eligible worker** has the meaning given by [clause 15](#LMS647743)
 
@@ -155,6 +161,8 @@ The purpose of this order is to limit the spread of COVID-19 by setting out requ
 - (b) if no type is specified, a covering of any type that—
   - (i) covers the nose and mouth of a person; and
   - (ii) is secured to the person’s head by ear loops or a head loop
+
+**face covering rule** has the meaning set out in [clause 17A](#LMS711522)
 
 **fellow resident**, in relation to a relevant person, means a person who lives at the same place of self-isolation as the relevant person
 
@@ -167,7 +175,9 @@ The purpose of this order is to limit the spread of COVID-19 by setting out requ
 
 **high risk infringement offence** means the high risk class of infringement offence prescribed by [regulation 5(1)](../2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md#LMS600713) of the COVID-19 Public Health Response (Infringement Offences) Regulations 2021
 
-**household contact** has the meaning given by [clause 1](#LMS647907) of Schedule 2
+**household contact** means a fellow resident of a COVID-19 case
+
+**intelligence and security agency** has the meaning set out in [section 4](../../../act/public/2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017
 
 **Isolation and Quarantine Order** means the [COVID-19 Public Health Response (Isolation and Quarantine) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md)
 
@@ -201,7 +211,11 @@ The purpose of this order is to limit the spread of COVID-19 by setting out requ
 
 **specified close contact** has the meaning given by [clause 1](#LMS649722) of Schedule 3
 
-**work in a bubble-of-one**, in relation to a relevant person, means work undertaken by the relevant person in a defined space in which there are no other persons present.
+**work in a bubble**, in relation to an eligible worker, means work undertaken by the eligible worker in a defined space in which the only other persons present, if any,—
+
+- (a) are fellow residents of that eligible worker; and
+- (b) are not COVID-19 cases; and
+- (c) are asymptomatic.
 
 (2) For the purposes of the definition of defined space,—
 
@@ -212,11 +226,20 @@ The purpose of this order is to limit the spread of COVID-19 by setting out requ
 
 <details><summary>Amendment history</summary>
 
+- Clause 5(1) **asymptomatic**: inserted, at 11.59 pm on 25 June 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
 - Clause 5(1) **authorised person**: inserted, at 11.59 pm on 2 May 2022, by [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 - Clause 5(1) **crew**: inserted, at 11.59 pm on 2 May 2022, by [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 5(1) **critical worker**: replaced, at 11.59 pm on 25 June 2022, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 5(1) **day zero**: inserted, at 11.59 pm on 25 June 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 5(1) **distribution centre**: revoked, at 11.59 pm on 25 June 2022, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 5(1) **face covering rule**: inserted, at 11.59 pm on 25 June 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 5(1) **household contact**: replaced, at 11.59 pm on 25 June 2022, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 5(1) **intelligence and security agency**: inserted, at 11.59 pm on 25 June 2022, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
 - Clause 5(1) **Isolation and Quarantine Order**: inserted, at 11.59 pm on 14 April 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022 (SL 2022/106).
 - Clause 5(1) **period of MIQF isolation**: inserted, at 11.59 pm on 14 April 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022 (SL 2022/106).
 - Clause 5(1) **ship**: inserted, at 11.59 pm on 2 May 2022, by [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Clause 5(1) **work in a bubble**: inserted, at 11.59 pm on 25 June 2022, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 5(1) **work in a bubble-of-one**: revoked, at 11.59 pm on 25 June 2022, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
 
 </details>
 
@@ -279,7 +302,7 @@ A relevant person’s **period of self-isolation** is the period specified in th
 
 (3) They must have mobile phone coverage, a landline, or access to the Internet to enable contact with the Ministry of Health or another government agency if required.
 
-(4) They must have access to a place that the Ministry of Health or another government agency recognises as a community testing centre or another testing place for COVID-19 that enables them to report for, and undergo, medical examination and testing for COVID-19 as required by this subpart.
+(4) *\[Revoked\]*
 
 (5) In this clause, **permitted activities** means activities of a kind permitted by a self-isolation schedule (through the specification of any of [clauses 13 to 14](#LMS647736)).
 
@@ -287,13 +310,14 @@ A relevant person’s **period of self-isolation** is the period specified in th
 
 <details><summary>Amendment history</summary>
 
+- Clause 9(4): revoked, at 11.59 pm on 25 June 2022, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
 - Clause 9(5): amended, at 11.59 pm on 2 May 2022, by [clause 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 
 </details>
 
 <a id="LMS647731"></a>
 
-#### 10 Person must not permit anyone to enter place of self-isolation except as permitted
+#### 10 Person must not allow anyone to enter place of self-isolation except as permitted
 
 (1) A relevant person must not permit anyone to enter their place of self-isolation except—
 
@@ -302,7 +326,7 @@ A relevant person’s **period of self-isolation** is the period specified in th
   - (i) for contactless delivery of goods while wearing a face covering; or
   - (ii) to preserve or protect any person’s life, health, safety, or property in an emergency; or
   - (iii) to provide necessary medical services; or
-  - (iv) to provide any home-help services (excluding cleaning services) for persons who require assistance because of sickness or disability; or
+  - (iv) to provide any home-help services for persons who require assistance because of sickness or disability; or
 - (c) if the place of self-isolation is a ship,—
   - (i) an authorised person; or
   - (ii) a person who is a crew member and who needs to board that ship.
@@ -311,6 +335,8 @@ A relevant person’s **period of self-isolation** is the period specified in th
 
 <details><summary>Amendment history</summary>
 
+- Clause 10 heading: amended, at 11.59 pm on 25 June 2022, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 10(1)(b)(iv): amended, at 11.59 pm on 25 June 2022, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
 - Clause 10(1)(c): inserted, at 11.59 pm on 2 May 2022, by [clause 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 
 </details>
@@ -344,13 +370,19 @@ A relevant person must comply with the requirements for monitoring that ensure t
 (2) In this clause, **essential permitted movement** means—
 
 - (a) to report for, and undergo, medical examination and testing required by this Part; or
-- (b) to do any outdoor exercise in the neighbourhood of their place of self-isolation (but not at any shared exercise facility, such as a swimming pool); or
+- (b) to do any outdoor exercise, either alone or with fellow residents only, in the neighbourhood of their place of self-isolation (but not at any shared exercise facility, such as a swimming pool); or
 - (c) to access an essential health service for treatment that cannot be deferred until after their period of self-isolation; or
-- (d) to attend any hearing of a court, a tribunal, the New Zealand Parole Board, or another judicial institution that they are required to attend by that institution; or
+- (d) to attend any hearing of a court, a tribunal, the New Zealand Parole Board, or another judicial institution that they are required to attend in person by that institution; or
 - (e) to move to another place of self-isolation in order to preserve the relevant person’s own or another person’s life, health, or safety; or
 - (f) to visit a dying relative who is not expected to live beyond the relevant person’s period of self-isolation; or
 - (g) to visit the body of a relative before a funeral or tangihanga, if the relevant person will not be able to visit the body after their period of self-isolation; or
-- (h) to move to an MIQF if authorised to do so by the chief executive under [clause 29](#LMS647718).
+- (h) to move to an MIQF if authorised to do so by the chief executive under [clause 29](#LMS647718); or
+- (i) to provide urgent care to a child, or to provide care or support to a person who is in a critical or terminal condition, if no other appropriate person is able to provide that care or support in the area in which it is needed; or
+- (j) to move to a new place of self-isolation if the relevant person is required to leave their place of self-isolation by any of the following:
+  - (i) the settlement of a sale and purchase agreement:
+  - (ii) the end of a tenancy agreement:
+  - (iii) an order made by a court or tribunal, by the New Zealand Parole Board, or by another judicial institution; or
+- (k) to drive a fellow resident to a medical appointment by means of private motor vehicle.
 
 (3) However, subclause (2)(f) and (g) does not permit the relevant person to attend a funeral or tangihanga.
 
@@ -364,12 +396,18 @@ A relevant person must comply with the requirements for monitoring that ensure t
   - (i) after completing the essential permitted movement; or
   - (ii) in the case of movement described in subclause (2)(h), if their period of MIQF isolation ends early.
 
-(5) The relevant person must wear a face covering at all times while undertaking essential permitted movement, except when exercising.
+(5) The relevant person must wear a face covering at all times while undertaking essential permitted movement, except in the circumstances specified in the self-isolation schedule that applies to the relevant person.
 
 <details><summary>Amendment history</summary>
 
+- Clause 13(2)(b): amended, at 11.59 pm on 25 June 2022, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 13(2)(d): amended, at 11.59 pm on 25 June 2022, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
 - Clause 13(2)(h): inserted, at 11.59 pm on 14 April 2022, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022 (SL 2022/106).
+- Clause 13(2)(i): inserted, at 11.59 pm on 25 June 2022, by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 13(2)(j): inserted, at 11.59 pm on 25 June 2022, by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 13(2)(k): inserted, at 11.59 pm on 25 June 2022, by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
 - Clause 13(4)(b): replaced, at 11.59 pm on 14 April 2022, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022 (SL 2022/106).
+- Clause 13(5): amended, at 11.59 pm on 25 June 2022, by [clause 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
 
 </details>
 
@@ -429,17 +467,26 @@ Person B is a household contact of Person A. B is permitted to leave their place
 
 **permitted work** means—
 
-- (a) work in a bubble-of-one; or
+- (a) work in a bubble; or
 - (b) work by a critical worker for a registered business or service; or
 - (c) work by a critical worker for a health service or an emergency service referred to in [clause 24(3)](#LMS647768); or
+- (ca) work by a critical worker for, or in connection with, an intelligence and security agency; or
 - (d) work by a critical worker that is undertaken in connection with an event listed in [Schedule 4](#LMS647797) (for which the critical worker is identified in that schedule as a participant in the event)
 
 **permitted work travel** means travel to and from a relevant person’s place of self-isolation to—
 
 - (a) undertake permitted work; or
-- (b) if the relevant person is a critical worker, collect authorised rapid antigen tests from a distribution centre.
+- (b) if the relevant person is a critical worker, collect authorised rapid antigen tests.
 
 (3) For the purposes of paragraph (d) of the definition of permitted work in subclause (2), the work referred to in that paragraph includes a participant referred to in [Schedule 4](#LMS647797) undertaking, facilitating, or otherwise being involved in any exercise, training, or practice in connection with the event listed in that schedule.
+
+<details><summary>Amendment history</summary>
+
+- Clause 14(2) **permitted work** paragraph (a): amended, at 11.59 pm on 25 June 2022, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 14(2) **permitted work** paragraph (ca): inserted, at 11.59 pm on 25 June 2022, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 14(2) **permitted work travel** paragraph (b): amended, at 11.59 pm on 25 June 2022, by [clause 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+
+</details>
 
 <a id="LMS647772"></a>
 
@@ -458,28 +505,30 @@ A person is an **eligible worker** if—
 
 #### 16 When eligible worker permitted to leave place of self-isolation to undertake work
 
-**Bubble-of-one**
+**Work in bubble**
 
-(1) An eligible worker must not leave their place of self-isolation to undertake work in a bubble-of-one unless the worker is—
-
-- (a) vaccinated; and
-- (b) asymptomatic.
+(1) An eligible worker must not leave their place of self-isolation to undertake work in a bubble unless the worker is asymptomatic.
 
 **Critical service**
 
 (2) An eligible worker must not leave their place of self-isolation to undertake work for a critical service unless the worker—
 
-- (a) is vaccinated; and
+- (a) *\[Revoked\]*
 - (b) is asymptomatic; and
 - (c) has returned a negative authorised rapid antigen test result for COVID-19 before leaving their place of self-isolation.
 
 (3) A breach of subclause (1) or (2) is a high risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
-(4) In this clause,—
+(4) *\[Revoked\]*
 
-**asymptomatic**, in relation to an eligible worker, means that the eligible worker does not have any COVID-19 symptoms
+<details><summary>Amendment history</summary>
 
-**vaccinated**, in relation to an eligible worker, means the eligible worker has received all of the doses of a COVID-19 vaccine or combination of COVID-19 vaccines specified in an item of the table in [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) of the COVID-19 Public Health Response (Vaccinations) Order 2021.
+- Clause 16(1) heading: replaced, at 11.59 pm on 25 June 2022, by [clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 16(1): replaced, at 11.59 pm on 25 June 2022, by [clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 16(2)(a): revoked, at 11.59 pm on 25 June 2022, by [clause 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 16(4): revoked, at 11.59 pm on 25 June 2022, by [clause 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+
+</details>
 
 <a id="LMS648196"></a>
 
@@ -493,37 +542,82 @@ An eligible worker who leaves their place of self-isolation to undertake permitt
   - (iii) if it is not practicable for the eligible worker to comply with subparagraph (i) or (ii), in a manner specified in a Director-General notice; and
 - (b) return directly to their place of self-isolation after undertaking the permitted work.
 
+<a id="LMS711522"></a>
+
+#### 17A Meaning of face covering rule
+
+(1) In this Part, the **face covering rule** requires that a person must wear a face covering except as provided in subclause (2).
+
+(2) A person is not required to wear a face covering—
+
+- (a) if the person has a physical or mental illness or condition or disability that makes wearing a face covering unsuitable; or
+- (b) when taking medicine; or
+- (c) when eating or drinking; or
+- (d) when in a defined or an enclosed space that is separate from the passenger area of a vehicle that is in use as part of a public transport service; or
+- (e) when communicating with a person who is deaf or hard of hearing and visibility of the mouth is essential for communication; or
+- (f) when asked to remove the face covering to ascertain the person’s identity; or
+- (g) if wearing a face covering is not safe in all of the circumstances; or
+- (h) in an emergency; or
+- (i) when removal of, or not wearing, the face covering is otherwise required or authorised by law.
+
+<details><summary>Amendment history</summary>
+
+- Clause 17A: inserted, at 11.59 pm on 25 June 2022, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+
+</details>
+
 <a id="LMS647751"></a>
 
-### Subpart 1 Work in bubble-of-one
+### Subpart 1 Work in bubble
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: replaced, at 11.59 pm on 25 June 2022, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+
+</details>
 
 <a id="LMS647749"></a>
 
-#### 18 Duties of eligible worker leaving place of isolation to undertake work in bubble-of-one
+#### 18 Duties of eligible worker leaving place of isolation to undertake work in bubble
 
 (1) An eligible worker must—
 
-- (a) wear a face covering at all times while undertaking work in a bubble-of-one, except—
-  - (i) when eating, drinking, or taking medicine; or
-  - (ii) when communicating with a person if the person is deaf or hard of hearing and visibility of the mouth is essential for communication; or
-  - (iii) when asked to remove the face covering to ascertain the eligible worker’s identity; or
-  - (iv) when in an emergency; or
-  - (v) when removal of, or not wearing, the face covering is otherwise required or authorised by law; and
+- (a) comply with the face covering rule when undertaking work in a bubble; and
 - (b) return to the eligible worker’s place of self-isolation as soon as practicable after developing any COVID-19 symptoms.
 
 (2) A breach of subclause (1) is a high risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
+<details><summary>Amendment history</summary>
+
+- Clause 18 heading: amended, at 11.59 pm on 25 June 2022, by [clause 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 18(1)(a): replaced, at 11.59 pm on 25 June 2022, by [clause 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+
+</details>
+
 <a id="LMS647750"></a>
 
-#### 19 Duties of business or service in relation to eligible worker undertaking work in bubble-of-one
+#### 19 Duties of business or service in relation to eligible worker undertaking work in bubble
 
-(1) A business or service must have systems and processes in place to ensure, as far as practicable, that—
+(1) A business or service must have systems and processes in place to ensure that, as far as practicable,—
 
-- (a) no other person enters a defined space while an eligible worker is undertaking work in a bubble-of-one for the business or service in the defined space; and
-- (b) the eligible worker remains at least 2 metres away from any other person when using, entering, or leaving the workplace; and
-- (c) the eligible worker undertaking work in a bubble-of-one has access to face coverings and complies with [clause 18(1)(a)](#LMS647749).
+- (a) while an eligible worker is undertaking work in a bubble for the business or service in a defined space, no person enters that space who is not in the same bubble; and
+- (b) when using, entering, or leaving the workplace, the eligible worker remains at least 2 metres away from any person who is not in the same bubble; and
+- (c) the eligible worker has access to face coverings and complies with [clause 18(1)(a)](#LMS647749); and
+- (d) each person in the same bubble as the eligible worker complies with the face covering rule when undertaking work for the business or service.
 
-(2) A breach of subclause (1) is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+(2) For the purpose of this clause, a person is in the **same bubble** as an eligible worker only if the person—
+
+- (a) is a fellow resident of that eligible worker; and
+- (b) is not a COVID-19 case; and
+- (c) is asymptomatic.
+
+(3) A breach of subclause (1) is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 19: replaced, at 11.59 pm on 25 June 2022, by [clause 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+
+</details>
 
 <a id="LMS647769"></a>
 
@@ -537,30 +631,31 @@ An eligible worker who leaves their place of self-isolation to undertake permitt
 
 (1) A critical worker must—
 
-- (a) take an authorised rapid antigen test each work day before leaving their place of self-isolation to undertake permitted work (other than work in a bubble-of-one); and
-- (b) carry, while undertaking permitted work (other than work in a bubble-of-one) or permitted work travel,—
+- (a) take an authorised rapid antigen test each work day before leaving their place of self-isolation to undertake permitted work (other than work in a bubble); and
+- (b) carry, while undertaking permitted work (other than work in a bubble) or permitted work travel,—
   - (i) an authorisation letter from a registered business or service; or
   - (ii) an authorisation letter in connection with an event listed in [Schedule 4](#LMS647797); or
   - (iii) work identification for a health service or an emergency service referred to in [clause 24(3)](#LMS647768); and
 - (c) notify the result of any authorised rapid antigen test taken by the critical worker—
   - (i) to their employer before leaving their place of self-isolation to undertake permitted work or permitted work travel; and
   - (ii) to the Ministry of Health in a manner required by a Director-General notice; and
-- (d) wear a face covering at all times while undertaking permitted work, except—
-  - (i) when eating, drinking, or taking medicine; or
-  - (ii) when communicating with a person if the person is deaf or hard of hearing and visibility of the mouth is essential for communication; or
-  - (iii) when asked to remove the face covering to ascertain the critical worker’s identity; or
-  - (iv) when in an emergency; or
-  - (v) when removal of, or not wearing, the face covering is otherwise required or authorised by law; and
+- (d) comply with the face covering rule while undertaking permitted work; and
 - (e) return to the critical worker’s place of self-isolation as soon as practicable after developing any COVID-19 symptoms.
 
-(2) A critical worker must, when taking a test under subclause (1)(a), use an authorised rapid antigen test obtained—
-
-- (a) from a distribution centre; or
-- (b) otherwise in a manner specified in a Director-General notice.
+(2) The requirement in subclause (1)(b) does not apply to a critical worker who is undertaking work for, or in connection with, an intelligence and security agency.
 
 (3) A breach of subclause (1) is a high risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 (4) If a critical worker (**A**) is identified in [Schedule 4](#LMS647797) as a participant in an event listed in that schedule, A’s **employer** for the purposes of subclause (1)(c)(i) is a person who is responsible for managing or supervising A’s permitted work.
+
+<details><summary>Amendment history</summary>
+
+- Clause 20(1)(a): amended, at 11.59 pm on 25 June 2022, by [clause 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 20(1)(b): amended, at 11.59 pm on 25 June 2022, by [clause 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 20(1)(d): replaced, at 11.59 pm on 25 June 2022, by [clause 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 20(2): replaced, at 11.59 pm on 25 June 2022, by [clause 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+
+</details>
 
 <a id="LMS647758"></a>
 
@@ -570,19 +665,24 @@ An eligible worker who leaves their place of self-isolation to undertake permitt
 
 - (a) a critical worker who is required to take an authorised rapid antigen test is able to notify the business or service of the result of the authorised rapid antigen test before leaving self-isolation to undertake permitted work or permitted work travel for the business or service; and
 - (b) the critical worker has access to face coverings and complies with [clause 20(1)(d)](#LMS647757); and
-- (c) each other person working for the business or service in a defined space at the same time as a critical worker wears a face covering at all times, except—
-  - (i) when eating, drinking, or taking medicine; or
-  - (ii) when communicating with a person if the person is deaf or hard of hearing and visibility of the mouth is essential for communication; or
-  - (iii) when asked to remove the face covering to ascertain the person’s identity; or
-  - (iv) when in an emergency; or
-  - (v) when removal of, or not wearing, the face covering is otherwise required or authorised by law; and
+- (c) each other person working for the business or service in a defined space at the same time as a critical worker complies with the face covering rule; and
 - (d) the critical worker has access to a defined space in which no other persons are present for the purpose of any breaks during which the critical worker is not wearing a face covering.
 
 (2) Subclause (1) applies to a health service or an emergency service referred to in [clause 24(3)](#LMS647768) as if it were a registered business or service.
 
-(3) Subclause (1) does not apply in relation to permitted work undertaken in connection with an event listed in [Schedule 4](#LMS647797) by a critical worker who is identified in that schedule as a participant in the event.
+(3) Subclause (1) does not apply in relation to permitted work undertaken—
+
+- (a) in connection with an event listed in [Schedule 4](#LMS647797) by a critical worker who is identified in that schedule as a participant in the event; or
+- (b) for, or in connection with, an intelligence and security agency.
 
 (4) A breach of subclause (1) is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 21(1)(c): replaced, at 11.59 pm on 25 June 2022, by [clause 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Clause 21(3): replaced, at 11.59 pm on 25 June 2022, by [clause 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+
+</details>
 
 ### Identification of critical workers
 
@@ -642,11 +742,18 @@ An eligible worker who leaves their place of self-isolation to undertake permitt
 (3) This clause does not apply—
 
 - (a) to a health service or an emergency service of a type specified in a Director-General notice; or
-- (b) in relation to permitted work undertaken in connection with an event listed in [Schedule 4](#LMS647797) by a critical worker who is identified in that schedule as a participant in the event.
+- (b) in relation to permitted work undertaken in connection with an event listed in [Schedule 4](#LMS647797) by a critical worker who is identified in that schedule as a participant in the event; or
+- (c) in relation to work undertaken for, or in connection with, an intelligence and security agency.
 
 (4) A breach of subclause (1)(c) is a medium risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
 (5) A breach of subclause (2) is a low risk infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 24(3)(c): inserted, at 11.59 pm on 25 June 2022, by [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+
+</details>
 
 ### Meaning of critical service
 
@@ -1038,6 +1145,60 @@ This order (as amended by the Amendment Order) applies to a person who, before t
 
 </details>
 
+<a id="LMS711571"></a>
+
+## Part 3 Provisions relating to COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, at 11.59 pm on 25 June 2022, by [clause 17(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+
+</details>
+
+<a id="LMS711568"></a>
+
+#### 7 Interpretation
+
+In this Part,—
+
+**Amendment Order** means the [COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md)
+
+**commencement** means the commencement of the Amendment Order.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, at 11.59 pm on 25 June 2022, by [clause 17(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+
+</details>
+
+<a id="LMS711569"></a>
+
+#### 8 Change of definition of COVID-19 case applies to persons who have recently tested positive for COVID-19
+
+(1) [Clause 1(2)](#LMS647779) of Schedule 1 (as amended by [clause 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the Amendment Order) applies to a person who, immediately before commencement, is a COVID-19 case within the meaning of clause 1(1) of that schedule.
+
+(2) A person who is not a COVID-19 case only because of [clause 1(2)](#LMS647779) of Schedule 1 as it applied immediately before commencement becomes a COVID-19 case on commencement if clause 1(2) no longer applies to the person on and from commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, at 11.59 pm on 25 June 2022, by [clause 17(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+
+</details>
+
+<a id="LMS711570"></a>
+
+#### 9 Change of application of Schedule 2 applies to existing household contacts
+
+(1) [Part 1](#LMS647909) of Schedule 2 (as amended by [clause 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the Amendment Order) applies to a person who, immediately before commencement, is a household contact within the meaning of [clause 1](#LMS647907) of that schedule.
+
+(2) The person is no longer required to isolate in accordance with [Schedule 2](#LMS647915) of this order on and from commencement if Schedule 2 no longer applies to the person on and from commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 9: inserted, at 11.59 pm on 25 June 2022, by [clause 17(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+
+</details>
+
 <a id="LMS647794"></a>
 
 ## Schedule 1 Self-isolation for COVID-19 cases
@@ -1057,7 +1218,10 @@ This order (as amended by the Amendment Order) applies to a person who, before t
 - (a) there is definitive laboratory evidence that the person has COVID-19; or
 - (b) the person has returned a positive result from an authorised rapid antigen test.
 
-(2) However, a person is not a **COVID-19 case** if the person, within the 3-month period ending on the date on which subclause (1) first applies to the person, has been a COVID-19 case and completed a period of self-isolation.
+(2) However, a person is not a **COVID-19 case** if the person has previously completed a period of self-isolation as a COVID-19 case and there has been less than 28 days between—
+
+- (a) day zero of the person’s most recent period of self-isolation as a COVID-19 case; and
+- (b) the date on which subclause (1) again applies to the person.
 
 (3) In this clause,
 
@@ -1079,7 +1243,7 @@ This order (as amended by the Amendment Order) applies to a person who, before t
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 1(2): amended, at 11.59 pm on 11 March 2022, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/63-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 2) 2022 (SL 2022/63).
+- Schedule 1 clause 1(2): replaced, at 11.59 pm on 25 June 2022, by [clause 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
 
 </details>
 
@@ -1138,39 +1302,60 @@ If there is an inconsistency between this schedule and [Schedule 2](#LMS647915) 
 
 ## Part 1 Application
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1: replaced, at 11.59 pm on 25 June 2022, by [clause 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+
+</details>
+
 <a id="LMS647907"></a>
 
 #### 1 Application of this schedule
 
-(1) This schedule applies to a person (a **household contact**) who is a fellow resident of a COVID-19 case, except as provided in subclause (2) or (3).
+(1) This schedule applies to a person who is a household contact of a COVID-19 case (**the relevant case**) unless—
 
-(2) A person is not a **household contact** if the person—
+**Current case**
 
-- (a) is a COVID-19 case; or
-- (b) has, within the 3-month period ending on the date on which subclause (1) first applies to the person, been a COVID-19 case and completed a period of self-isolation.
+- (a) the person is a COVID-19 case; or
 
-(3) A person is not a **household contact** if—
+**Recent case**
 
-- (a) the person is a fellow resident of a COVID-19 case whose place of self-isolation is a ship; and
-- (b) the person is a crew member on that ship; and
-- (c) a medical officer of health decides—
-  - (i) that there is a low risk that the person has been exposed to the COVID-19 case who is the person’s fellow resident; and
-  - (ii) for that reason, that it is not necessary for the purpose of limiting the spread of COVID-19 for the person to be treated as a household contact.
+- (b) the person has completed a period of self-isolation as a COVID-19 case under Schedule 1 during the period of 3 months before the relevant case’s day zero; or
+
+**Recent household contact**
+
+- (c) the person has previously completed a period of self-isolation in accordance with this schedule and there has been less than 10 days between—
+  - (i) the date on which the person’s most recent period of self-isolation in accordance with this schedule ended; and
+  - (ii) the relevant case’s day zero; or
+
+**Low risk ship contact**
+
+- (d) the person is a crew member on the ship that is the relevant case’s place of self-isolation, and a medical officer of health has determined that—
+  - (i) there is a low risk that the person has been exposed to a COVID-19 case; and
+  - (ii) for that reason, it is not necessary for the purpose of limiting the spread of COVID-19 for this schedule to apply to the person.
+
+(2) If a person moves to a new place of self-isolation during their period of self-isolation under this schedule,—
+
+- (a) this schedule continues to apply to them as if they were still a household contact of the relevant case; but
+- (b) the person’s new fellow residents do not become household contacts by reason only of being fellow residents of the person.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 1(1): amended, at 11.59 pm on 2 May 2022, by [clause 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
-- Schedule 2 clause 1(2): amended, at 11.59 pm on 2 May 2022, by [clause 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
-- Schedule 2 clause 1(2)(b): amended, at 11.59 pm on 11 March 2022, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/63-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 2) 2022 (SL 2022/63).
-- Schedule 2 clause 1(3): inserted, at 11.59 pm on 2 May 2022, by [clause 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
+- Schedule 2 clause 1: replaced, at 11.59 pm on 25 June 2022, by [clause 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
 
 </details>
 
 <a id="LMS647908"></a>
 
-#### 2 Part 2 of this schedule applies to all household contacts
+#### 2 Part 2 of this schedule specifies applicable self-isolation provisions
 
-[Part 2](#LMS647911) of this schedule specifies the self-isolation provisions that apply to a household contact.
+[Part 2](#LMS647911) of this schedule specifies the self-isolation provisions that apply to a person to whom this schedule applies.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2: replaced, at 11.59 pm on 25 June 2022, by [clause 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+
+</details>
 
 <a id="LMS647911"></a>
 
@@ -1179,20 +1364,21 @@ If there is an inconsistency between this schedule and [Schedule 2](#LMS647915) 
 | **Clause** | **Brief description** | **Modification** |
 | --- | --- | --- |
 |  | *Self-isolation requirements* |  |
-| [cl 8](#LMS647727) | Period of self-isolation | For the purposes of [clause 8](#LMS647727), the period of self-isolation—<br>- (a) starts as soon as practicable after the person becomes aware they are a household contact; and<br>- (b) ends at the same time of day as, but on the 7th day after, the earlier of the following:<br>- (i) the time the household contact’s fellow resident developed any COVID-19 symptoms:<br>- (ii) the time the household contact’s fellow resident returned a positive COVID-19 test. |
+| [cl 8](#LMS647727) | Period of self-isolation | For the purposes of clause 8, the person’s period of self-isolation—<br>- (a) starts as soon as practicable after the person becomes aware that they are the household contact of a COVID-19 case (the **relevant case**); and<br>- (b) ends at the same time of day as, but on the 7th day after, the earlier of the following:<br>- (i) the date on which the relevant case developed COVID-19 symptoms:<br>- (ii) the date on which the relevant case returned a positive COVID-19 test. |
 | [cl 9](#LMS647729) | Person must remain at place of self-isolation except when undertaking permitted activities |  |
 | [cl 10](#LMS647731) | Person must not permit anyone to enter place of self-isolation except as permitted |  |
 | [cl 11](#LMS647732) | Person must undergo medical examination and testing as required |  |
 | [cl 12](#LMS647733) | Person must comply with any requirements for monitoring compliance |  |
 |  | *Permitted reasons to leave place of self-isolation* |  |
-| [cl 13](#LMS647736) | Essential permitted movement |  |
+| [cl 13](#LMS647736) | Essential permitted movement | For the purposes of [clause 13(5)](#LMS647736), a person is not required to wear a face covering when exercising. |
 | [cl 13A](#LMS686786) | Additional permitted movement if place of self-isolation is ship |  |
 | [cl 14](#LMS647738) | Permitted work and permitted work travel |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 2: amended, at 11.59 pm on 25 June 2022, by [clause 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+- Schedule 2 Part 2: amended, at 11.59 pm on 25 June 2022, by [clause 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
 - Schedule 2 Part 2: amended, at 11.59 pm on 2 May 2022, by [clause 22(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
-- Schedule 2 Part 2: amended, at 11.59 pm on 11 March 2022, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/63-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 2) 2022 (SL 2022/63).
 
 </details>
 
@@ -1228,7 +1414,7 @@ In this schedule, a clause reference in a table is a reference to a clause in [P
 
 #### 1 Application of this schedule
 
-(1) This schedule applies to a person (a **specified close contact**) if the Director-General specifies in a Director-General notice that the person that this schedule applies to the person.
+(1) This schedule applies to a person (a **specified close contact**) if the Director-General specifies in a Director-General notice that this schedule applies to the person.
 
 (2) The Director-General may specify in a Director-General notice that this schedule applies to the person only if satisfied that—
 
@@ -1239,6 +1425,12 @@ In this schedule, a clause reference in a table is a reference to a clause in [P
 
 - (a) commencing 48 hours before the case develops COVID-19 symptoms; and
 - (b) ending 10 days after the case develops COVID-19 symptoms.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 1(1): amended, at 11.59 pm on 25 June 2022, by [clause 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
+
+</details>
 
 <a id="LMS649723"></a>
 
@@ -1259,12 +1451,13 @@ In this schedule, a clause reference in a table is a reference to a clause in [P
 | [cl 11](#LMS647732) | Person must undergo medical examination and testing as required |  |
 | [cl 12](#LMS647733) | Person must comply with any requirements for monitoring compliance |  |
 |  | *Permitted reasons to leave place of self-isolation* |  |
-| [cl 13](#LMS647736) | Essential permitted movement |  |
+| [cl 13](#LMS647736) | Essential permitted movement | For the purposes of [clause 13(5)](#LMS647736), a person is not required to wear a face covering when exercising. |
 | [cl 13A](#LMS686786) | Additional permitted movement if place of self-isolation is ship |  |
 | [cl 14](#LMS647738) | Permitted work and permitted work travel |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 Part 2: amended, at 11.59 pm on 25 June 2022, by [clause 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022 (SL 2022/196).
 - Schedule 3 Part 2: amended, at 11.59 pm on 2 May 2022, by [clause 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) of the COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022 (SL 2022/125).
 - Schedule 3 Part 2: amended, at 11.59 pm on 11 March 2022, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/63-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) of the COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 2) 2022 (SL 2022/63).
 
@@ -1340,6 +1533,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) (SL 2022/196)
 
 [COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 4) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/195-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) (SL 2022/195)
 
