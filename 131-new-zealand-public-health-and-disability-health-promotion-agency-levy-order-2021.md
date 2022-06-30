@@ -10,7 +10,9 @@ gazetted: "2021-05-27"
 
 # New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/131-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/131-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/131-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/131/en/2021-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/131-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/131-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/131-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/131/en/2022-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 June 2022
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,18 @@ Patsy Reddy, Governor-General
 At Wellington this 24th day of May 2021
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2021: revoked, on 30 June 2022, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/150-new-zealand-public-health-and-disability-alcohol-levy-order-2022.md) of the New Zealand Public Health and Disability (Alcohol Levy) Order 2022 (SL 2022/150).
+
+</details>
 
 This order is made under [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of Schedule 4A of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)—
 
@@ -96,8 +110,28 @@ This order, which comes into force on 1 July 2021,—
 - identifies the variable rate that the Act requires the Minister of Health to determine annually for each of the 3 classes of alcohol described in the table in [Schedule 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the Act as having a variable rate (classes B, E, and F); and
 - revokes the [New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/106-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2020.md).
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 27 May 2021.
 
 This order is administered by the Ministry of Health.
+
+**Notes**
+
+### 1 General
+
+This is a consolidation of the New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+New Zealand Public Health and Disability (Alcohol Levy) Order 2022 (SL 2022/150): [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/150-new-zealand-public-health-and-disability-alcohol-levy-order-2022.md)
