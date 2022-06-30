@@ -10,15 +10,21 @@ gazetted: "2020-08-27"
 
 # COVID-19 Public Health Response (Required Testing) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2022-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2022-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 February 2022
+**Version as at:** 30 June 2022
 
 The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- COVID-19 Public Health Response (Required Testing) Order 2020: revoked, on 30 June 2022, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/193-covid-19-public-health-response-required-testing-order-revocation-order-2022.md) of the COVID-19 Public Health Response (Required Testing) Order Revocation Order 2022 (SL 2022/193).
+
+</details>
 
 This order is made by the Minister of Health under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -705,6 +711,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+COVID-19 Public Health Response (Required Testing) Order Revocation Order 2022 (SL 2022/193): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/193-covid-19-public-health-response-required-testing-order-revocation-order-2022.md)
 
 COVID-19 Public Health Response (Protection Framework) Amendment Order 2022 (SL 2022/1): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/1-covid-19-public-health-response-protection-framework-amendment-order-2022.md)
 
