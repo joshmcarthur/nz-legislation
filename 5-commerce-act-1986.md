@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2022-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2022-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 May 2022
+**Version as at:** 30 June 2022
 
 **Assent:** 28 April 1986
 
@@ -1016,6 +1016,188 @@ that person shall, by issuing that invitation, making that offer, or making that
 - (b) the persons are interconnected bodies corporate.
 
 Trade Practices Act 1974 s 45B(1)–(3), (7) (Aust)
+
+<a id="LMS713157"></a>
+
+#### 28A Certain grocery-related covenants are treated as prohibited and unenforceable
+
+(1) A covenant to which this section applies must be treated, for the purpose of [section 27](#DLM88263) or [28](#DLM88264) (as the case may be), as having the purpose, or as having or being likely to have the effect, of substantially lessening competition in the relevant market.
+
+(2) This section applies to any of the following in which a designated grocery retailer has an interest:
+
+- (a) a restrictive or positive covenant that has the purpose, or has or is likely to have the effect, of impeding the development or use of land or a site as—
+  - (i) a retail grocery store; or
+  - (ii) any other retail store that is likely to compete with a retail grocery store operated by the designated grocery retailer:
+- (b) a restrictive or positive covenant, and the provisions of any other contracts, arrangements, understandings, or covenants, if—
+  - (i) the restrictive or positive covenant has 1 or more of the same parties as the contract, arrangement, understanding, or covenant; and
+  - (ii) taken together, the restrictive or positive covenant and the provisions have the purpose, or have or are likely to have the effect, of impeding the development or use of land or a site as—
+    - (A) a retail grocery store; or
+    - (B) any other retail store that is likely to compete with a retail grocery store operated by the designated grocery retailer:
+- (c) an exclusivity covenant or other provision in a lease that has the purpose, or has or is likely to have the effect, of impeding another person from operating—
+  - (i) a retail grocery store; or
+  - (ii) any other retail store that is likely to compete with a retail grocery store operated by the designated grocery retailer:
+- (d) an exclusivity covenant or other provision in a lease, and the provisions of any other contracts, arrangements, understandings, or covenants, if—
+  - (i) the lease has 1 or more of the same parties as the contract, arrangement, understanding, or covenant; and
+  - (ii) taken together, the exclusivity covenant or other provision in the lease and the provisions have the purpose, or have or are likely to have the effect, of impeding another person from operating—
+    - (A) a retail grocery store; or
+    - (B) any other retail store that is likely to compete with a retail grocery store operated by the designated grocery retailer.
+
+(3) However, this section does not apply to—
+
+- (a) a covenant that is reasonably necessary for environmental impact reasons connected with a retail fuel site within the meaning of the [Fuel Industry Act 2020](../2020/60-fuel-industry-act-2020.md#LMS321424); or
+- (b) a covenant in respect of which the Commission has granted an authorisation under [section 58](#DLM89031) or given a clearance under [section 65A](#DLM7415570).
+
+(4) In this section, unless the context otherwise requires,—
+
+**covenant** means any covenant or other provision referred to in subsection (2)
+
+**designated grocery retailer** means all of the following:
+
+- (a) Foodstuffs North Island Limited, Foodstuffs South Island Limited, and Woolworths New Zealand Limited:
+- (b) a person that is designated as a designated grocery retailer by the Governor-General by Order in Council made under [section 28C](#LMS713168):
+- (c) a person that is a successor to a person referred to in paragraph (a):
+- (d) a person that is a franchisee, or a transacting shareholder (within the meaning of the [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809)), of a person referred to in paragraph (a), (b), or (c):
+- (e) a person that is an interconnected body corporate or associated person (within the meaning of [section 47](#DLM88421)) of a person referred to in paragraph (a), (b), (c), or (d)
+
+**exclusivity covenant** includes, without limitation, a right of first refusal
+
+**grocery product** means goods in any of the following product categories: bread, dairy products, eggs or egg products, fruit, vegetables, meat, fish, rice, sugar, manufacturer-packaged food, and medicine other than prescription medicine
+
+**retail grocery store** means a place at which a material part of the business being carried on is the business of supplying 1 or more categories of grocery products to consumers (for example, a butchery, fishmonger, bakery, or pharmacy).
+
+(5) A designated grocery retailer **has an interest** in a covenant—
+
+- (a) if the person is or was a party to the covenant; or
+- (b) if the person is or was a party to any contract, arrangement, or understanding that resulted in the giving of the covenant or to the inclusion of the covenant in a lease; or
+- (c) if the person required, or is deemed by [section 28(6)](#DLM88264) to have required, the giving of the covenant; or
+- (d) if the person gives effect to, carries out, or enforces the terms or provisions of the covenant; or
+- (e) if the person takes any action described in [section 28(5)](#DLM88264).
+
+(6) Subsection (1) does not limit any other provision of this Part.
+
+(7) If this section applies, the reference in [section 61(6)](#DLM89045) to any lessening in competition that would result, or would be likely to result, includes any lessening that this section provides must be treated as resulting.
+
+<details><summary>Amendment history</summary>
+
+- Section 28A: inserted, on 30 June 2022, by [section 4](../2022/35-commerce-grocery-sector-covenants-amendment-act-2022.md#LMS694331) of the Commerce (Grocery Sector Covenants) Amendment Act 2022 (2022 No 35).
+
+</details>
+
+<a id="LMS713167"></a>
+
+#### 28B Process for voluntary removal of grocery-related covenant from register of land
+
+(1) This section applies if—
+
+- (a) a designated grocery retailer is satisfied that they have an interest in a covenant—
+  - (i) to which [section 28A](#LMS713157) applies; and
+  - (ii) that is noted on the record of title created under [section 12](../2017/30-land-transfer-act-2017.md#DLM6731121) of the Land Transfer Act 2017 for the burdened land, the benefited land, or both; and
+- (b) as at the commencement date, the designated grocery retailer would, if not for [Part 2](#DLM88261), be entitled to enforce the covenant under [section 301](../2007/91-property-law-act-2007.md#DLM969530) or [307B](../2007/91-property-law-act-2007.md#LMS120038) of the Property Law Act 2007.
+
+(2) The designated grocery retailer may—
+
+- (a) revoke the covenant; or
+- (b) modify the covenant so that [section 28A](#LMS713157) no longer applies.
+
+(3) The revocation or modification must be effected using the process for the notation of covenants set out in [section 116](../2017/30-land-transfer-act-2017.md#DLM6731267) of the Land Transfer Act 2017.
+
+(4) However, despite [section 116(5)](../2017/30-land-transfer-act-2017.md#DLM6731267) of the Land Transfer Act 2017, the relevant covenant instrument or covenant variation instrument may be executed by the designated grocery retailer acting alone.
+
+(5) This section is repealed on the second anniversary of the commencement date.
+
+(6) In this section,—
+
+**burdened land** or **benefited land**, in relation to a covenant, means the land that, if not for [Part 2](#DLM88261), would be burdened by or would benefit from (as the case may be) the covenant
+
+**commencement date** means the day after the date on which the [Commerce (Grocery Sector Covenants) Amendment Act 2022](../2022/35-commerce-grocery-sector-covenants-amendment-act-2022.md#LMS694308) receives the Royal assent
+
+**designated grocery retailer** has the same meaning as in [section 28A](#LMS713157)
+
+**has an interest** has the same meaning as in [section 28A](#LMS713157).
+
+2024-06-30
+
+[Commerce Act 1986](#DLM87622)
+
+This section repeals itself (see 28B(5))
+
+<details><summary>Amendment history</summary>
+
+- Section 28B: inserted, on 30 June 2022, by [section 4](../2022/35-commerce-grocery-sector-covenants-amendment-act-2022.md#LMS694331) of the Commerce (Grocery Sector Covenants) Amendment Act 2022 (2022 No 35).
+
+</details>
+
+<a id="LMS713168"></a>
+
+#### 28C Process for designations for purpose of section 28A
+
+(1) The Governor-General may, on the recommendation of the Minister, make an Order in Council designating a person as a designated grocery retailer for the purpose of [section 28A](#LMS713157).
+
+(2) The Minister may recommend to the Governor-General that a person be designated as a designated grocery retailer only after receiving a recommendation from the Commission.
+
+(3) The Commission may recommend to the Minister that a person be designated as a designated grocery retailer only—
+
+- (a) after consulting the person about the proposed designation (including the Commission’s reasons for proposing to recommend the designation); and
+- (b) if the Commission has taken into account the following criteria:
+  - (i) whether the person carries on, or is likely to carry on, a business of supplying all or a majority of categories of grocery products to consumers; and
+  - (ii) whether designation of the person as a designated grocery retailer would be likely to promote competitive neutrality (that is, a level playing field) or to otherwise promote competition, having regard to the extent to which the person supplies, or is likely to supply, groceries in competition with 1 or more designated grocery retailers.
+
+(4) The Commission’s recommendation must advise the Minister whether the Commission considers that those criteria are met.
+
+(5) In deciding whether to make a recommendation, the Minister may do any of the following:
+
+- (a) accept the Commission’s recommendation if the Minister is satisfied that those criteria are met:
+- (b) reject the Commission’s recommendation:
+- (c) request that the Commission reconsider any matter (such as an error, an oversight, or competing policy interests):
+- (d) make any other decision that the Minister considers is in the public interest.
+
+(6) The Commission must make the recommendation publicly available as soon as practicable after making it, including a statement of its reasons for making the recommendation.
+
+(7) An order made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 28C: inserted, on 30 June 2022, by [section 4](../2022/35-commerce-grocery-sector-covenants-amendment-act-2022.md#LMS694331) of the Commerce (Grocery Sector Covenants) Amendment Act 2022 (2022 No 35).
+
+</details>
+
+<a id="LMS713170"></a>
+
+#### 28D Commission may require designated grocery retailer to supply information about contract, etc, to which section 28A may apply
+
+(1) For the purpose of assessing compliance with the provisions listed in subsection (2), the Commission may, by written notice, require a designated grocery retailer to—
+
+- (a) supply to the Commission information relating to any contract, arrangement, understanding, or covenant (including any process relating to the negotiation or renegotiation of that contract, arrangement, understanding, or covenant)—
+  - (i) to which [section 28A](#LMS713157) may apply; or
+  - (ii) that contains a provision to which [section 28A](#LMS713157) may apply; and
+- (b) supply that information within the time and in the manner specified in the notice.
+
+(2) The provisions are—
+
+- (a) [sections 27](#DLM88263), [28](#DLM88264), [28A](#LMS713157), [36](#DLM88281), and [47](#DLM88421) of this Act; and
+- (b) [sections 7](121-fair-trading-act-1986.md#DLM96497), [8](121-fair-trading-act-1986.md#DLM96499), [23](121-fair-trading-act-1986.md#DLM96949), and 26B of the Fair Trading Act 1986.
+
+(3) [Part 7](#DLM89916) applies to a notice under subsection (1) as if it were a notice given under [section 98](#DLM89917).
+
+(4) This section does not limit any of the Commission’s other functions, duties, or powers under this Act or any other legislation.
+
+(5) In this section, **designated grocery retailer** has the same meaning as in [section 28A](#LMS713157).
+
+<details><summary>Amendment history</summary>
+
+- Section 28D: inserted, on 30 June 2022, by [section 4](../2022/35-commerce-grocery-sector-covenants-amendment-act-2022.md#LMS694331) of the Commerce (Grocery Sector Covenants) Amendment Act 2022 (2022 No 35).
+
+</details>
 
 <a id="DLM88265"></a>
 
@@ -9170,6 +9352,64 @@ For the purposes of an application that is made during the epidemic period, [sec
 
 </details>
 
+<a id="LMS713197"></a>
+
+## Part 4 Provisions relating to Commerce (Grocery Sector Covenants) Amendment Act 2022
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 4: inserted, on 30 June 2022, by [section 5](../2022/35-commerce-grocery-sector-covenants-amendment-act-2022.md#LMS694333) of the Commerce (Grocery Sector Covenants) Amendment Act 2022 (2022 No 35).
+
+</details>
+
+<a id="LMS713193"></a>
+
+#### 13 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**Amendment Act** means the [Commerce (Grocery Sector Covenants) Amendment Act 2022](../2022/35-commerce-grocery-sector-covenants-amendment-act-2022.md#LMS694308)
+
+**commencement date** means the day after the date on which the Amendment Act receives the Royal assent
+
+**covenant** has the same meaning as in [section 28A](#LMS713157)
+
+**designation date**, in relation to a person that becomes a designated grocery retailer after the commencement date, means the day on which that person becomes a designated grocery retailer (for example, if the person is designated as a designated grocery retailer under [section 28C](#LMS713168), the designation date is the day on which the Order in Council making the designation comes into force).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 13: inserted, on 30 June 2022, by [section 5](../2022/35-commerce-grocery-sector-covenants-amendment-act-2022.md#LMS694333) of the Commerce (Grocery Sector Covenants) Amendment Act 2022 (2022 No 35).
+
+</details>
+
+<a id="LMS713194"></a>
+
+#### 14 Amendment Act applies to existing covenants
+
+(1) [Section 28A](#LMS713157) applies in relation to any action referred to in [section 27](#DLM88263) or [28](#DLM88264) that is taken on or after the commencement date, whether the covenant was given before, on, or after the commencement date.
+
+(2) If a person becomes a designated grocery retailer after the commencement date, [section 28A](#LMS713157) applies in relation to any action referred to in [section 27](#DLM88263) or [28](#DLM88264) that is taken on or after the person’s designation date, whether the covenant was given before, on, or after the designation date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 14: inserted, on 30 June 2022, by [section 5](../2022/35-commerce-grocery-sector-covenants-amendment-act-2022.md#LMS694333) of the Commerce (Grocery Sector Covenants) Amendment Act 2022 (2022 No 35).
+
+</details>
+
+<a id="LMS713196"></a>
+
+#### 15 Transitional arrangements for voluntary removal of grocery-related covenant initiated before repeal of section 28B
+
+(1) This clause applies to a revocation or modification that is initiated under [section 28B](#LMS713167) before the date specified in section 28B(5) (the **repeal date**).
+
+(2) [Section 28B](#LMS713167), as it was immediately before the repeal date, continues to apply in relation to that revocation or modification on and after the repeal date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 15: inserted, on 30 June 2022, by [section 5](../2022/35-commerce-grocery-sector-covenants-amendment-act-2022.md#LMS694333) of the Commerce (Grocery Sector Covenants) Amendment Act 2022 (2022 No 35).
+
+</details>
+
 <a id="DLM90400"></a>
 
 ## Schedule 1 Classes of merger or takeover proposals requiring prior clearance or authorisation by the Commission
@@ -9616,6 +9856,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Commerce (Grocery Sector Covenants) Amendment Act 2022](../2022/35-commerce-grocery-sector-covenants-amendment-act-2022.md#LMS694308) (2022 No 35)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
