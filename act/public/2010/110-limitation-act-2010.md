@@ -9,17 +9,17 @@ assent: "2010-09-07"
 
 # Limitation Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/110-limitation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/110-limitation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/110-limitation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/110/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/110-limitation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/110-limitation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/110-limitation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/110/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 7 September 2010
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Justice.
 
@@ -345,11 +345,18 @@ For a claim for defamation, “6 years” in [section 11(1)](#DLM2033200) and �
 - (g) a claim for cancellation of an irregular transaction and for an order under [section 207](../2006/55-insolvency-act-2006.md#DLM386968) of the Insolvency Act 2006—the date on which the assignee of the bankrupt, or appointee of the estate of the deceased debtor, was appointed:
 - (h) a claim under [section 213](../2006/55-insolvency-act-2006.md#DLM386979) of the Insolvency Act 2006—the date on which the assignee of the bankrupt was appointed:
 - (i) a claim under [section 301](../1993/105-companies-act-1993.md#DLM322323) of the Companies Act 1993—the date on which the liquidator of the company or overseas company was appointed:
-- (j) a claim under [section 54](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144984) of the Corporations (Investigation and Management) Act 1989 or [section 138](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201294) of the Reserve Bank of New Zealand Act 1989—the date on which the corporation or bank was declared to be subject to statutory management.
+- (j) a claim under [section 54](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144984) of the Corporations (Investigation and Management) Act 1989 or [section 138](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201294) of the Banking (Prudential Supervision) Act 1989—the date on which the corporation or bank was declared to be subject to statutory management.
 
-(2) When [section 301](../1993/105-companies-act-1993.md#DLM322323) of the Companies Act 1993 applies, in accordance with [section 55](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144986) of the Corporations (Investigation and Management) Act 1989 or [section 139](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201297) of the Reserve Bank of New Zealand Act 1989, to a corporation or a registered bank subject to statutory management, the date in subsection (1)(i) must be read as the date on which the corporation or bank was declared to be subject to statutory management.
+(2) When [section 301](../1993/105-companies-act-1993.md#DLM322323) of the Companies Act 1993 applies, in accordance with [section 55](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144986) of the Corporations (Investigation and Management) Act 1989 or [section 139](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201297) of the Banking (Prudential Supervision) Act 1989, to a corporation or a registered bank subject to statutory management, the date in subsection (1)(i) must be read as the date on which the corporation or bank was declared to be subject to statutory management.
 
 1950 No 65 [ss 2(7)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), [4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), [20(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), proviso to [21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1)(j): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 16(2): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM2033211"></a>
 
@@ -755,11 +762,18 @@ For the purposes of this Act, no person is deemed to have been in possession of 
 - (b) a claim in respect of a beneficiary's discretionary interest in a trust—the date on which the beneficiary first becomes entitled to trust income or property because of the trustees' discretion being exercised in the beneficiary's favour:
 - (c) a claim for cancellation of an irregular transaction and for an order under [section 207](../2006/55-insolvency-act-2006.md#DLM386968) of the Insolvency Act 2006—the date on which the assignee of the bankrupt, or appointee of the estate of the deceased debtor, was appointed:
 - (d) a claim under [section 301](../1993/105-companies-act-1993.md#DLM322323) of the Companies Act 1993—the date on which the liquidator of the company or overseas company was appointed:
-- (e) a claim under [section 54](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144984) of the Corporations (Investigation and Management) Act 1989 or [section 138](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201294) of the Reserve Bank of New Zealand Act 1989—the date on which the corporation or bank was declared to be subject to statutory management.
+- (e) a claim under [section 54](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144984) of the Corporations (Investigation and Management) Act 1989 or [section 138](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201294) of the Banking (Prudential Supervision) Act 1989—the date on which the corporation or bank was declared to be subject to statutory management.
 
-(2) When [section 301](../1993/105-companies-act-1993.md#DLM322323) of the Companies Act 1993 applies, in accordance with [section 55](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144986) of the Corporations (Investigation and Management) Act 1989 or [section 139](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201297) of the Reserve Bank of New Zealand Act 1989, to a corporation or a registered bank subject to statutory management, the date in subsection (1)(d) must be read as the date on which the corporation or bank was declared to be subject to statutory management.
+(2) When [section 301](../1993/105-companies-act-1993.md#DLM322323) of the Companies Act 1993 applies, in accordance with [section 55](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144986) of the Corporations (Investigation and Management) Act 1989 or [section 139](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201297) of the Banking (Prudential Supervision) Act 1989, to a corporation or a registered bank subject to statutory management, the date in subsection (1)(d) must be read as the date on which the corporation or bank was declared to be subject to statutory management.
 
 1950 No 65 [s 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), proviso to [s 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 38(1)(e): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 38(2): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM2033249"></a>
 
@@ -1467,21 +1481,25 @@ Heading to [section 37](../2006/84-weathertight-homes-resolution-services-act-20
 
 [Section 37(1)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403970): omit “Limitation Act 1950” and substitute “Limitation Act 2010”.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Limitation Act 2010 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Limitation Act 2010 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
