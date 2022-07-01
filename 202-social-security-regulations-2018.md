@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2022
+**Version as at:** 1 July 2022
 
 Patsy Reddy, Governor-General
 
@@ -4904,12 +4904,12 @@ Every debtor’s payer to whom a deduction notice is issued must, if requested b
 
 (2) In this regulation, **bank** means any of the following:
 
-- (a) a registered bank (within the meaning of the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)):
+- (a) a registered bank (within the meaning of the [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)):
 - (b) any other person carrying on in New Zealand the business of banking:
 - (c) a private savings bank:
 - (d) a credit union within the meaning of the [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731):
 - (e) a building society within the meaning of the [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md#DLM367767):
-- (f) the Reserve Bank of New Zealand established under the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), but only in relation to an account maintained by that bank for an employee of that bank.
+- (f) the Reserve Bank of New Zealand continued under the [Reserve Bank of New Zealand Act 2021](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976), but only in relation to an account maintained by that bank for an employee of that bank.
 
 (3) In this regulation, **money held by the bank to the credit of the debtor** includes interest on any money that is on deposit or deposited with a bank to the credit of the debtor, whether or not—
 
@@ -4923,6 +4923,13 @@ Every debtor’s payer to whom a deduction notice is issued must, if requested b
 - (b) can be withdrawn from the account by or on behalf of the debtor without a signature being required at the time of that withdrawal from, or on behalf of, the other person or persons.
 
 1964 No 136 [s 86D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 221(2)(a): amended, on 1 July 2022, by [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Regulation 221(2)(f): amended, on 1 July 2022, by [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="LMS96797"></a>
 
@@ -6269,11 +6276,17 @@ SR 2007/209 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) the chief executive of the Ministry of Health:
 - (b) Health Benefits Limited:
 - (c) a medical practitioner, specialist, or pharmacist:
-- (d) a district health board or provider:
+- (d) Health New Zealand or provider:
 - (e) a hospital care institution within the meaning of [section 58(4)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001:
 - (f) an employee of a person described in any of paragraphs (a) to (e).
 
 SR 2007/209 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/209-social-security-supergold-card-regulations-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 290(2)(d): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="LMS96962"></a>
 
@@ -7036,24 +7049,29 @@ In this schedule, unless the context otherwise requires,—
 
 - (a) the Sovereign in right of New Zealand:
 - (b) all Ministers of the Crown, and all public service agencies as defined in [section 5](../../../act/public/2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
-- (c) Crown entities as defined in [section 7(1)](../../../act/public/2004/115-crown-entities-act-2004.md#DLM331140) of the Crown Entities Act 2004 (for example, DHBs):
-- (d) every other instrument of the Crown in respect of the Government of New Zealand, whether the instrument is or was an agency, corporation, department, division, enterprise, service, or otherwise (for example, every predecessor in title of a DHB)
+- (c) Crown entities as defined in [section 7(1)](../../../act/public/2004/115-crown-entities-act-2004.md#DLM331140) of the Crown Entities Act 2004 (for example, Health New Zealand):
+- (d) every other instrument of the Crown in respect of the Government of New Zealand, whether the instrument is or was an agency, corporation, department, division, enterprise, service, or otherwise (for example, every predecessor in title of Health New Zealand)
 
 **disability support services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
-**DHB** has the meaning given to it by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
-
 **ex gratia payment** means a payment made without an acknowledgement of legal liability
+
+**Health New Zealand** has the meaning in [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
 
 **health services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
-**predecessor in title**, in relation to a DHB, has the meaning given to it by [section 2(1)](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) of the Health Sector (Transfers) Act 1993.
+**predecessor in title**, in relation to Health New Zealand, has the meaning given to it by [section 2(1)](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) of the Health Sector (Transfers) Act 1993.
 
 SR 2011/287 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 5 **Crown** paragraph (b): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule 8 clause 5 **Crown** paragraph (c): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 8 clause 5 **Crown** paragraph (d): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 8 clause 5 **DHB**: revoked, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 8 clause 5 **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 8 clause 5 **predecessor in title**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -8047,11 +8065,15 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
+
 [Social Security Amendment Regulations 2022](../2022/27-social-security-amendment-regulations-2022.md#LMS645115) (SL 2022/27)
 
 Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38): [sections 12–15](../../../act/public/2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466982)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulations 120](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS509251), [121](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS504623)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25): [sections 10–13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS489726), [16](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS489709)
 
