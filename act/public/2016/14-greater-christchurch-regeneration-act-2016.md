@@ -9,9 +9,9 @@ assent: "2016-04-07"
 
 # Greater Christchurch Regeneration Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/14/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/14/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 7 April 2016
 
@@ -2016,20 +2016,23 @@ Any requirements to offer land back under the Public Works Act 1981 continue to 
 
 ### Subpart 6 Transfer of assets, liabilities, and land
 
+<details><summary>Amendment history</summary>
+
+- Subpart 6: repealed, on the close of 30 June 2022, by [section 151(2)](#DLM6743948).
+
+</details>
+
 <a id="DLM6616806"></a>
 
 #### 137 Interpretation in this subpart
 
-In this subpart,—
+<details><summary>Amendment history</summary>
 
-**assets** means property of any kind, but excludes land
+- Section 137: repealed, on the close of 30 June 2022, by [section 151(2)](#DLM6743948).
 
-**liabilities** includes—
+</details>
 
-- (a) liabilities and obligations under any Act or agreement; and
-- (b) contingent liabilities
-
-**third party**, in relation to an asset or liability, means a party that has an interest, a right, or an obligation in relation to the asset or liability.
+*\[Repealed\]*
 
 <a id="DLM6616814"></a>
 
@@ -2071,92 +2074,65 @@ In this subpart,—
 
 #### 141 Transfer of Crown agreements, etc
 
-(1) The Minister or chief executive may transfer to a party specified in subsection (2) any of the Crown’s rights, obligations, or liabilities under any agreement or undertaking entered into by the Crown for any purpose of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) or this Act.
-
-(2) The parties are—
-
-- (a) a council:
-- (b) a council organisation.
-- (c) *\[Repealed\]*
-
-(3) Rights, obligations, or liabilities may be transferred under this section only if the transferee has agreed to accept the rights, obligations, or liabilities.
-
-(4) A transfer under this section is made by notice in writing delivered to the transferee and every other party to the agreement or undertaking.
-
-(5) From the date of transfer, any rights, obligations, or liabilities transferred under this section—
-
-- (a) cease to be the rights, obligations, or liabilities of the Crown; and
-- (b) become the rights, obligations, or liabilities of the transferee.
-
-(6) Nothing in [section 11](#DLM6579265) applies to a transfer under this section.
-
-2011 No 12 [s 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 141(2)(c): repealed, on the close of 30 June 2020, by [section 18(1)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453) of the Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27).
+- Section 141: repealed, on the close of 30 June 2022, by [section 151(2)](#DLM6743948).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6800135"></a>
 
 #### 142 Transfer of Crown assets, liabilities, and land to Ōtākaro Limited
 
-(1) The Minister or the chief executive may transfer to Ōtākaro Limited—
+<details><summary>Amendment history</summary>
 
-- (a) any of the Crown’s assets and liabilities (including, without limitation, in relation to any authorisation or consent of any kind and any of the Crown’s rights, obligations, or liabilities under any agreement or undertaking entered into by the Crown for any purpose of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) or this Act):
-- (b) any land held by the Crown under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) or this Act.
+- Section 142: repealed, on the close of 30 June 2022, by [section 151(2)](#DLM6743948).
 
-(2) Assets, liabilities, or land may be transferred under this section only if Ōtākaro Limited has agreed to accept the assets, liabilities, or land.
+</details>
 
-(3) A transfer of land under this section is subject to the chief executive being satisfied that any requirements under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) or this Act to offer the land back before its disposal have been complied with.
-
-(4) A transfer of assets and liabilities under this section is made by notice in writing delivered to Ōtākaro Limited and any third party.
-
-(5) From the date of transfer, any assets or liabilities transferred under this section—
-
-- (a) cease to be the assets or liabilities of the Crown; and
-- (b) become the assets or liabilities of Ōtākaro Limited.
-
-(6) Nothing in [section 11](#DLM6579265) applies to a transfer under this section.
+*\[Repealed\]*
 
 ### Transfer of designations to Ōtākaro Limited
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 30 June 2022, by [section 151(2)](#DLM6743948).
+
+</details>
 
 <a id="DLM6800137"></a>
 
 #### 143 Transfer of designations to Ōtākaro Limited
 
-(1) In this section,—
+<details><summary>Amendment history</summary>
 
-**designation** means any of designations H1 to H10 described in Chapter 10 of the district plan
+- Section 143: repealed, on the close of 30 June 2022, by [section 151(2)](#DLM6743948).
 
-**district plan** means the replacement district plan prepared under the [Canterbury Earthquake (Christchurch Replacement District Plan) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md)
+</details>
 
-**Minister** means the Minister for Canterbury Earthquake Recovery
-
-**RMA** means the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
-
-(2) If the Minister transfers financial responsibility for a project to Ōtākaro Limited, the benefit of any designation that is relevant to the project is transferred to Ōtākaro Limited.
-
-(3) The Minister must advise the Minister for the Environment and Christchurch City Council that the designation is transferred to Ōtākaro Limited and, for the purposes of [section 175(2)(b)](../1991/69-resource-management-act-1991.md#DLM236254) of the RMA, Christchurch City Council must, as soon as practicable and without using the process in [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the RMA, note the transfer in the district plan.
-
-(4) [Sections 176](../1991/69-resource-management-act-1991.md#DLM236261), [176A](../1991/69-resource-management-act-1991.md#DLM236267), [177](../1991/69-resource-management-act-1991.md#DLM236269), [179](../1991/69-resource-management-act-1991.md#DLM236276), [180](../1991/69-resource-management-act-1991.md#DLM236280), [181](../1991/69-resource-management-act-1991.md#DLM236282), [182](../1991/69-resource-management-act-1991.md#DLM236288), and [184](../1991/69-resource-management-act-1991.md#DLM236292) of the RMA apply, with any necessary modifications, to Ōtākaro Limited in relation to a designation transferred under this section as if Ōtākaro Limited were a requiring authority within the meaning of [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the RMA.
-
-(5) Nothing in [section 11](#DLM6579265) applies to a transfer under this section.
+*\[Repealed\]*
 
 ### Transfer does not affect rights, etc
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on the close of 30 June 2022, by [section 151(2)](#DLM6743948).
+
+</details>
 
 <a id="DLM6616817"></a>
 
 #### 144 Transfer does not affect rights, etc
 
-Nothing effected or authorised by a transfer under this subpart—
+<details><summary>Amendment history</summary>
 
-- (a) may be regarded as placing any person in breach of an agreement or a confidence or as otherwise making any person liable for a civil wrong; or
-- (b) may be regarded as giving rise to a right for any person to terminate or cancel an agreement, or to accelerate the performance of any obligation; or
-- (c) may be regarded as placing any person in breach of an enactment, a rule of law, or a provision of an agreement prohibiting, restricting, or regulating the assignment or transfer of property or the disclosure of information; or
-- (d) releases a surety wholly or in part from any obligation; or
-- (e) invalidates or discharges any agreement.
+- Section 144: repealed, on the close of 30 June 2022, by [section 151(2)](#DLM6743948).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6613609"></a>
 
@@ -3853,6 +3829,6 @@ Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legi
 
 [Greater Christchurch Regeneration Amendment Act 2020](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312429) (2020 No 27)
 
-Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 151(1)](#DLM6743948)
-
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
+
+Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 151(1), (2)](#DLM6743948)
