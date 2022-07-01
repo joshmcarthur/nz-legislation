@@ -9,9 +9,9 @@ assent: "2016-12-05"
 
 # Compensation for Live Organ Donors Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/96/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/96/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 5 December 2016
 
@@ -194,7 +194,7 @@ This Act binds the Crown.
 
 - (a) the person will forgo earnings as a result of taking unpaid leave or otherwise ceasing employment to allow for his or her recuperation from the surgery; and
 - (b) both the donor surgery and the surgery to implant the organ will be carried out in New Zealand; and
-- (c) the recipient of the organ is eligible to receive services funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); and
+- (c) the recipient of the organ is eligible to receive services funded under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); and
 - (d) the organ will be collected, implanted, and dealt with lawfully.
 
 (2) For the purposes of subsection (1)(d), the Director-General may assume the organ will be collected, implanted, and dealt with lawfully in the absence of information to the contrary.
@@ -206,6 +206,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 9(1)(c): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 9(3): inserted, on 17 November 2019, by [section 5](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166629) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 
 </details>
@@ -781,7 +782,7 @@ In this Part,—
 
 **parental leave** has the meaning given by [section 2(1)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120117) of the Parental Leave and Employment Protection Act 1987 (including the meaning given by paragraph (b) of that definition)
 
-**registered bank** has the meaning given by [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989
+**registered bank** has the meaning given by [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989
 
 **shareholder-employee** has the meaning given by [section 6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Accident Compensation Act 2001
 
@@ -793,6 +794,7 @@ In this Part,—
 
 - Schedule 2 clause 1(1) **employee** paragraph (b): replaced (with effect on 30 March 2017), on 29 March 2018, by [section 419(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12409) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 2 clause 1(1) **employer** paragraph (a)(ii): replaced (with effect on 30 March 2017), on 29 March 2018, by [section 419(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12409) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Schedule 2 clause 1(1) **registered bank**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -1468,6 +1470,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
