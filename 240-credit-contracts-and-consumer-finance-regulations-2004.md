@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2021-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2021
+**Version as at:** 1 July 2022
 
 Silvia Cartwright, Governor-General
 
@@ -1698,7 +1698,7 @@ If a model disclosure statement is included as part of 1 or more documents, the 
 
 **borrower** includes any debtor as that term is defined in the Act
 
-**registered bank** has the same meaning as in [section 2(1)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989
+**registered bank** has the same meaning as in [section 2(1)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989
 
 **replacement contract** means a contract (where a registered bank is the creditor or manages the contract in circumstances that relate to securitisation or covered bond arrangements or similar arrangements) with a borrower that replaces (in whole or in part) an existing contract—
 
@@ -1711,6 +1711,7 @@ If a model disclosure statement is included as part of 1 or more documents, the 
 
 - Regulation 18D: inserted, on 1 April 2020, by [regulation 4](../2020/55-credit-contracts-and-consumer-finance-exemptions-for-covid-19-amendment.md#LMS330480) of the Credit Contracts and Consumer Finance (Exemptions for COVID-19) Amendment Regulations 2020 (LI 2020/55).
 - Regulation 18D heading: amended, on 13 May 2020, by [regulation 4](../2020/83-credit-contracts-and-consumer-finance-exemptions-for-covid-19-amendment.md#LMS340715) of the Credit Contracts and Consumer Finance (Exemptions for COVID-19) Amendment Regulations (No 2) 2020 (LI 2020/83).
+- Regulation 18D(5) **registered bank**: amended, on 1 July 2022, by [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -1734,7 +1735,7 @@ If a model disclosure statement is included as part of 1 or more documents, the 
 
 (4) In this regulation,—
 
-**non-bank lender** means a person who is not a registered bank as defined in [section 2(1)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989
+**non-bank lender** means a person who is not a registered bank as defined in [section 2(1)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989
 
 **replacement contract** means a contract (where a non-bank lender is the creditor or manages the contract in circumstances that relate to securitisation or covered bond arrangements or similar arrangements) with a debtor that replaces (in whole or in part) an existing contract—
 
@@ -1746,6 +1747,7 @@ If a model disclosure statement is included as part of 1 or more documents, the 
 <details><summary>Amendment history</summary>
 
 - Regulation 18E: inserted, on 13 May 2020, by [regulation 5](../2020/83-credit-contracts-and-consumer-finance-exemptions-for-covid-19-amendment.md#LMS340721) of the Credit Contracts and Consumer Finance (Exemptions for COVID-19) Amendment Regulations (No 2) 2020 (LI 2020/83).
+- Regulation 18E(4) **non-bank lender**: amended, on 1 July 2022, by [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -2493,6 +2495,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [Credit Contracts and Consumer Finance (Exemptions, Annual Returns, and Other Matters) Amendment Regulations 2021](../2021/279-credit-contracts-and-consumer-finance-exemptions-annual-returns-and-other.md#LMS550315) (LI 2021/279)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 [Credit Contracts and Consumer Finance (Certification) Amendment Regulations 2021](../2021/88-credit-contracts-and-consumer-finance-certification-amendment-regulations-2021.md#LMS478769) (LI 2021/88)
 
