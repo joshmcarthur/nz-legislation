@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2022-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 May 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 1 November 2007
 
@@ -12112,17 +12112,19 @@ amount, community trust, exempt income, income, trustee
 
 **Exempt income**
 
-(1) An amount of income derived by or on behalf of a person or their carer is exempt income of the relevant person if the amount is paid by the Ministry of Health or a District Health Board for the purpose of the purchase of disability support services in relation to the person.
+(1) An amount of income derived by or on behalf of a person or their carer is exempt income of the relevant person if the amount is paid by Health New Zealand or the Māori Health Authority for the purpose of the purchase of disability support services in relation to the person.
 
 **Meaning**
 
-(2) In this section, **disability support services** has the meaning given in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000.
+(2) In this section, **disability support services** has the meaning given in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022.
 
 exempt income, income, pay, person
 
 <details><summary>Amendment history</summary>
 
 - Section CW 52B: inserted (with effect on 1 April 2015), on 18 March 2019, by [section 142(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS158997) (and see [section 142(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS158997) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CW 52B(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section CW 52B(2) **disability support services**: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -57343,11 +57345,17 @@ amount, financial value, fixed establishment, generally accepted accounting prac
 
 **Regulatory value**
 
-(2) In [section FE 19](#DLM1516464), the **regulatory value** of an item for a New Zealand banking group at a time is the total risk-weighted value for the item for the purposes of the Capital Adequacy Framework issued by the Reserve Bank of New Zealand acting in the prudential supervision of registered banks under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363).
+(2) In [section FE 19](#DLM1516464), the **regulatory value** of an item for a New Zealand banking group at a time is the total risk-weighted value for the item for the purposes of the Capital Adequacy Framework issued by the Reserve Bank of New Zealand acting in the prudential supervision of registered banks under the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363).
 
 amount, financial value, generally accepted accounting practice, group of companies, issue, New Zealand, New Zealand banking group, registered bank, regulatory value
 
 2004 No 35 s [FG 8F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FE 20(2): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM1516473"></a>
 
@@ -69784,7 +69792,7 @@ absentee, agent, assessment, Commissioner, company, debenture, debenture holder,
 
 - (a) the Commissioner is a party to the arrangement:
 - (b) the tax obligation is no more than an amount of income tax that arises as a direct result of the performance of the arrangement, and that obligation has been met:
-- (c) at the time of the arrangement, the company was under statutory management under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) or the [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263).
+- (c) at the time of the arrangement, the company was under statutory management under the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) or the [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263).
 
 **Director’s liability**
 
@@ -69849,6 +69857,7 @@ agent, amount, arrangement, assessment, associated person, Commissioner, company
 
 <details><summary>Amendment history</summary>
 
+- Section HD 15(2)(c): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section HD 15(8B) heading: inserted, on 29 March 2018, by [section 119(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175358) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HD 15(8B): inserted, on 29 March 2018, by [section 119(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175358) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HD 15(9) **company**: inserted, on 29 March 2018, by [section 119(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175358) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -69890,7 +69899,7 @@ agent, amount, arrangement, assessment, associated person, Commissioner, company
 
 **Bank or building society**
 
-(7) If a premium is paid by a registered bank, as defined in [section 2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989, or a building society on behalf of a person to the insurer or to some other person not carrying on a business in New Zealand through a fixed establishment in New Zealand,—
+(7) If a premium is paid by a registered bank, as defined in [section 2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989, or a building society on behalf of a person to the insurer or to some other person not carrying on a business in New Zealand through a fixed establishment in New Zealand,—
 
 - (a) the bank or building society is not an agent of the insurer; and
 - (b) the person who provides the bank or building society with the funds from which the premium is paid is an agent of the insurer.
@@ -69898,6 +69907,12 @@ agent, amount, arrangement, assessment, associated person, Commissioner, company
 agent, building society, business, fixed establishment, income, income tax, insured person, insurer, New Zealand, pay, premium, registered bank, return of income
 
 2004 No 35 s [FC 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section HD 16(7): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM1517426"></a>
 
@@ -83626,7 +83641,7 @@ core research and development activity, goods, New Zealand, research and develop
 - (c) to the extent to which the person is a research and development contractor for another person (**person B**) in relation to a research and development activity, if person B carries on a business in New Zealand through a fixed establishment in New Zealand:
 - (d) if the person is, or is directly or indirectly controlled by, or is associated with,—
   - (i) a Crown research institute:
-  - (ii) a district health board:
+  - (ii) Health New Zealand:
   - (iii) a tertiary education organisation, including a foreign tertiary education organisation:
   - (iv) Callaghan Innovation:
 - (e) if the person is a member of a joint venture or a partner in a partnership or has owner’s interests for a look-through company, and the person is not resident in New Zealand in the tax year:
@@ -83650,6 +83665,7 @@ associated, business, core research and development activity, exempt income, fix
 
 - Section LY 3: inserted, on 1 April 2019, by [section 10](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110287) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section LY 3(1)(d): replaced, on 1 April 2020, by [section 40(1)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110359) (and see [section 38](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153152) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LY 3(2)(d)(ii): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section LY 3(2)(d)(iii): replaced (with effect on 1 April 2019), on 23 March 2020, by [section 163(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217851) (and see [section 163(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217851) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section LY 3(2)(d)(iv): inserted (with effect on 1 April 2019), on 23 March 2020, by [section 163(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217851) (and see [section 163(8)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217851) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section LY 3(2)(f): inserted, on 1 April 2020, by [section 163(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217851) (and see [section 163(7)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217851) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -87694,7 +87710,7 @@ For the purposes of [section MX 1(1)(b)](#DLM6767134), a person meets the corpor
 - (b) there is no double tax agreement under which the person is treated as being resident in a foreign country or territory; and
 - (c) the person is not an entity established by or subject to—
   - (i) the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674):
-  - (ii) the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md):
+  - (ii) the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399):
   - (iii) the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630); and
 - (d) a total of less than 50% of the shares in the person are held by entities that are each—
   - (i) a public authority:
@@ -87709,6 +87725,7 @@ company, Crown Research Institute, double tax agreement, income year, listed com
 
 - Section MX 2: inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by [section 213(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391803) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MX 2(c)(i): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section MX 2(c)(ii): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -104547,7 +104564,7 @@ amount of tax, apply, attributing interest, FIF, pay, resident passive income, R
 
 **When this section does not apply**
 
-(2) This section does not apply to a custodial institution that is the specified operator of a designated settlement system under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363). The exclusion extends to a nominee or agent of the specified operator.
+(2) This section does not apply to a custodial institution that is the specified operator of a designated settlement system under the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363). The exclusion extends to a nominee or agent of the specified operator.
 
 **Obligation to withhold**
 
@@ -104566,7 +104583,7 @@ amount of tax, apply, attributing interest, FIF, pay, resident passive income, R
 (6) For the purposes of this section and [sections RE 4](#DLM1520200) and [RF 4](#DLM1520318), a **custodial institution** means an entity—
 
 - (a) that holds financial assets or financial instruments as a bare trustee on account for another person; and
-- (b) whose activities are supervised or regulated under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), or the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), or are supervised or regulated under corresponding legislation in another jurisdiction.
+- (b) whose activities are supervised or regulated under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), or the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), or are supervised or regulated under corresponding legislation in another jurisdiction.
 
 **Meaning of end investor**
 
@@ -104598,8 +104615,10 @@ amount, amount of tax, attributed PIE income, business, Commissioner, custodial 
 <details><summary>Amendment history</summary>
 
 - Section RE 10C: inserted, on 1 April 2020, by [section 181](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS268096) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section RE 10C(2): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section RE 10C(3): amended (with effect on 1 April 2020), on 30 March 2021, by [section 132(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352674) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section RE 10C(6)(b): replaced (with effect on 1 April 2020), on 30 March 2021, by [section 132(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352674) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section RE 10C(6)(b): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section RE 10C(7)(a)(ii): replaced (with effect on 1 April 2020), on 30 March 2022, by [section 161(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544159) (and see [section 161(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544159) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RE 10C(7B) heading: inserted (with effect on 1 April 2020), on 30 March 2022, by [section 161(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544159) (and see [section 161(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544159) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section RE 10C(7B): inserted (with effect on 1 April 2020), on 30 March 2022, by [section 161(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544159) (and see [section 161(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544159) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -108134,7 +108153,7 @@ amount of tax, Commissioner, employer, ESCT, ESCT rules, pay, PAYE, PAYE interme
 
 **Nature of account**
 
-(1) A PAYE intermediary’s trust account must be named as a trust account and established at a registered bank within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363).
+(1) A PAYE intermediary’s trust account must be named as a trust account and established at a registered bank within the meaning of the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363).
 
 **Deposits**
 
@@ -108170,6 +108189,7 @@ amount, amount of tax, Commissioner, employee, employer, employer's superannuati
 
 <details><summary>Amendment history</summary>
 
+- Section RP 6(1): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section RP 6(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 544(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178733) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 6(3)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 544(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178733) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 6(3)(d): amended (with effect on 1 April 2008), on 6 October 2009, by [section 544(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178733) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -113919,7 +113939,7 @@ In this Act, unless the context requires otherwise,—
 
 **registered as a charitable entity**
 
-**registered bank** means a registered bank as defined in [section 2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989
+**registered bank** means a registered bank as defined in [section 2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989
 
 **registered person** is defined in [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Services Tax Act 1985
 
@@ -116352,6 +116372,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **refundability cap**: inserted (with effect on 1 April 2019), on 25 March 2020, by [section 29(9)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) (and see [section 29(11)](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327215) for application) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
 - Section YA 1 **refundable tax credit**: replaced, on 1 April 2018, by [section 243(61)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **registered as a charitable entity**: repealed, on 1 July 2008, by [section 48(4)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328093) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section YA 1 **registered bank**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section YA 1 **reimbursement payment**: inserted (with effect on 1 April 2018), on 18 March 2019, by [section 278(32)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **reinsurance grandparenting start day**: inserted, on 1 July 2010, by [section 557(178)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **reinvestment profit**: repealed, on 1 April 2014, by [section 127(46)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -139452,9 +139473,11 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2021–22 Income Year) Order 2022](../../../secondary-legislation/pco-drafted/2022/151-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS690189) (SL 2022/151)
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Taxation (Cost of Living Payments) Act 2022 (2022 No 25): [Part 2](../2022/25-taxation-cost-of-living-payments-act-2022.md#LMS695021)
+
+[Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2021–22 Income Year) Order 2022](../../../secondary-legislation/pco-drafted/2022/151-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS690189) (SL 2022/151)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
@@ -139465,6 +139488,8 @@ Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 
 Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): [sections 26](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536405), [27](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536406)
 
 Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52): [Part 2](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602702)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 [Income Tax (Crown Regional Holdings Limited) Order 2021](../../../secondary-legislation/pco-drafted/2021/178-income-tax-crown-regional-holdings-limited-order-2021.md#LMS511590) (LI 2021/178)
 
