@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2022-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 March 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 26 June 1975
 
@@ -75,8 +75,9 @@ An Act to consolidate and amend the Parliamentary Commissioner (Ombudsman) Act 1
 (2) For the purposes of [Part 2](#DLM431296) of Schedule 1, a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) is a related company of—
 
 - (a) a Crown Research Institute if the Crown Research Institute, whether alone or together with any other Crown Research Institute, directly or indirectly owns, or controls the exercise of all the voting rights attaching to, the issued shares of the company (other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital):
-- (b) a district health board if the district health board, whether alone or together with any other district health board, directly or indirectly owns, or controls the exercise of all the voting rights attaching to, the issued shares of the company (other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital):
-- (c) a State enterprise if the State enterprise, whether alone or together with any other State enterprise, directly or indirectly owns, or controls the exercise of all the voting rights attaching to, the issued shares of the company (other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital).
+- (b) Health New Zealand if Health New Zealand, directly or indirectly owns, or controls the exercise of all the voting rights attaching to, the issued shares of the company (other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital):
+- (c) a State enterprise if the State enterprise, whether alone or together with any other State enterprise, directly or indirectly owns, or controls the exercise of all the voting rights attaching to, the issued shares of the company (other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital):
+- (d) the Māori Health Authority if the Māori Health Authority directly or indirectly owns, or controls the exercise of all the voting rights attaching to, the issued shares of the company (other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital).
 
 (3) *\[Repealed\]*
 
@@ -89,6 +90,8 @@ An Act to consolidate and amend the Parliamentary Commissioner (Ombudsman) Act 1
 - Section 2: replaced, on 10 April 1992, by section 2 of the Ombudsmen Amendment Act 1992 (1992 No 25).
 - section 2(1) **public service agencies**: inserted, on 7 August 2020, by [section 113](../2020/40-public-service-act-2020.md#LMS359111) of the Public Service Act 2020 (2020 No 40).
 - Section 2(2): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(2)(b): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2(2)(d): inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(3): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(4): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(5): repealed, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
@@ -328,9 +331,9 @@ Nothing in [section 13](#DLM431123) shall permit an Ombudsman to investigate any
 
 #### 15 House of Representatives may make rules for guidance of Ombudsmen
 
-(1) The House of Representatives may from time to time, if it thinks fit, make general rules for the guidance of the Ombudsmen in the exercise of their functions under this Act or under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or under the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md), and may at any time in like manner revoke or vary any such rules.
+(1) The House of Representatives may from time to time, if it thinks fit, make general rules for the guidance of the Ombudsmen in the exercise of their functions under this Act or under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or under the [Protected Disclosures (Protection of Whistleblowers) Act 2022](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS301281), and may at any time in like manner revoke or vary any such rules.
 
-(2) Any such rules may authorise an Ombudsman from time to time, in the public interest or in the interests of any person or public service agency or organisation, to publish reports relating generally to the exercise of his functions under this Act or under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or under the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md) or to any particular case or cases investigated by him, whether or not the matters to be dealt with in any such report have been the subject of a report to the House of Representatives under this Act.
+(2) Any such rules may authorise an Ombudsman from time to time, in the public interest or in the interests of any person or public service agency or organisation, to publish reports relating generally to the exercise of his functions under this Act or under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or under the [Protected Disclosures (Protection of Whistleblowers) Act 2022](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS301281) or to any particular case or cases investigated by him, whether or not the matters to be dealt with in any such report have been the subject of a report to the House of Representatives under this Act.
 
 (3) Rules under this section—
 
@@ -353,12 +356,12 @@ Nothing in [section 13](#DLM431123) shall permit an Ombudsman to investigate any
 
 <details><summary>Amendment history</summary>
 
+- Section 15(1): amended, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
 - Section 15(1): amended, on 22 October 2003, by [section 3](../2003/91-ombudsmen-amendment-act-2003.md#DLM218158) of the Ombudsmen Amendment Act 2003 (2003 No 91).
-- Section 15(1): amended, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 - Section 15(1): amended, on 1 July 1983, by section 2(1) of the Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
+- Section 15(2): amended, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
 - Section 15(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 15(2): amended, on 22 October 2003, by [section 3](../2003/91-ombudsmen-amendment-act-2003.md#DLM218158) of the Ombudsmen Amendment Act 2003 (2003 No 91).
-- Section 15(2): amended, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 - Section 15(2): amended, on 1 January 1987, by [section 27](../1986/114-constitution-act-1986.md#DLM94261) of the Constitution Act 1986 (1986 No 114).
 - Section 15(2): amended, on 1 July 1983, by section 2(2) of the Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
 - Section 15(3): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -748,8 +751,8 @@ No proceeding of an Ombudsman shall be held bad for want of form, and, except on
 
 (1) Subject to subsection (2),—
 
-- (a) no proceedings, civil or criminal, shall lie against any Ombudsman, or against any person holding any office or appointment under the Chief Ombudsman, for anything he may do or report or say in the course of the exercise or intended exercise of his functions under this Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md), unless it is shown that he acted in bad faith:
-- (b) no Ombudsman, and no such person as aforesaid, shall be called to give evidence in any court, or in any proceedings of a judicial nature, in respect of anything coming to his knowledge in the exercise of his functions under this Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md).
+- (a) no proceedings, civil or criminal, shall lie against any Ombudsman, or against any person holding any office or appointment under the Chief Ombudsman, for anything he may do or report or say in the course of the exercise or intended exercise of his functions under this Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or the [Protected Disclosures (Protection of Whistleblowers) Act 2022](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS301281), unless it is shown that he acted in bad faith:
+- (b) no Ombudsman, and no such person as aforesaid, shall be called to give evidence in any court, or in any proceedings of a judicial nature, in respect of anything coming to his knowledge in the exercise of his functions under this Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or the [Protected Disclosures (Protection of Whistleblowers) Act 2022](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS301281).
 
 (2) Nothing in subsection (1) applies in respect of proceedings for—
 
@@ -757,23 +760,27 @@ No proceeding of an Ombudsman shall be held bad for want of form, and, except on
 - (b) the offence of conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961; or
 - (c) the offence of attempting to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), or [105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961.
 
-(3) Anything said or any information supplied or any document, paper, or thing produced by any person in the course of any inquiry by or proceedings before an Ombudsman under this Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md) shall be privileged in the same manner as if the inquiry or proceedings were proceedings in a court.
+(3) Anything said or any information supplied or any document, paper, or thing produced by any person in the course of any inquiry by or proceedings before an Ombudsman under this Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or the [Protected Disclosures (Protection of Whistleblowers) Act 2022](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS301281) shall be privileged in the same manner as if the inquiry or proceedings were proceedings in a court.
 
-(4) For the purposes of [clause 3](../1992/105-defamation-act-1992.md#DLM281290) of Part 2 of Schedule 1 of the Defamation Act 1992, any report made by an Ombudsman under this Act, or under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), or under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), or under the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md), shall be deemed to be an official report made by a person holding an inquiry under the authority of the Parliament of New Zealand.
+(4) For the purposes of [clause 3](../1992/105-defamation-act-1992.md#DLM281290) of Part 2 of Schedule 1 of the Defamation Act 1992, any report made by an Ombudsman under this Act, or under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), or under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), or under the [Protected Disclosures (Protection of Whistleblowers) Act 2022](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS301281), shall be deemed to be an official report made by a person holding an inquiry under the authority of the Parliament of New Zealand.
 
 <details><summary>Amendment history</summary>
 
 - Section 26: replaced, on 1 July 1983, by section 5 of the Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
+- Section 26(1)(a): amended, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
 - Section 26(1)(a): amended, on 22 October 2003, by [section 5(1)](../2003/91-ombudsmen-amendment-act-2003.md#DLM218160) of the Ombudsmen Amendment Act 2003 (2003 No 91).
 - Section 26(1)(a): amended, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
+- Section 26(1)(b): amended, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
 - Section 26(1)(b): amended, on 22 October 2003, by [section 5(1)](../2003/91-ombudsmen-amendment-act-2003.md#DLM218160) of the Ombudsmen Amendment Act 2003 (2003 No 91).
 - Section 26(1)(b): amended, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 - Section 26(2)(a): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 26(2)(b): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 26(2)(c): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 26(3): amended, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
 - Section 26(3): amended, on 22 October 2003, by [section 5(1)](../2003/91-ombudsmen-amendment-act-2003.md#DLM218160) of the Ombudsmen Amendment Act 2003 (2003 No 91).
 - Section 26(3): amended, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 - Section 26(4): replaced, on 1 February 1993, by [section 56(1)](../1992/105-defamation-act-1992.md#DLM281277) of the Defamation Act 1992 (1992 No 105).
+- Section 26(4): amended, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
 - Section 26(4): amended, on 22 October 2003, by [section 5(2)](../2003/91-ombudsmen-amendment-act-2003.md#DLM218160) of the Ombudsmen Amendment Act 2003 (2003 No 91).
 
 </details>
@@ -855,12 +862,13 @@ No proceeding of an Ombudsman shall be held bad for want of form, and, except on
 
 #### 29 Annual report
 
-Without limiting the right of an Ombudsman to report at any other time, but subject to the provisions of subsection (7) of [section 22](#DLM431166) and to any rules for the guidance of the Ombudsmen made by the House of Representatives and for the time being in force, the Ombudsmen shall in each year make a report to the House of Representatives on the exercise of their functions under this Act and the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) and the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md).
+Without limiting the right of an Ombudsman to report at any other time, but subject to the provisions of subsection (7) of [section 22](#DLM431166) and to any rules for the guidance of the Ombudsmen made by the House of Representatives and for the time being in force, the Ombudsmen shall in each year make a report to the House of Representatives on the exercise of their functions under this Act and the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) and the [Protected Disclosures (Protection of Whistleblowers) Act 2022](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS301281).
 
 1962 No 10 s 25
 
 <details><summary>Amendment history</summary>
 
+- Section 29: amended, on 1 July 2022, by [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207) of the Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20).
 - Section 29: amended, on 22 October 2003, by [section 6](../2003/91-ombudsmen-amendment-act-2003.md#DLM218161) of the Ombudsmen Amendment Act 2003 (2003 No 91).
 - Section 29: amended, on 1 January 1987, by [section 27](../1986/114-constitution-act-1986.md#DLM94261) of the Constitution Act 1986 (1986 No 114).
 - Section 29: amended, on 1 July 1983, by section 6 of the Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
@@ -1131,8 +1139,6 @@ Serious Fraud Office
 
 Statistics New Zealand
 
-Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency
-
 Treasury
 
 <details><summary>Amendment history</summary>
@@ -1234,7 +1240,7 @@ Treasury
 - Schedule 1 Part 1 State Insurance Office: repealed, on 28 June 1990, by [section 21(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md) of the State Insurance Act 1990 (1990 No 36).
 - Schedule 1 Part 1 State Services Commission: repealed, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 1 Part 1 Statistics New Zealand: inserted, on 15 December 1994, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) of the Statistics Amendment Act 1994 (1994 No 159).
-- Schedule 1 Part 1 Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency: inserted, on 31 January 2018, by [clause 3](../../../secondary-legislation/pco-drafted/2017/293-ombudsmen-act-schedule-1te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery.md#DLM7495512) of the Ombudsmen Act (Schedule 1—Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency) Order 2017 (LI 2017/293).
+- Schedule 1 Part 1 Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency: repealed, on 1 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/152-ombudsmen-te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery-agency.md#LMS691657) of the Ombudsmen (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency Disestablishment) Order 2022 (SL 2022/152).
 - Schedule 1 Part 1 Tourist and Publicity Department: repealed, on 1 November 1991, by [section 18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395) of the New Zealand Tourism Board Act 1991 (1991 No 110).
 - Schedule 1 Part 1 Valuation Department: repealed, on 1 July 1998, by [section 14(1)(a)](../1998/70-valuation-department-restructuring-act-1998.md#DLM427790) of the Valuation Department (Restructuring) Act 1998 (1998 No 70).
 
@@ -1253,8 +1259,7 @@ Treasury
 | **Departmental agency** | **Host department** |
 | --- | --- |
 | Cancer Control Agency | Ministry of Health |
-| Health New Zealand | Ministry of Health |
-| Māori Health Authority | Ministry of Health |
+| Ministry for Disabled People | Ministry of Social Development |
 | Ministry for Ethnic Communities | Department of Internal Affairs |
 | National Emergency Management Agency | Department of the Prime Minister and Cabinet |
 | Office for Māori Crown Relations—Te Arawhiti | Ministry of Justice |
@@ -1262,8 +1267,9 @@ Treasury
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1A Health New Zealand: inserted, on 1 September 2021, by [clause 4](../../../secondary-legislation/pco-drafted/2021/187-ombudsmen-health-new-zealand-and-maori-health-authority-order-2021.md#LMS514787) of the Ombudsmen (Health New Zealand and Māori Health Authority) Order 2021 (LI 2021/187).
-- Schedule 1 Part 1A Māori Health Authority: inserted, on 1 September 2021, by [clause 4](../../../secondary-legislation/pco-drafted/2021/187-ombudsmen-health-new-zealand-and-maori-health-authority-order-2021.md#LMS514787) of the Ombudsmen (Health New Zealand and Māori Health Authority) Order 2021 (LI 2021/187).
+- Schedule 1 Part 1A Health New Zealand: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 1 Part 1A Māori Health Authority: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 1 Part 1A Ministry for Disabled People: inserted, on 1 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/140-ombudsmen-ministry-for-disabled-people-order-2022.md#LMS683260) of the Ombudsmen (Ministry for Disabled People) Order 2022 (SL 2022/140).
 - Schedule 1 Part 1A Ministry for Ethnic Communities: inserted, on 1 July 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/79-ombudsmen-ministry-for-ethnic-communities-order-2021.md#LMS474737) of the Ombudsmen (Ministry for Ethnic Communities) Order 2021 (LI 2021/79).
 
 </details>
@@ -1366,10 +1372,6 @@ Crown Research Institutes
 
 Dispute resolution panels established under [subpart 9](../2020/38-education-and-training-act-2020.md#LMS171838) of Part 3 of the Education and Training Act 2020
 
-District health boards
-
-District Health Boards New Zealand Incorporated
-
 Drug Free Sport New Zealand
 
 Earthquake Commission
@@ -1406,7 +1408,7 @@ Guardians of New Zealand Superannuation and any subsidiary of the Guardians of N
 
 Health and Disability Commissioner
 
-Health Promotion Agency
+Health New Zealand
 
 Health Quality and Safety Commission
 
@@ -1433,6 +1435,8 @@ Learning Media Limited
 Local Government Commission
 
 Management agencies under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), if they are corporate bodies, in their role under pest management plans or pathway management plans
+
+Māori Health Authority
 
 Māori Heritage Council
 
@@ -1472,7 +1476,7 @@ New Zealand Antarctic Institute
 
 New Zealand Artificial Limb Service
 
-New Zealand Blood Service
+New Zealand Blood and Organ Service
 
 New Zealand Conservation Authority
 
@@ -1542,9 +1546,13 @@ Radio New Zealand Limited
 
 Related companies of Crown Research Institutes (within the meaning of [section 2(2)(a)](#DLM430989))
 
-Related companies of district health boards (within the meaning of [section 2(2)(b)](#DLM430989))
+Related companies of Health New Zealand
+
+Related companies of the Māori Health Authority
 
 Related companies of State enterprises (within the meaning of [section 2(2)(c)](#DLM430989))
+
+Reserve Bank of New Zealand and any subsidiary of the Reserve Bank of New Zealand
 
 Retirement Commissioner
 
@@ -1661,8 +1669,8 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Decimal Currency Board: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 Dispute resolution panels established under subpart 9 of Part 3 of the Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 2 Dispute Resolution Services Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
-- Schedule 1 Part 2 District health boards: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Schedule 1 Part 2 District Health Boards New Zealand Incorporated: inserted, on 3 September 2007, by [clause 3](../../../secondary-legislation/pco-drafted/2007/191-ombudsmen-act-schedule-1-order-no-2-2007.md#DLM442446) of the Ombudsmen Act (Schedule 1) Order (No 2) 2007 (SR 2007/191).
+- Schedule 1 Part 2 District health boards: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 1 Part 2 District Health Boards New Zealand Incorporated: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1 Part 2 District Legal Services Committees: repealed, on 1 February 2001, by [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 (2000 No 42).
 - Schedule 1 Part 2 Drinking-water assessors appointed under section 69ZK of the Health Act 1956: repealed, on 15 November 2021, by [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952) of the Water Services Act 2021 (2021 No 36).
 - Schedule 1 Part 2 Drug Free Sport New Zealand: inserted, on 1 July 2007, by [section 61](../2006/58-sports-anti-doping-act-2006.md#DLM390404) of the Sports Anti-Doping Act 2006 (2006 No 58).
@@ -1706,7 +1714,8 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Health and Disability Commissioner: inserted, on 21 October 1994, by [section 76(3)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334174) of the Health and Disability Commissioner Act 1994 (1994 No 88).
 - Schedule 1 Part 2 Health Benefits Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 1 Part 2 Health Funding Authority: repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Schedule 1 Part 2 Health Promotion Agency: inserted, on 1 July 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+- Schedule 1 Part 2 Health New Zealand: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 1 Part 2 Health Promotion Agency: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1 Part 2 Health Quality and Safety Commission: inserted, on 9 November 2010, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Schedule 1 Part 2 Health Research Council of New Zealand: inserted, on 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 Part 2 Health Service Personnel Commission: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
@@ -1739,6 +1748,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Management agencies under the Biosecurity Act 1993: inserted, on 18 September 2012, by [section 89](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388546) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Schedule 1 Part 2 Management Council and Special Councils under the National Art Gallery, Museum, and War Memorial Act 1972: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 Maori Education Foundation: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
+- Schedule 1 Part 2 Māori Health Authority: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1 Part 2 Māori Heritage Council: inserted, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
 - Schedule 1 Part 2 Māori Heritage Council: amended, on 24 October 2019, by [section 102(2)(c)](../2019/56-statutes-amendment-act-2019.md#LMS59036) of the Statutes Amendment Act 2019 (2019 No 56).
 - Schedule 1 Part 2 Māori Purposes Fund Board: amended, on 24 October 2019, by [section 102(2)(d)](../2019/56-statutes-amendment-act-2019.md#LMS59036) of the Statutes Amendment Act 2019 (2019 No 56).
@@ -1775,7 +1785,8 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 New Zealand Army: repealed, on 1 July 1993, by section 5(2)(a) of the Ombudsmen Amendment Act 1993 (1993 No 34).
 - Schedule 1 Part 2 New Zealand Artificial Limb Board: inserted, on 1 April 1990, by [section 40(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Schedule 1 Part 2 New Zealand Artificial Limb Service: amended, on 5 December 2013, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Schedule 1 Part 2 New Zealand Blood Service: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Schedule 1 Part 2 New Zealand Blood and Organ Service: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 1 Part 2 New Zealand Blood Service: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1 Part 2 New Zealand Conservation Authority: inserted, on 10 April 1990, by [section 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Schedule 1 Part 2 New Zealand Council for Recreation and Sport: repealed, on 1 April 1987, by [section 40(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/13-recreation-and-sport-act-1987.md) of the Sport, Fitness, and Leisure Act 1987 (1987 No 13).
 - Schedule 1 Part 2 New Zealand Defence Council: repealed, on 1 July 1993, by section 5(2)(b) of the Ombudsmen Amendment Act 1993 (1993 No 34).
@@ -1847,12 +1858,14 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Related companies of Crown health enterprises: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 - Schedule 1 Part 2 Related companies of Crown Research Institutes: inserted, on 1 July 1992, by [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666) of the Crown Research Institutes Act 1992 (1992 No 47).
 - Schedule 1 Part 2 Related companies of Crown Research Institutes: amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
-- Schedule 1 Part 2 Related companies of district health boards: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Schedule 1 Part 2 Related companies of district health boards: amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Schedule 1 Part 2 Related companies of district health boards (within the meaning of section 2(2)(b)): repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 1 Part 2 Related companies of Health New Zealand: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1 Part 2 Related companies of hospital and health services: repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Schedule 1 Part 2 Related companies of the Māori Health Authority: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1 Part 2 Related companies of State enterprises: inserted, on 10 April 1992, by section 3 of the Ombudsmen Amendment Act 1992 (1992 No 25).
 - Schedule 1 Part 2 Related companies of State enterprises: amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Schedule 1 Part 2 Research and Education Advanced Network New Zealand Limited: repealed, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Schedule 1 Part 2 Reserve Bank of New Zealand and any subsidiary of the Reserve Bank of New Zealand: inserted, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Schedule 1 Part 2 Residual Health Management Unit: repealed, on 17 May 2005, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 - Schedule 1 Part 2 Retirement Commissioner: inserted, on 1 April 1994, by section 20 of the Retirement Income Act 1993 (1993 No 148).
 - Schedule 1 Part 2 Road Traffic Safety Research Council: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
@@ -2224,11 +2237,19 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
+
+[Ombudsmen (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency Disestablishment) Order 2022](../../../secondary-legislation/pco-drafted/2022/152-ombudsmen-te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery-agency.md#LMS691651) (SL 2022/152)
+
+[Ombudsmen (Ministry for Disabled People) Order 2022](../../../secondary-legislation/pco-drafted/2022/140-ombudsmen-ministry-for-disabled-people-order-2022.md#LMS683253) (SL 2022/140)
+
+Protected Disclosures (Protection of Whistleblowers) Act 2022 (2022 No 20): [section 40](../2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md#LMS310207)
+
 [Ombudsmen (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022](../../../secondary-legislation/pco-drafted/2022/43-ombudsmen-executive-board-for-the-elimination-of-family-violence-and-sexual.md#LMS641476) (SL 2022/43)
 
 Water Services Act 2021 (2021 No 36): [section 206(1)](../2021/36-water-services-act-2021.md#LMS374952)
 
-[Ombudsmen (Health New Zealand and Māori Health Authority) Order 2021](../../../secondary-legislation/pco-drafted/2021/187-ombudsmen-health-new-zealand-and-maori-health-authority-order-2021.md#LMS514780) (LI 2021/187)
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 [Ombudsmen (Ministry for Ethnic Communities) Order 2021](../../../secondary-legislation/pco-drafted/2021/79-ombudsmen-ministry-for-ethnic-communities-order-2021.md#LMS474731) (LI 2021/79)
 
@@ -2280,8 +2301,6 @@ Families Commission Act Repeal Act 2018 (2018 No 10): [section 11](https://githu
 
 [Ombudsmen Act (Schedule 1—Oranga Tamariki—Ministry for Children) Order 2017](../../../secondary-legislation/pco-drafted/2017/301-ombudsmen-act-schedule-1oranga-tamarikiministry-for-children-order-2017.md#DLM7518310) (LI 2017/301)
 
-[Ombudsmen Act (Schedule 1—Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency) Order 2017](../../../secondary-legislation/pco-drafted/2017/293-ombudsmen-act-schedule-1te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery.md#DLM7495506) (LI 2017/293)
-
 Education (Update) Amendment Act 2017 (2017 No 20): [section 161(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
@@ -2322,11 +2341,11 @@ WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
-[Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013](../../../secondary-legislation/pco-drafted/2013/291-ombudsmen-act-schedule-1crown-irrigation-investments-limited-order-2013.md#DLM5314400) (SR 2013/291)
-
 Psychoactive Substances Act 2013 (2013 No 53): [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149)
 
 Public Finance Amendment Act 2013 (2013 No 50): [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333)
+
+[Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013](../../../secondary-legislation/pco-drafted/2013/291-ombudsmen-act-schedule-1crown-irrigation-investments-limited-order-2013.md#DLM5314400) (SR 2013/291)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
@@ -2334,11 +2353,11 @@ Callaghan Innovation Act 2012 (2012 No 94): [section 21](../2012/94-callaghan-in
 
 State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346): [clause 4](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898507)
 
-[Ombudsmen Act (Schedule 1—The Network for Learning Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/223-ombudsmen-act-schedule-1the-network-for-learning-limited-order-2012.md#DLM4673906) (SR 2012/223)
-
 Biosecurity Law Reform Act 2012 (2012 No 73): [section 89](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388546)
 
 [Ombudsmen Act (Schedule 1—Tāmaki Redevelopment Company Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/251-ombudsmen-act-schedule-1tamaki-redevelopment-company-limited-order-2012.md#DLM4693007) (SR 2012/251)
+
+[Ombudsmen Act (Schedule 1—The Network for Learning Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/223-ombudsmen-act-schedule-1the-network-for-learning-limited-order-2012.md#DLM4673906) (SR 2012/223)
 
 State-Owned Enterprises Amendment Act 2012 (2012 No 44): [section 6](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326323)
 
@@ -2403,8 +2422,6 @@ State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330): [clause
 State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/273-state-owned-enterprises-asure-new-zealand-limited-order-2007.md)
 
 Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
-
-[Ombudsmen Act (Schedule 1) Order (No 2) 2007](../../../secondary-legislation/pco-drafted/2007/191-ombudsmen-act-schedule-1-order-no-2-2007.md#DLM442438) (SR 2007/191)
 
 [Ombudsmen Act (Schedule 1) Order 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/164-ombudsmen-act-schedule-1-order-2007.md) (SR 2007/164)
 
