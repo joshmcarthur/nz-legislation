@@ -10,7 +10,9 @@ gazetted: "2012-09-06"
 
 # Reserve Bank of New Zealand (Designated Settlement System—NZClear) Order 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/258-reserve-bank-of-new-zealand-designated-settlement-systemnzclear-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/258-reserve-bank-of-new-zealand-designated-settlement-systemnzclear-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/258-reserve-bank-of-new-zealand-designated-settlement-systemnzclear-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/258/en/2012-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/258-reserve-bank-of-new-zealand-designated-settlement-systemnzclear-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/258-reserve-bank-of-new-zealand-designated-settlement-systemnzclear-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/258-reserve-bank-of-new-zealand-designated-settlement-systemnzclear-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/258/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2022
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 3rd day of September 2012
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 156N](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the Reserve Bank of New Zealand Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the advice of the Minister of Finance and the Minister of Commerce given in accordance with a joint recommendation of the Reserve Bank of New Zealand and the Financial Markets Authority, makes the following order.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Reserve Bank of New Zealand.
+
+Pursuant to [section 156N](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the advice of the Minister of Finance and the Minister of Commerce given in accordance with a joint recommendation of the Reserve Bank of New Zealand and the Financial Markets Authority, makes the following order.
 
 **Order**
 
@@ -52,7 +60,13 @@ This order comes into force on the 28th day after the date of its notification i
 
 **NZCSD Limited** means New Zealand Central Securities Depository Limited.
 
-(2) Any term that is defined in the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) and used, but not defined, in this order has the same meaning as in that Act.
+(2) Any term that is defined in the [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) and used, but not defined, in this order has the same meaning as in that Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3(2): amended, on 1 July 2022, by [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM4697525"></a>
 
@@ -120,7 +134,7 @@ The designation of the NZClear settlement system as a designated settlement syst
   - (iv) to any delegation or assignment by the specified operator of any of its material powers, discretions, rights, and obligations, other than as advised to the joint regulators before the day on which this order comes into force; or
   - (v) of any of the senior management with responsibility for the operation of the NZClear settlement system; and
 - (g) that the NZClear contact person notifies the joint regulators a reasonable time before a new delegation or assignment of any of the specified operator's material powers, discretions, rights, and obligations is made; and
-- (h) that the NZClear contact person notifies the joint regulators a reasonable time before exercising the waiver power currently contained in rule 21.2.1(b) of the NZClear System Rules, if the waiver relates to any matters set out in [section 156Q(2)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202032) of the Reserve Bank of New Zealand Act 1989; and
+- (h) that the NZClear contact person notifies the joint regulators a reasonable time before exercising the waiver power currently contained in rule 21.2.1(b) of the NZClear System Rules, if the waiver relates to any matters set out in [section 156Q(2)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202032) of the Banking (Prudential Supervision) Act 1989; and
 - (i) that, at the intervals and for the reporting periods required by the joint regulators, the specified operator—
   - (i) publishes an audit report on the NZClear settlement system; and
   - (ii) publishes a self-assessment carried out against the required standards; and
@@ -130,6 +144,12 @@ The designation of the NZClear settlement system as a designated settlement syst
     - (C) the operational performance of the NZClear settlement system; and
     - (D) the governance of the NZClear settlement system; and
     - (E) any changes that have been made to the risk management framework and the reason for those changes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 1(h): amended, on 1 July 2022, by [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM4697531"></a>
 
@@ -150,26 +170,26 @@ In this schedule,—
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM4697543"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order comes into force on the 28th day after the date of its notification in the *Gazette*.
-
-[Part 5C](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the Reserve Bank of New Zealand Act 1989 provides for the designation of settlement systems and gives statutory backing for finality of settlement and netting through a designated settlement system. Part 5C also makes the Reserve Bank and the Financial Markets Authority joint regulators of designated settlement systems. Designation under Part 5C is an opt-in regime, requiring a person to apply for a settlement system to be designated.
-
-In this order, the NZClear settlement system is declared to be a designated settlement system for the purposes of [Part 5C](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599). The order also specifies—
-
-- the document that evidences the rules of the NZClear settlement system:
-- the specified operator of the NZClear settlement system:
-- the contact person for the NZClear settlement system:
-- conditions to which the designation of the NZClear settlement system as a designated settlement system is subject:
-- that the Reserve Bank of New Zealand is the operator of, and a participant in, the NZClear settlement system.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 6 September 2012.
 
-This order is administered by the Reserve Bank of New Zealand.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Reserve Bank of New Zealand (Designated Settlement System—NZClear) Order 2012 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(2)](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
