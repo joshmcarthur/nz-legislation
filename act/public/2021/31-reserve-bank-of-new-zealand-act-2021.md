@@ -9,11 +9,19 @@ assent: "2021-08-16"
 
 # Reserve Bank of New Zealand Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/31/en/2021-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/31/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2022
 
 **Assent:** 16 August 2021
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Treasury.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -44,6 +52,12 @@ This Act is the Reserve Bank of New Zealand Act 2021.
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): this Act (except section 6, subpart 6 of Part 6, and Schedule 1) brought into force, on 1 July 2022, by [clause 2](../../../secondary-legislation/pco-drafted/2022/145-reserve-bank-of-new-zealand-act-2021-commencement-order-2022.md#LMS684340) of the Reserve Bank of New Zealand Act 2021 Commencement Order 2022 (SL 2022/145).
+
+</details>
 
 <a id="LMS287015"></a>
 
@@ -2908,7 +2922,7 @@ The Bank must—
 
 (3) Nothing in subsection (2) applies in respect of proceedings for—
 
-- (a) an offence under section [78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), [105B](../1961/43-crimes-act-1961.md#DLM328758), or [105F](../1961/43-crimes-act-1961.md#DLM6650930) of the Crimes Act 1961 or an offence under [section 270](#LMS320923) or [289](#LMS343636) of this Act; or
+- (a) an offence under [section 78](../1961/43-crimes-act-1961.md#DLM328526), [78AA(1)](../1961/43-crimes-act-1961.md#DLM7453603), [78A(1)](../1961/43-crimes-act-1961.md#DLM328528), [105](../1961/43-crimes-act-1961.md#DLM328753), [105A](../1961/43-crimes-act-1961.md#DLM328755), [105B](../1961/43-crimes-act-1961.md#DLM328758), or [105F](../1961/43-crimes-act-1961.md#DLM6650930) of the Crimes Act 1961 or an offence under [section 270](#LMS320923) or [289](#LMS343636) of this Act; or
 - (b) the offence of conspiring to commit an offence referred to in paragraph (a); or
 - (c) the offence of attempting to commit an offence referred to in paragraph (a).
 
@@ -6390,7 +6404,7 @@ After [section 9(2)](../2011/5-financial-markets-authority-act-2011.md#DLM323106
 
 > (2A) The function in subsection (1)(f) includes acting as a member of the Council of Financial Regulators and as chairperson of the council (jointly with the Reserve Bank or in accordance with section 287(2) of the Reserve Bank of New Zealand Act 2021).
 
-In Schedule 1, [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3232237), replace “Reserve Bank of New Zealand Act 1989” with “Banking (Prudential Supervision) Act 1989”.
+In [Schedule 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235), Part 2, replace “Reserve Bank of New Zealand Act 1989” with “Banking (Prudential Supervision) Act 1989”.
 
 <a id="LMS298053"></a>
 
@@ -6504,7 +6518,7 @@ In [section 202(3)](../2006/55-insolvency-act-2006.md#DLM386961), replace “Res
 
 #### Insolvency (Cross-border) Act 2006 (2006 No 57)
 
-In Schedule 1, Article 1(2), replace “Reserve Bank of New Zealand Act 1989” with “Banking (Prudential Supervision) Act 1989”.
+In [Schedule 1](../2006/57-insolvency-cross-border-act-2006.md#DLM389648), Article 1(2), replace “Reserve Bank of New Zealand Act 1989” with “Banking (Prudential Supervision) Act 1989”.
 
 <a id="LMS369976"></a>
 
@@ -6928,20 +6942,22 @@ In [regulation 221(2)(a)](../../../secondary-legislation/pco-drafted/2018/202-so
 
 In [regulation 221(2)(f)](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS96796), replace “established under the Reserve Bank of New Zealand Act 1989” with “continued under the Reserve Bank of New Zealand Act 2021”.
 
-**Legislative history**
+**Notes**
 
-2020-07-28 Introduction (Bill 315–1)
+### 1 General
 
-2020-12-08 First reading and referral to Finance and Expenditure Committee
+This is a consolidation of the Reserve Bank of New Zealand Act 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2021-06-08 Reported from Finance and Expenditure Committee (Bill 315–2)
+### 2 Legal status
 
-2021-06-23 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2021-08-03 Committee of the whole House (Bill 315–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2021-08-10 Third reading
+### 3 Editorial and format changes
 
-2021-08-16 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Treasury.
+### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 Commencement Order 2022 (SL 2022/145): [clause 2](../../../secondary-legislation/pco-drafted/2022/145-reserve-bank-of-new-zealand-act-2021-commencement-order-2022.md#LMS684340)
