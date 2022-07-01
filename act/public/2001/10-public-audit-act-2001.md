@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 6 April 2001
 
@@ -296,9 +296,15 @@ The provisions set out in [Schedule 3](#DLM89103) apply to the Auditor-General, 
 
 (2) An audit under this section may relate to 1 or more public entities.
 
-(3) Subsection (1)(a) does not apply to the Reserve Bank of New Zealand or any registered bank (as defined in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989).
+(3) Subsection (1)(a) does not apply to any registered bank (as defined in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989).
 
 (4) If subsection (1)(a) applies and there is an applicable government or local authority policy to which the public entity is required to adhere, the examination is to be limited to the extent to which activities are being carried out effectively and efficiently in a manner consistent with that policy.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(3): replaced, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM88599"></a>
 
@@ -312,9 +318,15 @@ The Auditor-General may, with the agreement of a public entity, perform for that
 
 (1) The Auditor-General may inquire, either on request or on the Auditor-General’s own initiative, into any matter concerning a public entity’s use of its resources.
 
-(2) Subsection (1) does not apply to the Reserve Bank of New Zealand or any registered bank (as defined in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989).
+(2) Subsection (1) does not apply to any registered bank (as defined in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989).
 
 (3) If subsection (1) applies and there is an applicable government or local authority policy to which the public entity is required to adhere, the inquiry is to be limited to the extent to which the public entity is using its resources in a manner consistent with that policy.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(2): replaced, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 ### Audits of other entities
 
@@ -1079,6 +1091,8 @@ Game Animal Council
 
 Heritage New Zealand Pouhere Taonga
 
+Māori Health Authority
+
 Maori Purposes Fund Board
 
 Maori Soldiers Trust
@@ -1101,7 +1115,7 @@ New Zealand Registered Architects’ Board
 
 New Zealand Vice Chancellors’ Committee
 
-Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund
+Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund
 
 Ngāti Whakaue Education Endowment Trust Board
 
@@ -1169,6 +1183,7 @@ Workforce development councils established under [section 363](../2020/38-educat
 - Schedule 2 Engineers Registration Board: repealed, on 1 January 2004, by [section 75(4)](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145125) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 - Schedule 2 Game Animal Council: inserted, on 28 November 2013, by [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502) of the Game Animal Council Act 2013 (2013 No 98).
 - Schedule 2 Heritage New Zealand Pouhere Taonga: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Schedule 2 Māori Health Authority: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 2 Māori Television Service: inserted, on 8 May 2003, by [section 60](../2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md#DLM194564) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21).
 - Schedule 2 Maori Trustee: repealed, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Schedule 2 Montfort Trimble Foundation: inserted, on 11 December 2003, by [section 26](../../local/2003/5-masterton-district-council-montfort-trimble-foundation-act-2003.md#DLM88364) of the Masterton District Council (Montfort Trimble Foundation) Act 2003 (2003 No 5 (L)).
@@ -1698,7 +1713,7 @@ The Auditor-General must not do any of the following without the written approva
 
 <a id="DLM2017689"></a>
 
-#### Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Act 1945 (1945 No 33)
+#### Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund Act 1945 (1945 No 33)
 
 *Amendment(s) incorporated in the [Act(s)](../1945/33-ngarimu-v-c-and-28th-maori-battalion-memorial-scholarship-fund-act-1945.md#DLM238748)*.
 
@@ -1991,6 +2006,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
