@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2022-02-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 February 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 8 December 1998
 
@@ -5309,7 +5309,7 @@ whether or not the person has consented to the taking of the specimen and whethe
 
 (6) If a blood specimen is taken under this section from a person who is unconscious, the health practitioner or medical officer who took the specimen must notify the person in writing as soon as practicable that the specimen was taken under this section for evidential purposes.
 
-(7) No civil or criminal proceedings may be taken against the Crown, a district health board, or any other person in respect of the taking of a blood specimen under this section, or in respect of the sending of a blood specimen to an approved laboratory, on the ground of lack of consent of a person whose consent to the taking of the blood specimen would have been otherwise required by law if this section had not been enacted.
+(7) No civil or criminal proceedings may be taken against the Crown, Health New Zealand, or any other person in respect of the taking of a blood specimen under this section, or in respect of the sending of a blood specimen to an approved laboratory, on the ground of lack of consent of a person whose consent to the taking of the blood specimen would have been otherwise required by law if this section had not been enacted.
 
 (8) Nothing in subsection (7) applies to any proceeding on the ground of any negligent act or omission in the taking of a blood specimen.
 
@@ -5347,6 +5347,7 @@ whether or not the person has consented to the taking of the specimen and whethe
 - Section 73(5)(a): substituted, on 1 November 2009, by [section 17](../2009/17-land-transport-amendment-act-2009.md#DLM2014939) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 73(5)(a): amended, on 7 November 2018, by [section 12(7)](../2016/77-land-transport-amendment-act-2016.md#DLM6984124) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 73(6): amended, on 7 November 2018, by [section 12(8)](../2016/77-land-transport-amendment-act-2016.md#DLM6984124) of the Land Transport Amendment Act 2016 (2016 No 77).
+- Section 73(7): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 73(7): amended, on 5 November 2011, by [section 34(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231199) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 73(7): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
@@ -9627,11 +9628,11 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 1993 No 88 s 32
 
-2022-09-16
+2022-10-20
 
 [Land Transport Act 1998](#DLM433612)
 
-Subsections 139(8) to (13) and the heading above subsection (8) are repealed (by section 139(13)) when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) That notice was renewed on 16 June 2022 and now expires on 16 September 2022 (Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2022) (https://gazette.govt.nz/notice/id/2022-sl2326), UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Subsections 139(8) to (13) and the heading above subsection (8) are repealed (by section 139(13)) when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) That notice was renewed on 15 September 2022 and now expires on 20 October 2022 (Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2022) (https://gazette.govt.nz/notice/id/2022-sl3849), UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -13526,11 +13527,11 @@ OIC
 
 1962 No 135 [s 192](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
-2022-09-16
+2022-10-20
 
 [Land Transport Act 1998](#DLM433612)
 
-Subsections 210(4) to (7) and the heading above subsection (4) are repealed (by section 210(7)) when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) That notice was renewed on 16 June 2022 and now expires on 16 September 2022 (Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2022) (https://gazette.govt.nz/notice/id/2022-sl2326), UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Subsections 210(4) to (7) and the heading above subsection (4) are repealed (by section 210(7)) when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) That notice was renewed on 15 September 2022 and now expires on 20 October 2022 (Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2022) (https://gazette.govt.nz/notice/id/2022-sl3849), UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -16123,6 +16124,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2): [Part 1](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536384)
 
