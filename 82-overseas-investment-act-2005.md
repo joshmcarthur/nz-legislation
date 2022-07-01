@@ -9,9 +9,9 @@ assent: "2005-06-21"
 
 # Overseas Investment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 21 June 2005
 
@@ -4797,11 +4797,11 @@ A statutory manager has, and may exercise, all of the powers conferred on a liqu
 
 (1) This section applies if a person who will be made subject to statutory management by an order under [section 95](#LMS358857) is any of the following:
 
-- (a) a registered bank (within the meaning of [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989):
-- (b) a covered bond SPV (within the meaning of [section 139B](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM5828722) of the Reserve Bank of New Zealand Act 1989):
+- (a) a registered bank (within the meaning of [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989):
+- (b) a covered bond SPV (within the meaning of [section 139B](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM5828722) of the Banking (Prudential Supervision) Act 1989):
 - (c) a licensed insurer (within the meaning of [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010):
 - (d) a non-bank deposit taker (within the meaning of NBDT in [section 5](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918989) of the Non-bank Deposit Takers Act 2013):
-- (e) an operator of a designated settlement system (within the meaning of [section 156N](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the Reserve Bank of New Zealand Act 1989).
+- (e) an operator of a designated settlement system (within the meaning of [section 156N](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the Banking (Prudential Supervision) Act 1989).
 
 (2) The Minister must consult the Reserve Bank before making a recommendation under [section 96](#LMS358859).
 
@@ -4828,6 +4828,9 @@ A statutory manager has, and may exercise, all of the powers conferred on a liqu
 <details><summary>Amendment history</summary>
 
 - Section 111: inserted, on 16 June 2020, by [section 52](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342559) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 111(1)(a): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 111(1)(b): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 111(1)(e): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -7890,6 +7893,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [Part 15](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504334)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 [Overseas Investment Amendment Act 2021](../2021/17-overseas-investment-amendment-act-2021.md#LMS342654) (2021 No 17)
 
