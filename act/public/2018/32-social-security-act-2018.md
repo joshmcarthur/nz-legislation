@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 28 September 2018
 
@@ -1331,7 +1331,7 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
   - (iii) would be eligible to receive one of those grants were it not for the level of income of P or of P’s parent or parents or spouse or partner; or
 - (c) P is a resident assessed as requiring care in respect of whom a funder is paying some or all of the cost of contracted care services under [section 54](33-residential-care-and-disability-support-services-act-2018.md#LMS41641), [55](33-residential-care-and-disability-support-services-act-2018.md#LMS41642), [56](33-residential-care-and-disability-support-services-act-2018.md#LMS41647), [57](33-residential-care-and-disability-support-services-act-2018.md#LMS41648), or [58](33-residential-care-and-disability-support-services-act-2018.md#LMS41649) of the Residential Care and Disability Support Services Act 2018; or
 - (d) P has a psychiatric, intellectual, physical, or sensory disability, and—
-  - (i) P’s accommodation costs are wholly or partly funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); or
+  - (i) P’s accommodation costs are wholly or partly funded under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
   - (ii) P’s care (other than care in P’s own home) is funded wholly or partly under that Act; or
 - (e) P is receiving New Zealand superannuation or a veteran’s pension and the total income of P and P’s spouse or partner (if any) is more than the applicable amount specified in Part 2 of [Schedule 5](#DLM6784890).
 
@@ -1340,6 +1340,7 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
 <details><summary>Amendment history</summary>
 
 - Section 67(b)(i): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 67(d)(i): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -1435,7 +1436,7 @@ In this subpart, [section 220](#LMS4643), and [Part 8](#LMS4728) of Schedule 4, 
 - (c) the person is aged 65 years or over, is a qualifying person as defined in [section 12](33-residential-care-and-disability-support-services-act-2018.md#LMS41555) of the Residential Care and Disability Support Services Act 2018, and must under [section 17](33-residential-care-and-disability-support-services-act-2018.md#LMS41563) of that Act pay a contribution based on income towards the cost of that person’s LTR contracted care that is less than the maximum contribution (as defined in [section 15(2)](33-residential-care-and-disability-support-services-act-2018.md#LMS41561) of that Act); or
 - (ca) the person is aged 50 to 64 years, is a 50+ single person as defined in [section 21](33-residential-care-and-disability-support-services-act-2018.md#LMS41571) of the Residential Care and Disability Support Services Act 2018, and is under [section 22](33-residential-care-and-disability-support-services-act-2018.md#LMS41574) of that Act liable to make a contribution based on income towards the cost of the person’s LTR contracted care that is less than the maximum contribution (as defined in [section 15(2)](33-residential-care-and-disability-support-services-act-2018.md#LMS41561) of that Act); or
 - (d) neither paragraph (c) nor paragraph (ca) applies to the person, and the person is—
-  - (i) receiving, in relation to the person’s disability or long-term chronic health condition, residential care services that are partly funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); and
+  - (i) receiving, in relation to the person’s disability or long-term chronic health condition, residential care services that are partly funded under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); and
   - (ii) contributing to the cost of those services by a payment redirected under [section 339(1)(a) or (c)(i)](#DLM6783824), or [sections 341](#DLM6783826) and [344](#DLM6783831), of this Act; or
 - (e) the person has made, and not revoked, an election not to receive the payment (*see* [section 73](#LMS4445)).
 
@@ -1448,6 +1449,7 @@ In this subpart, [section 220](#LMS4643), and [Part 8](#LMS4728) of Schedule 4, 
 - Section 72(2)(c): replaced, on 1 May 2019, by [section 4](../2019/13-social-security-winter-energy-payment-amendment-act-2019.md#LMS165796) of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
 - Section 72(2)(ca): inserted, on 1 May 2019, by [section 4](../2019/13-social-security-winter-energy-payment-amendment-act-2019.md#LMS165796) of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
 - Section 72(2)(d): replaced, on 1 May 2019, by [section 4](../2019/13-social-security-winter-energy-payment-amendment-act-2019.md#LMS165796) of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
+- Section 72(2)(d)(i): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -1665,11 +1667,17 @@ In this subpart, **disability** has the same meaning as in [section 21(1)(h)](..
 - (a) expenses arising from the disability of a person who is a resident assessed as requiring care in respect of whom a funder is paying some or all of the cost of contracted care services under [section 54](33-residential-care-and-disability-support-services-act-2018.md#LMS41641), [55](33-residential-care-and-disability-support-services-act-2018.md#LMS41642), [56](33-residential-care-and-disability-support-services-act-2018.md#LMS41647), [57](33-residential-care-and-disability-support-services-act-2018.md#LMS41648), or [58](33-residential-care-and-disability-support-services-act-2018.md#LMS41649) of the Residential Care and Disability Support Services Act 2018; or
 - (b) expenses arising from the disability of a person that are costs of residential care services provided to the person if—
   - (i) the person has a psychiatric, intellectual, physical, or sensory disability; and
-  - (ii) the person’s accommodation costs or care (other than care in the person’s own home) is wholly or partly funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md).
+  - (ii) the person’s accommodation costs or care (other than care in the person’s own home) is wholly or partly funded under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399).
 
 (2) Regulations made under [section 426](#DLM6783996) (use of disability allowance to fund specified expenses) must not be inconsistent with this section.
 
 1964 No 136 [s 69C(2B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 86(b)(ii): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM6783283"></a>
 
@@ -1836,14 +1844,21 @@ The purpose of temporary additional support is to provide temporary financial as
 
 (2) However, temporary additional support must not be granted in respect of the cost of residential care services supplied to a person who has a psychiatric, intellectual, physical, or sensory disability if—
 
-- (a) the person’s accommodation costs are wholly or partly funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); or
-- (b) the person’s care (other than care in the person’s own home) is wholly or partly funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md).
+- (a) the person’s accommodation costs are wholly or partly funded under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
+- (b) the person’s care (other than care in the person’s own home) is wholly or partly funded under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399).
 
 (3) Temporary additional support granted under subsection (1) must be granted in the prescribed amount and for the prescribed period.
 
 (4) This section is subject to [clause 20](#DLM6784846) (how commitments for temporary additional support may be affected by debt, or health or disability, insurance payment) of [Schedule 3](#DLM6784812).
 
 1964 No 136 [s 61G(2), (3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 96(2)(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 96(2)(b): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM6783292"></a>
 
@@ -2169,9 +2184,15 @@ An obligation applies from the time that the benefit in question is paid, except
 - (a) give MSD details of an existing suitable bank account held by the applicant or beneficiary; or
 - (b) open a bank account, if the applicant or beneficiary does not hold one, and give MSD details of it.
 
-(2) **Bank account**, in this section, means an account with a bank that is a registered bank (as defined in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989), a private savings bank, a credit union, a building society, or a non-bank deposit taker (as defined in [section 5](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918989) of the Non-bank Deposit Takers Act 2013).
+(2) **Bank account**, in this section, means an account with a bank that is a registered bank (as defined in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989), a private savings bank, a credit union, a building society, or a non-bank deposit taker (as defined in [section 5](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918989) of the Non-bank Deposit Takers Act 2013).
 
 1964 No 136 [s 82(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); 1994 No 166 [s 184A(4)](../1994/166-tax-administration-act-1994.md#DLM358789); 2006 No 40 [s 221(4)](../2006/40-kiwisaver-act-2006.md#DLM379470)
+
+<details><summary>Amendment history</summary>
+
+- Section 111(2): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 ### General obligations: supplying tax file number
 
@@ -7262,11 +7283,12 @@ An applicant or beneficiary or other person may appeal to the appeal authority a
 This Act does not affect appeals under other enactments to the appeal authority (or appeals in respect of determinations by the appeal authority of those appeals), for example,—
 
 - (a) appeals under [section 133](../1992/76-housing-restructuring-act-1992.md#DLM6091028), and in accordance with regulations made under [section 136](../1992/76-housing-restructuring-act-1992.md#DLM5772851), of the Public and Community Housing Management Act 1992; or
-- (b) appeals provided for by regulations made, or deemed to have been made, under [section 92(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000.
+- (b) appeals provided for by regulations made, or deemed to have been made, under [section 102(1)(i)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575629) of the Pae Ora (Healthy Futures) Act 2022.
 
 <details><summary>Amendment history</summary>
 
 - Section 402(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 402(b): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -10965,7 +10987,7 @@ In this Act, unless the context otherwise requires,—
 **hospital**—
 
 - (a) means a hospital care institution as defined in [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001; but
-- (b) in [sections 206](#DLM6783545) and [207](#DLM6783547), means a hospital operated by a district health board within the meaning of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
+- (b) in [sections 206](#DLM6783545) and [207](#DLM6783547), means a hospital operated by Health New Zealand within the meaning of [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
 
 **in a relationship**, for a person, means that the person is—
 
@@ -11248,7 +11270,7 @@ In this Act, unless the context otherwise requires,—
 - (d) services that support daily living (including financial management and gardening); or
 - (e) personal care services (including toileting, bathing, hair washing, teeth cleaning, nail care, feeding, and mobility); or
 - (f) services within that home intended to provide satisfying activity to the person (including the provision of educational, social, recreational, and other activities); or
-- (g) clinical support services, including personal health services (within the meaning of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)), consultations with a medical practitioner, pharmaceuticals, incontinence aids, and other treatment costs
+- (g) clinical support services, including personal health services (within the meaning of the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399)), consultations with a medical practitioner, pharmaceuticals, incontinence aids, and other treatment costs
 
 **residential requirement** is defined in [section 16](#DLM6783138) for the purposes of Part 2
 
@@ -11486,6 +11508,7 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 - Schedule 2 **earner levies**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Schedule 2 **financially independent** paragraph (b)(ii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **full-time student** paragraph (a)(ii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 2 **hospital** paragraph (b): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 2 **incentive payment**: amended, on 6 June 2019, by [section 11(2)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Schedule 2 **Income Test 1** paragraph (a): amended, on 1 April 2021, by [clause 3(1)(a)](../../../secondary-legislation/pco-drafted/2021/16-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md#LMS453385) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
 - Schedule 2 **Income Test 1** paragraph (a): amended, on 1 April 2021, by [clause 3(1)(b)](../../../secondary-legislation/pco-drafted/2021/16-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md#LMS453385) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021 (LI 2021/16).
@@ -11503,6 +11526,7 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 - Schedule 2 **MSD** paragraph (b)(ii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **NCEA level 2**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **principal temporary caregiver**: inserted, on 1 July 2021, by [section 6](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS475448) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Schedule 2 **residential care services** paragraph (g): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 2 **responsible department** paragraph (b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **specified benefit** paragraph (aa): inserted, on 9 November 2020, by [section 42(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242839) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Schedule 2 **standard tax**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
@@ -16093,6 +16117,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
+
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 [Social Security (Rates of Benefits and Allowances) Order (No 2) 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/67-social-security-rates-of-benefits-and-allowances-order-no-2-2022.md) (SL 2022/67)
@@ -16102,6 +16128,8 @@ Social Security (Rates of Benefits and Allowances) Order 2022 (SL 2022/28): [cla
 Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38): [sections 4–10](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466973), [16](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466988)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 87](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504305)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25): [sections 4–8](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS376693), [14](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS376699)
 
