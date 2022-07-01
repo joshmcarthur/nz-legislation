@@ -10,9 +10,9 @@ gazetted: "2003-12-18"
 
 # Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/388/en/2021-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/388/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2021
+**Version as at:** 1 July 2022
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003
 
@@ -24,9 +24,9 @@ At Wellington this 15th day of December 2003
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -69,7 +69,7 @@ In these regulations, unless the context otherwise requires,—
 **community services card** means—
 
 - (a) a community services card issued under the [Health Entitlement Cards Regulations 1993](../1993/169-health-entitlement-cards-regulations-1993.md#DLM176252); or
-- (b) a corresponding card issued under corresponding regulations made or deemed to have been made under either or both of [section 92(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 and [section 437](../../../act/public/2018/32-social-security-act-2018.md#DLM6784009) of the Social Security Act 2018
+- (b) a corresponding card issued under corresponding regulations made or deemed to have been made under either or both of [section 102(1)](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575629) of the Pae Ora (Healthy Futures) Act 2022 and [section 437](../../../act/public/2018/32-social-security-act-2018.md#DLM6784009) of the Social Security Act 2018
 
 **Corporation**—
 
@@ -137,6 +137,7 @@ In these regulations, unless the context otherwise requires,—
 
 - Regulation 3 **Act**: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../../../act/public/2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Regulation 3 **community services card**: inserted, on 1 December 2018, by [regulation 4](../2018/215-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS114433) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2018 (LI 2018/215).
+- Regulation 3 **community services card** paragraph (b): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 3 **dependent child**: inserted, on 1 December 2018, by [regulation 4](../2018/215-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS114433) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2018 (LI 2018/215).
 - Regulation 3 **nurse**: revoked, on 19 September 2004, by [regulation 3(1)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287584) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 3 **radiologist**: replaced, on 7 March 2017, by [section 99](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
@@ -335,7 +336,7 @@ In these regulations, unless the context otherwise requires,—
 
 (5) If the practitioner travels to the claimant and the claimant receives emergency treatment, the Corporation is liable to pay—
 
-- (a) a travelling fee at the rate of 73 cents per kilometre (if in the same circumstances the cost of travel would be payable under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)); plus
+- (a) a travelling fee at the rate of 73 cents per kilometre (if in the same circumstances the cost of travel would be payable under the [Pae Ora (Healthy Futures) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399)); plus
 - (b) $45.01 an hour if the Corporation is liable to pay a travelling fee under paragraph (a); plus
 - (c) the amount payable under subclause (2).
 
@@ -357,6 +358,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 13(2)(a)(ii): amended, on 1 May 2021, by [regulation 7(2)](../2021/41-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS458283) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2021 (LI 2021/41).
 - Regulation 13(2)(a)(iii): amended, on 1 May 2021, by [regulation 7(3)](../2021/41-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS458283) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2021 (LI 2021/41).
 - Regulation 13(2)(a)(iv): amended, on 1 May 2021, by [regulation 7(4)](../2021/41-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS458283) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2021 (LI 2021/41).
+- Regulation 13(5)(a): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 13(5)(a): amended, on 1 July 2012, by [regulation 11(3)](../2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM4300667) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2012 (SR 2012/11).
 - Regulation 13(5)(b): amended, on 1 May 2021, by [regulation 7(5)](../2021/41-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS458283) of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2021 (LI 2021/41).
 
@@ -448,7 +450,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 15 heading: amended, on 19 September 2004, by [regulation 7(1)](../2006/18-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM367901) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
+- Regulation 15 heading: amended, on 19 September 2004, by [regulation 7(1)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287592) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 15(1)(a)(ii): amended, on 19 September 2004, by [regulation 7(2)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287592) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 15(1)(b): amended, on 1 April 2012, by [regulation 6(1)](../2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM4300662) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2012 (SR 2012/11).
 - Regulation 15(1)(b): amended, on 19 September 2004, by [regulation 7(3)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287592) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
@@ -593,7 +595,7 @@ In these regulations, unless the context otherwise requires,—
 
 (5) The Corporation is liable to pay the full cost of surgery under this regulation if it is performed by—
 
-- (a) a district health board; or
+- (a) Health New Zealand; or
 - (b) a nominated provider; or
 - (c) a provider described in subclause (3)(c).
 
@@ -601,7 +603,14 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) the Corporation nominated a provider under subclause (2); and
 - (b) the surgery is performed by the chosen provider; and
-- (c) the chosen provider is not a district health board.
+- (c) the chosen provider is not Health New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(5)(a): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Regulation 18(6)(c): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 ### GST
 
@@ -992,25 +1001,29 @@ All amounts specified or referred to in these regulations are exclusive of goods
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 18 December 2003.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2021](../2021/41-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#LMS458273) (LI 2021/41)
 
