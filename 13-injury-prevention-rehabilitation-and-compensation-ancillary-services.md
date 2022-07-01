@@ -10,9 +10,9 @@ gazetted: "2002-02-14"
 
 # Accident Compensation (Ancillary Services) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/13/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/13-injury-prevention-rehabilitation-and-compensation-ancillary-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/13/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2017
+**Version as at:** 1 July 2022
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 11th day of February 2002
 
 Present: <br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
@@ -34,7 +34,7 @@ These regulations are administered by the Ministry of Business, Innovation, and 
 
 </details>
 
-Pursuant to [section 325](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103490) of the Injury Prevention, Rehabilitation, and Compensation Act 2001, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 325](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103490) of the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -139,7 +139,7 @@ The Corporation must pay, or contribute towards, the cost of specified ancillary
 
 - (a) the amount payable under the contract or arrangement (if any) between the transport provider and the Corporation for the provision of the transport; or
 - (b) if no such contract or arrangement exists, the lesser of—
-  - (i) the amount that the transport provider would have charged the Crown or a district health board or other person under an agreement (if any) in force under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) if the transport had been provided for the claimant for a reason other than his or her suffering personal injury; or
+  - (i) the amount that the transport provider would have charged the Crown or Health New Zealand or other person under an agreement (if any) in force under the [Pae Ora (Healthy Futures) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399) if the transport had been provided for the claimant for a reason other than his or her suffering personal injury; or
   - (ii) the amount charged for the transport by the transport provider; or
   - (iii) an amount equal to the lowest amount that would have been payable if the transport had been provided under a contract or arrangement with the Corporation.
 
@@ -164,6 +164,7 @@ The Corporation must pay, or contribute towards, the cost of specified ancillary
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(1)(b)(i): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 6(3): revoked, on 1 April 2014, by [regulation 6](../2014/29-accident-compensation-ancillary-services-amendment-regulations-2014.md#DLM5935611) of the Accident Compensation (Ancillary Services) Amendment Regulations 2014 (LI 2014/29).
 
 </details>
@@ -417,25 +418,29 @@ All amounts specified or referred to in these regulations are inclusive of goods
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 14 February 2002.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Accident Compensation (Ancillary Services) Regulations 2002 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Accident Compensation (Ancillary Services) Regulations 2002 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Land Transport Amendment Act 2017 (2017 No 34): [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
