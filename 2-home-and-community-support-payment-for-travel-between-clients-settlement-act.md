@@ -9,9 +9,9 @@ assent: "2016-02-24"
 
 # Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/2/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/2/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 24 February 2016
 
@@ -29,7 +29,7 @@ This Act is administered by the Ministry of Health.
 
 (1) On 7 August 2013, proceedings were lodged with the Employment Relations Authority claiming that the time spent by the applicant in travelling between clients to whom the applicant provided home-based care and support was work for the purposes of [section 6](../1983/115-minimum-wage-act-1983.md#DLM74418) of the Minimum Wage Act 1983:
 
-(2) In light of these proceedings, Cabinet authorised the Ministry of Health to enter negotiations with certain unions, providers of home-based and community-based care and support services, and District Health Boards with a view to reaching an enduring, affordable, and sustainable funding solution for paying workers such as the applicant for the time and costs of travelling between each of their clients:
+(2) In light of these proceedings, Cabinet authorised the Ministry of Health to enter negotiations with certain unions, providers of home-based and community-based care and support services, and the predecessors of Health New Zealand with a view to reaching an enduring, affordable, and sustainable funding solution for paying workers such as the applicant for the time and costs of travelling between each of their clients:
 
 (3) The negotiations began in April 2014:
 
@@ -42,6 +42,12 @@ This Act is administered by the Ministry of Health.
 - (e) the Accident Compensation Corporation, while not a party to the settlement, would enter into similar arrangements in respect of the home and community-based support services that it funds:
 
 (5) To implement aspects of this settlement and the similar arrangements that have been entered into by the Accident Compensation Corporation, legislation is required:
+
+<details><summary>Amendment history</summary>
+
+- Preamble recital (2): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 The Parliament of New Zealand therefore enacts as follows:
 
@@ -95,8 +101,6 @@ In this Act, unless the context otherwise requires,—
 
 **deemed travel time** has the meaning given in [section 18(2)](#DLM6600982)
 
-**DHB** means an organisation established as a DHB (District Health Board) by or under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
-
 **employee** means a person who—
 
 - (a) is an employee within the meaning of that term in [section 6(1)(a) or (b)(i)](../2000/24-employment-relations-act-2000.md#DLM58619) of the Employment Relations Act 2000; and
@@ -129,14 +133,18 @@ In this Act, unless the context otherwise requires,—
   - (ii) an entity that provides home and community-based support services on behalf of an entity listed in [Schedule 3](#DLM6601014), including any subsidiary or subcontractor; but
 - (b) if the HCS employer does not itself have separate legal personality, means the person or persons who have the legal authority to make decisions on behalf of that employer
 
+**Health New Zealand** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
+
 **home and community-based support services**—
 
 - (a) means—
-  - (i) services funded by the Ministry of Health or a DHB that are performed in a client’s home for the purpose of assisting the client to continue to live in the client’s home (such as personal care, household management, rehabilitation, or vocational services); and
+  - (i) services funded by the Ministry of Health, Health New Zealand, or the Māori Health Authority that are performed in a client’s home for the purpose of assisting the client to continue to live in the client’s home (such as personal care, household management, rehabilitation, or vocational services); and
   - (ii) services funded by ACC that are performed in a client’s home for the purposes of supporting the client's rehabilitation from an injury covered by the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) and to achieve and sustain the client’s maximum level of participation in everyday life; but
 - (b) does not include—
   - (i) services that are performed for the purpose of preparing an intellectually disabled client to live independently in the community; or
-  - (ii) services purchased by a disabled client (or by a disabled client’s caregiver on the client’s behalf) using funding from the Ministry of Health to allow the client (or the client’s caregiver) to directly manage the resources allocated for the client’s disability support
+  - (ii) services purchased by a disabled client (or by a disabled client’s caregiver on the client’s behalf) using funding from the Ministry of Health or another agency to allow the client (or the client’s caregiver) to directly manage the resources allocated for the client’s disability support
+
+**Māori Health Authority** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
 
 **maximum travel distance** has the meaning given in [section 5(1)](#DLM6600956)
 
@@ -153,6 +161,16 @@ In this Act, unless the context otherwise requires,—
 - (c) does not include—
   - (i) travel by the employee to the first client visit of the day (unless the travel is exceptional first client travel):
   - (ii) travel by the employee after the employee leaves the last client visit of the day (unless the travel is exceptional last client travel).
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **DHB**: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 4 **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 4 **home and community-based support services** paragraph (a)(i): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 4 **home and community-based support services** paragraph (b)(ii): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 4 **Māori Health Authority**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM6600956"></a>
 
@@ -198,16 +216,24 @@ This Act binds the Crown.
 (1) This section applies to—
 
 - (a) any claim by or on behalf of an HCS employee for wages payable under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) for travel between clients lodged but not determined before the commencement of this Act; and
-- (b) any potential claim by or on behalf of an HCS employee against an HCS employer, a former HCS employer, a DHB, ACC, or the Crown for wages payable under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) for travel between clients before the commencement of this Act.
+- (b) any potential claim by or on behalf of an HCS employee against an HCS employer, a former HCS employer, Health New Zealand, ACC, or the Crown for wages payable under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) for travel between clients before the commencement of this Act.
 
 (2) The claim or potential claim cannot be pursued and must be treated as if it had been withdrawn or is incapable of being lodged.
 
 (3) Without limiting subsection (2), an HCS employee (or any person acting on his or her behalf) cannot—
 
-- (a) name, join, or seek to name or join an HCS employer, a former HCS employer, a DHB, ACC, or the Crown in any civil proceedings relating to liability for wages relating to travel between clients by the employee before the commencement of this Act; or
-- (b) apply in any civil proceedings for any remedy or relief from an HCS employer, a former HCS employer, a DHB, ACC, or the Crown for wages relating to travel between clients by the employee before the commencement of this Act.
+- (a) name, join, or seek to name or join an HCS employer, a former HCS employer, Health New Zealand, ACC, or the Crown in any civil proceedings relating to liability for wages relating to travel between clients by the employee before the commencement of this Act; or
+- (b) apply in any civil proceedings for any remedy or relief from an HCS employer, a former HCS employer, Health New Zealand, ACC, or the Crown for wages relating to travel between clients by the employee before the commencement of this Act.
 
 (4) This section is subject to [section 9](#DLM6693506).
+
+<details><summary>Amendment history</summary>
+
+- Section 8(1)(b): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 8(3)(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 8(3)(b): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM6693506"></a>
 
@@ -290,7 +316,7 @@ An employment agreement that contains a term or condition that excludes, restric
 
 <a id="DLM6693017"></a>
 
-#### 15 Minimum amounts payable for travel before 1 March 2016 funded by Ministry of Health or a DHB
+#### 15 Minimum amounts payable for travel before 1 March 2016 funded by Ministry of Health or Health New Zealand
 
 (1) This section applies to travel between clients, whether exceptional travel or not, by an HCS employee for the purpose of a client visit—
 
@@ -298,6 +324,12 @@ An employment agreement that contains a term or condition that excludes, restric
 - (b) that is not the first client visit for the HCS employee in a day.
 
 (2) The minimum amount payable to an HCS employee for each client visit is $2.28.
+
+<details><summary>Amendment history</summary>
+
+- Section 15 heading: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM6693018"></a>
 
@@ -500,7 +532,7 @@ An HCS employer who fails to comply with an obligation imposed on the employer b
 (2) Before making a recommendation under subsection (1), the following parties must be consulted:
 
 - (a) ACC:
-- (b) all DHBs:
+- (b) Health New Zealand:
 - (c) all HCS employers listed in [Schedule 3](#DLM6601014):
 - (d) any unions representing 1 or more HCS employees.
 
@@ -522,6 +554,7 @@ An HCS employer who fails to comply with an obligation imposed on the employer b
 
 <details><summary>Amendment history</summary>
 
+- Section 28(2)(b): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 28(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -539,9 +572,15 @@ An HCS employer who fails to comply with an obligation imposed on the employer b
 
 - (a) the Minister for ACC; and
 - (b) ACC; and
-- (c) all DHBs; and
+- (c) Health New Zealand; and
 - (d) all HCS employers listed in [Schedule 3](#DLM6601014); and
 - (e) any unions representing 1 or more HCS employees.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(2)(c): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM6601007"></a>
 
@@ -714,10 +753,6 @@ Ali’s Home Help Limited
 
 Aotea Health Limited
 
-Auckland DHB
-
-Canterbury DHB
-
 Care on Call (NZ) Limited
 
 CCS Disability Action Bay of Plenty Incorporated
@@ -746,7 +781,7 @@ Geneva Northlink Healthcare Limited
 
 Good Partners Senior Care Limited
 
-Hawke’s Bay DHB
+Health New Zealand
 
 Healthcare of New Zealand Limited
 
@@ -769,8 +804,6 @@ Independence House Connelly Trust
 Korowai Aroha Trust
 
 Lavender Blue Nursing and Home Care Agency Limited
-
-Nelson Marlborough DHB
 
 Nelson Nursing Service Limited
 
@@ -812,8 +845,6 @@ Spectrum Care Trust Board
 
 Summerset Care Limited
 
-Tairawhiti DHB (also known as Tairawhiti District Health and TDH)
-
 Tautako Service Charitable Trust
 
 Te Ata Resthome Limited
@@ -854,13 +885,22 @@ Waiapu Anglican Social Services Trust Board
 
 Waiheke Health Trust
 
-Waikato DHB
-
-West Coast DHB
-
 Whaiora Homecare Services Incorporated
 
 Whaioranga Trust
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 item Auckland DHB: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 3 item Canterbury DHB: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 3 item Hawke’s Bay DHB: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 3 item Health New Zealand: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 3 item Nelson Marlborough DHB: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 3 item Tairawhiti DHB (also known as Tairawhiti District Health and TDH): repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 3 item Waikato DHB: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 3 item West Coast DHB: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM6693024"></a>
 
@@ -937,6 +977,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
