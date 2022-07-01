@@ -10,7 +10,9 @@ gazetted: "2017-05-18"
 
 # Animal Products (Exemptions and Inclusions) Amendment Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/100-animal-products-exemptions-and-inclusions-amendment-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/100-animal-products-exemptions-and-inclusions-amendment-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/100-animal-products-exemptions-and-inclusions-amendment-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/100/en/2017-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/100-animal-products-exemptions-and-inclusions-amendment-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/100-animal-products-exemptions-and-inclusions-amendment-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/100-animal-products-exemptions-and-inclusions-amendment-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/100/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2022
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -20,7 +22,19 @@ At Wellington this 15th day of May 2017
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-This order is made under [section 9](../../../act/public/1999/93-animal-products-act-1999.md#DLM34305) of the Animal Products Act 1999—
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Animal Products (Exemptions and Inclusions) Amendment Order 2017: revoked, on 1 July 2022, pursuant to [regulation 267(b)](../2021/400-animal-products-regulations-2021.md#LMS574998) of the Animal Products Regulations 2021 (SL 2021/400).
+
+</details>
+
+This order is made under [section 9](../../../act/public/1999/93-animal-products-act-1999.md#DLM34305) of the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Food Safety made in accordance with that section.
@@ -108,8 +122,26 @@ This order inserts new exemptions into the principal order. Farm dairy operators
 
 This order amends the exemptions in [clauses 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md), [7B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md), and [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) of the principal order. The effect of the amendments is that the activities to which each exemption applies must be carried out under a risk-based measure under the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802). The purpose of the amendments is to avoid an unintended effect of [section 349(1)(c) and (2)](../../../act/public/2014/32-food-act-2014.md#DLM2996489) of the Food Act 2014. That section would exempt certain activities (already exempted under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501)) from the requirement to operate under a risk-based measure under the Food Act 2014.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 18 May 2017.
 
-This order is administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Animal Products (Exemptions and Inclusions) Amendment Order 2017 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Animal Products Regulations 2021 (SL 2021/400): [regulation 267(b)](../2021/400-animal-products-regulations-2021.md#LMS574998)
