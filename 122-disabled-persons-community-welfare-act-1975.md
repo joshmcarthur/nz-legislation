@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Disabled Persons Community Welfare Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/122-disabled-persons-community-welfare-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/122-disabled-persons-community-welfare-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/122-disabled-persons-community-welfare-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/122/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/122-disabled-persons-community-welfare-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/122-disabled-persons-community-welfare-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/122-disabled-persons-community-welfare-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/122/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 10 October 1975
 
@@ -65,8 +65,6 @@ In this Act, unless the context otherwise requires,—
 
 **assessment**, in relation to a disabled person, means the process of assessing the various factors involved in determining his potential capacity to benefit from training, sheltered employment, and day care
 
-**Crown funding agreement** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
-
 **day care** means the care of a disabled person for a period during the day under adequate supervision in an occupational centre
 
 **Director-General**,—
@@ -75,11 +73,11 @@ In this Act, unless the context otherwise requires,—
 - (b) in, or in relation to, [Parts 3](#DLM437135) and [4](#DLM437146), means the chief executive of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102):
 - (c) otherwise, as appropriate, means that Director-General, or that chief executive, or both
 
-**disability services** has the same meaning as disability support services has in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
-
 **disabled person** means any person who suffers from physical or mental disablement to such a degree that he is seriously limited in the extent to which he can engage in the activities, pursuits, and processes of everyday life
 
-**district health board** means a district health board established by or under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
+**disability support services** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
+
+**Health New Zealand** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
 
 **home**, except in relation to [section 14](#DLM437038),—
 
@@ -88,9 +86,13 @@ In this Act, unless the context otherwise requires,—
 
 **lease** includes a licence; and **lessee** has a corresponding meaning
 
+**Māori Health Authority** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
+
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **Minister**, in relation to any provisions of this Act, means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of those provisions
+
+**New Zealand Health Plan** has the meaning in [section 50](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575534) of the Pae Ora (Healthy Futures) Act 2022
 
 **occupational centre** means a place where a disabled person who has a seriously limited or no capacity for work, can take part in appropriate activities under supervision
 
@@ -100,7 +102,7 @@ In this Act, unless the context otherwise requires,—
 
 **review officer** means a person appointed under [section 25D(1)](#DLM437120)
 
-**service agreement** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
+**service agreement** means an agreement in which 1 or more health entities as defined in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022 agree to provide money to a person in return for the person providing services within the meaning of section 4 of that Act or arranging for the provision of those services
 
 **sheltered employment** means employment for disabled persons in suitable occupations under conditions less stringent than those found in normal work situations
 
@@ -117,20 +119,24 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **Advisory Council** or **Council**: repealed, on 26 October 1988, by section 2 of the Disabled Persons Community Welfare Amendment Act 1988 (1988 No 146).
 - Section 2 **approved specialist**: inserted, on 1 July 1993, by [section 26(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295163) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2 **Area Health Board specialist**: repealed, on 1 July 1993, by [section 26(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295163) of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 2 **Crown funding agreement**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2 **Crown funding agreement**: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2 **department**: repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 **Director-General**: substituted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 **Director-General** paragraph (b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 2 **disability services**: substituted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 2 **district health board**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2 **disability services**: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2 **disability support services**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 2 **district health board**: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2 **funder**: repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2 **Health Funding Authority**: repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2 **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2 **home**: substituted, on 1 July 1993, by [section 26(1)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295163) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2 **home** paragraph (b): substituted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2 **hospital board specialist**: repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2 **local authority**: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2 **Māori Health Authority**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2 **medical practitioner**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2 **Minister**: substituted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2 **New Zealand Health Plan**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2 **partner**: inserted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2 **partner**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 2 **purchase agreement**: repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -139,7 +145,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **residential care services**: inserted, on 16 December 1997, by [section 2(1)](../1997/69-disabled-persons-community-welfare-amendment-act-1997.md#DLM411780) of the Disabled Persons Community Welfare Amendment Act 1997 (1997 No 69).
 - Section 2 **residential care services**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 2 **review officer**: inserted, on 16 December 1997, by [section 2(1)](../1997/69-disabled-persons-community-welfare-amendment-act-1997.md#DLM411780) of the Disabled Persons Community Welfare Amendment Act 1997 (1997 No 69).
-- Section 2 **service agreement**: substituted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2 **service agreement**: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2 **spouse**: inserted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2 **spouse**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
@@ -191,13 +197,14 @@ Without limiting in any way the functions and powers conferred on the Minister o
 - (b) to promote schemes providing for the assessment, work experience, training, sheltered employment, and other suitable activities of disabled persons:
 - (c) to promote the general well-being, recreational opportunities, and welfare in the community of disabled persons by assisting individuals, families, and sections of the community to overcome social problems associated with physical or mental handicap:
 - (d) to assist voluntary or charitable organisations engaged in the provision of services and facilities for the welfare in the community of disabled persons:
-- (e) to foster close working relationships, and (as appropriate) consult, with government departments, district health boards, and other bodies, organisations, and professions concerned with rehabilitation and training of disabled persons and their placement in employment:
+- (e) to foster close working relationships, and (as appropriate) consult, with government departments, Health New Zealand, the Māori Health Authority, and other bodies, organisations, and professions concerned with rehabilitation and training of disabled persons and their placement in employment:
 - (f) to co-operate with the Accident Compensation Corporation under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) in so far as its responsibilities relate to the promotion of the rehabilitation of persons who suffer personal injury for which they have cover under that Act:
 - (g) to promote the co-ordination of services and facilities within the community designed to advance the welfare of disabled persons:
 - (h) to encourage and stimulate public interest in the provision of services and facilities for the welfare in the community of disabled persons.
 
 <details><summary>Amendment history</summary>
 
+- Section 4(e): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 4(e): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 4(f): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 4(f): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
@@ -585,21 +592,24 @@ In the exercise of his or her powers of discretion under this Act, the Director-
 (1) This Part applies to a person who—
 
 - (a) has an intellectual, physical, psychiatric, or sensory disability; and
-- (b) because of that disability, enters residential care of a kind that is funded under a Crown funding agreement or a service agreement or an arrangement of the kind described in [section 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000; and
+- (b) because of that disability, enters residential care of a kind that is funded under the New Zealand Health Plan or a service agreement or an arrangement of the kind described in [section 94](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575617) of the Pae Ora (Healthy Futures) Act 2022; and
 - (c) is not a resident assessed as requiring care, as that term is defined in [section 5](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41529) of the Residential Care and Disability Support Services Act 2018.
 
 (2) A person to whom this Part applies has a right to a review of—
 
-- (a) the adequacy of any disability services needs assessment provided in respect of that person under a Crown funding agreement or a service agreement or an arrangement of the kind described in [section 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000; or
-- (b) whether or not the person's disability services needs, as assessed by a disability services needs assessment provided in respect of that person under a Crown funding agreement or a service agreement or an arrangement of the kind described in [section 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000, are appropriately met by—
+- (a) the adequacy of any disability services needs assessment provided in respect of that person under the New Zealand Health Plan or a service agreement or an arrangement of the kind described in [section 94](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575617) of the Pae Ora (Healthy Futures) Act 2022; or
+- (b) whether or not the person's disability services needs, as assessed by a disability services needs assessment provided in respect of that person under the New Zealand Health Plan or a service agreement or an arrangement of the kind described in [section 94](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575617) of the Pae Ora (Healthy Futures) Act 2022, are appropriately met by—
   - (i) the residential care the person entered following the disability services needs assessment; or
   - (ii) the residential care services purchased for the person following the disability services needs assessment.
 
 <details><summary>Amendment history</summary>
 
 - Section 25A: substituted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 25A(1)(b): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 25A(1)(c): substituted, on 1 July 2005, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 25A(1)(c): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 25A(2)(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 25A(2)(b): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -639,10 +649,10 @@ An application for a review may be made by—
 - (a) the date on which a copy of the disability services needs assessment is given or sent to the person; or
 - (b) the date on which the person enters residential care; or
 - (c) the date on which the Minister of Health—
-  - (i) enters into a Crown funding agreement with a service provider to provide residential care services to the person; or
-  - (ii) enters into a Crown funding agreement in renewal of or substitution for a previous agreement, being a renewed or substituted agreement that contains a change in the residential care services to be provided to the person; or
-- (d) the date on which a district health board—
-  - (i) enters into a service agreement or an arrangement of the kind described in [section 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 with a service provider to provide residential care services to the person; or
+  - (i) enters into an agreement with a service provider to provide residential care services to the person; or
+  - (ii) enters into an agreement in renewal of or substitution for a previous agreement, being a renewed or substituted agreement that contains a change in the residential care services to be provided to the person; or
+- (d) the date on which Health New Zealand or the Māori Health Authority—
+  - (i) enters into a service agreement or an arrangement of the kind described in [section 94](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575617) of the Pae Ora (Healthy Futures) Act 2022 with a service provider to provide residential care services to the person; or
   - (ii) enters into a service agreement or into an arrangement of that kind in renewal of or substitution for a previous service agreement or arrangement, being a renewed or substituted agreement or arrangement that contains a change in the residential care services to be provided to the person.
 
 (4) The Director-General may accept an application for a review after the time stated in subsection (3) if the Director-General is satisfied that there is good reason for the delay.
@@ -650,6 +660,10 @@ An application for a review may be made by—
 <details><summary>Amendment history</summary>
 
 - Section 25C: substituted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 25C(3)(c)(i): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 25C(3)(c)(ii): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 25C(3)(d): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 25C(3)(d)(i): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -674,13 +688,14 @@ An application for a review may be made by—
 
 - (a) any disability services needs assessment made for the person; or
 - (b) the entry into residential care of the person; or
-- (c) any Crown funding agreement or service agreement or an arrangement of the kind described in [section 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 for residential care services for the person.
+- (c) the New Zealand Health Plan or any service agreement or an arrangement of the kind described in [section 94](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575617) of the Pae Ora (Healthy Futures) Act 2022 for residential care services for the person.
 
 (5) The Ministry of Health must supply all the secretarial and administrative services that the review officer needs to carry out his or her functions.
 
 <details><summary>Amendment history</summary>
 
 - Section 25D: substituted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 25D(4)(c): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -954,6 +969,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
