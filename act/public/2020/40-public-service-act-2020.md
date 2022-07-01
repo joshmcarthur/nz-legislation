@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2022-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 March 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 6 August 2020
 
@@ -2765,9 +2765,13 @@ Serious Fraud Office
 
 Statistics New Zealand
 
-Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency
-
 The Treasury
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency: repealed, on 1 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/147-public-service-te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery-agency.md#LMS691610) of the Public Service (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency Disestablishment) Order 2022 (SL 2022/147).
+
+</details>
 
 <a id="LMS207453"></a>
 
@@ -2778,8 +2782,7 @@ The Treasury
 | **Departmental agency** | **Host department** | **Chief executive may operate outside strategic and policy framework of host department**<br>**(see [section 24(2)(a)](#LMS356884))** | **Chief executive may manage assets and liabilities**<br>**(see [section 24(2)(b)](#LMS356884))** |
 | --- | --- | --- | --- |
 | Cancer Control Agency | Ministry of Health |  |  |
-| Health New Zealand | Ministry of Health |  | ✓ |
-| Māori Health Authority | Ministry of Health |  | ✓ |
+| Ministry for Disabled People | Ministry of Social Development |  |  |
 | Ministry for Ethnic Communities | Department of Internal Affairs |  |  |
 | National Emergency Management Agency | Department of the Prime Minister and Cabinet |  |  |
 | Office for Māori Crown Relations—Te Arawhiti | Ministry of Justice |  |  |
@@ -2787,8 +2790,9 @@ The Treasury
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 2 Health New Zealand: inserted, on 1 September 2021, by [clause 4](../../../secondary-legislation/pco-drafted/2021/186-public-service-health-new-zealand-and-maori-health-authority-order-2021.md#LMS514764) of the Public Service (Health New Zealand and Māori Health Authority) Order 2021 (LI 2021/186).
-- Schedule 2 Part 2 Māori Health Authority: inserted, on 1 September 2021, by [clause 4](../../../secondary-legislation/pco-drafted/2021/186-public-service-health-new-zealand-and-maori-health-authority-order-2021.md#LMS514764) of the Public Service (Health New Zealand and Māori Health Authority) Order 2021 (LI 2021/186).
+- Schedule 2 Part 2 Health New Zealand: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 2 Part 2 Māori Health Authority: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 2 Part 2 Ministry for Disabled People: inserted, on 1 July 2022, by [clause 4](../../../secondary-legislation/pco-drafted/2022/139-public-service-ministry-for-disabled-people-order-2022.md#LMS683290) of the Public Service (Ministry for Disabled People) Order 2022 (SL 2022/139).
 - Schedule 2 Part 2 Ministry for Ethnic Communities: inserted, on 1 July 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2021/75-public-service-ministry-for-ethnic-communities-order-2021.md#LMS474753) of the Public Service (Ministry for Ethnic Communities) Order 2021 (LI 2021/75).
 
 </details>
@@ -4101,9 +4105,13 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022](../../../secondary-legislation/pco-drafted/2022/25-public-service-executive-board-for-the-elimination-of-family-violence-and.md#LMS635886) (SL 2022/25)
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
-[Public Service (Health New Zealand and Māori Health Authority) Order 2021](../../../secondary-legislation/pco-drafted/2021/186-public-service-health-new-zealand-and-maori-health-authority-order-2021.md#LMS514757) (LI 2021/186)
+[Public Service (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency Disestablishment) Order 2022](../../../secondary-legislation/pco-drafted/2022/147-public-service-te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery-agency.md#LMS691604) (SL 2022/147)
+
+[Public Service (Ministry for Disabled People) Order 2022](../../../secondary-legislation/pco-drafted/2022/139-public-service-ministry-for-disabled-people-order-2022.md#LMS683283) (SL 2022/139)
+
+[Public Service (Executive Board for the Elimination of Family Violence and Sexual Violence) Order 2022](../../../secondary-legislation/pco-drafted/2022/25-public-service-executive-board-for-the-elimination-of-family-violence-and.md#LMS635886) (SL 2022/25)
 
 [Public Service (Ministry for Ethnic Communities) Order 2021](../../../secondary-legislation/pco-drafted/2021/75-public-service-ministry-for-ethnic-communities-order-2021.md#LMS474747) (LI 2021/75)
 
