@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2022-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 13 September 2013
 
@@ -645,7 +645,7 @@ This Act has the following additional purposes:
 
 **register of offers of financial products** means the register of offers of financial products kept under [Schedule 2](#DLM4092497)
 
-**registered bank** has the same meaning as in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989
+**registered bank** has the same meaning as in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989
 
 **registered scheme** means a managed investment scheme that is registered on the register of managed investment schemes
 
@@ -893,6 +893,7 @@ This Act has the following additional purposes:
 - Section 6(1) **qualified auditor**: replaced, on 1 April 2014, by [section 46(4)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **qualified statutory accountant**: inserted, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 6(1) **register entry**: replaced, on 9 August 2017, by [section 47(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971707) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 6(1) **registered bank**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 6(1) **regulated client money or property service**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **regulated financial advice**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **retail client**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
@@ -1862,7 +1863,7 @@ Corporations Act 2001 ss 674, 677, 710, 1013E (Aust)
 
 (3) In this section and [section 83(3)](#DLM4091034),—
 
-**approved rating agency** means a rating agency nominated or approved under [section 80](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200384) of the Reserve Bank of New Zealand Act 1989, [section 86](104-non-bank-deposit-takers-act-2013.md#DLM3919115) of the Non-bank Deposit Takers Act 2013, or [section 62](../2010/111-insurance-prudential-supervision-act-2010.md#DLM1794840) of the Insurance (Prudential Supervision) Act 2010
+**approved rating agency** means a rating agency nominated or approved under [section 80](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200384) of the Banking (Prudential Supervision) Act 1989, [section 86](104-non-bank-deposit-takers-act-2013.md#DLM3919115) of the Non-bank Deposit Takers Act 2013, or [section 62](../2010/111-insurance-prudential-supervision-act-2010.md#DLM1794840) of the Insurance (Prudential Supervision) Act 2010
 
 **endorsement** means a statement that—
 
@@ -1880,6 +1881,7 @@ Corporations Act 2001 ss 716, 735(1) (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 60(3) **approved rating agency**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 60(3) **approved rating agency**: amended, on 1 May 2014, by [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
 </details>
@@ -5229,13 +5231,19 @@ A person (**A**) has a relevant interest in a financial product that another per
 - (e) A is a bare trustee of a trust to which the product is subject; or
 - (f) A is a director of a body corporate and the body corporate has a relevant interest in the product; or
 - (g) A is a product holder of a body corporate and the body corporate's constitution gives the product holder pre-emptive rights on the transfer of the product, if all product holders of the products have pre-emptive rights on the same terms; or
-- (h) A is an operator of a designated settlement system (as defined in [section 156M(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Reserve Bank of New Zealand Act 1989) and is acting in the ordinary course of that business.
+- (h) A is an operator of a designated settlement system (as defined in [section 156M(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Banking (Prudential Supervision) Act 1989) and is acting in the ordinary course of that business.
 
 (2) Subsection (1)(a) to (h) do not apply to a person if the person is currently declared by the FMA, by notice under [section 562(1)(i)](#DLM4091827), to be a person that is not exempt under any of those paragraphs.
 
 (3) For the purposes of subsection (1)(e), a trustee may be a bare trustee even if he or she is entitled as a trustee to be remunerated out of the income or property of the trust.
 
 1988 No 234 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 238(1)(h): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 ### Territorial scope
 
@@ -6763,9 +6771,15 @@ To avoid doubt, market rules are not—
 - (a) may, in carrying out the review, take into account the most recent report and other information provided under [section 337](#DLM4091492) and any other information it considers appropriate; and
 - (b) must, after carrying out the review, provide a draft written report on its review to the licensed market operator and take into account any submissions made by the licensed market operator within the reasonable period for submissions specified by the FMA.
 
-(4) The FMA must not carry out a review of a designated settlement system (within the meaning of [section 156M(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Reserve Bank of New Zealand Act 1989) of a licensed market operator under this section (but nothing in this subsection prevents a review under that Act being carried out in conjunction with a review under this section).
+(4) The FMA must not carry out a review of a designated settlement system (within the meaning of [section 156M(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Banking (Prudential Supervision) Act 1989) of a licensed market operator under this section (but nothing in this subsection prevents a review under that Act being carried out in conjunction with a review under this section).
 
 1988 No 234 [s 36YB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 338(4): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM4091495"></a>
 
@@ -7741,7 +7755,7 @@ A person must not provide any of the following market services without holding, 
 (1) A person is exempt from the licensing requirement under [section 388](#DLM4091564) to the extent that the person—
 
 - (a) carries out activities that are covered by a financial product market licence:
-- (b) acts as the operator of a designated settlement system (within the meaning of [Part 5C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the Reserve Bank of New Zealand Act 1989):
+- (b) acts as the operator of a designated settlement system (within the meaning of [Part 5C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the Banking (Prudential Supervision) Act 1989):
 - (c) carries out activities as a participant in a licensed market, or in another prescribed overseas market, in the prescribed circumstances.
 
 **Exemptions for financial advice service**
@@ -7775,6 +7789,7 @@ A person must not provide any of the following market services without holding, 
 <details><summary>Amendment history</summary>
 
 - Section 389(1) heading: inserted, on 15 March 2021, by [section 17(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386394) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 389(1)(b): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 389(2) heading: inserted, on 15 March 2021, by [section 17(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386394) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 389(2): replaced, on 15 March 2021, by [section 17(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386394) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 389(3) heading: inserted, on 15 March 2021, by [section 17(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386394) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
@@ -8388,7 +8403,7 @@ The purpose of a disclosure statement under [section 423](#DLM4091612) is to pro
 
 #### 426 Disclosure statement
 
-(1) A disclosure statement may be combined with other disclosure statements under [section 423](#DLM4091612) (and may be combined with other disclosure statements under this Act or the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)) except in the prescribed circumstances.
+(1) A disclosure statement may be combined with other disclosure statements under [section 423](#DLM4091612) (and may be combined with other disclosure statements under this Act or the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)) except in the prescribed circumstances.
 
 (2) A disclosure statement must—
 
@@ -8405,6 +8420,7 @@ The purpose of a disclosure statement under [section 423](#DLM4091612) is to pro
 
 <details><summary>Amendment history</summary>
 
+- Section 426(1): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 426(1): amended, on 15 March 2021, by [section 28](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386403) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
@@ -18575,6 +18591,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Financial Markets (Conduct of Institutions) Amendment Act 2022 (2022 No 36): [sections 21](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS262953), [22](../2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md#LMS263077)
 
 Companies Office Registers Funding Validation Act 2022 (2022 No 27): [section 11](../2022/27-companies-office-registers-funding-validation-act-2022.md#LMS694872)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
