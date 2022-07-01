@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2021-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 18 September 2003
 
@@ -483,7 +483,7 @@ The purpose of this Act is to—
 
 **racing code** has the same meaning as in [section 5(1)](../2020/28-racing-industry-act-2020.md#LMS292041) of the Racing Industry Act 2020
 
-**registered bank** has the meaning given by [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989
+**registered bank** has the meaning given by [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989
 
 **relevant offence** means—
 
@@ -597,6 +597,7 @@ The purpose of this Act is to—
 - Section 4(1) **previous racing Acts**: inserted, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) **racing club**: amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) **racing code**: amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 4(1) **registered bank**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 4(1) **relevant offence** paragraph (b): replaced, on 3 March 2015, by [section 5(12)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **relevant offence** paragraph (c): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) **relevant offence** paragraph (d): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
@@ -8137,12 +8138,6 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
 
 (5) *\[Repealed\]*
 
-2023-07-01
-
-[Gambling (Problem Gambling Levy) Regulations 2022](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2022/155-gambling-problem-gambling-levy-regulations-2022.md)
-
-This regulation deemed revoked on close of 30 June 2023 unless confirmed prior to that date
-
 **Example**
 
 |  |  |  |
@@ -10927,6 +10922,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 [Gambling (Reinstating COVID-19 Modification) Amendment Act 2021](../2021/61-gambling-reinstating-covid-19-modification-amendment-act-2021.md#LMS614273) (2021 No 61)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
