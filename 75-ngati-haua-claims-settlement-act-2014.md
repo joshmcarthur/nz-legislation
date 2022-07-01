@@ -9,9 +9,9 @@ assent: "2014-12-15"
 
 # Ngāti Hauā Claims Settlement Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/75-ngati-haua-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/75-ngati-haua-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/75-ngati-haua-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/75/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/75-ngati-haua-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/75-ngati-haua-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/75-ngati-haua-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/75/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 15 December 2014
 
@@ -2051,7 +2051,7 @@ In this subpart and [Schedule 5](#DLM5658350),—
 
 - (a) the land described in part 6 of the attachments that, on the settlement date,—
   - (i) is vested in the Crown; or
-  - (ii) is held in fee simple by the Crown or Waikato District Health Board; and
+  - (ii) is held in fee simple by the Crown or Health New Zealand; and
 - (b) any land excluded from the definition of commercial redress property by paragraph (b) of that definition and that, on the settlement date,—
   - (i) is vested in the Crown; or
   - (ii) is held in fee simple by the Crown; and
@@ -2070,6 +2070,12 @@ In this subpart and [Schedule 5](#DLM5658350),—
   - (ii) under any matter referred to in [section 127(1)](#DLM5658279) (which specifies matters that may override the obligations of an RFR landowner under this subpart); or
 - (c) the fee simple estate in the land transfers or vests from the RFR landowner in accordance with a waiver or variation given under [section 135](#DLM5658290); or
 - (d) the RFR period for the land ends.
+
+<details><summary>Amendment history</summary>
+
+- Section 109(1)(a)(ii): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 ### Restrictions on disposal of RFR land
 
@@ -2276,9 +2282,15 @@ The Crown may dispose of RFR land—
 
 <a id="DLM5658277"></a>
 
-#### 126 Disposal by Waikato District Health Board
+#### 126 Disposal by Health New Zealand
 
-The Waikato District Health Board (established by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000), or any of its subsidiaries, may dispose of RFR land to any person if the Minister of Health has given notice to the trustees that, in the Minister's opinion, the disposal will achieve, or assist in achieving, the district health board's objectives.
+Health New Zealand (established by [section 11](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Pae Ora (Healthy Futures) Act 2022), or any of its subsidiaries, may dispose of RFR land to any person if the Minister of Health has given notice to the trustees that, in the Minister's opinion, the disposal will achieve, or assist in achieving, Health New Zealand's objectives.
+
+<details><summary>Amendment history</summary>
+
+- Section 126: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 ### RFR landowner obligations
 
@@ -2561,7 +2573,7 @@ The joint management agreement dated 18 June 2013 between the Waikato Raupatu Ri
 (2) In exercising their powers to recommend a bylaw in respect of the Waikato River to the extent that it is within the sub-catchment, the contributing parties—
 
 - (a) must, after co-operation between them, recommend a joint bylaw in written form; and
-- (b) must recommend only a bylaw that is consistent with the overarching purpose of each of the [Waikato-Tainui Act](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000) and the [Ngati Tuwharetoa, Raukawa, and Te Arawa Act](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921817).
+- (b) must recommend only a bylaw that is consistent with the overarching purpose of each of the Waikato-Tainui Act and the Ngati Tuwharetoa, Raukawa, and Te Arawa Act.
 
 (3) The Minister for Primary Industries must make any bylaw recommended under subsection (2), unless the Minister is satisfied that the proposed bylaw would have an undue adverse effect on fishing.
 
@@ -2608,23 +2620,23 @@ Provisions of components that, under [section 146](#DLM5658331), apply to the Wa
 - (a) the integrated river management plan and the plan are to be read as references to a provision referred to in subsection (1); and
 - (b) the draft plan are to be read as references to a draft provision.
 
-(4) In preparing a provision referred to in subsection (1), the contributing parties, after co-operation amongst them, must agree joint provisions that are consistent with both the overarching purpose and provisions of the [Waikato-Tainui Act](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000) relating to the integrated river management plan and the overarching purpose and provisions of the [Ngati Tuwharetoa, Raukawa, and Te Arawa Act](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921817) relating to the Upper Waikato River integrated management plan.
+(4) In preparing a provision referred to in subsection (1), the contributing parties, after co-operation amongst them, must agree joint provisions that are consistent with both the overarching purpose and provisions of the Waikato-Tainui Act relating to the integrated river management plan and the overarching purpose and provisions of the Ngati Tuwharetoa, Raukawa, and Te Arawa Act relating to the Upper Waikato River integrated management plan.
 
 (5) Once the joint provisions are agreed in accordance with this section and [section 147](#DLM5658332), those provisions must be taken—
 
-- (a) to be part of the relevant component of the integrated river management plan and to apply to the Waikato River to the extent that it is within the sub-catchment in accordance with the provisions of the [Waikato-Tainui Act](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000) as if those provisions also apply to the sub-catchment; and
-- (b) to be part of the relevant component of the Upper Waikato River integrated management plan and to apply to the Waikato River to the extent that it is within the sub-catchment in accordance with the provisions of the [Ngati Tuwharetoa, Raukawa, and Te Arawa Act](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921817).
+- (a) to be part of the relevant component of the integrated river management plan and to apply to the Waikato River to the extent that it is within the sub-catchment in accordance with the provisions of the Waikato-Tainui Act as if those provisions also apply to the sub-catchment; and
+- (b) to be part of the relevant component of the Upper Waikato River integrated management plan and to apply to the Waikato River to the extent that it is within the sub-catchment in accordance with the provisions of the Ngati Tuwharetoa, Raukawa, and Te Arawa Act.
 
 (6) This section and [sections 146](#DLM5658331) and [147](#DLM5658332) do not affect the preparation of and approval of—
 
-- (a) components of the integrated river management plan that apply to the Waikato River in accordance with the [Waikato-Tainui Act](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000); or
-- (b) components of the Upper Waikato River integrated management plan that apply to the Waikato River outside the sub-catchment in accordance with the [Ngati Tuwharetoa, Raukawa, and Te Arawa Act](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921817).
+- (a) components of the integrated river management plan that apply to the Waikato River in accordance with the Waikato-Tainui Act; or
+- (b) components of the Upper Waikato River integrated management plan that apply to the Waikato River outside the sub-catchment in accordance with the Ngati Tuwharetoa, Raukawa, and Te Arawa Act.
 
 <a id="DLM5658335"></a>
 
 #### 149 Non-derogation
 
-To the extent that instruments under the [Waikato-Tainui Act](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000) or the [Ngati Tuwharetoa, Raukawa, and Te Arawa Act](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921817) apply to the sub-catchment in accordance with this Part, they do not derogate from—
+To the extent that instruments under the Waikato-Tainui Act or the Ngati Tuwharetoa, Raukawa, and Te Arawa Act apply to the sub-catchment in accordance with this Part, they do not derogate from—
 
 - (a) any agreements or arrangements between the Waikato River deed parties and the Crown, local authorities, statutory authorities, or any other person; or
 - (b) the tikanga or interests of any iwi with interests in the Waikato River and for whom the Waikato River is significant.
@@ -2764,6 +2776,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
