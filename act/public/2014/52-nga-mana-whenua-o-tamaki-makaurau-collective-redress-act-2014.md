@@ -9,9 +9,9 @@ assent: "2014-07-31"
 
 # Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/52/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/52/en/2022-07-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 31 July 2014
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 <a id="DLM5322322"></a>
 
@@ -2882,17 +2882,19 @@ An RFR landowner may dispose of RFR land that is held for State housing purposes
 
 <a id="DLM5322711"></a>
 
-#### 137 Disposals by district health boards
+#### 137 Disposals by Health New Zealand
 
-(1) A district health board may dispose of RFR land if the Minister of Health has given notice to the Limited Partnership that, in the Minister's opinion, the disposal is to achieve, or to assist in achieving, the district health board's objectives.
+(1) Health New Zealand may dispose of RFR land if the Minister of Health has given notice to the Limited Partnership that, in the Minister's opinion, the disposal is to achieve, or to assist in achieving, Health New Zealand's objectives.
 
-(2) In this section, **district health board**—
+(2) *\[Repealed\]*
 
-- (a) means—
-  - (i) Auckland DHB; and
-  - (ii) Counties Manukau DHB; and
-  - (iii) Waitemata DHB; and
-- (b) includes a subsidiary of a district health board specified in paragraph (a).
+<details><summary>Amendment history</summary>
+
+- Section 137 heading: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 137(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 137(2): repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM5322713"></a>
 
@@ -4242,6 +4244,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
