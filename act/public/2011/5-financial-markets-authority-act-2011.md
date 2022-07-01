@@ -9,9 +9,9 @@ assent: "2011-04-18"
 
 # Financial Markets Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 18 April 2011
 
@@ -224,6 +224,8 @@ The FMA's main objective is to promote and facilitate the development of fair, e
 
 (2) Subsection (1)(b) and (c) do not limit the functions, powers, and duties conferred or imposed on any other person in respect of financial markets legislation.
 
+(2A) The function in subsection (1)(f) includes acting as a member of the Council of Financial Regulators and as chairperson of the council (jointly with the Reserve Bank or in accordance with [section 287(2)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS325515) of the Reserve Bank of New Zealand Act 2021).
+
 (3) The fact that some other person has functions, powers, and duties in respect of financial markets legislation does not limit or restrict the FMA's functions, powers, and duties in respect of that legislation.
 
 (4) Except as expressly provided otherwise in this or any other Act, the FMA must act independently in performing its statutory functions and duties, and exercising its statutory powers, under—
@@ -237,6 +239,7 @@ The FMA's main objective is to promote and facilitate the development of fair, e
 
 - Section 9(1)(a)(v): inserted, on 1 April 2014, by [section 64(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561306) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 9(1)(c): amended, on 1 April 2014, by [section 64(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561306) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 9(2A): inserted, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -1876,7 +1879,7 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 
 [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100)
 
-[Part 5C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the Reserve Bank of New Zealand Act 1989
+[Part 5C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the Banking (Prudential Supervision) Act 1989
 
 [Secret Commissions Act 1910](../1910/40-secret-commissions-act-1910.md#DLM177642)
 
@@ -1888,6 +1891,7 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Schedule 1 Part 2: amended, on 30 January 2021, by [section 180](../2019/38-trusts-act-2019.md#DLM7383134) of the Trusts Act 2019 (2019 No 38).
 - Schedule 1 Part 2: amended, on 30 May 2017, by [section 45](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971703) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Schedule 1 Part 2: amended, on 1 December 2014, by [section 72(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561326) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -3929,6 +3933,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulations 51](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508193), [52](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS506586)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Financial Market Infrastructures Act 2021 (2021 No 13): [section 162](../2021/13-financial-market-infrastructures-act-2021.md#LMS464809)
 
