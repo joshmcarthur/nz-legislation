@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2021-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 December 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 24 October 1957
 
@@ -59,7 +59,7 @@ Title
   - (i) a person carrying on in New Zealand the business of banking; and
   - (ii) a credit union within the meaning of the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731); and
   - (iii) a building society within the meaning of the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767); but
-- (b) does not include the Reserve Bank of New Zealand established under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) (except in relation to an account maintained by that bank for an employee of the bank)
+- (b) does not include the Reserve Bank of New Zealand continued under the [Reserve Bank of New Zealand Act 2021](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976) (except in relation to an account maintained by that bank for an employee of the bank)
 
 **benefit**—
 
@@ -110,6 +110,7 @@ Title
 - (h) [section 260A](../1996/88-fisheries-act-1996.md#DLM399320) of the Fisheries Act 1996; or
 - (ha) [section 105C](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6503532) of the Credit Contracts and Consumer Finance Act 2003; or
 - (hb) [section 400](../2018/4-customs-and-excise-act-2018.md#DLM7039878) of the Customs and Excise Act 2018; or
+- (hc) [section 276](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS320774) of the Reserve Bank of New Zealand Act 2021; or
 - (i) [section 162](../1999/142-animal-welfare-act-1999.md#DLM51911) of the Animal Welfare Act 1999; or
 - (ia) [section 51X](../1987/65-conservation-act-1987.md#LMS150685) of the Conservation Act 1987; or
 - (ib) [section 27E](../1978/80-marine-mammals-protection-act-1978.md#LMS149134) of the Marine Mammals Protection Act 1978; or
@@ -145,6 +146,7 @@ Title
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **bank**: inserted, on 1 November 1998, by [section 2](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428844) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 2(1) **bank** paragraph (b): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(1) **benefit**: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) **committal for trial**: repealed, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 2(1) **constable**: replaced, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
@@ -171,6 +173,7 @@ Title
 - Section 2(1) **infringement notice** paragraph (h): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) **infringement notice** paragraph (ha): inserted, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 2(1) **infringement notice** paragraph (hb): inserted, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 2(1) **infringement notice** paragraph (hc): inserted, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(1) **infringement notice** paragraph (i): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) **infringement notice** paragraph (ia): inserted, on 21 December 2018, by [section 72](../2018/61-conservation-infringement-system-act-2018.md#DLM7116435) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) **infringement notice** paragraph (ib): inserted, on 21 December 2018, by [section 72](../2018/61-conservation-infringement-system-act-2018.md#DLM7116435) of the Conservation (Infringement System) Act 2018 (2018 No 61).
@@ -7956,6 +7959,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021 (2021 No 53): [section 29](../2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md#LMS508750)
 
 COVID-19 Public Health Response Amendment Act 2021 (2021 No 48): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
