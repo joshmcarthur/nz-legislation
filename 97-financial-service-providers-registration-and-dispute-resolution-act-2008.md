@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2022-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 May 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 29 September 2008
 
@@ -2484,7 +2484,7 @@ The person responsible for an approved dispute resolution scheme must notify the
 - (a) co-operate with other approved dispute resolution schemes if a complaint involves members of those other schemes (for example, by disclosing personal information in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and protecting information that is subject to an obligation of confidence); and
 - (b) co-operate with the Registrar, including by communicating information to the Registrar in accordance with [sections 17](#DLM1109516) and [34](#DLM1109539); and
 - (c) if A has reasonable grounds to believe that a member that is a registered bank, a licensed insurer, or a licensed NBDT has contravened or is likely to contravene any of the following Acts in a material respect, communicate that fact to the Reserve Bank:
-  - (i) the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
+  - (i) the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
   - (ii) the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100):
   - (iii) the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902); and
 - (d) if A has reasonable grounds to believe that a member that is a financial markets participant has contravened or is likely to contravene any financial markets legislation in a material respect, communicate that fact to the FMA; and
@@ -2503,6 +2503,7 @@ The person responsible for an approved dispute resolution scheme must notify the
 <details><summary>Amendment history</summary>
 
 - Section 67: replaced, on 15 March 2021, by [section 93](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386611) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 67(1)(c)(i): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -3093,7 +3094,7 @@ This schedule identifies—
 | --- | --- | --- |
 | The Minister (within the meaning of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503)) | Persons that operate a financial product market that is licensed under [Part 5](../2013/69-financial-markets-conduct-act-2013.md#DLM4091279) of the Financial Markets Conduct Act 2013 | [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) |
 |  |  |  |
-| Reserve Bank of New Zealand | Registered banks | [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) |
+| Reserve Bank of New Zealand | Registered banks | [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) |
 | Financial Markets Authority | Licensed supervisors in respect of debt securities and managed investment schemes | [Financial Markets Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) |
 | Reserve Bank of New Zealand | Licensed insurers | [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100) |
 | Financial Markets Authority | Persons who hold, or are authorised bodies under, a market services licence | [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) |
@@ -3101,6 +3102,7 @@ This schedule identifies—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Schedule 2: amended, on 15 March 2021, by [section 96(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386621) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Schedule 2: amended, on 1 May 2015, by [section 91(4)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919125) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Schedule 2: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -3136,6 +3138,8 @@ Companies Office Registers Funding Validation Act 2022 (2022 No 27): [section 13
 Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
 
 [Financial Service Providers (End of Transitional Period) Order 2021](../../../secondary-legislation/pco-drafted/2021/282-financial-service-providers-end-of-transitional-period-order-2021.md#LMS534208) (LI 2021/282)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
