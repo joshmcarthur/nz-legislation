@@ -9,11 +9,19 @@ assent: "2021-05-10"
 
 # Financial Market Infrastructures Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/13-financial-market-infrastructures-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/13-financial-market-infrastructures-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/13-financial-market-infrastructures-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/13/en/2021-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/13-financial-market-infrastructures-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/13-financial-market-infrastructures-act-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/13-financial-market-infrastructures-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/13/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2022
 
 **Assent:** 10 May 2021
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Reserve Bank of New Zealand.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -264,14 +272,14 @@ In this Act, unless the context otherwise requires,—
 - (b) an administrator under [Part 15A](../1993/105-companies-act-1993.md#DLM321191) of the Companies Act 1993:
 - (c) a statutory manager under any of the following:
   - (i) [Part 3](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144941) of the Corporations (Investigation and Management) Act 1989:
-  - (ii) [Part 5](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200324) of the Reserve Bank of New Zealand Act 1989:
+  - (ii) [Part 5](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200324) of the Banking (Prudential Supervision) Act 1989:
   - (iii) [subpart 4](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478529) of Part 4 of the Insurance (Prudential Supervision) Act 2010:
-  - (iv) [subpart 3](#LMS103122) of [Part 4](#LMS103123):
+  - (iv) [subpart 3](#LMS103122) of Part 4:
 - (d) a receiver appointed in New Zealand for the whole, or substantially the whole, of the assets and undertaking of a person:
 - (e) a receiver appointed for the whole, or substantially the whole, of the assets and undertaking of an operator, a participant, or an indirect participant, where the appointment is made in the jurisdiction under whose law the operator, participant, or indirect participant is incorporated or otherwise established:
 - (f) a person appointed in New Zealand, or in the jurisdiction under whose law the operator, participant, or indirect participant is incorporated or otherwise established, who is similar to a person listed in paragraphs (a) to (e)
 
-**investigator** is defined in section 62(2)
+**investigator** is defined in [section 62(2)](#LMS117169)
 
 **Minister**, in relation to something that may be done in accordance with a recommendation of the regulator, means—
 
@@ -324,9 +332,9 @@ In this Act, unless the context otherwise requires,—
 
 **pure payment system** is defined in [section 10(2)](#LMS114317)
 
-**RBNZ** means the Reserve Bank of New Zealand (*see* [Part 1](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199885) of the Reserve Bank of New Zealand Act 1989)
+**RBNZ** means the Reserve Bank of New Zealand (*see* [Part 2](31-reserve-bank-of-new-zealand-act-2021.md#LMS287157) of the Reserve Bank of New Zealand Act 2021)
 
-**RBNZ Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)
+**RBNZ Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of the [Reserve Bank of New Zealand Act 2021](31-reserve-bank-of-new-zealand-act-2021.md#LMS286976)
 
 **regulation** includes supervision
 
@@ -364,6 +372,14 @@ In this Act, unless the context otherwise requires,—
 **system** includes an arrangement
 
 **systemically important**, in relation to an FMI, is defined in [section 28](#LMS155997).
+
+<details><summary>Amendment history</summary>
+
+- Section 5 **insolvency manager** paragraph (c)(ii): amended, on 1 July 2022, by [section 300(1)](31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 5 **RBNZ**: amended, on 1 July 2022, by [section 300(1)](31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 5 **RBNZ Minister**: amended, on 1 July 2022, by [section 300(1)](31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="LMS102993"></a>
 
@@ -1241,12 +1257,18 @@ This subpart applies to a designated FMI only if its designation notice specifie
 
 (1) The following enactments prevail over [sections 54 to 57](#LMS103041):
 
-- (a) [sections 122(8)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201245) and [127(4)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201265) of the Reserve Bank of New Zealand Act 1989:
+- (a) [sections 122(8)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201245) and [127(4)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201265) of the Banking (Prudential Supervision) Act 1989:
 - (b) [sections 42(8)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144948) and [44(4)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144954) of the Corporations (Investigation and Management) Act 1989.
 
 (2) This subpart prevails over the [Insolvency (Cross-border) Act 2006](../2006/57-insolvency-cross-border-act-2006.md#DLM389626).
 
 1989 No 157 [s 156W](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202046)
+
+<details><summary>Amendment history</summary>
+
+- Section 59(1)(a): amended, on 1 July 2022, by [section 300(1)](31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 ### Other provisions
 
@@ -2829,20 +2851,13 @@ The regulator must also publish in accordance with [section 151(2)(b) and (c)](#
 
 #### 154 RBNZ to have regard to directions about government policy objectives
 
-(1) The RBNZ Minister may direct the RBNZ to have regard to a government policy that relates to the RBNZ’s functions under this Act.
+<details><summary>Amendment history</summary>
 
-(2) The RBNZ must have regard to every direction given by the RBNZ Minister under this section.
+- Section 154: repealed, on 1 July 2022, by [section 300(1)](31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
-(3) The RBNZ Minister must consult the RBNZ before giving a direction under this section.
+</details>
 
-(4) A direction must—
-
-- (a) be set out in a written statement signed by the RBNZ Minister; and
-- (b) as soon as practicable after it is given, be—
-  - (i) presented to the House of Representatives by the RBNZ Minister; and
-  - (ii) published in the *Gazette*.
-
-(5) The RBNZ Minister may not give a direction that requires the performance or non-performance of a particular act by the RBNZ or any employee or office holder of the RBNZ, or the bringing about of a particular result, in respect of a particular person.
+*\[Repealed\]*
 
 <a id="LMS103170"></a>
 
@@ -2996,13 +3011,19 @@ Amend the Acts specified in [Schedule 2](#LMS464820) as set out in that schedule
 
 (2) Amend the instrument specified in Part 2 of [Schedule 3](#LMS103255) as set out in that Part.
 
-(3) Revoke the instruments specified in Part 3 of [Schedule 3](#LMS103255) and all other instruments in force under [section 156N](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the Reserve Bank of New Zealand Act 1989.
+(3) Revoke the instruments specified in Part 3 of [Schedule 3](#LMS103255) and all other instruments in force under [section 156N](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the Banking (Prudential Supervision) Act 1989.
 
-2024-05-10
+OIC SL 2023/90 2024-03-01
 
 [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004) [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880) [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500) [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6292900) [Reserve Bank of New Zealand (Designated Settlement Systems) Order 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/376-reserve-bank-of-new-zealand-designated-payment-systems-order-2004.md) [Reserve Bank of New Zealand (Designated Settlement System—NZCDC) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/277-reserve-bank-of-new-zealand-designated-settlement-systemnzcdc-order-2010.md) [Reserve Bank of New Zealand (Designated Settlement System—NZClear) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/258-reserve-bank-of-new-zealand-designated-settlement-systemnzclear-order-2012.md) [Reserve Bank of New Zealand (Designated Settlement System—ASXCF) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/207-reserve-bank-of-new-zealand-designated-settlement-systemasxcf-order-2020.md)
 
-See sections 2(2) and 2(3) — if not previously brought into force by Order in Council, this section comes into force on the third anniversary of the date of Royal assent.
+See sections 2(2) and 2(3) — may be brought into force by Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 163(3): amended, on 1 July 2022, by [section 300(1)](31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="LMS103193"></a>
 
@@ -3020,36 +3041,61 @@ See sections 2(2) and 2(3) — if not previously brought into force by Order in 
 
 In this Part,—
 
-**RBNZ Act 1989** means the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)
+**BPS Act 1989** means the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) (being the Act that was previously called the Reserve Bank of New Zealand Act 1989)
 
-**repeal date** means the date on which the repeal of [Parts 5B](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201575) and [5C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the RBNZ Act 1989 comes into force (*see* [section 163(1)](#LMS103180) and Part 1 of Schedule 3).
+**repeal date** means the date on which the repeal of [Parts 5B](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201575) and [5C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the BPS Act 1989 comes into force (*see* [section 163(1)](#LMS103180) and Part 1 of Schedule 3).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1 **BPS Act 1989**: inserted, on 1 July 2022, by [section 300(1)](31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Schedule 1 clause 1 **RBNZ Act 1989**: repealed, on 1 July 2022, by [section 300(1)](31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="LMS103189"></a>
 
-#### 2 Continuation of provisions of Part 5C of RBNZ Act 1989 relating to settlements, etc
+#### 2 Continuation of provisions of Part 5C of BPS Act 1989 relating to settlements, etc
 
-(1) [Section 156Q](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202032) of the RBNZ Act 1989 continues to apply to any of the following that occur before the repeal date:
+(1) [Section 156Q](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202032) of the BPS Act 1989 continues to apply to any of the following that occur before the repeal date:
 
 - (a) the giving or receiving of a settlement instruction:
 - (b) the determination or calculation of a settlement obligation:
 - (c) the effecting of a settlement:
 - (d) any action falling within [section 156Q(2)(d)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202032).
 
-(2) [Sections 156R](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202034) and [156S](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202036) of the RBNZ Act 1989 continue to apply to settlements that are effected before the repeal date.
+(2) [Sections 156R](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202034) and [156S](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202036) of the BPS Act 1989 continue to apply to settlements that are effected before the repeal date.
 
-(3) [Sections 156T](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202038) and [156U](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202041) of the RBNZ Act 1989 continue to apply to any netting that is done before the repeal date.
+(3) [Sections 156T](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202038) and [156U](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202041) of the BPS Act 1989 continue to apply to any netting that is done before the repeal date.
 
-(4) [Sections 156V](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202044) and [156W](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202046) of the RBNZ Act 1989 continue to apply in consequence of subclauses (1) to (3).
+(4) [Sections 156V](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202044) and [156W](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202046) of the BPS Act 1989 continue to apply in consequence of subclauses (1) to (3).
 
-(5) [Section 156X](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202048) of the RBNZ Act 1989 continues to apply to transfers of property made before the repeal date.
+(5) [Section 156X](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202048) of the BPS Act 1989 continues to apply to transfers of property made before the repeal date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2 heading: amended, on 1 July 2022, by [section 300(1)](31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Schedule 1 clause 2(1): amended, on 1 July 2022, by [section 300(1)](31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Schedule 1 clause 2(2): amended, on 1 July 2022, by [section 300(1)](31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Schedule 1 clause 2(3): amended, on 1 July 2022, by [section 300(1)](31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Schedule 1 clause 2(4): amended, on 1 July 2022, by [section 300(1)](31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Schedule 1 clause 2(5): amended, on 1 July 2022, by [section 300(1)](31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="LMS103191"></a>
 
 #### 3 Supplementary provisions relating to information
 
-(1) For the purposes of [section 141](#LMS103155), **specified information** includes any information that is obtained by the RBNZ or the FMA before the repeal date for the purposes of the administration of [Part 5C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the RBNZ Act 1989, whether under [section 156Z(4)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202053), [156ZI(2)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2594822), or [156ZL](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2594826) of that Act or otherwise.
+(1) For the purposes of [section 141](#LMS103155), **specified information** includes any information that is obtained by the RBNZ or the FMA before the repeal date for the purposes of the administration of [Part 5C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the BPS Act 1989, whether under [section 156Z(4)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202053), [156ZI(2)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2594822), or [156ZL](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2594826) of that Act or otherwise.
 
-(2) [Sections 156G](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201590) to [156I](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201594) and [156ZN](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2594829) to [156ZQ](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2594833) of the RBNZ Act 1989 continue to apply in relation to information or data supplied before the repeal date in accordance with [section 156C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201581), [156Y(3)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202051), or [156ZL](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2594826) of that Act.
+(2) [Sections 156G](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201590) to [156I](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201594) and [156ZN](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2594829) to [156ZQ](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2594833) of the BPS Act 1989 continue to apply in relation to information or data supplied before the repeal date in accordance with [section 156C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201581), [156Y(3)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202051), or [156ZL](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2594826) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3(1): amended, on 1 July 2022, by [section 300(1)](31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Schedule 1 clause 3(2): amended, on 1 July 2022, by [section 300(1)](31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="LMS344992"></a>
 
@@ -3073,9 +3119,16 @@ In this Part,—
 
 (5) In this clause,—
 
-**designation order**, in relation to an existing system, means the order under the RBNZ Act 1989 that declared the existing system to be a designated settlement system as in force immediately before the regulator acts under [clause 4(2)](#LMS344992)
+**designation order**, in relation to an existing system, means the order under the BPS Act 1989 that declared the existing system to be a designated settlement system as in force immediately before the regulator acts under [clause 4(2)](#LMS344992)
 
-**existing system** means a settlement system that, immediately before the repeal date, is a designated settlement system within the meaning of [section 156M](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the RBNZ Act 1989.
+**existing system** means a settlement system that, immediately before the repeal date, is a designated settlement system within the meaning of [section 156M](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the BPS Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4(5) **designation order**: amended, on 1 July 2022, by [section 300(1)](31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Schedule 1 clause 4(5) **existing system**: amended, on 1 July 2022, by [section 300(1)](31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="LMS350512"></a>
 
@@ -3289,7 +3342,7 @@ After [section 38(5)](../1989/11-corporations-investigation-and-management-act-1
 >
 > (7) In subsection (6), **designated FMI** and **operator** have the meanings given in section 5 of the Financial Market Infrastructures Act 2021.
 
-In [section 42(8)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144948), replace “settlement system that is declared to be a designated settlement system under Part 5C of the Reserve Bank of New Zealand Act 1989” with “designated FMI to which subpart 5 of Part 3 of the Financial Market Infrastructures Act 2021 applies”.
+In [section 42(8)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144948), replace “settlement system that is declared to be a designated settlement system under Part 5C of the Banking (Prudential Supervision) Act 1989” with “designated FMI to which subpart 5 of Part 3 of the Financial Market Infrastructures Act 2021 applies”.
 
 In [section 42(8)(b)(i)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144948), replace “settlement system” with “FMI”.
 
@@ -3301,13 +3354,13 @@ Replace [section 42(9)](../1989/11-corporations-investigation-and-management-act
 > - (b) **netted balance** means any amount calculated in accordance with the rules of a designated FMI as the net debit payable by, or on behalf of, a participant of the designated FMI to, or on behalf of, another participant of that designated FMI for all or any claims or obligations to which those rules apply; and
 > - (c) **rules** is to be read in accordance with section 35 of the Financial Market Infrastructures Act 2021.
 
-In [section 44(4)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144954), replace “section 156T of the Reserve Bank of New Zealand Act 1989” with “section 57(1) and (2) of the Financial Market Infrastructures Act 2021”.
+In [section 44(4)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144954), replace “section 156T of the Banking (Prudential Supervision) Act 1989” with “section 57(1) and (2) of the Financial Market Infrastructures Act 2021”.
 
 <a id="LMS103219"></a>
 
 #### Financial Markets Authority Act 2011 (2011 No 5)
 
-In [Schedule 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235), Part 2, repeal the item relating to Part 5C of the Reserve Bank of New Zealand Act 1989.
+In [Schedule 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235), Part 2, repeal the item relating to Part 5C of the Banking (Prudential Supervision) Act 1989.
 
 <a id="LMS103224"></a>
 
@@ -3321,7 +3374,7 @@ After [section 238(3)](../2013/69-financial-markets-conduct-act-2013.md#DLM40913
 
 > (4) In subsection (1)(h), **designated FMI** and **operator** have the meanings given in [section 5](#LMS102992) of the Financial Market Infrastructures Act 2021.
 
-In [section 338(4)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091494), replace “settlement system (within the meaning of section 156M(1) of the Reserve Bank of New Zealand Act 1989)” with “FMI (as defined in [section 5](#LMS102992) of the Financial Market Infrastructures Act 2021)”.
+In [section 338(4)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091494), replace “settlement system (within the meaning of section 156M(1) of the Banking (Prudential Supervision) Act 1989)” with “FMI (as defined in [section 5](#LMS102992) of the Financial Market Infrastructures Act 2021)”.
 
 Replace [section 389(1)(b)](../2013/69-financial-markets-conduct-act-2013.md#DLM4702224) with:
 
@@ -3410,7 +3463,7 @@ Replace [section 103A(6) and (7)](../1999/126-personal-property-securities-act-1
 
 <a id="LMS103240"></a>
 
-#### Reserve Bank of New Zealand Act 1989 (1989 No 157)
+#### Banking (Prudential Supervision) Act 1989 (1989 No 157)
 
 In [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370), repeal the definitions of **designated settlement system**, **operator**, **participant**, **payment system**, **settlement system**, and **specified operator**.
 
@@ -3500,6 +3553,12 @@ Replace [regulation 238(2)](../../../secondary-legislation/pco-drafted/2014/326-
 >
 > **operator**, in relation to a designated FMI, has the meaning given in that section.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 1 July 2022, by [section 300(1)](31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
+
 <a id="LMS103254"></a>
 
 ### Part 3 Consequential revocations of instruments
@@ -3520,20 +3579,22 @@ Replace [regulation 238(2)](../../../secondary-legislation/pco-drafted/2014/326-
 
 #### Reserve Bank of New Zealand (Designated Settlement System—ASXCF) Order 2020 (LI 2020/207)
 
-**Legislative history**
+**Notes**
 
-2019-12-17 Introduction (Bill 212–1)
+### 1 General
 
-2020-02-12 First reading and referral to Finance and Expenditure Committee
+This is a consolidation of the Financial Market Infrastructures Act 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2020-08-04 Reported from Finance and Expenditure Committee (Bill 212–2)
+### 2 Legal status
 
-2021-03-16 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2021-04-06 Committee of the whole House (Bill 212–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2021-05-05 Third reading
+### 3 Editorial and format changes
 
-2021-05-10 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by the Reserve Bank of New Zealand.
+### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
