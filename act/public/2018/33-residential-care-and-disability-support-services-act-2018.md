@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Residential Care and Disability Support Services Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 28 September 2018
 
@@ -109,11 +109,11 @@ In this Act and in [Schedules 1 to 3](#LMS41699), unless the context otherwise r
 
 **dependent child** has the same meaning as in [Schedule 2](32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
-**DHB** means a district health board established by or under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
-
 **exempt assets** has, for the purpose of an assets assessment conducted under [section 34](#LMS41594), in relation to the person being means assessed, the meaning given in [clause 4](#LMS41711) of Schedule 2
 
-**funder** means an entity responsible under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) for paying, in accordance with this Act, some or all of the cost of contracted care services provided to a qualifying person or a special case person
+**funder** means an entity responsible under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399) for paying, in accordance with this Act, some or all of the cost of contracted care services provided to a qualifying person or a special case person
+
+**Health New Zealand** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
 
 **hospital** means a hospital care institution as defined in [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001
 
@@ -153,14 +153,14 @@ In this Act and in [Schedules 1 to 3](#LMS41699), unless the context otherwise r
 - (a) within the meaning of [section 6](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120532)of the Health and Disability Services (Safety) Act 2001; and
 - (b) that is therefore health care services required by that Act to be provided in accordance with section 9 of that Act
 
-**section 88 notice** means a notice—
+**section 94 notice** means a notice—
 
-- (a) given under [section 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000; and
+- (a) given under [section 94](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575617) of the Pae Ora (Healthy Futures) Act 2022; and
 - (b) in respect of the provision of LTR care
 
 **service agreement** means a service agreement—
 
-- (a) entered into under [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 between a funder and provider; and
+- (a) entered into between a funder and provider; and
 - (b) in respect of the provision of long-term residential care to a qualifying person or special case person
 
 **single** means not married or in a civil union or a de facto relationship
@@ -173,8 +173,14 @@ In this Act and in [Schedules 1 to 3](#LMS41699), unless the context otherwise r
 
 <details><summary>Amendment history</summary>
 
+- Section 5 **DHB**: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5 **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5 **funder**: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5 **MSD** paragraph (b)(ii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 5 **responsible department** paragraph (b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 5 **section 88 notice**: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5 **section 94 notice**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 5 **service agreement** paragraph (a): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 -
 
 </details>
@@ -282,9 +288,13 @@ A **qualifying person** is a person who—
 
 #### 13 Funding eligible
 
-A person is **funding eligible** if the person is eligible for publicly funded health and disability services under an eligibility direction issued under [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), or continued under [section 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), of the New Zealand Public Health and Disability Act 2000.
+A person is funding eligible if the person belongs to a class of eligible people specified in regulations made under [section 102](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575629) of the Pae Ora (Healthy Futures) Act 2022 or is eligible under a ministerial direction continued under [clause 30](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575679) of Schedule 1 of that Act.
 
-1964 No 136 [s 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+<details><summary>Amendment history</summary>
+
+- Section 13: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="LMS41559"></a>
 
@@ -455,9 +465,15 @@ A person who is an elderly victim of crime is not liable to contribute any amoun
 
 (2) A person who is a special case person may at any time apply for a needs assessment.
 
-(3) A DHB may at any time on its own initiative conduct a needs assessment of a person who could apply under subsection (1) or (2).
+(3) Health New Zealand may at any time on its own initiative conduct a needs assessment of a person who could apply under subsection (1) or (2).
 
 1964 No 136 [s 137(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 27(3): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="LMS41585"></a>
 
@@ -471,7 +487,7 @@ A needs assessment must determine whether the person assessed requires LTR care 
 
 #### 29 Procedure for needs assessment
 
-(1) A DHB that receives an application under [section 27(1)](#LMS41584) must arrange for the needs assessment to be conducted as soon as practicable.
+(1) If Health New Zealand receives an application under [section 27(1)](#LMS41584), it must arrange for the needs assessment to be conducted as soon as practicable.
 
 (2) The date of a person's needs assessment is the date shown as such on the assessment.
 
@@ -479,26 +495,40 @@ A needs assessment must determine whether the person assessed requires LTR care 
 
 - (a) the needs assessment were a service; and
 - (b) the person assessed were a consumer of that service; and
-- (c) the DHB or its delegate were a provider of that service.
+- (c) Health New Zealand or its delegate were a provider of that service.
 
 1964 No 136 [s 137(4)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 29(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 29(3)(c): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="LMS41588"></a>
 
 #### 30 Notification of result of needs assessment
 
-(1) A DHB must provide a copy of the result of a needs assessment as soon as practicable to—
+(1) Health New Zealand must provide a copy of the result of a needs assessment as soon as practicable to—
 
 - (a) the person assessed; and
 - (b) the provider (if any) who is currently providing LTR care to that person.
 
-(2) The DHB must at the same time inform the person assessed (**P**) of the following:
+(2) Health New Zealand must at the same time inform the person assessed (**P**) of the following:
 
 - (a) the amount of the maximum contribution; and
 - (b) the respective liabilities under this Act of the person assessed and the funder to contribute to the cost of LTR contracted care; and
 - (c) how to apply for a means assessment.
 
 1964 No 136 [s 138(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 30(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 30(2): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="LMS41637"></a>
 
@@ -908,16 +938,16 @@ A funder’s liability for the cost of the LTR contracted care of a 50+ single p
 
 (1) This Part applies to a person who—
 
-- (a) has been assessed by or on behalf of a DHB as requiring home-based disability support services; and
+- (a) has been assessed by or on behalf of Health New Zealand as requiring home-based disability support services; and
 - (b) is not a child; and
 - (c) is not entitled to be the holder of—
   - (i) a community services card issued under the [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176252); or
-  - (ii) a corresponding card issued under corresponding regulations made or deemed to have been under either or both of [section 92(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 and [section 437](32-social-security-act-2018.md#DLM6784009) of the Social Security Act 2018.
+  - (ii) a corresponding card issued under corresponding regulations made or deemed to have been under either or both of [section 102(1)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575629) of the Pae Ora (Healthy Futures) Act 2022 and [section 437](32-social-security-act-2018.md#DLM6784009) of the Social Security Act 2018.
 
 (2) For the purposes of this Part and [Schedules 1](#LMS41699) and [3](#LMS41730), **home-based disability support services** means disability services that are supplied to a person, and that are services—
 
 - (a) in relation to the person’s domestic affairs (other than medical services, personal care services, attendant care services, and relief care services) that support and allow the person to remain in the person’s home; and
-- (b) of a kind that are funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md).
+- (b) of a kind that are funded under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399).
 
 (3) For the purposes of this Part and [Schedules 1](#LMS41699) and [3](#LMS41730),—
 
@@ -934,6 +964,14 @@ A funder’s liability for the cost of the LTR contracted care of a 50+ single p
 **medical services** means services supplied to a person by a health practitioner relating to the treatment or relief of the person’s disability condition or the rehabilitation of the person from that condition.
 
 1964 No 136 [s 69FA(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 59(1)(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 59(1)(c)(ii): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 59(2)(b): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="LMS41659"></a>
 
@@ -1025,9 +1063,15 @@ Each assessment made by MSD under this Part—
 
 #### 65 MSD may supply assessment to applicable DHB
 
-MSD may supply the details of an assessment under this Part to the applicable DHB.
+MSD may supply the details of an assessment under this Part to Health New Zealand.
 
 1964 No 136 [s 69FA(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 65: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="LMS41669"></a>
 
@@ -1387,21 +1431,21 @@ Regulations made under [section 132D](https://github.com/joshmcarthur/nz-legisla
 - (a) the year 1 July 2018 to 30 June 2019; and
 - (b) all later years beginning on 1 July.
 
-(2) Threshold A is $239,930 and applies to every qualifying person or special case person (**P**)—
+(2) Threshold A is $256,554 and applies to every qualifying person or special case person (**P**)—
 
 - (a) who has no spouse or partner; or
 - (b) whose spouse or partner is also a qualifying person or special case person; or
 - (c) whose spouse or partner is not a qualifying person or special case person but who has elected, under [clause 2](#LMS41704), to have Threshold A apply to P rather than Threshold B.
 
-(3) Threshold B is $131,391 and applies to every qualifying person or special case person (**P**)—
+(3) Threshold B is $140,495 and applies to every qualifying person or special case person (**P**)—
 
 - (a) whose spouse or partner is not a qualifying person or special case person; and
 - (b) who has not elected, under [clause 2](#LMS41704), to have Threshold A apply to R.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 1(2): amended, on 1 July 2021, by [regulation 3(1)](../../../secondary-legislation/pco-drafted/2021/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS494260) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2021 (LI 2021/122).
-- Schedule 2 clause 1(3): amended, on 1 July 2021, by [regulation 3(2)](../../../secondary-legislation/pco-drafted/2021/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS494260) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2021 (LI 2021/122).
+- Schedule 2 clause 1(2): amended, on 1 July 2022, by [regulation 4(1)](../../../secondary-legislation/pco-drafted/2022/149-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS692680) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2022 (SL 2022/149).
+- Schedule 2 clause 1(3): amended, on 1 July 2022, by [regulation 4(2)](../../../secondary-legislation/pco-drafted/2022/149-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS692680) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2022 (SL 2022/149).
 
 </details>
 
@@ -1475,15 +1519,15 @@ but does not include the following:
 
 **income-from-assets exemption** means the amount of income derived from assets each year not exceeding the following (or any other amount or amounts as may be prescribed by regulations made under [section 74](#LMS41682)):
 
-- (a) $1,042, if the person is single; or
-- (b) $2,083, if the person's spouse or partner is a resident assessed as requiring care; or
-- (c) $3,125 if the person's spouse or partner is not a resident assessed as requiring care.
+- (a) $1,114, if the person is single; or
+- (b) $2,228, if the person's spouse or partner is a resident assessed as requiring care; or
+- (c) $3,341 if the person's spouse or partner is not a resident assessed as requiring care.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2021, by [regulation 3(3)(a)](../../../secondary-legislation/pco-drafted/2021/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS494260) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2021 (LI 2021/122).
-- Schedule 2 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2021, by [regulation 3(3)(b)](../../../secondary-legislation/pco-drafted/2021/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS494260) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2021 (LI 2021/122).
-- Schedule 2 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2021, by [regulation 3(3)(c)](../../../secondary-legislation/pco-drafted/2021/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS494260) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2021 (LI 2021/122).
+- Schedule 2 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2022, by [regulation 4(3)(a)](../../../secondary-legislation/pco-drafted/2022/149-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS692680) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2022 (SL 2022/149).
+- Schedule 2 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2022, by [regulation 4(3)(b)](../../../secondary-legislation/pco-drafted/2022/149-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS692680) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2022 (SL 2022/149).
+- Schedule 2 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2022, by [regulation 4(3)(c)](../../../secondary-legislation/pco-drafted/2022/149-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS692680) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2022 (SL 2022/149).
 
 </details>
 
@@ -1577,7 +1621,9 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-[Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/122-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS494254) (LI 2021/122)
+[Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2022](../../../secondary-legislation/pco-drafted/2022/149-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS692673) (SL 2022/149)
+
+[Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399) (2022 No 30)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
