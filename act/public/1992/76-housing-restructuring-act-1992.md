@@ -9,9 +9,9 @@ assent: "1992-08-18"
 
 # Public and Community Housing Management Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Former title:** Housing Restructuring and Tenancy Matters Act 1992
 
@@ -3949,7 +3949,7 @@ In any case where a third party deducts, under a deduction notice, any money pay
 
 (1) Where the third party is a bank, any money held by the bank to the credit of the tenant is subject to the provisions of [section 146](#DLM6091149) and the amount required to be deducted under the deduction notice is, without prejudice to any other remedies against the tenant or any other person, deemed to be held in trust for the Crown and is a debt due to the Crown and may be recovered by the agency in any court or tribunal of competent jurisdiction.
 
-(2) For the purposes of this section, **bank** means a person carrying on in New Zealand the business of banking, a credit union within the meaning of the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731), and a building society within the meaning of the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767), but does not include the Reserve Bank of New Zealand established under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) (except in relation to an account maintained by that bank for an employee of the bank).
+(2) For the purposes of this section, **bank** means a person carrying on in New Zealand the business of banking, a credit union within the meaning of the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731), and a building society within the meaning of the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767), but does not include the Reserve Bank of New Zealand continued under the [Reserve Bank of New Zealand Act 2021](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976) (except in relation to an account maintained by that bank for an employee of the bank).
 
 (3) For the purposes of this section, **money held by the bank to the credit of the tenant** includes money, and any interest on money, that is on deposit or deposited with a bank to the credit of the tenant, whether or not—
 
@@ -3967,6 +3967,7 @@ In any case where a third party deducts, under a deduction notice, any money pay
 <details><summary>Amendment history</summary>
 
 - Section 150: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 150(2): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -5884,6 +5885,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
