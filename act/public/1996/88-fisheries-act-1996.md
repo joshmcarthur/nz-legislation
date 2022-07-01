@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2022-05-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 May 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 13 August 1996
 
@@ -3164,7 +3164,7 @@ An interest in fishing quota that is forfeited under [section 58](#DLM396325) or
 
 - (a) Te Ohu Kai Moana Trustee Limited is not to be regarded as being included with any other person; and
 - (b) no person is to be regarded as being included with any other person merely because either or both of those persons would be included with Te Ohu Kai Moana Trustee Limited but for paragraph (a); and
-- (c) no bank registered under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) is to be regarded as being included with any other person merely because the bank has, in the ordinary course of its business as a financier, been granted any interest in quota owned by the person; and
+- (c) no bank registered under the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) is to be regarded as being included with any other person merely because the bank has, in the ordinary course of its business as a financier, been granted any interest in quota owned by the person; and
 - (d) no person is to be regarded as included with any other person solely because they are both beneficiaries of the same trust.
 
 (12) An order under subsection (7) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
@@ -3195,6 +3195,7 @@ An interest in fishing quota that is forfeited under [section 58](#DLM396325) or
 - Section 59(11): added, on 1 October 2001, by [section 9(2)](../2001/65-fisheries-amendment-act-2001.md#DLM112184) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 59(11)(a): amended, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 59(11)(b): amended, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 59(11)(c): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 59(12): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -4122,7 +4123,7 @@ whichever happens first.
     - (C) Te Ohu Kai Moana; and
 - (ab) Aotearoa Fisheries Limited is not to be regarded as being included with any other person merely because the other person holds, or benefits from, income shares in Aotearoa Fisheries Limited; and
 - (b) no person is regarded as being included with another person merely because either or both of those persons would be included with Te Ohu Kai Moana Trustee Limited but for paragraph (a); and
-- (c) no bank registered under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) is to be regarded as being included with any other person merely because the bank has, in the ordinary course of its business as a financier, been granted any interest in quota owned by that person.
+- (c) no bank registered under the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) is to be regarded as being included with any other person merely because the bank has, in the ordinary course of its business as a financier, been granted any interest in quota owned by that person.
 
 <details><summary>Amendment history</summary>
 
@@ -4132,6 +4133,7 @@ whichever happens first.
 - Section 78(12)(a): substituted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 78(12)(ab): inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 78(12)(b): amended, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 78(12)(c): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -4241,7 +4243,7 @@ but any delay or failure to give that notification or make that record does not 
     - (B) Te Putea Whakatupu Trust:
     - (C) Te Wai Maori Trust; and
 - (b) Aotearoa Fisheries Limited is not to be regarded as being included with another person merely because the other person holds, or benefits from, income shares in Aotearoa Fisheries Limited; and
-- (c) no bank registered under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) is to be regarded as being included with any other person merely because the bank has, in the ordinary course of its business as a financier, been granted any interest in quota owned by that person.
+- (c) no bank registered under the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) is to be regarded as being included with any other person merely because the bank has, in the ordinary course of its business as a financier, been granted any interest in quota owned by that person.
 
 (7) *\[Repealed\]*
 
@@ -4260,6 +4262,7 @@ Repeal of subsections (1A), (1B), (2A), and (7)
 - Section 79(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 79(6)(a): substituted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 79(6)(b): substituted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 79(6)(c): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 79(7): repealed, on 1 October 2021, by section 79(7).
 
 </details>
@@ -11051,7 +11054,7 @@ and those interests, rights, powers, or privileges may be determined without reg
 
 (5) No quota owned by any person is associated quota merely because of any relationship between that person and Te Ohu Kai Moana Trustee Limited or any other person and Te Ohu Kai Moana Trustee Limited.
 
-(6) No quota owned by any bank registered under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) is to be regarded as associated quota merely because the bank has in the ordinary course of its business as a financier become the owner of that quota.
+(6) No quota owned by any bank registered under the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) is to be regarded as associated quota merely because the bank has in the ordinary course of its business as a financier become the owner of that quota.
 
 (7) No quota owned by any licensed NBDT (within the meaning of [section 4(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918922) of the Non-bank Deposit Takers Act 2013) is to be regarded as associated quota merely because the licensed NBDT has in the ordinary course of its business as a financier become the owner of that quota.
 
@@ -11060,6 +11063,7 @@ and those interests, rights, powers, or privileges may be determined without reg
 - Section 255: substituted, on 1 October 2001, by [section 24](../2001/65-fisheries-amendment-act-2001.md#DLM112723) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 255(4): amended, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 255(5): amended, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 255(6): amended, on 1 July 2022, by [section 300(1)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 255(7): inserted, on 8 September 2018, by [section 55](../2018/27-statutes-amendment-act-2018.md#DLM7227129) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
@@ -19898,6 +19902,8 @@ Maritime Powers Act 2022 (2022 No 23): [section 54](../2022/23-maritime-powers-a
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulations 22–26](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508175)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Fisheries (Alteration of Quota Management Area—Paua Kaikōura Coast) Order 2021 (LI 2021/153): [Part 1](../../../secondary-legislation/pco-drafted/2021/153-fisheries-alteration-of-quota-management-areapaua-kaikoura-coast-order-2021.md#LMS503549)
 
