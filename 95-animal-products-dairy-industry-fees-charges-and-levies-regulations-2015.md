@@ -10,9 +10,9 @@ gazetted: "2015-05-14"
 
 # Animal Products (Dairy Industry Fees, Charges, and Levies) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/95/en/2021-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/95/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2021
+**Version as at:** 1 July 2022
 
 Jerry Mateparae, Governor-General
 
@@ -148,10 +148,11 @@ In calculating the amount of levy payable under the [Schedule](#DLM6444706) by a
 
 (2) The Director-General may then invoice each processor for the levy, indicating the processor’s milksolids collection for the previous financial year and the total milksolids collected from large processors in the previous financial year.
 
-(3) A large processor is liable to pay the levy for a small processor if the application of the prescribed formula in the [Schedule](#DLM6444706) in that processor’s case produces an amount lower than the levy for a medium processor.
+(3) A large processor is liable to pay the levy for a small processor if the application of the prescribed formula in the [Schedule](#DLM6444706) in that processor’s case produces an amount lower than the levy for a small processor.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 7(3): amended, on 1 July 2022, by [regulation 4](../2022/159-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS691953) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/159).
 - Regulation 7(3): amended, on 1 July 2019, by [regulation 5](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202886) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
 
 </details>
@@ -381,8 +382,8 @@ The [Animal Products (Dairy Industry Fees and Charges) Regulations 2007](https:/
 | Application for market access functions | $135 per application<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM6466033) | Applicant |
 | *Compliance and monitoring* |  |  |
 | Verification inspection and audits | $135<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM6466033) | Payable by occupier of the premises subject to verification inspection and audits |
-| Application for product disposition | $135 per application | Applicant |
-| <br>*Official assurances* |  |  |
+| Application for product disposition | $202.50 per application<br>plus assessment charge on hourly basis after the first 120 minutes as specified in [Part 2](#DLM6466033) | Applicant |
+| *Official assurances* |  |  |
 | Issue of official assurance under [section 61](../../../act/public/1999/93-animal-products-act-1999.md#DLM34841) of the Act | $33.75 per application<br>plus assessment charge on hourly basis after the first 15 minutes as specified in [Part 2](#DLM6466033) | Applicant |
 | Reissue of official assurance under [section 64(2)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34848) of the Act if replacement assurance demanded by importing country | $405 per replacement certificate<br>plus assessment charge on hourly basis after the first 3 hours as specified in [Part 2](#DLM6466033) | Applicant |
 | *Exporter registration* |  |  |
@@ -390,8 +391,8 @@ The [Animal Products (Dairy Industry Fees and Charges) Regulations 2007](https:/
 | *Performance of functions, powers, or duties not elsewhere provided for* |  |  |
 | Performance or exercise of a function, power, or duty that—<br>- is required to be undertaken under the Act, including under any regulations or notices; and<br>- is not prescribed elsewhere in these regulations | $67.50<br>plus assessment charge on hourly basis after the first 30 minutes as specified in [Part 2](#DLM6466033) | The person whose actions resulted in the function, power, or duty being required to be performed or exercised |
 | *Maintenance compounds* |  |  |
-| Approval of any maintenance compound that is required under the Act, including under any regulations or notices | $135 per approval<br>plus assessment charge on hourly basis after the first 120 minutes as specified in [Part 2](#DLM6466033) | Applicant |
-| Renewal of approval of any maintenance compound that is required under the Act, including under any regulations or notices | $67.50 per approval<br>plus assessment charge on hourly basis after the first 90 minutes as specified in [Part 2](#DLM6466033) | Applicant |
+| Application for approval of any maintenance compound under [Part 13](../2021/400-animal-products-regulations-2021.md#LMS521406) of the Animal Products Regulations 2021 | $135 per approval<br>plus assessment charge on hourly basis after the first 120 minutes as specified in [Part 2](#DLM6466033) | Applicant |
+| Application to renew approval of any maintenance compound under [Part 13](../2021/400-animal-products-regulations-2021.md#LMS521406) of the Animal Products Regulations 2021 | $67.50 per approval<br>plus assessment charge on hourly basis after the first 90 minutes as specified in [Part 2](#DLM6466033) | Applicant |
 | *Infant formula* |  |  |
 | Issue of exporter declaration for infant formula product or formulated supplementary food for young children (within the meaning of those terms in clause 1.2(1) of the Animal Products Notice: Export Requirements for Infant Formula Products and Formulated Supplementary Foods for Young Children (1 February 2016)) | $33.75 per declaration<br>plus assessment charge on hourly basis after the first 15 minutes as specified in [Part 2](#DLM6466033) | Payable by the exporter within 1 month of issue of the invoice |
 | *Stand-alone animal product storage premises* |  |  |
@@ -400,6 +401,8 @@ The [Animal Products (Dairy Industry Fees and Charges) Regulations 2007](https:/
 
 <details><summary>Amendment history</summary>
 
+- Schedule Part 1: amended, on 1 July 2022, by [regulation 5(1)](../2022/159-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS691955) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/159).
+- Schedule Part 1: amended, on 1 July 2022, by [regulation 266(2)](../2021/400-animal-products-regulations-2021.md#LMS574996) of the Animal Products Regulations 2021 (SL 2021/400).
 - Schedule Part 1: amended, on 1 November 2021, by [regulation 4(1)](../2021/286-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS548976) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/286).
 - Schedule Part 1: amended, on 1 November 2021, by [regulation 4(2)](../2021/286-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS548976) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/286).
 - Schedule Part 1: amended, on 1 November 2021, by [regulation 4(3)](../2021/286-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS548976) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/286).
@@ -600,7 +603,7 @@ In this Part,—
 |  |  | per hour | $70.30 |
 |  |  | per hour at 1½ time | $105.50 |
 |  |  | per hour at double time | $140.60 |
-|  | (b) | shift rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $41.00 per shift per verifier for evening shift<br>- (ii) $41.00 per shift per verifier for night shift |
+|  | (b) | shift rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $45.00 per shift per verifier for evening shift<br>- (ii) $45.00 per shift per verifier for night shift |
 |  | (c) | penal rates | the relevant rates specified in paragraphs (a) and (b), plus an additional rate of—<br>- (i) $35.20 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $70.30 per hour per verifier for penal time worked at penal rate 1.0<br>- (iii) $140.60 per hour per verifier for penal time worked at penal rate 2.0 |
 |  | (d) | reserve rate | $70.30 per hour for each hour worked by a reserve verifier |
 | (2) | Supervising veterinary verifier— |  |  |
@@ -616,10 +619,10 @@ In this Part,—
 |  | (for all verification activities) |  |  |
 |  | Verifier— |  |  |
 |  | (a) | non-penal rates— |  |
-|  |  | per hour | $176.00 |
+|  |  | per hour | $230.50 |
 |  |  | per hour at 1½ time | $264.00 |
 |  |  | per hour at double time | $352.00 |
-|  | (b) | penal rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $88.00 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $176.00 per hour per verifier for penal time worked at penal rate 1.0<br>- (iii) $352.00 per hour per verifier for penal time worked at penal rate 2.0 |
+|  | (b) | penal rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $88.00 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $230.50 per hour per verifier for penal time worked at penal rate 1.0<br>- (iii) $352.00 per hour per verifier for penal time worked at penal rate 2.0 |
 | **3** | **After-hours callout charge** |  |  |
 | A | *Minimum charge* |  |  |
 |  | Minimum charge for any individual after-hours callout, however long |  | charge for 3 hours at the relevant rate under item B (plus flat rate of $8.70 breakfast shift charge, if applicable) |
@@ -639,7 +642,9 @@ In this Part,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule Part 7 table item 1B: amended, on 1 July 2022, by [regulation 5(2)](../2022/159-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS691955) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/159).
 - Schedule Part 7 table item 2: replaced, on 1 July 2019, by [regulation 8(3)](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202890) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
+- Schedule Part 7 table item 2: amended, on 1 July 2022, by [regulation 5(3)](../2022/159-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS691955) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/159).
 
 </details>
 
@@ -666,6 +671,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2022](../2022/159-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS691947) (SL 2022/159)
+
+Animal Products Regulations 2021 (2021/400): [regulation 266](../2021/400-animal-products-regulations-2021.md#LMS574996)
 
 [Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2021](../2021/286-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS548968) (LI 2021/286)
 
