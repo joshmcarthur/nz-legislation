@@ -10,9 +10,9 @@ gazetted: "1973-06-21"
 
 # Cremation Regulations 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1973/154/en/2021-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1973/154/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 November 2021
+**Version as at:** 1 July 2022
 
 Denis Blundell, Governor-General
 
@@ -192,7 +192,7 @@ provided that it shall not be necessary for any such approval to be obtained in 
 
 (2) The Medical Referee shall, in every case where he considers it necessary, require to be delivered to him a statutory declaration or other evidence as to the identity of the deceased.
 
-(3) The Medical Referee shall not act in any case in which he attended the deceased as a medical practitioner during the deceased's last illness, but this subclause shall not apply in the case of a person dying in a hospital carried on by a district health board established by or under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000, of which the Medical Referee is the medical superintendent, if the deceased has been attended also by another medical practitioner, whether a member of the hospital staff or not.
+(3) The Medical Referee shall not act in any case in which he attended the deceased as a medical practitioner during the deceased's last illness, but this subclause shall not apply in the case of a person dying in a hospital carried on by Health New Zealand established by the [Pae Ora (Healthy Futures) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399), of which the Medical Referee is the medical superintendent, if the deceased has been attended also by another medical practitioner, whether a member of the hospital staff or not.
 
 (4) The Medical Referee shall discharge the following further duties:
 
@@ -224,7 +224,7 @@ the Medical Referee is not satisfied that the cause of death has been definitely
 - Regulation 7(1)(a): amended, on 30 March 2018, by [regulation 5](../2018/47-cremation-amendment-regulations-2018.md#LMS14409) of the Cremation Amendment Regulations 2018 (LI 2018/47).
 - Regulation 7(1)(a): amended, on 31 January 2018, by [section 11](../../../act/public/2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Regulation 7(1)(a): amended, on 25 January 2009, by [regulation 6(2)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689120) of the Cremation Amendment Regulations 2008 (SR 2008/410).
-- Regulation 7(3): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Regulation 7(3): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 7(4)(c): amended, on 20 November 2008, by [regulation 6(3)(a)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689120) of the Cremation Amendment Regulations 2008 (SR 2008/410).
 - Regulation 7(4)(c): amended, on 20 November 2008, by [regulation 6(3)(b)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689120) of the Cremation Amendment Regulations 2008 (SR 2008/410).
 - Regulation 7(4)(c): amended, on 20 November 2008, by [regulation 6(3)(c)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689120) of the Cremation Amendment Regulations 2008 (SR 2008/410).
@@ -728,6 +728,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
+
 Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
 End of Life Choice Act 2019 (2019 No 67): [section 41](../../../act/public/2019/67-end-of-life-choice-act-2019.md#LMS168876)
@@ -743,8 +745,6 @@ Coroners Amendment Act 2016 (2016 No 29): [section 75](../../../act/public/2016/
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004)
-
-New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
 
 Health Amendment Act 1988 (1988 No 99): [section 2(5)](../../../act/public/1988/99-health-amendment-act-1988.md#DLM132546)
 
