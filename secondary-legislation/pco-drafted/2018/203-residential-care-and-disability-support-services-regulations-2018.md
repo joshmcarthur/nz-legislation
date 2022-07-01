@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Residential Care and Disability Support Services Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2022
+**Version as at:** 1 July 2022
 
 Patsy Reddy, Governor-General
 
@@ -170,7 +170,7 @@ SR 2005/183 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (ii) the spouse or partner of the person being means assessed:
   - (iii) the person being means assessed and that person’s spouse or partner jointly; and
 - (b) have a total value—
-  - (i) not exceeding $6,500 each year (the **gifting amount**); or
+  - (i) not exceeding $7,000 each year (the **gifting amount**); or
   - (ii) exceeding the gifting amount but which may be offset as prescribed in subclause (2).
 
 (2) If during any year of the gifting period the person being means assessed makes gifts of real or personal property that have a total value exceeding the gifting amount, then the difference in value between the total value of the gifts gifted in that year and the gifting amount may be offset against the balance of the gifting amount in each of the remaining subsequent years of the gifting period, if any.
@@ -181,11 +181,17 @@ SR 2005/183 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 2005/183 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1)(b)(i): amended, on 1 July 2022, by [regulation 4](../2022/148-residential-care-and-disability-support-services-amendment-regulations-no-2-2022.md#LMS692535) of the Residential Care and Disability Support Services Amendment Regulations (No 2) 2022 (SL 2022/148).
+
+</details>
+
 <a id="LMS95896"></a>
 
 #### 11 Gift in recognition of care
 
-(1) If all allowable gifts gifted during the gifting period have a total value less than $32,500, a gift in recognition of care that meets the criteria in subclause (2) is to be treated as an allowable gift.
+(1) If all allowable gifts gifted during the gifting period have a total value less than $35,000, a gift in recognition of care that meets the criteria in subclause (2) is to be treated as an allowable gift.
 
 (2) The criteria for a gift in recognition of care are that the gift—
 
@@ -199,12 +205,20 @@ SR 2005/183 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
     - (A) lived in the same household as the person being means assessed; and
     - (B) provided to the person being means assessed a high level of care that enabled the person being means assessed to remain in the community without receipt of home-based disability support services (as defined in [section 59](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41658) of the Act); and
   - (ii) is not the spouse, partner, or dependent child of the person being means assessed; and
-- (d) is of an amount up to $6,500 for each 12-month period of care provided; and
-- (e) is not of an amount that, together with the amounts of any other gifts in recognition of care, exceeds the difference between $32,500 and the total value of all gifts allowable under regulation 10.
+- (d) is of an amount up to $7,000 for each 12-month period of care provided; and
+- (e) is not of an amount that, together with the amounts of any other gifts in recognition of care, exceeds the difference between $35,000 and the total value of all gifts allowable under regulation 10.
 
 (3) If the person being means assessed and that person’s spouse or partner are both in long-term residential care, then the value of any gift in recognition of care gifted jointly by that person and that person’s spouse or partner in respect of the care they both received from the same person may be apportioned equally between the person being means assessed and that person’s spouse or partner.
 
 SR 2005/183 [r 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1): amended, on 1 July 2022, by [regulation 5(1)](../2022/148-residential-care-and-disability-support-services-amendment-regulations-no-2-2022.md#LMS692536) of the Residential Care and Disability Support Services Amendment Regulations (No 2) 2022 (SL 2022/148).
+- Regulation 11(2)(d): amended, on 1 July 2022, by [regulation 5(2)](../2022/148-residential-care-and-disability-support-services-amendment-regulations-no-2-2022.md#LMS692536) of the Residential Care and Disability Support Services Amendment Regulations (No 2) 2022 (SL 2022/148).
+- Regulation 11(2)(e): amended, on 1 July 2022, by [regulation 5(3)](../2022/148-residential-care-and-disability-support-services-amendment-regulations-no-2-2022.md#LMS692536) of the Residential Care and Disability Support Services Amendment Regulations (No 2) 2022 (SL 2022/148).
+
+</details>
 
 <a id="LMS95897"></a>
 
@@ -540,22 +554,28 @@ In this schedule, unless the context otherwise requires,—
 
 - (a) the Sovereign in right of New Zealand:
 - (b) all Ministers of the Crown, and all public service agencies as defined in [section 5](../../../act/public/2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
-- (c) Crown entities as defined in [section 7(1)](../../../act/public/2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004 (for example, DHBs):
-- (d) every other instrument of the Crown in respect of the Government of New Zealand, whether the instrument is or was an agency, corporation, department, division, enterprise, service, or otherwise (for example, every predecessor in title of a DHB)
+- (c) Crown entities as defined in [section 7(1)](../../../act/public/2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004 (for example, Health New Zealand):
+- (d) every other instrument of the Crown in respect of the Government of New Zealand, whether the instrument is or was an agency, corporation, department, division, enterprise, service, or otherwise (for example, every predecessor in title of Health New Zealand)
 
-**disability support services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
+**disability support services** has the same meaning as in [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
 
-**DHB** means a district health board established by or under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
+**Health New Zealand** has the meaning in [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
 
 **health services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
-**predecessor in title**, in relation to a DHB, has the meaning given to it by [section 2(1)](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) of the Health Sector (Transfers) Act 1993.
+**predecessor in title**, in relation to Health New Zealand, has the meaning given to it by [section 2(1)](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) of the Health Sector (Transfers) Act 1993.
 
 SR 2005/183 [r 10(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md); SR 2006/377 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/377-social-security-income-and-cash-assets-exemptions-personal-injury-from.md)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 2 **Crown** paragraph (b): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule 3 clause 2 **Crown** paragraph (c): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 3 clause 2 **Crown** paragraph (d): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 3 clause 2 **DHB**: revoked, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 3 clause 2 **disability support services**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 3 clause 2 **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 3 clause 2 **predecessor in title**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -1350,6 +1370,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Residential Care and Disability Support Services Amendment Regulations (No 2) 2022](../2022/148-residential-care-and-disability-support-services-amendment-regulations-no-2-2022.md#LMS692529) (SL 2022/148)
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 [Residential Care and Disability Support Services Amendment Regulations 2022](../2022/29-residential-care-and-disability-support-services-amendment-regulations-2022.md#LMS645074) (SL 2022/29)
 
