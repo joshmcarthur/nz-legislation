@@ -10,9 +10,9 @@ gazetted: "2005-03-24"
 
 # Crown Entities (Financial Powers) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/68-crown-entities-financial-powers-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/68-crown-entities-financial-powers-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/68-crown-entities-financial-powers-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/68/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/68-crown-entities-financial-powers-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/68-crown-entities-financial-powers-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/68-crown-entities-financial-powers-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/68/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 1 July 2022
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 21st day of March 2005
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Treasury.
 
@@ -205,13 +205,13 @@ For the purposes of these regulations and [section 162](../../../act/public/2004
 
 <a id="DLM319729"></a>
 
-#### 13 Authority for district health boards to borrow
+#### 13 Authority for Health New Zealand and Māori Health Authority to borrow
 
-(1) A district health board may borrow money from—
+(1) Health New Zealand or the Māori Health Authority may borrow money from—
 
 - (a) the Residual Health Management Unit; or
-- (b) a registered bank or registered building society that satisfies the credit-rating test stipulated in [regulation 7(1)](#DLM319705), provided that the total amount of any loans from those banks or building societies does not exceed the provider arm planned monthly revenue as defined in that district health board’s Crown funding agreement; or
-- (c) the Energy Efficiency and Conservation Authority.
+- (b) a registered bank or registered building society that satisfies the credit-rating test stipulated in [regulation 7(1)](#DLM319705), provided that the total amount of any loans from those banks or building societies does not exceed the provider arm planned monthly revenue as defined in the New Zealand Health Plan; or
+- (c) the Energy Efficiency and Conservation Authority .
 
 (2) Money may be borrowed under subclause (1)(b) only for the purpose of funding working capital.
 
@@ -219,17 +219,26 @@ For the purposes of these regulations and [section 162](../../../act/public/2004
 
 (4) For the purposes of this regulation,—
 
-**Crown funding agreement** has the same meaning as in [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
-
-**district health board** means a district health board established by or under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
-
 **Energy Efficiency and Conservation Authority** means the Energy Efficiency and Conservation Authority established by [section 20](../../../act/public/2000/14-energy-efficiency-and-conservation-act-2000.md#DLM54993) of the Energy Efficiency and Conservation Act 2000
 
-**Residual Health Management Unit** means the Residual Health Management Unit continued by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000.
+**Health New Zealand** has the meaning in [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
+
+**Māori Health Authority** has the meaning in [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481)of the Pae Ora (Healthy Futures) Act 2022
+
+**New Zealand Health Plan** has the meaning in [section 50](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575534) of the Pae Ora (Healthy Futures) Act 2022.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 13 heading: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Regulation 13(1): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Regulation 13(1)(b): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 13(1)(c): amended, on 26 October 2006, by [regulation 4](../2006/294-crown-entities-financial-powers-amendment-regulations-2006.md#DLM409836) of the Crown Entities (Financial Powers) Amendment Regulations 2006 (SR 2006/294).
+- Regulation 13(4) **Crown funding agreement**: revoked, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Regulation 13(4) **district health board**: revoked, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Regulation 13(4) **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Regulation 13(4) **Māori Health Authority**: inserted, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Regulation 13(4) **New Zealand Health Plan**: inserted, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Regulation 13(4) **Residual Health Management Unit**: revoked, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -303,25 +312,29 @@ For the purposes of these regulations and [section 162](../../../act/public/2004
 
 Rebecca Kitteridge,<br>Acting for Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 24 March 2005.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Crown Entities (Financial Powers) Regulations 2005 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Crown Entities (Financial Powers) Regulations 2005 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
