@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -162,8 +162,6 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 **Crown entity subsidiary** has, subject to [section 266](#DLM103149), the same meaning as in the second column of [section 7(1)(c)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004
 
-**Crown funding agreement** has the same meaning as in [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
-
 **deceased claimant** means a claimant who dies and whose cover under [section 20](#DLM100687) or [section 22](#DLM100697) is for death or for physical injuries from which he or she dies
 
 **decision** or **Corporation's decision** includes all or any of the following decisions by the Corporation:
@@ -175,8 +173,6 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (e) a decision about the level of any entitlements to be provided:
 - (f) a decision relating to the levy payable by a particular levy payer:
 - (g) a decision made under the Code about a claimant's complaint
-
-**district health board or other provider** means a DHB or provider, as defined in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
 **earner**—
 
@@ -243,9 +239,11 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 **full-time study** means a course of study recognised as full-time by the place of education that administers it
 
-**government agency**, for the purposes of [Part 8](#DLM103414) and [section 324(4)(b)(ii)](#DLM103487), includes a government department and a Crown entity
+**government agency**, for the purposes of [Part 8](#DLM103414) and [section 324(4)(b)(ii)](#DLM103487), includes a government department, a Crown entity, and the Māori Health Authority
 
 **health and safety regulator** has the same meaning as regulator in [section 16](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976687) of the Health and Safety at Work Act 2015
+
+**Health New Zealand, the Māori Health Authority, or other provider** means Health New Zealand, the Māori Health Authority, or provider as each of those terms are defined in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
 
 **health practitioner**—
 
@@ -265,6 +263,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 - (a) means a plan under [section 75](#DLM101419) that provides for a claimant to receive rehabilitation that will assist in accordance with [section 70](#DLM101406) in restoring the claimant's health, independence, and participation to the maximum practicable extent; and
 - (b) includes an individual rehabilitation programme or individual rehabilitation plan entered into under a former Act
+
+**Māori Health Authority** means the Māori Health Authority established by [section 17](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575497) of the Pae Ora (Healthy Futures) Act 2022
 
 **medical practitioner** means a health practitioner who—
 
@@ -459,8 +459,10 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **close company**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **Crown entity subsidiary**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) **Crown entity subsidiary**: amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 6(1) **Crown funding agreement**: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 6(1) **dental technician**: repealed, on 1 October 2019, by [section 3(2)(e)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **dentist**: repealed, on 1 October 2019, by [section 3(2)(f)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 6(1) **district health board or other provider**: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 6(1) **earner** paragraph (b): amended, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 - Section 6(1) **Earners' Account Residual levy**: repealed, on 3 March 2010, by [section 6(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 6(1) **employee** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -476,9 +478,12 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **employer** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **Employers' Account**: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 6(1) **fully funded**: repealed, on 24 September 2015, by [section 4](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474013) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
+- Section 6(1) **government agency**: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 6(1) **health and safety regulator**: inserted, on 4 April 2016, by [section 5](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564810) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+- Section 6(1) **Health New Zealand, the Māori Health Authority, or other provider**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 6(1) **health practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **income year**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 6(1) **Māori Health Authority**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 6(1) **medical error**: repealed, on 1 July 2005, by [section 3(3)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **medical laboratory technologist**: repealed, on 1 October 2019, by [section 3(2)(h)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **Medical Misadventure Account**: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
@@ -2221,9 +2226,15 @@ A claimant who has suffered personal injury for which he or she has cover—
 
 **acute admission** means an admission within 7 days of the making of the decision to admit unless otherwise specified in regulations
 
-**publicly funded provider** means a provider that, for the time being, is funded by a district health board or the Minister of Health to provide public health acute services.
+**publicly funded provider** means a provider that, for the time being, is funded by Health New Zealand, the Māori Health Authority, or the Minister of Health to provide public health acute services.
 
 1998 No 114 s 81
+
+<details><summary>Amendment history</summary>
+
+- Section 74(4) **publicly funded provider**: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 ### Individual rehabilitation plan
 
@@ -7252,7 +7263,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 #### 282 Disclosure of information by Corporation for health purposes
 
-(1) The purpose of this section is to facilitate the disclosure of information between the Corporation and the Ministry of Health and district health boards for the purposes specified in subsection (2).
+(1) The purpose of this section is to facilitate the disclosure of information between the Corporation and the Ministry of Health and Health New Zealand and the Māori Health Authority for the purposes specified in subsection (2).
 
 (2) The purposes are—
 
@@ -7261,7 +7272,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 (3) Disclosure of information under this section must not affect any entitlements provided to any claimant.
 
-(4) The Director-General of Health and the chief executive of a district health board may request information from the Corporation under this section.
+(4) The Director-General of Health and the chief executive of Health New Zealand or the Māori Health Authority may request information from the Corporation under this section.
 
 (5) The persons about whom they may request information under this section are persons who have received, are receiving, or have applied to receive any treatment to which those persons are entitled.
 
@@ -7275,11 +7286,19 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 (8) The Corporation may supply the information requested to, as appropriate,—
 
 - (a) an officer or employee or agent of the Ministry authorised by the Director-General to receive it:
-- (b) an officer or employee or agent of the district health board authorised by the chief executive to receive it.
+- (b) an officer, employee or agent of Health New Zealand or the Māori Health Authority and who is authorised by that entity's chief executive to receive it.
 
 (9) The information may be supplied in such form as is determined by agreement between the Corporation and the Director-General, or the Corporation and each chief executive.
 
 1998 No 114 s 369
+
+<details><summary>Amendment history</summary>
+
+- Section 282(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 282(4): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 282(8)(b): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM103406"></a>
 
@@ -7636,7 +7655,7 @@ In exercising any functions or powers under this Act or the [Crown Entities Act 
 (2) The service agreement must—
 
 - (a) provide for the payment of money to the Crown in return for the Minister of Health—
-  - (i) funding the provision of public health acute services, and any other services (including pharmaceuticals and laboratory services) agreed by district health boards or other providers, under Crown funding agreements on behalf of the Corporation; and
+  - (i) funding the provision of public health acute services, and any other services (including pharmaceuticals and laboratory services) agreed by Health New Zealand, the Māori Health Authority, or other providers, under Health New Zealand or the Māori Health Authority on behalf of the Corporation; and
   - (ii) arranging the funding of that provision; and
 - (b) provide how the Minister of Health's implementation of the agreement is to be monitored; and
 - (c) contain the terms and conditions that the Minister of Health and the Minister agree on; and
@@ -7652,6 +7671,7 @@ In exercising any functions or powers under this Act or the [Crown Entities Act 
 
 <details><summary>Amendment history</summary>
 
+- Section 301(2)(a)(i): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 301(4): added, on 11 May 2005, by [section 50](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347241) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 301(5): added, on 11 May 2005, by [section 50](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347241) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 
@@ -7661,12 +7681,12 @@ In exercising any functions or powers under this Act or the [Crown Entities Act 
 
 #### 302 Minister of Health's responsibilities for purchase of public health acute services and other health services
 
-(1) The Minister of Health must enter into a Crown funding agreement with district health boards or other providers in order to—
+(1) The Minister must enter into a funding agreement with Health New Zealand or other providers to—
 
 - (a) give effect to the Minister of Health's obligations under the service agreement referred to in [section 301](#DLM103440); and
 - (b) require the relevant providers to supply the Corporation with such information as is necessary to enable the Corporation to monitor the delivery of public health acute or other services (including pharmaceuticals and laboratory services), as agreed in the service agreement referred to in [section 301](#DLM103440).
 
-(2) The Minister of Health must ensure that every Crown funding agreement contains terms and conditions that—
+(2) The Minister of Health must ensure that every funding agreement described in subsection (1) contains terms and conditions that—
 
 - (a) conform with the service agreement referred to in [section 301](#DLM103440); and
 - (b) provide for the Minister of Health to maintain and monitor performance standards, including ethical standards, specified in the agreement; and
@@ -7674,16 +7694,29 @@ In exercising any functions or powers under this Act or the [Crown Entities Act 
 
 1998 No 114 s 361
 
+<details><summary>Amendment history</summary>
+
+- Section 302(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 302(2): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
+
 <a id="DLM103443"></a>
 
 #### 303 Restriction on purchase by Corporation of public health acute services
 
-(1) The Corporation must not make any kind of agreement with a district health board or other provider about—
+(1) The Corporation must not make any kind of agreement with Health New Zealand, the Māori Health Authority or other provider about—
 
 - (a) any public health acute services that the Corporation is liable to provide under this Act, whether for the payment for or provision of those services; or
 - (b) any other matter concerning those services.
 
 (2) This section applies to avoid doubt.
+
+<details><summary>Amendment history</summary>
+
+- Section 303(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM103444"></a>
 
@@ -7697,7 +7730,7 @@ The Minister of Health acts on behalf of the Crown under [sections 301](#DLM1034
 
 #### 305 Joint purchasing arrangements for emergency transport services
 
-(1) The Corporation may enter into a contract, arrangement, or understanding with the Ministry of Health or a district health board to jointly purchase emergency transport services for the purposes of [clause 3](#DLM104547) of Schedule 1.
+(1) The Corporation may enter into a contract, arrangement, or understanding with the Ministry of Health or Health New Zealand to jointly purchase emergency transport services for the purposes of [clause 3](#DLM104547) of Schedule 1.
 
 (2) Nothing in [Part 2](../1986/5-commerce-act-1986.md#DLM88261) of the Commerce Act 1986, other than [sections 36](../1986/5-commerce-act-1986.md#DLM88281) and [36A](../1986/5-commerce-act-1986.md#DLM88284), applies to—
 
@@ -7706,6 +7739,12 @@ The Minister of Health acts on behalf of the Crown under [sections 301](#DLM1034
 - (c) any act, matter, or thing done by any person to give effect to such a contract, arrangement, or understanding.
 
 (3) Nothing in [section 303](#DLM103443) prevents a contract, arrangement, or understanding under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 305(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 ### Special leave for non-work injuries
 
@@ -10584,7 +10623,7 @@ if the costs have been incurred because the claimant has neglected, abused, or m
 
 (6) The Corporation may provide an aid or appliance by way of approving its hire by the claimant for a term it approves, if that hire is a cost effective alternative to the purchase of the aid or appliance.
 
-(7) If the claimant pays for any aid or appliance approved by the Corporation, the Corporation is liable to reimburse the claimant at the same rate that the Corporation normally purchases the aid or appliance, but may deduct any subsidy payable by a funder under the Health and Disability Services Act 1993 for that aid or appliance.
+(7) If the claimant pays for any aid or appliance approved by the Corporation, the Corporation is liable to reimburse the claimant at the same rate that the Corporation normally purchases the aid or appliance, but may deduct any subsidy payable by a funder under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399) for that aid or appliance.
 
 1998 No 114 Schedule 1 cl 42
 
@@ -10596,6 +10635,7 @@ if the costs have been incurred because the claimant has neglected, abused, or m
 - Schedule 1 clause 13(3): amended, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Schedule 1 clause 13(4): amended, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Schedule 1 clause 13(5): amended, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Schedule 1 clause 13(7): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -14043,6 +14083,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696)
 
