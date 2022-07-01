@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Health Practitioners Competence Assurance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 18 September 2003
 
@@ -1325,7 +1325,7 @@ The purpose of [sections 54 to 63](#DLM203852) is to encourage effective quality
 
 - (a) the proceedings of a Royal Commission or a commission of inquiry appointed by an Order in Council made under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130):
 - (aa) an inquiry to which [section 6](../2013/60-inquiries-act-2013.md#DLM1566136) of the Inquiries Act 2013 applies:
-- (b) the proceedings of an inquiry board appointed under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md):
+- (b) the proceedings of an inquiry board appointed under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399):
 - (c) an inquiry required by the Director of Mental Health under [section 95](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263841) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
 - (d) an inquiry conducted by the Director-General of Health:
 - (e) an inquiry or investigation conducted by the Health and Disability Commissioner:
@@ -1363,6 +1363,7 @@ The purpose of [sections 54 to 63](#DLM203852) is to encourage effective quality
 <details><summary>Amendment history</summary>
 
 - Section 53(1) **investigation** paragraph (aa): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
+- Section 53(1) **investigation** paragraph (b): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -1760,9 +1761,15 @@ A quality assurance activity ceases to be a protected quality assurance activity
 
 (5) Nothing in [section 59](#DLM203860) prohibits the disclosure of any information for the purposes of the prosecution of an offence against section 59(6).
 
-(6) Nothing in [section 59](#DLM203860) prohibits the production or disclosure of information to a mortality review committee in accordance with a requirement of the chairperson of the committee, or of an agent appointed by the committee, under [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of Schedule 5 of the New Zealand Public Health and Disability Act 2000.
+(6) Nothing in [section 59](#DLM203860) prohibits the production or disclosure of information to a mortality review committee in accordance with a requirement of the chairperson of the committee, or of an agent appointed by the committee, under [clause 2](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575984) of Schedule 5 of the Pae Ora (Healthy Futures) Act 2022.
 
 1995 No 95 s 71
+
+<details><summary>Amendment history</summary>
+
+- Section 60(6): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM203862"></a>
 
@@ -1771,7 +1778,7 @@ A quality assurance activity ceases to be a protected quality assurance activity
 (1) If the Minister is satisfied, in respect of any information to which [section 59](#DLM203860) applies, that the information relates to conduct (whenever occurring) that constitutes or may constitute a serious offence, the Minister may, by notice in writing signed by the Minister, authorise the disclosure of that information, in any manner and on any conditions that are specified in the notice, for any 1 or more of the following purposes:
 
 - (a) for the purposes of the investigation and prosecution of offences:
-- (b) for the purposes of a Royal Commission, or a commission of inquiry appointed by an Order in Council made under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130), or an inquiry board appointed under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md):
+- (b) for the purposes of a Royal Commission, or a commission of inquiry appointed by an Order in Council made under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130), or an inquiry board appointed under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399):
 - (c) for the purposes of an inquiry to which [section 6](../2013/60-inquiries-act-2013.md#DLM1566136) of the Inquiries Act 2013 applies.
 
 (2) Subsection (1) does not authorise the Minister to authorise the disclosure of information of a non-factual nature (such as expressions of opinion) unless the information consists only of matter contained in a report prepared by a person who engaged in the protected quality assurance activity.
@@ -1790,6 +1797,7 @@ A quality assurance activity ceases to be a protected quality assurance activity
 
 <details><summary>Amendment history</summary>
 
+- Section 61(1)(b): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 61(1)(c): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
 
 </details>
@@ -2087,7 +2095,7 @@ A registrar of a court in New Zealand who knows that a person convicted in the c
   - (ii) the membership or intended membership of the professional conduct committee that is to consider the matter; and
 - (b) in the case of a complaint, that the complainant is given written notice of the membership or intended membership of the professional conduct committee that is to consider the matter.
 
-(2) As soon as reasonably practicable after a further matter concerning a health practitioner is referred to a professional conduct committee under [section 68(4)](#DLM203873), the authority must ensure that the health practitioner is given written notice of the particulars of the further matter.
+(2) As soon as reasonably practicable after a further matter concerning a health practitioner is referred to a professional conduct committee under [section 68(2)](#DLM203873), the authority must ensure that the health practitioner is given written notice of the particulars of the further matter.
 
 (3) Subsection (1) is subject to [section 154](#DLM204386).
 
@@ -6783,6 +6791,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
