@@ -9,9 +9,9 @@ assent: "1994-07-06"
 
 # Finance Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/73-finance-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/73-finance-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/73-finance-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/73/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/73-finance-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/73-finance-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/73-finance-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/73/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 6 July 1994
 
@@ -86,7 +86,7 @@ An Act to make provision with respect to public finances and other matters
 
 **subsidiary** has the same meaning as in [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993.
 
-(2) This subsection applies to an agreement (reached before the commencement of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)) if, and only if,—
+(2) This subsection applies to an agreement (reached before 1 January 2001) if, and only if,—
 
 - (a) at least 1 party to it was a specified body at the time it was reached; and
 - (b) it was reached after consultation between the Minister of Health and 1 or more of the parties to it; and
@@ -107,7 +107,7 @@ An Act to make provision with respect to public finances and other matters
 
 - Section 2(1) **authority**: amended, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 - Section 2(1) **subsidiary**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
-- Section 2(2): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(2): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(4): amended, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 - Section 2(4): amended, on 9 December 1994, by section 2(2) of the Commerce Amendment Act 1994 (1994 No 135).
 
@@ -213,13 +213,13 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
 
 Health and Disability Services Amendment Act 1998 (1998 No 74): section 5(4)
 
