@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2022
+**Version as at:** 1 July 2022
 
 Michael Hardie Boys, Governor-General
 
@@ -95,8 +95,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 - (a) the Sovereign in right of New Zealand:
 - (b) all Ministers of the Crown, and all public service agencies as defined in [section 5](../../../act/public/2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
-- (c) Crown entities as defined in [section 7(1)](../../../act/public/2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004 (for example, DHBs):
-- (d) every other instrument of the Crown in respect of the Government of New Zealand, whether the instrument is or was an agency, corporation, department, division, enterprise, service, or otherwise (for example, every predecessor in title of a DHB)
+- (c) Crown entities as defined in [section 7(1)](../../../act/public/2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004 (for example, Health New Zealand):
+- (d) every other instrument of the Crown in respect of the Government of New Zealand, whether the instrument is or was an agency, corporation, department, division, enterprise, service, or otherwise (for example, every predecessor in title of Health New Zealand)
 
 **dependent student**, in relation to a parent whose income is being assessed, means a child of that parent—
 
@@ -120,6 +120,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 **full-time course** means any recognised course of study approved by the chief executive as a full-time course forming part of a recognised programme
 
 **grant** means a basic grant, an independent circumstances grant, or a merit grant
+
+**Health New Zealand** has the meaning in [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
 
 **income before tax** includes gains before tax and profits before tax
 
@@ -197,7 +199,7 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (f) does not include any financial assistance received by the student under [section 386AAG(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223421) or [386B(1)(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Oranga Tamariki Act 1989; and
 - (g) does not include any Christchurch mosques attack support payment received by the student
 
-**predecessor in title**, in relation to a DHB, has the meaning given to it by [section 2(1)](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) of the Health Sector (Transfers) Act 1993
+**predecessor in title**, in relation to Health New Zealand, has the meaning given to it by [section 2(1)](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) of the Health Sector (Transfers) Act 1993
 
 **programme** has the meaning set out in [regulation 2A](#DLM4733403)
 
@@ -330,11 +332,14 @@ SR 1991/295 r 2
 - Regulation 2(1) **combined income** paragraph (b): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **Crown**: inserted, on 1 January 2019, by [regulation 4(1)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
 - Regulation 2(1) **Crown** paragraph (b): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Regulation 2(1) **Crown** paragraph (c): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Regulation 2(1) **Crown** paragraph (d): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 2(1) **dependent student** paragraph (a): amended, on 1 July 2015, by [regulation 4(2)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486033) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 - Regulation 2(1) **dependent student** paragraph (b): amended, on 1 January 2009, by [regulation 4(1)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
 - Regulation 2(1) **DHB** and **disability support services**: inserted, on 1 January 2019, by [regulation 4(1)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
 - Regulation 2(1) **family scheme income**: inserted, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(6)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 2(1) **foreign-sourced amount**: amended, on 1 April 2008 (effective only for 2008–09 income year and later), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Regulation 2(1) **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 2(1) **income limit**: revoked, on 1 September 2005, by [regulation 4(a)](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347848) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
 - Regulation 2(1) **income year**: revoked, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Regulation 2(1) **living with a parent**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
@@ -372,6 +377,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **personal income** paragraph (f): inserted, on 13 December 2019, by [regulation 4(2)](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285562) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
 - Regulation 2(1) **personal income** paragraph (g): inserted, on 21 September 2020, by [regulation 4(2)](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370868) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
 - Regulation 2(1) **predecessor in title**: inserted, on 1 January 2019, by [regulation 4(1)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
+- Regulation 2(1) **predecessor in title**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 2(1) **programme**: replaced, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(3)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 2(1) **recognised course of study** paragraph (b)(ii): amended, on 28 September 2006, by [regulation 5(1)](../2006/270-student-allowances-amendment-regulations-no-2-2006.md#DLM407802) of the Student Allowances Amendment Regulations (No 2) 2006 (SR 2006/270).
 - Regulation 2(1) **recognised programme**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -2262,6 +2268,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 [Student Allowances Amendment Regulations (No 2) 2022](../2022/66-student-allowances-amendment-regulations-no-2-2022.md#LMS655587) (SL 2022/66)
 
