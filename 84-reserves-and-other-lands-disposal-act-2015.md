@@ -9,11 +9,19 @@ assent: "2015-09-22"
 
 # Reserves and Other Lands Disposal Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/84-reserves-and-other-lands-disposal-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/84-reserves-and-other-lands-disposal-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/84-reserves-and-other-lands-disposal-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/84/en/2015-09-22B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/84-reserves-and-other-lands-disposal-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/84-reserves-and-other-lands-disposal-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/84-reserves-and-other-lands-disposal-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/84/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2022
 
 **Assent:** 22 September 2015
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by Land Information New Zealand.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -197,7 +205,13 @@ In [sections 16](#DLM1428749) and [17](#DLM1428750),—
 
 (6) [Sections 24](../1977/66-reserves-act-1977.md#DLM444632) and [25](../1977/66-reserves-act-1977.md#DLM444648) of the Reserves Act 1977 do not apply to the revocation under subsection (1) of the reserve status of the Mahinepua Bay reserve land.
 
-### Nelson–Marlborough District Health Board land
+### Health New Zealand
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM1428761"></a>
 
@@ -221,15 +235,22 @@ In [sections 19 to 23](#DLM1428772),—
 
 #### 19 Background
 
-(1) The Nelson–Marlborough District Health Board (the **DHB**) holds the fee simple title to the French Pass District Nursing Property and the Braemar Hospital Sites A, B, and C.
+(1) Health New Zealand holds the fee simple title to the French Pass District Nursing Property and the Braemar Hospital Sites A, B, and C.
 
-(2) In order to better use these properties to provide health and disability support services to its community, and to regularise the uses to which the properties are put, the DHB wishes to remove any references on the titles to a requirement that the land concerned be—
+(2) In order to better use these properties to provide health and disability support services to its community, and to regularise the uses to which the properties are put, Health New Zealand wishes to remove any references on the titles to a requirement that the land concerned be—
 
 - (a) used for hospital purposes; or
 - (b) held in trust for hospital or any other purposes; or
 - (c) held in trust without a power of sale; or
 - (d) an endowment; or
 - (e) subject to the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) or its predecessors.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(1): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 19(2): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM1428774"></a>
 
@@ -531,20 +552,22 @@ In [sections 40](#DLM1428814) and [41](#DLM1428815), **Westland land** means the
 
 (2) As from the commencement of this Act, the person must be treated as if he or she were appointed as a trustee under [section 3](../../provincial/1873/411-winton-racecourse-reserve-management-ordinance-1873-o.md#DLM127258) of the Winton Racecourse Reserve Management Ordinance 1873 (as amended by [section 43](#DLM1428818) of this Act) as from that commencement date.
 
-**Legislative history**
+**Notes**
 
-2008-07-15 Introduction (Bill 237–1)
+### 1 General
 
-2009-03-10 First reading and referral to Primary Production Committee
+This is a consolidation of the Reserves and Other Lands Disposal Act 2015 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2009-09-21 Reported from Primary Production Committee (Bill 237–2)
+### 2 Legal status
 
-2015-05-19 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2015-07-01 Committee of the whole House (Bill 237–3)
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2015-09-16 Third reading
+### 3 Editorial and format changes
 
-2015-09-22 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-This Act is administered by Land Information New Zealand.
+### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
