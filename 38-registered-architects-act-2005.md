@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Registered Architects Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/38-registered-architects-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/38-registered-architects-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/38-registered-architects-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/38/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/38-registered-architects-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/38-registered-architects-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/38-registered-architects-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/38/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 20 April 2005
 
@@ -1715,11 +1715,17 @@ The funds of the Board consist of—
 
 #### 41 Bank accounts
 
-(1) The Board must establish, maintain, and operate 1 or more bank accounts at 1 or more registered banks (within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)).
+(1) The Board must establish, maintain, and operate 1 or more bank accounts at 1 or more registered banks (within the meaning of the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)).
 
 (2) All money received by the Board must be paid into that bank account or 1 of those bank accounts as soon as practicable after it has been received.
 
 (3) The Board must properly authorise the withdrawal or payment of money from any of its bank accounts.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 41(1): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM344360"></a>
 
@@ -1764,6 +1770,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
