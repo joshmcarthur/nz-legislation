@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 21 December 2004
 
@@ -1702,10 +1702,7 @@ A Crown entity (the **parent**) must ensure, to the extent that it is reasonably
 - (b) pays remuneration to members of the subsidiary only at a rate and of a kind determined by the parent in accordance with the fees framework or after consulting with the responsible Minister; and
 - (c) complies with the requirements as to chief executives set out in [section 117](#DLM330367) in the same way as the parent must do.
 
-(1A) Subsection (1)(c) does not apply to a statutory entity parent that is either of the following:
-
-- (a) a district health board:
-- (b) an organisation within the meaning of [clause 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of Schedule 6 of the New Zealand Public Health and Disability Act 2000.
+(1A) *\[Repealed\]*
 
 (2) The requirements of this section are additional to those in [section 97](#DLM330342).
 
@@ -1714,7 +1711,7 @@ A Crown entity (the **parent**) must ensure, to the extent that it is reasonably
 - Section 98(1): amended, on 18 July 2013, by [section 19(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326951) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 98(1)(a): replaced, on 18 July 2013, by [section 19(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326951) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 98(1)(c): amended, on 31 October 2018, by [section 4(1)](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS66148) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
-- Section 98(1A): inserted, on 31 October 2018, by [section 4(2)](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS66148) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
+- Section 98(1A): repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -2468,7 +2465,7 @@ The address for service in respect of a statutory entity is the address of the h
 
 **public security** has the meaning set out in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
-**registered bank** has the meaning set out in [section 2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989
+**registered bank** has the meaning set out in [section 2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989
 
 **registered building society** means a building society within the meaning of the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) that is registered on the register of building societies kept under that Act
 
@@ -2493,6 +2490,7 @@ The address for service in respect of a statutory entity is the address of the h
 - Section 136(1) **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 136(1) **next Budget day**: inserted, on 1 July 2014, by [section 47(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326983) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 136(1) **pre-Budget period**: inserted, on 1 July 2014, by [section 47(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326983) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 136(1) **registered bank**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 136(1) **reportable class of outputs**: inserted, on 1 July 2014, by [section 47(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326983) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 136(1) **security**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
@@ -4322,13 +4320,12 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | Accident Compensation Corporation | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Callaghan Innovation | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Civil Aviation Authority of New Zealand |  |  |  |  | ✓ |
-| District Health Boards |  |  |  |  |  |
 | Earthquake Commission | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Education New Zealand |  |  |  |  |  |
 | Energy Efficiency and Conservation Authority |  |  |  |  |  |
 | Environmental Protection Authority |  |  |  |  |  |
 | Fire and Emergency New Zealand |  |  |  |  | ✓ |
-| Health Promotion Agency |  |  |  |  |  |
+| Health New Zealand |  |  |  |  |  |
 | Health Quality and Safety Commission |  |  |  |  |  |
 | Health Research Council of New Zealand |  |  |  |  |  |
 | Kāinga Ora–Homes and Communities |  |  |  |  |  |
@@ -4355,12 +4352,14 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 - Schedule 1 Part 1 Career Services: repealed, on 30 August 2011, by [section 47(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Schedule 1 Part 1 Careers New Zealand: repealed, on 1 July 2017, by [section 161(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Schedule 1 Part 1 Crown Health Financing Agency: repealed, on 1 July 2012, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+- Schedule 1 Part 1 District Health Boards: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1 Part 1 Education New Zealand: inserted, on 30 August 2011, by [section 47(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Schedule 1 Part 1 Electricity Commission: repealed, on 1 November 2010, by [section 166](../2010/116-electricity-industry-act-2010.md#DLM2634629) of the Electricity Industry Act 2010 (2010 No 116).
 - Schedule 1 Part 1 Environmental Protection Authority: inserted, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Schedule 1 Part 1 Fire and Emergency New Zealand: inserted, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Schedule 1 Part 1 Foundation for Research, Science, and Technology: repealed, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
-- Schedule 1 Part 1 Health Promotion Agency: inserted, on 1 July 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+- Schedule 1 Part 1 Health New Zealand: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule 1 Part 1 Health Promotion Agency: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1 Part 1 Health Quality and Safety Commission: inserted, on 9 November 2010, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Schedule 1 Part 1 Health Sponsorship Council: repealed, on 1 July 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Schedule 1 Part 1 Housing New Zealand Corporation: repealed, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
@@ -5287,6 +5286,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Annual Reporting and Audit Time Frames Extensions Legislation Act 2021 (2021 No 29): [Part 1](../2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md#LMS517870)
 
