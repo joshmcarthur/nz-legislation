@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2021-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 15 June 1992
 
@@ -152,7 +152,7 @@ and **mentally disordered**, in relation to any such person, has a corresponding
 
 **service** means a service for the treatment and rehabilitation of persons with mental disorders, being a service—
 
-- (a) funded by or through a Crown funding agreement within the meaning of [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000; or
+- (a) funded by the Crown under the New Zealand Health Plan within the meaning of [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022; or
 - (b) a service provided by, or managed by, an institution that was, immediately before the commencement of this Act, a licensed institution under section 9 of the Mental Health Act 1969
 
 **special patient** means—
@@ -202,7 +202,7 @@ and **mentally disordered**, in relation to any such person, has a corresponding
 - Section 2(1) **relative**: inserted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **second period**: inserted, on 1 April 2000, by [section 2(4)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48978) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 2(1) **service**: replaced, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 2(1) **service** paragraph (a): replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) **service** paragraph (a): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 2(1) **special patient**: replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 2(1) **special patient** paragraph (a)(ii): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) **special patient** paragraph (da): inserted, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
@@ -2964,11 +2964,11 @@ in respect of such locations as the Minister may specify in the instrument of ap
 
 (4) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2022-09-16
+2022-10-20
 
 [Mental Health (Compulsory Assessment and Treatment) Act 1992](#DLM262175)
 
-Section 97A is repealed: date could change: when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2022 (https://gazette.govt.nz/notice/id/2022-sl2326) comes into force on 16 June 2022, and renews the principal notice until 16 September 2022, under section 7 of Epidemic Preparedness Act 2006.
+Section 97A: is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2022 (https://gazette.govt.nz/notice/id/2022-sl3849) comes into force on 15 September 2022 and sets a new expiry date of 20 October 2022. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless an earlier expiry date is notified; or the notice is renewed under section 7 of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -4634,6 +4634,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 [Mental Health (Compulsory Assessment and Treatment) Amendment Act 2021](../2021/41-mental-health-compulsory-assessment-and-treatment-amendment-act-2021.md#LMS463518) (2021 No 41)
 
