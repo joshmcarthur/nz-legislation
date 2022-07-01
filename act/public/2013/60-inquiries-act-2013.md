@@ -9,9 +9,9 @@ assent: "2013-08-26"
 
 # Inquiries Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 26 August 2013
 
@@ -738,7 +738,6 @@ The Acts specified in [Schedule 2](#DLM1566193) are amended in the manner indica
 | Maori Reserved Land Act 1955 | [s 74](../1955/38-maori-reserved-land-act-1955.md#DLM290438) |
 | Maritime Transport Act 1994 | [ss 58](../1994/104-maritime-transport-act-1994.md#DLM335738), [235](../1994/104-maritime-transport-act-1994.md#DLM337295), 246E, 246F, and [cl 10](../1994/104-maritime-transport-act-1994.md#DLM339541) of Schedule 2 |
 | Mental Health (Compulsory Assessment and Treatment) Act 1992 | [ss 95](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263841), [104](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263870) |
-| New Zealand Public Health and Disability Act 2000 | [s 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) |
 | Niue Act 1966 | [s 75](../1966/38-niue-act-1966.md#DLM375568) |
 | Petroleum Demand Restraint Act 1981 | [s 4](../1981/12-petroleum-demand-restraint-act-1981.md#DLM44028) |
 | Plumbers, Gasfitters, and Drainlayers Act 2006 | [s 118](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397720) |
@@ -767,6 +766,7 @@ The Acts specified in [Schedule 2](#DLM1566193) are amended in the manner indica
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 1: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Schedule 1: amended, on 31 October 2018, by [section 19](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11223) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 - Schedule 1: amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
@@ -907,6 +907,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
