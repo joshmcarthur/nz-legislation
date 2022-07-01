@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 26 August 1993
 
@@ -4795,7 +4795,7 @@ If the Minister is satisfied that [section 84](#DLM315780) has been complied wit
 - (d) Fire and Emergency New Zealand:
 - (e) *\[Repealed\]*
 - (f) *\[Repealed\]*
-- (g) DHBs, as defined in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000.
+- (g) Health New Zealand, as defined in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022.
 
 (2) An emergency is,—
 
@@ -4857,6 +4857,7 @@ If the Minister is satisfied that [section 84](#DLM315780) has been complied wit
 - Section 87(1)(d): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 87(1)(e): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 87(1)(f): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 87(1)(g): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 87(9): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 87(10)(e): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 86(11): replaced, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -5239,7 +5240,7 @@ If the council is satisfied that [section 93](#DLM316003) has been complied with
 - (d) Fire and Emergency New Zealand:
 - (e) *\[Repealed\]*
 - (f) *\[Repealed\]*
-- (g) DHBs, as defined in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000.
+- (g) Health New Zealand, as defined in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022.
 
 (2) An emergency is,—
 
@@ -5293,6 +5294,7 @@ If the council is satisfied that [section 93](#DLM316003) has been complied with
 - Section 98(1)(d): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 98(1)(e): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 98(1)(f): repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 98(1)(g): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -5858,7 +5860,7 @@ This order deemed revoked on the close of 30 June 2023 unless confirmed prior to
 (3) A person responsible for collecting the levy must—
 
 - (a) keep an account—
-  - (i) at a registered bank within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363); and
+  - (i) at a registered bank within the meaning of the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363); and
   - (ii) named in a way that identifies it as a trust account kept by the person responsible for collecting the levy; and
 - (b) take all practicable steps to ensure that the account is used for holding only the amounts that subsection (4) requires to be deposited in it; and
 - (c) take all practicable steps to ensure that the balance in the account on any day is not less than the amount outstanding to the management agency on that day by the person; and
@@ -5882,6 +5884,7 @@ This order deemed revoked on the close of 30 June 2023 unless confirmed prior to
 <details><summary>Amendment history</summary>
 
 - Section 100O: inserted, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 100O(3)(a)(i): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -6429,7 +6432,7 @@ The purpose of this Part is to provide a framework that enables the government a
 (3) A person responsible for collecting the levy must—
 
 - (a) keep an account—
-  - (i) at a registered bank within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363); and
+  - (i) at a registered bank within the meaning of the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363); and
   - (ii) named in a way that identifies it as a trust account kept by the person responsible for collecting the levy; and
 - (b) take all practicable steps to ensure that the account is used for holding only the amounts that subsection (4) requires to be deposited in it; and
 - (c) take all practicable steps to ensure that the balance in the account on any day is not less than the amount outstanding to the payee on that day by the person; and
@@ -6453,6 +6456,7 @@ The purpose of this Part is to provide a framework that enables the government a
 <details><summary>Amendment history</summary>
 
 - Section 100ZE: inserted, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 100ZE(3)(a)(i): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -8127,7 +8131,7 @@ A levy order under [section 140AA](#DLM6490902) may—
 
 #### 140A Trust accounts for levy money payable to Director-General
 
-(1) Where an order under [section 137](#DLM316373) or [140AA](#DLM6490902) provides that funds from which payments of levy are made are to be held on trust in separate accounts, the persons responsible for collecting the levy must each keep a bank account (in this section referred to as a trust account) at a registered bank within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363); and—
+(1) Where an order under [section 137](#DLM316373) or [140AA](#DLM6490902) provides that funds from which payments of levy are made are to be held on trust in separate accounts, the persons responsible for collecting the levy must each keep a bank account (in this section referred to as a trust account) at a registered bank within the meaning of the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363); and—
 
 - (a) ensure that the account is so named as to identify that it is a trust account kept by the person responsible for collecting the levy for the purposes of the order; and
 - (b) take all practicable steps to ensure that—
@@ -8160,6 +8164,7 @@ any creditor of the person responsible for collecting the levy (other than the D
 <details><summary>Amendment history</summary>
 
 - Section 140A: inserted, on 26 November 1997, by [section 94](../1997/89-biosecurity-amendment-act-1997.md#DLM416587) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 140A(1): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 140A(1): amended, on 28 May 2015, by [section 6](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477618) of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
 - Section 140A(2)(a): amended, on 28 May 2015, by [section 6](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477618) of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
 - Section 140A(3): amended, on 28 May 2015, by [section 6](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477618) of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
@@ -12235,9 +12240,13 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
+
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulations 17](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS508165), [18](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS507300)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
