@@ -9,9 +9,9 @@ assent: "1997-12-17"
 
 # Pork Industry Board Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/106-pork-industry-board-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/106-pork-industry-board-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/106-pork-industry-board-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/106/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/106-pork-industry-board-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/106-pork-industry-board-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/106-pork-industry-board-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/106/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 17 December 1997
 
@@ -911,7 +911,7 @@ may recover from the owner of the pig when it was slaughtered all or any part of
 
 #### 41 Levy money to be held in trust accounts
 
-(1) Where any licensed premises are (regularly or from time to time) used for the slaughter of pigs, the licensee must keep for those premises a bank account (in this section referred to as a trust account) at a registered bank within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363); and—
+(1) Where any licensed premises are (regularly or from time to time) used for the slaughter of pigs, the licensee must keep for those premises a bank account (in this section referred to as a trust account) at a registered bank within the meaning of the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363); and—
 
 - (a) ensure that it is so named as to identify those premises and that it is a trust account kept by the licensee for the purposes of this section; and
 - (b) take all practicable steps to ensure that—
@@ -945,6 +945,12 @@ any creditor of the licensee concerned (other than the Board).
 (6) A person who ceases to be the licensee of licensed premises must continue to maintain the trust account referred to in this section until all levy money payable to the Director-General in respect of the period during which the person was licensee of the premises has been paid.
 
 (7) Nothing in subsection (6) limits or affects any obligation or liability under this Act of any person who has become the licensee of any licensed premises.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(1): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM422428"></a>
 
@@ -1702,6 +1708,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
