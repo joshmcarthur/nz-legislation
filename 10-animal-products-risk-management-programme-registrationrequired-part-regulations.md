@@ -10,7 +10,9 @@ gazetted: "2020-02-20"
 
 # Animal Products (Risk Management Programme Registration—Required Part) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/10-animal-products-risk-management-programme-registrationrequired-part-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/10-animal-products-risk-management-programme-registrationrequired-part-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/10-animal-products-risk-management-programme-registrationrequired-part-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/10/en/2020-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/10-animal-products-risk-management-programme-registrationrequired-part-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/10-animal-products-risk-management-programme-registrationrequired-part-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/10-animal-products-risk-management-programme-registrationrequired-part-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/10/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2022
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,18 @@ Patsy Reddy, Governor-General
 At Wellington this 17th day of February 2020
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Animal Products (Risk Management Programme Registration—Required Part) Regulations 2020: revoked, on 1 July 2022, by [regulation 267(e)](../2021/400-animal-products-regulations-2021.md#LMS574998) of the Animal Products Regulations 2021 (SL 2021/400).
+
+</details>
 
 These regulations are made under [section 166](../../../act/public/1999/93-animal-products-act-1999.md#DLM36129) of the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501) on the advice and with the consent of the Executive Council.
 
@@ -177,8 +191,26 @@ These regulations, which come into force on 19 March 2020, provide the part of a
 
 The regulations reflect section 20(2)(a)(ii) of the Animal Products Act 1999 as replaced by an amendment made to that Act by [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018. The amendment to [section 20](../../../act/public/1999/93-animal-products-act-1999.md#DLM34345) of the Animal Products Act 1999 comes into force on 2 March 2020.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 20 February 2020.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Animal Products (Risk Management Programme Registration—Required Part) Regulations 2020 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Animal Products Regulations 2021 (SL 2021/400): [regulation 267(e)](../2021/400-animal-products-regulations-2021.md#LMS574998)
