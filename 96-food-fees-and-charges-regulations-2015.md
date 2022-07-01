@@ -10,9 +10,9 @@ gazetted: "2015-05-14"
 
 # Food (Fees and Charges) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/96/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/96/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 Jerry Mateparae, Governor-General
 
@@ -240,10 +240,18 @@ In this schedule, **custom food control plan** means a food control plan that is
 | 43 | Application for, compilation of, and issue of statement of compliance | $135.00 per application <br>plus $135.00 per hour spent processing the application after the first hour | $135.00 payable by the applicant on application for statement of compliance and any remainder payable within 20 working days of receipt of written demand for payment |
 | 44 | Issue of food recall direction by chief executive | $135.00 per direction <br>plus $135.00 per hour spent developing and issuing the direction after the first hour | Payable by the operator of the business subject to food recall direction within 20 working days of receipt of written demand for payment |
 |  | *Imported food* |  |  |
-| 45 | Clearance of imported food | $60.00 per clearance <br>plus $120.00 per hour spent processing the clearance after the first 30 minutes | Payable by the operator of the business responsible for the imported food within 20 working days of receipt of written demand for payment |
-| 46 | Administration of imported food categorised in regulations made under the Act as being of increased regulatory interest | $120.00 per hour spent on administration activity for each consignment of imported food | Payable by the operator of the business responsible for the imported food within 20 working days of receipt of written demand for payment |
+| 45 | Clearance of imported food | $67.50 per clearance <br>plus $135.00 per hour spent processing the clearance after the first 30 minutes | Payable by the operator of the business responsible for the imported food within 20 working days of receipt of written demand for payment |
+| 46 | Administration of imported food categorised in regulations made under the Act as being of increased regulatory interest | $135.00 per hour spent on administration activity for each consignment of imported food | Payable by the operator of the business responsible for the imported food within 20 working days of receipt of written demand for payment |
 |  | *Waivers* |  |  |
 | 47 | Application under [section 53(3)(b)](../../../act/public/2014/32-food-act-2014.md#DLM2996150) of the Act for a waiver of the requirement for a custom food control plan to be evaluated | $303.75 per application <br>plus $135.00 per hour spent processing the application after the first 2 hours and 15 minutes | $303.75 payable by the applicant on application for registration and any remainder payable within 20 working days of receipt of written demand for payment |
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 item 45: amended, on 1 July 2022, by [regulation 4(1)(a)](../2022/161-food-fees-and-charges-amendment-regulations-2022.md#LMS692461) of the Food (Fees and Charges) Amendment Regulations 2022 (SL 2022/161).
+- Schedule Part 2 item 45: amended, on 1 July 2022, by [regulation 4(1)(b)](../2022/161-food-fees-and-charges-amendment-regulations-2022.md#LMS692461) of the Food (Fees and Charges) Amendment Regulations 2022 (SL 2022/161).
+- Schedule Part 2 item 46: amended, on 1 July 2022, by [regulation 4(2)](../2022/161-food-fees-and-charges-amendment-regulations-2022.md#LMS692461) of the Food (Fees and Charges) Amendment Regulations 2022 (SL 2022/161).
+
+</details>
 
 <a id="LMS61563"></a>
 
@@ -274,6 +282,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Food (Fees and Charges) Amendment Regulations 2022](../2022/161-food-fees-and-charges-amendment-regulations-2022.md#LMS692455) (SL 2022/161)
 
 Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021 (LI 2021/248): [regulation 57](../2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md#LMS473708)
 
