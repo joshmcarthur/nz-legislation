@@ -9,9 +9,9 @@ assent: "2019-10-28"
 
 # Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 28 October 2019
 
@@ -3456,15 +3456,15 @@ The Chief Parliamentary Counsel holding office under [section 66](https://github
 
 </details>
 
-|  |  |
-| --- | --- |
-| **Form** | **Purpose(s) for which made** |
-| Letters Patent | Constituting the Office of Governor-General of New Zealand (including constituting the Executive Council, conferring powers on the Governor-General and Executive Council, and otherwise providing for them). |
-| Rules | Regulating the use of images of the Royal family for commercial purposes. |
-| Royal Warrant | Establishing Royal Honours and regulating the granting, use, and retention of those Honours (including by delegating any matter to regulations or rules). |
-| Regulations or rules | Regulating the eligibility and other matters delegated by Royal Warrant in relation to Royal Honours. |
-| Rules | Regulating the acceptance and wearing of Commonwealth, foreign, and international Honours by New Zealand citizens. |
-| Rules | Regulating the granting, use, and retention of the titles “The Right Honourable” and “The Honourable” in New Zealand. |
+|  |  |  |
+| --- | --- | --- |
+| **Item** | **Form** | **Purpose(s) for which made** |
+| 1 | Letters Patent | Constituting the Office of Governor-General of New Zealand (including constituting the Executive Council, conferring powers on the Governor-General and Executive Council, and otherwise providing for them). |
+| 2 | Rules | Regulating the use of images of the Royal family for commercial purposes. |
+| 3 | Royal Warrant | Establishing Royal Honours and regulating the granting, use, and retention of those Honours (including by delegating any matter to regulations or rules). |
+| 4 | Regulations or rules | Regulating the eligibility and other matters delegated by Royal Warrant in relation to Royal Honours. |
+| 5 | Rules | Regulating the acceptance and wearing of Commonwealth, foreign, and international Honours by New Zealand citizens. |
+| 6 | Rules | Regulating the granting, use, and retention of the titles “The Right Honourable” and “The Honourable” in New Zealand. |
 
 <a id="DLM7298598"></a>
 
@@ -3667,6 +3667,7 @@ A failure to comply with this schedule does not invalidate secondary legislation
 | Animal Products Act 1999 | [118](../1999/93-animal-products-act-1999.md#DLM35725) |  |
 | Antarctica (Environmental Protection) Act 1994 | [55(2)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343622) |  |
 | Arms Act 1983 | [74A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |  |
+| Banking (Prudential Supervision) Act 1989 | [152](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201544) and [173](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202409) | Only if the regulations confer on the Bank, or a statutory manager of a registered bank, ancillary or additional powers necessary or desirable for the purposes of [Part 5](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200324) |
 | Biosecurity Act 1993 | [100L](../1993/95-biosecurity-act-1993.md#DLM4758114) |  |
 | Biosecurity Act 1993 | [100ZB](../1993/95-biosecurity-act-1993.md#DLM4758148) |  |
 | Biosecurity Act 1993 | [137](../1993/95-biosecurity-act-1993.md#DLM316373) |  |
@@ -3706,7 +3707,6 @@ A failure to comply with this schedule does not invalidate secondary legislation
 | Petroleum Demand Restraint Act 1981 | [4(1)](../1981/12-petroleum-demand-restraint-act-1981.md#DLM44028) |  |
 | Policing Act 2008 | [27(1)](../2008/72-policing-act-2008.md#DLM1102211) |  |
 | Primary Products Marketing Act 1953 | [3(1)](../1953/10-primary-products-marketing-act-1953.md#DLM276340) |  |
-| Reserve Bank of New Zealand Act 1989 | [152](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201544) and [173](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202409) | Only if the regulations confer on the Bank, or a statutory manager of a registered bank, ancillary or additional powers necessary or desirable for the purposes of [Part 5](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200324) |
 | Road User Charges Act 2012 | [85(1)](../2012/1-road-user-charges-act-2012.md#DLM3395071) |  |
 | Social Security Act 2018 | [423(1)(c)](../2018/32-social-security-act-2018.md#DLM6783993) |  |
 | Social Security Act 2018 | [452(1)](../2018/32-social-security-act-2018.md#DLM6784026) (apart from, or with, [clause 55(6)](../2018/32-social-security-act-2018.md#DLM6784359) of Schedule 1) |  |
@@ -3719,6 +3719,7 @@ A failure to comply with this schedule does not invalidate secondary legislation
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 Part 1 Banking (Prudential Supervision) Act 1989: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Schedule 4 Part 1 Education Act 1989: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 4 Part 1 Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 4 Part 1 Forests Act 1949: amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -3764,6 +3765,8 @@ Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matari
 [Legislation Act 2019 Commencement Order 2021](../../../secondary-legislation/pco-drafted/2021/249-legislation-act-2019-commencement-order-2021.md#LMS539249) (LI 2021/249)
 
 Legislation Act (Amendments to Legislation) Regulations 2021 (LI 2021/247): [regulation 103](../../../secondary-legislation/pco-drafted/2021/247-legislation-act-amendments-to-legislation-regulations-2021.md#LMS504322)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 4](../2021/7-secondary-legislation-act-2021.md#LMS268933)
 
