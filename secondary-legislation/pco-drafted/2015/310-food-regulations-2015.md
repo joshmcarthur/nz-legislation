@@ -10,9 +10,9 @@ gazetted: "2015-12-10"
 
 # Food Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/310/en/2021-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/310/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 November 2021
+**Version as at:** 1 July 2022
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -517,17 +517,28 @@ The operator must ensure that food-related accessories—
 
 <a id="DLM6684340"></a>
 
-#### 26 Identification and tracing of food
+#### 26 Identification, location, and tracing of food
 
 (1) The operator must have procedures for—
 
-- (a) identifying units of food; and
+- (a) identifying and locating units of food; and
 - (b) tracing food so that food can be traced—
   - (i) from the supplier to the food business; and
   - (ii) while it is under the control of the food business; and
   - (iii) from the food business to the next recipient in the supply chain (other than the final consumer).
 
-(2) The operator must ensure that food is identified and traced in accordance with the procedures.
+(2) The operator must ensure that food is identified, located, and traced in accordance with the procedures.
+
+(2A) The information required under subclause (1) must be accurate.
+
+(2B) The information required under subclause (1) must also be sufficient to allow an effective recall to be carried out.
+
+**Providing information**
+
+(2C) When requested to do so by the chief executive or a food safety officer, the operator must provide information about the matters in subclause (1)—
+
+- (a) in a readily accessible format; and
+- (b) within 24 hours after the request, or within any reasonable shorter period specified by the chief executive or food safety officer.
 
 **Exemptions**
 
@@ -546,6 +557,18 @@ The operator must ensure that food-related accessories—
 - (a) granted in writing, if it applies to a particular case; or
 - (b) given effect to by a notice under [section 405](../../../act/public/2014/32-food-act-2014.md#DLM2996554) of the Act, if it applies to a class of case.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 26 heading: amended, on 1 July 2022, by [regulation 4(1)](../2021/402-food-amendment-regulations-2021.md#LMS598706) of the Food Amendment Regulations 2021 (SL 2021/402).
+- Regulation 26(1)(a): amended, on 1 July 2022, by [regulation 4(2)](../2021/402-food-amendment-regulations-2021.md#LMS598706) of the Food Amendment Regulations 2021 (SL 2021/402).
+- Regulation 26(2): amended, on 1 July 2022, by [regulation 4(3)](../2021/402-food-amendment-regulations-2021.md#LMS598706) of the Food Amendment Regulations 2021 (SL 2021/402).
+- Regulation 26(2A): inserted, on 1 July 2022, by [regulation 4(4)](../2021/402-food-amendment-regulations-2021.md#LMS598706) of the Food Amendment Regulations 2021 (SL 2021/402).
+- Regulation 26(2B): inserted, on 1 July 2022, by [regulation 4(4)](../2021/402-food-amendment-regulations-2021.md#LMS598706) of the Food Amendment Regulations 2021 (SL 2021/402).
+- Regulation 26(2C) heading: inserted, on 1 July 2022, by [regulation 4(4)](../2021/402-food-amendment-regulations-2021.md#LMS598706) of the Food Amendment Regulations 2021 (SL 2021/402).
+- Regulation 26(2C): inserted, on 1 July 2022, by [regulation 4(4)](../2021/402-food-amendment-regulations-2021.md#LMS598706) of the Food Amendment Regulations 2021 (SL 2021/402).
+
+</details>
+
 <a id="DLM6684341"></a>
 
 #### 27 Recall of food or food-related accessory
@@ -559,7 +582,16 @@ The operator must ensure that food-related accessories—
 
 (2) The operator must recall food and food-related accessories in accordance with the procedures.
 
-(3) If the operator makes a decision to recall food or a food-related accessory, the operator must report the decision to the chief executive as soon as practicable after making the decision, but no later than 24 hours after making the decision.
+(3) If the operator makes a decision to recall food or a food-related accessory, the operator must notify the chief executive of the following as soon as practicable, but no later than 24 hours after making the decision:
+
+- (a) the food or food-related accessory affected by the recall; and
+- (b) the reason for the recall.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(3): replaced, on 1 July 2022, by [regulation 5](../2021/402-food-amendment-regulations-2021.md#LMS598707) of the Food Amendment Regulations 2021 (SL 2021/402).
+
+</details>
 
 ### Protection of food during production and processing and handling
 
@@ -1144,11 +1176,11 @@ The operator must ensure that food-related accessories—
 
 <a id="DLM6684401"></a>
 
-#### 71 Identification and tracing of food
+#### 71 Identification, location, and tracing of food
 
 (1) The operator must have procedures for—
 
-- (a) identifying units of food; and
+- (a) identifying and locating units of food; and
 - (b) tracing food so that food can be traced—
   - (i) from the supplier to the food business; and
   - (ii) while it is under the control of the food business; and
@@ -1159,7 +1191,18 @@ The operator must ensure that food-related accessories—
 - (a) identify units of food; and
 - (b) trace food in the way described in subclause (1)(b).
 
-(3) The operator must ensure that food is identified and traced in accordance with the procedures.
+(3) The operator must ensure that food is identified, located, and traced in accordance with the procedures.
+
+(3A) The information required under subclause (1) must be accurate.
+
+(3B) The information required under subclause (1) must also be sufficient to allow an effective recall to be carried out.
+
+**Providing information**
+
+(3C) When requested to do so by the chief executive or a food safety officer, the operator must provide information about the matters in subclause (1)—
+
+- (a) in a readily accessible format; and
+- (b) within 24 hours after the request, or within any reasonable shorter period specified by the chief executive or food safety officer.
 
 **Exemptions**
 
@@ -1178,6 +1221,18 @@ The operator must ensure that food-related accessories—
 - (a) granted in writing, if it applies to a particular case; or
 - (b) given effect to by a notice under [section 405](../../../act/public/2014/32-food-act-2014.md#DLM2996554) of the Act, if it applies to a class of case.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 71 heading: amended, on 1 July 2022, by [regulation 7(1)](../2021/402-food-amendment-regulations-2021.md#LMS598711) of the Food Amendment Regulations 2021 (SL 2021/402).
+- Regulation 71(1)(a): amended, on 1 July 2022, by [regulation 7(2)](../2021/402-food-amendment-regulations-2021.md#LMS598711) of the Food Amendment Regulations 2021 (SL 2021/402).
+- Regulation 71(3): amended, on 1 July 2022, by [regulation 7(3)](../2021/402-food-amendment-regulations-2021.md#LMS598711) of the Food Amendment Regulations 2021 (SL 2021/402).
+- Regulation 71(3A): inserted, on 1 July 2022, by [regulation 7(4)](../2021/402-food-amendment-regulations-2021.md#LMS598711) of the Food Amendment Regulations 2021 (SL 2021/402).
+- Regulation 71(3B): inserted, on 1 July 2022, by [regulation 7(4)](../2021/402-food-amendment-regulations-2021.md#LMS598711) of the Food Amendment Regulations 2021 (SL 2021/402).
+- Regulation 71(3C) heading: inserted, on 1 July 2022, by [regulation 7(4)](../2021/402-food-amendment-regulations-2021.md#LMS598711) of the Food Amendment Regulations 2021 (SL 2021/402).
+- Regulation 71(3C): inserted, on 1 July 2022, by [regulation 7(4)](../2021/402-food-amendment-regulations-2021.md#LMS598711) of the Food Amendment Regulations 2021 (SL 2021/402).
+
+</details>
+
 <a id="DLM6684402"></a>
 
 #### 72 Recall of food or food-related accessory
@@ -1191,7 +1246,10 @@ The operator must ensure that food-related accessories—
 
 (2) The operator must recall food and food-related accessories in accordance with the procedures.
 
-(3) If the operator makes a decision to recall food or a food-related accessory, the operator must report the decision to the chief executive as soon as practicable after making the decision, but no later than 24 hours after making the decision.
+(3) If the operator makes a decision to recall food or a food-related accessory, the operator must notify the chief executive of the following as soon as practicable, but no later than 24 hours after making the decision:
+
+- (a) the food or food-related accessory affected by the recall; and
+- (b) the reason for the recall.
 
 (4) The operator must ensure that records are kept of any recall undertaken.
 
@@ -1201,6 +1259,12 @@ The operator must ensure that food-related accessories—
 - (b) actions taken to identify and remove the food or food-related accessory from sale:
 - (c) actions taken to prevent the problem recurring:
 - (d) any monitoring of the recall process.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 72(3): replaced, on 1 July 2022, by [regulation 8](../2021/402-food-amendment-regulations-2021.md#LMS598712) of the Food Amendment Regulations 2021 (SL 2021/402).
+
+</details>
 
 ### Protection of food during production and processing and handling
 
@@ -2256,7 +2320,7 @@ A registered importer must, before the food arrives in New Zealand, take all rea
 
 (1) A registered importer must—
 
-- (a) keep, or have ready access to, the information described in subclause (2) for at least 4 years after the date of import of the food; and
+- (a) keep, or have ready access to, the information described in subclause (2) or [regulation 124A](#LMS717469) for at least 4 years after the date of import of the food; and
 - (b) provide that information as soon as practicable when requested by a food safety officer.
 
 (2) The information is—
@@ -2265,11 +2329,46 @@ A registered importer must, before the food arrives in New Zealand, take all rea
 - (b) the name and contact details of the manufacturer or producer of the food; and
 - (c) information that demonstrates that the food has been assessed or confirmed as being safe and suitable in accordance with [regulation 122](#DLM6684137); and
 - (d) information that demonstrates that the food is transported and stored in accordance with [regulation 123](#DLM6684139); and
-- (e) a description of the identity of the food by commodity, brand (if any), and lot or batch; and
-- (f) information that enables the food to be traced—
+- (e) a description of the identity of the food by commodity, brand (if any), and lot or batch.
+- (f) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 124(1)(a): amended, on 1 July 2022, by [regulation 10(1)](../2021/402-food-amendment-regulations-2021.md#LMS598716) of the Food Amendment Regulations 2021 (SL 2021/402).
+- Regulation 124(2)(f): revoked, on 1 July 2022, by [regulation 10(2)](../2021/402-food-amendment-regulations-2021.md#LMS598716) of the Food Amendment Regulations 2021 (SL 2021/402).
+
+</details>
+
+<a id="LMS717469"></a>
+
+#### 124A Identification, location, and tracing of imported food
+
+(1) A registered importer must have procedures for—
+
+- (a) identifying and locating imported food; and
+- (b) tracing food so that food can be traced—
   - (i) from the supplier of the food to the registered importer; and
   - (ii) while it is under the registered importer’s control; and
-  - (iii) to the next person to whom responsibility for the food has passed (other than the final consumer).
+  - (iii) from the registered importer to the next person to whom responsibility for the food has passed (other than the final consumer).
+
+(2) The registered importer must ensure that food is identified, located, and traced in accordance with the procedures.
+
+(3) The information required under subclause (1) must be accurate.
+
+(4) The information required under subclause (1) must also be sufficient to allow an effective recall to be carried out.
+
+**Providing information**
+
+(5) When requested to do so by the chief executive or a food safety officer, the registered importer must provide information about the matters in subclause (1)—
+
+- (a) in a readily accessible format; and
+- (b) within 24 hours after the request, or within any reasonable shorter period specified by the chief executive or food safety officer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 124A: inserted, on 1 July 2022, by [regulation 11](../2021/402-food-amendment-regulations-2021.md#LMS598718) of the Food Amendment Regulations 2021 (SL 2021/402).
+
+</details>
 
 <a id="DLM6684489"></a>
 
@@ -2296,7 +2395,10 @@ A registered importer must, before the food arrives in New Zealand, take all rea
 - (a) have procedures for recalling food sold by the registered importer that the registered importer considers is not safe or suitable or whose safety or suitability is in doubt; and
 - (b) recall, in accordance with those procedures, food sold by the registered importer that the registered importer considers is not safe or suitable or whose safety or suitability is in doubt.
 
-(2) If a registered importer makes a decision to recall food, the registered importer must report the decision to the chief executive as soon as practicable after making the decision, but no later than 24 hours after making the decision.
+(2) If the registered importer makes a decision to recall food, the registered importer must notify the chief executive of the following as soon as practicable, but no later than 24 hours after making the decision:
+
+- (a) the food affected by the recall; and
+- (b) the reason for the recall.
 
 (3) A registered importer must keep records of any recall undertaken, and those records must include information about—
 
@@ -2304,6 +2406,12 @@ A registered importer must, before the food arrives in New Zealand, take all rea
 - (b) actions taken to identify and remove the food from sale:
 - (c) actions taken to prevent the problem recurring:
 - (d) any monitoring undertaken of the recall process.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 126(2): replaced, on 1 July 2022, by [regulation 12](../2021/402-food-amendment-regulations-2021.md#LMS598719) of the Food Amendment Regulations 2021 (SL 2021/402).
+
+</details>
 
 <a id="DLM6684491"></a>
 
@@ -2482,6 +2590,84 @@ A food safety officer may direct a registered importer to move food that is subj
 #### 137 Required tests of samples of imported food must be undertaken in approved laboratories
 
 A person who is required by a food safety officer under [section 312](../../../act/public/2014/32-food-act-2014.md#DLM2996442) of the Act to arrange for testing of a sample of imported food must arrange for the testing to be undertaken in an approved laboratory.
+
+<a id="LMS717499"></a>
+
+## Part 5A Exported food
+
+<details><summary>Amendment history</summary>
+
+- Part 5A: inserted, on 1 July 2022, by [regulation 14](../2021/402-food-amendment-regulations-2021.md#LMS598727) of the Food Amendment Regulations 2021 (SL 2021/402).
+
+</details>
+
+<a id="LMS717511"></a>
+
+#### 137A Application of this Part
+
+This Part applies to any person or food business that—
+
+- (a) exports food for the purposes of trade; and
+- (b) is not subject to a risk-based measure under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 137A: inserted, on 1 July 2022, by [regulation 14](../2021/402-food-amendment-regulations-2021.md#LMS598727) of the Food Amendment Regulations 2021 (SL 2021/402).
+
+</details>
+
+<a id="LMS717514"></a>
+
+#### 137B Identification, location, and tracing of exported food
+
+(1) An exporter to whom this Part applies must have procedures for—
+
+- (a) identifying and locating food; and
+- (b) tracing food so that food can be traced—
+  - (i) from the supplier of the food to the exporter; and
+  - (ii) while it is under the exporter’s control; and
+  - (iii) from the exporter to the next person to whom responsibility for the food has passed (other than the final consumer).
+
+(2) The exporter must ensure that food is identified, located, and traced in accordance with the procedures.
+
+(3) The information required under subclause (1) must be accurate.
+
+(4) The information required under subclause (1) must also be sufficient to allow an effective recall to be carried out.
+
+(5) The exporter must retain the information required under subclause (1) for at least 4 years after the date of export of the food.
+
+**Providing information**
+
+(6) When requested to do so by the chief executive or a food safety officer, the exporter must provide information about the matters in subclause (1)—
+
+- (a) in a readily accessible format; and
+- (b) within 24 hours after the request, or within any reasonable shorter period specified by the chief executive or food safety officer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 137B: inserted, on 1 July 2022, by [regulation 14](../2021/402-food-amendment-regulations-2021.md#LMS598727) of the Food Amendment Regulations 2021 (SL 2021/402).
+
+</details>
+
+<a id="LMS717516"></a>
+
+#### 137C Recall of exported food
+
+(1) An exporter to whom this Part applies must—
+
+- (a) have procedures for recalling food sold by the exporter that the exporter considers to be not safe or suitable or whose safety or suitability is in doubt; and
+- (b) recall, in accordance with those procedures, food sold by the exporter that the exporter considers to be not safe or suitable or whose safety or suitability is in doubt.
+
+(2) If the exporter makes a decision to recall food, the exporter must notify the chief executive of the following as soon as practicable, but no later than 24 hours after making the decision:
+
+- (a) the food affected by the recall; and
+- (b) the reason for the recall.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 137C: inserted, on 1 July 2022, by [regulation 14](../2021/402-food-amendment-regulations-2021.md#LMS598727) of the Food Amendment Regulations 2021 (SL 2021/402).
+
+</details>
 
 <a id="DLM6684197"></a>
 
@@ -3358,6 +3544,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Food Amendment Regulations 2021](../2021/402-food-amendment-regulations-2021.md#LMS598700) (SL 2021/402)
 
 Water Services Act 2021 (2021 No 36): [section 206(2)](../../../act/public/2021/36-water-services-act-2021.md#LMS374952)
 
