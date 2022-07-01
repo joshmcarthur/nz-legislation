@@ -9,9 +9,9 @@ assent: "2013-12-03"
 
 # Non-bank Deposit Takers Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/104/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/104/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 3 December 2013
 
@@ -94,7 +94,7 @@ The purpose of this Act is—
 - (c) a person whose management is controlled, directly or indirectly, by the NBDT; or
 - (d) a person in whose voting securities the NBDT has a direct or indirect qualifying interest of 20% or more
 
-**Bank** means the Reserve Bank of New Zealand constituted under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)
+**Bank** means the Reserve Bank of New Zealand continued under the [Reserve Bank of New Zealand Act 2021](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976)
 
 **borrowing group**, in relation to an NBDT, means the NBDT and all its guaranteeing subsidiaries
 
@@ -129,7 +129,7 @@ The purpose of this Act is—
 
 **governing document** means the rules and instruments constituting, or defining the constitution of, an entity
 
-**Governor** means the Governor of the Bank appointed under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)
+**Governor** means a person who occupies the position of Governor of the Bank (whether the person is appointed under [section 82](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS287115) or [96](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS287123) of the Reserve Bank of New Zealand Act 2021)
 
 **guaranteeing subsidiary**, in relation to an NBDT, means a subsidiary of the NBDT that—
 
@@ -231,7 +231,9 @@ The purpose of this Act is—
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1) **Bank**: replaced, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 4(1) **debt security** paragraph (a): amended, on 1 December 2014, by [section 95(1)](#DLM5742504).
+- Section 4(1) **Governor**: replaced, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 4(1) **NBDT regulated offer**: inserted, on 1 December 2014, by [section 95(3)](#DLM5742504).
 - Section 4(1) **trust deed**: replaced, on 1 December 2014, by [section 95(3)](#DLM5742504).
 - Section 4(1) **trustee**: replaced, on 1 December 2014, by [section 95(3)](#DLM5742504).
@@ -257,7 +259,7 @@ The purpose of this Act is—
 
 (2) Despite subsection (1), the following are not NBDTs:
 
-- (a) a bank that is a registered bank under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
+- (a) a bank that is a registered bank under the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
 - (b) a local authority:
 - (c) the Crown (as defined in the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)):
 - (d) an entity that is in receivership (provided that no debt securities are being offered under an NBDT regulated offer by, or on behalf of, the entity):
@@ -270,6 +272,7 @@ The purpose of this Act is—
 
 - Section 5(1)(a)(i): replaced, on 1 December 2014, by [section 96(1)](#DLM5742514).
 - Section 5(1)(c)(ii): replaced, on 1 December 2014, by [section 96(2)](#DLM5742514).
+- Section 5(2)(a): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 5(2)(d): amended, on 1 December 2014, by [section 96(3)](#DLM5742514).
 
 </details>
@@ -331,24 +334,13 @@ When performing its functions and exercising its powers under this Act, the Bank
 
 #### 9 Bank to have regard to directions about government policy objectives
 
-(1) The Minister may direct the Bank to have regard to a government policy that relates to the Bank's functions under this Act.
+<details><summary>Amendment history</summary>
 
-(2) The Bank must have regard to every direction given by the Minister under this section.
+- Section 9: repealed, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
-(3) The Minister must consult with the Bank before giving a direction.
+</details>
 
-(4) A direction must—
-
-- (a) be set out in a written statement signed by the Minister; and
-- (b) as soon as practicable after it is given, be—
-  - (i) presented to the House of Representatives by the Minister; and
-  - (ii) published in the *Gazette*.
-
-(5) The Minister may not give a direction that requires the performance or non-performance of a particular act by the Bank, or by any employee or office holder of the Bank, or the bringing about of a particular result, in respect of a particular person.
-
-(6) A direction may be amended, revoked, or replaced in the same way as it may be given.
-
-1989 No 157 [s 68B](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607304); 2010 No 111 [s 13](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478272)
+*\[Repealed\]*
 
 <a id="DLM3918998"></a>
 
@@ -686,11 +678,17 @@ The Bank may cancel a licence if it is satisfied—
   - (ii) obtaining trustee approval to amendments to the programme that are necessary to address such deficiencies; and
 - (e) be appropriate to the operations of the NBDT, having regard to the factors relevant to the risks referred to in paragraph (b) (for example, the size of the NBDT, its funding structure, the market sector in which it operates, its business strategy, and its relationship with its borrowing group).
 
-(3) The Bank may issue, in the manner that the Governor thinks fit, guidelines for the purpose of interpreting the risk categories referred to in subsection (2)(b) that must be covered by the risk management programme.
+(3) The Bank may issue, in the manner that the Bank thinks fit, guidelines for the purpose of interpreting the risk categories referred to in subsection (2)(b) that must be covered by the risk management programme.
 
 (4) A licensed NBDT that breaches this section commits an offence and is liable on conviction to a level 3 penalty.
 
 1989 No 157 [ss 157M](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2323059), [157ZR(c)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607401)
+
+<details><summary>Amendment history</summary>
+
+- Section 27(3): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM3919027"></a>
 
@@ -1184,9 +1182,9 @@ The Bank may cancel a licence if it is satisfied—
 - (b) to prevent the search of any such communication or information; and
 - (c) to require the return of such communication or information if it is seized by a person exercising a power of search pending determination of the claim to privilege.
 
-(3) If a person refuses to disclose a communication or information on the ground that it is privileged under this section, the Governor may apply to a District Court Judge for an order determining whether the claim of privilege is valid; and, for the purpose of determining any such application, the District Court Judge may require the communication or information to be produced to him or her.
+(3) If a person refuses to disclose a communication or information on the ground that it is privileged under this section, the Bank may apply to a District Court Judge for an order determining whether the claim of privilege is valid; and, for the purpose of determining any such application, the District Court Judge may require the communication or information to be produced to him or her.
 
-(4) A District Court Judge may, on the application of the Governor, disallow a privilege claimed under this section if the Judge is satisfied that the claim to privilege would, under [section 67(1)](../2006/69-evidence-act-2006.md#DLM393679) of the Evidence Act 2006, be disallowed in a proceeding.
+(4) A District Court Judge may, on the application of the Bank, disallow a privilege claimed under this section if the Judge is satisfied that the claim to privilege would, under [section 67(1)](../2006/69-evidence-act-2006.md#DLM393679) of the Evidence Act 2006, be disallowed in a proceeding.
 
 (5) Subsection (6) applies to documents that are books of account or accounting records referred to in [section 55(1)](../2006/69-evidence-act-2006.md#DLM393662) of the Evidence Act 2006.
 
@@ -1200,6 +1198,13 @@ The Bank may cancel a licence if it is satisfied—
 (8) Nothing in this section affects the application of [section 60](../2006/69-evidence-act-2006.md#DLM393672) of the Evidence Act 2006.
 
 1989 No 157 [s 157ZN](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607395)
+
+<details><summary>Amendment history</summary>
+
+- Section 53(3): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 53(4): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM3919066"></a>
 
@@ -1218,20 +1223,21 @@ The Bank may cancel a licence if it is satisfied—
 - (a) with the consent of the person to whom the information relates; or
 - (b) in statistical or summary form, arranged in a manner that prevents any information published or disclosed from being identified by any person as relating to a particular person; or
 - (c) to the extent that the information is available to the public under any Act (other than the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784)) or in a public document; or
-- (d) for the purposes of this Act or in connection with the exercise of powers under this Act; or
+- (d) for the purposes of, or in connection with, the performance or exercise of any function, power, or duty conferred or imposed on the Bank by this Act or any other legislation; or
+- (da) under [subpart 3](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS320945) of Part 6 of the Reserve Bank of New Zealand Act 2021 (which relates to information sharing); or
 - (e) in connection with any proceedings for an offence against this Act; or
-- (f) to the Registrar of the Companies Office or the Financial Markets Authority; or
+- (f) *\[Repealed\]*
 - (g) to a trustee of the NBDT to whom the information relates; or
 - (h) to any person who the Bank is satisfied has a proper interest in receiving the information.
 
 (3) A person to whom information to which this section applies is published or disclosed under subsection (2)(d) must not publish, disclose, or use the information except—
 
-- (a) for the purposes of this Act or in connection with the exercise of powers conferred by this Act; or
+- (a) for the purposes of, or in connection with, the performance or exercise of any function, power, or duty referred to in that paragraph; or
 - (b) in accordance with any conditions that may be specified by the Bank.
 
 (4) Information to which this section applies must not be published or disclosed under subsection (2)(g) or (h) unless the Bank is satisfied that satisfactory provision exists to protect the confidentiality of the information published or disclosed.
 
-(5) A person to whom information to which this section applies is disclosed under subsection (2)(f), (g), or (h) must not publish, disclose, or use the information unless the publication, disclosure, or use is—
+(5) A person to whom information to which this section applies is disclosed under subsection (2)(g) or (h) must not publish, disclose, or use the information unless the publication, disclosure, or use is—
 
 - (a) authorised by the Bank; or
 - (b) necessary or desirable in connection with the exercise of any function or power conferred by any enactment.
@@ -1239,6 +1245,16 @@ The Bank may cancel a licence if it is satisfied—
 (6) A person who breaches this section commits an offence and is liable on conviction to a level 2 penalty.
 
 1989 No 157 [ss 105(2)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200781), [157ZO](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607397), [157ZP](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607398)
+
+<details><summary>Amendment history</summary>
+
+- Section 54(2)(d): replaced, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 54(2)(da): inserted, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 54(2)(f): repealed, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 54(3)(a): replaced, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 54(5): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM3919067"></a>
 
@@ -1652,7 +1668,7 @@ A person does not breach a requirement of this Act if—
 - (d) declaring any person or class of persons not to be an NBDT for the purposes of this Act, or declaring that, in certain specified circumstances, any person or class of persons is not an NBDT for the purposes of this Act:
 - (e) declaring certain securities to be debt securities for the purpose of this Act:
 - (f) prescribing the matters, circumstances, or conditions that are suitability concerns:
-- (g) prescribing the application fee for a licence, or a method of calculating that fee:
+- (g) *\[Repealed\]*
 - (h) prescribing additional matters to which the Bank must have regard in determining an application for a licence:
 - (i) prescribing additional matters to which the conditions on licences may relate:
 - (j) prescribing grounds, additional to those in [section 21](#DLM3919015), on which the Bank may cancel a licence:
@@ -1685,6 +1701,7 @@ A person does not breach a requirement of this Act if—
 
 <details><summary>Amendment history</summary>
 
+- Section 73(1)(g): repealed, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 73(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1782,29 +1799,35 @@ Regulations made under [section 24](#DLM3919020), [30](#DLM3919030), [33](#DLM39
 
 ### Protection from liability and indemnity
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
+
 <a id="DLM3919108"></a>
 
 #### 80 Protection from liability for Bank, etc
 
-(1) This section applies to the Bank, every director, officer, and employee of the Bank, and any person appointed by the Bank under [section 51(1)(b)](#DLM3919062).
+<details><summary>Amendment history</summary>
 
-(2) No person to whom this section applies is liable for an act done or omitted to be done in the performance or exercise in good faith of the person's functions, duties, or powers under this Act.
+- Section 80: repealed, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
-1989 No 157 [s 179](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202421)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3919109"></a>
 
 #### 81 Indemnity for Bank, etc
 
-(1) The Crown indemnifies the persons referred to in [section 80(1)](#DLM3919108) for any liability that arises from the exercise or purported exercise of, or omission to exercise, any power conferred by this Act unless it is shown that the exercise, or purported exercise of, or omission to exercise, the power was in bad faith.
+<details><summary>Amendment history</summary>
 
-(2) Any money required for the purposes of this section must be paid out of a Crown Bank Account without further authority than this section.
+- Section 81: repealed, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
-(3) The indemnity conferred by subsection (1) extends to legal costs incurred in defending a proceeding.
+</details>
 
-(4) Within 12 sitting days after making a payment under this section, the Minister must present to the House of Representatives a report that contains the details of the circumstances giving rise to the liability of the Crown, the amount of the payment, the person to whom the payment was made, and any other relevant matters.
-
-1989 No 157 [s 179A](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202425)
+*\[Repealed\]*
 
 ### Other miscellaneous provisions
 
@@ -1946,13 +1969,13 @@ An obligation imposed on a person by any other Act or instrument does not preven
 
 #### 89 Transitional references in Reserve Bank of New Zealand Act 1989
 
-Until the end of the transition period referred to in [section 87](#DLM3919119), the following provisions of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) (all of which are amended by [Schedule 2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202463) of this Act) must be read as if the references in them to a licensed NBDT were references to an NBDT:
+<details><summary>Amendment history</summary>
 
-- (a) [section 46(1)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200037):
-- (b) [section 49(2)(h)(iii)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200045):
-- (c) [section 50(2)(d)(iii)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200046):
-- (d) [section 53(3)(f)(iii)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200051):
-- (e) [section 58(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200060).
+- Section 89: repealed, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
+
+*\[Repealed\]*
 
 ### FMA to consult with Bank before recommending statutory management of NBDT
 
@@ -2194,19 +2217,25 @@ If material incorporated by reference in regulations expires or is revoked,—
 (1) A copy of the relevant version of any material incorporated by reference in the regulations must be—
 
 - (a) certified as a correct copy of the material by the Governor; and
-- (b) retained by the Governor.
+- (b) retained by the Bank.
 
 (2) The production in proceedings of a certified copy of the material is, in the absence of evidence to the contrary, sufficient evidence of the incorporation in the regulations of the material.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5(1)(b): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM3919135"></a>
 
 #### 6 Access to material incorporated by reference
 
-(1) The Governor—
+(1) The Bank—
 
-- (a) must make material incorporated by reference into regulations available for inspection during working hours free of charge at the head office of the Bank and at any other places that the Governor determines are appropriate; and
+- (a) must make material incorporated by reference into regulations available for inspection during working hours free of charge at the head office of the Bank and at any other places that the Bank determines are appropriate; and
 - (b) must make printed copies of the material available either free or at no more than a reasonable cost; and
-- (c) may make the material available in any other way that the Governor considers appropriate in the circumstances (for example, on an Internet site); and
+- (c) may make the material available in any other way that the Bank considers appropriate in the circumstances (for example, on an Internet site); and
 - (d) must give notice in the *Gazette* stating—
   - (i) that the material is incorporated in the regulations, and the date on which the regulations were made; and
   - (ii) if a version of the material is specified, the version; and
@@ -2215,6 +2244,14 @@ If material incorporated by reference in regulations expires or is revoked,—
   - (v) if the material is available under paragraph (c), that the material is available in other ways, and giving the details of how and where it can be accessed and obtained.
 
 (2) A failure to comply with this clause does not invalidate regulations that incorporate material by reference.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6(1): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Schedule 1 clause 6(1)(a): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Schedule 1 clause 6(1)(c): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM5742522"></a>
 
@@ -2552,6 +2589,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
