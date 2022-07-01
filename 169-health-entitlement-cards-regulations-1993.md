@@ -10,9 +10,9 @@ gazetted: "1993-06-17"
 
 # Health Entitlement Cards Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2022
+**Version as at:** 1 July 2022
 
 Catherine A Tizard, Governor-General
 
@@ -46,7 +46,7 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**Act** means the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
+**Act** means the [Pae Ora (Healthy Futures) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399)
 
 **beneficiary** has the meaning given to it by [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
@@ -118,11 +118,11 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 - (d) is a person—
   - (i) employed by, or contracted to, a general medical practice; or
   - (ii) employed by, or contracted to, a primary health organisation to work as a member of a general medical practice; or
-  - (iii) providing general medical services in accordance with a notice issued by the Minister under [section 88](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203896) of the New Zealand Public Health and Disability Act 2000
+  - (iii) providing general medical services in accordance with a notice issued by the Minister under [section 94](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575617) of the Pae Ora (Healthy Futures) Act 2022
 
 **net income** means net income as defined in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007; and includes—
 
-- (a) New Zealand superannuation payable under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the New Zealand Superannuation and Retirement Income Act 2001; and
+- (a) New Zealand superannuation payable under [Part 1](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001; and
 - (b) income which is derived outside New Zealand; and
 - (c) 50% of any amount received by way of a pension under a retirement scheme (within the meaning of [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013); and
 - (d) 50% of a pension or annuity to which [section EX 43(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2007 applies; and
@@ -141,9 +141,9 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 
 **pharmacist** means a health practitioner who is, or is deemed to be, registered with the Pharmacy Council established by [section 114(5)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of pharmacy
 
-**primary health organisation** means a primary health organisation that has signed a primary health organisation services agreement for the delivery of primary health care with a district health board
+**primary health organisation** means a primary health organisation that has signed a primary health organisation services agreement for the delivery of primary health care with Health New Zealand or the Māori Health Authority
 
-**provider** means a provider of services funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
+**provider** means a provider of services funded under the [Pae Ora (Healthy Futures) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399)
 
 **recognised course of study** has the meaning given to it by [regulation 2(1)](../1998/277-student-allowances-regulations-1998.md#DLM259355) of the Student Allowances Regulations 1998 (SR 1998/277)
 
@@ -191,6 +191,7 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 
 - Regulation 2(1): substituted, on 1 February 1999, by [regulation 2](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271471) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
 - Regulation 2(1) **Act**: substituted, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Regulation 2(1) **Act**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 2(1) **beneficiary**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 2(1) **child**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 2(1) **department**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
@@ -214,6 +215,7 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 - Regulation 2(1) **married or partnered**: inserted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **married person**: revoked, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **medical practitioner**: replaced, on 1 May 2014, by [regulation 4(2)](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958618) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
+- Regulation 2(1) **medical practitioner** paragraph (d)(iii): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 2(1) **net income**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 2(1) **net income** paragraph (a): amended, on 21 April 2005, by [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Regulation 2(1) **net income** paragraph (c): amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -226,7 +228,9 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 - Regulation 2(1) **partner**: inserted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **pharmacist**: substituted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 2(1) **primary health organisation**: inserted, on 1 May 2014, by [regulation 4(1)](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958618) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
+- Regulation 2(1) **primary health organisation**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 2(1) **provider**: substituted, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Regulation 2(1) **provider**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 2(1) **residential care disability services**: replaced, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 2(1) **service agreement**: substituted, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 2(1) **single**: inserted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -299,11 +303,11 @@ and may determine a date on which they shall be regarded as having commenced to 
 
 (1) This regulation applies to a person who is eligible for a community services card and is also eligible for a SuperGold Card by virtue of [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/209-social-security-supergold-card-regulations-2007.md) of the SuperGold Card regulations.
 
-(2) If a person to whom this regulation applies does not hold a community services card, the Director-General may, instead of issuing a community services card to him or her, issue to him or her in accordance with the [SuperGold Card regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/209-social-security-supergold-card-regulations-2007.md) a SuperGold Card bearing a code indicating his or her entitlement to a community services card.
+(2) If a person to whom this regulation applies does not hold a community services card, the Director-General may, instead of issuing a community services card to him or her, issue to him or her in accordance with the SuperGold Card regulations a SuperGold Card bearing a code indicating his or her entitlement to a community services card.
 
-(3) If a person to whom this regulation applies already holds a community services card, the Director-General may issue to him or her in accordance with the [SuperGold Card regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/209-social-security-supergold-card-regulations-2007.md) a SuperGold Card bearing a code indicating his or her entitlement to a community services card.
+(3) If a person to whom this regulation applies already holds a community services card, the Director-General may issue to him or her in accordance with the SuperGold Card regulations a SuperGold Card bearing a code indicating his or her entitlement to a community services card.
 
-(4) [Part 1](#DLM176688) (other than [regulation 7](#DLM176704)), with all necessary modifications, applies to a SuperGold Card issued in accordance with this regulation, and to the person issued with that card and any other person, as if that card were a community services card; but a person cannot be prosecuted twice in respect of an act or omission constituting an offence under both Part 1 and the [SuperGold Card regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/209-social-security-supergold-card-regulations-2007.md).
+(4) [Part 1](#DLM176688) (other than [regulation 7](#DLM176704)), with all necessary modifications, applies to a SuperGold Card issued in accordance with this regulation, and to the person issued with that card and any other person, as if that card were a community services card; but a person cannot be prosecuted twice in respect of an act or omission constituting an offence under both Part 1 and the SuperGold Card regulations.
 
 <details><summary>Amendment history</summary>
 
@@ -324,7 +328,7 @@ and may determine a date on which they shall be regarded as having commenced to 
 - (c) in the case of a community services card issued to a person eligible for a card under [regulation 8(1)(d)](#DLM176710) or regulation 8(1)(e) or regulation 8(1)(f), the later of—
   - (i) the date that is 28 days before the date on which the application for the card was received; or
   - (ii) the date on which the person became eligible to receive the card:
-- (d) in the case of a community services card issued to a person eligible for a card under [regulation 8(1)(g)](#DLM176710), the date on which the person commenced receiving residential care disability services funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md).
+- (d) in the case of a community services card issued to a person eligible for a card under [regulation 8(1)(g)](#DLM176710), the date on which the person commenced receiving residential care disability services funded under the [Pae Ora (Healthy Futures) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399).
 
 (3) No community services card shall be issued with an expiry date that is more than 3 years after its commencement date.
 
@@ -335,6 +339,7 @@ and may determine a date on which they shall be regarded as having commenced to 
 - Regulation 5(2)(b): substituted, on 1 February 1999, by [regulation 4(2)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271839) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
 - Regulation 5(2)(c): amended, on 1 February 1999, by [regulation 4(1)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271839) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
 - Regulation 5(2)(d): substituted, on 1 February 1999, by [regulation 4(3)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271839) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
+- Regulation 5(2)(d): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 5(2)(d): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 </details>
@@ -431,11 +436,11 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - (f) a student whose family income is of or less than the appropriate amount specified in subclause (5), and who—
   - (i) is ordinarily resident in New Zealand; and
   - (ii) is undertaking a recognised course of study in a full-time course at a tertiary institution (other than a secondary school) within the meaning of the [Student Allowances Regulations 1998](../1998/277-student-allowances-regulations-1998.md#DLM259350) (SR 1998/277):
-- (g) a person who is receiving residential care disability services funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), and who has had his or her financial means assessed under the [Residential Care and Disability Support Services Act 2018](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41457).
+- (g) a person who is receiving residential care disability services funded under the [Pae Ora (Healthy Futures) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399), and who has had his or her financial means assessed under the [Residential Care and Disability Support Services Act 2018](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41457).
 
 (2) *\[Revoked\]*
 
-(3) The spouse or partner of a person who is eligible for a community services card and who is ordinarily resident in New Zealand is also eligible for a community services card, unless either spouse or partner is receiving residential care disability services funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md).
+(3) The spouse or partner of a person who is eligible for a community services card and who is ordinarily resident in New Zealand is also eligible for a community services card, unless either spouse or partner is receiving residential care disability services funded under the [Pae Ora (Healthy Futures) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399).
 
 (3A) However, subclause (3) does not apply to the spouse or partner of a beneficiary who is eligible for a community services card in accordance with subclause (1)(a)(vii), unless the beneficiary is a veteran to whom [section 162(1)](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538024) of the Veterans’ Support Act 2014 applies.
 
@@ -488,10 +493,12 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Regulation 8(1)(d)(vi): replaced, on 9 November 2020, by [section 50(1)](../../../act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS286973) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Regulation 8(1)(d)(vii): inserted, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Regulation 8(1)(e): amended, on 1 April 2016, by [regulation 4(1)](../2016/44-health-entitlement-cards-amendment-regulations-2016.md#DLM6746254) of the Health Entitlement Cards Amendment Regulations 2016 (LI 2016/44).
+- Regulation 8(1)(g): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 8(1)(g): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 8(1)(g): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 8(2): revoked, on 1 February 1994, by regulation 6(2) of the Health Entitlement Cards Regulations 1993, Amendment No 1 (SR 1993/265).
 - Regulation 8(3): substituted, on 1 February 1999, by [regulation 6(2)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271841) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
+- Regulation 8(3): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 8(3): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 8(3): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 8(3A): inserted, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
@@ -600,10 +607,10 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 Every cardholder may use the community services card issued to that person for 1 or more of the following purposes:
 
 - (a) to provide evidence to the department or a pharmacist that the cardholder has been issued with the card and has been assigned the identifying number endorsed on the card:
-- (b) to provide evidence to the chief executive of the Ministry of Health or Health Benefits Limited or any medical practitioner or any specialist or any pharmacist or any district health board or any licensed hospital or any provider, or any employee of any such person, that—
+- (b) to provide evidence to the chief executive of the Ministry of Health or Health Benefits Limited or any medical practitioner or any specialist or any pharmacist or Health New Zealand or any licensed hospital or any provider, or any employee of any such person, that—
   - (i) the cardholder is eligible for a community services card; and
   - (ii) the cardholder is, and that person's dependent children are, eligible for—
-    - (A) any 1 or more services provided under a service agreement funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); or
+    - (A) any 1 or more services provided under a service agreement funded under the [Pae Ora (Healthy Futures) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
     - (B) any exemption from a charge or part of a charge for any 1 or more such services; or
     - (C) any prescribed maximum amount of charge applicable to persons of the class or classes of which the cardholder, or that person's dependent children, form part, in relation to any 1 or more such services:
 - (c) As a form of identification or as evidence that he or she is eligible for the community services card.
@@ -612,6 +619,8 @@ Every cardholder may use the community services card issued to that person for 1
 
 - Regulation 12(a): amended, on 1 July 1999, by [regulation 2(1)](../1999/144-health-entitlement-cards-amendment-regulations-1999.md#DLM285608) of the Health Entitlement Cards Amendment Regulations 1999 (SR 1999/144).
 - Regulation 12(b): substituted, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Regulation 12(b): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Regulation 12(b)(ii)(A): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 12(b)(ii)(A): amended, on 1 December 2018, by [regulation 7](../2018/205-health-entitlement-cards-amendment-regulations-no-2-2018.md#LMS95296) of the Health Entitlement Cards Amendment Regulations (No 2) 2018 (LI 2018/205).
 
 </details>
@@ -639,8 +648,8 @@ Every cardholder may use the community services card issued to that person for 1
 
 (5) The temporary loan of a community services card to—
 
-- (a) a dependent child of the cardholder, or any other person who for the time being is looking after that dependent child, for the purpose only of obtaining for that dependent child any services funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); or
-- (b) any person for the purpose only of obtaining for the cardholder, or any dependent child of the cardholder, any services funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)—
+- (a) a dependent child of the cardholder, or any other person who for the time being is looking after that dependent child, for the purpose only of obtaining for that dependent child any services funded under the [Pae Ora (Healthy Futures) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
+- (b) any person for the purpose only of obtaining for the cardholder, or any dependent child of the cardholder, any services funded under the [Pae Ora (Healthy Futures) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399)—
 
 shall not be a breach of subclause (2) or subclause (4).
 
@@ -651,7 +660,9 @@ shall not be a breach of subclause (2) or subclause (4).
 - Regulation 13(3): amended, on 1 July 1999, by [regulation 3(1)](../1999/144-health-entitlement-cards-amendment-regulations-1999.md#DLM285609) of the Health Entitlement Cards Amendment Regulations 1999 (SR 1999/144).
 - Regulation 13(3): amended, on 1 February 1999, by [regulation 9](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271844) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
 - Regulation 13(3A): inserted, on 1 July 1999, by [regulation 3(2)](../1999/144-health-entitlement-cards-amendment-regulations-1999.md#DLM285609) of the Health Entitlement Cards Amendment Regulations 1999 (SR 1999/144).
+- Regulation 13(5)(a): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 13(5)(a): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Regulation 13(5)(b): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 13(5)(b): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 </details>
@@ -729,7 +740,7 @@ fails to comply with any requirement made by the Director-General under subclaus
 
 In this Part, unless the context otherwise requires,—
 
-**general medical services** means all proper and necessary services of medical practitioners and other health practitioners to maintain and restore health that are funded under [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) or [88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (whether those medical services are described in those terms or in any other terms in the relevant funding agreement or instrument)
+**general medical services** means all proper and necessary services of medical practitioners and other health practitioners to maintain and restore health that are funded under [section 94](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575617) of the Pae Ora (Healthy Futures) Act 2022 (whether those medical services are described in those terms or in any other terms in the relevant funding agreement or instrument)
 
 **geriatric services** means those services designated as such by the Director-General of Health for the treatment of conditions related to, or arising from, ageing, including mental disorders arising from degenerative conditions associated with ageing
 
@@ -766,7 +777,7 @@ In this Part, unless the context otherwise requires,—
 
 **qualifying medical services**—
 
-- (a) means general medical services provided by a medical practitioner or other health practitioner that are funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), or for which the patient, or some other person is charged; but
+- (a) means general medical services provided by a medical practitioner or other health practitioner that are funded under the [Pae Ora (Healthy Futures) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399), or for which the patient, or some other person is charged; but
 - (b) does not include treatment paid for (in whole or in part) under the [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)
 
 **scope of practice** has the same meaning as in [section 5(1)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003.
@@ -774,6 +785,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 17 **general medical services**: replaced, on 1 May 2014, by [regulation 5(1)](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958620) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
+- Regulation 17 **general medical services**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 17 **general practitioner**: revoked, on 1 May 2014, by [regulation 5(2)](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958620) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
 - Regulation 17 **geriatric services**: amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 17 **maternity services** paragraph (b): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -784,6 +796,7 @@ In this Part, unless the context otherwise requires,—
 - Regulation 17 **pharmacist**: inserted, on 1 May 2014, by [regulation 5(3)](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958620) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
 - Regulation 17 **psychopaedic services**: amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 17 **qualifying medical services**: substituted, on 1 February 1999, by [regulation 11(3)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271846) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
+- Regulation 17 **qualifying medical services** paragraph (a): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 17 **qualifying medical services** paragraph (a): amended, on 1 May 2014, by [regulation 5(4)](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958620) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
 - Regulation 17 **qualifying medical services** paragraph (a): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 17 **qualifying medical services** paragraph (b): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../../../act/public/2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
@@ -831,7 +844,7 @@ Every application for the issue of a high use health card shall be in such form 
 A cardholder may use the high use health card issued to that person for 1 or more of the following purposes:
 
 - (a) to provide evidence to the department or a pharmacist that the cardholder has been issued with the card and has been assigned any identifying number that has been endorsed on the card:
-- (b) to provide evidence to the Ministry of Health or Health Benefits Limited or any medical practitioner or other health practitioner or any specialist or any pharmacist or any district health board or any licensed hospital or any provider, or an employee of any such person, that the cardholder is eligible for a high use health card:
+- (b) to provide evidence to the Ministry of Health or any medical practitioner or other health practitioner or any specialist or any pharmacist or Health New Zealand or any licensed hospital or any provider, or an employee of any such person, that the cardholder is eligible for a high use health card:
 - (c) to provide evidence to the Ministry of Health or Health Benefits Limited or any medical practitioner or other health practitioner or any specialist or any pharmacist or any hospital or any provider, or an employee of any such person, that the cardholder is eligible for—
   - (i) any 1 or more qualifying medical services; or
   - (ii) any exemption from a charge or part of a charge for any 1 or more such services; or
@@ -841,8 +854,7 @@ A cardholder may use the high use health card issued to that person for 1 or mor
 <details><summary>Amendment history</summary>
 
 - Regulation 20A: inserted, on 1 July 1999, by [regulation 4](../1999/144-health-entitlement-cards-amendment-regulations-1999.md#DLM285610) of the Health Entitlement Cards Amendment Regulations 1999 (SR 1999/144).
-- Regulation 20A(b): amended, on 1 May 2014, by [regulation 7](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958624) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
-- Regulation 20A(b): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Regulation 20A(b): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 20A(c): amended, on 1 May 2014, by [regulation 7](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958624) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
 - Regulation 20A(c): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
@@ -899,11 +911,11 @@ A cardholder may use the high use health card issued to that person for 1 or mor
 - (c) one person with 1 or more dependent children:
 - (d) one person who is not a member of a family unit described in paragraphs (a) to (c)
 
-**pharmaceutical** means a medicine, therapeutic medical device or related product, or thing in respect of which payments are required to be made under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) to the dispensers, importers, and distributors of that medicine, therapeutic medical device or related product, or thing
+**pharmaceutical** means a medicine, therapeutic medical device or related product, or thing in respect of which payments are required to be made under the [Pae Ora (Healthy Futures) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399) to the dispensers, importers, and distributors of that medicine, therapeutic medical device or related product, or thing
 
 **pharmaceutical year** means a period commencing on 1 February in any year and finishing on 31 January of the following year
 
-**prescription item** means 1 or more pharmaceuticals for which 1 charge was made to a family unit by a pharmacist, being a charge that the pharmacist is permitted to make under a Crown funding agreement or a service agreement or a notice given under [section 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000; but does not include any item prescribed in relation to treatment paid for (in whole or in part) by the Accident Compensation Corporation or an insurer under the Accident Insurance Act 1998
+**prescription item** means 1 or more pharmaceuticals for which 1 charge was made to a family unit by a pharmacist, being a charge that the pharmacist is permitted to make under the New Zealand Health Plan or a notice given under [section 94](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575617) of the Pae Ora (Healthy Futures) Act 2022; but does not include any item prescribed in relation to treatment paid for (in whole or in part) by the Accident Compensation Corporation or an insurer under the Accident Insurance Act 1998
 
 **prescription subsidy card** means a prescription subsidy card issued by a pharmacist before 1 July 1993.
 
@@ -913,8 +925,10 @@ A cardholder may use the high use health card issued to that person for 1 or mor
 
 - Regulation 22(1) **family unit** paragraph (a): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 22(1) **family unit** paragraph (b): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Regulation 22(1) **pharmaceutical**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 22(1) **pharmaceutical**: amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 22(1) **prescription item**: substituted, on 1 July 1999, by [regulation 5](../1999/144-health-entitlement-cards-amendment-regulations-1999.md#DLM285613) of the Health Entitlement Cards Amendment Regulations 1999 (SR 1999/144).
+- Regulation 22(1) **prescription item**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 22(1) **prescription item**: amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 22(2): substituted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
@@ -939,7 +953,7 @@ A cardholder may use the high use health card issued to that person for 1 or mor
 A member of a family unit may use the pharmaceutical subsidy card issued to that family unit for 1 or more of the following purposes:
 
 - (a) to provide evidence to the department or a pharmacist that the family unit has been issued with the card and has been assigned any identifying number that has been endorsed on the card:
-- (b) to provide evidence to the Director-General of Health or Health Benefits Limited or any medical practitioner or any specialist or any pharmacist or any district health board or any licensed hospital or any provider, or an employee of any such person, that the family unit is eligible for a pharmaceutical subsidy card:
+- (b) to provide evidence to the Director-General of Health or any medical practitioner or any specialist or any pharmacist or Health New Zealand or any licensed hospital or any provider, or an employee of any such person, that the family unit is eligible for a pharmaceutical subsidy card:
 - (c) to provide evidence to the Director-General of Health or Health Benefits Limited or any medical practitioner or any specialist or any pharmacist, or any hospital or any provider, or an employee of any such person, that the member of the family unit is eligible for—
   - (i) any 1 or more prescription items; or
   - (ii) any exemption from a charge or part of a charge for any 1 or more such items; or
@@ -949,7 +963,7 @@ A member of a family unit may use the pharmaceutical subsidy card issued to that
 <details><summary>Amendment history</summary>
 
 - Regulation 23A: inserted, on 1 July 1999, by [regulation 6](../1999/144-health-entitlement-cards-amendment-regulations-1999.md#DLM285616) of the Health Entitlement Cards Amendment Regulations 1999 (SR 1999/144).
-- Regulation 23A(b): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Regulation 23A(b): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 23A(c): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
 </details>
@@ -1010,6 +1024,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 [Health Entitlement Cards Amendment Regulations 2022](../2022/34-health-entitlement-cards-amendment-regulations-2022.md#LMS645045) (SL 2022/34)
 
