@@ -9,9 +9,9 @@ assent: "2010-09-07"
 
 # Insurance (Prudential Supervision) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 7 September 2010
 
@@ -154,7 +154,7 @@ In achieving the purposes of this Act, the Bank must take into account the follo
 
 **associated person** has the meaning set out in [section 10(2)](#DLM2478264)
 
-**Bank** means the Reserve Bank of New Zealand constituted under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)
+**Bank** means the Reserve Bank of New Zealand continued under the [Reserve Bank of New Zealand Act 2021](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976)
 
 **Bank's Internet site** means an Internet site maintained by, or on behalf of, the Bank
 
@@ -218,7 +218,7 @@ In achieving the purposes of this Act, the Bank must take into account the follo
   - (i) the board of directors (or other persons or body exercising powers of management, however described) of the partnership or other unincorporated body of persons; or
   - (ii) if there is no board or other persons or body as described in subparagraph (i), the partners of the partnership or members of the unincorporated body of persons
 
-**Governor** means the Governor of the Bank appointed under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)
+**Governor** means a person who occupies the position of Governor of the Bank (whether the person is appointed under [section 82](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS287115) or [96](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS287123) of the Reserve Bank of New Zealand Act 2021)
 
 **group financial statements** has the same meaning as in [section 7](../2013/101-financial-reporting-act-2013.md#DLM4632892) of the Financial Reporting Act 2013
 
@@ -359,9 +359,9 @@ In achieving the purposes of this Act, the Bank must take into account the follo
 
 **voluntary administration** means voluntary administration under [Part 15A](../1993/105-companies-act-1993.md#DLM321191) of the Companies Act 1993
 
-**voting right** has the same meaning as in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989
+**voting right** has the same meaning as in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989
 
-**voting security** has the same meaning as in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989.
+**voting security** has the same meaning as in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989.
 
 (2) For the purposes of this Act, a reference to an insurer's insurance business includes business relating to the investment, administration, and management of the assets of the insurer and of its statutory funds (if any).
 
@@ -383,11 +383,15 @@ In achieving the purposes of this Act, the Bank must take into account the follo
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1) **bank**: replaced, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 6(1) **derivative transaction**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 6(1) **financial statements**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **Governor**: replaced, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 6(1) **group financial statements**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **subsidiary**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **voting right**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 6(1) **voting security**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -539,22 +543,13 @@ The functions of the Bank under this Act are to—
 
 #### 13 Bank must have regard to directions about Government policy objectives
 
-(1) The Minister may direct the Bank to have regard to a Government policy that relates to the Bank's functions under this Act.
+<details><summary>Amendment history</summary>
 
-(2) The Bank must have regard to every direction given by the Minister under this section.
+- Section 13: repealed, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
-(3) The Minister must consult with the Bank before giving a direction.
+</details>
 
-(4) A direction must—
-
-- (a) be set out in a written statement signed by the Minister; and
-- (b) as soon as practicable after it is given, be—
-  - (i) presented to the House of Representatives by the Minister; and
-  - (ii) published in the *Gazette*.
-
-(5) The Minister may not give a direction that requires the performance or non-performance of a particular act by the Bank, or by any employee or officer of the Bank, or the bringing about of a particular result, in respect of a particular person.
-
-(6) A direction may be amended, revoked, or replaced in the same way as it may be given.
+*\[Repealed\]*
 
 ### Act binds the Crown
 
@@ -1016,7 +1011,7 @@ If a licensed insurer (the **first insurer**) accepts an assignment of liabiliti
 
 #### 36 Fit and proper standards
 
-(1) The Bank may, by a notice signed by the Governor, issue fit and proper standards for the purposes of [section 34(3)](#DLM2478308) that—
+(1) The Bank may issue fit and proper standards for the purposes of [section 34(3)](#DLM2478308) that—
 
 - (a) specify matters that are relevant to the consideration of whether a person is a fit and proper person to be appointed to, and continue to hold, a position as a director or relevant officer; and
 - (b) specify the manner in which those matters must be taken into account in respect of a fit and proper policy.
@@ -1036,6 +1031,7 @@ If a licensed insurer (the **first insurer**) accepts an assignment of liabiliti
 
 <details><summary>Amendment history</summary>
 
+- Section 36(1): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 36(4): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1304,15 +1300,23 @@ Nothing in [sections 44 to 51](#DLM2478320) invalidates any transfer or amalgama
 
 ### Publication of policies
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
+
 <a id="DLM2478338"></a>
 
 #### 54 Publication of policies
 
-The Bank must publish its policies in relation to how it acts, or proposes to act,—
+<details><summary>Amendment history</summary>
 
-- (a) in determining applications for licences; and
-- (b) in imposing, varying, removing, or adding to conditions of licences; and
-- (c) in determining requests for approvals under section 45.
+- Section 54: repealed, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
+
+*\[Repealed\]*
 
 ### Register
 
@@ -1356,7 +1360,7 @@ The Bank must publish its policies in relation to how it acts, or proposes to ac
 
 #### 55 Bank may issue solvency standards
 
-(1) The Bank may, by a notice signed by the Governor, issue solvency standards for the purposes of this Act.
+(1) The Bank may issue solvency standards for the purposes of this Act.
 
 (2) A solvency standard may be expressed to apply in relation to—
 
@@ -1380,6 +1384,7 @@ The Bank must publish its policies in relation to how it acts, or proposes to ac
 
 <details><summary>Amendment history</summary>
 
+- Section 55(1): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 55(6): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -1701,7 +1706,7 @@ A licensed insurer commits an offence if it fails to comply with any of [section
 - (d) describe the steps that the licensed insurer will take to ensure that the programme remains current, which must include procedures for regular review of the programme to systematically identify and address deficiencies in the effectiveness of the programme; and
 - (e) be appropriate to the operations of the licensed insurer, having regard to the factors relevant to the risks referred to in paragraph (b) (for example, the size of the licensed insurer, its corporate structure (including its relationship with associated persons), its funding structure, the market sector in which it operates, and its business strategy).
 
-(3) The Bank may issue, in the manner that the Governor thinks fit, guidelines relating to the risk categories referred to in subsection (2)(b) that must be covered by the risk management programme (being guidelines that do not have the force of law).
+(3) The Bank may issue, in the manner that the Bank thinks fit, guidelines relating to the risk categories referred to in subsection (2)(b) that must be covered by the risk management programme (being guidelines that do not have the force of law).
 
 (4) A licensed insurer must obtain the Bank's approval before its risk management programme is amended in a material way.
 
@@ -1711,6 +1716,12 @@ A licensed insurer commits an offence if it fails to comply with any of [section
 - (b) the amendment ceases to have effect if—
   - (i) the insurer fails to notify the Bank of the amendment within 5 working days after the amendment is made; or
   - (ii) the Bank does not give its approval to the amendment within 5 working days after being notified of the amendment.
+
+<details><summary>Amendment history</summary>
+
+- Section 73(3): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM2478364"></a>
 
@@ -2225,7 +2236,7 @@ The following amounts must be credited by a life insurer to a statutory fund:
 (6) Nothing in this section—
 
 - (a) prevents a life insurer from investing money of a statutory fund by way of deposit with—
-  - (i) a registered bank (within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)); or
+  - (i) a registered bank (within the meaning of the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)); or
   - (ii) a bank that is authorised to accept deposits under the law of an overseas jurisdiction; or
 - (b) requires the approval of the Bank for such an investment.
 
@@ -2238,6 +2249,7 @@ The following amounts must be credited by a life insurer to a statutory fund:
 
 <details><summary>Amendment history</summary>
 
+- Section 99(6)(a)(i): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 99(8): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
@@ -2251,7 +2263,13 @@ The following amounts must be credited by a life insurer to a statutory fund:
 (2) In this section, **restricted investment**—
 
 - (a) means any investment of assets of a statutory fund of a life insurer in a related party; but
-- (b) does not include an investment of assets of a statutory fund by way of deposit with a registered bank (within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)), even though the bank is a related party of the life insurer concerned.
+- (b) does not include an investment of assets of a statutory fund by way of deposit with a registered bank (within the meaning of the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)), even though the bank is a related party of the life insurer concerned.
+
+<details><summary>Amendment history</summary>
+
+- Section 100(2)(b): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM2478419"></a>
 
@@ -2881,22 +2899,29 @@ In any case where it is declared in a final decision given in any proceedings in
 
 (2) The Bank may publish or disclose any information, data, document, or forecast to which this section applies only if—
 
-- (a) the information, data, document, or forecast is available to the public under any Act or is otherwise publicly available; or
+- (a) the information, data, document, or forecast is available to the public under any Act (other than the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784)) or is otherwise publicly available; or
 - (b) the information or data or forecast is in a statistical or summary form; or
-- (c) the publication or disclosure of the information, data, document, or forecast is for the purposes of, or in connection with, the performance or exercise of any function or power conferred by this Act or any other enactment; or
-- (d) the publication or disclosure of the information, data, document, or forecast is to any authority or body in any other country that performs functions that correspond with, or are similar to, those conferred on the Bank under this Act, and the Bank is satisfied that the information, data, document, or forecast will only be used by that authority or body for the purpose of performing those functions; or
+- (c) the publication or disclosure of the information, data, document, or forecast is for the purposes of, or in connection with, the performance or exercise of any function, power, or duty conferred or imposed on the Bank by this Act or any other legislation; or
+- (d) the publication or disclosure is made under [subpart 3](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS320945) of Part 6 of the Reserve Bank of New Zealand Act 2021 (which relates to information sharing); or
 - (e) the publication or disclosure of the information, data, document, or forecast is to any person that the Bank is satisfied has a proper interest in receiving the information, data, document, or forecast; or
 - (f) the publication or disclosure of the information, data, document, or forecast is with the consent of the person to whom that material relates or of the person to whom that material is confidential.
 
-(3) The Bank must not publish or disclose information, data, a document, or a forecast under subsection (2)(d) or (e) unless the Bank is satisfied that appropriate provision exists to protect the confidentiality of that material.
+(3) The Bank must not publish or disclose information, data, a document, or a forecast under subsection (2)(e) unless the Bank is satisfied that appropriate provision exists to protect the confidentiality of that material.
 
 (4) An officer or employee of the Bank or an investigator must not publish or disclose any information, data, document, or forecast to which this section applies except for the purposes of, or in connection with, the performance or exercise of any function or power conferred by this Act or any other enactment.
 
 (5) An officer or employee of the Bank or an investigator commits an offence if the officer, employee, or investigator fails to comply with this section and is liable, on conviction, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $200,000 (or both).
 
+(6) The Bank may make information, data, a document, or a forecast to which this section applies available under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) only if 1 or more grounds under subsection (2) apply.
+
 <details><summary>Amendment history</summary>
 
+- Section 135(2)(a): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 135(2)(c): replaced, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 135(2)(d): replaced, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 135(3): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 135(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 135(6): inserted, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -2907,7 +2932,7 @@ In any case where it is declared in a final decision given in any proceedings in
 (1) A person to whom any information, data, document, or forecast is published or disclosed under [section 135(2)(c), (e), or (f)](#DLM2478476) must not publish, disclose, or use that information, data, document, or forecast unless the publication, disclosure, or use is,—
 
 - (a) in the case of a publication or disclosure under [section 135(2)(c)](#DLM2478476),—
-  - (i) for the purposes of, or in connection with, the performance or exercise of functions or powers conferred by this Act or any other enactment; and
+  - (i) for the purposes of, or in connection with, the performance or exercise of any function, power, or duty referred to in that paragraph; and
   - (ii) in accordance with any conditions that may be imposed by the Bank:
 - (b) in the case of a publication or disclosure under [section 135(2)(e)](#DLM2478476),—
   - (i) authorised by the Bank and in accordance with any conditions that the Bank may have imposed; or
@@ -2921,6 +2946,7 @@ In any case where it is declared in a final decision given in any proceedings in
 
 <details><summary>Amendment history</summary>
 
+- Section 136(1)(a)(i): replaced, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 136(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -3504,7 +3530,7 @@ When a scheme is approved under [section 166](#DLM2478525)—
 
 (3) If a licensed insurer acquires a subsidiary after it has been declared to be subject to statutory management under subsection (1), the subsidiary is not subject to statutory management unless a further Order in Council is made declaring the subsidiary to be subject to statutory management.
 
-(4) Subsections (1)(b) and (2) are subject to [section 139J(4)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM5828740) of the Reserve Bank of New Zealand Act 1989.
+(4) Subsections (1)(b) and (2) are subject to [section 139J(4)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM5828740) of the Banking (Prudential Supervision) Act 1989.
 
 (5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -3521,6 +3547,7 @@ When a scheme is approved under [section 166](#DLM2478525)—
 <details><summary>Amendment history</summary>
 
 - Section 170(4): inserted, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+- Section 170(4): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 170(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -4547,47 +4574,35 @@ A person commits an offence if the person fails to comply with an order under [s
 
 ### Protection from liability and indemnity
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
+
 <a id="DLM2478603"></a>
 
 #### 230 Protection from liability
 
-(1) This section applies to—
-
-- (a) the Bank; and
-- (b) every statutory manager of a licensed insurer or of an associated person or of a subsidiary of a licensed insurer; and
-- (c) every officer or employee of the Bank; and
-- (d) every investigator; and
-- (e) every director of the Bank.
-
-(2) No person to whom this section applies is liable for an act done or omitted to be done in the performance or exercise in good faith of the person's functions, duties, or powers under this Act.
-
-(3) This section and [section 231](#DLM2478604) are subject to [subpart 7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877) of Part 4 of the Search and Surveillance Act 2012.
-
 <details><summary>Amendment history</summary>
 
-- Section 230(3): replaced, on 1 October 2012, by [section 265(4)](../2012/24-search-and-surveillance-act-2012.md#DLM4356321) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 230: repealed, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2478604"></a>
 
 #### 231 Indemnity
 
-(1) The Crown indemnifies the persons listed in subsection (2) for any liability that arises from the exercise or purported exercise of, or omission to exercise, any power conferred by this Act unless it is shown that the exercise or purported exercise of, or omission to exercise, the power was in bad faith.
+<details><summary>Amendment history</summary>
 
-(2) The persons are—
+- Section 231: repealed, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
-- (a) the Bank; and
-- (b) every statutory manager of a licensed insurer or of an associated person or of a subsidiary of a licensed insurer; and
-- (c) every officer or employee of the Bank; and
-- (d) every investigator; and
-- (e) every director of the Bank.
+</details>
 
-(3) Any money required for the purposes of this section must be paid out of a Crown Bank Account without further authority than this section.
-
-(4) The indemnity conferred by subsection (1) extends to legal costs incurred in defending a proceeding.
-
-(5) Within 12 sitting days of the making of any payment under this section, the Minister must present to the House of Representatives a report that contains details of the circumstances giving rise to the liability of the Crown, the amount of the payment, the person to whom the payment was made, and any other relevant matters.
+*\[Repealed\]*
 
 ### General provisions relating to declarations and exemptions
 
@@ -4784,7 +4799,7 @@ The following are secondary legislation (*see* [Part 3](../2019/58-legislation-a
 - (t) prescribing forms for the purposes of this Act, and prescribing—
   - (i) the inclusion in, or attachment to, forms of specified information or documents:
   - (ii) forms to be signed by specified persons:
-- (u) prescribing fees payable in respect of any matter under this Act or the manner in which fees may be calculated:
+- (u) *\[Repealed\]*
 - (v) prescribing procedures, requirements, and other matters for the register kept under [section 54A](#DLM5599309) or [226](#DLM2478596), including matters relating to the operation of that register, access to that register, and the location of, and hours of access to, that register:
 - (w) prescribing transitional or savings provisions relating to the coming into force of [subpart 3](#DLM2478377) of Part 2 (in addition to any other transitional provisions in this Act):
 - (x) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
@@ -4798,11 +4813,11 @@ The following are secondary legislation (*see* [Part 3](../2019/58-legislation-a
 
 (4) All regulations made under subsection (1)(w) that are still in force on the day that is 3 years after the commencement of this section expire on the close of that day.
 
-(5) The Bank may refuse to perform a function or exercise a power until a prescribed fee is paid.
+(5) *\[Repealed\]*
 
-(6) Any Order in Council made under subsection (1) may authorise the Bank to refund or waive, in whole or in part and on any conditions as may be prescribed, payment of any fee or amount payable in relation to any person or class of persons.
+(6) *\[Repealed\]*
 
-(7) Any fee or amount payable to the Bank is recoverable by the Bank in any court of competent jurisdiction as a debt due to the Bank.
+(7) *\[Repealed\]*
 
 (8) Regulations under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
@@ -4819,7 +4834,11 @@ The following are secondary legislation (*see* [Part 3](../2019/58-legislation-a
 <details><summary>Amendment history</summary>
 
 - Section 237(1)(j): amended, on 4 September 2013, by [section 14(1)](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865027) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Section 237(1)(u): repealed, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 237(1)(v): amended, on 4 September 2013, by [section 14(2)](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865027) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Section 237(5): repealed, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 237(6): repealed, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 237(7): repealed, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 237(8): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -5236,7 +5255,7 @@ Despite the repeal, by [section 239](#DLM2478610), of [Part 1A](../1908/105-life
 
 - (a) must make copies of all material incorporated by reference in a specified instrument available for inspection during normal working hours at the head office of the Bank; and
 - (b) must make copies of the material available for purchase at a reasonable price from the head office of the Bank; and
-- (c) may make copies of the material available in any other way that the Governor considers appropriate in the circumstances (such as on an Internet site); and
+- (c) may make copies of the material available in any other way that the Bank considers appropriate in the circumstances (such as on an Internet site); and
 - (d) must give notice in the *Gazette* of how the material is available for inspection and purchase.
 
 (2) Subclause (1) applies to material when it is first incorporated into a specified instrument, and to any subsequent amendment or replacement of material that is incorporated into the instrument.
@@ -5246,6 +5265,7 @@ Despite the repeal, by [section 239](#DLM2478610), of [Part 1A](../1908/105-life
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 3(1)(a): amended, on 4 September 2013, by [section 17(3)](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865033) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Schedule 1 clause 3(1)(c): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Schedule 1 clause 3(2): amended, on 4 September 2013, by [section 17(3)](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865033) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
 - Schedule 1 clause 3(2): amended, on 4 September 2013, by [section 17(6)](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865033) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
 - Schedule 1 clause 3(3): amended, on 4 September 2013, by [section 17(3)](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865033) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
@@ -5297,7 +5317,7 @@ Material incorporated by reference in a specified instrument that expires, is re
 
 - (a) must make copies of the material (which in this subclause includes any amended or replacement material) proposed to be incorporated by reference available for inspection during normal working hours at the head office of the Bank; and
 - (b) must make copies of the material available for purchase at a reasonable price from the head office of the Bank; and
-- (c) may make copies of the material available in any other way that the Governor considers appropriate in the circumstances (such as on an Internet site); and
+- (c) may make copies of the material available in any other way that the Bank considers appropriate in the circumstances (such as on an Internet site); and
 - (d) must give notice in the *Gazette* of how copies of the material may be inspected and purchased, and how people may make comments on the proposal; and
 - (e) must allow a reasonable opportunity for people to comment on the proposal; and
 - (f) must consider any comments made within the time allowed.
@@ -5308,6 +5328,7 @@ Material incorporated by reference in a specified instrument that expires, is re
 
 - Schedule 1 clause 6(1)(a): amended, on 4 September 2013, by [section 17(3)](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865033) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
 - Schedule 1 clause 6(1)(b): amended, on 4 September 2013, by [section 17(3)](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865033) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Schedule 1 clause 6(2)(c): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Schedule 1 clause 6(3): amended, on 4 September 2013, by [section 17(3)](../2013/61-insurance-prudential-supervision-amendment-act-2013.md#DLM4865033) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
 
 </details>
@@ -5693,6 +5714,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
