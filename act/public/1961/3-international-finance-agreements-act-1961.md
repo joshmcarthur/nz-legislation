@@ -9,9 +9,9 @@ assent: "1961-08-16"
 
 # International Finance Agreements Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/3-international-finance-agreements-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/3/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/3-international-finance-agreements-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/3/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 16 August 1961
 
@@ -134,13 +134,14 @@ In this Act, unless the context otherwise requires,—
 
 (1) The Reserve Bank of New Zealand is hereby designated as the depository in New Zealand for all the holdings of New Zealand currency and of other assets of the Fund, the Bank, the Corporation, the Agency, and the Infrastructure Bank.
 
-(2) The Reserve Bank of New Zealand shall have power from time to time to acquire, hold, and deal with special drawing rights in accordance with the Fund Agreement; and, without limiting the generality of the expression “foreign exchange” in the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), special drawing rights shall be deemed to be foreign exchange for the purposes of that Act.
+(2) The Reserve Bank of New Zealand shall have power from time to time to acquire, hold, and deal with special drawing rights in accordance with the Fund Agreement; and, without limiting the generality of the expression “foreign exchange” in the [Reserve Bank of New Zealand Act 2021](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS286976), special drawing rights shall be deemed to be foreign exchange for the purposes of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 4(1): amended, on 11 December 2015, by [section 7](../2015/110-international-finance-agreements-amendment-act-2015.md#DLM6580526) of the International Finance Agreements Amendment Act 2015 (2015 No 110).
 - Section 4(1): amended, on 20 September 2007, by [section 8](../2007/87-international-finance-agreements-amendment-act-2007.md#DLM968635) of the International Finance Agreements Amendment Act 2007 (2007 No 87).
 - Section 4(2): replaced, on 1 February 1990, by [section 185](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202445) of the Reserve Bank of New Zealand Act 1989 (1989 No 157).
+- Section 4(2): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -4754,6 +4755,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
