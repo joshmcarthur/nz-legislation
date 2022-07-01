@@ -10,7 +10,9 @@ gazetted: "2021-12-02"
 
 # Wine Regulations 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/401/en/2022-02-28B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/401/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2022
 
 Cindy Kiro, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 29th day of November 2021
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These regulations are made under [sections 33](../../../act/public/2003/114-wine-act-2003.md#DLM222972), [38](../../../act/public/2003/114-wine-act-2003.md#DLM222978), [39](../../../act/public/2003/114-wine-act-2003.md#DLM222979), [54C](../../../act/public/2003/114-wine-act-2003.md#LMS19410), [54F](../../../act/public/2003/114-wine-act-2003.md#LMS19414), 54H, [119](../../../act/public/2003/114-wine-act-2003.md#DLM223280), and [119A](../../../act/public/2003/114-wine-act-2003.md#LMS20420) and [clause 5](../../../act/public/2003/114-wine-act-2003.md#LMS20502) of Schedule 1 of the [Wine Act 2003](../../../act/public/2003/114-wine-act-2003.md#DLM222446)—
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+These regulations are made under [sections 33](../../../act/public/2003/114-wine-act-2003.md#DLM222972), [38](../../../act/public/2003/114-wine-act-2003.md#DLM222978), [39](../../../act/public/2003/114-wine-act-2003.md#DLM222979), [54C](../../../act/public/2003/114-wine-act-2003.md#LMS19410), [54F](../../../act/public/2003/114-wine-act-2003.md#LMS19414), [54H](../../../act/public/2003/114-wine-act-2003.md#LMS19421), [119](../../../act/public/2003/114-wine-act-2003.md#DLM223280), and [119A](../../../act/public/2003/114-wine-act-2003.md#LMS20420) and [clause 5](../../../act/public/2003/114-wine-act-2003.md#LMS20502) of Schedule 1 of the [Wine Act 2003](../../../act/public/2003/114-wine-act-2003.md#DLM222446)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Food Safety made after complying with [section 115](../../../act/public/2003/114-wine-act-2003.md#DLM223273) of that Act.
@@ -1897,7 +1905,13 @@ where—
 
 **leviable wine** means the volume of wine exported by a wine business in a financial year other than the first 200,000 litres.
 
-(8) *See* [Part 2](#LMS585579) of [Schedule 1](#LMS585580).
+(8) *See* [clause 5](#LMS585578) of [Schedule 1](#LMS585580).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 126(8): amended, on 1 July 2022, by [regulation 4](../2022/160-wine-amendment-regulations-2022.md#LMS691913) of the Wine Amendment Regulations 2022 (SL 2022/160).
+
+</details>
 
 <a id="LMS585558"></a>
 
@@ -2024,16 +2038,29 @@ Amendments to existing wine standards management plans that update the plan to a
 
 ## Part 2 Provision relating to Wine Amendment Regulations 2019
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2 heading: revoked, on 1 July 2022, by [regulation 5(1)](../2022/160-wine-amendment-regulations-2022.md#LMS691914) of the Wine Amendment Regulations 2022 (SL 2022/160).
+
+</details>
+
 <a id="LMS585578"></a>
 
 #### 5 Rate of levy
 
 (1) Until the rate of the levy referred to in [regulation 126](#LMS585557) is notified under [regulation 126(3)](#LMS585557), the rate of the levy—
 
-- (a) is prescribed at $0.01 per litre of wine exported; and
+- (a) is prescribed at $0.005 per litre of wine exported; and
 - (b) must be treated as being notified under [regulation 126](#LMS585557).
 
-(2) The rate of the levy prescribed under subclause (1)(a) applies to the 2019 financial year and all subsequent years until a new rate is notified under [regulation 126(3)](#LMS585557).
+(2) The rate of the levy prescribed under subclause (1)(a) applies to the 2022 financial year and all subsequent years until a new rate is notified under [regulation 126(3)](#LMS585557).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5(1)(a): amended, on 1 July 2022, by [regulation 5(2)](../2022/160-wine-amendment-regulations-2022.md#LMS691914) of the Wine Amendment Regulations 2022 (SL 2022/160).
+- Schedule 1 clause 5(2): replaced, on 1 July 2022, by [regulation 5(3)](../2022/160-wine-amendment-regulations-2022.md#LMS691914) of the Wine Amendment Regulations 2022 (SL 2022/160).
+
+</details>
 
 <a id="LMS585590"></a>
 
@@ -2222,49 +2249,26 @@ r [129](#LMS585561)
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS585594"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations are made under the [Wine Act 2003](../../../act/public/2003/114-wine-act-2003.md#DLM222446) (the **Act**). These regulations reflect changes made to the Act as part of the new food safety regime established by the [Food Safety Law Reform Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md).
-
-Most of these regulations come into force on 1 July 2022. *[Clause 2](#LMS585574) of Schedule 1* comes into force on 28 February 2022. It saves certain existing notices from being revoked under [clause 4](../../../act/public/2003/114-wine-act-2003.md#LMS20501) of Schedule 1 of the Act by declaring them to be continuing notices. *[Regulations 84](#LMS585490) and [85](#LMS585491)*, which relate to the simulated recall of wine, come into force on 1 July 2023.
-
-Under the Act, most persons who operate a wine business are required to do so under a wine standards management plan. The plan is intended to ensure the fitness for intended purpose of wine.
-
-*[Part 1](#LMS585392)* of these regulations deals with the required content of wine standards management plans and other requirements, such as the obligations of the operator of a wine standards management plan, registering wine standards management plans and significant amendments to those plans, and some specific exemptions for certain businesses from the requirement to have a wine standards management plan.
-
-*[Part 2](#LMS585397)* relates to safety standards for wine and commodities and *[Part 3](#LMS585416)* to good operating practices for wine processing.
-
-*[Part 4](#LMS585422)* sets out requirements for the labelling of grape wine.
-
-A wine standards management plan and any significant amendment to it must be evaluated for its validity in terms of [sections 8](../../../act/public/2003/114-wine-act-2003.md#DLM222943) and [14](../../../act/public/2003/114-wine-act-2003.md#DLM222949) of the Act, and *[Part 5](#LMS585436)* applies to evaluators and the independent evaluation reports that they provide. Verification is a function carried out periodically by verifiers or verifying agencies to give assurance about matters such as compliance with wine standards management plans by wine businesses, and *[Part 6](#LMS585475)* relates to aspects of verification.
-
-*[Part 7](#LMS585493)* provides for the traceability and recall of wine by operators of wine businesses that make or export wine. Wine can be identified, located, traced, and recalled through the tracing and recall procedures of those operators. *[Part 8](#LMS585503)* provides requirements relating to the export of New Zealand grape wine.
-
-Recognised agencies and persons carry out many specified functions and activities under the Act. The regulations related to their recognition, and how they must perform duties once recognised and maintain recognition, are set out in *[Part 9](#LMS585550)*.
-
-*[Part 10](#LMS585560)* and *[Schedules 2](#LMS585590) and [3](#LMS585591)* relate to fees, charges, and levies.
-
-*[Part 11](#LMS585562)* and *[Schedule 4](#LMS585592)* set out regulations that are offences for the purposes of [section 103(1)(b)](../../../act/public/2003/114-wine-act-2003.md#DLM223257) of the Act.
-
-*[Part 12](#LMS585567)* provides for miscellaneous matters, such as the status of some supplementary notices referred to in the regulations, and revocations.
-
-*[Schedule 1](#LMS585580)* provides for transitional, savings, and related matters including, in particular, the transition to the requirements of these regulations from those of the [Wine Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md), which these regulations replace.
-
-**Regulatory impact statement**
-
-The Ministry for Primary Industries produced a regulatory impact statement on 23 August 2019 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.mpi.govt.nz/dmsdocument/48532-Impact-Summary-strengthening-food-recalls-and-risk-management-programmes
-- https://treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 2 December 2021.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Wine Regulations 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Wine Amendment Regulations 2022](../2022/160-wine-amendment-regulations-2022.md#LMS691907) (SL 2022/160)
