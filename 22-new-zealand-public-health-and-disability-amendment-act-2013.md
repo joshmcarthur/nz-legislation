@@ -9,11 +9,25 @@ assent: "2013-05-20"
 
 # New Zealand Public Health and Disability Amendment Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/22-new-zealand-public-health-and-disability-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/22-new-zealand-public-health-and-disability-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/22-new-zealand-public-health-and-disability-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/22/en/2013-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/22-new-zealand-public-health-and-disability-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/22-new-zealand-public-health-and-disability-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/22-new-zealand-public-health-and-disability-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/22/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2022
 
 **Assent:** 20 May 2013
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This Act is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- New Zealand Public Health and Disability Amendment Act 2013: repealed, on 1 July 2022, pursuant to [section 103(1)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575631) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -189,10 +203,22 @@ After [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 >
 > (5) Subsections (3) and (4) override section 70C.
 
-**Legislative history**
+**Notes**
 
-2013-05-16 Introduction (Bill 118–1), first reading, second reading, committee of the whole House, third reading
+### 1 General
 
-2013-05-20 Royal assent
+This is a consolidation of the New Zealand Public Health and Disability Amendment Act 2013 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-This Act is administered by the Ministry of Health.
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 103(1)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575631)
