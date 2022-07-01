@@ -10,9 +10,9 @@ gazetted: "2015-06-04"
 
 # National Civil Defence Emergency Management Plan Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2020-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 September 2020
+**Version as at:** 1 July 2022
 
 Jerry Mateparae, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 2nd day of June 2015
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the National Emergency Management Agency.
 
@@ -131,8 +131,6 @@ This plan—
 
 **cluster** means a group of agencies that interact to achieve common CDEM outcomes
 
-**DHB** means a district health board established under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
-
 **DPMC** means the Department of the Prime Minister and Cabinet
 
 **ECC** means an Emergency Coordination Centre, which is a facility that operates at the CDEM Group level to co-ordinate and support 1 or more EOCs that are activated within a group area in response to an emergency
@@ -142,6 +140,8 @@ This plan—
 **fire services** includes employees, volunteers, and contractors of Fire and Emergency New Zealand carrying out operational activities, airport rescue fire services, the New Zealand Defence Force, industry brigades that have entered into an agreement with Fire and Emergency New Zealand under [subpart 2](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888247) of Part 2 of the Fire and Emergency New Zealand Act 2017, and other fire service resources owned by private organisations
 
 **GNS Science** means the Institute of Geological and Nuclear Sciences Limited
+
+**Health New Zealand** has the meaning in [section 4](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the [Pae Ora (Healthy Futures) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399)
 
 **lead agency** means the agency with the primary mandate for managing the response to an emergency, as specified in Appendix 1
 
@@ -163,7 +163,7 @@ This plan—
 
 **ODESC system** means the system of domestic and external security co-ordination
 
-**PHU** means a Public Health Unit of a DHB
+**PHU** means a Public Health Unit of Health New Zealand
 
 **recovery office** means a recovery office established at the local, CDEM, or national level
 
@@ -185,11 +185,14 @@ This plan—
 
 <details><summary>Amendment history</summary>
 
+- Schedule clause 2(1) **DHB**: revoked, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule clause 2(1) **fire services**: replaced, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Schedule clause 2(1) **group area**: revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Schedule clause 2(1) **health and disability services**: revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Schedule clause 2(1) **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule clause 2(1) **MCDEM**: revoked, on 1 December 2019, by [clause 4(1)](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284018) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
 - Schedule clause 2(1) **NEMA**: inserted, on 1 December 2019, by [clause 4(2)](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284018) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 2(1) **PHU**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule clause 2(2): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
@@ -1164,7 +1167,7 @@ The principles underlying the role of Fire and Emergency New Zealand in this pla
 
 - (a) the Minister of Health, who has overall responsibility for New Zealand’s health and disability system; and
 - (b) the Ministry of Health, which acts as principal adviser to the Minister of Health and the Government on health and disability policy, and leads and supports the sector to achieve better health for New Zealanders; and
-- (c) DHBs, which plan, manage, provide, and purchase services for the population of their district, including primary care, public health services, aged care, and services provided by other non-government health providers; and
+- (c) Health New Zealand, which plans, manages, provides, and purchases services for the New Zealand population, including primary care, public health services, aged care, and services provided by other non-government health providers; and
 - (d) primary health organisations, which provide health care in the community, usually from general practitioners or practice nurses; and
 - (e) public health services, which provide environmental health, communicable disease control, and health promotion programmes; and
 - (f) ambulance services, which provide pre-hospital care and transport for patients in the community, and inter-hospital transport where patients require referral for specific treatment.
@@ -1178,6 +1181,12 @@ The principles underlying the role of Fire and Emergency New Zealand in this pla
 (3) Even where a hazard does not directly affect health and disability services or their infrastructure, disruption to other services (for example, roads, electricity, or water supplies) can have serious consequences for their services or infrastructure.
 
 (4) If staff cannot get to work or lifeline utilities fail, facilities and services may have to be reduced or relocated, or stopped altogether, which may endanger community health and safety.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 47(1)(c): replaced, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM6486708"></a>
 
@@ -1209,15 +1218,15 @@ The principles underlying the role of health and disability services during emer
 - (d) developing, maintaining, and exercising the National Health Emergency Plan and its supporting documents; and
 - (e) preparing a business continuity plan for the Ministry of Health.
 
-(3) DHBs are responsible for—
+(3) Health New Zealand is responsible for—
 
-- (a) leading and co-ordinating local reduction and readiness planning across health and disability service providers within their districts; and
-- (b) developing, maintaining, and exercising health emergency plans for significant incidents and emergencies affecting their districts, and co-operating with neighbouring DHBs in the development of inter-DHB, sub-regional, regional, and national emergency plans and capability as appropriate to decide how services will be delivered in an emergency (acknowledging DHBs’ role as both funders and providers of health and disability service providers, including the provision of support directly or indirectly to other affected parts of the country); and
-- (c) ensuring that all their plans adequately provide that public, primary, secondary, tertiary, mental, and disability health services require health and disability service providers to have plans and resources in place to ensure that they can respond to an emergency in an integrated and effective manner; and
+- (a) leading and co-ordinating local reduction and readiness planning across health and disability service providers; and
+- (b) developing, maintaining, and exercising health emergency plans for significant incidents and emergencies; and
+- (c) ensuring that all of its plans adequately provide that public, primary, secondary, tertiary, mental, and disability health services require health and disability service providers to have plans and resources in place to ensure that they can respond to an emergency in an integrated and effective manner; and
 - (d) ensuring that health and disability services are ready to function to the fullest possible extent during and after an emergency by ensuring—
   - (i) the continuity of care for existing patients, the management of increased demand for services (including the provision of surge capacity), and that assistance is provided to enable the recovery of services (including business continuity); and
   - (ii) the preparation of plans that are integrated across the sector and that are aligned with the plans of the other emergency services and the regional CDEM Group plan and other response agencies; and
-  - (iii) that their own planning and responses are integrated with public health planning and responses.
+  - (iii) that its own planning and responses are integrated with public health planning and responses.
 
 (4) PHUs and the Ministry of Health have a responsibility to—
 
@@ -1228,24 +1237,38 @@ The principles underlying the role of health and disability services during emer
 (5) Land and air ambulance providers are responsible for—
 
 - (a) ensuring the continuity of care for existing patients, the management of increased demand for services (including the provision of surge capacity), and that assistance is provided to enable the recovery of services (including business continuity); and
-- (b) preparing incident and emergency management plans that are integrated across the sector and that are aligned with the plans of relevant DHBs, the plans of other emergency services, and CDEM Group plans; and
+- (b) preparing incident and emergency management plans that are integrated across the sector and that are aligned with the plans of Health New Zealand, the plans of other emergency services, and CDEM Group plans; and
 - (c) integrating their own planning and response with public health planning and response; and
-- (d) supporting DHB regional groups and CDEM Groups as required; and
+- (d) supporting Health New Zealand and CDEM Groups as required; and
 - (e) contributing to emergency management planning led by the Ministry of Health.
 
 (6) Health and disability service providers are responsible for—
 
 - (a) ensuring the continuity of care for existing patients, the management of increased demand for services (including the provision of surge capacity), and that assistance is provided to enable the recovery of services (including business continuity); and
-- (b) preparing incident and emergency management plans that are integrated across the sector and are aligned with the plans of the relevant DHBs, the plans of other emergency services, and CDEM Group plans; and
+- (b) preparing incident and emergency management plans that are integrated across the sector and are aligned with the plans of Health New Zealand, the plans of other emergency services, and CDEM Group plans; and
 - (c) integrating their own planning and response with public health planning and response; and
-- (d) supporting DHB regional groups and CDEM Groups as required; and
+- (d) supporting Health New Zealand and CDEM Groups as required; and
 - (e) contributing to emergency management planning led by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 50(3): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule clause 50(3)(a): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule clause 50(3)(b): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule clause 50(3)(c): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule clause 50(3)(d)(iii): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule clause 50(5)(b): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule clause 50(5)(d): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule clause 50(6)(b): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule clause 50(6)(d): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM6486711"></a>
 
 #### 51 Role of health and disability services during response and recovery
 
-(1) In an emergency, DHBs and other health and disability service providers are expected to activate response and recovery plans to minimise the consequences of the emergency on their populations and to maintain services to the fullest practicable extent.
+(1) In an emergency, Health New Zealand and other health and disability service providers are expected to activate response and recovery plans to minimise the consequences of the emergency on their populations and to maintain services to the fullest practicable extent.
 
 (2) The Ministry of Health has operational roles, including—
 
@@ -1254,28 +1277,39 @@ The principles underlying the role of health and disability services during emer
 - (c) co-ordinating and managing the health and disability service providers’ response to emergencies that have significant regional or national consequences; and
 - (d) acting as lead agency in an all-of-government response to a health emergency, such as an epidemic or a pandemic.
 
-(3) DHBs are responsible for—
+(3) Health New Zealand is responsible for—
 
 - (a) co-ordinating the local health sector response to emergencies; and
 - (b) ensuring appropriate co-ordination of all health and disability service providers and close liaison with CDEM Groups and local authorities; and
-- (c) continuing their services and managing any increased demand.
+- (c) continuing its services and managing any increased demand.
 
 (4) PHUs are responsible for—
 
 - (a) maintaining their services and managing any increased demand; and
 - (b) responding to emergencies involving risk to public health; and
-- (c) co-ordinating via local DHB EOCs; and
+- (c) coordinating via Health New Zealand EOCs; and
 - (d) liaising with the ECC or the local EOC during an emergency.
 
 (5) Land and air ambulance providers are responsible for—
 
 - (a) continuing their services and managing any increased demand; and
-- (b) co-ordinating via local DHB EOCs, the Ambulance National Crisis Co-ordination Centre, the National Health Co-ordination Centre, and other ambulance providers.
+- (b) coordinating via Health New Zealand EOCs, the Ambulance National Crisis Co-ordination Centre, the National Health Co-ordination Centre, and other ambulance providers.
 
 (6) Health and disability service providers are responsible for—
 
 - (a) continuing their services and managing any increased demand; and
-- (b) co-ordinating via local DHB EOCs.
+- (b) co-ordinating via Health New Zealand EOCs.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 51(1): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule clause 51(3): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule clause 51(3)(c): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule clause 51(4)(c): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule clause 51(5)(b): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule clause 51(6)(b): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM6486712"></a>
 
@@ -1641,7 +1675,7 @@ The principles applying to the delivery of welfare services are to—
 
 (6) At the CDEM Group level, support from the following agencies may be required to provide the following services:
 
-- (a) DHBs, to co-ordinate a regional health service response, including health personnel and the assessment of health and disability requirements; and
+- (a) Health New Zealand, to co-ordinate a regional health service response, including health personnel and the assessment of health and disability requirements; and
 - (b) the Ministry for Primary Industries,—
   - (i) to identify needs on farms and in rural communities through rural support trusts and other stakeholder networks; and
   - (ii) to identify animal welfare needs; and
@@ -1652,13 +1686,15 @@ The principles applying to the delivery of welfare services are to—
 - (e) Te Puni Kōkiri (national and regional offices), to work with other government agencies and CDEM Groups to facilitate and co-ordinate support to Māori who require assistance, and to engage with iwi, hapū, whānau, and Māori communities to ensure that their needs are met; and
 - (f) the New Zealand Red Cross, to provide trained New Zealand Red Cross personnel to support community-based needs assessment and outreach; and
 - (g) the Salvation Army, to provide its trained personnel to support community-based needs assessment and outreach; and
-- (h) St John, to co-ordinate the provision of ambulance personnel to support the regional health response to welfare needs, in consultation with the Ministry of Health and DHBs; and
+- (h) St John, to co-ordinate the provision of ambulance personnel to support the regional health response to welfare needs, in consultation with the Ministry of Health and Health New Zealand; and
 - (i) Victim Support, to provide trained personnel to support community-based needs assessment and outreach.
 
 <details><summary>Amendment history</summary>
 
 - Schedule clause 68(1): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
 - Schedule clause 68(3): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 68(6)(a): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule clause 68(6)(h): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -1675,18 +1711,20 @@ The principles applying to the delivery of welfare services are to—
 - (a) the NEMA, as the agency responsible for the provision of the CDEM welfare registration system; and
 - (b) the Ministry of Education, as the agency responsible for providing enrolment information (when legally able to do so) to the New Zealand Police about the current location of children and their families who have been affected by an emergency; and
 - (c) the Ministry of Foreign Affairs and Trade, as the agency responsible for the provision of information about foreign nationals; and
-- (d) the Ministry of Health, via contracts with DHBs and primary care and ambulance services, as the agency responsible for patient registration; and
+- (d) the Ministry of Health, via contracts with Health New Zealand and ambulance services, as the agency responsible for patient registration; and
 - (e) the New Zealand Red Cross, for the provision of an international tracing facility through International Federation of Red Cross and Red Crescent Societies partners.
 
 (4) At the CDEM Group level, the following agencies are required to plan for, and support the New Zealand Police to facilitate, the inquiry process:
 
 - (a) CDEM Groups, using the CDEM welfare registration system; and
-- (b) DHBs and primary care and ambulance services, to ensure that patient management systems are maintained and available for inquiry purposes using the National Health Index system (which allows interrogation and enables restricted information to be shared with agencies, such as the New Zealand Police, when requested); and
+- (b) Health New Zealand and primary care and ambulance services, to ensure that patient management systems are maintained and available for inquiry purposes using the National Health Index system (which allows interrogation and enables restricted information to be shared with agencies, such as the New Zealand Police, when requested); and
 - (c) the Ministry of Education, to provide (when legally able to do so) information to the New Zealand Police that will assist in identifying children and their families who have been affected by an emergency.
 
 <details><summary>Amendment history</summary>
 
 - Schedule clause 69(3)(a): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 69(3)(d): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule clause 69(4)(b): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -1729,11 +1767,11 @@ The principles applying to the delivery of welfare services are to—
 - (f) the Salvation Army, to provide psychosocial support, including pastoral support, from trained teams; and
 - (g) Victim Support, to facilitate access to approved counsellors (who will provide direct support to affected persons during and after an emergency).
 
-(4) At the CDEM Group level, DHBs are responsible for co-ordinating the provision of psychosocial support services (DHBs advise non-government organisations and primary health organisations on the type and nature of services needed for ongoing psychosocial support).
+(4) At the CDEM Group level, Health New Zealand is responsible for coordinating the provision of psychosocial support services (Health New Zealand advises non-government organisations and primary health organisations on the type and nature of services needed for ongoing psychosocial support).
 
 (5) At the CDEM Group level, support from the following agencies may be required to provide the following services:
 
-- (a) DHBs, to provide specialist public health, mental health, and addiction services; and
+- (a) Health New Zealand, to provide specialist public health, mental health, and addiction services; and
 - (b) primary health organisations, to provide general practice and primary care services; and
 - (c) the Ministry of Education, to support schools and early childhood providers during an emergency or a traumatic incident by working alongside the traumatic incident teams or management teams of those schools and providers to assist them in responding to the emergency or incident and implementing an emergency response plan; and
 - (d) the Ministry for Primary Industries, to fund rural support trusts and other organisations to provide psychosocial support to rural communities following an emergency that affects the primary industry sector and that meets the Ministry’s funding criteria; and
@@ -1746,6 +1784,13 @@ The principles applying to the delivery of welfare services are to—
 - (i) Victim Support, to provide access in an emergency to trained support workers who deliver direct emotional and practical support, information, and personal advocacy to affected persons during and after emergencies, crime, and trauma, and to facilitate access to approved counsellors as required; and
 - (j) community-based organisations and networks to assist affected persons to connect with social support and services; and
 - (k) agencies and organisations that provide employee assistance programmes, to consider what support those agencies and organisations require in an emergency.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 71(4): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Schedule clause 71(5)(a): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM6486734"></a>
 
@@ -1766,7 +1811,7 @@ The principles applying to the delivery of welfare services are to—
 
 (4) At the CDEM Group level, support from the following agencies may be required to provide the following services:
 
-- (a) DHBs, to provide medication and other items to support primary care and pharmacies and PHUs (supported by territorial authority environmental health officers), and to provide advice on public health issues; and
+- (a) Health New Zealand, to provide medication and other items to support primary care and pharmacies and PHUs (supported by territorial authority environmental health officers), and to provide advice on public health issues; and
 - (b) local authorities, to procure, and co-ordinate the distribution of, household goods and services; and
 - (c) the Ministry for Primary Industries, to provide advice on food safety; and
 - (d) the New Zealand Defence Force, to support the provision and distribution of water, food, and other essential items (including sanitation facilities); and
@@ -1777,6 +1822,7 @@ The principles applying to the delivery of welfare services are to—
 <details><summary>Amendment history</summary>
 
 - Schedule clause 72(1): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
+- Schedule clause 72(4)(a): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -1808,7 +1854,7 @@ The principles applying to the delivery of welfare services are to—
   - (iii) to provide the Ministry of Business, Innovation, and Employment with advice, information, and access to council-controlled temporary accommodation facility options; and
 - (b) Housing New Zealand Corporation, to provide the Ministry of Business, Innovation, and Employment with advice, information, and access to Housing New Zealand Corporation temporary accommodation options (buildings and landholdings); and
 - (c) the Ministry of Education, to link CDEM Groups with appropriate school boards for advice, information, and access to shelter or emergency accommodation options (buildings and landholdings); and
-- (d) the Ministry of Health, to link CDEM Groups or the Ministry of Business, Innovation, and Employment, or both, with DHBs for advice and information about managing any environmental health or communicable disease risks to public health associated with shelter, emergency accommodation, and temporary accommodation facilities; and
+- (d) the Ministry of Health, to link CDEM Groups or the Ministry of Business, Innovation, and Employment, or both, with Health New Zealand for advice and information about managing any environmental health or communicable disease risks to public health associated with shelter, emergency accommodation, and temporary accommodation facilities; and
 - (e) the Ministry of Social Development, to determine eligibility for temporary accommodation for displaced persons; and
 - (f) the New Zealand Defence Force, to provide the NEMA, CDEM Groups, and the Ministry of Business, Innovation, and Employment with advice, information, and access to shelter, emergency accommodation, and temporary accommodation options (buildings and landholdings) in accordance with [section 9](../../../act/public/1990/28-defence-act-1990.md#DLM205887) of the Defence Act 1990; and
 - (g) Te Puni Kōkiri national and regional offices, to provide—
@@ -1822,6 +1868,7 @@ The principles applying to the delivery of welfare services are to—
 
 - Schedule clause 73(3): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
 - Schedule clause 73(5)(c): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule clause 73(5)(d): amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule clause 73(5)(f): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
 
 </details>
@@ -3522,25 +3569,29 @@ The NCMC operates under the following modes in response
 
 Michael Webster, <br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 4 June 2015.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the National Civil Defence Emergency Management Plan Order 2015 that incorporates all the amendments to that order as at the date of the last amendment to it.
+This is a consolidation of the National Civil Defence Emergency Management Plan Order 2015 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Education (Name Change for NZIST) Order 2020 (LI 2020/260): [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md)
 
