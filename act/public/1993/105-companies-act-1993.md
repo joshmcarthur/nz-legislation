@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2022-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 28 September 1993
 
@@ -93,7 +93,7 @@ An Act to reform the law relating to companies, and, in particular,—
 
 **court** means the High Court of New Zealand
 
-**designated settlement system** has the meaning set out in [section 156M](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Reserve Bank of New Zealand Act 1989
+**designated settlement system** has the meaning set out in [section 156M](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Banking (Prudential Supervision) Act 1989
 
 **director** has the meaning set out in [section 126](#DLM320630)
 
@@ -276,6 +276,7 @@ and **related company** has a corresponding meaning.
 - Section 2(1) **concise annual report**: inserted, on 18 June 2007, by [section 4(3)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 2(1) **control interest**: inserted, on 1 May 2015, by [section 36](../2014/46-companies-amendment-act-2014.md#DLM6144112) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 2(1) **designated settlement system**: inserted, on 24 November 2009, by [section 16](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2166011) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 2(1) **designated settlement system**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 2(1) **enforcement country**: inserted, on 1 May 2015, by [section 8](../2014/46-companies-amendment-act-2014.md#DLM4094924) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 2(1) **exempt company**: repealed, on 1 April 2014, by [section 24(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **financial markets participant**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -8062,9 +8063,9 @@ Corporations Act 2001 s 441B (Aust)
 - (a) the secured creditor:
 - (b) a receiver or person appointed as mentioned in paragraph (a), (b), or (d) of the definition of enforce in [section 239ABK](#DLM321564) as that definition applies in relation to the security interest, or any of the security interests (even if appointed after the decision period).
 
-(3) Terms and expressions defined in [section 122A](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253235) of the Reserve Bank of New Zealand Act 1989 and used in subsection (1) have in that subsection the same meanings as in that section.
+(3) Terms and expressions defined in [section 122A](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253235) of the Banking (Prudential Supervision) Act 1989 and used in subsection (1) have in that subsection the same meanings as in that section.
 
-(4) [Section 122B](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253236) of the Reserve Bank of New Zealand Act 1989 applies with all necessary modifications for the purposes of subsection (1)(b), and those modifications include—
+(4) [Section 122B](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253236) of the Banking (Prudential Supervision) Act 1989 applies with all necessary modifications for the purposes of subsection (1)(b), and those modifications include—
 
 - (a) treating references to [section 122(9A)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201245) of that Act as references to subsection (1)(b) of this section; and
 - (b) treating references to the enforcing counterparty as references to the secured creditor; and
@@ -8073,6 +8074,8 @@ Corporations Act 2001 s 441B (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 239ABMA: inserted, on 31 August 2019, by [section 10](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158560) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 239ABMA(3): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 239ABMA(4): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -10602,11 +10605,12 @@ and the court or Court of Appeal, as the case may be, may stay or restrain the a
 
 (2) Subsection (1) does not affect the right of a secured creditor, subject to [section 305](#DLM322329), to take possession of, and realise or otherwise deal with, property of the company over which that creditor has a charge.
 
-(3) This section is subject to [section 139J(1) to (3)](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456855) of the Reserve Bank of New Zealand Act 1989.
+(3) This section is subject to [section 139J(1) to (3)](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456855) of the Banking (Prudential Supervision) Act 1989.
 
 <details><summary>Amendment history</summary>
 
 - Section 248(3): inserted, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+- Section 248(3): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -11187,7 +11191,7 @@ to do any of the things specified in subsection (3).
 - (b) does not include—
   - (i) a netting agreement to which [sections 310A to 310O](#DLM322351) apply; or
   - (ii) any contract of the company that constitutes a transaction under a netting agreement; or
-  - (iii) a settlement instruction or a settlement under the rules of a settlement system that is declared to be a designated settlement system under [Part 5C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the Reserve Bank of New Zealand Act 1989.
+  - (iii) a settlement instruction or a settlement under the rules of a settlement system that is declared to be a designated settlement system under [Part 5C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the Banking (Prudential Supervision) Act 1989.
 
 (3) A disclaimer under this section—
 
@@ -11211,6 +11215,7 @@ to do any of the things specified in subsection (3).
 - Section 269(2)(a)(ii): replaced, on 1 November 2007, by [section 22](../2006/56-companies-amendment-act-2006.md#DLM389236) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 269(2)(a)(iii): inserted, on 1 November 2007, by [section 22](../2006/56-companies-amendment-act-2006.md#DLM389236) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 269(2)(b): replaced, on 21 August 2003, by [section 48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 269(2)(b)(iii): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 269(2)(b)(iii): amended, on 24 November 2009, by [section 19](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498404) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 
 </details>
@@ -11232,13 +11237,14 @@ If a person whose rights would be affected by the disclaimer of onerous property
 
 (2) The court may make such other order or give such directions to facilitate giving effect to an order under subsection (1) as it thinks fit.
 
-(3) This section is subject to [section 139J(4)](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456855) of the Reserve Bank of New Zealand Act 1989.
+(3) This section is subject to [section 139J(4)](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456855) of the Banking (Prudential Supervision) Act 1989.
 
 1955 No 63 ss 315A, 315B; 1980 No 43 s 30
 
 <details><summary>Amendment history</summary>
 
 - Section 271(3): inserted, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+- Section 271(3): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -14392,7 +14398,7 @@ do any of the following:
 
 (2) Nothing in this section limits or affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
 
-(3) The Registrar or a person authorised by the Registrar must consult with the Reserve Bank of New Zealand before exercising any of the powers conferred by subsection (1) if the purpose of exercising the power relates to a company that is a registered bank (within the meaning of [section 2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989).
+(3) The Registrar or a person authorised by the Registrar must consult with the Reserve Bank of New Zealand before exercising any of the powers conferred by subsection (1) if the purpose of exercising the power relates to a company that is a registered bank (within the meaning of [section 2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989).
 
 (4) A person must not obstruct or hinder the Registrar or a person authorised by the Registrar while exercising a power conferred by subsection (1).
 
@@ -14423,6 +14429,7 @@ commits an offence and is liable on conviction to the penalty set out in [sectio
 - Section 365(1)(caaa): inserted, on 1 May 2015, by [section 47(2)](../2014/46-companies-amendment-act-2014.md#DLM4095015) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 365(1A): inserted, on 1 May 2015, by [section 47(3)](../2014/46-companies-amendment-act-2014.md#DLM4095015) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 365(2): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 365(3): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 365(5)(a): amended, on 1 May 2015, by [section 47(4)](../2014/46-companies-amendment-act-2014.md#DLM4095015) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 365(5)(b): amended, on 1 July 1994, by section 44 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 
@@ -17220,9 +17227,9 @@ A liquidator of a company has power to—
   - (i) the enforcing counterparty; or
   - (ii) another person (who is not the company that granted the security interest) on behalf of the enforcing counterparty, under the terms of an arrangement evidenced in writing.
 
-(3B) Terms and expressions defined in [section 122A](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253235) of the Reserve Bank of New Zealand Act 1989 and used in subclause (3A) have in that subclause the same meanings as in that section.
+(3B) Terms and expressions defined in [section 122A](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253235) of the Banking (Prudential Supervision) Act 1989 and used in subclause (3A) have in that subclause the same meanings as in that section.
 
-(3C) [Section 122B](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253236) of the Reserve Bank of New Zealand Act 1989 applies with all necessary modifications for the purposes of subclause (3A)(b) (and those modifications include treating references to [section 122(9A)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201245) of that Act as references to subclause (3A)(b) of this clause and treating references to the grantor as references to the company that granted the security interest).
+(3C) [Section 122B](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253236) of the Banking (Prudential Supervision) Act 1989 applies with all necessary modifications for the purposes of subclause (3A)(b) (and those modifications include treating references to [section 122(9A)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201245) of that Act as references to subclause (3A)(b) of this clause and treating references to the grantor as references to the company that granted the security interest).
 
 (4) Clause 9 of this schedule, as was in force immediately before the commencement of the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599), continues to apply in respect of a company whose property was subject to a floating charge that, before the commencement of that Act, became a fixed or specific charge.
 
@@ -17233,7 +17240,9 @@ A liquidator of a company has power to—
 - Schedule 7 clause 2(2): amended, on 31 August 2019, by [section 13(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158562) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Schedule 7 clause 2(3A): inserted, on 31 August 2019, by [section 13(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158562) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Schedule 7 clause 2(3B): inserted, on 31 August 2019, by [section 13(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158562) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Schedule 7 clause 2(3B): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Schedule 7 clause 2(3C): inserted, on 31 August 2019, by [section 13(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158562) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Schedule 7 clause 2(3C): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -18730,6 +18739,8 @@ Russia Sanctions Act 2022 (2022 No 6): [section 34](../2022/6-russia-sanctions-a
 Financial Reporting (Inflation Adjustments) Regulations 2021 (LI 2021/307): [regulation 9](../../../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md#LMS549141)
 
 Companies (Maximum Priority Amount) Order 2021 (LI 2021/256): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/256-companies-maximum-priority-amount-order-2021.md)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [section 194](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352739)
 
