@@ -9,9 +9,9 @@ assent: "2014-06-30"
 
 # Children’s Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Former title:** Vulnerable Children Act 2014
 
@@ -153,7 +153,7 @@ The duties of the responsible Minister set out in [sections 6D(1)(d)](#LMS150084
 
 - (a) [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
 - (b) [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674):
-- (c) [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md):
+- (c) [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399):
 - (d) [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (e) [Policing Act 2008](../2008/72-policing-act-2008.md#DLM1102100):
 - (f) [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102):
@@ -218,6 +218,7 @@ The duties of the responsible Minister set out in [sections 6D(1)(d)](#LMS150084
 
 - Section 5: replaced, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
 - Section 5(1) **children’s agencies** paragraph (b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 5(1) **children’s agencies** paragraph (c): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 5(3): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -645,9 +646,15 @@ Once the oranga tamariki action plan has come into effect, the chief executive o
 
 The purpose of this Part is to require child protection policies (that must contain provisions on the identification and reporting of child abuse and neglect) to be—
 
-- (a) adopted and reported on by prescribed State services and DHBs boards; and
+- (a) adopted and reported on by prescribed State services and the boards of Health New Zealand and the Māori Health Authority; and
 - (b) adopted by school boards; and
 - (c) adopted by certain people with whom those services or boards enter into contracts or funding arrangements.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM5501651"></a>
 
@@ -655,7 +662,7 @@ The purpose of this Part is to require child protection policies (that must cont
 
 (1) In this Part, unless the context otherwise requires,—
 
-**board**, in relation to a publicly-owned health and disability organisation that is a DHB, means the members of the board of that organisation (who number not less than the required quorum) acting together as a board
+**board**, in relation to Health New Zealand or the Māori Health Authority, means the members of the board of that organisation (who number no less than the required quorum) acting together as a board
 
 **child** means a person who is under the age of 18 years
 
@@ -668,12 +675,14 @@ The purpose of this Part is to require child protection policies (that must cont
   - (ii) are for the time being prescribed under subsection (2):
 - (d) services provided in respect of children that are for the time being prescribed under subsection (3)
 
-**DHB** means an organisation established as a DHB (that is to say, as a District Health Board) by or under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
+**Health New Zealand** has the meaning in [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Pae Ora (Healthy Futures) Act 2022
 
-**independent person**, in relation to a prescribed State service and its chief executive, a board of a DHB, or a school board, means a person who is neither of the following:
+**independent person**, in relation to a prescribed State service and its chief executive, a board of Health New Zealand or the Māori Health Authority, or a school board, means a person who is neither of the following:
 
 - (a) a member of the board:
 - (b) an employee or officer of the service or its chief executive, or the board
+
+**Māori Health Authority** means the Māori Health Authority established by [section 17](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575497) of the Pae Ora (Healthy Futures) Act 2022
 
 **prescribed State service** means each of the following:
 
@@ -700,7 +709,7 @@ The purpose of this Part is to require child protection policies (that must cont
 
 (4) The Governor-General may, by Order in Council, prescribe, for the purposes of paragraph (h) of the definition of prescribed State service in subsection (1), other instruments of the Crown in respect of the Government of New Zealand (whether departments, corporations, agencies, or other instruments), being instruments of that kind that are neither—
 
-- (a) DHBs; nor
+- (a) Health New Zealand; nor
 - (b) school boards.
 
 (5) An order under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
@@ -717,8 +726,14 @@ The purpose of this Part is to require child protection policies (that must cont
 
 <details><summary>Amendment history</summary>
 
+- Section 15(1) **board**: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 15(1) **child**: replaced, on 14 July 2017, by [section 7](../2017/32-vulnerable-children-amendment-act-2017.md#DLM7329317) of the Vulnerable Children Amendment Act 2017 (2017 No 32).
+- Section 15(1) **DHB**: repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 15(1) **Health New Zealand**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 15(1) **independent person**: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 15(1) **Māori Health Authority**: inserted, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 15(1) **school board**: replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 15(4)(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 15(5): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
@@ -742,11 +757,11 @@ The chief executive of a prescribed State service must ensure that the service,�
 
 <a id="DLM5501667"></a>
 
-#### 17 DHBs boards to adopt, report on, and require child protection policies
+#### 17 Health New Zealand and Māori Health Authority to adopt, report on, and require child protection policies
 
-Every board of a DHB must—
+The board of Health New Zealand and the board of the Māori Health Authority must each—
 
-- (a) adopt, as soon as is practicable after the commencement (under [section 2(1)](#DLM5501622)) of this section, a child protection policy; and
+- (a) adopt, as soon as is practicable, a child protection policy; and
 - (b) ensure that a copy of the policy is available on an Internet site maintained by or on behalf of the board; and
 - (c) ensure that every contract, or funding arrangement, that after that commencement the board enters into with an independent person requires the person as soon as is practicable to adopt (and to review in accordance with paragraph (d)) a child protection policy if, in the opinion of the board,—
   - (i) the person is or becomes a provider of children's services; and
@@ -755,6 +770,14 @@ Every board of a DHB must—
 - (e) report in its annual report (under [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004) on whether, or on the extent to which,—
   - (i) its operations have implemented the policy it is required to adopt under paragraph (a); and
   - (ii) its contracts and funding arrangements have complied with paragraph (c).
+
+<details><summary>Amendment history</summary>
+
+- Section 17 heading: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 17: amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 17(a): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM5501668"></a>
 
@@ -1074,7 +1097,7 @@ It is a defence to a charge for an offence against [sections 25 to 28](#DLM55017
 - (b) specifying a date (being a date earlier than 2 years after the date on which this Part comes into force) on which local authorities, and the individuals and organisations referred to in [section 24(1)(c)](#DLM5501704), become specified organisations:
 - (c) providing that individuals or organisations, or classes of individuals or organisations, are not specified organisations (but *see* subsection (4)):
 - (d) prescribing the process, not inconsistent with this Part, for applying for, granting, and revoking exemptions under [section 35](#DLM5501720):
-- (e) prescribing the processes and requirements for approving screening services under section 40, and the process and grounds on which any approval may be suspended or cancelled:
+- (e) prescribing the processes and requirements for approving screening services under [section 40](#DLM5501727), and the process and grounds on which any approval may be suspended or cancelled:
 - (f) providing for any other matter contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
 
 (2) Regulations may be made under subsection (1)(a)(i) only in accordance with a recommendation by the Minister that he or she is satisfied that the service proposed to be added to [Schedule 1](#DLM6006325) employs or engages, or is likely to employ or engage, children's workers and that the requirements of this Part relating to the checking of children's workers should apply.
@@ -1487,6 +1510,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
