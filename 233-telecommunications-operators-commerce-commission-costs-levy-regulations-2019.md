@@ -10,7 +10,9 @@ gazetted: "2019-09-26"
 
 # Telecommunications Operators (Commerce Commission Costs) Levy Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/233-telecommunications-operators-commerce-commission-costs-levy-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/233-telecommunications-operators-commerce-commission-costs-levy-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/233-telecommunications-operators-commerce-commission-costs-levy-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/233/en/2019-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/233-telecommunications-operators-commerce-commission-costs-levy-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/233-telecommunications-operators-commerce-commission-costs-levy-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/233-telecommunications-operators-commerce-commission-costs-levy-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/233/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2022
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 23rd day of September 2019
 
 Present:<br>Her Excellency the Governor-General in Council
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [sections 11](../../../act/public/2001/103-telecommunications-act-2001.md#DLM125757) and [12](../../../act/public/2001/103-telecommunications-act-2001.md#DLM125758) of the [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md#DLM124960)—
 
@@ -62,12 +70,19 @@ In these regulations, unless the context otherwise requires,—
 
 (1) Every person who is a telecommunications operator during all or part of a financial year must pay a levy for that financial year to the Minister.
 
-(2) For the financial years beginning on 1 July 2018, 1 July 2019, 1 July 2020, and 1 July 2021,—
+(2) For the financial year beginning on 1 July 2022 and each subsequent financial year,—
 
 - (a) the levy is made up of the relevant sub-levies specified under [clause 1](#LMS208632) of Schedule 1; and
 - (b) each sub-levy is calculated under [clause 2](#LMS208635) of Schedule 1.
 
-(3) For the financial year beginning on 1 July 2022 and each subsequent financial year, the levy is calculated under [Schedule 2](#LMS208631).
+(3) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(2): amended, on 1 July 2022, by [regulation 4(1)](../2022/157-telecommunications-operators-commerce-commission-costs-levy-amendment.md#LMS692644) of the Telecommunications Operators (Commerce Commission Costs) Levy Amendment Regulations 2022 (SL 2022/157).
+- Regulation 4(3): revoked, on 1 July 2022, by [regulation 4(2)](../2022/157-telecommunications-operators-commerce-commission-costs-levy-amendment.md#LMS692644) of the Telecommunications Operators (Commerce Commission Costs) Levy Amendment Regulations 2022 (SL 2022/157).
+
+</details>
 
 <a id="LMS203173"></a>
 
@@ -81,7 +96,13 @@ In these regulations, unless the context otherwise requires,—
 
 #### 6 Minister must notify levy amount
 
-The Minister must notify each telecommunications operator of the amount of its levy (calculated under [clause 2](#LMS208635) of Schedule 1, or [Schedule 2](#LMS208631), as applicable) at least 5 working days before payment is due.
+The Minister must notify each telecommunications operator of the amount of its levy (calculated under [clause 2](#LMS208635) of Schedule 1) at least 5 working days before payment is due.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: amended, on 1 July 2022, by [regulation 5](../2022/157-telecommunications-operators-commerce-commission-costs-levy-amendment.md#LMS692645) of the Telecommunications Operators (Commerce Commission Costs) Levy Amendment Regulations 2022 (SL 2022/157).
+
+</details>
 
 <a id="LMS203183"></a>
 
@@ -95,9 +116,15 @@ The [Telecommunications Operators (Commerce Commission Costs) Levy Regulations 2
 
 <a id="LMS208630"></a>
 
-## Schedule 1 Calculation of levy for financial years beginning 1 July 2018, 2019, 2020, and 2021
+## Schedule 1 Calculation of levy
 
 [r 4](#LMS203172)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: amended, on 1 July 2022, by [regulation 6(1)](../2022/157-telecommunications-operators-commerce-commission-costs-levy-amendment.md#LMS692646) of the Telecommunications Operators (Commerce Commission Costs) Levy Amendment Regulations 2022 (SL 2022/157).
+
+</details>
 
 <a id="LMS208632"></a>
 
@@ -108,8 +135,14 @@ The sub-levies for, or in connection with, the functions, powers, and duties set
 | **Column 1**<br>**Functions, powers, and duties for which sub-levy payable** | **Column 2**<br>**Telecommunications operators who must pay sub-levy** |
 | --- | --- |
 | Regulation of the telecommunications sector (other than information disclosure regulation and price-quality regulation) | All telecommunications operators |
-| Information disclosure regulation | Chorus Limited, Enable Networks Limited, Northpower Fibre Limited, Northpower LFC2 Limited, UltraFast Fibre Limited |
+| Information disclosure regulation | Chorus Limited, Enable Networks Limited, Northpower Fibre Limited, Tuatahi First Fibre Limited |
 | Price-quality regulation | Chorus Limited |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1 table: amended, on 1 July 2022, by [regulation 6(2)](../2022/157-telecommunications-operators-commerce-commission-costs-levy-amendment.md#LMS692646) of the Telecommunications Operators (Commerce Commission Costs) Levy Amendment Regulations 2022 (SL 2022/157).
+
+</details>
 
 <a id="LMS208635"></a>
 
@@ -141,46 +174,34 @@ where—
 
 [r 4](#LMS203172)
 
-<a id="LMS210232"></a>
+<details><summary>Amendment history</summary>
 
-###### Basis of calculation of levy
+- Schedule 2: revoked, on 1 July 2022, by [regulation 7](../2022/157-telecommunications-operators-commerce-commission-costs-levy-amendment.md#LMS692647) of the Telecommunications Operators (Commerce Commission Costs) Levy Amendment Regulations 2022 (SL 2022/157).
 
-- (1) The levy payable for the financial year must be calculated as follows:
-
-  (a ÷ b) × c
-
-  where—
-
-  *a* is the amount of the telecommunications operator's final qualified revenue
-
-  *b* is the sum of final qualified revenue of all telecommunications operators
-
-  *c* is the amount of the Commission's costs for the financial year.
-
-- (2) In this schedule, **Commission’s costs**—
-  - (a) means the amount identified in the Commission's audited financial statements for the financial year as the costs of the Commission for, or in connection with, the performance of the Commission’s functions and duties, and the exercise of its powers under the Act; but
-  - (b) does not include—
-    - (i) any costs of the Commission in relation to a determination or an application for a determination that are met by the parties to the determination under [section 55](../../../act/public/2001/103-telecommunications-act-2001.md#DLM126432) of the Act; and
-    - (ii) any costs of the Commission in relation to a determination that are met by a TSO provider under [section 94A](../../../act/public/2001/103-telecommunications-act-2001.md#DLM127153) or [94B](../../../act/public/2001/103-telecommunications-act-2001.md#DLM3870194) of the Act; and
-    - (iii) any costs of litigation incurred for, or in connection with, the Commission's performance of its functions and duties, and exercise of its powers, under the Act.
+</details>
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS203188"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 31 October 2019, revoke and replace the [Telecommunications Operators (Commerce Commission Costs) Levy Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/325-telecommunications-operators-commerce-commission-costs-levy-regulations-2011.md) (the **2011 regulations**). They impose levies on telecommunications operators to cover the costs incurred by the Commerce Commission in performing and exercising its functions, powers, and duties under the [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md#DLM124960) (the **Act**) (except certain determinations, where costs are required to be met by parties to the determination, and litigation).
-
-The main difference between these regulations and the 2011 regulations is that, for the financial years beginning 1 July 2018, 1 July 2019, 1 July 2020, and 1 July 2021, 2 additional sub-levies are payable as follows:
-
-- regulated service providers who will be subject to information disclosure regulation must pay a sub-levy for costs associated with that regulation:
-- regulated service providers who will be subject to price-quality regulation must pay a sub-levy for costs associated with that regulation.
-
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 26 September 2019.
 
-These regulations are administered by the  Ministry of Business, Innovation, and Employment.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Telecommunications Operators (Commerce Commission Costs) Levy Regulations 2019 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+[Telecommunications Operators (Commerce Commission Costs) Levy Amendment Regulations 2022](../2022/157-telecommunications-operators-commerce-commission-costs-levy-amendment.md#LMS692638) (SL 2022/157)
