@@ -9,9 +9,9 @@ assent: "1999-05-20"
 
 # Community Trusts Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/54-community-trusts-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/54-community-trusts-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/54-community-trusts-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/54/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/54-community-trusts-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/54-community-trusts-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/54-community-trusts-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/54/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 20 May 1999
 
@@ -539,14 +539,21 @@ The trustees of a community trust may sell or otherwise dispose of any shares he
 
 <a id="DLM25623"></a>
 
-#### 20 Section 64 of Reserve Bank of New Zealand Act 1989 not to apply to community trusts
+#### 20 Section 64 of Banking (Prudential Supervision) Act 1989 not to apply to community trusts
 
-[Section 64](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200082) of the Reserve Bank of New Zealand Act 1989 does not apply to—
+[Section 64](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200082) of the Banking (Prudential Supervision) Act 1989 does not apply to—
 
 - (a) a community trust:
 - (b) the incorporation of the trustees of a community trust under [Part 2](../1957/18-charitable-trusts-act-1957.md#DLM309917) of the Charitable Trusts Act 1957.
 
 1988 No 90 s 14(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 20 heading: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+- Section 20: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM25624"></a>
 
@@ -635,6 +642,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
