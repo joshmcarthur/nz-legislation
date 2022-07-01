@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 20 March 2006
 
@@ -105,7 +105,7 @@ Every conveyancing practitioner who provides regulated services must, in the cou
 
 In this Act, unless the context otherwise requires,—
 
-**bank** means a registered bank within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) that is carrying on in New Zealand the business of banking
+**bank** means a registered bank within the meaning of the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) that is carrying on in New Zealand the business of banking
 
 **banker** means the manager or other person for the time being in charge of the office of a bank in which any account is kept
 
@@ -443,6 +443,7 @@ whether of New Zealand or any other country
 
 <details><summary>Amendment history</summary>
 
+- Section 6 **bank**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 6 **chief executive** paragraph (b)(i): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 6 **community law centre**: substituted, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
 - Section 6 **conveyancing** paragraph (d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
@@ -7096,7 +7097,7 @@ instructs the practitioner or incorporated firm to invest all or some of the mon
 - (a) to pay the money into an account with a bank in New Zealand:
 - (b) to apply money on behalf of that person to give effect to a loan agreement where—
   - (i) that person, being the lender, specifies the borrower to whom the money is to be lent; and
-  - (ii) that person, being the lender, has not been introduced to the borrower by the practitioner or incorporated firm for the purpose of making that loan, other than, where that person is a financial institution within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), by an application for loan finance; and
+  - (ii) that person, being the lender, has not been introduced to the borrower by the practitioner or incorporated firm for the purpose of making that loan, other than, where that person is a financial institution within the meaning of the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), by an application for loan finance; and
   - (iii) the practitioner or incorporated firm has not made or participated in the decision to approve the making of the loan other than by advising in respect of the terms and conditions of the loan agreement:
 - (c) to apply money to give effect to any term of a conveyance to which that person is a party, other than a conveyance that is or gives effect to a loan agreement that does not come within the terms of paragraph (b).
 
@@ -7141,6 +7142,7 @@ instructs the practitioner or incorporated firm to invest all or some of the mon
 
 <details><summary>Amendment history</summary>
 
+- Section 322(3)(b)(ii): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 322(5)(c)(i): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 322(5)(d): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 322(5)(d)(i): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
@@ -9704,6 +9706,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
