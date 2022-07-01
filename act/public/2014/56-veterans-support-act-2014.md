@@ -9,9 +9,9 @@ assent: "2014-08-07"
 
 # Veterans' Support Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 7 August 2014
 
@@ -2074,7 +2074,7 @@ This Part applies to veterans to whom [Part 3](#DLM5537946) or [4](#DLM5537985) 
 (2) However, VANZ is not responsible for paying or contributing to the cost of treatment if—
 
 - (a) the veteran is a member of the armed forces and the Defence Force is paying or contributing to the cost of the treatment; or
-- (b) the treatment is available under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); or
+- (b) the treatment is available under the [Pae Ora (Healthy Futures) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
 - (c) ACC is paying or contributing to the cost of the treatment.
 
 <details><summary>Amendment history</summary>
@@ -2082,6 +2082,7 @@ This Part applies to veterans to whom [Part 3](#DLM5537946) or [4](#DLM5537985) 
 - Section 107(1A): inserted, on 1 October 2020, by [section 17(1)](../2020/54-veterans-support-amendment-act-2020.md#LMS324741) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 107(1B): inserted, on 1 October 2020, by [section 17(1)](../2020/54-veterans-support-amendment-act-2020.md#LMS324741) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 107(2)(a): amended, on 1 October 2020, by [section 17(2)](../2020/54-veterans-support-amendment-act-2020.md#LMS324741) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+- Section 107(2)(b): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Section 107(2)(c): amended, on 1 October 2020, by [section 17(2)](../2020/54-veterans-support-amendment-act-2020.md#LMS324741) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 
 </details>
@@ -7995,6 +7996,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
