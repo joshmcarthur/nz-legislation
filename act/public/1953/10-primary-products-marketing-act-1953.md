@@ -9,9 +9,9 @@ assent: "1953-04-30"
 
 # Primary Products Marketing Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/10-primary-products-marketing-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/10-primary-products-marketing-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/10-primary-products-marketing-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/10/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/10-primary-products-marketing-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/10-primary-products-marketing-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/10-primary-products-marketing-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/10/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 30 April 1953
 
@@ -21,7 +21,7 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
-This Act is administered by the Ministry of Primary Industries.
+This Act is administered by the Ministry for Primary Industries.
 
 An Act to provide for the establishment of Marketing Authorities for the purpose of regulating the marketing of primary products and to make provisions with respect to those Authorities
 
@@ -104,7 +104,7 @@ In this Act, unless the context otherwise requires,—
 
 (7) Where regulations made under this Act provide for the payment of a levy to a Marketing Authority, they may also—
 
-- (a) require every person liable to pay the levy, or every person of any kind or description liable to pay the levy, to keep (in relation to that person, or in relation to that person and some other matter or thing) at a registered bank within the meaning of the Reserve Bank of New Zealand Act 1989 a bank account (in this subsection and subsections (8) to (11) referred to as a trust account); and
+- (a) require every person liable to pay the levy, or every person of any kind or description liable to pay the levy, to keep (in relation to that person, or in relation to that person and some other matter or thing) at a registered bank within the meaning of the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) a bank account (in this subsection and subsections (8) to (11) referred to as a trust account); and
 - (b) require every person required to keep a trust account to—
   - (i) ensure that it is so named as to identify the person (and, where appropriate, the matter or thing in respect of which it is kept) and that it is a trust account kept for the purposes of this subsection; and
   - (ii) pay amounts into it; and
@@ -161,6 +161,7 @@ any creditor of the person required to keep the account.
 - Section 3(4): repealed, on 29 September 1993, by section 2 of the Primary Products Marketing Amendment Act 1993 (1993 No 152).
 - Section 3(6): repealed, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
 - Section 3(7): inserted, on 17 December 1997, by [section 2](../1997/108-primary-products-marketing-amendment-act-1997.md#DLM422492) of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
+- Section 3(7)(a): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 3(8): inserted, on 17 December 1997, by [section 2](../1997/108-primary-products-marketing-amendment-act-1997.md#DLM422492) of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
 - Section 3(9): inserted, on 17 December 1997, by [section 2](../1997/108-primary-products-marketing-amendment-act-1997.md#DLM422492) of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
 - Section 3(10): inserted, on 17 December 1997, by [section 2](../1997/108-primary-products-marketing-amendment-act-1997.md#DLM422492) of the Primary Products Marketing Amendment Act 1997 (1997 No 108).
@@ -404,6 +405,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
