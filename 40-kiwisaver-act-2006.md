@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2022-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 6 September 2006
 
@@ -6027,7 +6027,7 @@ For the avoidance of doubt, the Crown or any other person does not provide a fin
 
 (3) However, if the Commissioner is satisfied that the application of subsections (1) and (2) would result in undue hardship to a person, or is not practicable, the refund of contribution may be made by other means acceptable to the Commissioner.
 
-(4) In this section, **bank account** means an account with a bank that is a registered bank within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) or a private savings bank or a credit union or a building society or the PSIS Limited.
+(4) In this section, **bank account** means an account with a bank that is a registered bank within the meaning of the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) or a private savings bank or a credit union or a building society or the PSIS Limited.
 
 1994 No 166 [s 184A](../1994/166-tax-administration-act-1994.md#DLM358789)
 
@@ -6036,6 +6036,7 @@ For the avoidance of doubt, the Crown or any other person does not provide a fin
 - Section 221(1): amended (with effect on 1 July 2007), on 19 December 2007, by [section 96(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107333) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 221(2): amended (with effect on 1 July 2007), on 19 December 2007, by [section 96(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107333) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 221(3): amended (with effect on 1 July 2007), on 19 December 2007, by [section 96(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107333) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 221(4): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -7491,6 +7492,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10): [sections 246–263](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544279)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [sections 192](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352737), [193](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438192)
 
