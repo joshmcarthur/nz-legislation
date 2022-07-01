@@ -10,9 +10,9 @@ gazetted: "2015-05-14"
 
 # Animal Welfare (Cost Recovery) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/89/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/89/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 July 2022
 
 Jerry Mateparae, Governor-General
 
@@ -55,17 +55,32 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM49663)
 
-**working hours** means the hours between 8 am and 5 pm on any day except—
+**double time** means the rate for time worked at any of the following times on days other than public holidays:
 
-- (a) a Saturday or a Sunday; and
-- (b) Christmas Day, Boxing Day, New Year’s Day, the day after New Year’s Day; and
-- (c) Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Te Rā Aro ki a Matariki/Matariki Observance Day, and Labour Day; and
-- (d) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
-- (e) in respect of a particular place, the anniversary day of the region in which that place is situated.
+- (a) any time between 10 pm and 8 am on a weekday:
+- (b) any time between 12 am and 8 am on a Saturday:
+- (c) any time after midday on a Saturday:
+- (d) any time on a Sunday
+
+**public holiday** has the meaning given by [section 5(1)](../../../act/public/2003/129-holidays-act-2003.md#DLM236395) of the Holidays Act 2003
+
+**standard working hours** means the hours between 8 am and 5 pm on any day except—
+
+- (a) a Saturday or a Sunday; or
+- (b) a public holiday
+
+**time and a half** means the rate for time worked between the following times on days other than public holidays:
+
+- (a) 5 pm and 10 pm on a weekday:
+- (b) 8 am and midday on a Saturday.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3 **working hours** paragraph (c): amended, on 12 April 2022, by [wehenga 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838) o Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/[section 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848) of the Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14).
+- Regulation 3 **double time**: inserted, on 1 July 2022, by [regulation 4(1)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692393) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
+- Regulation 3 **public holiday**: inserted, on 1 July 2022, by [regulation 4(1)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692393) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
+- Regulation 3 **standard working hours**: inserted, on 1 July 2022, by [regulation 4(1)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692393) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
+- Regulation 3 **time and a half**: inserted, on 1 July 2022, by [regulation 4(1)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692393) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
+- Regulation 3 **working hours**: revoked, on 1 July 2022, by [regulation 4(2)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692393) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
 
 </details>
 
@@ -117,39 +132,64 @@ The [Animal Welfare Export Certificate Regulations 1999](https://github.com/josh
 |  |  |  |  |
 | --- | --- | --- | --- |
 | **Matter for which fee or charge payable** |  | **Fee or charge\*** | **Fee or charge payable by** |
-| 1 | Application under [section 42](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM50453) of the Act for an animal welfare export certificate | $46.58 per application<br>Plus assessment charge on hourly basis after the first 15 minutes, as specified in [Part 2](#DLM6465938) | The applicant |
-| 2 | Performance or exercise of a function, duty, or power that is—<br>- (a) required to be undertaken under the Act, including under any regulations; and<br>- (b) not prescribed elsewhere in these regulations. | $67.50<br>Plus assessment charge on hourly basis after the first 30 minutes, as specified in [Part 2](#DLM6465938) | The person whose actions resulted in the function, duty, or power being required to be performed or exercised |
+| 1 | Application under [section 42](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM50453) of the Act for an animal welfare export certificate | $46.58 per application<br>Plus assessment charge—<br>- (a) on hourly basis after the first 15 minutes, as specified in [subpart 1](#LMS719516) of Part 2, if time worked during standard working hours:<br>- (b) on hourly or daily basis, as specified in [subpart 2](#LMS719518) of Part 2, if time worked outside standard working hours | The applicant |
+| 2 | Performance or exercise of a function, duty, or power that is—<br>- (a) required to be undertaken under the Act, including under any regulations; and<br>- (b) not prescribed elsewhere in these regulations. | $67.50<br>Plus assessment charge—<br>- (a) on hourly basis after the first 30 minutes, as specified in [subpart 1](#LMS719516) of Part 2, if time worked during standard working hours:<br>- (b) on hourly or daily basis, as specified in [subpart 2](#LMS719518) of Part 2, if time worked outside standard working hours | The person whose actions resulted in the function, duty, or power being required to be performed or exercised |
 | \*Fee or charge exclusive of any applicable costs payable under [Part 3](#DLM6465940) or [4](#DLM6465944) |  |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 1 item 1: amended, on 1 July 2019, by [regulation 4(1)(a)](../2019/121-animal-welfare-cost-recovery-amendment-regulations-2019.md#LMS202853) of the Animal Welfare (Cost Recovery) Amendment Regulations 2019 (LI 2019/121).
-- Schedule Part 1 item 2: amended, on 1 July 2019, by [regulation 4(1)(b)](../2019/121-animal-welfare-cost-recovery-amendment-regulations-2019.md#LMS202853) of the Animal Welfare (Cost Recovery) Amendment Regulations 2019 (LI 2019/121).
+- Schedule Part 1 item 1: amended, on 1 July 2022, by [regulation 5(1)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692401) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
+- Schedule Part 1 item 2: amended, on 1 July 2022, by [regulation 5(2)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692401) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
 
 </details>
 
-<a id="DLM6465938"></a>
+<a id="LMS719519"></a>
 
-### Part 2 Assessment charges on hourly basis
+### Part 2 Assessment charges on hourly or daily basis
 
-Where Part 1 specifies an assessment charge on an hourly basis, that charge is to be determined as follows for each hour (or final part-hour) beyond the first 15 minutes or 30 minutes, as the case may be, spent on assessing the matter concerned:
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2: replaced, on 1 July 2022, by [regulation 5(3)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692401) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
+
+</details>
+
+<a id="LMS719516"></a>
+
+#### Subpart 1 Assessment charges for time worked during standard working hours
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 subpart 1: inserted, on 1 July 2022, by [regulation 5(3)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692401) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
+
+</details>
+
+Where [Part 1](#DLM6465936) of this schedule specifies an assessment charge on an hourly basis for time worked during standard working hours, that charge is to be determined as follows for each hour (or final part-hour) beyond the first 15 minutes or 30 minutes, as the case may be, spent on assessing the matter concerned:
 
 |  |  |  |
 | --- | --- | --- |
 | **Category** |  | **Fee** |
-| (a) | for each hour (excluding final part-hour) during working hours spent by a person employed by the Ministry under item 1 in [Part 1](#DLM6465936) of this schedule | $186.30 |
+| (a) | for each hour (excluding final part-hour) during standard working hours spent by a person employed by the Ministry under item 1 in Part 1 of this schedule | $186.30 |
 | (b) | for each 15-minute block in final part-hour spent under paragraph (a) | $46.58 |
-| (c) | for each hour (excluding final part-hour) outside working hours spent by a person employed by the Ministry under item 1 in [Part 1](#DLM6465936) of this schedule | $252.17 |
-| (d) | for each 15-minute block in final part-hour spent under paragraph (c) | $63.04 |
-| (e) | for each hour (excluding final part-hour) during work hours spent by a person (whether or not employed by the Ministry) under item 2 in [Part 1](#DLM6465936) of this schedule | $135.00 |
-| (f) | for each 15-minute block in final part-hour spent under paragraph (e) | $33.75 |
+| (c) | for each hour (excluding final part-hour) during standard working hours spent by a person (whether or not employed by the Ministry) under item 2 in Part 1 of this schedule | $135.00 |
+| (d) | for each 15-minute block in final part-hour spent under paragraph (c) | $33.75 |
+
+<a id="LMS719518"></a>
+
+#### Subpart 2 Assessment charges for time working outside standard working hours
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 item (e): amended, on 1 July 2019, by [regulation 4(2)(a)](../2019/121-animal-welfare-cost-recovery-amendment-regulations-2019.md#LMS202853) of the Animal Welfare (Cost Recovery) Amendment Regulations 2019 (LI 2019/121).
-- Schedule Part 2 item (f): amended, on 1 July 2019, by [regulation 4(2)(b)](../2019/121-animal-welfare-cost-recovery-amendment-regulations-2019.md#LMS202853) of the Animal Welfare (Cost Recovery) Amendment Regulations 2019 (LI 2019/121).
+- Schedule Part 2 subpart 2: inserted, on 1 July 2022, by [regulation 5(3)](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692401) of the Animal Welfare (Cost Recovery) Amendment Regulations 2022 (SL 2022/162).
 
 </details>
+
+Where [Part 1](#DLM6465936) of this schedule specifies an assessment charge on an hourly or daily basis for time worked outside standard working hours, that charge is to be determined as follows for the time spent on assessing the matter concerned:
+
+| **Category** |  | **Fee** |
+| --- | --- | --- |
+| (a) | for time spent at time and a half by a person employed by the Ministry under item 1 in Part 1 of this schedule | $252.17 per hour or part-hour |
+| (b) | for time spent at double time by a person employed by the Ministry under item 1 in Part 1 of this schedule | $318.04 per hour or part-hour |
+| (c) | for time spent on a public holiday by a person employed by the Ministry under item 1 in Part 1 of this schedule | $845.13 per day or part-day, plus $211.28 per hour or part-hour |
 
 <a id="DLM6465940"></a>
 
@@ -180,7 +220,7 @@ For technical staff providing support for the delivery of specialist services in
 
 ### Part 4 Travel costs
 
-Where travel of a Ministry employee, or a person engaged by the Ministry who is not an employee, is required for any of the matters specified in [Parts 1](#DLM6465936), [2](#DLM6465938), and [3](#DLM6465940), an additional amount of $0.67 per kilometre travelled by the employee or person is payable in addition to the relevant fee or charge.
+Where travel of a Ministry employee, or a person engaged by the Ministry who is not an employee, is required for any of the matters specified in [Parts 1](#DLM6465936), [2](#LMS719519), and [3](#DLM6465940), an additional amount of $0.67 per kilometre travelled by the employee or person is payable in addition to the relevant fee or charge.
 
 Michael Webster,<br>Clerk of the Executive Council.
 
@@ -206,6 +246,4 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
-Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
-
-[Animal Welfare (Cost Recovery) Amendment Regulations 2019](../2019/121-animal-welfare-cost-recovery-amendment-regulations-2019.md#LMS202846) (LI 2019/121)
+[Animal Welfare (Cost Recovery) Amendment Regulations 2022](../2022/162-animal-welfare-cost-recovery-amendment-regulations-2022.md#LMS692378) (SL 2022/162)
