@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2022-05-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 May 2022
+**Version as at:** 1 July 2022
 
 Anand Satyanand, Governor-General
 
@@ -1518,7 +1518,7 @@ A prescribed fee is imposed for the following matters:
 - (da) a request under immigration instructions by an employer for approval in principle to recruit overseas workers under foreign crew of fishing vessels instructions:
 - (e) a request under immigration instructions for supplementary seasonal employment approval in principle:
 - (f) a call-out fee where an office of the Department is opened outside normal working hours in order to process an immigration matter:
-- (g) registration under the Refugee Family Support Category immigration instructions:
+- (g) *\[Revoked\]*
 - (h) an employer accreditation in respect of talent work immigration instructions:
 - (i) a reconsideration of an application from an employer for accreditation under Talent (Employer Accreditation) immigration instructions:
 - (ia) an entertainment industry accreditation in respect of specific purpose or events immigration instructions:
@@ -1540,6 +1540,7 @@ A prescribed fee is imposed for the following matters:
 - Regulation 26AA(dab): inserted, on 1 July 2015, by [regulation 4](../2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md#DLM6480521) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2015 (LI 2015/108).
 - Regulation 26AA(da): inserted, on 5 July 2012, by [regulation 4](../2012/117-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4487907) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2012 (SR 2012/117).
 - Regulation 26AA(da): amended, on 18 April 2014, by [regulation 12](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975258) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
+- Regulation 26AA(g): revoked, on 1 July 2022, by [regulation 4](../2022/203-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS707888) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2022 (SL 2022/203).
 - Regulation 26AA(ia): inserted, on 30 April 2012, by [regulation 4](../2012/36-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2012.md#DLM4331107) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2012 (SR 2012/36).
 - Regulation 26AA(k): replaced, on 19 September 2014, by [regulation 8](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233618) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
 - Regulation 26AA(l): inserted, on 10 August 2020, by [regulation 8](../2020/173-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS376157) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations 2020 (LI 2020/173).
@@ -2556,7 +2557,6 @@ Citizens of the following countries, but only if the person concerned is seeking
 |  | Residence class visa application—Parent Retirement Category | 3,310 | 3,310 | 3,310 |
 |  | Residence class visa application—Samoan Quota scheme | 820 | 800 | - |
 |  | Residence class visa application—Pacific Access Category | 890 | 870 | - |
-|  | Residence class visa application—Refugee Family Support Category | 670 | 660 | 920 |
 |  | Residence class visa application—2021 Resident Visa | 1,330 | 1,330 | 1,330 |
 |  | Residence class visa application—any other residence category | 1,070 | 1,070 | 1,840 |
 | *Residence class visa—application by holder or former holder of resident visa* |  |  |  |  |
@@ -2632,7 +2632,6 @@ Citizens of the following countries, but only if the person concerned is seeking
 |  | Temporary entry class visa granted under [section 61](../../../act/public/2009/51-immigration-act-2009.md#DLM1440673) of Act | 410 | - | - |
 | [26AA(c)](#DLM3463812) | Application for variation of conditions imposed on any type of temporary entry class visa | 190 | 190 | 190 |
 | [26AA(f)](#DLM3463812) | Call-out fee where office is opened outside normal working hours in order to process immigration matter | 320 | 320 | 320 |
-| [26AA(g)](#DLM3463812) | Registration under Refugee Family Support Category | 100 | - | - |
 | [26AA(m)](#DLM3463812) | Request, under COVID-19 immigration instructions, for agreement to person applying for variation of conditions imposed on residence class visa or temporary entry class visa | 45 | 45 | 45 |
 | [32(1)(a) and (3)(d)](#DLM3148157) | Confirmation of immigration status | 130 | 130 | 130 |
 | [32(1)(b) and (3)(d)](#DLM3148157) | Transfer fee where visa stamp or label transferred from one passport or certificate of identity to another | 130 | 130 | 130 |
@@ -2641,6 +2640,8 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 1 July 2022, by [regulation 5(1)](../2022/203-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS707889) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2022 (SL 2022/203).
+- Schedule 4: amended, on 1 July 2022, by [regulation 5(2)](../2022/203-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS707889) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2022 (SL 2022/203).
 - Schedule 4: amended, on 23 May 2022, by [regulation 7(4)](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666636) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022 (SL 2022/100).
 - Schedule 4: amended, on 1 December 2021, by [regulation 10](../2021/377-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS594912) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications) Regulations (No 3) 2021 (SL 2021/377).
 - Schedule 4: amended, on 15 July 2021, by [regulation 8(1)](../2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md#LMS503653) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2021 (LI 2021/155).
@@ -2786,6 +2787,18 @@ A person who is applying for a 2021 Resident Visa and—
 
 </details>
 
+<a id="LMS719802"></a>
+
+#### 13
+
+A person who is applying for a visa under the Refugee Family Support Category immigration instructions.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 13: inserted, on 1 July 2022, by [regulation 7](../2022/203-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS707892) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2022 (SL 2022/203).
+
+</details>
+
 <a id="DLM6682402"></a>
 
 ## Schedule 6 Immigration levy
@@ -2850,6 +2863,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2022](../2022/203-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#LMS707882) (SL 2022/203)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2022](../2022/100-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2022.md#LMS666625) (SL 2022/100)
 
