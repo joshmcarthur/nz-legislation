@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2022-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 May 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 20 December 1994
 
@@ -6473,7 +6473,7 @@ A payer referred to in [section 25E(1)(i)](#LMS336628) must deliver the investme
 
 **Specified operators of designated settlement systems**
 
-(2) Despite subsection (1) and [section 25E(1)](#LMS336628), the rules in this subpart do not apply to a custodial institution that is the specified operator of a designated settlement system under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363). The exclusion extends to a nominee or agent of the specified operator.
+(2) Despite subsection (1) and [section 25E(1)](#LMS336628), the rules in this subpart do not apply to a custodial institution that is the specified operator of a designated settlement system under the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363). The exclusion extends to a nominee or agent of the specified operator.
 
 **Providing investment income information**
 
@@ -6499,7 +6499,7 @@ A payer referred to in [section 25E(1)(i)](#LMS336628) must deliver the investme
 (7) For the purposes of this subpart, a **custodial institution** means an entity—
 
 - (a) that holds financial assets or financial instruments as a bare trustee on account for another person; and
-- (b) whose activities are supervised or regulated under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), or the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), or are supervised or regulated under corresponding legislation in another jurisdiction.
+- (b) whose activities are supervised or regulated under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), or the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), or are supervised or regulated under corresponding legislation in another jurisdiction.
 
 **Meaning of end investor**
 
@@ -6517,7 +6517,9 @@ A payer referred to in [section 25E(1)(i)](#LMS336628) must deliver the investme
 <details><summary>Amendment history</summary>
 
 - Section 25MB: inserted, on 1 April 2020, by [section 201](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS263031) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 25MB(2): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 25MB(7)(b): replaced (with effect on 1 April 2020), on 30 March 2021, by [section 157](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352709) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 25MB(7)(b): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 25MB(8)(a)(ii): replaced (with effect on 1 April 2020), on 30 March 2022, by [section 189(1)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544215) (and see [section 189(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544215) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25MB(9) heading: inserted (with effect on 1 April 2020), on 30 March 2022, by [section 188(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS616375) (and see [section 189(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544215) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
 - Section 25MB(9): inserted (with effect on 1 April 2020), on 30 March 2022 (applying for 2020–21 and later income years), by [section 188(2)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS616375) (and see [section 189(3)](../2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md#LMS544215) for application) of the Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022 (2022 No 10).
@@ -11057,7 +11059,7 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 
 (2) The account must be held with—
 
-- (a) a registered bank within the meaning of that term in [section 2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989; or
+- (a) a registered bank within the meaning of that term in [section 2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989; or
 - (b) a building society, in respect of any deposits with the building society; or
 - (c) the Public Service Investment Society Limited; or
 - (d) a credit union within the meaning of that term in [section 2](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59737) of the Friendly Societies and Credit Unions Act 1982.
@@ -11069,6 +11071,7 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 <details><summary>Amendment history</summary>
 
 - Section 80KL: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 80KL(2)(a): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -29784,6 +29787,8 @@ Russia Sanctions Act 2022 (2022 No 6): [section 35](../2022/6-russia-sanctions-a
 Taxation (COVID-19 Support Payments and Working for Families Tax Credits) Act 2021 (2021 No 52): [Part 1](../2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md#LMS602692)
 
 Tax Administration (COVID-19 Response Variations) Order 2021 (LI 2021/234): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/234-tax-administration-covid-19-response-variations-order-2021.md)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Overseas Investment Amendment Act 2021 (2021 No 17): [section 40](../2021/17-overseas-investment-amendment-act-2021.md#LMS343215)
 
