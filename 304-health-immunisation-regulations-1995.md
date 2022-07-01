@@ -10,9 +10,9 @@ gazetted: "1995-12-20"
 
 # Health (Immunisation) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/304/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/304/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 1 July 2022
 
 Catherine A Tizard, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 18th day of December 1995
 
 Present:<br>The Right Hon J B Bolger presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Health.
 
@@ -73,7 +73,7 @@ Pursuant to [section 117](../../../act/public/1956/65-health-act-1956.md#DLM3079
 
 **National Immunisation Schedule** means the schedule known as the National Immunisation Schedule administered by Pharmac, being a schedule specifying a programme of vaccinations to promote immunity against the diseases specified in the schedule
 
-**Pharmac** means the Pharmaceutical Management Agency established by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
+**Pharmac** means the Pharmaceutical Management Agency continued by [section 67](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575559) of the Pae Ora (Healthy Futures) Act 2022
 
 **primary school** or **school** means—
 
@@ -101,6 +101,7 @@ Pursuant to [section 117](../../../act/public/1956/65-health-act-1956.md#DLM3079
 - Regulation 2(1) **National Immunisation Schedule**: amended, on 29 November 2012, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/328-health-immunisation-amendment-regulations-2012.md) of the Health (Immunisation) Amendment Regulations 2012 (SR 2012/328).
 - Regulation 2(1) **parent**: revoked, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **Pharmac**: inserted, on 29 November 2012, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/328-health-immunisation-amendment-regulations-2012.md) of the Health (Immunisation) Amendment Regulations 2012 (SR 2012/328).
+- Regulation 2(1) **Pharmac**: amended, on 1 July 2022, by [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Regulation 2(1) **primary school** or **school**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -259,25 +260,29 @@ Nothing in these regulations limits or affects any right of a child to be enroll
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 20 December 1995.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Health (Immunisation) Regulations 1995 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a consolidation of the Health (Immunisation) Regulations 1995 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
