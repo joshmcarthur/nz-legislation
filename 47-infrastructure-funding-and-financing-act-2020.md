@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Infrastructure Funding and Financing Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/47/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/47/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 6 August 2020
 
@@ -1938,7 +1938,13 @@ In this subpart,—
 
 **qualified auditor** has the same meaning as in [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013
 
-**registered bank** has the same meaning as in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989.
+**registered bank** has the same meaning as in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Section 106 **registered bank**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="LMS240043"></a>
 
@@ -3128,6 +3134,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Local Government (Rating of Whenua Māori) Amendment Act 2021 (2021 No 12): [sections 54–75](../2021/12-local-government-rating-of-whenua-maori-amendment-act-2021.md#LMS464712)
 
