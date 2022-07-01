@@ -9,9 +9,9 @@ assent: "2002-05-31"
 
 # Chartered Professional Engineers of New Zealand Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/17/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/17/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 31 May 2002
 
@@ -655,7 +655,7 @@ The functions of the Registration Authority under this Act are to—
 |  |  |  |
 | --- | --- | --- |
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
 | **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
@@ -1639,11 +1639,17 @@ The funds of the Council consist of—
 
 #### 41 Bank accounts
 
-(1) The Council must establish, maintain, and operate 1 or more bank accounts at 1 or more registered banks (within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)).
+(1) The Council must establish, maintain, and operate 1 or more bank accounts at 1 or more registered banks (within the meaning of the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)).
 
 (2) All money received by the Council must be paid into that bank account or 1 of those bank accounts as soon as practicable after it has been received.
 
 (3) The Council must properly authorise the withdrawal or payment of money from any of its bank accounts.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 41(1): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM145186"></a>
 
@@ -1816,6 +1822,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
