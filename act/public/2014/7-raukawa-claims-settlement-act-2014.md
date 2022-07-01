@@ -9,9 +9,9 @@ assent: "2014-03-19"
 
 # Raukawa Claims Settlement Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/7-raukawa-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/7-raukawa-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/7-raukawa-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/7/en/2022-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/7-raukawa-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/7-raukawa-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/7-raukawa-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/7/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 19 March 2014
 
@@ -2106,7 +2106,7 @@ In this subpart and [Schedule 5](#DLM5323854),—
 
 - (a) the land described in part 4 of the attachments that, on the settlement date, is—
   - (i) vested in the Crown; or
-  - (ii) held in fee simple by the Crown or Housing New Zealand Corporation or the Waikato District Health Board; and
+  - (ii) held in fee simple by the Crown or Housing New Zealand Corporation or Health New Zealand; and
 - (b) any land obtained in exchange for a disposal of RFR land under [section 119(1)(c)](#DLM5323772) or [120](#DLM5323773).
 
 (2) Land ceases to be RFR land if—
@@ -2119,6 +2119,12 @@ In this subpart and [Schedule 5](#DLM5323854),—
   - (ii) under any matter referred to in [section 125(1)](#DLM5323779) (which specifies matters that may override the obligations of an RFR landowner under this subpart); or
 - (c) the RFR period for the land ends; or
 - (d) the trustees give notice under [section 127](#DLM5323782).
+
+<details><summary>Amendment history</summary>
+
+- Section 106(1)(a)(ii): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 ### Restrictions on disposal of RFR land
 
@@ -2330,9 +2336,15 @@ Housing New Zealand Corporation or any of its subsidiaries may dispose of RFR la
 
 <a id="DLM5323777"></a>
 
-#### 124 Disposal by Waikato District Health Board
+#### 124 Disposal by Health New Zealand
 
-The Waikato District Health Board (established by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000), or any of its subsidiaries, may dispose of RFR land to any person if the Minister of Health has given notice to the trustees that, in the Minister's opinion, the disposal will achieve, or assist in achieving, the district health board's objectives.
+Health New Zealand (established by [section 11](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575490) of the Pae Ora (Healthy Futures) Act 2022), or any of its subsidiaries, may dispose of RFR land to any person if the Minister of Health has given notice to the trustees that, in the Minister’s opinion, the disposal will achieve, or assist in achieving, Health New Zealand’s objectives.
+
+<details><summary>Amendment history</summary>
+
+- Section 124: replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 ### RFR landowner obligations
 
@@ -2906,6 +2918,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022/Te Kāhui o Matariki Public Holiday Act 2022 (2022 No 14): [wehenga 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557838)/[section 7](../2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md#LMS557848)
 
