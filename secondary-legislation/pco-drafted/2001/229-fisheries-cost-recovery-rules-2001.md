@@ -10,9 +10,9 @@ gazetted: "2001-09-12"
 
 # Fisheries (Cost Recovery) Rules 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/229/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/229/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 1 July 2022
 
 Silvia Cartwright, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 10th day of September 2001
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These rules are administered by the Ministry for Primary Industries.
 
-Pursuant to [section 263](../../../act/public/1996/88-fisheries-act-1996.md#DLM399333) of the Fisheries Act 1996, Her Excellency the Governor-General, on the recommendation of the Minister of Fisheries under that section, and acting on the advice and with the consent of the Executive Council, makes the following rules.
+Pursuant to [section 263](../../../act/public/1996/88-fisheries-act-1996.md#DLM399333) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), Her Excellency the Governor-General, on the recommendation of the Minister of Fisheries under that section, and acting on the advice and with the consent of the Executive Council, makes the following rules.
 
 **Rules**
 
@@ -54,7 +54,7 @@ These rules come into force on the day after the date of their notification in t
 
 **bottom trawling** means trawling or dredging for aquatic life using a trawl net or dredge that is designed to come into contact with, and be dragged along, the seabed
 
-**coastal permit** means a coastal permit under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)
+**certificate of compliance** has the meaning given by [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **costs** includes both direct and indirect costs
 
@@ -62,6 +62,8 @@ These rules come into force on the day after the date of their notification in t
 
 - (a) avoiding, remedying, or mitigating the adverse effects of bottom trawling on the benthic environment and its biological diversity; or
 - (b) the benthic environment and its biological diversity when there is a general public interest in that research
+
+**fish-farm licence** means a fish-farm licence issued under the [Freshwater Fish Farming Regulations 1983](../1983/278-freshwater-fish-farming-regulations-1983.md#DLM93755)
 
 **fisheries resources stock assessment research**, in relation to any stock, species, or class of fish or fish resource, means research projects that aim to produce information on the stock structure, productivity, distribution, ecology, biomass, or sustainable yields of that stock, species, class, or resource
 
@@ -91,6 +93,8 @@ These rules come into force on the day after the date of their notification in t
 - (a) protected under the [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md#DLM276813) or the [Marine Mammals Protection Act 1978](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#DLM25110); and
 - (b) taken as non-targeted species by commercial fishers
 
+**resource consent** has the meaning given by [section 2(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+
 **shellfish fisheries resources** does not include cockles, paua, pipis, rock lobster, or tuatua
 
 **TAC** means total allowable catch
@@ -102,9 +106,12 @@ These rules come into force on the day after the date of their notification in t
 <details><summary>Amendment history</summary>
 
 - Rule 3(1) **bottom trawling**: inserted, on 13 September 2007, by [rule 4](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445187) of the Fisheries (Cost Recovery) Amendment Rules 2007 (SR 2007/223).
-- Rule 3(1) **coastal permit**: inserted, on 1 January 2006, by [rule 3](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360823) of the Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
+- Rule 3(1) **certificate of compliance**: inserted, on 1 July 2022, by [rule 4(1)](../2022/163-fisheries-cost-recovery-amendment-rules-2022.md#LMS691889) of the Fisheries (Cost Recovery) Amendment Rules 2022 (SL 2022/163).
+- Rule 3(1) **coastal permit**: revoked, on 1 July 2022, by [rule 4(2)](../2022/163-fisheries-cost-recovery-amendment-rules-2022.md#LMS691889) of the Fisheries (Cost Recovery) Amendment Rules 2022 (SL 2022/163).
 - Rule 3(1) **deepwater benthic research**: inserted, on 13 September 2007, by [rule 4](../2007/223-fisheries-cost-recovery-amendment-rules-2007.md#DLM445187) of the Fisheries (Cost Recovery) Amendment Rules 2007 (SR 2007/223).
+- Rule 3(1) **fish-farm licence**: inserted, on 1 July 2022, by [rule 4(1)](../2022/163-fisheries-cost-recovery-amendment-rules-2022.md#LMS691889) of the Fisheries (Cost Recovery) Amendment Rules 2022 (SL 2022/163).
 - Rule 3(1) **registered fish farmer**: inserted, on 1 January 2006, by [rule 3](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360823) of the Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
+- Rule 3(1) **resource consent**: inserted, on 1 July 2022, by [rule 4(1)](../2022/163-fisheries-cost-recovery-amendment-rules-2022.md#LMS691889) of the Fisheries (Cost Recovery) Amendment Rules 2022 (SL 2022/163).
 
 </details>
 
@@ -129,10 +136,8 @@ The proportion of costs to be recovered from the commercial fishing industry for
 - (a) quota owners, on the basis of the quota weight equivalent in relation to their quota share:
 - (b) ICE holders, on the basis of the amount of ICE held:
 - (c) permit holders, on the basis of the amount of actual catch of non-QMS stock reported on the holders' MHRs:
-- (d) fish farmers (being persons undertaking fish farming under licences granted under the [Freshwater Fish Farming Regulations 1983](../1983/278-freshwater-fish-farming-regulations-1983.md#DLM93755)), on the basis of—
-  - (i) the area of the relevant fish farm in hectares, in the case of costs for research services:
-  - (ii) the number of coastal permits or other authorisations held, in the case of costs for enforcement or other services.
-- (e) fish farmers (being registered fish farmers), on the basis of the aggregate area in hectares of all fish farms in relation to which a fish farmer is registered.
+- (d) fish farmers (being persons undertaking fish farming under fish-farm licences), on the basis of the number of fish-farm licences held by a fish farmer:
+- (e) fish farmers (being registered fish farmers), on the basis of the number of resource consents, certificates of compliance, or other authorisations held by a fish farmer in relation to a fish farm.
 
 (2) The levy payable for any fishing year on quota weight equivalent in relation to quota share, ICE held, or actual catch of non-QMS stock reported on a permit holder's MHR is to be calculated for each stock in accordance with the following formula:
 
@@ -148,9 +153,8 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Rule 6(1)(d): amended, on 1 January 2006, by [rule 4(1)](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360828) of the Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
-- Rule 6(1)(d)(ii): amended, on 1 January 2006, by [rule 4(2)](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360828) of the Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
-- Rule 6(1)(e): added, on 1 January 2006, by [rule 4(3)](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360828) of the Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
+- Rule 6(1)(d): replaced, on 1 July 2022, by [rule 5](../2022/163-fisheries-cost-recovery-amendment-rules-2022.md#LMS691890) of the Fisheries (Cost Recovery) Amendment Rules 2022 (SL 2022/163).
+- Rule 6(1)(e): replaced, on 1 July 2022, by [rule 5](../2022/163-fisheries-cost-recovery-amendment-rules-2022.md#LMS691890) of the Fisheries (Cost Recovery) Amendment Rules 2022 (SL 2022/163).
 
 </details>
 
@@ -274,18 +278,14 @@ where—
 
 #### 10 Allocation of costs for aquaculture services
 
-(1) In respect of the aquaculture services specified in item 11 in the [Schedule](#DLM69547), costs are to be recovered in relation to a fish farm (being the area and premises specified in a current licence under the [Freshwater Fish Farming Regulations 1983](../1983/278-freshwater-fish-farming-regulations-1983.md#DLM93755)) on the basis of—
+In respect of the aquaculture services specified in item 11 of the [Schedule](#DLM69547), costs are to be recovered from—
 
-- (a) the area of each fish farm, in the case of the costs of research services:
-- (b) the number of coastal permits or other authorisations held, in the case of the costs of enforcement or other services.
-
-(2) In respect of the aquaculture services specified in item 11 in the [Schedule](#DLM69547), costs are to be recovered in relation to fish farms (being fish farms in relation to which fish farmers are registered) on the basis of the aggregate area in hectares of all fish farms in relation to which a fish farmer is registered.
+- (a) fish farmers (being persons undertaking fish farming under fish-farm licences), on the basis of the number of fish-farm licences held by a fish farmer:
+- (b) fish farmers (being registered fish farmers), on the basis of the number of resource consents, certificates of compliance, or other authorisations held by a fish farmer in relation to a fish farm.
 
 <details><summary>Amendment history</summary>
 
-- Rule 10(1): amended, on 1 January 2006, by [rule 5(1)](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360829) of the Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
-- Rule 10(1)(b): amended, on 1 January 2006, by [rule 5(2)](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360829) of the Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
-- Rule 10(2): added, on 1 January 2006, by [rule 5(3)](../2005/321-fisheries-cost-recovery-amendment-rules-2005.md#DLM360829) of the Fisheries (Cost Recovery) Amendment Rules 2005 (SR 2005/321).
+- Rule 10: replaced, on 1 July 2022, by [rule 6](../2022/163-fisheries-cost-recovery-amendment-rules-2022.md#LMS691892) of the Fisheries (Cost Recovery) Amendment Rules 2022 (SL 2022/163).
 
 </details>
 
@@ -336,31 +336,35 @@ The Fisheries (Crown Contribution) Order 1999 (SR 1999/381) is revoked.
 - Schedule item 4A: substituted, on 1 April 2008, by [rule 6](../2008/32-fisheries-cost-recovery-amendment-rules-2008.md#DLM1166312) of the Fisheries (Cost Recovery) Amendment Rules 2008 (SR 2008/32).
 - Schedule item 4B: inserted, on 1 April 2008, by [rule 6](../2008/32-fisheries-cost-recovery-amendment-rules-2008.md#DLM1166312) of the Fisheries (Cost Recovery) Amendment Rules 2008 (SR 2008/32).
 - Schedule item 6: amended, on 26 July 2002, by [rule 4](../2002/212-fisheries-cost-recovery-amendment-rules-2002.md#DLM137196) of the Fisheries (Cost Recovery) Amendment Rules 2002 (SR 2002/212).
-- Schedule item 8: amended, on 1 July 2016, by [rule 4](../2016/134-fisheries-cost-recovery-amendment-rules-2016.md#DLM6864462) of the  Fisheries (Cost Recovery) Amendment Rules 2016 (LI 2016/134).
+- Schedule item 8: amended, on 1 July 2016, by [rule 4](../2016/134-fisheries-cost-recovery-amendment-rules-2016.md#DLM6864462) of the Fisheries (Cost Recovery) Amendment Rules 2016 (LI 2016/134).
 
 </details>
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 12 September 2001.
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Fisheries (Cost Recovery) Rules 2001 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+This is a consolidation of the Fisheries (Cost Recovery) Rules 2001 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Cost Recovery) Amendment Rules 2022](../2022/163-fisheries-cost-recovery-amendment-rules-2022.md#LMS691876) (SL 2022/163)
 
 [Fisheries (Cost Recovery) Amendment Rules 2016](../2016/134-fisheries-cost-recovery-amendment-rules-2016.md#DLM6864454) (LI 2016/134)
 
