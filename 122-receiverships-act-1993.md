@@ -9,17 +9,17 @@ assent: "1993-09-28"
 
 # Receiverships Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2020-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2020
+**Version as at:** 1 July 2022
 
 **Assent:** 28 September 1993
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -800,9 +800,9 @@ A person to whom a report must be sent in accordance with [section 26](#DLM32773
   - (i) the enforcing counterparty; or
   - (ii) another person (who is not the company that granted the security interest) on behalf of the enforcing counterparty, under the terms of an arrangement evidenced in writing.
 
-(7) Terms and expressions defined in [section 122A](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253235) of the Reserve Bank of New Zealand Act 1989 and used in subsection (6) have in that subsection the same meanings as in that section.
+(7) Terms and expressions defined in [section 122A](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253235) of the Banking (Prudential Supervision) Act 1989 and used in subsection (6) have in that subsection the same meanings as in that section.
 
-(8) [Section 122B](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253236) of the Reserve Bank of New Zealand Act 1989 applies with all necessary modifications for the purposes of subsection (6)(b) (and those modifications include treating references to [section 122(9A)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201245) of that Act as references to subsection (6)(b) of this section and treating references to the grantor as references to the company that granted the security interest).
+(8) [Section 122B](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253236) of the Banking (Prudential Supervision) Act 1989 applies with all necessary modifications for the purposes of subsection (6)(b) (and those modifications include treating references to [section 122(9A)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201245) of that Act as references to subsection (6)(b) of this section and treating references to the grantor as references to the company that granted the security interest).
 
 <details><summary>Amendment history</summary>
 
@@ -820,7 +820,9 @@ A person to whom a report must be sent in accordance with [section 26](#DLM32773
 - Section 30(5): added, on 1 May 2002, by [section 5(3)](../2001/24-receiverships-amendment-act-2001.md#DLM91098) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 30(6): inserted, on 31 August 2019, by [section 29(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229457) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 30(7): inserted, on 31 August 2019, by [section 29(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229457) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 30(7): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 30(8): inserted, on 31 August 2019, by [section 29(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229457) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 30(8): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 
 </details>
 
@@ -1651,21 +1653,25 @@ Copies of the documents required by [sections 8(3)](#DLM327714), [11(4)](#DLM327
 
 1974 No 123 [s 122ZM(2)(t)](../1974/66-local-government-act-1974.md#DLM418725)
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Receiverships Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Receiverships Act 1993 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): [sections 28–30](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS230189)
 
