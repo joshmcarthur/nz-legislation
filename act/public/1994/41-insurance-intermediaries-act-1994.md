@@ -9,9 +9,9 @@ assent: "1994-07-01"
 
 # Insurance Intermediaries Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/41-insurance-intermediaries-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/41-insurance-intermediaries-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/41-insurance-intermediaries-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/41/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/41-insurance-intermediaries-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/41-insurance-intermediaries-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/41-insurance-intermediaries-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/41/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 1 July 1994
 
@@ -320,7 +320,7 @@ Insurance (Agents and Brokers) Act 1984 s 26(9), (10) (Aust)
 - (b) that is a company to which [section 385(1)](../1993/105-companies-act-1993.md#DLM323259) of the Companies Act 1993 applies; or
 - (c) who is deceased and whose estate is being administered under [Part 6](../2006/55-insolvency-act-2006.md#DLM387732) of the Insolvency Act 2006; or
 - (d) that is a corporation or an associated person or a subsidiary of a corporation to which an Order in Council made under [section 38](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144942) of the Corporations (Investigation and Management) Act 1989 applies; or
-- (e) that is a registered bank or an associated person of a registered bank or a subsidiary of a registered bank to which an Order in Council made under [section 117](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201224) of the Reserve Bank of New Zealand Act 1989 applies.
+- (e) that is a registered bank or an associated person of a registered bank or a subsidiary of a registered bank to which an Order in Council made under [section 117](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201224) of the Banking (Prudential Supervision) Act 1989 applies.
 
 (2) This section applies notwithstanding anything to the contrary contained in the Insolvency Act 1967 or the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) or the Companies Act 1993.
 
@@ -345,6 +345,7 @@ Insurance (Agents and Brokers) Act 1984 s 28 (Aust)
 
 - Section 17(1)(b): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 17(1)(c): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 17(1)(e): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
 - Section 17(2): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 17(2): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
@@ -375,7 +376,7 @@ Insurance (Agents and Brokers) Act 1984 s 28 (Aust)
 | **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
 | **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
 | **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), 116 |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
 | *This note is not part of the Act.* |  |  |
 
 <details><summary>Amendment history</summary>
@@ -413,6 +414,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
