@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Human Assisted Reproductive Technology Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 21 November 2004
 
@@ -763,12 +763,12 @@ During any time that a kind of assisted reproductive procedure or human reproduc
 
 (3) In designating a committee under this section, the Minister must ensure that the committee—
 
-- (a) complies in its composition with any applicable standard governing ethics committees determined by the national advisory committee appointed under [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000; and
+- (a) complies in its composition with any applicable standard governing ethics committees determined by any relevant committee appointed under [section 87](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575599) of the Pae Ora (Healthy Futures) Act 2022; and
 - (b) includes—
   - (i) 1 or more members with expertise in assisted reproductive procedures; and
   - (ii) 1 or more members with expertise in human reproductive research.
 
-(4) The committee designated under this section is subject to any applicable ethical standards determined by the national advisory committee appointed under [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000.
+(4) The committee designated under this section is subject to any applicable ethical standards determined by any relevant committee appointed under [section 87](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575599) of the Pae Ora (Healthy Futures) Act 2022.
 
 (5) Each meeting of the ethics committee may be attended by the chairperson of the advisory committee or a member of the advisory committee nominated by the chairperson for the meeting, but a person attending under this subsection is not a member of the ethics committee.
 
@@ -782,6 +782,13 @@ During any time that a kind of assisted reproductive procedure or human reproduc
 (8) In order to meet the requirements of subsection (3), the Minister may appoint 1 or more additional members to a committee, being a committee established for another purpose, on any terms and conditions (including terms and conditions as to remuneration and travelling allowances and expenses) that the Minister determines by written notice to the member.
 
 (9) A change in the membership of the committee designated under this section does not affect its designation.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(3)(a): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+- Section 27(4): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM319337"></a>
 
@@ -2000,6 +2007,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
