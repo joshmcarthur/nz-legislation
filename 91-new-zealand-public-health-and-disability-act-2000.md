@@ -9,9 +9,9 @@ assent: "2000-12-14"
 
 # New Zealand Public Health and Disability Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2021-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 November 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 14 December 2000
 
@@ -22,6 +22,12 @@ The Parliamentary Counsel Office has made editorial and format changes to this v
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- New Zealand Public Health and Disability Act 2000: repealed, on 1 July 2022, by [section 103(1)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575631) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="DLM80054"></a>
 
@@ -6354,6 +6360,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 103(1)](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575631)
+
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
 [New Zealand Public Health and Disability (Schedule 4B) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/48-new-zealand-public-health-and-disability-schedule-4b-order-2021.md) (LI 2021/48)
@@ -6388,7 +6396,7 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 
 [New Zealand Public Health and Disability Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) (2010 No 118)
 
-Health and Disability (Establishment of Southern DHB) Order 2010 (SR 2010/78): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/78-health-and-disability-establishment-of-southern-dhb-order-2010.md)
+[Health and Disability (Establishment of Southern DHB) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/78-health-and-disability-establishment-of-southern-dhb-order-2010.md) (SR 2010/78)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
@@ -6402,7 +6410,7 @@ Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3
 
 Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
 
-Health (Geographical Areas of District Health Boards) Order 2004 (SR 2004/227): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/227-health-geographical-areas-of-district-health-boards-order-2004.md)
+[Health (Geographical Areas of District Health Boards) Order 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/227-health-geographical-areas-of-district-health-boards-order-2004.md) (SR 2004/227)
 
 [New Zealand Public Health and Disability Amendment Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/87-new-zealand-public-health-and-disability-amendment-act-2003.md) (2003 No 87)
 
