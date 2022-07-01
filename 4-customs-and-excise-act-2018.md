@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Customs and Excise Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2022-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 May 2022
+**Version as at:** 1 July 2022
 
 **Assent:** 29 March 2018
 
@@ -2461,35 +2461,41 @@ No person may interfere with a Customs-approved export seal that has been applie
 
 1996 No 27 [ss 54(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [56(2)(a), (b), (2A), (2G)–(4), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [56A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
+2024-01-01
+
+[Customs Export Prohibition (Green-lipped Mussel Spat) Order 2022](../../../secondary-legislation/pco-drafted/2022/248-customs-export-prohibition-green-lipped-mussel-spat-order-2022.md#LMS738326)
+
+This order is a confirmable instrument and will be revoked at the close of 31 December 2023, unless confirmed by an Act of Parliament.
+
 2023-01-01
 
 [Customs Import Prohibition (Trout) Order 2021](../../../secondary-legislation/pco-drafted/2021/217-customs-import-prohibition-trout-order-2021.md#LMS531143)
 
-This order is a confirmable instrument and will be revoked at the close of 31 December 2022, unless confirmed by an Act of Parliament..
+This order is a confirmable instrument and will be revoked at the close of 31 December 2022, unless confirmed by an Act of Parliament.
 
 2023-01-01
 
 [Customs Export Prohibition (Strategic Goods) Order 2021](../../../secondary-legislation/pco-drafted/2021/216-customs-export-prohibition-strategic-goods-order-2021.md#LMS531263)
 
-This order is a confirmable instrument and will be revoked at the close of 31 December 2022, unless confirmed by an Act of Parliament..
+This order is a confirmable instrument and will be revoked at the close of 31 December 2022, unless confirmed by an Act of Parliament.
 
 2023-01-01
 
 [Customs Import Prohibition (Offensive Weapons) Order 2021](../../../secondary-legislation/pco-drafted/2021/215-customs-import-prohibition-offensive-weapons-order-2021.md#LMS532039)
 
-This order is a confirmable instrument and will be revoked at the close of 31 December 2022, unless confirmed by an Act of Parliament..
+This order is a confirmable instrument and will be revoked at the close of 31 December 2022, unless confirmed by an Act of Parliament.
 
 2023-01-01
 
 [Customs Export Prohibition (Pounamu) Order 2021](../../../secondary-legislation/pco-drafted/2021/214-customs-export-prohibition-pounamu-order-2021.md#LMS531099)
 
-This order is a confirmable instrument and will be revoked at the close of 31 December 2022, unless confirmed by an Act of Parliament..
+This order is a confirmable instrument and will be revoked at the close of 31 December 2022, unless confirmed by an Act of Parliament.
 
 2023-01-01
 
 [Customs Import Prohibition (Motor Vehicles) Order 2021](../../../secondary-legislation/pco-drafted/2021/213-customs-import-prohibition-motor-vehicles-order-2021.md#LMS531118)
 
-This order is a confirmable instrument and will be revoked at the close of 31 December 2022, unless confirmed by an Act of Parliament..
+This order is a confirmable instrument and will be revoked at the close of 31 December 2022, unless confirmed by an Act of Parliament.
 
 **Example**
 
@@ -9904,11 +9910,17 @@ Regulations may prescribe the way in which the chief executive may sell goods un
 
 **levy order** means an order under [section 413](#DLM7039895)
 
-**registered bank** has the meaning given to that term in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989
+**registered bank** has the meaning given to that term in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989
 
 **trust account** means the account referred to in subsection (1).
 
 1993 No 95 [s 140A](../1993/95-biosecurity-act-1993.md#DLM316379); 1996 No 27 [s 288D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 415(7) **registered bank**: amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM7039905"></a>
 
@@ -10592,12 +10604,18 @@ Can be brought into force earlier. See s 2(5)(b)
 
 - (a) anything that is duty as that term is defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the 1996 Act:
 - (b) research levies imposed on imported goods under the [Heavy Engineering Research Levy Act 1978](../1978/81-heavy-engineering-research-levy-act-1978.md#DLM25390):
-- (c) levies imposed under [Schedule 4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000:
+- (c) levies imposed under [Schedule 6](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS576020) of the Pae Ora (Healthy Futures) Act 2022:
 - (d) levies imposed on imported goods under [section 227](../2002/40-climate-change-response-act-2002.md#DLM4973778) of the Climate Change Response Act 2002.
 
 (8) In this Part, references to goods are to be read in accordance with [section 54(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or [56(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the 1996 Act where necessary or appropriate for giving effect to this Part.
 
 (9) [Sections 109](#DLM7039357) and [110](#DLM7039359) of this Act apply in relation to the continuing functions under the 1996 Act that the chief executive, Customs, or any Customs officer has as a result of this Part or otherwise, and references to duty in those sections are to be read accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1(7)(c): amended, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
+
+</details>
 
 <a id="LMS11378"></a>
 
@@ -16346,6 +16364,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 ### 4 Amendments incorporated in this consolidation
 
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
+
 Customs and Excise (Tobacco Products) Amendment Act 2022 (2022 No 28): [Part 1](../2022/28-customs-and-excise-tobacco-products-amendment-act-2022.md#LMS694778)
 
 Maritime Powers Act 2022 (2022 No 23): [sections 50–52](../2022/23-maritime-powers-act-2022.md#LMS424637)
@@ -16353,6 +16373,8 @@ Maritime Powers Act 2022 (2022 No 23): [sections 50–52](../2022/23-maritime-po
 Regional Comprehensive Economic Partnership (RCEP) Legislation Act 2021 (2021 No 40): [Part 1](../2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md#LMS488288)
 
 Counter-Terrorism Legislation Act 2021 (2021 No 37): [section 57](../2021/37-counter-terrorism-legislation-act-2021.md#LMS479456)
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
