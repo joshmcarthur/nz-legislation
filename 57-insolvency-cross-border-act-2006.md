@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency (Cross-border) Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/57-insolvency-cross-border-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/57-insolvency-cross-border-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/57-insolvency-cross-border-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/57/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/57-insolvency-cross-border-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/57-insolvency-cross-border-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/57-insolvency-cross-border-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/57/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 7 November 2006
 
@@ -236,7 +236,13 @@ The purpose of this Schedule is to provide effective mechanisms for dealing with
 - (c) a foreign proceeding and a New Zealand insolvency proceeding in respect of the same debtor are taking place concurrently; or
 - (d) creditors or other interested persons in a foreign State have an interest in requesting the commencement of, or participation in, a New Zealand insolvency proceeding.
 
-(2) This Schedule does not apply to a registered bank within the meaning of [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989 that is subject to statutory management under that Act.
+(2) This Schedule does not apply to a registered bank within the meaning of [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Banking (Prudential Supervision) Act 1989 that is subject to statutory management under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Article 1(2): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 ### *Article 2. Definitions*
 
@@ -563,6 +569,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
