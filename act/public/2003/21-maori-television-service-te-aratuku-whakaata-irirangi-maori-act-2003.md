@@ -9,17 +9,17 @@ assent: "2003-05-07"
 
 # Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/21/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/21/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 July 2022
 
 **Assent:** 7 May 2003
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-Note 4 at the end of this reprint provides a list of the amendments incorporated.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 This Act is administered by Te Puni Kōkiri.
 
@@ -1255,7 +1255,7 @@ The Service and any subsidiary of the Service must ensure that the subsidiary—
 
 #### 48 Interpretation
 
-In [subparts 1](#DLM194548) and [2](#DLM194357) of this Part, unless the context otherwise requires,—
+In [subparts 1](#DLM194548) and [2](#DLM194553) of this Part, unless the context otherwise requires,—
 
 **appointed representatives** means the persons appointed by organisations to constitute the Electoral College
 
@@ -2359,12 +2359,18 @@ The Service must, as soon as reasonably practicable, supply information required
 
 (1) The Service must have 1 or more bank accounts, as necessary for the exercise of its powers and the performance of its functions and duties,—
 
-- (a) at any registered bank (within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)); and
+- (a) at any registered bank (within the meaning of the [Banking (Prudential Supervision) Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)); and
 - (b) with the approval of the Minister of Finance, at any bank outside New Zealand.
 
 (2) All money received by the Service, or for or on its behalf by a director of the board or an employee, must be paid into a bank account of the Service as soon as practicable after that money has been received.
 
 (3) The Service must properly authorise the withdrawal or payment of money from or into its bank accounts.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 31(1)(a): amended, on 1 July 2022, by [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594) of the Reserve Bank of New Zealand Act 2021 (2021 No 31).
+
+</details>
 
 <a id="DLM194947"></a>
 
@@ -2565,21 +2571,25 @@ The Service must, if it employs personnel,—
 
 </details>
 
-**Reprints notes**
+**Notes**
 
 ### 1 General
 
-This is a reprint of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a consolidation of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
 ### 3 Editorial and format changes
 
-Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-### 4 Amendments incorporated in this reprint
+### 4 Amendments incorporated in this consolidation
+
+Reserve Bank of New Zealand Act 2021 (2021 No 31): [section 300(1)](../2021/31-reserve-bank-of-new-zealand-act-2021.md#LMS288594)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
