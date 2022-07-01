@@ -10,9 +10,9 @@ gazetted: "2007-05-31"
 
 # Animal Products (Fees, Charges, and Levies) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2021-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2021
+**Version as at:** 1 July 2022
 
 Anand Satyanand, Governor-General
 
@@ -117,13 +117,40 @@ In clause 1(4) of Schedule 1AA: clause is revoked at the close of 30 June 2020.
 
 <a id="DLM437406"></a>
 
-#### 8 Exemptions
+#### 8 Exemption for assistance dogs
 
-No fee, charge, or levy is payable under these regulations in respect of the export of any dog that—
+(1) No fee, charge, or levy is payable under these regulations in respect of the export of a dog if the dog—
 
-- (a) is certified by the Royal New Zealand Foundation for the Blind as being a guide dog, or a dog under training as a guide dog, or a dog intended as breeding stock for guide dogs; or
-- (b) is certified by the Hearing Dogs for Deaf People New Zealand trust as being a hearing ear dog, or a dog under training as a hearing ear dog, or a dog intended as breeding stock for hearing ear dogs; or
-- (c) is certified by the Top Dog Companion Trust as being a companion dog, or a dog under training as a companion dog, or a dog intended as breeding stock for companion dogs.
+- (a) is an assistance dog under either or both of subclauses (2) and (3); and
+- (b) is exported by travelling in the cabin of an aircraft or a vessel with its handler.
+
+(2) A dog is an **assistance dog** under this subclause if—
+
+- (a) the dog—
+  - (i) is a disability assist dog as defined in [section 2](../../../act/public/1996/13-dog-control-act-1996.md#DLM374415) of the Dog Control Act 1996; or
+  - (ii) is certified as having received specialist training by an organisation that is a member of the International Guide Dog Federation or Assistance Dogs International, Inc; and
+- (b) the dog has assisted its handler for a continuous period of at least 6 months immediately before its export; and
+- (c) a medical practitioner has determined that the dog’s handler has an ongoing dependency on the dog’s assistance.
+
+(3) A dog is an **assistance dog** under this subclause if—
+
+- (a) the dog was imported into New Zealand within the 6 months immediately before its export; and
+- (b) the import permit required for the dog under the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622) (if any) identified the dog as an assistance dog.
+
+(4) In this regulation,—
+
+**handler**, in relation to a dog, means the person whom the dog assists
+
+**medical practitioner** means a health practitioner, as defined in [section 5(1)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003, who—
+
+- (a) is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of that Act as a practitioner of the profession of medicine; and
+- (b) holds a current practising certificate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: replaced, on 1 July 2022, by [regulation 4](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692358) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/158).
+
+</details>
 
 <a id="DLM437407"></a>
 
@@ -286,8 +313,8 @@ The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) a
 | 19 | Reissue of official assurance under [section 64(2)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34848) if replacement assurance demanded by importing country | $405.00 per official assurance<br>plus assessment charge on hourly basis after the first 3 hours as specified in [Part 2](#DLM437413) |
 | 20 | Reissue of official assurance under [section 64(2)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34848) for live animals or germplasm if replacement assurance demanded by importing country | $405.00 per official assurance<br>plus assessment charge on hourly basis after the first 2 hours and 30 minutes as specified in [Part 2](#DLM437413) |
 | 21 | Issue, on request, of statement of New Zealand standard under [section 83](../../../act/public/1999/93-animal-products-act-1999.md#DLM35217) | $32 per statement issued |
-| 22 | Registration of transport operator, vehicle docking facility operator, or wharf operator under a notice issued under [section 40](../../../act/public/1999/93-animal-products-act-1999.md#DLM34394) | $135 per application |
-| 23 | Application to list animal material depot as required under notice issued under [section 167](../../../act/public/1999/93-animal-products-act-1999.md#DLM36133) and renewal of listing | $135 per application |
+| 22 | Registration of transport operator, vehicle docking facility operator, or wharf operator under a notice issued under [section 38(2)(b)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34391) | $135 per application |
+| 23 | Application to list or renew listing of an animal material depot as required under [Part 7](../2021/400-animal-products-regulations-2021.md#LMS521280) of the Animal Products Regulations 2021 | $135 per application |
 | 24 | Application for issue or revocation of relay permit for bivalve molluscan shellfish issued under the [Animal Products (Regulated Control Scheme—Bivalve Molluscan Shellfish) Regulations 2006](../2006/38-animal-products-regulated-control-schemebivalve-molluscan-shellfish-regulations.md#DLM369352) | $135 per application |
 | 25 | Application for registration as bivalve molluscan shellfish harvest operator under the [Animal Products (Regulated Control Scheme—Bivalve Molluscan Shellfish) Regulations 2006](../2006/38-animal-products-regulated-control-schemebivalve-molluscan-shellfish-regulations.md#DLM369352) | $135 per application |
 | 26 | Annual bivalve molluscan shellfish harvest operator fee under the [Animal Products (Regulated Control Scheme—Bivalve Molluscan Shellfish) Regulations 2006](../2006/38-animal-products-regulated-control-schemebivalve-molluscan-shellfish-regulations.md#DLM369352) | $135 |
@@ -296,10 +323,10 @@ The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) a
 | 29 | Annual limited processing vessel registering fee under the [Animal Products (Regulated Control Scheme—Limited Processing Fishing Vessels) Regulations 2001](../2001/334-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md#DLM91158) | $135 |
 | 30 | Application for approval of MPI Devices (brands/seals) made under the Animal Products (Export Requirements for Branding, Marking and Security Devices) Notice 2012 or any replacement notice | $135 per application |
 | 31 | Application for approval as a manufacturer or supplier of official devices under the Animal Products (Export Requirements for Branding, Marking and Security Devices) Notice 2012 or any replacement notice | $135 per application |
-| 32 | Application to be certified as either a certified supplier (wild animals) or a certified game estate supplier under the Animal Products (Specifications for Products Intended for Human Consumption) Notice 2013 or any replacement notice | $135 per application |
-| 33 | Applications for re-certification as either a certified supplier (wild animals) or a certified game estate supplier under the Animal Products (Specifications for Products Intended for Human Consumption) Notice 2013 or any replacement notice | $135 per application |
-| 34 | Application for listing as further (pet food) processor under the Animal Products (Specifications for Products Intended for Animal Consumption) Notice 2014 or any replacement notice | $135 per application |
-| 35 | Applications to re-list as a further pet food processor under the Animal Products (Specifications for Product Intended for Animal Consumption) Notice 2014 or any replacement notice | $67.50 per application |
+| 32 | Application to list a hunter as required under [Part 6](../2021/400-animal-products-regulations-2021.md#LMS521239) of the Animal Products Regulations 2021 | $135 per application |
+| 33 | Application to renew listing of a hunter under [Part 10](../2021/400-animal-products-regulations-2021.md#LMS521375) of the Animal Products Regulations 2021 | $135 per application |
+| 34 | Application to list a further petfood processor as required under [Part 7](../2021/400-animal-products-regulations-2021.md#LMS521280) of the Animal Products Regulations 2021 | $135 per application |
+| 35 | Application to renew listing of a further petfood processor under [Part 10](../2021/400-animal-products-regulations-2021.md#LMS521375) of the Animal Products Regulations 2021 | $67.50 per application |
 | 36 | Notification of change of a recognised agency on a risk management programme under [sections 16(2)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34325) and [19(g)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34341) | $67.50 per notification |
 | 37 | Application to list as an approved halal premises under the Animal Products (Overseas Market Access Requirements for Halal Assurances) Notice 2015 or any replacement notice | $135 per application |
 | 38 | Application to list as an approved halal organisation under the Animal Products (Overseas Market Access Requirements for Halal Assurances) Notice 2015 or any replacement notice | $135 per application |
@@ -308,8 +335,8 @@ The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) a
 | 41 | Listing of halal assessment and approval personnel and a competent halal slaughter person under the Animal Products (Overseas Market Access Requirements for Halal Assurances) Notice 2015 or any replacement notice | $135 per listing |
 | 42 | Inspection and audit under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501) | Assessment charge on hourly basis as specified in [Part 2](#DLM437413) |
 | 43 | Performance of a function, power, or duty that is—<br>- required to be undertaken under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501), including under any regulations or notices; and<br>- not prescribed elsewhere in these regulations | $67.50<br>plus assessment charge on hourly basis after the first 30 minutes as specified in [Part 2](#DLM437413) |
-| 44 | Approval of any maintenance compound that is required under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501), including under any regulations or notices | $135 per approval<br>plus assessment charge on hourly basis after the first 120 minutes as specified in [Part 2](#DLM437413) |
-| 45 | Renewal of an existing approval of any maintenance compound that is required under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501), including under any regulations or notices | $67.50 per approval<br>plus assessment charge on hourly basis after the first 90 minutes as specified in [Part 2](#DLM437413) |
+| 44 | Application for approval of any maintenance compound under [Part 13](../2021/400-animal-products-regulations-2021.md#LMS521406) of the Animal Products Regulations 2021 | $135 per approval<br>plus assessment charge on hourly basis after the first 120 minutes as specified in [Part 2](#DLM437413) |
+| 45 | Application to renew approval of any maintenance compound under [Part 13](../2021/400-animal-products-regulations-2021.md#LMS521406) of the Animal Products Regulations 2021 | $67.50 per approval<br>plus assessment charge on hourly basis after the first 90 minutes as specified in [Part 2](#DLM437413) |
 | \*Fee or charge exclusive of any applicable costs payable under [Parts 3](#DLM437415), [4](#DLM437416), and [5](#DLM437417) |  |  |
 
 <details><summary>Amendment history</summary>
@@ -323,8 +350,14 @@ The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) a
 - Schedule 1 Part 1 item 13: replaced, on 1 November 2021, by [regulation 4(2)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548940) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
 - Schedule 1 Part 1 item 14: replaced, on 1 November 2021, by [regulation 4(2)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548940) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
 - Schedule 1 Part 1 item 16: replaced, on 1 November 2021, by [regulation 4(3)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548940) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
-- Schedule 1 Part 1 item 44: replaced, on 1 November 2021, by [regulation 4(4)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548940) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
-- Schedule 1 Part 1 item 45: replaced, on 1 November 2021, by [regulation 4(4)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548940) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
+- Schedule 1 Part 1 item 22: replaced, on 1 July 2022, by [regulation 265(2)](../2021/400-animal-products-regulations-2021.md#LMS574994) of the Animal Products Regulations 2021 (SL 2021/400).
+- Schedule 1 Part 1 item 23: replaced, on 1 July 2022, by [regulation 265(2)](../2021/400-animal-products-regulations-2021.md#LMS574994) of the Animal Products Regulations 2021 (SL 2021/400).
+- Schedule 1 Part 1 item 32: replaced, on 1 July 2022, by [regulation 265(2)](../2021/400-animal-products-regulations-2021.md#LMS574994) of the Animal Products Regulations 2021 (SL 2021/400).
+- Schedule 1 Part 1 item 33: replaced, on 1 July 2022, by [regulation 265(2)](../2021/400-animal-products-regulations-2021.md#LMS574994) of the Animal Products Regulations 2021 (SL 2021/400).
+- Schedule 1 Part 1 item 34: replaced, on 1 July 2022, by [regulation 265(2)](../2021/400-animal-products-regulations-2021.md#LMS574994) of the Animal Products Regulations 2021 (SL 2021/400).
+- Schedule 1 Part 1 item 35: replaced, on 1 July 2022, by [regulation 265(2)](../2021/400-animal-products-regulations-2021.md#LMS574994) of the Animal Products Regulations 2021 (SL 2021/400).
+- Schedule 1 Part 1 item 44: replaced, on 1 July 2022, by [regulation 265(2)](../2021/400-animal-products-regulations-2021.md#LMS574994) of the Animal Products Regulations 2021 (SL 2021/400).
+- Schedule 1 Part 1 item 45: replaced, on 1 July 2022, by [regulation 265(2)](../2021/400-animal-products-regulations-2021.md#LMS574994) of the Animal Products Regulations 2021 (SL 2021/400).
 
 </details>
 
@@ -515,7 +548,7 @@ In this Part,—
 |  |  | per hour | $70.30 |
 |  |  | per hour at 1½ time | $105.50 |
 |  |  | per hour at double time | $140.60 |
-|  | (b) | shift rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $41.00 per shift per verifier for evening shift<br>- (ii) $41.00 per shift per verifier for night shift |
+|  | (b) | shift rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $45.00 per shift per verifier for evening shift<br>- (ii) $45.00 per shift per verifier for night shift |
 |  | (c) | penal rates | the relevant rates specified in paragraphs (a) and (b), plus an additional rate of—<br>- (i) $35.20 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $70.30 per hour per verifier for penal time worked at penal rate 1.0<br>- (iii) $140.60 per hour per verifier for penal time worked at penal rate 2.0 |
 |  | (d) | reserve rate | $70.30 per hour for each hour worked by a reserve verifier |
 | (2) | Supervising veterinary verifier— |  |  |
@@ -523,7 +556,7 @@ In this Part,—
 |  |  | per hour | $75.10 |
 |  |  | per hour at 1½ time | $112.60 |
 |  |  | per hour at double time | $150.20 |
-|  | (b) | shift rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $41.00 per shift per verifier for evening shift<br>- (ii) $41.00 per shift per verifier for night shift |
+|  | (b) | shift rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $45.00 per shift per verifier for evening shift<br>- (ii) $45.00 per shift per verifier for night shift |
 |  | (c) | penal rates | the relevant rate specified in paragraphs (a) and (b), plus an additional rate of—<br>- (i) $37.60 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $75.10 per hour per verifier for penal time worked at penal rate 1.0<br>- (iii) $150.20 per hour per verifier for penal time worked at penal rate 2.0 |
 |  | (d) | reserve rate | $75.10 per hour for each hour worked by a reserve verifier |
 | <br> |  |  |  |
@@ -532,10 +565,10 @@ In this Part,—
 |  | (for all verification activities) |  |  |
 |  | Verifier— |  |  |
 |  | (a) | non-penal rates— |  |
-|  |  | per hour | $176.00 |
+|  |  | per hour | $230.50 |
 |  |  | per hour at 1½ time | $264.00 |
 |  |  | per hour at double time | $352.00 |
-|  | (b) | penal rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $88.00 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $176.00 per hour per verifier for penal time worked at penal rate 1.0<br>- (iii) $352.00 per hour per verifier for penal time worked at penal rate 2.0 |
+|  | (b) | penal rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $88.00 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $230.50 per hour per verifier for penal time worked at penal rate 1.0<br>- (iii) $352.00 per hour per verifier for penal time worked at penal rate 2.0 |
 | **3** | **After-hours callout charge** |  |  |
 | A | *Minimum charge* |  |  |
 |  | Minimum charge for any individual after-hours callout, however long |  | charge for 3 hours at the relevant rate under item B (plus flat rate $8.70 breakfast shift charge, if applicable) |
@@ -555,26 +588,54 @@ In this Part,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 7 table item 1B: amended, on 1 July 2022, by [regulation 5(1)](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692370) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/158).
 - Schedule 1 Part 7 item 2 relating to circuit charge: replaced, on 1 July 2019, by [regulation 5(2)](../2019/123-animal-products-fees-charges-and-levies-amendment-regulations-2019.md#LMS202517) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/123).
+- Schedule 1 Part 7 table item 2: amended, on 1 July 2022, by [regulation 5(2)](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692370) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/158).
 
 </details>
 
 <a id="DLM437459"></a>
 
-### Part 8 Unit charges, hourly rates, and callout charges in respect of export of live animals and animal germplasm
+### Part 8 Unit charges, hourly rates, callout charges, and on-call charges in respect of export of live animals and animal germplasm
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 8: replaced, on 1 July 2019, by [regulation 5(3)](../2019/123-animal-products-fees-charges-and-levies-amendment-regulations-2019.md#LMS202517) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/123).
+- Schedule 1 Part 8 heading: amended, on 1 July 2022, by [regulation 5(3)](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692370) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/158).
 
 </details>
+
+<a id="LMS717815"></a>
+
+###### Interpretation
+
+In this Part,—
+
+**double time** means the rate for time worked at any of the following times on days other than public holidays:
+
+- (a) any time between 10 pm and 8 am on a weekday:
+- (b) any time between 12 am and 8 am on a Saturday:
+- (c) any time after midday on a Saturday:
+- (d) any time on a Sunday
+
+**public holiday** has the meaning given by [section 5(1)](../../../act/public/2003/129-holidays-act-2003.md#DLM236395) of the Holidays Act 2003
+
+**standard working hours** means the hours between 8 am and 5 pm on any day except—
+
+- (a) a Saturday or a Sunday; or
+- (b) a public holiday
+
+**time and a half** means the rate for time worked between the following times on days other than public holidays:
+
+- (a) 5 pm and 10 pm on a weekday:
+- (b) 8 am and midday on a Saturday.
 
 | **Unit charges payable for each relevant unit to be exported** | **Charge ($)** |
 | --- | --- |
 | **Note**: If an animal is a zoo animal and comes within the description of another animal, only the unit charge for the animal as a zoo animal is payable. |  |
 | Cats and dogs (including semen) (per animal or semen consignment) | 114.44 |
 | Equine animals (per animal) | 41.22 |
-| Equine semen (per straw) | 3.09 |
+| Equine semen (per straw), per vial, or per bag | 3.09 |
 | Livestock (only bovine, caprine, cervine, ovine, and porcine) (per animal) | 10.83, with a maximum charge of $54,150 per consignment |
 | Bovine semen (per straw) | 0.08, with a maximum charge of $3,200 per consignment |
 | Caprine and ovine semen (per straw) | 7.87, with a maximum charge of $314,800 per consignment |
@@ -592,29 +653,40 @@ In this Part,—
 
 | **Hourly rates** |  | **Charge**<br> **($)** |
 | --- | --- | --- |
-| - (1) Hourly rate for recognised persons who are employees of the Ministry undertaking specialist functions and activities necessary for the export of live animals or germplasm: |  |  |
+| - (1) Hourly rate for recognised persons who are employees of the Ministry (or persons engaged by the Ministry who are not employees) undertaking specialist functions and activities necessary for the export of live animals or germplasm: |  |  |
 |  | - (a) a minimum charge for up to the first 30 minutes | 93.15 |
 |  | - (b) for each complete hour after the first half hour | 186.30 |
 |  | - (c) for each 15-minute block after the first half hour | 46.58 |
-| - (2) Hourly rate for services undertaken by an employee of the Ministry, on behalf of an exporter, to negotiate with the importing country alternative measures for meeting access requirements for overseas markets: |  |  |
+| - (2) Hourly rate for services undertaken by an employee of the Ministry (or a person engaged by the Ministry who is not an employee), on behalf of an exporter, to negotiate with the importing country alternative measures for meeting access requirements for overseas markets: |  |  |
 |  | - (a) a minimum charge for up to the first 30 minutes | 93.15 |
 |  | - (b) for each complete hour after the first half hour | 186.30 |
 |  | - (c) for each 15-minute block after the first half hour | 46.58 |
-| - (3) Hourly rate for services undertaken by an employee of the Ministry, on behalf of an exporter, to negotiate new access requirements for overseas markets (except for exporters of cats and dogs): |  |  |
+| - (3) Hourly rate for services undertaken by an employee of the Ministry (or a person engaged by the Ministry who is not an employee), on behalf of an exporter, to negotiate new access requirements for overseas markets (except for exporters of cats and dogs): |  |  |
 |  | - (a) a minimum charge for up to the first 30 minutes | 93.15 |
 |  | - (b) for each complete hour after the first half hour | 186.30 |
 |  | - (c) for each 15-minute block after the first half hour | 46.58 |
 
-| **Callout charges** |  |
+|  |  |
 | --- | --- |
-| Callout charges for recognised persons who are employees of the Ministry undertaking specialist functions and activities at any place or premises outside normal agreed hours of work and necessary for the export of live animals or germplasm: |  |
-| - (a) where an employee is entitled, by his or her contract of employment, to time and a half rates | 252.17 per hour or part of an hour |
-| - (b) where an employee is entitled, by his or her contract of employment, to double time rates | 318.04 per hour or part of an hour |
-| - (c) where an employee works on a public holiday within the meaning of the [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md#DLM236386) | 845.13 per day or part of a day, plus |
-|  | 211.28 for each hour or part of an hour worked |
+| **Callout charges** | **Charge ($)** |
+| Callout charges for recognised persons who are employees of the Ministry (or persons engaged by the Ministry who are not employees) undertaking, outside of standard working hours and at any place or premises, specialist functions necessary for the export of live animals or germplasm: |  |
+| - (a) rate at time and a half | 252.17 per hour or part of an hour |
+| - (b) rate at double time | 318.04 per hour or part of an hour |
+| - (c) rate on a public holiday | 845.13 per day or part of a day, plus 211.28 for each hour or part of an hour worked |
+
+|  |  |
+| --- | --- |
+| **On-call charges** | **Charge ($)** |
+| On-call charges for recognised persons who are employees of the Ministry (or persons engaged by the Ministry who are not employees) who are on call to undertake, outside of standard working hours and at any place or premises, specialist functions and activities necessary for the export of live animals or germplasm | 45.00 per on-call shift (in addition to callout charges (if any)) |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 8: amended, on 1 July 2022, by [regulation 5(4)](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692370) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/158).
+- Schedule 1 Part 8: amended, on 1 July 2022, by [regulation 5(5)](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692370) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/158).
+- Schedule 1 Part 8: amended, on 1 July 2022, by [regulation 5(6)](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692370) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/158).
+- Schedule 1 Part 8: amended, on 1 July 2022, by [regulation 5(7)](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692370) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/158).
+- Schedule 1 Part 8: amended, on 1 July 2022, by [regulation 5(8)](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692370) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/158).
+- Schedule 1 Part 8: amended, on 1 July 2022, by [regulation 5(9)](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692370) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/158).
 - Schedule 1 Part 8: amended, on 1 November 2021, by [regulation 4(6)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548940) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
 
 </details>
@@ -713,7 +785,7 @@ In this schedule, **dual operator butcher**, **homekill**, and **recreational ca
 |  |  |  |  |  | (b) | processed by an onshore processor except for fish that are— |  |
 |  |  |  |  |  |  | (i) | filleted at sea for consumption in New Zealand; or |
 |  |  |  |  |  |  | (ii) | otherwise processed at sea for consumption in New Zealand and that are only transported or stored by the onshore processor; or |
-|  |  |  |  |  | $1.12 per tonne of fish— |  |  |
+|  |  |  |  |  | $1.55 per tonne of fish— |  |  |
 |  |  |  |  |  | (a) | processed on a fishing vessel that are— |  |
 |  |  |  |  |  |  | (i) | filleted at sea for export; or |
 |  |  |  |  |  |  | (ii) | otherwise processed at sea for the purposes of export and that are not delivered to an onshore primary processor (except for the purposes of storage or transport); or |
@@ -729,7 +801,7 @@ In this schedule, **dual operator butcher**, **homekill**, and **recreational ca
 |  | Homekill and recreational catch service providers (not being dual operator butchers) listed under [section 76](../../../act/public/1999/93-animal-products-act-1999.md#DLM34898) of the Animal Products Act 1999, per application for listing or re-listing |  |  |  | $100 per annum |  |  |
 |  |  |  |  |  |  |  |  |
 | 5 | *Annual levy for primary or secondary animal processing premises or places that do not include animal slaughter (not being homekill or recreational catch service providers)* |  |  |  |  |  |  |
-|  | (a) | annual levy for bee products | $471.80 per annum\* |  | $1,005.70 per annum† |  |  |
+|  | (a) | annual levy for bee products | $431.08 per annum\* |  | $2,566.08 per annum† |  |  |
 |  | (b) | annual levy for egg products | $527.30 per annum for all processors |  |  |  |  |
 |  | (c) | annual levy for animal feed processors | $684.10 per annum\* |  | $769.60 per annum† |  |  |
 |  | (d) | annual levy for dual operator butchers | $256.50 per annum for all processors |  |  |  |  |
@@ -745,8 +817,10 @@ In this schedule, **dual operator butcher**, **homekill**, and **recreational ca
 - Schedule 2 item 1: replaced, on 1 July 2018, by [regulation 6(1)](../2018/92-animal-products-fees-charges-and-levies-amendment-regulations-2018.md#LMS45320) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2018 (LI 2018/92).
 - Schedule 2 item 1: amended, on 1 November 2021, by [regulation 5(a)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548941) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
 - Schedule 2 item 1: amended, on 1 November 2021, by [regulation 5(b)](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548941) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021 (LI 2021/285).
+- Schedule 2 item 2: amended, on 1 July 2022, by [regulation 6(1)](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692371) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/158).
 - Schedule 2 item 2: amended, on 1 July 2018, by [regulation 6(2)(a)](../2018/92-animal-products-fees-charges-and-levies-amendment-regulations-2018.md#LMS45320) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2018 (LI 2018/92).
-- Schedule 2 item 2: amended, on 1 July 2018, by [regulation 6(2)(b)](../2018/92-animal-products-fees-charges-and-levies-amendment-regulations-2018.md#LMS45320) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2018 (LI 2018/92).
+- Schedule 2 item 5(a): amended, on 1 July 2022, by [regulation 6(2)(a)](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692371) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/158).
+- Schedule 2 item 5(a): amended, on 1 July 2022, by [regulation 6(2)(b)](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692371) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022 (SL 2022/158).
 - Schedule 2 item 5(f): amended, on 1 July 2019, by [regulation 6(3)](../2019/123-animal-products-fees-charges-and-levies-amendment-regulations-2019.md#LMS202519) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/123).
 - Schedule 2 item 5(h): amended, on 1 July 2016, by [regulation 6](../2016/99-animal-products-fees-charges-and-levies-amendment-regulations-2016.md#DLM6836829)of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2016 (LI 2016/99).
 
@@ -775,6 +849,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Animal Products (Fees, Charges, and Levies) Amendment Regulations 2022](../2022/158-animal-products-fees-charges-and-levies-amendment-regulations-2022.md#LMS692345) (SL 2022/158)
+
+Animal Products Regulations 2021 (SL 2021/400): [regulation 265(2)](../2021/400-animal-products-regulations-2021.md#LMS574994)
 
 [Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021](../2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548929) (LI 2021/285)
 
