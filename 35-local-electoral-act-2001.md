@@ -9,9 +9,9 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2021-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2022-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2021
+**Version as at:** 1 July 2022
 
 **Assent:** 29 May 2001
 
@@ -394,7 +394,7 @@ This Act applies to—
 - (ca) every election of 1 or more members of a local board; and
 - (d) every election of 1 or more members of a community board; and
 - (e) every election of 1 or more members of a licensing trust; and
-- (f) every election of 1 or more members of a district health board; and
+- (f) *\[Repealed\]*
 - (g) any other election to which this Act, or its predecessors, is applied by any other Act, to the extent provided in that Act; and
 - (h) every poll required by any Act to be taken under this Act, or its predecessors; and
 - (i) any other election conducted as a consequence of a direction under [section 8](#DLM93439); and
@@ -403,6 +403,7 @@ This Act applies to—
 <details><summary>Amendment history</summary>
 
 - Section 7(ca): inserted, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 7(f): repealed, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 
 </details>
 
@@ -4781,7 +4782,7 @@ A candidate who files a return under [section 112A](#DLM5324009) that is false i
 (2) A person may publish or cause or permit to be published an advertisement of the kind described in subsection (1) if—
 
 - (a) the publication of that advertisement is authorised in writing by the candidate or the candidate's agent or, in the case of an advertisement relating to more than 1 candidate, the candidates or an agent acting for all of those candidates; and
-- (b) the advertisement contains a statement setting out the true name of the person or persons for whom or at whose direction it is published and the address of his or her place of residence or business.
+- (b) the advertisement contains a statement setting out the true name and contact details of the person or persons for whom or at whose direction it is published.
 
 (3) A candidate is not responsible for an act committed by an agent without the consent or connivance of the candidate.
 
@@ -4789,18 +4790,29 @@ A candidate who files a return under [section 112A](#DLM5324009) that is false i
 
 - (a) the publication of the advertisement is endorsed by an organisation or body representing residents or ratepayers in the community or district in which the advertisement is published; and
 - (b) the advertisement contains a statement setting out—
-  - (i) the true name of the person or persons for whom or at whose direction it is published and the address of his or her residence or place of business; and
+  - (i) the true name and contact details of the person or persons for whom or at whose direction it is published; and
   - (ii) the true name of the organisation or body that has endorsed the publication of the advertisement and the address of the place of business of that organisation or body.
 
 (5) This section does not restrict the publication of any news or comments relating to an election in a newspaper or other periodical, or on the Internet, or in any other medium of electronic communication accessible by the public, or in a radio or television broadcast made by a broadcaster within the meaning of [section 2](../1989/25-broadcasting-act-1989.md#DLM155371) of the Broadcasting Act 1989.
 
 (6) A person who wilfully contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $1,000.
 
+(7) In this section, **contact details** means 1 or more of the following:
+
+- (a) a residential or business address:
+- (b) an email address:
+- (c) a post office box number:
+- (d) a phone number:
+- (e) a link to a page on an Internet site, if the page contains 1 or more of the contact details specified in paragraphs (a) to (d).
+
 1993 No 87 [s 221](../1993/87-electoral-act-1993.md#DLM1869249)
 
 <details><summary>Amendment history</summary>
 
+- section 113(2)(b): replaced, on 1 July 2022, by [section 4(1)](../2022/37-local-electoral-advertising-amendment-act-2022.md#LMS701916) of the Local Electoral (Advertising) Amendment Act 2022 (2022 No 37).
+- section 113(4)(b)(i): replaced, on 1 July 2022, by [section 4(2)](../2022/37-local-electoral-advertising-amendment-act-2022.md#LMS701916) of the Local Electoral (Advertising) Amendment Act 2022 (2022 No 37).
 - Section 113(6): inserted, on 29 June 2013, by [section 37](../2013/40-local-electoral-amendment-act-2013.md#DLM5066613) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- section 113(7): inserted, on 1 July 2022, by [section 4(3)](../2022/37-local-electoral-advertising-amendment-act-2022.md#LMS701916) of the Local Electoral (Advertising) Amendment Act 2022 (2022 No 37).
 
 </details>
 
@@ -6403,6 +6415,10 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Local Electoral (Advertising) Amendment Act 2022](../2022/37-local-electoral-advertising-amendment-act-2022.md#LMS701906) (2022 No 37)
+
+Pae Ora (Healthy Futures) Act 2022 (2022 No 30): [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632)
 
 Secondary Legislation Act 2021 (2021 No 7): [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932)
 
